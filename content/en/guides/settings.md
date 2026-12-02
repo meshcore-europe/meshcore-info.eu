@@ -51,6 +51,13 @@ set flood.max.unscoped 1
 - `flood.max.unscoped 1`: a message without a region passes through one
   repeater at most.
 
+**See what adverts cost.** In the Montreal mesh, more than one in six packets
+was an advert: 188,927 of 1,051,112 in 30 days, counted on 20 September 2026.
+Its operators now advise
+[fewer adverts and a lower hop limit](https://lora.reseaulibre.ca/news/2026/09/25/please-limit-adverts-loops-and-floods/).
+Those values are for Montreal. If your area changed these settings, its own
+values are in the list below.
+
 ## Faster preset or less traffic? {#faster}
 
 On a busy mesh, packets collide and messages get lost. Some groups then move
