@@ -18,3 +18,7 @@
   path: guides/channels
 - id: help
   path: support
+- id: host
+  path: guides/host-a-repeater
+- id: found
+  path: found-a-repeater

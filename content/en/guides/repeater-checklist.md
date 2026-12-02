@@ -16,7 +16,7 @@ MeshCore firmware v1.18.0.
 - [ ] The [coverage maps](/map/) or your [local group](/community/) say the
       area needs a repeater. See [Do you need one?](/repeater-guide/#need)
 - [ ] The owner of the site agreed, and you can reach the repeater for
-      maintenance.
+      maintenance. See [A repeater on your building](/guides/host-a-repeater/).
 - [ ] Battery and panel are sized for the worst winter month. See
       [Power and solar sizing](/repeater-guide/#power).
 
@@ -50,6 +50,9 @@ MeshCore firmware v1.18.0.
 - [ ] Every outdoor connector is sealed, and the cable has a drip loop.
 - [ ] The enclosure is closed, with a vent or drain hole. See
       [Hardware](/repeater-guide/#hardware).
+- [ ] A label on the box says how to reach you, with the link
+      `meshcore-info.eu/found`. It explains to a finder
+      [what the box is](/found-a-repeater/).
 
 ## Before you leave {#leave}
 

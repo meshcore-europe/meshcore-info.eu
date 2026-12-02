@@ -21,6 +21,8 @@
   "meta_title.guides-channels": "MeshCore channels list per country",
   "meta_title.guides-cli": "MeshCore CLI commands for repeaters",
   "meta_title.guides-room-server": "MeshCore room server setup",
+  "meta_title.guides-host-a-repeater": "A MeshCore repeater on your building",
+  "meta_title.found-a-repeater": "Found a MeshCore repeater? What the box is",
   "meta_title.guides-filter": "Packet filter for MeshCore repeaters",
   "meta_title.guides-keygen": "MeshCore key generator with prefix",
   "meta_title.guides-mctomqtt": "MeshCore to MQTT bridge config",

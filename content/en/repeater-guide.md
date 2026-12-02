@@ -65,7 +65,9 @@ milliwatts win back.
   not only the line itself. At 868 MHz that space is about 20 m around the
   middle of a 5 km path. Over 20 km it is about 40 m.
 - **Ask permission.** Get the owner's consent for the roof or mast, and agree
-  how you will reach the repeater for maintenance.
+  how you will reach the repeater for maintenance. Send them
+  [A repeater on your building](/guides/host-a-repeater/). It answers their
+  questions and has a short agreement to sign.
 
 ### Check a site in the app {#check-site}
 
