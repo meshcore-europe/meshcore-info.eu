@@ -29,6 +29,22 @@ Put up a repeater where coverage is missing:
   companion does not hear;
 - your local group says the area needs one.
 
+A map shows where repeaters stand, not whether your companion reaches them.
+Check that before you decide:
+
+- **Discover nearby nodes.** This tool in the MeshCore app asks the
+  repeaters in direct range to reply, and shows how well each one hears
+  you. Your companion needs firmware v1.10.0 or later.
+- **Walk around.** Take your companion through the area, ping the
+  repeaters and send test messages. Where they stop getting through,
+  coverage is missing.
+- **Follow a test message.** Send a message on a channel and look it up on
+  an [analyser](/map/). It shows which repeaters passed it on.
+
+In a busy area your repeater hears many others. A lower
+[transmit power](#erp) can then be enough, and it keeps your repeater from
+adding traffic far away.
+
 ## Choose a site {#site}
 
 Height beats power. LoRa at 868 MHz travels best along a clear line of
