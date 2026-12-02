@@ -1,0 +1,18 @@
+---
+// The translation state under the title. A machine translation's pill opens a popover with what that means,
+// whether the English page changed since, and where to improve it; a reviewed page shows a plain pill.
+import { t } from '../lib/site.mjs';
+const { lang, slug, state, editUrl } = Astro.props;
+---
+{state.status === 'human' ? (
+  <span class="badge ok">{t(lang, 'badge_human')}</span>
+) : (
+  <Fragment>
+    <button type="button" class="badge badge-ai" popovertarget="tr-note">{t(lang, 'badge_ai')}</button>
+    <div id="tr-note" class="note tr-banner tr-pop" role="note" popover>
+      <p class="tr-ai"><strong>{t(lang, 'banner_ai_title')}</strong> {t(lang, 'banner_ai_body')}</p>
+      {state.stale && <p class="tr-stale">{t(lang, 'banner_stale')} <a href={`/en/${slug ? slug + '/' : ''}`} hreflang="en">{t(lang, 'read_english')}</a></p>}
+      <p><a href={editUrl}>{t(lang, 'banner_improve')}</a></p>
+    </div>
+  </Fragment>
+)}

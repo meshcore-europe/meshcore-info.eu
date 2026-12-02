@@ -2,6 +2,7 @@
 // Every content page in every language it exists in. A page that is not built yet is a stub with its
 // title, lead and section headings, so links, anchors and hreflang already resolve. Menu pages that have no content file yet get a stub with their
 // menu label in every language.
+import TranslationBadge from '../../components/TranslationBadge.astro';
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { PARAMS, t, ownString, hasString } from '../../lib/site.mjs';
@@ -143,7 +144,7 @@ const toc = sections.length >= 4 ? sections : null;
         <h1 id="page-title">{d.title}</h1>
         {pageName(slug) && <ShortLink lang={lang} name={pageName(slug)} />}
         {d.date && <p class="muted"><time datetime={iso(d.date)}>{dateOf(d.date, lang)}</time></p>}
-        {state && <span class={`badge ${state.status === 'human' ? 'ok' : ''}`}>{t(lang, state.status === 'human' ? 'badge_human' : 'badge_ai')}</span>}
+        {state && <TranslationBadge lang={lang} slug={slug} state={state} editUrl={editUrl} />}
         {d.lead && <p class="lead">{d.lead}</p>}
       </div>
       <PageStrip lang={lang} slug={slug} />
@@ -156,13 +157,12 @@ const toc = sections.length >= 4 ? sections : null;
       <h1>{d.title.split(SITE).map((x, i) => <Fragment>{i > 0 && <span class="nobr">{SITE}</span>}{x}</Fragment>)}</h1>
       {pageName(slug) && <ShortLink lang={lang} name={pageName(slug)} />}
       {d.date && <p class="muted"><time datetime={iso(d.date)}>{dateOf(d.date, lang)}</time></p>}
-      {state && <span class={`badge ${state.status === 'human' ? 'ok' : ''}`}>{t(lang, state.status === 'human' ? 'badge_human' : 'badge_ai')}</span>}
+      {state && <TranslationBadge lang={lang} slug={slug} state={state} editUrl={editUrl} />}
       {d.lead && <p class="lead">{d.lead}</p>}
     </header>}
-    {state && (state.status === 'ai' || state.stale) && (
+    {state && state.status === 'human' && state.stale && (
       <aside class="note tr-banner" role="note">
-        {state.status === 'ai' && <p><strong>{t(lang, 'banner_ai_title')}</strong> {t(lang, 'banner_ai_body')}</p>}
-        {state.stale && <p>{t(lang, 'banner_stale')} <a href={`/en/${slug ? slug + '/' : ''}`} hreflang="en">{t(lang, 'read_english')}</a></p>}
+        <p class="tr-stale">{t(lang, 'banner_stale')} <a href={`/en/${slug ? slug + '/' : ''}`} hreflang="en">{t(lang, 'read_english')}</a></p>
         <p><a href={editUrl}>{t(lang, 'banner_improve')}</a></p>
       </aside>
     )}

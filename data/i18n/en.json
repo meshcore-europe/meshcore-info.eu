@@ -1283,7 +1283,6 @@
   "meetings_repeat_monthly_last": "Every last {weekday}",
   "meetings_your_time": "Your time: {time}",
   "meetings_listed_by": "listed by {name}",
-  "meetings_their_page": "Their page",
   "meetings_add_calendar": "Add to calendar",
   "meetings_empty_country": "No meetings are listed in this country yet. Add the feed below now, and your calendar shows new meetings automatically.",
   "meetings_empty_country_cta": "Add your group's meeting",

@@ -18,6 +18,16 @@
 .page-head .lead { font-size: var(--fs-md); line-height: 1.7; }
 .tr-banner { margin-bottom: 28px; }
 .tr-banner p { margin: 0 0 6px; }
+/* A machine translation's pill opens its note as a popover under the pill (TranslationBadge.astro).
+   Without anchor positioning the browser centres the popover on the screen. */
+button.badge { font-family: inherit; line-height: inherit; cursor: pointer; }
+button.badge:hover { color: var(--body-text); border-color: var(--text-muted); }
+.tr-pop { margin: 0; max-width: min(46ch, calc(100vw - 32px)); box-shadow: 0 8px 24px rgb(0 0 0 / .14); }
+.tr-pop > :last-child { margin-bottom: 0; }
+@supports (anchor-name: --a) {
+  .badge-ai[popovertarget] { anchor-name: --tr-badge; }
+  .tr-pop { position-anchor: --tr-badge; inset: auto; top: anchor(bottom); left: anchor(left); margin-top: 8px; position-try-fallbacks: flip-block, flip-inline; }
+}
 .prose { color: var(--body-text); line-height: 1.7; }
 .prose h2 { margin-top: 40px; scroll-margin-top: calc(var(--header-h) + 16px); }
 .prose h3 { margin-top: 28px; scroll-margin-top: calc(var(--header-h) + 16px); }
