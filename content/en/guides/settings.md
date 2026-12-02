@@ -50,3 +50,34 @@ set flood.max.unscoped 1
   at most 3 hops.
 - `flood.max.unscoped 1`: a message without a region passes through one
   repeater at most.
+
+## Faster preset or less traffic? {#faster}
+
+On a busy mesh, packets collide and messages get lost. Some groups then move
+to a faster preset. A lower spreading factor (SF) sends each packet in less
+time, but hears a little less far.
+
+The Dutch community measured this on 6 to 8 March 2026, with 138 node pairs
+from 24 operators. Their
+[SF test report](https://assets.woodwar.com/meshcore_sf_test_report.pdf)
+(PDF) found:
+
+- On the same pairs, 33.5% of traces reached the other end on SF8, 59.6% on
+  SF7 and 51.5% on SF6.
+- By the report's estimate, SF7 hears 3 dB less than SF8.
+- Congestion was the main cause of failed traces. The spreading factor came
+  second.
+
+In that mesh, the shorter packets made up for the 3 dB. The Netherlands now
+uses SF7, and [Dutch MeshCore](https://settings.dutchmeshcore.nl/en/) gives
+its settings step by step.
+
+Groups in Hamburg and Kiel tested SF7 on 14 November 2026, and the MeshCore
+Analyzer measured it. Observers that switched to SF7 spent less time receiving.
+The share of connections that held stayed within the spread of ordinary days.
+The [results](https://meshcore-analyzer.eu/#sf7-hamburg-results) are in German.
+
+**Try less traffic first.** The settings under
+[keep traffic down](#traffic) cost no range. Move to a new preset with
+every node in the area at once: a node hears only nodes on its own preset.
+Agree on it in your [local group](/community/).
