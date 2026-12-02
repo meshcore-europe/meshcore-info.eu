@@ -111,6 +111,12 @@ repeaters it hears.
   grounding, or mount it where a strike would not reach the building's
   wiring.
 
+**See complete builds.** The Czech community lists
+[repeater builds](https://meshcore.cz/en:hardware:stavby) with their parts,
+prices and a fire risk rating. They are examples, and the wiki has not checked
+them. Batteries can catch fire: build one yourself only if you know
+electronics.
+
 ## Power and solar sizing {#power}
 
 A solar repeater must survive the darkest weeks of winter. Switch on power
