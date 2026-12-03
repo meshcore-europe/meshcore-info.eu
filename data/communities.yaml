@@ -1125,6 +1125,32 @@
   added: 2026-11-28
   last_checked: 2026-11-28
 
+- id: de-the-maesh
+  country: DE
+  region: Metropolregion Stuttgart
+  scope: region
+  location:
+    lat: 48.778
+    lon: 9.18
+    place: Stuttgart
+    source: "https://www.openstreetmap.org/relation/62375"
+    checked: 2026-12-03
+  radius_km: 60
+  name: THE MÄSH
+  links:
+  - type: website
+    url: "https://the-maesh.de/"
+  - type: signal
+    url: "https://signal.group/#CjQKILwPj0TceGFKmETvXpsT6dV3RE41cd8c687HDNpFQo7uEhAJz-qEJkwQWKbQYVB3WIHn"
+  - type: forum
+    url: "https://forum.netzwissen.de/c/meshcore-str/84"
+  channels:
+  - "#stuttgart"
+  languages: [de]
+  desc_key: community.de-the-maesh.desc
+  added: 2026-12-03
+  last_checked: 2026-12-03
+
 - id: ie-mayo-mesh
   country: IE
   region: County Mayo
