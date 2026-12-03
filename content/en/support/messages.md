@@ -14,9 +14,10 @@ other nodes at all; if it does not, start with
 it does not know, without telling the sender. Send a flood advert, and ask the
 other person to send one too. Then both of you appear in the other's list.
 
-**Old contacts work, new ones never do.** A first message floods, and a repeater
-only passes it on when it holds the message's region. Later messages follow a
-learned route, which no region check stops. Ask your
+**Old contacts work, new ones never do.** A first message floods. When it
+carries a region, a repeater only passes it on when it holds that region. One
+without a region passes, unless the repeater blocks those. Later messages follow
+a learned route, which no region check stops. Ask your
 [local group](/community/) which regions the repeaters around you hold, and
 check [the settings for your area](/guides/settings/#traffic).
 
@@ -34,14 +35,41 @@ you need the same key. [Find channels](/guides/channels/) shows the channels
 heard in your country, with their keys.
 
 **The repeaters around you hold the region of the channel.** A channel message
-always floods. A repeater that does not hold its region does not pass it on, as
-with a first direct message above.
+always floods. When it carries a region, a repeater that does not hold that
+region does not pass it on, as with a first direct message above. Without a
+region it passes, unless the repeater blocks those.
 
 ## Your message does not get out {#reach}
 
-Without a repeater in reach, your message only reaches the radios close to you.
-Take the node outside or to a high window, and check the antenna is on. The
-[maps](/map/) show where repeaters are.
+You read what others write, and nobody answers you. Your preset is right then:
+with a wrong one you would hear nothing either.
+
+**See whether a repeater heard you.** The app can count how often your node
+heard a repeater pass your message on. When it did, a repeater near you has
+your message, which says nothing about the receiver. A direct message gets a
+confirmation from the receiver; a channel message never does.
+
+**A repeater reaches you, and you do not reach it.** A repeater up high with a
+good antenna reaches a small node, while that node's signal is too weak to be
+heard over the noise there. A repeater in your contact list is not always in
+reach: repeaters pass adverts on, up to 8 hops by default. The [maps](/map/)
+show where repeaters are. Take the node outside or to a high window, and check
+the antenna is screwed on. Builders report antennas sold for 868 MHz that are
+made for 915 MHz; see the [antenna guide](/guides/antenna/).
+[Trace the route](/support/reach-repeater/#ping) to see which hop is weak.
+
+**Your messages carry no region.** A new companion has no region set. Many
+areas set their repeaters to drop a message without one, at once or after a
+number of hops. Your node does not filter what it receives by region, so you
+keep reading the others. Ask your [local group](/community/) which region to
+set.
+
+**You set longer path hashes.** Repeaters on firmware 1.13 or older drop
+messages with a path hash of 2 or 3 bytes. Set it back to 1 byte in the app's
+experimental settings and send again.
+
+**The app shows 10 dBm on a Heltec V4.** That is right, so do not raise it: the
+amplifier on the board turns it into about 22 dBm.
 
 **Still stuck?** Ask your [local group](/community/), or see the other
 [problems](/support/).

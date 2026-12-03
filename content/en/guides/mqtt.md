@@ -27,7 +27,8 @@ the firmware source at build `32dd8ad` of 19 October 2026.
 - A USB data cable, and Chrome, Edge or Opera on your computer.
 - The airport code nearest to your node, 3 letters such as `AMS` or `BRU`.
   It tells the brokers (the servers that receive your reports) which area
-  your observer is in.
+  your observer is in. The code does not change which messages your node
+  passes on. [Regions](/guides/settings/#traffic) do that.
 
 No Wi-Fi where your repeater stands, but a computer next to it?
 [Build a bridge config](/guides/mctomqtt/) instead.

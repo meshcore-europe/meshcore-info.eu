@@ -144,6 +144,43 @@ usable capacity at 3.7 V. If PVGIS says a 1 W panel at your site gives
 0.5 Wh per day in December, you need at least a 2 W panel, and 3 to 5 W
 leaves margin for clouds, snow and ageing.
 
+### Tilt the panel {#panel}
+
+The winter sun stays low, so a panel that lies flat catches little. Face it
+south and tilt it 60 to 70°. Snow also slides off sooner.
+
+This is what each watt of panel gives on an average day in December:
+
+| Place | Flat | Tilted 60° |
+| --- | --- | --- |
+| Rome | 1.34 Wh | 3.13 Wh |
+| Munich | 0.71 Wh | 1.85 Wh |
+| Amsterdam | 0.37 Wh | 1.08 Wh |
+| Stockholm | 0.08 Wh | 0.54 Wh |
+| Trondheim | 0.01 Wh | 0.08 Wh |
+| Tromsø | 0 Wh | 0 Wh |
+
+Calculated with PVGIS 5.2 for a panel facing south, with 14% losses. Trees,
+buildings and snow lower these numbers. Last checked: 3 December 2026.
+
+**In the far north**, the sun does not carry a repeater through winter. Near
+Tromsø it gives nothing in December and January, at any angle. Choose a spot
+with mains power, or expect the repeater to stop until the sun is back.
+
+### Match the panel to the board {#panel-voltage}
+
+A solar input that gets too many volts can break. Check the limit of your board
+before you buy a panel:
+
+- The RAK19007 base board takes
+  [at most 5.5 V](https://docs.rakwireless.com/product-categories/wisblock/rak19007/datasheet/).
+- For the Heltec T114, Heltec advises
+  [a panel of about 5 V](https://heltec.org/project/mesh-node-t114/).
+- The Heltec MeshSolar needs a panel of
+  [18 to 24 V](https://resource.heltec.cn/download/MeshSolar/datasheet/MeshSolar_V1.0.0.pdf).
+
+A 12 V panel needs a charger made for it, between the panel and the battery.
+
 ## Set it up {#config}
 
 **Flash.** Use the [web flasher](https://flasher.meshcore.io) and choose the
