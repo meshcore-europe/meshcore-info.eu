@@ -129,7 +129,8 @@ other. Some countries and regions use a variant: your
 ## What people use it for {#uses}
 
 - Staying in touch on hikes, at sea and at festivals where the mobile network
-  is overloaded or absent.
+  is overloaded or absent. This also works
+  [without a repeater](/guides/without-a-repeater/).
 - A backup channel for family or neighbours when power or mobile networks
   fail. On 28 April 2025 Spain and Portugal lost power, in some places for
   up to 20 hours.

@@ -308,6 +308,22 @@
           "icon": "chat"
         },
         {
+          "id": "guide-without-repeater",
+          "page": "guide-without-repeater",
+          "href": "/guides/without-a-repeater/",
+          "label": {
+            "nl": "Zonder repeater",
+            "en": "Without a repeater",
+            "de": "Ohne Repeater"
+          },
+          "sub": {
+            "nl": "Met een groep op pad of op het water",
+            "en": "With a group on a hike or a boat",
+            "de": "Mit einer Gruppe unterwegs oder an Bord"
+          },
+          "icon": "users"
+        },
+        {
           "id": "guide-resilient",
           "page": "guide-resilient",
           "href": "/guides/resilient/",
@@ -355,6 +371,7 @@
             "repeater-guide",
             "guide-repeater-checklist",
             "guide-room-server",
+            "guide-without-repeater",
             "guide-resilient"
           ]
         }
