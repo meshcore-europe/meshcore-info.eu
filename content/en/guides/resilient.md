@@ -147,6 +147,9 @@ fewest real repeaters, so it was heard closest to the sender.
 
 {{< copies >}}
 
+In the Netherlands, [MC Spam Detector](https://mc-spamdetector.nl/) shows
+whether a flood is running now, and lists earlier ones.
+
 On your own repeater, `filter stats` shows what the packet filter dropped.
 `filter stats top` shows the first byte of the node IDs behind most drops.
 Many nodes share that byte, so it narrows the search but does not name the

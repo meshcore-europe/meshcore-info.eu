@@ -1,7 +1,7 @@
 // Site settings for the Astro build, read from the files the Hugo build and the
 // tools already use, so there is one source for each: the languages, the base URL
 // and the repositories from hugo.toml, the strings from data/i18n/<lang>.json.
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync, statSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { parse } from 'smol-toml';
 import { parse as parseYaml } from 'yaml';
@@ -75,8 +75,17 @@ export function fileSourceHash(path) {
   return sourceHash(text.replace(/^---[ \t]*\r?\n[\s\S]*?^---[ \t]*(?:\r?\n|$)/m, ''));
 }
 
-// A data file from data/<name>.yaml, or an empty list when it is missing.
+// A data file from data/<name>.yaml, or an empty list when it is missing. Parsed once per version of the file:
+// every page asks for the same few files, and parsing them again for each page took half of the build. Callers
+// share the result, so they copy it before they change it ([...loadData('devices')].sort()).
+const parsed = new Map();
 export function loadData(name) {
   const path = `${ROOT}data/${name}.yaml`;
-  return existsSync(path) ? parseYaml(readFileSync(path, 'utf8'), { schema: 'core' }) || [] : [];
+  if (!existsSync(path)) return [];
+  const { mtimeMs, size } = statSync(path);
+  const version = `${mtimeMs} ${size}`;
+  if (parsed.get(name)?.version !== version) {
+    parsed.set(name, { version, data: parseYaml(readFileSync(path, 'utf8'), { schema: 'core' }) || [] });
+  }
+  return parsed.get(name).data;
 }

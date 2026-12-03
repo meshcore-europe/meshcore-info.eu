@@ -79,6 +79,13 @@ In that mesh, the shorter packets made up for the 3 dB. The Netherlands now
 uses SF7, and [Dutch MeshCore](https://settings.dutchmeshcore.nl/en/) gives
 its settings step by step.
 
+Portugal chose SF7 for 868 MHz in October 2025. Its
+[study](https://www.meshcore.pt/en/docs/articles/estudo868) calculates the
+time each packet takes. The
+[follow-up](https://www.meshcore.pt/en/docs/articles/lora-mesh-fundamentals)
+shows why a narrow channel at 869.618 MHz stays clear of LoRaWAN, a network
+that many sensors use.
+
 Groups in Hamburg and Kiel tested SF7 on 14 November 2026, and the MeshCore
 Analyzer measured it. Observers that switched to SF7 spent less time receiving.
 The share of connections that held stayed within the spread of ordinary days.

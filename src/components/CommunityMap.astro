@@ -5,7 +5,8 @@
 import map from '../data/europe-map.json';
 import { t } from '../lib/site.mjs';
 import { allMeetings, meetingSpot, meetingsPage } from '../lib/meetings.mjs';
-import { project, kmToUnits, mainBox, countryAnchor } from '../../web/js/map-view.js';
+import { project, kmToUnits, mainBox } from '../../web/js/map-view.js';
+import { countryAnchor } from '../lib/country-anchor.mjs';
 // compact: the home's version. No zoom, script or meeting marks; it shows the part of Europe with groups, and every
 // link opens that place on Local groups (linkBase).
 const { lang, communities, countries, compact = false, linkBase = '' } = Astro.props;
