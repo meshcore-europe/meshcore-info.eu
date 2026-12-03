@@ -1,6 +1,6 @@
 # Device catalog: specifications only, never shop links.
 # Each device has an official MeshCore build (upstream variants/, firmware
-# v1.18.0). Specs come from the manufacturer pages under `sources`.
+# v1.19.0). Specs come from the manufacturer pages under `sources`.
 # price_band is rough, from the manufacturer's own list price:
 # 1 = under about 25 EUR, 2 = about 25 to 60 EUR, 3 = above. bands lists
 # the bands of the European (868 MHz) version. power_profile follows the
@@ -253,6 +253,44 @@
   notes_key: device.heltec-meshpocket.notes
   last_verified: 2026-10-23
   sources: ["https://heltec.org/project/meshpocket/"]
+
+- id: heltec-meshpocket-v2
+  name: MeshPocket V2
+  maker: Heltec Automation
+  mcu: nRF52840
+  radio_chip: SX1262
+  bands: [868]
+  roles: [companion, repeater, room_server]
+  battery: { builtin: true, mah: 10000 }
+  gps: true
+  screen: "1.08in TFT"
+  connectivity: [ble, usb]
+  form_factor: handheld
+  price_band: 3
+  power_profile: low
+  firmware_support: official
+  notes_key: device.heltec-meshpocket-v2.notes
+  last_verified: 2026-12-03
+  sources: ["https://heltec.org/project/meshpocket-v2/"]
+
+- id: heltec-rc52
+  name: RadioCore RC52
+  maker: Heltec Automation
+  mcu: nRF52840
+  radio_chip: SX1262
+  bands: [868]
+  roles: [companion, repeater, room_server]
+  battery: { builtin: false }
+  gps: false
+  screen: "1.08in TFT (optional)"
+  connectivity: [ble, usb]
+  form_factor: board
+  price_band: 1
+  power_profile: low
+  firmware_support: official
+  notes_key: device.heltec-rc52.notes
+  last_verified: 2026-12-03
+  sources: ["https://heltec.org/project/rc52/"]
 
 - id: heltec-meshsolar
   name: MeshSolar

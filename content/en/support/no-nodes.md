@@ -1,10 +1,10 @@
 ---
 title: "No nodes or contacts show up"
 lead: "Your companion is on, the app is connected, and the contact list stays empty. Check these 4 things, the most likely first."
-description: "MeshCore shows no nodes or contacts? Check the radio preset, send a flood advert, find a repeater in range and check the clock. Checked against firmware 1.18.0."
+description: "MeshCore shows no nodes or contacts? Check the radio preset, send a flood advert, find a repeater in range and check the clock. Checked against firmware 1.19.0."
 ---
 
-This page follows MeshCore firmware 1.18.0.
+This page follows MeshCore firmware 1.19.0.
 
 ## 1. Your preset matches your area {#preset}
 

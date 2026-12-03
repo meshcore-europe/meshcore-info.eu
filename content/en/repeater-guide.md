@@ -9,7 +9,7 @@ Repeaters carry the mesh. Companions, the radios you message from, do not
 pass messages on, so without
 repeaters you only reach the people in direct range. A repeater in the right
 place extends the mesh for everyone around it. This guide follows MeshCore
-firmware v1.18.0.
+firmware v1.19.0.
 
 Before you start, talk to your [local group](/community/). They know where
 coverage is missing, which [preset your area uses](/guides/settings/) and how to name repeaters. Check the
@@ -196,6 +196,7 @@ important commands:
 |---|---|
 | Change the admin password | `password <new password>` |
 | Password for guests, who can read its status | `set guest.password <password>` |
+| Password to read its sensors too, since 1.19 | `set ro.password <password>` |
 | Name it | `set name <name>` |
 | Radio preset: frequency, bandwidth, SF, CR (reboot to apply) | `set radio 869.618,62.5,8,8` |
 | Duty-cycle limit, in percent | `set dutycycle 10` |
@@ -213,6 +214,11 @@ The guest password starts empty. Anyone can then log in as a guest without a
 password and read the repeater's status and its neighbours. Each request is
 traffic on the mesh. Set a guest password and give it to the people who need
 it.
+
+Since 1.19 a repeater can have a read-only password as well. Whoever logs in
+with it also reads the repeater's sensors, and changes nothing. It starts
+empty, and then nobody can use it. The 3 passwords have to differ from each
+other.
 
 **Pick a name.** Name it the way your local group names its repeaters.
 Without a group, put the country, the place and a short name in it, such as
@@ -235,7 +241,8 @@ on its own.
 time from GPS every 30 minutes, and `gps setloc` copies its position into
 `lat` and `lon`. The GPS uses power all the time it is on. On solar, run
 `gps setloc` once at the site and switch it off with `gps off`. The clock
-then needs `clock sync` again.
+then needs `clock sync` again. Since 1.19, `gps period 1h` wakes the GPS once
+an hour instead of keeping it on.
 
 **Manage it remotely.** Once it is on the mesh, log in from the MeshCore app
 with the admin password. You read its status there and use the same commands

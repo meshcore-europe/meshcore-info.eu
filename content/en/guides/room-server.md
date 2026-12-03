@@ -1,10 +1,10 @@
 ---
 title: "Set up a room server"
 lead: "A room server is a message board for your area. People who were out of range log in later and get the posts they missed."
-description: "Set up a MeshCore room server: flash it, set its preset, name and passwords, place it where the mesh reaches it, and log in from the app. Checked against firmware 1.18.0."
+description: "Set up a MeshCore room server: flash it, set its preset, name and passwords, place it where the mesh reaches it, and log in from the app. Checked against firmware 1.19.0."
 ---
 
-This page follows MeshCore firmware 1.18.0.
+This page follows MeshCore firmware 1.19.0.
 
 A channel message reaches only the people in range at that moment. A room
 server keeps the posts. When you log in, it sends you the ones you missed, up
@@ -46,7 +46,8 @@ in Chrome or Edge, and type these commands:
 Without the right preset, the room server does not hear the mesh.
 
 **Change the admin password.** It starts as `password`, and anyone who logs in
-with it becomes an admin.
+with it becomes an admin. Since 1.19 it has to differ from the password to
+join.
 
 **Pick the password to join.** Most builds start with `hello`; `get
 guest.password` shows yours. Everyone who knows it can read and post. Share it

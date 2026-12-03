@@ -2,7 +2,7 @@
 title: "What is MeshCore?"
 lead: "MeshCore sends text messages by radio, from node to node. It works without the internet or a subscription."
 description: "MeshCore sends text messages by LoRa radio, node to node, without the internet or a subscription. Node kinds, routing, encryption and the 868 MHz band."
-eyebrow: "MeshCore v1.18.0"
+eyebrow: "MeshCore v1.19.0"
 ---
 
 MeshCore is free software for small LoRa radios. LoRa is a radio technique

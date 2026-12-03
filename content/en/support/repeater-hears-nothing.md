@@ -1,10 +1,10 @@
 ---
 title: "Your repeater hears nothing"
 lead: "Your repeater is up and running, but no node near it shows in its list. Check the preset, the receive gain, the antenna, the noise floor and interference, in that order."
-description: "MeshCore repeater hears nothing? Check its radio preset, the boosted receive gain, the antenna, the noise floor and interference near its frequency, with the commands for each. Checked against firmware 1.18.0."
+description: "MeshCore repeater hears nothing? Check its radio preset, the boosted receive gain, the antenna, the noise floor and interference near its frequency, with the commands for each. Checked against firmware 1.19.0."
 ---
 
-This page follows MeshCore firmware 1.18.0. Type the commands in the
+This page follows MeshCore firmware 1.19.0. Type the commands in the
 [serial console](/firmware/console/) over USB, or over a remote login from your
 companion. The [CLI commands](/guides/cli/) page explains each one.
 

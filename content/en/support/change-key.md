@@ -1,10 +1,10 @@
 ---
 title: "Change your key"
 lead: "Your public key is your node's identity. Give a repeater a key with a free prefix, or move your companion's key to a new board."
-description: "Change the public key of a MeshCore node: set a new key on a repeater over USB, or import a key into your companion from the app, and what changes for your contacts. Checked against firmware 1.18.0."
+description: "Change the public key of a MeshCore node: set a new key on a repeater over USB, or import a key into your companion from the app, and what changes for your contacts. Checked against firmware 1.19.0."
 ---
 
-This page follows MeshCore firmware 1.18.0. Menu names can differ a little
+This page follows MeshCore firmware 1.19.0. Menu names can differ a little
 between app versions.
 
 Every node has a private key and a public key, made at random when you first

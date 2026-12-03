@@ -1,30 +1,41 @@
 {
- "version": "1.18.0",
- "date": "2026-10-15",
+ "version": "1.19.0",
+ "date": "2026-12-03",
  "source": "https://github.com/meshcore-dev/MeshCore/releases",
  "boards": [
+  {
+   "id": "DFRobot_LoRaWAN_ESP32S3",
+   "name": "DFRobot LoRaWAN ESP32S3",
+   "roles": {
+    "companion_radio_ble": {
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/DFRobot_LoRaWAN_ESP32S3_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/DFRobot_LoRaWAN_ESP32S3_companion_radio_ble-v1.19.0-a292187.bin",
+     "kind": "esp32"
+    }
+   }
+  },
   {
    "id": "Ebyte_EoRa-S3",
    "name": "Ebyte EoRa-S3",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Ebyte_EoRa-S3_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Ebyte_EoRa-S3_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Ebyte_EoRa-S3_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Ebyte_EoRa-S3_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Ebyte_EoRa-S3_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Ebyte_EoRa-S3_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Ebyte_EoRa-S3_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Ebyte_EoRa-S3_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Ebyte_EoRa-S3_Repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Ebyte_EoRa-S3_Repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Ebyte_EoRa-S3_Repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Ebyte_EoRa-S3_Repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Ebyte_EoRa-S3_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Ebyte_EoRa-S3_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Ebyte_EoRa-S3_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Ebyte_EoRa-S3_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -34,19 +45,19 @@
    "name": "GAT562 30S Mesh Kit",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/GAT562_30S_Mesh_Kit_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/GAT562_30S_Mesh_Kit_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/GAT562_30S_Mesh_Kit_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/GAT562_30S_Mesh_Kit_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/GAT562_30S_Mesh_Kit_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/GAT562_30S_Mesh_Kit_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/GAT562_30S_Mesh_Kit_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/GAT562_30S_Mesh_Kit_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -56,11 +67,11 @@
    "name": "GAT562 Mesh EVB Pro",
    "roles": {
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/GAT562_Mesh_EVB_Pro_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/GAT562_Mesh_EVB_Pro_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/GAT562_Mesh_EVB_Pro_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/GAT562_Mesh_EVB_Pro_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -70,19 +81,19 @@
    "name": "GAT562 Mesh Tracker Pro",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/GAT562_Mesh_Tracker_Pro_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/GAT562_Mesh_Tracker_Pro_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/GAT562_Mesh_Tracker_Pro_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/GAT562_Mesh_Tracker_Pro_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/GAT562_Mesh_Tracker_Pro_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/GAT562_Mesh_Tracker_Pro_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/GAT562_Mesh_Tracker_Pro_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/GAT562_Mesh_Tracker_Pro_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -92,7 +103,7 @@
    "name": "GAT562 Mesh Watch13",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/GAT562_Mesh_Watch13_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/GAT562_Mesh_Watch13_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -102,8 +113,8 @@
    "name": "Generic E22 sx1262",
    "roles": {
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Generic_E22_sx1262_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Generic_E22_sx1262_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Generic_E22_sx1262_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Generic_E22_sx1262_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -113,8 +124,8 @@
    "name": "Generic E22 sx1268",
    "roles": {
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Generic_E22_sx1268_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Generic_E22_sx1268_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Generic_E22_sx1268_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Generic_E22_sx1268_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -124,18 +135,18 @@
    "name": "Heltec ct62",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_ct62_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_ct62_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_ct62_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_ct62_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_ct62_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_ct62_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_ct62_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_ct62_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Heltec_ct62_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Heltec_ct62_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Heltec_ct62_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Heltec_ct62_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -145,23 +156,23 @@
    "name": "Heltec E213",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_E213_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_E213_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_E213_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_E213_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_E213_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_E213_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_E213_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_E213_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Heltec_E213_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Heltec_E213_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Heltec_E213_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Heltec_E213_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Heltec_E213_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Heltec_E213_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Heltec_E213_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Heltec_E213_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -171,13 +182,13 @@
    "name": "Heltec E290",
    "roles": {
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Heltec_E290_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Heltec_E290_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Heltec_E290_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Heltec_E290_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Heltec_E290_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Heltec_E290_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Heltec_E290_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Heltec_E290_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -187,11 +198,33 @@
    "name": "Heltec mesh solar",
    "roles": {
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Heltec_mesh_solar_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Heltec_mesh_solar_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Heltec_mesh_solar_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Heltec_mesh_solar_room_server-v1.19.0-a292187.uf2",
+     "kind": "uf2"
+    }
+   }
+  },
+  {
+   "id": "heltec_meshpocket_v2",
+   "name": "heltec meshpocket v2",
+   "roles": {
+    "companion_radio_ble": {
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_meshpocket_v2_companion_radio_ble-v1.19.0-a292187.uf2",
+     "kind": "uf2"
+    },
+    "companion_radio_usb": {
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_meshpocket_v2_companion_radio_usb-v1.19.0-a292187.uf2",
+     "kind": "uf2"
+    },
+    "repeater": {
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/heltec_meshpocket_v2_repeater-v1.19.0-a292187.uf2",
+     "kind": "uf2"
+    },
+    "room_server": {
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/heltec_meshpocket_v2_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -201,23 +234,23 @@
    "name": "heltec rc32",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_rc32_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_rc32_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_rc32_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_rc32_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_rc32_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_rc32_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_rc32_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_rc32_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/heltec_rc32_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/heltec_rc32_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/heltec_rc32_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/heltec_rc32_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/heltec_rc32_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/heltec_rc32_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/heltec_rc32_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/heltec_rc32_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -227,24 +260,68 @@
    "name": "heltec rc32 without display",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_rc32_without_display_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_rc32_without_display_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_rc32_without_display_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_rc32_without_display_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_rc32_without_display_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_rc32_without_display_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_rc32_without_display_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_rc32_without_display_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/heltec_rc32_without_display_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/heltec_rc32_without_display_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/heltec_rc32_without_display_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/heltec_rc32_without_display_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/heltec_rc32_without_display_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/heltec_rc32_without_display_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/heltec_rc32_without_display_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/heltec_rc32_without_display_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
+    }
+   }
+  },
+  {
+   "id": "heltec_rc52",
+   "name": "heltec rc52",
+   "roles": {
+    "companion_radio_ble": {
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_rc52_companion_radio_ble-v1.19.0-a292187.uf2",
+     "kind": "uf2"
+    },
+    "companion_radio_usb": {
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_rc52_companion_radio_usb-v1.19.0-a292187.uf2",
+     "kind": "uf2"
+    },
+    "repeater": {
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/heltec_rc52_repeater-v1.19.0-a292187.uf2",
+     "kind": "uf2"
+    },
+    "room_server": {
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/heltec_rc52_room_server-v1.19.0-a292187.uf2",
+     "kind": "uf2"
+    }
+   }
+  },
+  {
+   "id": "heltec_rc52_without_display",
+   "name": "heltec rc52 without display",
+   "roles": {
+    "companion_radio_ble": {
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_rc52_without_display_companion_radio_ble-v1.19.0-a292187.uf2",
+     "kind": "uf2"
+    },
+    "companion_radio_usb": {
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_rc52_without_display_companion_radio_usb-v1.19.0-a292187.uf2",
+     "kind": "uf2"
+    },
+    "repeater": {
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/heltec_rc52_without_display_repeater-v1.19.0-a292187.uf2",
+     "kind": "uf2"
+    },
+    "room_server": {
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/heltec_rc52_without_display_room_server-v1.19.0-a292187.uf2",
+     "kind": "uf2"
     }
    }
   },
@@ -253,19 +330,19 @@
    "name": "Heltec t096",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_t096_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_t096_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_t096_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_t096_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Heltec_t096_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Heltec_t096_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Heltec_t096_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Heltec_t096_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -275,19 +352,19 @@
    "name": "Heltec t1",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_t1_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_t1_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_t1_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_t1_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Heltec_t1_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Heltec_t1_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Heltec_t1_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Heltec_t1_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -297,19 +374,19 @@
    "name": "Heltec t114",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_t114_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_t114_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_t114_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_t114_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Heltec_t114_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Heltec_t114_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Heltec_t114_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Heltec_t114_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -319,19 +396,19 @@
    "name": "Heltec t114 without display",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_t114_without_display_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_t114_without_display_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_t114_without_display_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_t114_without_display_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Heltec_t114_without_display_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Heltec_t114_without_display_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Heltec_t114_without_display_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Heltec_t114_without_display_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -341,19 +418,19 @@
    "name": "Heltec tower v2",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_tower_v2_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_tower_v2_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_tower_v2_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_tower_v2_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Heltec_tower_v2_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Heltec_tower_v2_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Heltec_tower_v2_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Heltec_tower_v2_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -363,23 +440,23 @@
    "name": "heltec tracker v2",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_tracker_v2_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_tracker_v2_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_tracker_v2_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_tracker_v2_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_tracker_v2_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_tracker_v2_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_tracker_v2_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_tracker_v2_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/heltec_tracker_v2_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/heltec_tracker_v2_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/heltec_tracker_v2_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/heltec_tracker_v2_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/heltec_tracker_v2_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/heltec_tracker_v2_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/heltec_tracker_v2_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/heltec_tracker_v2_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -389,23 +466,23 @@
    "name": "Heltec v2",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_v2_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_v2_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_v2_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_v2_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_v2_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_v2_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_v2_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_v2_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Heltec_v2_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Heltec_v2_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Heltec_v2_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Heltec_v2_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Heltec_v2_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Heltec_v2_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Heltec_v2_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Heltec_v2_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -415,23 +492,23 @@
    "name": "Heltec v3",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_v3_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_v3_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_v3_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_v3_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_v3_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_v3_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_v3_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_v3_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Heltec_v3_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Heltec_v3_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Heltec_v3_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Heltec_v3_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Heltec_v3_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Heltec_v3_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Heltec_v3_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Heltec_v3_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -441,23 +518,23 @@
    "name": "heltec v4",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_v4_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_v4_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_v4_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_v4_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_v4_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_v4_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_v4_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_v4_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/heltec_v4_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/heltec_v4_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/heltec_v4_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/heltec_v4_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/heltec_v4_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/heltec_v4_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/heltec_v4_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/heltec_v4_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -467,8 +544,8 @@
    "name": "heltec v4 expansionkit",
    "roles": {
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/heltec_v4_expansionkit_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/heltec_v4_expansionkit_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/heltec_v4_expansionkit_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/heltec_v4_expansionkit_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -478,23 +555,23 @@
    "name": "heltec v4 r8",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_v4_r8_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_v4_r8_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_v4_r8_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_v4_r8_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_v4_r8_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_v4_r8_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_v4_r8_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_v4_r8_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/heltec_v4_r8_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/heltec_v4_r8_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/heltec_v4_r8_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/heltec_v4_r8_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/heltec_v4_r8_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/heltec_v4_r8_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/heltec_v4_r8_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/heltec_v4_r8_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -504,23 +581,23 @@
    "name": "heltec v4 r8 tft",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_v4_r8_tft_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_v4_r8_tft_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_v4_r8_tft_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_v4_r8_tft_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_v4_r8_tft_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_v4_r8_tft_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_v4_r8_tft_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_v4_r8_tft_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/heltec_v4_r8_tft_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/heltec_v4_r8_tft_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/heltec_v4_r8_tft_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/heltec_v4_r8_tft_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/heltec_v4_r8_tft_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/heltec_v4_r8_tft_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/heltec_v4_r8_tft_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/heltec_v4_r8_tft_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -530,23 +607,23 @@
    "name": "heltec v4 tft",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_v4_tft_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_v4_tft_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_v4_tft_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_v4_tft_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_v4_tft_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/heltec_v4_tft_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_v4_tft_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/heltec_v4_tft_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/heltec_v4_tft_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/heltec_v4_tft_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/heltec_v4_tft_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/heltec_v4_tft_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/heltec_v4_tft_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/heltec_v4_tft_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/heltec_v4_tft_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/heltec_v4_tft_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -556,23 +633,23 @@
    "name": "Heltec Wireless Paper",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_Wireless_Paper_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_Wireless_Paper_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_Wireless_Paper_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_Wireless_Paper_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_Wireless_Paper_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_Wireless_Paper_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_Wireless_Paper_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_Wireless_Paper_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Heltec_Wireless_Paper_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Heltec_Wireless_Paper_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Heltec_Wireless_Paper_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Heltec_Wireless_Paper_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Heltec_Wireless_Paper_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Heltec_Wireless_Paper_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Heltec_Wireless_Paper_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Heltec_Wireless_Paper_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -582,23 +659,23 @@
    "name": "Heltec Wireless Tracker",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_Wireless_Tracker_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_Wireless_Tracker_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_Wireless_Tracker_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_Wireless_Tracker_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_Wireless_Tracker_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_Wireless_Tracker_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_Wireless_Tracker_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_Wireless_Tracker_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Heltec_Wireless_Tracker_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Heltec_Wireless_Tracker_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Heltec_Wireless_Tracker_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Heltec_Wireless_Tracker_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Heltec_Wireless_Tracker_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Heltec_Wireless_Tracker_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Heltec_Wireless_Tracker_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Heltec_Wireless_Tracker_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -608,23 +685,23 @@
    "name": "Heltec WSL3",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_WSL3_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_WSL3_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_WSL3_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_WSL3_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_WSL3_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Heltec_WSL3_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_WSL3_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Heltec_WSL3_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Heltec_WSL3_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Heltec_WSL3_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Heltec_WSL3_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Heltec_WSL3_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Heltec_WSL3_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Heltec_WSL3_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Heltec_WSL3_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Heltec_WSL3_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -634,11 +711,11 @@
    "name": "ikoka handheld nrf e22 30dbm",
    "roles": {
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/ikoka_handheld_nrf_e22_30dbm_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/ikoka_handheld_nrf_e22_30dbm_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/ikoka_handheld_nrf_e22_30dbm_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/ikoka_handheld_nrf_e22_30dbm_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -648,11 +725,11 @@
    "name": "ikoka handheld nrf e22 30dbm 096",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ikoka_handheld_nrf_e22_30dbm_096_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ikoka_handheld_nrf_e22_30dbm_096_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ikoka_handheld_nrf_e22_30dbm_096_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ikoka_handheld_nrf_e22_30dbm_096_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -662,11 +739,11 @@
    "name": "ikoka handheld nrf e22 30dbm 096 rotated",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ikoka_handheld_nrf_e22_30dbm_096_rotated_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ikoka_handheld_nrf_e22_30dbm_096_rotated_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ikoka_handheld_nrf_e22_30dbm_096_rotated_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ikoka_handheld_nrf_e22_30dbm_096_rotated_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -676,19 +753,19 @@
    "name": "ikoka nano nrf 22dbm",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ikoka_nano_nrf_22dbm_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ikoka_nano_nrf_22dbm_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ikoka_nano_nrf_22dbm_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ikoka_nano_nrf_22dbm_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/ikoka_nano_nrf_22dbm_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/ikoka_nano_nrf_22dbm_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/ikoka_nano_nrf_22dbm_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/ikoka_nano_nrf_22dbm_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -698,19 +775,19 @@
    "name": "ikoka nano nrf 30dbm",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ikoka_nano_nrf_30dbm_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ikoka_nano_nrf_30dbm_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ikoka_nano_nrf_30dbm_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ikoka_nano_nrf_30dbm_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/ikoka_nano_nrf_30dbm_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/ikoka_nano_nrf_30dbm_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/ikoka_nano_nrf_30dbm_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/ikoka_nano_nrf_30dbm_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -720,19 +797,19 @@
    "name": "ikoka nano nrf 33dbm",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ikoka_nano_nrf_33dbm_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ikoka_nano_nrf_33dbm_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ikoka_nano_nrf_33dbm_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ikoka_nano_nrf_33dbm_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/ikoka_nano_nrf_33dbm_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/ikoka_nano_nrf_33dbm_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/ikoka_nano_nrf_33dbm_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/ikoka_nano_nrf_33dbm_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -742,19 +819,19 @@
    "name": "ikoka stick nrf 22dbm",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ikoka_stick_nrf_22dbm_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ikoka_stick_nrf_22dbm_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ikoka_stick_nrf_22dbm_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ikoka_stick_nrf_22dbm_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/ikoka_stick_nrf_22dbm_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/ikoka_stick_nrf_22dbm_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/ikoka_stick_nrf_22dbm_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/ikoka_stick_nrf_22dbm_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -764,19 +841,19 @@
    "name": "ikoka stick nrf 30dbm",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ikoka_stick_nrf_30dbm_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ikoka_stick_nrf_30dbm_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ikoka_stick_nrf_30dbm_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ikoka_stick_nrf_30dbm_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/ikoka_stick_nrf_30dbm_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/ikoka_stick_nrf_30dbm_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/ikoka_stick_nrf_30dbm_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/ikoka_stick_nrf_30dbm_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -786,19 +863,19 @@
    "name": "ikoka stick nrf 33dbm",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ikoka_stick_nrf_33dbm_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ikoka_stick_nrf_33dbm_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ikoka_stick_nrf_33dbm_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ikoka_stick_nrf_33dbm_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/ikoka_stick_nrf_33dbm_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/ikoka_stick_nrf_33dbm_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/ikoka_stick_nrf_33dbm_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/ikoka_stick_nrf_33dbm_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -808,19 +885,19 @@
    "name": "KeepteenLT1",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/KeepteenLT1_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/KeepteenLT1_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/KeepteenLT1_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/KeepteenLT1_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/KeepteenLT1_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/KeepteenLT1_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/KeepteenLT1_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/KeepteenLT1_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -830,11 +907,11 @@
    "name": "LilyGo T Impulse Plus",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_T_Impulse_Plus_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_T_Impulse_Plus_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/LilyGo_T_Impulse_Plus_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/LilyGo_T_Impulse_Plus_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -844,19 +921,19 @@
    "name": "LilyGo T-Echo",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_T-Echo_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_T-Echo_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_T-Echo_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_T-Echo_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/LilyGo_T-Echo_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/LilyGo_T-Echo_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/LilyGo_T-Echo_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/LilyGo_T-Echo_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -866,19 +943,19 @@
    "name": "LilyGo T-Echo Card",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_T-Echo_Card_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_T-Echo_Card_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_T-Echo_Card_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_T-Echo_Card_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/LilyGo_T-Echo_Card_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/LilyGo_T-Echo_Card_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/LilyGo_T-Echo_Card_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/LilyGo_T-Echo_Card_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -888,19 +965,19 @@
    "name": "LilyGo T-Echo-Lite",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_T-Echo-Lite_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_T-Echo-Lite_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_T-Echo-Lite_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_T-Echo-Lite_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/LilyGo_T-Echo-Lite_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/LilyGo_T-Echo-Lite_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/LilyGo_T-Echo-Lite_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/LilyGo_T-Echo-Lite_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -910,11 +987,11 @@
    "name": "LilyGo T-Echo-Lite non shell",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_T-Echo-Lite_non_shell_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_T-Echo-Lite_non_shell_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_T-Echo-Lite_non_shell_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_T-Echo-Lite_non_shell_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -924,23 +1001,23 @@
    "name": "LilyGo T3S3 sx1262",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_T3S3_sx1262_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_T3S3_sx1262_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_T3S3_sx1262_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_T3S3_sx1262_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_T3S3_sx1262_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_T3S3_sx1262_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_T3S3_sx1262_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_T3S3_sx1262_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/LilyGo_T3S3_sx1262_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/LilyGo_T3S3_sx1262_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/LilyGo_T3S3_sx1262_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/LilyGo_T3S3_sx1262_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/LilyGo_T3S3_sx1262_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/LilyGo_T3S3_sx1262_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/LilyGo_T3S3_sx1262_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/LilyGo_T3S3_sx1262_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -950,23 +1027,23 @@
    "name": "LilyGo T3S3 sx1276",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_T3S3_sx1276_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_T3S3_sx1276_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_T3S3_sx1276_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_T3S3_sx1276_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_T3S3_sx1276_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_T3S3_sx1276_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_T3S3_sx1276_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_T3S3_sx1276_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/LilyGo_T3S3_sx1276_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/LilyGo_T3S3_sx1276_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/LilyGo_T3S3_sx1276_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/LilyGo_T3S3_sx1276_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/LilyGo_T3S3_sx1276_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/LilyGo_T3S3_sx1276_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/LilyGo_T3S3_sx1276_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/LilyGo_T3S3_sx1276_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -976,23 +1053,23 @@
    "name": "LilyGo TBeam 1W",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_TBeam_1W_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_TBeam_1W_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_TBeam_1W_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_TBeam_1W_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_TBeam_1W_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_TBeam_1W_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_TBeam_1W_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_TBeam_1W_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/LilyGo_TBeam_1W_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/LilyGo_TBeam_1W_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/LilyGo_TBeam_1W_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/LilyGo_TBeam_1W_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/LilyGo_TBeam_1W_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/LilyGo_TBeam_1W_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/LilyGo_TBeam_1W_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/LilyGo_TBeam_1W_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -1002,18 +1079,18 @@
    "name": "LilyGo TDeck",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_TDeck_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_TDeck_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_TDeck_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_TDeck_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_TDeck_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_TDeck_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_TDeck_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_TDeck_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/LilyGo_TDeck_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/LilyGo_TDeck_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/LilyGo_TDeck_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/LilyGo_TDeck_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -1023,23 +1100,23 @@
    "name": "LilyGo TETH Elite sx1262",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_TETH_Elite_sx1262_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_TETH_Elite_sx1262_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_TETH_Elite_sx1262_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_TETH_Elite_sx1262_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_TETH_Elite_sx1262_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_TETH_Elite_sx1262_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_TETH_Elite_sx1262_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_TETH_Elite_sx1262_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/LilyGo_TETH_Elite_sx1262_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/LilyGo_TETH_Elite_sx1262_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/LilyGo_TETH_Elite_sx1262_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/LilyGo_TETH_Elite_sx1262_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/LilyGo_TETH_Elite_sx1262_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/LilyGo_TETH_Elite_sx1262_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/LilyGo_TETH_Elite_sx1262_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/LilyGo_TETH_Elite_sx1262_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -1049,23 +1126,23 @@
    "name": "LilyGo TLora V2 1 1 6",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_TLora_V2_1_1_6_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_TLora_V2_1_1_6_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_TLora_V2_1_1_6_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_TLora_V2_1_1_6_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_TLora_V2_1_1_6_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/LilyGo_TLora_V2_1_1_6_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_TLora_V2_1_1_6_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_TLora_V2_1_1_6_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/LilyGo_TLora_V2_1_1_6_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/LilyGo_TLora_V2_1_1_6_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/LilyGo_TLora_V2_1_1_6_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/LilyGo_TLora_V2_1_1_6_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/LilyGo_TLora_V2_1_1_6_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/LilyGo_TLora_V2_1_1_6_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/LilyGo_TLora_V2_1_1_6_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/LilyGo_TLora_V2_1_1_6_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -1075,23 +1152,23 @@
    "name": "M5Stack Unit C6L",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/M5Stack_Unit_C6L_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/M5Stack_Unit_C6L_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/M5Stack_Unit_C6L_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/M5Stack_Unit_C6L_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/M5Stack_Unit_C6L_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/M5Stack_Unit_C6L_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/M5Stack_Unit_C6L_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/M5Stack_Unit_C6L_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/M5Stack_Unit_C6L_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/M5Stack_Unit_C6L_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/M5Stack_Unit_C6L_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/M5Stack_Unit_C6L_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/M5Stack_Unit_C6L_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/M5Stack_Unit_C6L_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/M5Stack_Unit_C6L_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/M5Stack_Unit_C6L_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -1101,19 +1178,19 @@
    "name": "Mesh pocket",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Mesh_pocket_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Mesh_pocket_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Mesh_pocket_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Mesh_pocket_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Mesh_pocket_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Mesh_pocket_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Mesh_pocket_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Mesh_pocket_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1123,23 +1200,23 @@
    "name": "Meshadventurer sx1262",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Meshadventurer_sx1262_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Meshadventurer_sx1262_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Meshadventurer_sx1262_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Meshadventurer_sx1262_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Meshadventurer_sx1262_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Meshadventurer_sx1262_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Meshadventurer_sx1262_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Meshadventurer_sx1262_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Meshadventurer_sx1262_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Meshadventurer_sx1262_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Meshadventurer_sx1262_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Meshadventurer_sx1262_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Meshadventurer_sx1262_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Meshadventurer_sx1262_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Meshadventurer_sx1262_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Meshadventurer_sx1262_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -1149,23 +1226,23 @@
    "name": "Meshadventurer sx1268",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Meshadventurer_sx1268_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Meshadventurer_sx1268_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Meshadventurer_sx1268_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Meshadventurer_sx1268_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Meshadventurer_sx1268_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Meshadventurer_sx1268_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Meshadventurer_sx1268_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Meshadventurer_sx1268_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Meshadventurer_sx1268_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Meshadventurer_sx1268_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Meshadventurer_sx1268_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Meshadventurer_sx1268_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Meshadventurer_sx1268_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Meshadventurer_sx1268_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Meshadventurer_sx1268_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Meshadventurer_sx1268_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -1175,23 +1252,23 @@
    "name": "meshnology w12",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/meshnology_w12_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/meshnology_w12_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/meshnology_w12_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/meshnology_w12_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/meshnology_w12_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/meshnology_w12_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/meshnology_w12_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/meshnology_w12_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/meshnology_w12_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/meshnology_w12_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/meshnology_w12_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/meshnology_w12_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/meshnology_w12_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/meshnology_w12_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/meshnology_w12_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/meshnology_w12_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -1201,11 +1278,11 @@
    "name": "Meshtiny",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Meshtiny_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Meshtiny_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Meshtiny_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Meshtiny_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1215,19 +1292,19 @@
    "name": "MeshTracker X1",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/MeshTracker_X1_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/MeshTracker_X1_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/MeshTracker_X1_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/MeshTracker_X1_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/MeshTracker_X1_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/MeshTracker_X1_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/MeshTracker_X1_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/MeshTracker_X1_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1237,19 +1314,19 @@
    "name": "Minewsemi me25ls01",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Minewsemi_me25ls01_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Minewsemi_me25ls01_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Minewsemi_me25ls01_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Minewsemi_me25ls01_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Minewsemi_me25ls01_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Minewsemi_me25ls01_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Minewsemi_me25ls01_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Minewsemi_me25ls01_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1259,19 +1336,19 @@
    "name": "muzi base duo",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/muzi_base_duo_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/muzi_base_duo_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/muzi_base_duo_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/muzi_base_duo_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/muzi_base_duo_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/muzi_base_duo_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/muzi_base_duo_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/muzi_base_duo_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1281,7 +1358,7 @@
    "name": "muzi base duo superIO",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/muzi_base_duo_superIO_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/muzi_base_duo_superIO_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1291,19 +1368,19 @@
    "name": "muzi base uno",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/muzi_base_uno_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/muzi_base_uno_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/muzi_base_uno_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/muzi_base_uno_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/muzi_base_uno_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/muzi_base_uno_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/muzi_base_uno_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/muzi_base_uno_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1313,7 +1390,7 @@
    "name": "muzi base uno superIO",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/muzi_base_uno_superIO_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/muzi_base_uno_superIO_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1323,19 +1400,45 @@
    "name": "Nano G2 Ultra",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Nano_G2_Ultra_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Nano_G2_Ultra_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Nano_G2_Ultra_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Nano_G2_Ultra_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Nano_G2_Ultra_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Nano_G2_Ultra_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Nano_G2_Ultra_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Nano_G2_Ultra_room_server-v1.19.0-a292187.uf2",
+     "kind": "uf2"
+    }
+   }
+  },
+  {
+   "id": "Pico2W",
+   "name": "Pico2W",
+   "roles": {
+    "companion_radio_ble": {
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Pico2W_companion_radio_ble-v1.19.0-a292187.bin",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Pico2W_companion_radio_ble-v1.19.0-a292187.uf2",
+     "kind": "uf2"
+    },
+    "companion_radio_usb": {
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Pico2W_companion_radio_usb-v1.19.0-a292187.bin",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Pico2W_companion_radio_usb-v1.19.0-a292187.uf2",
+     "kind": "uf2"
+    },
+    "repeater": {
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Pico2W_repeater-v1.19.0-a292187.bin",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Pico2W_repeater-v1.19.0-a292187.uf2",
+     "kind": "uf2"
+    },
+    "room_server": {
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Pico2W_room_server-v1.19.0-a292187.bin",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Pico2W_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1345,23 +1448,23 @@
    "name": "PicoW",
    "roles": {
     "companion_radio_ble": {
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/PicoW_companion_radio_ble-v1.18.0-81dbae5.bin",
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/PicoW_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/PicoW_companion_radio_ble-v1.19.0-a292187.bin",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/PicoW_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/PicoW_companion_radio_usb-v1.18.0-81dbae5.bin",
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/PicoW_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/PicoW_companion_radio_usb-v1.19.0-a292187.bin",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/PicoW_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/PicoW_repeater-v1.18.0-81dbae5.bin",
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/PicoW_repeater-v1.18.0-81dbae5.uf2",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/PicoW_repeater-v1.19.0-a292187.bin",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/PicoW_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/PicoW_room_server-v1.18.0-81dbae5.bin",
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/PicoW_room_server-v1.18.0-81dbae5.uf2",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/PicoW_room_server-v1.19.0-a292187.bin",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/PicoW_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1371,19 +1474,19 @@
    "name": "ProMicro",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ProMicro_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ProMicro_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ProMicro_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ProMicro_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/ProMicro_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/ProMicro_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/ProMicro_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/ProMicro_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1393,19 +1496,19 @@
    "name": "R1Neo",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/R1Neo_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/R1Neo_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/R1Neo_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/R1Neo_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/R1Neo_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/R1Neo_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/R1Neo_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/R1Neo_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1415,18 +1518,18 @@
    "name": "RAK 11310",
    "roles": {
     "companion_radio_usb": {
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/RAK_11310_companion_radio_usb-v1.18.0-81dbae5.bin",
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/RAK_11310_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/RAK_11310_companion_radio_usb-v1.19.0-a292187.bin",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/RAK_11310_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/RAK_11310_repeater-v1.18.0-81dbae5.bin",
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/RAK_11310_repeater-v1.18.0-81dbae5.uf2",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/RAK_11310_repeater-v1.19.0-a292187.bin",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/RAK_11310_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/RAK_11310_room_server-v1.18.0-81dbae5.bin",
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/RAK_11310_room_server-v1.18.0-81dbae5.uf2",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/RAK_11310_room_server-v1.19.0-a292187.bin",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/RAK_11310_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1436,23 +1539,23 @@
    "name": "RAK 3112",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/RAK_3112_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/RAK_3112_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/RAK_3112_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/RAK_3112_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/RAK_3112_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/RAK_3112_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/RAK_3112_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/RAK_3112_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/RAK_3112_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/RAK_3112_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/RAK_3112_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/RAK_3112_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/RAK_3112_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/RAK_3112_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/RAK_3112_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/RAK_3112_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -1462,19 +1565,19 @@
    "name": "RAK 3401",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/RAK_3401_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/RAK_3401_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/RAK_3401_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/RAK_3401_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/RAK_3401_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/RAK_3401_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/RAK_3401_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/RAK_3401_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1484,19 +1587,19 @@
    "name": "RAK 4631",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/RAK_4631_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/RAK_4631_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/RAK_4631_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/RAK_4631_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/RAK_4631_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/RAK_4631_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/RAK_4631_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/RAK_4631_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1506,19 +1609,19 @@
    "name": "RAK WisMesh Tag",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/RAK_WisMesh_Tag_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/RAK_WisMesh_Tag_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/RAK_WisMesh_Tag_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/RAK_WisMesh_Tag_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/RAK_WisMesh_Tag_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/RAK_WisMesh_Tag_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/RAK_WisMesh_Tag_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/RAK_WisMesh_Tag_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1528,19 +1631,19 @@
    "name": "SenseCap Solar",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/SenseCap_Solar_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/SenseCap_Solar_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/SenseCap_Solar_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/SenseCap_Solar_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/SenseCap_Solar_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/SenseCap_Solar_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/SenseCap_Solar_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/SenseCap_Solar_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1550,18 +1653,18 @@
    "name": "Station G2",
    "roles": {
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Station_G2_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Station_G2_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Station_G2_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Station_G2_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Station_G2_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Station_G2_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Station_G2_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Station_G2_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Station_G2_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Station_G2_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Station_G2_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Station_G2_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -1571,8 +1674,8 @@
    "name": "Station G2 logging",
    "roles": {
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Station_G2_logging_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Station_G2_logging_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Station_G2_logging_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Station_G2_logging_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -1582,18 +1685,18 @@
    "name": "Station G3 ESP32",
    "roles": {
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Station_G3_ESP32_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Station_G3_ESP32_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Station_G3_ESP32_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Station_G3_ESP32_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Station_G3_ESP32_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Station_G3_ESP32_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Station_G3_ESP32_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Station_G3_ESP32_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Station_G3_ESP32_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Station_G3_ESP32_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Station_G3_ESP32_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Station_G3_ESP32_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -1603,8 +1706,8 @@
    "name": "Station G3 ESP32 logging",
    "roles": {
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Station_G3_ESP32_logging_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Station_G3_ESP32_logging_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Station_G3_ESP32_logging_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Station_G3_ESP32_logging_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -1614,18 +1717,18 @@
    "name": "T Beam S3 Supreme SX1262",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/T_Beam_S3_Supreme_SX1262_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/T_Beam_S3_Supreme_SX1262_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/T_Beam_S3_Supreme_SX1262_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/T_Beam_S3_Supreme_SX1262_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/T_Beam_S3_Supreme_SX1262_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/T_Beam_S3_Supreme_SX1262_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/T_Beam_S3_Supreme_SX1262_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/T_Beam_S3_Supreme_SX1262_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/T_Beam_S3_Supreme_SX1262_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/T_Beam_S3_Supreme_SX1262_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/T_Beam_S3_Supreme_SX1262_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/T_Beam_S3_Supreme_SX1262_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -1635,19 +1738,19 @@
    "name": "t1000e",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/t1000e_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/t1000e_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/t1000e_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/t1000e_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/t1000e_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/t1000e_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/t1000e_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/t1000e_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1657,18 +1760,18 @@
    "name": "Tbeam SX1262",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Tbeam_SX1262_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Tbeam_SX1262_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Tbeam_SX1262_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Tbeam_SX1262_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Tbeam_SX1262_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Tbeam_SX1262_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Tbeam_SX1262_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Tbeam_SX1262_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Tbeam_SX1262_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Tbeam_SX1262_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Tbeam_SX1262_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Tbeam_SX1262_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -1678,18 +1781,18 @@
    "name": "Tbeam SX1276",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Tbeam_SX1276_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Tbeam_SX1276_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Tbeam_SX1276_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Tbeam_SX1276_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Tbeam_SX1276_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Tbeam_SX1276_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Tbeam_SX1276_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Tbeam_SX1276_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Tbeam_SX1276_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Tbeam_SX1276_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Tbeam_SX1276_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Tbeam_SX1276_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -1699,8 +1802,8 @@
    "name": "Tenstar C3 sx1262",
    "roles": {
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Tenstar_C3_sx1262_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Tenstar_C3_sx1262_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Tenstar_C3_sx1262_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Tenstar_C3_sx1262_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -1710,8 +1813,8 @@
    "name": "Tenstar C3 sx1268",
    "roles": {
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Tenstar_C3_sx1268_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Tenstar_C3_sx1268_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Tenstar_C3_sx1268_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Tenstar_C3_sx1268_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -1721,19 +1824,19 @@
    "name": "ThinkNode M1",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ThinkNode_M1_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ThinkNode_M1_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ThinkNode_M1_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ThinkNode_M1_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/ThinkNode_M1_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/ThinkNode_M1_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/ThinkNode_M1_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/ThinkNode_M1_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1743,23 +1846,23 @@
    "name": "ThinkNode M2",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ThinkNode_M2_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ThinkNode_M2_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ThinkNode_M2_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ThinkNode_M2_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ThinkNode_M2_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ThinkNode_M2_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ThinkNode_M2_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ThinkNode_M2_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/ThinkNode_M2_Repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/ThinkNode_M2_Repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/ThinkNode_M2_Repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/ThinkNode_M2_Repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/ThinkNode_M2_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/ThinkNode_M2_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/ThinkNode_M2_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/ThinkNode_M2_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -1769,19 +1872,19 @@
    "name": "ThinkNode M3",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ThinkNode_M3_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ThinkNode_M3_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ThinkNode_M3_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ThinkNode_M3_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/ThinkNode_M3_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/ThinkNode_M3_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/ThinkNode_M3_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/ThinkNode_M3_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1791,19 +1894,19 @@
    "name": "ThinkNode M4",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ThinkNode_M4_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ThinkNode_M4_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ThinkNode_M4_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ThinkNode_M4_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/ThinkNode_M4_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/ThinkNode_M4_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/ThinkNode_M4_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/ThinkNode_M4_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1813,23 +1916,23 @@
    "name": "ThinkNode M5",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ThinkNode_M5_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ThinkNode_M5_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ThinkNode_M5_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ThinkNode_M5_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ThinkNode_M5_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ThinkNode_M5_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ThinkNode_M5_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ThinkNode_M5_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/ThinkNode_M5_Repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/ThinkNode_M5_Repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/ThinkNode_M5_Repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/ThinkNode_M5_Repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/ThinkNode_M5_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/ThinkNode_M5_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/ThinkNode_M5_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/ThinkNode_M5_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -1839,19 +1942,19 @@
    "name": "ThinkNode M6",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ThinkNode_M6_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ThinkNode_M6_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ThinkNode_M6_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ThinkNode_M6_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/ThinkNode_M6_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/ThinkNode_M6_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/ThinkNode_M6_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/ThinkNode_M6_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1861,23 +1964,23 @@
    "name": "ThinkNode M7",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ThinkNode_M7_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ThinkNode_M7_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ThinkNode_M7_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ThinkNode_M7_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ThinkNode_M7_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ThinkNode_M7_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ThinkNode_M7_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ThinkNode_M7_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/ThinkNode_M7_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/ThinkNode_M7_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/ThinkNode_M7_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/ThinkNode_M7_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/ThinkNode_M7_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/ThinkNode_M7_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/ThinkNode_M7_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/ThinkNode_M7_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -1887,19 +1990,19 @@
    "name": "ThinkNode M8",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ThinkNode_M8_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ThinkNode_M8_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/ThinkNode_M8_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/ThinkNode_M8_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/ThinkNode_M8_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/ThinkNode_M8_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/ThinkNode_M8_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/ThinkNode_M8_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1909,18 +2012,18 @@
    "name": "waveshare rp2040 lora",
    "roles": {
     "companion_radio_usb": {
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/waveshare_rp2040_lora_companion_radio_usb-v1.18.0-81dbae5.bin",
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/waveshare_rp2040_lora_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/waveshare_rp2040_lora_companion_radio_usb-v1.19.0-a292187.bin",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/waveshare_rp2040_lora_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/waveshare_rp2040_lora_repeater-v1.18.0-81dbae5.bin",
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/waveshare_rp2040_lora_repeater-v1.18.0-81dbae5.uf2",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/waveshare_rp2040_lora_repeater-v1.19.0-a292187.bin",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/waveshare_rp2040_lora_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/waveshare_rp2040_lora_room_server-v1.18.0-81dbae5.bin",
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/waveshare_rp2040_lora_room_server-v1.18.0-81dbae5.uf2",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/waveshare_rp2040_lora_room_server-v1.19.0-a292187.bin",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/waveshare_rp2040_lora_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1930,23 +2033,23 @@
    "name": "Waveshare S3 LR1121",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Waveshare_S3_LR1121_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Waveshare_S3_LR1121_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Waveshare_S3_LR1121_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Waveshare_S3_LR1121_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Waveshare_S3_LR1121_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Waveshare_S3_LR1121_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Waveshare_S3_LR1121_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Waveshare_S3_LR1121_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Waveshare_S3_LR1121_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Waveshare_S3_LR1121_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Waveshare_S3_LR1121_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Waveshare_S3_LR1121_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Waveshare_S3_LR1121_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Waveshare_S3_LR1121_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Waveshare_S3_LR1121_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Waveshare_S3_LR1121_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -1956,15 +2059,15 @@
    "name": "wio wm1110",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/wio_wm1110_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/wio_wm1110_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/wio_wm1110_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/wio_wm1110_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/wio_wm1110_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/wio_wm1110_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1974,19 +2077,19 @@
    "name": "WioTrackerL1",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/WioTrackerL1_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/WioTrackerL1_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/WioTrackerL1_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/WioTrackerL1_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/WioTrackerL1_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/WioTrackerL1_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/WioTrackerL1_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/WioTrackerL1_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -1996,19 +2099,19 @@
    "name": "WioTrackerL1-1W",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/WioTrackerL1-1W_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/WioTrackerL1-1W_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/WioTrackerL1-1W_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/WioTrackerL1-1W_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/WioTrackerL1-1W_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/WioTrackerL1-1W_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/WioTrackerL1-1W_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/WioTrackerL1-1W_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -2018,7 +2121,11 @@
    "name": "WioTrackerL1Eink",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/WioTrackerL1Eink_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/WioTrackerL1Eink_companion_radio_ble-v1.19.0-a292187.uf2",
+     "kind": "uf2"
+    },
+    "repeater": {
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/WioTrackerL1Eink_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -2028,23 +2135,23 @@
    "name": "Xiao C3",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Xiao_C3_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Xiao_C3_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Xiao_C3_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Xiao_C3_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Xiao_C3_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Xiao_C3_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Xiao_C3_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Xiao_C3_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Xiao_C3_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Xiao_C3_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Xiao_C3_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Xiao_C3_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Xiao_C3_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Xiao_C3_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Xiao_C3_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Xiao_C3_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -2054,19 +2161,19 @@
    "name": "Xiao nrf52",
    "roles": {
     "companion_radio_ble": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Xiao_nrf52_companion_radio_ble-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Xiao_nrf52_companion_radio_ble-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "companion_radio_usb": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Xiao_nrf52_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Xiao_nrf52_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Xiao_nrf52_repeater-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Xiao_nrf52_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Xiao_nrf52_room_server-v1.18.0-81dbae5.uf2",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Xiao_nrf52_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -2076,18 +2183,18 @@
    "name": "Xiao rp2040",
    "roles": {
     "companion_radio_usb": {
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Xiao_rp2040_companion_radio_usb-v1.18.0-81dbae5.bin",
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Xiao_rp2040_companion_radio_usb-v1.18.0-81dbae5.uf2",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Xiao_rp2040_companion_radio_usb-v1.19.0-a292187.bin",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Xiao_rp2040_companion_radio_usb-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "repeater": {
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Xiao_rp2040_repeater-v1.18.0-81dbae5.bin",
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Xiao_rp2040_repeater-v1.18.0-81dbae5.uf2",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Xiao_rp2040_repeater-v1.19.0-a292187.bin",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Xiao_rp2040_repeater-v1.19.0-a292187.uf2",
      "kind": "uf2"
     },
     "room_server": {
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Xiao_rp2040_room_server-v1.18.0-81dbae5.bin",
-     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Xiao_rp2040_room_server-v1.18.0-81dbae5.uf2",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Xiao_rp2040_room_server-v1.19.0-a292187.bin",
+     "uf2": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Xiao_rp2040_room_server-v1.19.0-a292187.uf2",
      "kind": "uf2"
     }
    }
@@ -2097,23 +2204,23 @@
    "name": "Xiao S3",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Xiao_S3_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Xiao_S3_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Xiao_S3_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Xiao_S3_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Xiao_S3_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Xiao_S3_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Xiao_S3_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Xiao_S3_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Xiao_S3_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Xiao_S3_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Xiao_S3_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Xiao_S3_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Xiao_S3_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Xiao_S3_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Xiao_S3_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Xiao_S3_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }
@@ -2123,23 +2230,23 @@
    "name": "Xiao S3 WIO",
    "roles": {
     "companion_radio_ble": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Xiao_S3_WIO_companion_radio_ble-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Xiao_S3_WIO_companion_radio_ble-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Xiao_S3_WIO_companion_radio_ble-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Xiao_S3_WIO_companion_radio_ble-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "companion_radio_usb": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Xiao_S3_WIO_companion_radio_usb-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.18.0/Xiao_S3_WIO_companion_radio_usb-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Xiao_S3_WIO_companion_radio_usb-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/Xiao_S3_WIO_companion_radio_usb-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "repeater": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Xiao_S3_WIO_repeater-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.18.0/Xiao_S3_WIO_repeater-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Xiao_S3_WIO_repeater-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/Xiao_S3_WIO_repeater-v1.19.0-a292187.bin",
      "kind": "esp32"
     },
     "room_server": {
-     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Xiao_S3_WIO_room_server-v1.18.0-81dbae5-merged.bin",
-     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.18.0/Xiao_S3_WIO_room_server-v1.18.0-81dbae5.bin",
+     "merged": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Xiao_S3_WIO_room_server-v1.19.0-a292187-merged.bin",
+     "bin": "https://github.com/meshcore-dev/MeshCore/releases/download/room-server-v1.19.0/Xiao_S3_WIO_room_server-v1.19.0-a292187.bin",
      "kind": "esp32"
     }
    }

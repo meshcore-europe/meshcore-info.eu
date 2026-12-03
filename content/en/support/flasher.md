@@ -1,10 +1,10 @@
 ---
 title: "The web flasher does not work"
 lead: "The browser does not see your board, or flashing stops halfway. Check the browser, the cable and the board's mode."
-description: "MeshCore web flasher not working? Use Chrome, Edge or Opera, a data cable, the right port, DFU mode on an nRF52 board, and on Linux access to the serial port. Checked against firmware 1.18.0."
+description: "MeshCore web flasher not working? Use Chrome, Edge or Opera, a data cable, the right port, DFU mode on an nRF52 board, and on Linux access to the serial port. Checked against firmware 1.19.0."
 ---
 
-This page follows MeshCore firmware 1.18.0 and the flasher on this site.
+This page follows MeshCore firmware 1.19.0 and the flasher on this site.
 
 ## 1. Use Chrome, Edge or Opera {#browser}
 

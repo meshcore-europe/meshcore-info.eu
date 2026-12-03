@@ -3,7 +3,7 @@ title: "Devices"
 layout: devices
 lead: "Find the board that fits what you want to do. The role matters more than the brand, so pick the role first."
 description: "LoRa devices that run MeshCore in Europe: companions, repeaters and room servers, compared by specifications, power use and rough price."
-eyebrow: "868 MHz · MeshCore v1.18.0"
+eyebrow: "868 MHz · MeshCore v1.19.0"
 ---
 
 Pick a board here, then [Get started](/get-started/) flashes it and pairs the

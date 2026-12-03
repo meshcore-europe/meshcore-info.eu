@@ -9,7 +9,7 @@ desk. The [repeater guide](/repeater-guide/) explains every step. The values,
 such as the preset and the hop limits, come from the
 [settings of your area](/guides/settings/). Type the commands over USB, for
 example in the [serial console](/firmware/console/). This list follows
-MeshCore firmware v1.18.0.
+MeshCore firmware v1.19.0.
 
 ## Before you start {#start}
 

@@ -2,10 +2,10 @@
 title: "CLI commands"
 layout: cli
 lead: "Every command of your repeater, room server, sensor or companion, grouped by what you want to do. Read what it does and the value it starts with, fill in your own and copy it."
-description: "Every command of MeshCore firmware 1.18.0 for repeaters, room servers, sensors and companions, grouped by task: what it does, the value the firmware starts with, and which nodes have it."
+description: "Every command of MeshCore firmware 1.19.0 for repeaters, room servers, sensors and companions, grouped by task: what it does, the value the firmware starts with, and which nodes have it."
 ---
 
-These commands follow MeshCore firmware 1.18.0, read from the firmware
+These commands follow MeshCore firmware 1.19.0, read from the firmware
 source. A command added in a recent version says which version it needs. A
 repeater passes messages on, a room server stores posts for a group, a sensor
 reports readings. Room servers, sensors and companions share many commands.

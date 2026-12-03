@@ -4,8 +4,8 @@ lead: "Find the MeshCore app for your phone or computer. The official app runs o
 description: "Which MeshCore app runs on your phone or computer. The official app for Android, iOS, Windows, macOS, Linux and the web, what it costs, and other apps such as KiekR. Checked against app 1.52.0."
 ---
 
-This page follows the official MeshCore app 1.52.0 and MeshCore firmware
-1.18.0, checked on 2 December 2026.
+This page follows the official MeshCore app 1.52.0, checked on 2 December
+2026, and MeshCore firmware 1.19.0.
 
 The app talks to your own radio, the *companion*: the node you message from.
 Without a companion, the app has nothing to send through. Pick a board on the

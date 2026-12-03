@@ -1,10 +1,10 @@
 ---
 title: "Your node is not on the map"
 lead: "Your node works, but a map does not show it. Each map learns about nodes in its own way, so first find out which map you look at."
-description: "MeshCore node not on the map? The MeshCore map needs you to add your node, the MeshCore Analyzer needs an observer to hear its advert, and both need a location. Checked against firmware 1.18.0."
+description: "MeshCore node not on the map? The MeshCore map needs you to add your node, the MeshCore Analyzer needs an observer to hear its advert, and both need a location. Checked against firmware 1.19.0."
 ---
 
-This page follows MeshCore firmware 1.18.0. The [maps page](/map/) lists the
+This page follows MeshCore firmware 1.19.0. The [maps page](/map/) lists the
 maps of Europe and of each country.
 
 ## The MeshCore map {#meshcore-map}

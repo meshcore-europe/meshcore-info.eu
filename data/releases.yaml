@@ -2,6 +2,12 @@
 # written from the official notes (never copied); their texts are in data/i18n/en.json as release.<id>.<n>.
 # A new release gets a block here, with its date from the GitHub release and the link to its notes. The daily
 # update-firmware workflow adds a stub block (points: 0) in its pull request; write the summaries there.
+- id: v1-19-0
+  version: "1.19.0"
+  date: 2026-12-03
+  roles: [companion, repeater, room_server]
+  notes: "https://blog.meshcore.io/2026/12/03/release-1-19-0"
+  points: 7
 - id: v1-18-0
   version: "1.18.0"
   date: 2026-10-15

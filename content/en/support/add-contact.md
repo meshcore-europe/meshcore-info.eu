@@ -1,10 +1,10 @@
 ---
 title: "Add a contact"
 lead: "Someone shows up in your contacts after their advert reaches you, or when you scan their QR code. Send your own advert so they can add you too."
-description: "Add a MeshCore contact: from an advert, with a QR code, or by sharing your own. Why a contact does not show up, and what to check. Checked against firmware 1.18.0."
+description: "Add a MeshCore contact: from an advert, with a QR code, or by sharing your own. Why a contact does not show up, and what to check. Checked against firmware 1.19.0."
 ---
 
-This page follows MeshCore firmware 1.18.0. Menu names can differ a little
+This page follows MeshCore firmware 1.19.0. Menu names can differ a little
 between app versions.
 
 A contact is a node your companion knows: a person, a repeater or a room

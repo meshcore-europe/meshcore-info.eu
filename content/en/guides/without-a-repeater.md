@@ -1,10 +1,10 @@
 ---
 title: "Message as a group without a repeater"
 lead: "On a hike, a boat or a festival field, no repeater may reach you. Your nodes still hear each other in direct range, and a repeater you bring takes you further."
-description: "Use MeshCore as a group where no repeater reaches you: message in direct range, bring your own repeater, or use Repeat Mode on 869.495 MHz. Checked against firmware 1.18.0."
+description: "Use MeshCore as a group where no repeater reaches you: message in direct range, bring your own repeater, or use Repeat Mode on 869.495 MHz. Checked against firmware 1.19.0."
 ---
 
-This page follows MeshCore firmware 1.18.0.
+This page follows MeshCore firmware 1.19.0.
 
 ## In direct range {#direct}
 

@@ -1,10 +1,10 @@
 ---
 title: "Send a private message"
 lead: "Open a contact and write. Only that person can read the message: it is encrypted end to end, and the app shows when it arrived."
-description: "Send a private (direct) MeshCore message: open a contact and write, see when it arrived, and what to do when it does not. Checked against firmware 1.18.0."
+description: "Send a private (direct) MeshCore message: open a contact and write, see when it arrived, and what to do when it does not. Checked against firmware 1.19.0."
 ---
 
-This page follows MeshCore firmware 1.18.0. Menu names can differ a little
+This page follows MeshCore firmware 1.19.0. Menu names can differ a little
 between app versions.
 
 A private message, or direct message, goes to one contact. A channel message

@@ -1,10 +1,10 @@
 ---
 title: "Messages do not arrive"
 lead: "You send a message and the other side never gets it. Find out whether it is a direct message or a channel, then check the causes for that kind."
-description: "MeshCore messages not arriving? Check contacts on both sides, regions on the repeaters, the channel name and key, and the reach of your node. Checked against firmware 1.18.0."
+description: "MeshCore messages not arriving? Check contacts on both sides, regions on the repeaters, the channel name and key, and the reach of your node. Checked against firmware 1.19.0."
 ---
 
-This page follows MeshCore firmware 1.18.0. First check that your node sees
+This page follows MeshCore firmware 1.19.0. First check that your node sees
 other nodes at all; if it does not, start with
 [no nodes or contacts](/support/no-nodes/).
 

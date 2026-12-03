@@ -9,9 +9,9 @@ import FilterForm from './FilterForm.astro';
 const { lang } = Astro.props;
 const commands = loadData('commands');
 const GROUPS = ['operational', 'adverts', 'radio', 'system', 'routing', 'regions', 'access', 'neighbours', 'statistics',
-  'logging', 'info', 'gps', 'sensors', 'bridge', 'ethernet', 'wifi'].filter((g) => commands.some((c) => c.group === g));
+  'logging', 'info', 'gps', 'sensors', 'bridge', 'ethernet', 'wifi', 'screen'].filter((g) => commands.some((c) => c.group === g));
 const NODES = ['repeater', 'room_server', 'sensor', 'companion'];
-const RELEASE = 'repeater-v1.18.0';
+const RELEASE = 'repeater-v1.19.0';
 const src = (ref) => {
   const [path, line] = ref.split(':');
   return `https://github.com/meshcore-dev/MeshCore/blob/${RELEASE}/${path}${line ? `#L${line}` : ''}`;

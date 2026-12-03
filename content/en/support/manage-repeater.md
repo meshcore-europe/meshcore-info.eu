@@ -1,10 +1,10 @@
 ---
 title: "Manage a repeater"
 lead: "Log in as admin from the app and change your repeater's settings over the radio, without climbing up to it. A few commands need the USB cable."
-description: "Configure a MeshCore repeater remotely: log in as admin from the app, change its settings over the mesh, set its clock, and what needs USB. Checked against firmware 1.18.0."
+description: "Configure a MeshCore repeater remotely: log in as admin from the app, change its settings over the mesh, set its clock, and what needs USB. Checked against firmware 1.19.0."
 ---
 
-This page follows MeshCore firmware 1.18.0. Menu names can differ a little
+This page follows MeshCore firmware 1.19.0. Menu names can differ a little
 between app versions.
 
 You set up a new repeater over USB first: its preset, name and passwords. The

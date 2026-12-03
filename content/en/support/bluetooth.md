@@ -1,10 +1,10 @@
 ---
 title: "The app does not find or keep your node"
 lead: "The MeshCore app does not see your node over Bluetooth, pairing fails, or the connection keeps dropping. Check the firmware first: that is the most common cause."
-description: "MeshCore app not finding your node over Bluetooth? Check the firmware you flashed, the pairing code, the old pairing on your phone and the rescue mode. Checked against firmware 1.18.0."
+description: "MeshCore app not finding your node over Bluetooth? Check the firmware you flashed, the pairing code, the old pairing on your phone and the rescue mode. Checked against firmware 1.19.0."
 ---
 
-This page follows MeshCore firmware 1.18.0.
+This page follows MeshCore firmware 1.19.0.
 
 ## 1. You flashed the Bluetooth companion {#firmware}
 

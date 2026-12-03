@@ -2,10 +2,10 @@
 title: "Get started"
 lead: "From a new board to your first message on the mesh. You need a LoRa board, a computer with Chrome or Edge, and a phone or laptop for the app."
 description: "Flash MeshCore from your browser, pair the app, pick the radio preset your area uses, send your first message and join your local channel."
-eyebrow: "6 steps · MeshCore v1.18.0"
+eyebrow: "6 steps · MeshCore v1.19.0"
 ---
 
-These steps follow MeshCore firmware v1.18.0 and the official tools of
+These steps follow MeshCore firmware v1.19.0 and the official tools of
 October 2026. Menu names in the app can differ a little between versions.
 
 ## 1. Choose a device {#device}

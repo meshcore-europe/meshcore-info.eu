@@ -1,10 +1,10 @@
 ---
 title: "Reach a repeater"
 lead: "You reach a repeater over the mesh, from your companion: log in with its password and read its status. Bluetooth does not connect to a repeater."
-description: "Connect to a MeshCore repeater: log in over the mesh from the app as a guest or admin, check that it answers, and trace the route to it. Checked against firmware 1.18.0."
+description: "Connect to a MeshCore repeater: log in over the mesh from the app as a guest or admin, check that it answers, and trace the route to it. Checked against firmware 1.19.0."
 ---
 
-This page follows MeshCore firmware 1.18.0. Menu names can differ a little
+This page follows MeshCore firmware 1.19.0. Menu names can differ a little
 between app versions.
 
 A repeater has no Bluetooth. You reach it over the mesh or over a cable:
@@ -20,6 +20,8 @@ A repeater has no Bluetooth. You reach it over the mesh or over a cable:
 2. Open it and log in.
    - As a **guest**, with the guest password, or with none when it has none.
      You read its status and its neighbours.
+   - With the **read-only password**, when its owner set one. You also read
+     its sensors. A repeater has this password since 1.19.
    - As an **admin**, with the admin password. You also change its settings.
      See [manage a repeater](/support/manage-repeater/).
 3. Once you are in, ask for its status: its battery, how long it has been up,

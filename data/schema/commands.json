@@ -7,14 +7,14 @@
     "required": ["id", "group", "syntax", "nodes", "source", "desc_key"],
     "properties": {
       "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
-      "group": { "enum": ["operational", "adverts", "neighbours", "statistics", "logging", "info", "radio", "system", "routing", "access", "regions", "gps", "sensors", "bridge", "ethernet", "wifi"] },
+      "group": { "enum": ["operational", "adverts", "neighbours", "statistics", "logging", "info", "radio", "system", "routing", "access", "regions", "gps", "sensors", "bridge", "ethernet", "wifi", "screen"] },
       "syntax": { "type": "array", "items": { "type": "string", "minLength": 1 }, "minItems": 1 },
       "default": { "type": "string" },
       "default_source": { "type": "string", "pattern": "^[^:]+:[0-9]+$" },
       "range": { "type": "string", "minLength": 1 },
       "nodes": { "type": "array", "items": { "enum": ["repeater", "room_server", "sensor", "companion"] }, "minItems": 1, "uniqueItems": true },
       "since": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+(\\.[0-9]+)?$" },
-      "build": { "enum": ["gps", "sensors", "bridge", "ethernet", "wifi"] },
+      "build": { "enum": ["gps", "sensors", "bridge", "ethernet", "wifi", "screen", "buzzer"] },
       "source": { "type": "string", "pattern": "^[^:]+:[0-9]+$" },
       "desc_key": { "type": "string", "pattern": "^cmd_[a-z0-9_]+_desc$" }
     },
