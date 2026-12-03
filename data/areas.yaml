@@ -164,6 +164,62 @@
   preset: slovakia
   source: https://api.meshcore.nz/api/v1/config
   last_checked: "2026-10-13"
+- id: spain
+  country: ES
+  name: Spain
+  preset: eu-uk-narrow
+  source: https://api.meshcore.nz/api/v1/config
+  last_checked: "2026-12-03"
+- id: central-spain
+  short: es-centro
+  country: ES
+  name: Madrid and central Spain
+  preset: eu-uk-narrow
+  group: es-madmesh
+  note_key: area_note_es_centro
+  source: https://madmesh.eu/rpt-room-server-setup
+  last_checked: "2026-12-03"
+  firmware: "1.16"
+  changes:
+    - device: repeater
+      key: area_change_es_centro_regions
+      commands:
+        - region put es
+        - region put es-centro es
+        - region default es-centro
+        - region save
+    - device: repeater
+      key: area_change_path_hash_3
+      commands:
+        - set path.hash.mode 2
+    - device: repeater
+      key: area_change_es_centro_max
+      commands:
+        - set flood.max 10
+    - device: repeater
+      key: area_change_es_centro_max_advert
+      commands:
+        - set flood.max.advert 8
+    - device: repeater
+      key: area_change_es_centro_max_unscoped
+      commands:
+        - set flood.max.unscoped 10
+    - device: repeater
+      key: area_change_loop
+      commands:
+        - set loop.detect minimal
+    - device: repeater
+      key: area_change_zero_hop_off
+      commands:
+        - set advert.interval 0
+    - device: repeater
+      key: area_change_flood_advert_24
+      commands:
+        - set flood.advert.interval 24
+    - device: companion
+      key: area_change_es_centro_companion_region
+    - device: companion
+      key: area_change_companion_path_hash_3
 - id: switzerland
   country: CH
   name: Switzerland

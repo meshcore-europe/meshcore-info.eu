@@ -1352,6 +1352,33 @@
   added: 2026-10-23
   last_checked: 2026-10-23
 
+- id: es-madmesh
+  country: ES
+  region: Madrid y zona centro
+  scope: region
+  location:
+    lat: 40.525
+    lon: -3.772
+    place: Comunidad de Madrid
+    source: "https://www.openstreetmap.org/relation/349055"
+    checked: 2026-12-03
+  radius_km: 100
+  name: MadMesh
+  links:
+  - type: website
+    url: "https://madmesh.eu/bienvenido"
+  - type: telegram
+    url: "https://t.me/mcoreXAT"
+  channels:
+  - "#madrid"
+  - "#emergency"
+  - "#bot"
+  - "#test"
+  languages: [es]
+  desc_key: community.es-madmesh.desc
+  added: 2026-12-03
+  last_checked: 2026-12-03
+
 - id: es-nomadmesh
   country: ES
   region: Alpujarras (Andalucía)
