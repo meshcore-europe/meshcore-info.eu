@@ -3089,12 +3089,6 @@
     "_seeded": "2026-11-02",
     "_source": "9a3aceee"
   },
-  "map.hopradar.desc": {
-    "value": "Ceangail do nód féin thar Bluetooth nó USB agus feic, sa bhrabhsálaí, na léimeanna, na conairí agus an SNR a chloiseann sé.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "ae215bf8"
-  },
   "map.mapme-sh.desc": {
     "value": "Léarscáil chlúdaigh a tógadh ó thurais mhapála le fóin ar fud na hEorpa, taispeánta mar heicseagáin daite de réir neart comhartha. Taispeánann cluiche bearnaí sa mesh.",
     "_ai": true,
@@ -3922,12 +3916,6 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "119e66d1"
-  },
-  "country_maps_europe": {
-    "value": "Léarscáileanna na hEorpa ar fad",
-    "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "e57dcaf8"
   },
   "country_meetings_title": {
     "value": "Cruinnithe",

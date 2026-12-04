@@ -3089,12 +3089,6 @@
     "_seeded": "2026-11-02",
     "_source": "9a3aceee"
   },
-  "map.hopradar.desc": {
-    "value": "Prijunk savo mazgą per Bluetooth arba USB ir naršyklėje matyk jo girdimus šuolius, kelius ir SNR.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "ae215bf8"
-  },
   "map.mapme-sh.desc": {
     "value": "Aprėpties žemėlapis iš kartografavimo važiavimų su telefonais visoje Europoje, rodomas šešiakampiais, nuspalvintais pagal signalo stiprumą. Žaidimas nurodo tinklo spragas.",
     "_ai": true,
@@ -3922,12 +3916,6 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "119e66d1"
-  },
-  "country_maps_europe": {
-    "value": "Visos Europos žemėlapiai",
-    "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "e57dcaf8"
   },
   "country_meetings_title": {
     "value": "Susitikimai",

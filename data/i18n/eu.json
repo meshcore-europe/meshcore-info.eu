@@ -3089,12 +3089,6 @@
     "_seeded": "2026-11-02",
     "_source": "9a3aceee"
   },
-  "map.hopradar.desc": {
-    "value": "Konektatu zure nodoa Bluetooth edo USB bidez, eta ikusi nabigatzailean entzuten dituen jauziak, bideak eta SNR.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "ae215bf8"
-  },
   "map.mapme-sh.desc": {
     "value": "Europa osoan telefonoekin egindako mapatze-ibilbideetatik sortutako estaldura-mapa, seinalearen indarraren araberako koloreko hexagonoekin. Joko batek mesh-eko hutsuneak seinalatzen ditu.",
     "_ai": true,
@@ -3922,12 +3916,6 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "119e66d1"
-  },
-  "country_maps_europe": {
-    "value": "Europa osoko mapak",
-    "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "e57dcaf8"
   },
   "country_meetings_title": {
     "value": "Topaketak",

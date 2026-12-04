@@ -3089,12 +3089,6 @@
     "_seeded": "2026-11-02",
     "_source": "9a3aceee"
   },
-  "map.hopradar.desc": {
-    "value": "Poveži svoje vozlišče prek Bluetootha ali USB in v brskalniku poglej skoke, poti in SNR, ki jih sliši.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "ae215bf8"
-  },
   "map.mapme-sh.desc": {
     "value": "Zemljevid pokritosti iz kartografskih voženj s telefoni po Evropi, prikazan s šesterokotniki, obarvanimi po moči signala. Igra kaže na vrzeli v omrežju mesh.",
     "_ai": true,
@@ -3922,12 +3916,6 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "119e66d1"
-  },
-  "country_maps_europe": {
-    "value": "Zemljevidi vse Evrope",
-    "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "e57dcaf8"
   },
   "country_meetings_title": {
     "value": "Srečanja",

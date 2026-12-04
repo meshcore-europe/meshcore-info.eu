@@ -3089,12 +3089,6 @@
     "_seeded": "2026-10-26",
     "_source": "9a3aceee"
   },
-  "map.hopradar.desc": {
-    "value": "Koble til din egen node over Bluetooth eller USB og se, i nettleseren, hoppene, stiene og SNR-verdiene den hører.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "ae215bf8"
-  },
   "map.mapme-sh.desc": {
     "value": "Dekningskart laget av kartleggingsturer med mobiler over hele Europa, vist som sekskanter farget etter signalstyrke. Et spill peker på hull i meshet.",
     "_ai": true,
@@ -3922,12 +3916,6 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "119e66d1"
-  },
-  "country_maps_europe": {
-    "value": "Kart over hele Europa",
-    "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "e57dcaf8"
   },
   "country_meetings_title": {
     "value": "Treff",

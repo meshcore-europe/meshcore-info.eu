@@ -3089,12 +3089,6 @@
     "_seeded": "2026-11-02",
     "_source": "9a3aceee"
   },
-  "map.hopradar.desc": {
-    "value": "Qabbad in-node tiegħek fuq Bluetooth jew USB u ara, fil-browser, il-hops, il-mogħdijiet u l-SNR li jisma'.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "ae215bf8"
-  },
   "map.mapme-sh.desc": {
     "value": "Mappa tal-kopertura mibnija minn vjaġġi ta' mapping bil-mowbajl madwar l-Ewropa, murija f'eżagoni kkuluriti skont il-qawwa tas-sinjal. Logħba tindika l-vojt fil-mesh.",
     "_ai": true,
@@ -3922,12 +3916,6 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "119e66d1"
-  },
-  "country_maps_europe": {
-    "value": "Mapep tal-Ewropa kollha",
-    "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "e57dcaf8"
   },
   "country_meetings_title": {
     "value": "Laqgħat",

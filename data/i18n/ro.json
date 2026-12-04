@@ -3089,12 +3089,6 @@
     "_seeded": "2026-10-26",
     "_source": "9a3aceee"
   },
-  "map.hopradar.desc": {
-    "value": "Conectează-ți propriul nod prin Bluetooth sau USB și vezi, în browser, salturile, rutele și SNR-ul pe care le aude.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "ae215bf8"
-  },
   "map.mapme-sh.desc": {
     "value": "Hartă de acoperire construită din deplasări de cartografiere cu telefoane prin Europa, afișată ca hexagoane colorate după puterea semnalului. Un joc indică golurile din mesh.",
     "_ai": true,
@@ -3922,12 +3916,6 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "119e66d1"
-  },
-  "country_maps_europe": {
-    "value": "Hărți pentru toată Europa",
-    "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "e57dcaf8"
   },
   "country_meetings_title": {
     "value": "Întâlniri",

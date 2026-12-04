@@ -3089,12 +3089,6 @@
     "_seeded": "2026-10-26",
     "_source": "9a3aceee"
   },
-  "map.hopradar.desc": {
-    "value": "Připoj svůj uzel přes Bluetooth nebo USB a sleduj v prohlížeči skoky, cesty a SNR, které slyší.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "ae215bf8"
-  },
   "map.mapme-sh.desc": {
     "value": "Mapa pokrytí sestavená z měřicích jízd s telefony po celé Evropě, zobrazená jako šestiúhelníky obarvené podle síly signálu. Hra ukazuje na mezery v meshi.",
     "_ai": true,
@@ -3922,12 +3916,6 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "119e66d1"
-  },
-  "country_maps_europe": {
-    "value": "Mapy celé Evropy",
-    "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "e57dcaf8"
   },
   "country_meetings_title": {
     "value": "Setkání",

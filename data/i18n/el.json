@@ -3089,12 +3089,6 @@
     "_seeded": "2026-10-26",
     "_source": "9a3aceee"
   },
-  "map.hopradar.desc": {
-    "value": "Σύνδεσε τον δικό σου κόμβο μέσω Bluetooth ή USB και δες, στον browser, τα άλματα, τις διαδρομές και το SNR που ακούει.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "ae215bf8"
-  },
   "map.mapme-sh.desc": {
     "value": "Χάρτης κάλυψης από καταγραφές με κινητά σε διαδρομές σε όλη την Ευρώπη, σε εξάγωνα χρωματισμένα κατά ισχύ σήματος. Ένα παιχνίδι δείχνει τα κενά στο mesh.",
     "_ai": true,
@@ -3922,12 +3916,6 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "119e66d1"
-  },
-  "country_maps_europe": {
-    "value": "Χάρτες όλης της Ευρώπης",
-    "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "e57dcaf8"
   },
   "country_meetings_title": {
     "value": "Συναντήσεις",

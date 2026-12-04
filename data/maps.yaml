@@ -263,14 +263,6 @@
   desc_key: map.kiekr-map.desc
   last_checked: 2026-10-23
 
-- id: hopradar
-  name: HopRadar
-  url: "https://hopradar.net/"
-  scope: europe
-  shows: [traffic, analyzer]
-  desc_key: map.hopradar.desc
-  last_checked: 2026-10-23
-
 - id: mapme-sh
   name: mapme.sh
   url: "https://mapme.sh/"

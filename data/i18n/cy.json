@@ -3089,12 +3089,6 @@
     "_seeded": "2026-11-02",
     "_source": "9a3aceee"
   },
-  "map.hopradar.desc": {
-    "value": "Cysyllta dy nod dy hun dros Bluetooth neu USB a gwela, yn y porwr, y neidiau, y llwybrau a'r SNR y mae'n eu clywed.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "ae215bf8"
-  },
   "map.mapme-sh.desc": {
     "value": "Map darpariaeth a adeiladwyd o deithiau mapio gyda ffonau ar draws Ewrop, wedi'i ddangos fel hecsagonau wedi'u lliwio yn ôl cryfder signal. Mae gêm yn dangos bylchau yn y rhwyll.",
     "_ai": true,
@@ -3922,12 +3916,6 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "119e66d1"
-  },
-  "country_maps_europe": {
-    "value": "Mapiau o Ewrop gyfan",
-    "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "e57dcaf8"
   },
   "country_meetings_title": {
     "value": "Cyfarfodydd",

@@ -41,8 +41,8 @@ const hasAreas = loadData('areas').some((a) => a.country === cc);
 const onFallback = !hasAreas && COVERED.includes(cc);
 const groups = loadData('communities').filter((c) => c.country.toUpperCase() === cc).sort((a, b) => a.name.localeCompare(b.name));
 const maps = loadData('maps');
-const ownMaps = maps.filter((m) => m.country && m.country.toUpperCase() === cc);
-const europeMaps = maps.filter((m) => m.scope === 'europe');
+// The same two maps for every country. Coverage maps has the others.
+const countryMaps = ['eu-meshcore-analyzer', 'meshcore-official-map'].map((id) => maps.find((m) => m.id === id));
 const meetings = upcoming().filter(({ meeting }) => meeting.country.toUpperCase() === cc);
 
 const title = fill('country_title');
@@ -96,9 +96,8 @@ const settingsLink = withLink('country_settings_compare', pageHref('guides/setti
 
     <section id="maps">
       <h2>{t(lang, 'country_maps_title')}<HeadingAnchor lang={lang} id="maps" text={t(lang, 'country_maps_title')} /></h2>
-      {ownMaps.length > 0 && <ul class="card-grid">{ownMaps.map((m) => <MapCard lang={lang} m={m} />)}</ul>}
-      <h3 id="maps-europe">{t(lang, 'country_maps_europe')}<HeadingAnchor lang={lang} id="maps-europe" text={t(lang, 'country_maps_europe')} /></h3>
-      <ul class="card-grid">{europeMaps.map((m) => <MapCard lang={lang} m={m} />)}</ul>
+      <ul class="card-grid">{countryMaps.map((m) => <MapCard lang={lang} m={m} />)}</ul>
+      <p><a href={pageHref('map')}>{t(lang, 'menu_map')}</a></p>
     </section>
 
     <section id="meetings">

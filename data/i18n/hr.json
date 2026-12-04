@@ -3089,12 +3089,6 @@
     "_seeded": "2026-11-02",
     "_source": "9a3aceee"
   },
-  "map.hopradar.desc": {
-    "value": "Spoji vlastiti čvor preko Bluetootha ili USB-a i u pregledniku vidi skokove, putove i SNR koje čuje.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "ae215bf8"
-  },
   "map.mapme-sh.desc": {
     "value": "Karta pokrivenosti nastala iz vožnji s mobitelima diljem Europe, prikazana šesterokutima obojenima prema jačini signala. Igra upozorava na rupe u meshu.",
     "_ai": true,
@@ -3922,12 +3916,6 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "119e66d1"
-  },
-  "country_maps_europe": {
-    "value": "Karte cijele Europe",
-    "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "e57dcaf8"
   },
   "country_meetings_title": {
     "value": "Susreti",

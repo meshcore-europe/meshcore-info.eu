@@ -3089,12 +3089,6 @@
     "_seeded": "2026-10-26",
     "_source": "9a3aceee"
   },
-  "map.hopradar.desc": {
-    "value": "Yhdistä oma solmusi Bluetoothilla tai USB:llä ja näe selaimessa sen kuulemat hypyt, reitit ja SNR.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "ae215bf8"
-  },
   "map.mapme-sh.desc": {
     "value": "Kuuluvuuskartta, joka on koottu puhelimilla tehdyistä kartoitusajoista eri puolilla Eurooppaa ja näytetään signaalin voimakkuuden mukaan väritettyinä kuusikulmioina. Peli osoittaa meshin aukot.",
     "_ai": true,
@@ -3922,12 +3916,6 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "119e66d1"
-  },
-  "country_maps_europe": {
-    "value": "Koko Euroopan kartat",
-    "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "e57dcaf8"
   },
   "country_meetings_title": {
     "value": "Tapaamiset",
