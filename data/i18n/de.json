@@ -3455,12 +3455,7 @@
     "_seeded": "2026-11-10",
     "_source": "e955c5f7"
   },
-  "project.local-meshcore-analyzer.desc": {
-    "value": "Ein Windows-Tool, das sich mit deinem Companion-Funkgerät verbindet. Es zeigt, welche Repeater in deiner Nähe wie viel Verkehr tragen, nach Region, Nachrichtentyp und Kanal. Es findet auch Pakete, die im Kreis laufen, und zeichnet die Routen auf einer Karte. Die Paketdaten bleiben auf deinem Computer. Kostenlos für private, nicht kommerzielle Nutzung.",
-    "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "22799ea6"
-  },
+  "project.local-meshcore-analyzer.desc": "Ein Tool für Windows und Linux, das sich mit deinem Companion-Funkgerät verbindet. Es zeigt, welche Repeater in deiner Nähe wie viel Verkehr tragen, nach Region, Nachrichtentyp und Kanal. Es findet auch im Kreis laufende Pakete und zeichnet Routen auf einer Karte. Die Paketdaten bleiben auf deinem Computer. Kostenlos für private, nicht kommerzielle Nutzung.",
   "project.lusofw.desc": {
     "value": "MeshCore-Firmware der Community in Portugal, auch in Brasilien und Galicien genutzt. Sie baut auf dem Standard-MeshCore auf und bleibt damit kompatibel. Sie hat portugiesische Voreinstellungen, etwa Regionen, die aus der Position des Knotens gesetzt werden.",
     "_ai": true,

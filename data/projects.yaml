@@ -604,7 +604,7 @@
   maintainer: GUSA1-bergstrasse
   desc_key: project.local-meshcore-analyzer.desc
   status: active
-  last_checked: 2026-11-20
+  last_checked: 2026-12-04
 
 - id: meshcore-ninja
   name: MeshCore Ninja
