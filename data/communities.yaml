@@ -1151,6 +1151,28 @@
   added: 2026-12-03
   last_checked: 2026-12-03
 
+- id: de-hessenmesh
+  country: DE
+  region: Hessen
+  scope: region
+  location:
+    lat: 50.608
+    lon: 9.028
+    place: Hessen
+    source: "https://www.openstreetmap.org/relation/62650"
+    checked: 2026-12-04
+  radius_km: 120
+  name: HessenMesh
+  links:
+  - type: website
+    url: "https://hessenmesh.de/"
+  channels:
+  - "#hessen"
+  languages: [de]
+  desc_key: community.de-hessenmesh.desc
+  added: 2026-12-04
+  last_checked: 2026-12-04
+
 - id: ie-mayo-mesh
   country: IE
   region: County Mayo
