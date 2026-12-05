@@ -149,3 +149,19 @@
   time: "17:00"
   timezone: Europe/Amsterdam
   last_checked: 2026-12-02
+
+- id: hansemesh-stammtisch
+  group: de-hansemesh
+  link: "https://www.meetup.com/attraktor/events/"
+  country: DE
+  name: Meshcore Stammtisch
+  join:
+    - kind: in_person
+      place: "Hamburg, Attraktor e.V., Eschelsweg 4"
+      location: { lat: 53.550, lon: 9.947 }
+  languages: [de, en]
+  date: 2026-12-14
+  time: "19:00"
+  timezone: Europe/Berlin
+  repeat: monthly
+  last_checked: 2026-12-05
