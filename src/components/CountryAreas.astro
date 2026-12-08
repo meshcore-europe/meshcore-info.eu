@@ -4,7 +4,7 @@
 // the source. Then the country's region baselines. Inside an element with usbText(lang) and .prose, so
 // web/js/usb-settings.js and web/js/copy.js find the USB blocks and the command blocks.
 import { t, loadData } from '../lib/site.mjs';
-import { usbCommands } from '../lib/area-settings.mjs';
+import { usbCommands, areaRadio } from '../lib/area-settings.mjs';
 import { areaName } from '../lib/short-links.mjs';
 import UsbBlock from './UsbBlock.astro';
 import RegionTree from './RegionTree.astro';
@@ -25,7 +25,8 @@ const parts = (line) => line.split(/(YOUR_[A-Z]+)/).filter(Boolean);
 const dateOf = (iso) => new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : lang, { dateStyle: 'long' }).format(new Date(`${iso}T00:00:00Z`));
 ---
 {areas.filter((a) => a.country === cc).map((a) => {
-  const p = presets[a.preset];
+  // The preset with the values the local group set by hand, if any.
+  const p = areaRadio(presets[a.preset], a);
   // An area on 2 presets shows them side by side, each with its own USB block.
   const also = a.also_preset && presets[a.also_preset];
   return (

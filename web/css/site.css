@@ -324,6 +324,7 @@ a.path-card { display: flex; flex-direction: column; gap: 6px; height: 100%; tex
 .area-preset { display: grid; grid-template-columns: minmax(max-content, 15em) 1fr; gap: 4px 24px; margin: 12px 0; }
 .area-preset dt { color: var(--text-muted); }
 .area-preset dd { margin: 0; }
+.area-preset .was { color: var(--text-muted); }
 /* One label width on a phone too, so the values line up from area to area. */
 @media (max-width: 539px) { .area-preset { grid-template-columns: 9.5em 1fr; gap: 4px 16px; } }
 .area-changes { padding-left: 1.2em; }

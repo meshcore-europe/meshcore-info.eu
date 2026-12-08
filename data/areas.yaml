@@ -6,6 +6,10 @@
 # string key for what it does and, for a repeater, the CLI commands. group is the id of the area's local group in
 # data/communities.yaml; source is where that group decided the settings. Re-check the source and update
 # last_checked before changing an entry.
+# radio holds the values a local group sets by hand on top of its preset (frequency, bandwidth, spreading_factor,
+# coding_rate), when no preset in the app has its settings; each must differ from the preset's own value. The page
+# shows the preset's value beside it, and the USB block sends the area's values. note_key tells the visitor which
+# preset to choose and what to change.
 # short is the part after /s/ in the area's short link (src/lib/short-links.mjs), for an area that is not the
 # country's first; it stays once it is out.
 # Region commands draw the area's Regions block on the page: `region put <name>` starts a tree, `region put <name>
@@ -98,9 +102,12 @@
   country: DE
   name: Mecklenburg-Vorpommern
   preset: eu-uk-narrow
+  radio:
+    spreading_factor: 9
+  note_key: area_note_de_mv
   group: de-mesh-mvp
-  source: https://t.me/mesh_mvp
-  last_checked: "2026-11-29"
+  source: https://t.me/mesh_mvp/6697
+  last_checked: "2026-12-08"
   firmware: "1.10"
   changes:
     - device: repeater

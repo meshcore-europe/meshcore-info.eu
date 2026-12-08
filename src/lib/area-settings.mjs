@@ -1,6 +1,13 @@
 // Shared by the recommended settings (/guides/settings/) and the country pages (/country/<cc>/).
 import { t } from './site.mjs';
 
+// An area's radio: its preset, with the values its local group set by hand instead (radio in data/areas.yaml).
+// changed holds the preset's own value of each of them, which the page shows beside the area's.
+export const areaRadio = (p, a) => {
+  const own = (a && a.radio) || {};
+  return { ...p, ...own, changed: Object.fromEntries(Object.keys(own).map((k) => [k, p[k]])) };
+};
+
 // The commands the USB block sends for an area: the preset, then the repeater's changes.
 export const usbCommands = (p, a) => [`set radio ${p.frequency},${p.bandwidth},${p.spreading_factor},${p.coding_rate}`,
   ...((a && a.changes) || []).filter((c) => c.device === 'repeater' && c.commands).flatMap((c) => c.commands)];

@@ -2,13 +2,16 @@
 // The settings of one radio preset on /guides/settings/.
 import { t } from '../lib/site.mjs';
 const { lang, preset: p, firmware } = Astro.props;
+// A value the local group set by hand shows the preset's own value beside it.
+const changed = p.changed || {};
+const was = (k) => k in changed ? t(lang, 'area_radio_preset_value').replace('{value}', changed[k]) : null;
 ---
 <dl class="area-preset">
   <dt>{t(lang, 'area_preset')}</dt><dd><strong>{p.name}</strong></dd>
-  <dt>{t(lang, 'presets_frequency')}</dt><dd class="mono">{p.frequency}</dd>
-  <dt>{t(lang, 'presets_bandwidth')}</dt><dd class="mono">{p.bandwidth}</dd>
-  <dt>{t(lang, 'presets_sf')}</dt><dd class="mono">{p.spreading_factor}</dd>
-  <dt>{t(lang, 'presets_cr')}</dt><dd class="mono">{p.coding_rate}</dd>
+  <dt>{t(lang, 'presets_frequency')}</dt><dd class="mono">{p.frequency}{was('frequency') && <Fragment> <span class="was">({was('frequency')})</span></Fragment>}</dd>
+  <dt>{t(lang, 'presets_bandwidth')}</dt><dd class="mono">{p.bandwidth}{was('bandwidth') && <Fragment> <span class="was">({was('bandwidth')})</span></Fragment>}</dd>
+  <dt>{t(lang, 'presets_sf')}</dt><dd class="mono">{p.spreading_factor}{was('spreading_factor') && <Fragment> <span class="was">({was('spreading_factor')})</span></Fragment>}</dd>
+  <dt>{t(lang, 'presets_cr')}</dt><dd class="mono">{p.coding_rate}{was('coding_rate') && <Fragment> <span class="was">({was('coding_rate')})</span></Fragment>}</dd>
   {p.path_hash_size && <Fragment><dt>{t(lang, 'area_path_hash')}</dt><dd class="mono">{p.path_hash_size} {t(lang, 'area_bytes')}</dd></Fragment>}
   {firmware && <Fragment><dt>{t(lang, 'area_firmware')}</dt><dd class="mono">{firmware} {t(lang, 'area_or_newer')}</dd></Fragment>}
 </dl>

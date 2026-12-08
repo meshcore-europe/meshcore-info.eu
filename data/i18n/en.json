@@ -664,6 +664,8 @@
   "area_preset": "Radio preset",
   "area_note_es_centro": "For the Comunidad de Madrid and the parts of Castilla-La Mancha and Castilla y León between the Sierra de Guadarrama and the Montes de Toledo. The local group chose es-centro as the default region from 1 December 2026.",
   "area_note_de_hh": "Hamburg and its surroundings use SF7 since 6 December 2026. The app has no preset for Hamburg, so choose Netherlands: it has the same values. On a weak link you can use CR8 instead of CR5.",
+  "area_note_de_mv": "Mecklenburg-Vorpommern uses SF9 since 1 December 2026, because its repeaters are few and far apart. The app has no preset for it, so choose EU/UK (Narrow) and set the spreading factor to 9 by hand.",
+  "area_radio_preset_value": "preset: {value}",
   "area_note_pt_bridges": "Portugal runs on both presets, and bridges carry all MeshCore traffic between them. Portugal 433 needs a board with a 433 MHz radio.",
   "area_path_hash": "Path hash (set by the preset)",
   "area_bytes": "bytes",
