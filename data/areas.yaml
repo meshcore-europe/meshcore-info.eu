@@ -75,6 +75,24 @@
   preset: eu-uk-narrow
   source: https://api.meshcore.nz/api/v1/config
   last_checked: "2026-11-29"
+- id: hamburg
+  short: de-hh
+  country: DE
+  name: Hamburg
+  preset: netherlands
+  note_key: area_note_de_hh
+  group: de-hansemesh
+  source: https://hansemesh.de/neues/sf7-umstellung-hamburg-6-dezember/
+  last_checked: "2026-12-03"
+  firmware: "1.10"
+  changes:
+    - device: repeater
+      key: area_change_de_hh_regions
+      commands:
+        - region put hansemesh
+        - region put de-hh
+        - region put de-nord
+        - region save
 - id: mecklenburg-vorpommern
   short: de-mv
   country: DE

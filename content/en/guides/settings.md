@@ -90,6 +90,9 @@ Groups in Hamburg and Kiel tested SF7 on 14 November 2026, and the MeshCore
 Analyzer measured it. Observers that switched to SF7 spent less time receiving.
 The share of connections that held stayed within the spread of ordinary days.
 The [results](https://meshcore-analyzer.eu/#sf7-hamburg-results) are in German.
+The repeater operators of HanseMesh then voted 16 to 2 for SF7. Hamburg and its
+surroundings
+[use it since 6 December 2026](https://hansemesh.de/neues/sf7-umstellung-hamburg-6-dezember/).
 
 **Try less traffic first.** The settings under
 [keep traffic down](#traffic) cost no range. Move to a new preset with

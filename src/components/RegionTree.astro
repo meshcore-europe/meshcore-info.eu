@@ -49,18 +49,20 @@ const name = (code) => {
 const byName = [...new Map(regions.flatMap((x) => x.inside || []).map((d) => [d.code, d])).values()]
   .sort((a, b) => a.name.localeCompare(b.name, 'pt'));
 const districtList = [...byName.filter((d) => !d.code.includes('-ilha-')), ...byName.filter((d) => d.code.includes('-ilha-'))];
+// A group can give its regions next to each other, without one above the others (HanseMesh).
+const flat = trees.length > 1 && trees.every((node) => !node.children.length);
 const ctx = { cc, map: MAP, name, regions, bands, districts: districtList };
 const putLines = generalPuts(general);
 const defLine = generalDef(general);
 const isTown = (line) => line.startsWith('region put YOUR_CITY ');
 ---
 <div class="regions" data-regions data-map={MAP}>
-  <h4>{r('title')}</h4>
-  <p>{r('body')}</p>
+  <h4>{flat ? t(lang, 'cli_group_regions') : r('title')}</h4>
+  <p>{r(flat ? 'body_flat' : 'body')}</p>
   {baseline && <p>{t(lang, baseline.note_key)}</p>}
   {trees.map((node) => <RegionBox lang={lang} node={node} ctx={ctx} />)}
   <p class="meta">{r('map_body')}</p>
-  <p>{r('nesting')} <a href={`/${lang}/guides/resilient/#gate`}>{r('nesting_link')}</a></p>
+  {!flat && <p>{r('nesting')} <a href={`/${lang}/guides/resilient/#gate`}>{r('nesting_link')}</a></p>}
   {!own && (
     <Fragment>
       <p class="ph-hint">{r(districts ? 'cmd_hint_district' : regions.length ? 'cmd_hint' : 'cmd_hint_town')}</p>

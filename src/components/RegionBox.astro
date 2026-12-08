@@ -1,7 +1,7 @@
 ---
 // One region of the Regions block on /guides/settings/ as a box, with the regions inside it as boxes inside it
 // (src/lib/region-tree.mjs builds the tree). A region shows its name, its code and a link to it on the MeshCore
-// Analyzer's map; the root links to the map itself. YOUR_PROVINCE is the province picker, YOUR_CITY the town field
+// Analyzer's map; Europe links to the map itself. YOUR_PROVINCE is the province picker, YOUR_CITY the town field
 // and YOUR_BAND the radio preset picker (web/js/regions.js fills the commands from them). YOUR_DISTRICT is the district
 // picker and YOUR_REGION the macro region picker, each on its own: a macro region's border does not follow the
 // districts, so a district does not tell which macro region a repeater is in. The box gets class r0 to r3 by depth,
@@ -18,7 +18,7 @@ const label = name(node.code);
 ---
 <div class={`rbox r${level}`}>
   {node.kind === 'region' && (
-    <div class="rhd">{label && <b>{label}</b>}{label && ' '}<code>{node.code}</code><a href={depth ? at(node.code) : map}>{r('map')}<span class="vh"> {r('map_label')}</span></a></div>
+    <div class="rhd">{label && <b>{label}</b>}{label && ' '}<code>{node.code}</code><a href={depth || !['eu', 'europe'].includes(node.code) ? at(node.code) : map}>{r('map')}<span class="vh"> {r('map_label')}</span></a></div>
   )}
   {node.kind === 'band' && (
     <div class="rhd">
