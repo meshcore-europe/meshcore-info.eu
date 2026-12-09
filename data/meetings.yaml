@@ -165,3 +165,18 @@
   timezone: Europe/Berlin
   repeat: monthly
   last_checked: 2026-12-05
+
+- id: obr-hoegaarden-2026-12
+  who: Oost Brabantse Radioamateurs
+  link: "https://www.uba.be/nl/node/4285"
+  country: BE
+  name: Voordracht MeshCore met workshop
+  join:
+    - kind: in_person
+      place: "Hoegaarden, Jeugdhuis De Klup, Tiensestraat 43"
+      location: { lat: 50.776, lon: 4.894 }
+  languages: [nl]
+  date: 2026-12-12
+  time: "15:00"
+  timezone: Europe/Brussels
+  last_checked: 2026-12-09
