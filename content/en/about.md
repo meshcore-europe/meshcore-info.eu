@@ -86,9 +86,23 @@ Your first message to a contact goes out as a *flood*. Every repeater that
 hears it passes it on once, and adds its own short ID on the way. The reply
 carries that list of IDs back. From then on your messages to that contact
 follow the recorded route, and only the repeaters on it send. When the route
-breaks, the app floods again.
+breaks, the app floods again. Each direction has a route of its own, so
+your messages and the replies can pass different repeaters.
 
-Messages to a channel have no single address, so they always flood.
+The receiver confirms each direct message. On a first message the
+confirmation travels with the route and floods back. After that it follows
+the route back. Your app marks a message as arrived only when the confirmation
+reaches you. So the other person may have read it while your app still
+waits. Then the confirmation got lost, or the way back was too weak.
+
+Adverts play no part in routing. Repeaters pass floods and follow routes
+without having heard a single advert. An advert, or a QR code, only adds you
+to someone's contacts. They need your public key to send you a direct message.
+
+Messages to a channel have no single address, so they always flood. Nobody
+confirms them: you do not see who received one, and a node out of range misses
+it for good. Only a [room server](#roles) keeps posts for later.
+
 Repeaters remember what they recently passed on and drop copies that arrive
 again by another route. A message can cross up to 64 repeaters, or 32 where the preset uses 2-byte
 IDs.
@@ -107,6 +121,10 @@ has that key:
   Anyone who knows the name can join, so treat them as public too.
 - **Private channels** use a random key that you share yourself, for example
   as a QR code.
+
+The sender's name in a channel message is plain text. Nothing checks it, so
+anyone with the key can write under any name. A direct message is signed with
+the sender's key, so there you know who wrote it.
 
 Adverts are signed but not encrypted. Your node's name, and its position if
 you share it, are visible to everyone in range. Pick a name that says no more

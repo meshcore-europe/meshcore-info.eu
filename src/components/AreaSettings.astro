@@ -29,7 +29,7 @@ const others = COVERED.filter((cc) => !countries.includes(cc)).sort((a, b) => co
 const picks = [...countries, ...others].sort((a, b) => country(a).localeCompare(country(b)));
 // Where a country on the map links to: its one area, its country heading, or its line in the EU/UK list.
 const target = (cc) => {
-  const own = areas.filter((a) => a.country === cc && !map.provinces[a.id]);
+  const own = areas.filter((a) => a.country === cc && !map.provinces[a.id] && !a.inside);
   // A country area on EU/UK (Narrow) without changes (Germany, around Hamburg and Mecklenburg-Vorpommern) keeps its colour.
   const plain = own[0] && own[0].preset === fallback.id && !own[0].also_preset && !own[0].changes && !own[0].radio;
   if (own.length) return { href: `#area-${own[0].id}`, preset: [own[0].preset, own[0].also_preset].filter(Boolean).map((id) => presets[id].name).join(', '), kind: plain ? 'eu' : 'own' };

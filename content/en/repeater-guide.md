@@ -220,6 +220,16 @@ with it also reads the repeater's sensors, and changes nothing. It starts
 empty, and then nobody can use it. The 3 passwords have to differ from each
 other.
 
+**Keep adverts few.** A repeater routes without adverts. Its adverts only
+put it in other people's contact lists. A flood advert spreads like a first
+message: every repeater that hears it sends it again, up to 8 hops by default.
+A repeater sends one every 47 hours by default. Turn it off with
+`set flood.advert.interval 0`, unless your [local group](/community/) asks for
+it. If you keep it, 168 hours is the longest interval. A zero-hop advert
+reaches only nodes in direct range and costs one transmission. A new repeater
+sends one every 2 minutes until you save a setting. To keep them,
+set `advert.interval` between 60 and 240 minutes.
+
 **Pick a name.** Name it the way your local group names its repeaters.
 Without a group, put the country, the place and a short name in it, such as
 `DE-63477-MUF1`. Other operators then see where the repeater is. A name

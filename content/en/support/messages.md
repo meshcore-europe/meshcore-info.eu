@@ -21,6 +21,13 @@ a learned route, which no region check stops. Ask your
 [local group](/community/) which regions the repeaters around you hold, and
 check [the settings for your area](/guides/settings/#traffic).
 
+**It arrives, and the confirmation does not.** The other person read your
+message, and your app still waits. The way back can be weaker than the way
+there. On a first message, the receiver's app floods the confirmation in its
+own region. When your regions differ and no repeater holds both, the
+confirmation never reaches you. Agree on one region with your contact, or ask
+your [local group](/community/) which one to use.
+
 **It worked before and stopped.** A message to a known contact follows the
 route it learned. When a repeater on that route goes away, the message gets
 lost on the way. Reset the path to that contact in the app, so the next message

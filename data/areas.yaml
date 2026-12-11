@@ -17,6 +17,8 @@
 # YOUR_PROVINCE where the visitor picks a province and YOUR_CITY where they type their town; `region default
 # <name>` (firmware 1.15) names a region from the lines above it. At most 32 regions, 30 characters per code.
 # An area without region commands shows the general tree: Europe, the country, a province, a town.
+# inside is the id of the area this one lies in, for an area too small for the settings map (a district): the map
+# draws and links the area around it, and the page lists this one under its country.
 - id: czechia
   country: CZ
   name: Czechia
@@ -116,6 +118,26 @@
         - region put eu
         - region put de eu
         - region put de-mv de
+        - region put YOUR_CITY de-mv
+        - region save
+- id: mecklenburgische-seenplatte
+  short: de-mse
+  country: DE
+  name: Mecklenburgische Seenplatte
+  inside: mecklenburg-vorpommern
+  preset: eu-uk-narrow
+  note_key: area_note_de_mv_mse
+  group: de-msemesh
+  source: https://matrix.to/#/#msemesh:matrix.org
+  last_checked: "2026-12-11"
+  firmware: "1.10"
+  changes:
+    - device: repeater
+      key: area_change_de_mv_mse_regions
+      commands:
+        - region put de
+        - region put de-mv de
+        - region put de-mv-mse de-mv
         - region put YOUR_CITY de-mv
         - region save
 - id: hungary

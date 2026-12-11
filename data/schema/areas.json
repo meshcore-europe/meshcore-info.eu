@@ -23,6 +23,7 @@
         },
         "additionalProperties": false
       },
+      "inside": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
       "group": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
       "note_key": { "type": "string", "pattern": "^area_note_[a-z0-9_]+$" },
       "source": { "type": "string", "pattern": "^https://" },
