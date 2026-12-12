@@ -22,13 +22,13 @@ The settings in the tables come from what the firmware does. Not every one
 has stopped a flood on a real mesh yet.
 
 {{< callout type="warning" >}}
-Some settings on this page need the DMC firmware. Stock **MeshCore** 1.18.0
+Some settings on this page need the DMC firmware. Stock **MeshCore** 1.19.0
 has regions, the hop limits `flood.max.*`, loop detection and the duty
 cycle. The packet filter, the rules that let your repeater drop junk, comes
 with the **DMC firmware** from
 [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). So do
 duty-cycle gating and the companion filter. This page follows the DMC
-1.18.0 dev build `ecfb2d4` of 19 October 2026; the
+1.19.0.1 dev build of 5 December 2026 (`99e4f96`); the
 [packet filter](/guides/filter/#firmware) page says where to get it.
 {{< /callout >}}
 
@@ -49,7 +49,7 @@ changes names, keys and paths, so no single rule stops the flood.
 | What you see | What it is | What helps |
 | --- | --- | --- |
 | Many new nodes with random names, each with a new key | Fake adverts | `filter rate 04 5 60` passes 5 adverts a minute. `filter advert` does not help: every advert comes from a [new key](#forged). |
-| Messages with unreadable text from made-up senders, often dated more than a year ago | Channel spam | `filter malformed on` drops them on Public. `filter age 60` drops the old-dated ones on Public and on [watched channels](/guides/filter/#settings). |
+| Messages with unreadable text from made-up senders, often dated more than a year ago | Channel spam | `filter malformed on` drops them on Public. `filter age 60` drops the old-dated ones on Public and on [watched channels](/guides/filter/#settings), and the ones dated ahead too. |
 | Up to 200 direct messages a minute to nodes that do not exist, and no acknowledgements back | A flood of direct messages | `filter rate 02 5 60`. Your app does not show these messages; an observer does. |
 | Bursts of requests from one node to dozens of others | Request spam | With `filter on`, the packet filter passes 5 requests a minute. |
 | A message comes back 10 to 20 minutes later, with nearly the same path | Replay: a copy sent again | A repeater remembers the last 160 packets it saw, so on a busy mesh a later copy passes again. `filter age` drops a group message older than you allow. |
@@ -129,7 +129,10 @@ get dc.gate.status
 {{< dc-gate >}}
 
 What it drops does not show in `filter stats`. When the repeater is quiet
-again, the regions come back, innermost first.
+again, the regions come back, innermost first. That starts below 25%: the
+35% threshold minus a margin of 10. Change them with `set dc.gate.thresh`
+and `set dc.gate.hyst`. Keep the margin below the threshold, or the regions
+never come back. On a 1% sub-band, a threshold of 10 to 15 fits better.
 
 ## See a flood {#see}
 

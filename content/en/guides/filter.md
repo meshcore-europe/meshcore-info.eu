@@ -18,9 +18,9 @@ The packet filter is part of the **DMC repeater firmware**, the repeater
 build of [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Stock
 MeshCore has no packet filter; it has `region denyf *` and
 `set flood.max.unscoped`, on the [CLI commands](/guides/cli/) page. This
-guide follows the 1.18.0 dev build `ecfb2d4` of 19 October 2026. The stable
-1.17.1 build has the hop, rate, channel, hash and malformed filters only. It
-also has no dry-run.
+guide follows the 1.19.0.1 dev build of 5 December 2026 (`99e4f96`). The
+stable 1.19.0 build has no `filter snr`, no `filter allow` and no private
+channels on the watch list.
 {{< /callout >}}
 
 ## What the filter does {#what}
@@ -34,10 +34,13 @@ requests to and from your own contacts pass too. It can drop:
   packet type;
 - more packets of one type than you allow per minute;
 - an advert from a node that already advertised in the last hours;
+- floods it heard too faintly to matter;
 - messages on a channel you block;
 - everything that came through one repeater you block;
-- group messages from one sender or with one word, or only some of them;
-- group messages that are broken, or older than you allow.
+- group messages from one sender or with one word or pattern, or only some
+  of them;
+- group messages that are broken, or dated further back or ahead than you
+  allow.
 
 The filter is **off** until you switch it on. You set it with commands. Type
 them over USB in the [serial console](/firmware/console/) on this site. Or
@@ -117,6 +120,12 @@ filter channel add #bot
 
 Your repeater still hears the channel. It no longer passes it on to other
 repeaters and companions (the nodes people message from). Up to 16 channels.
+A channel name starts with `#`, or is `Public`.
+
+Channels share a 1-byte hash, so about 1 channel in 256 has the same one as
+`#bot`. The filter also checks the channel key, so those other channels
+still pass. `filter channel add hash #bot` blocks on the hash alone, and so
+drops the other channels too.
 
 ### Slow one sender down {#sender}
 
@@ -131,11 +140,20 @@ Bob's messages on the Public channel and `#test` now pass once a minute; the
 rest is dropped. The filter matches the name in the message, so a sender who
 renames gets past it.
 
+A rule that catches too much, such as `filter sender add *` for everyone,
+can leave one sender out:
+
+```text
+filter allow add PA1XYZ Public
+```
+
+PA1XYZ now passes every sender and text rule on Public. Up to 8 exceptions.
+Leave out the channel for every channel the rules read.
+
 ### Block one repeater upstream {#path}
 
 When the junk comes in through one repeater, block its prefix: the first
-part of its ID, in hexadecimal (hex). This needs the 1.18 dev build; 1.17.1
-has no path filter.
+part of its ID, in hexadecimal (hex).
 
 ```text
 filter path add a1b2
@@ -168,14 +186,16 @@ numbers with the firmware's names, such as `TXT_MSG` and `GRP_TXT`:
 | `filter dryrun on` / `off` | Count drops but still pass everything on. | off |
 | `filter hops <type> <max>` | Drop a type that already passed this many repeaters, 0 to 64. | 32 for group messages, 8 for the rest |
 | `filter rate <type> <limit> <secs> [soft]` | Pass at most `limit` of a type per `secs`. With `soft`, passing tapers off from `soft` to `limit`. `0` turns the limit off. | 20 per 60 s for direct and group messages, 10 for adverts, 5 for the rest |
-| `filter advert <hours>` | Pass each node's advert once per this many hours, up to 720. | 0 (off) |
-| `filter channel add <#name>` | Stop passing on a channel. | none |
+| `filter advert <hours>` | Pass each node's advert once per this many hours, up to 720. `filter advert clear` forgets which nodes already passed. | 0 (off) |
+| `filter snr <dB>` / `off` | Do not pass on a flood heard below this signal-to-noise ratio, -30 to 20. | off |
+| `filter channel add <#name>` | Stop passing on a channel. `filter channel add hash <#name>` blocks every channel with the same hash. | none |
 | `filter path add <hex>` | Drop everything that came through a repeater with this prefix, 2 to 8 hex digits. | none |
 | `filter sender add <name> [secs] [prob]` | Drop group messages from a sender, on Public and watched channels. `Bot*` matches every name that starts with Bot. | none |
-| `filter text add <word> [secs] [prob]` | Drop group messages that contain a word, on Public and watched channels. `^word` matches only at the start. | none |
-| `filter watch add <#name>` | Let the sender and text rules read this channel too, up to 4. Public is always read. | Public |
+| `filter text add <word> [secs] [prob]` | Drop group messages that contain a word, on Public and watched channels. `^word` matches only at the start, `word$` only at the end. | none |
+| `filter allow add <sender> [channel]` | Let a sender past every sender and text rule, up to 8. | none |
+| `filter watch add <#name>` | Let the sender and text rules read this channel too, up to 4. Public is always read. `filter watch add <name> <key>` adds a private channel by its key, in hex. | Public |
 | `filter malformed on` / `off` | Drop Public messages that are empty, broken or dated more than a week off (the date check waits until the clock is set). | off |
-| `filter age <minutes>` / `off` | Drop group messages older than this, on Public and watched channels, 1 to 10080. | off |
+| `filter age <minutes>` / `off` | Drop group messages dated further back or ahead than this, on Public and watched channels, 1 to 10080. | off |
 | `filter hash <bytes>` | Drop packets with a shorter path ID than this, 1 to 3. | 1 |
 | `filter reset` | Put every setting back to its default. | |
 
@@ -185,12 +205,20 @@ In sender and text rules, `secs` lets one message per that many seconds pass.
 sender and 8 text rules. Names and words are case-sensitive; a name is up to
 15 characters, a word up to 23.
 
+A name or word can be a pattern. `[0-9]` matches one digit, `{2,4}` repeats
+what comes before it 2 to 4 times, and `a|b` matches either. `.{0,6}` matches
+up to 6 of any character. So `Bot[0-9]{2,4}` catches Bot12, Bot123 and Bot1234.
+A pattern cannot hold a space: the repeater splits a command at every space.
+Use `.{1}` for one, as in `buy.{1}now`.
+
 Two settings drop more than you may expect:
 
 - `filter hash 2` drops nearly all traffic. Nodes send 1-byte path IDs by
   default.
 - `filter age` trusts your repeater's clock. Set it with `clock sync` from the
-  app, check it with `clock`, and start generous: `filter age 60`.
+  app, check it with `clock`, and start generous: `filter age 60`. A repeater
+  you cannot reach can take its time from the adverts it hears, with
+  `clock mesh on`.
 
 Every setting is kept after a reboot.
 
@@ -203,8 +231,8 @@ Every setting is kept after a reboot.
 ```
 
 `filter stats <topic>` shows the detail for one setting. The topics are
-`hops`, `rate`, `channel`, `hash`, `malformed`, `advert`, `path`, `sender`,
-`text` and `age`. `filter stats top` shows the first byte of the node IDs
+`hops`, `rate`, `channel`, `hash`, `malformed`, `advert`, `snr`, `path`,
+`sender`, `text`, `allow` and `age`. `filter stats top` shows the first byte of the node IDs
 behind the most drops. Many nodes share that byte.
 `filter stats air` shows the airtime your repeater saved by not passing these
 packets on.
