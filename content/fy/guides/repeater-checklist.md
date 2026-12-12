@@ -5,62 +5,66 @@ description: 'In kontrôlelist foar in MeshCore-repeater foardatsto him op in da
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '5bbc2cbe'
-  seeded: '2026-11-21'
+  source_hash: '75e42dba'
+  seeded: '2026-12-12'
   fields: {title: 'e982ea2f', lead: '664a2839', description: '01f56863'}
-  sections: ['d512dacf', '4d357087', '75706984', '8a484df5', '33fd8c68']
-  blocks: ['d512dacf', 'a7ba4c46', '6a427551', '2f0a8827', '2bda1638', '589c7b4f', '5fedefb7', 'e12f330e', 'd6d0b21c']
+  sections: ['916da04d', 'fa59a622', '4a833bd1', '21c7dea3', 'b0bca495']
+  blocks: ['916da04d', 'a7ba4c46', '138f2416', '2f0a8827', '88fd1f4a', '589c7b4f', '24e580b9', 'e12f330e', 'f9d29fc2']
 ---
 
 In repeater op in dak is dreech te berikken, dus kontrolearje him wylst er noch
-op dyn buro stiet. De [repeaterhantlieding](/repeater-guide/) leit elke stap út.
-De wearden, lykas de preset en de hoplimiten, komme út de
-[ynstellings foar dyn gebiet](/guides/settings/). Typ de kommando's fia USB,
-bygelyks yn de [seriële konsole](/firmware/console/). Dizze list folget
-MeshCore firmware v1.18.0.
+op dyn buro stiet. De [hantlieding foar repeaters](/repeater-guide/) leit elke
+stap út. De wearden, lykas de preset en de hop-limiten, komme út de
+[ynstellingen foar dyn gebiet](/guides/settings/). Typ de kommando's fia USB,
+bygelyks yn de [seriële konsole](/firmware/console/). Dizze list giet út fan
+MeshCore firmware 1.19.0.
 
 ## Foardatsto begjinst {#start}
 
 - [ ] De [dekkingskaarten](/map/) of dyn [pleatslike groep](/community/) sizze
       dat it gebiet in repeater nedich hat. Sjoch [Hasto der ien nedich?](/repeater-guide/#need)
-- [ ] De eigener fan it plak hat ynstimd, en do kinst by de repeater komme
-      foar ûnderhâld.
-- [ ] Batterij en paniel binne berekkene op de slimste wintermoanne. Sjoch
-      [Enerzjy en sinnepanielen berekkenje](/repeater-guide/#power).
+- [ ] De eigner fan it plak hat ynstimd, en do kinst foar ûnderhâld
+      by de repeater komme. Sjoch [In repeater op dyn gebou](/guides/host-a-repeater/).
+- [ ] De accu en it paniel binne berekkene op de slimste wintermoanne. Sjoch
+      [Stroom en sinnepanielen berekkenje](/repeater-guide/#power).
 
 ## Oan dyn buro, fia USB {#usb}
 
-- [ ] Op it board stiet de **Repeater**-firmware: `ver` lit de ferzje sjen. Sjoch
-      [Ynstelle](/repeater-guide/#config).
+- [ ] Op it board draait de **Repeater**-firmware: `ver` lit de ferzje sjen. Sjoch
+      [Stel him yn](/repeater-guide/#config).
 - [ ] Op in nRF52-board stiet `OTAFIX` yn it antwurd op `get bootloader.ver`.
-      Sjoch [Oer de loft bywurkje](/repeater-guide/#update).
+      Sjoch [Wurkje him by oer de loft](/repeater-guide/#update).
 - [ ] `get radio` lit de preset fan dyn gebiet sjen.
 - [ ] `get dutycycle` lit 10 sjen. Sjoch [Duty cycle](/repeater-guide/#duty-cycle).
-- [ ] `get tx` plus de winst fan dyn antenne bliuwt binnen 500 mW e.r.p. Sjoch
+- [ ] `get tx` plus de gain fan dyn antenne bliuwt binnen 500 mW e.r.p. Sjoch
       [Fermogen: e.r.p. en dyn antenne](/repeater-guide/#erp).
-- [ ] It adminwachtwurd is net mear `password`.
+- [ ] It admin-wachtwurd is net mear `password`.
 - [ ] `get guest.password` lit in wachtwurd sjen.
-- [ ] `get name` lit de namme sjen dy't dyn pleatslike groep foar har repeaters brûkt.
+- [ ] `get name` lit de namme sjen dy't dyn pleatslike groep foar har repeaters
+      brûkt.
 - [ ] `get lat` en `get lon` litte de posysje fan it plak sjen.
-- [ ] `get owner.info` lit sjen hoe't oare operators dy berikke.
+- [ ] `get owner.info` lit sjen hoe't oare behearders dy berikke.
 - [ ] `region` lit de regio's fan dyn gebiet sjen. `get flood.max.advert` en
-      `get flood.max.unscoped` litte de hoplimiten sjen. Sjoch
+      `get flood.max.unscoped` litte de hop-limiten fan it gebiet sjen. Sjoch
       [Hâld it ferkear leech](/guides/settings/#traffic).
 - [ ] Do hast de privee kaai út `get prv.key` op in feilich plak bewarre.
-- [ ] `clock` lit de tiid fan no sjen, yn UTC.
-- [ ] By sinne-enerzjy lit `powersaving` `on` sjen.
+- [ ] `clock` lit de aktuele tiid sjen, yn UTC.
+- [ ] Op sinnestroom lit `powersaving` de wearde `on` sjen.
 
 ## Op it dak {#roof}
 
 - [ ] De antenne sit fêst foardat de repeater stroom krijt.
-- [ ] De antenne stiet rjocht oerein boppe op de mêst, frij fan metaal. Sjoch
+- [ ] De antenne stiet rjocht oerein boppe op de mêst, fuort fan metaal. Sjoch
       [Montearje](/guides/antenna/#mounting).
-- [ ] Elke ferbiner bûtendoar is ôfdichte, en de kabel hat in druplus.
-- [ ] De behuzing is ticht, mei in fentilaasje- of ôfwetteringsgat. Sjoch
+- [ ] Elke connector bûten is ôfdicht, en de kabel hat in driplus.
+- [ ] De behuzing is ticht, mei in fentilaasje- of ôfwetteringsgatsje. Sjoch
       [Hardware](/repeater-guide/#hardware).
+- [ ] In label op it kastje seit hoe't minsken dy berikke, mei de keppeling
+      `meshcore-info.eu/found`. Dêr lêst in finder
+      [wat it kastje is](/found-a-repeater/).
 
 ## Foardatsto fuortgiest {#leave}
 
 - [ ] Op ôfstân berikt dyn companion de repeater yn de app.
-- [ ] Do hast `advert` stjoerd, sadat nodes yn de hiele mesh de repeater leare kennen.
+- [ ] Do hast `advert` stjoerd, sadat nodes yn de hiele mesh de repeater kennen leare.
 - [ ] Dyn [pleatslike groep](/community/) wit dat er draait.

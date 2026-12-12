@@ -1,7 +1,7 @@
 ---
 title: Nieuws
 lead: Wat er veranderd is in MeshCore en op de mesh in heel Europa.
-description: Nieuws over firmware, tools en community's rond MeshCore in Europa.
+description: Nieuws over firmware, tools en communities rond MeshCore in Europa.
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai

@@ -5,20 +5,20 @@ description: Paleisk meshcoretomqtt Raspberry Pi ar kitame kompiuteryje ir per U
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e0f7daa0'
-  seeded: '2026-11-02'
+  source_hash: '6ea21cd5'
+  seeded: '2026-12-12'
   fields: {title: 'fd2dd667', lead: 'fa0c29ce', description: 'ed719ece'}
-  sections: ['af5761f3', 'dca6b13e', '06316a22', '61b943e5', '55d5754a']
-  blocks: ['af5761f3', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', 'b3d5ca4d', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
+  sections: ['b9f2aee4', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
+  blocks: ['b9f2aee4', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
 ---
 
-Kartotuvas yra mazgas, kuris perduoda žinutes toliau. Nori matyti jo srautą MQTT
-brokeryje: savo, skirtame prietaisų skydeliui ar duomenų bazei, arba
-[MeshCore Analyzer](https://meshcore-analyzer.eu/) brokeryje. O gal tavo kartotuvas neturi
-savo Wi-Fi, bet šalia jo stovi Raspberry Pi ar serveris.
-Bendruomenės įrankis [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt) yra tiltas:
-jis siunčia srautą iš to kompiuterio. Tavo kartotuvas ir toliau persiunčia žinutes,
-nes tiltas tik skaito tai, ką kartotuvas registruoja per USB.
+Retransliatorius yra mazgas, kuris perduoda žinutes toliau. Nori, kad jo srautas patektų į MQTT
+brokerį: į savo, skirtą prietaisų skydeliui ar duomenų bazei, arba į
+[MeshCore Analyzer](https://meshcore-analyzer.eu/) brokerį. O gal tavo retransliatorius
+neturi savo Wi-Fi, bet šalia jo stovi Raspberry Pi ar serveris.
+[meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), bendruomenės įrankis,
+yra tiltas: jis siunčia srautą iš to kompiuterio. Tavo retransliatorius
+toliau retransliuoja, nes tiltas tik skaito, ką retransliatorius rašo į žurnalą per USB.
 
 ## Ko tau reikia {#need}
 
@@ -38,7 +38,7 @@ kompiliavimo nustatymuose pridėk šią vėliavėlę:
 
 ## Diegimas {#install}
 
-Prijunk kartotuvą prie kompiuterio ir tame kompiuteryje paleisk meshcoretomqtt
+Prijunk retransliatorių prie kompiuterio, tada tame kompiuteryje paleisk meshcoretomqtt
 diegimo scenarijų:
 
 ```text

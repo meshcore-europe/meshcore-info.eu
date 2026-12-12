@@ -7,7 +7,7 @@ description: "Run meshcoretomqtt on a Raspberry Pi or another computer to send w
 A repeater is a node that passes messages on. You want its traffic on an MQTT
 broker: your own for a dashboard or a database, or the
 [MeshCore Analyzer](https://meshcore-analyzer.eu/)'s. Or your repeater has no
-Wi-Fi of its own, but a Raspberry Pi or a server stands next to it.
+Wi-Fi of its own, but a Raspberry Pi or a server sits next to it.
 [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), a community tool,
 is the bridge: it sends the traffic from that computer. Your repeater keeps
 repeating, because the bridge only reads what it logs over USB.
@@ -30,8 +30,8 @@ added to your board's build:
 
 ## Install {#install}
 
-Plug the repeater into the computer, then run the install script of
-meshcoretomqtt on that computer:
+Plug the repeater into the computer, then run meshcoretomqtt's
+install script on that computer:
 
 ```text
 curl -fsSL https://raw.githubusercontent.com/Cisien/meshcoretomqtt/main/install.sh | sudo bash

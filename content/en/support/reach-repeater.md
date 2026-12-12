@@ -21,7 +21,7 @@ A repeater has no Bluetooth. You reach it over the mesh or over a cable:
    - As a **guest**, with the guest password, or with none when it has none.
      You read its status and its neighbours.
    - With the **read-only password**, when its owner set one. You also read
-     its sensors. A repeater has this password since 1.19.
+     its sensors. Repeaters have had this password since 1.19.
    - As an **admin**, with the admin password. You also change its settings.
      See [manage a repeater](/support/manage-repeater/).
 3. Once you are in, ask for its status: its battery, how long it has been up,
@@ -42,8 +42,8 @@ which hop is weak.
 ## It does not answer {#fails}
 
 - **The password is wrong.** A repeater does not answer a wrong password at
-  all, so it looks like it is out of reach.
-- **It is out of reach.** See
+  all, so it looks as if it is out of range.
+- **It is out of range.** See
   [no nodes or contacts](/support/no-nodes/#reach) for how to find a
   repeater in range.
 - **The route to it broke.** Reset the path to the repeater in the app, so the

@@ -47,7 +47,7 @@ the support. They all talk to a MeshCore companion.
 - [KiekR](https://kiekr.app/) is a phone app for messaging that also maps
   coverage and can upload what it hears to analysers. It is in beta: Android
   on Google Play, iPhone through TestFlight.
-- [MeshCore Open](https://github.com/zjs81/meshcore-open) is an open source
+- [MeshCore Open](https://github.com/zjs81/meshcore-open) is an open-source
   app for Android, iOS, Windows, macOS and Linux. Its web version works over
   USB only.
 - [MeshCore One](https://github.com/Avi0n/MeshCoreOne) is a native app for

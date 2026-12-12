@@ -5,11 +5,11 @@ description: 'Užtvindymai ir šlamštas MeshCore tinkle: kaip atpažinti kiekvi
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '500188ff'
-  seeded: '2026-11-02'
+  source_hash: 'f3424fe8'
+  seeded: '2026-12-12'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', '133c764a', 'a3bb5172', 'f4cc9cad', 'ace7b1ee', '89651002', 'f4dfdf59', '764c832c', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', 'e862fb9b', '0046b51f', '25f34d1d', 'c3c3ea52', '853a0f1d', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'fb79c493', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', '537d0930', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', 'ace7b1ee', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
 ---
 
 Žinutės ateina pavėluotai arba visai neateina? Public kanalas pilnas šlamšto? Tai
@@ -30,24 +30,24 @@ Lentelėse pateikti nustatymai paremti tuo, ką daro programinė įranga. Ne vis
 jie jau yra sustabdę užtvindymą tikrame tinkle.
 
 {{< callout type="warning" >}}
-Kai kuriems šio puslapio nustatymams reikia DMC programinės įrangos. Standartinėje **MeshCore** 1.18.0
-yra regionai, šuolių ribos `flood.max.*`, kilpų aptikimas ir darbo ciklas. Paketų
-filtrą, tai yra taisykles, pagal kurias tavo retransliatorius atmeta šlamštą, turi
-**DMC programinė įranga** iš
-[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Ji turi ir darbo
-ciklo ribojimą bei companion filtrą. Šis puslapis remiasi DMC
-1.18.0 kūrimo versija `ecfb2d4` (2026 m. spalio 19 d.). Kur ją gauti, rasi
-puslapyje [paketų filtras](/guides/filter/#firmware).
+Kai kuriems šio puslapio nustatymams reikia DMC programinės įrangos. Standartinėje **MeshCore** 1.19.0
+yra regionai, šuolių ribos `flood.max.*`, kilpų aptikimas ir darbo
+ciklas. Paketų filtrą (taisykles, kuriomis tavo retransliatorius atmeta šlamštą) gauni
+su **DMC programine įranga** iš
+[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Su ja gauni ir
+darbo ciklo ribojimą bei kompaniono filtrą. Šis puslapis remiasi DMC
+1.19.0.1 dev versija, išleista 2026 m. gruodžio 5 d. (`99e4f96`). Puslapyje
+[paketų filtras](/guides/filter/#firmware) rasi, kur ją gauti.
 {{< /callout >}}
 
 | Ką matai | Kas tai yra | Kas padeda |
 | --- | --- | --- |
-| Vieno mazgo užklausos retransliatoriams dieną naktį ir tinklas, kuris ištisas dienas lieka lėtas | Namų automatikos sistema arba botas, kuris per dažnai klausia retransliatorių jų būsenos | `filter on`. Tada paketų filtras praleidžia 5 užklausas per minutę. Pranešk savininkui. |
-| Kas minutę kanale tokio paties pobūdžio žinutė | Botas, kuris rašo per dažnai | [Užblokuok kanalą](/guides/filter/#channel) arba [sulėtink siuntėją](/guides/filter/#sender). Pranešk savininkui. |
-| Neįskaitomos žinutės Public ir kituose kanaluose | Mazgas su sugadinta programine įranga arba neteisingais radijo nustatymais | `filter malformed on` atmeta jas Public kanale. Pranešk savininkui. |
-| Vieno mazgo prisistatymas kas kelias minutes | Mazgas, nustatytas prisistatyti per dažnai | `filter advert 24` praleidžia kiekvieno mazgo prisistatymą kartą per dieną. `set flood.max.advert 3` išlaiko prisistatymus 3 šuolių ribose. |
-| Žinutės iš toli su regionais, kurie čia nepriklauso | Tiltas, kuris jungia tinklus per internetą | `set flood.max.unscoped 1`, o retransliatorių priskirk tik [regionams, kuriuos jis aptarnauja](/guides/settings/#traffic). |
-| Ta pati žinutė praeina vėl ir vėl, o jos kelyje tavo retransliatoriaus ID yra daugiau nei kartą | Retransliatorius, kuris keičia paketus ir persiunčia juos toliau, todėl jie sukasi kilpoje | Pagal numatytuosius nustatymus kilpų aptikimas veikia `minimal` lygiu. `set loop.detect moderate` kilpą atmeta greičiau. |
+| Vieno mazgo užklausos retransliatoriams dieną ir naktį, o mesh tinklas kelias dienas išlieka lėtas | Namų automatikos sistema arba botas, kuris per dažnai klausia retransliatorių jų būsenos | `filter on`. Tada paketų filtras praleidžia 5 užklausas per minutę. Pranešk savininkui. |
+| To paties tipo žinutės kanale kas minutę | Botas, kuris per dažnai siunčia žinutes | [Užblokuok kanalą](/guides/filter/#channel) arba [sulėtink siuntėją](/guides/filter/#sender). Pranešk savininkui. |
+| Neįskaitomos žinutės Public ir kituose kanaluose | Mazgas su sugadinta programine įranga arba netinkamais radijo nustatymais | `filter malformed on` jas atmeta Public kanale. Pranešk savininkui. |
+| Vieno mazgo skelbimas kas kelias minutes | Mazgas, kuris nustatytas per dažnai siųsti skelbimus | `filter advert 24` praleidžia kiekvieno mazgo skelbimą kartą per dieną. `set flood.max.advert 3` laiko skelbimus 3 šuolių ribose. |
+| Žinutės iš toli su regionais, kurie čia nepriklauso | Tiltas, kuris jungia mesh tinklus per internetą | `set flood.max.unscoped 1`, o savo retransliatorių priskirk tik tiems [regionams, kuriuos jis aptarnauja](/guides/settings/#traffic). |
+| Ta pati žinutė praeina vis iš naujo, o tavo retransliatoriaus ID jos maršrute pasikartoja | Retransliatorius, kuris keičia paketus ir juos persiunčia, todėl jie sukasi ratu | Kilpų aptikimas pagal nutylėjimą veikia `minimal` lygiu. `set loop.detect moderate` kilpą atmeta greičiau. |
 
 ## Tyčiniai užtvindymai {#purpose}
 
@@ -57,13 +57,13 @@ viena pati užtvindymo nesustabdo.
 
 | Ką matai | Kas tai yra | Kas padeda |
 | --- | --- | --- |
-| Daug naujų mazgų atsitiktiniais vardais, kiekvienas su nauju raktu | Netikri prisistatymai | `filter rate 04 5 60` praleidžia 5 prisistatymus per minutę. `filter advert` nepadeda: kiekvienas prisistatymas ateina su [nauju raktu](#forged). |
-| Žinutės su neįskaitomu tekstu nuo išgalvotų siuntėjų, dažnai su daugiau nei metų senumo data | Kanalų šlamštas | `filter malformed on` atmeta jas Public kanale. `filter age 60` atmeta žinutes su sena data Public kanale ir [stebimuose kanaluose](/guides/filter/#settings). |
-| Iki 200 tiesioginių žinučių per minutę neegzistuojantiems mazgams, o patvirtinimai negrįžta | Tiesioginių žinučių užtvindymas | `filter rate 02 5 60`. Tavo programėlė šių žinučių nerodo, jas rodo stebėtojas. |
-| Vieno mazgo užklausų pliūpsniai dešimtims kitų mazgų | Užklausų šlamštas | Su `filter on` paketų filtras praleidžia 5 užklausas per minutę. |
-| Žinutė grįžta po 10–20 minučių beveik tuo pačiu keliu | Pakartojimas: dar kartą išsiųsta kopija | Retransliatorius prisimena paskutinius 160 paketų, kuriuos matė, todėl užimtame tinkle vėlesnė kopija vėl praeina. `filter age` atmeta grupinę žinutę, kuri senesnė, nei leidi. |
-| Public žinutės, dar kartą išsiųstos išgalvoto siuntėjo vardu, kartais su sena data | Aido šlamštas | `filter age 60`. `filter malformed on` taip pat atmeta žinutę, kurios data skiriasi daugiau nei savaite. |
-| Žinutė kas kelias sekundes keliuose kanaluose, kaskart nauju vardu, su įprastais klausimais | Botų banga | `filter rate 05 10 60`, be to, [užblokuok kanalus](/guides/filter/#channel), kurių tavo vietovėje niekas nenaudoja. Kiekvienas vardas naujas, todėl [siuntėjų taisyklės](#forged) jos nesugauna. |
+| Daug naujų mazgų atsitiktiniais vardais, kiekvienas su nauju raktu | Netikri skelbimai | `filter rate 04 5 60` praleidžia 5 skelbimus per minutę. `filter advert` nepadeda: kiekvienas skelbimas ateina iš [naujo rakto](#forged). |
+| Žinutės su neįskaitomu tekstu iš išgalvotų siuntėjų, dažnai su daugiau nei metų senumo data | Šlamštas kanaluose | `filter malformed on` jas atmeta Public kanale. `filter age 60` atmeta žinutes su sena data Public ir [stebimuose kanaluose](/guides/filter/#settings). Jis atmeta ir žinutes su data ateityje. |
+| Iki 200 tiesioginių žinučių per minutę mazgams, kurių nėra, ir jokių patvirtinimų atgal | Tiesioginių žinučių užtvindymas | `filter rate 02 5 60`. Tavo programėlė šių žinučių nerodo. Jas parodo stebėtojas. |
+| Užklausų pliūpsniai iš vieno mazgo dešimtims kitų | Užklausų šlamštas | Su `filter on` paketų filtras praleidžia 5 užklausas per minutę. |
+| Žinutė sugrįžta po 10–20 minučių beveik tuo pačiu maršrutu | Pakartojimas: kopija, išsiųsta dar kartą | Retransliatorius įsimena 160 paskutinių paketų, kuriuos matė, todėl judriame mesh tinkle vėlesnė kopija vėl praeina. `filter age` atmeta grupės žinutę, senesnę, nei tu leidi. |
+| Žinutės iš Public kanalo, išsiųstos dar kartą išgalvoto siuntėjo vardu, kartais su sena data | Aido šlamštas | `filter age 60`. `filter malformed on` taip pat atmeta datą, kuri skiriasi daugiau nei savaite. |
+| Žinutė kas kelias sekundes keliuose kanaluose, kiekviena nauju vardu, su įprastais klausimais | Botų banga | `filter rate 05 10 60` ir [užblokuok kanalus](/guides/filter/#channel), kurių tavo apylinkėse nenaudoja. Kiekvienas vardas naujas, todėl [siuntėjo taisyklės](#forged) jos nesugauna. |
 
 ## Kas pasiteisino {#worked}
 
@@ -102,7 +102,7 @@ sugadintų žinučių patikros, kanalų blokavimas, regionai ir darbo ciklas tol
 
 ## Nustatymai bet kokiam užtvindymui {#always}
 
-Šie nustatymai galioja, kad ir kas užtvindytų tinklą:
+Šie nustatymai padeda viskam, kas mesh tinkle siunčiama flood būdu:
 
 - **Darbo ciklas 10%.** Tada tavo retransliatorius niekada nesiunčia daugiau, nei
   leidžia įstatymas, kad ir kas ateitų. Apie tai rašoma
@@ -135,8 +135,11 @@ get dc.gate.status
 
 {{< dc-gate >}}
 
-Tai, ką šis ribojimas atmeta, `filter stats` nerodo. Kai retransliatorius vėl aprimsta,
-regionai grįžta, pradedant pačiu vidiniu.
+Ką ribojimas atmeta, `filter stats` nerodo. Kai retransliatorius vėl aprimsta,
+regionai grįžta, pirmiausia vidiniai. Tai prasideda žemiau 25 %: 35 % riba
+atėmus 10 atsargą. Abi reikšmes keisk komandomis `set dc.gate.thresh`
+ir `set dc.gate.hyst`. Atsarga turi būti mažesnė už ribą, kitaip regionai
+niekada negrįš. 1 % pojuostėje geriau tinka riba nuo 10 iki 15.
 
 ## Pamatyk užtvindymą {#see}
 
@@ -153,6 +156,8 @@ turi tą pačią išgalvotą pradžią. Kopija su trumpiausiu keliu praėjo pro 
 retransliatorių, todėl ji išgirsta arčiausiai siuntėjo.
 
 {{< copies >}}
+
+Nyderlanduose [MC Spam Detector](https://mc-spamdetector.nl/) rodo, ar flood vyksta dabar, ir išvardija ankstesnius.
 
 Savo retransliatoriuje komanda `filter stats` parodo, ką atmetė paketų filtras.
 `filter stats top` parodo pirmąjį baitą tų mazgų ID, dėl kurių atmesta daugiausia paketų.

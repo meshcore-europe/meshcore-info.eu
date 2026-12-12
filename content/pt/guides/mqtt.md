@@ -5,11 +5,11 @@ description: Transforma um repetidor ESP32 num observer MeshCore com o firmware 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7b9a9320'
-  seeded: '2026-10-31'
+  source_hash: '81677637'
+  seeded: '2026-12-12'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '0ccd4a85', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '602a1021']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', '49ad02ce', '19b33688', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', 'f6131e02', '99dc83fb']
+  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Um observer é um nó que também comunica o que ouve por MQTT, através de
@@ -33,12 +33,13 @@ abaixo do código-fonte do firmware, na build `32dd8ad` de 19 de outubro de 2026
   indica todas as placas. As placas nRF52, como a RAK4631, não têm Wi-Fi.
 - Uma rede Wi-Fi de 2.4 GHz no sítio onde está a placa.
 - Um cabo USB de dados, e o Chrome, o Edge ou o Opera no teu computador.
-- O código do aeroporto mais próximo do teu nó, com 3 letras, como `AMS` ou
-  `BRU`. Com ele, os brokers (os servidores que recebem os teus relatórios)
-  sabem em que zona está o teu observer.
+- O código do aeroporto mais próximo do teu nó, com 3 letras, como `AMS` ou `BRU`.
+  Este código diz aos brokers (os servidores que recebem os teus relatórios) em
+  que zona está o teu observer. O código não muda as mensagens que o teu nó
+  reencaminha. Isso é o papel das [regiões](/guides/settings/#traffic).
 
-Não tens Wi-Fi onde está o repetidor, mas tens um computador ao lado?
-Nesse caso, [cria uma configuração de bridge](/guides/mctomqtt/).
+Não tens Wi-Fi onde está o teu repetidor, mas tens um computador ao lado?
+Nesse caso, [cria uma configuração de ponte](/guides/mctomqtt/).
 
 ## Instalar o firmware {#flash}
 
@@ -135,7 +136,7 @@ Escreve `get mqtt.status`. Vês o estado de cada slot:
 ```
 
 - `ok`: ligado.
-- `wait`: falta uma definição no slot, como o código de aeroporto.
+- `wait`: falta uma definição ao slot, como o código de aeroporto.
 - `disc`: ainda não está ligado. Verifica o teu Wi-Fi com `get wifi.status`.
 - `fail`: o slot falhou 7 vezes seguidas, ao longo de cerca de 20 minutos, e
   agora tenta uma vez a cada 30 minutos. Verifica o endereço e o login do broker.

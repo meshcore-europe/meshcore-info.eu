@@ -2,11 +2,11 @@
 title: "Get started"
 lead: "From a new board to your first message on the mesh. You need a LoRa board, a computer with Chrome or Edge, and a phone or laptop for the app."
 description: "Flash MeshCore from your browser, pair the app, pick the radio preset your area uses, send your first message and join your local channel."
-eyebrow: "6 steps · MeshCore v1.19.0"
+eyebrow: "6 steps · MeshCore 1.19.0"
 ---
 
-These steps follow MeshCore firmware v1.19.0 and the official tools of
-October 2026. Menu names in the app can differ a little between versions.
+These steps follow MeshCore firmware 1.19.0 and the official tools as they
+were in October 2026. Menu names in the app can differ a little between versions.
 
 ## 1. Choose a device {#device}
 
@@ -18,8 +18,8 @@ and keyboard that works on its own.
 Get the 868 MHz version. The supplied antenna does the job; the
 [antenna guide](/guides/antenna/) shows how to check one.
 
-Your board runs Meshtastic now? Flashing MeshCore replaces it, and the two
-do not talk to each other.
+Does your board run Meshtastic now? Flashing MeshCore replaces it, and the two
+cannot talk to each other.
 
 {{< callout type="warning" >}}
 Attach the antenna before you switch the radio on. A LoRa radio that
@@ -89,7 +89,7 @@ no app update.
    you. Repeaters send a flood advert every 47 hours by default, so your list
    can take 2 days to fill up.
 3. **Send a message.** Open a contact and write. The first message floods
-   the network; the receiver reports back the route it took, and later
+   the mesh; the receiver reports back the route it took, and later
    messages follow that route.
 4. **Join channels.** The **Public** channel is already set up; anything you
    write there reaches everyone on the mesh. Add your region's *hashtag
@@ -110,7 +110,7 @@ and pair again with the PIN on the screen or `123456`.
 
 **Nobody appears in my contacts.**
 Check that your preset matches your area. Send a flood advert. If there is no
-repeater within reach, you will only hear radios close by; the
+repeater in range, you will only hear radios close by; the
 [map page](/map/) shows where repeaters are.
 
 **A contact shows "last seen" days ago although they are active.**
@@ -132,7 +132,7 @@ around you hold, and check [the settings for your area](/guides/settings/#traffi
 
 **The app no longer connects to your companion.**
 Some boards have a user button, such as some RAK boards and the Heltec T114.
-Hold it in the first 8 seconds after the board starts. The companion opens
+Hold it within the first 8 seconds after the board starts. The companion opens
 a rescue console over USB. In the console on
 [flasher.meshcore.io](https://flasher.meshcore.io), `set pin <pin>` sets a
 new Bluetooth PIN and `erase` wipes the device.

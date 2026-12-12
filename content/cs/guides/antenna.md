@@ -1,16 +1,16 @@
 ---
 title: Průvodce anténami
 lead: Správná anténa, dobře namontovaná, dosáhne dál než vyšší výkon. Zkontroluj anténu na svém companionu, pak vyber, připoj a namontuj anténu pro repeater.
-description: 'Vyber a namontuj anténu pro MeshCore na 868 MHz: kontrola prutové antény companionu, typy antén a zisk, konektory, útlum kabelu na metr, filtry, montáž a jak se zisk započítává do zákonného limitu.'
+description: 'Vyber a namontuj anténu pro MeshCore na 868 MHz: prověř prutovou anténu companionu, typy antén a zisk, konektory, ztrátu kabelu na metr, filtry, montáž a to, jak se zisk započítává do zákonného limitu.'
 eyebrow: Companion a repeater · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-12'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 Výška, naladěná anténa a krátký kabel přinesou větší dosah než jakýkoli miliwatt navíc.
@@ -25,9 +25,9 @@ Než rádio zapneš, připoj anténu. LoRa rádio, které vysílá bez antény,
 si může poškodit vlastní čip.
 {{< /callout >}}
 
-Anténa dodaná s deskou svou práci odvede. Připoj ji, drž uzel
-svisle a začni posílat zprávy. Lepší anténa na companionu přinese málo,
-repeater v dosahu přinese hodně.
+Anténa dodaná s tvou deskou stačí. Připoj ji, postav
+uzel svisle a začni psát zprávy. Lepší
+anténa na companionu pomůže málo. Repeater v dosahu pomůže hodně.
 
 Samostatný prut kupuj, jen když je ten dodaný rozbitý nebo chybí. Ne
 každý prut prodávaný pro 868 MHz je na tuto frekvenci naladěný. Než se na
@@ -63,10 +63,10 @@ jsou vyrobené pro 915 MHz. Než anténu namontuješ, [zkontroluj ji pomocí Nan
 
 ## Zisk a svazek {#gain}
 
-Zisk nepřidává výkon. Bere signál, který by šel nahoru a dolů,
-a posílá ho podél horizontu. Je to jako baterka, kterou zaostříš: stejná
-baterie, delší a užší paprsek. Ukazují to dipól a kolineární anténa od
-stejného výrobce:
+Zisk nepřidává výkon. Vezme signál, který by jinak šel nahoru a dolů,
+a pošle ho podél horizontu. Jako baterka, kterou zaostříš: stejná baterie,
+delší a užší paprsek. Je to vidět na dipólu a kolineární anténě
+od stejného výrobce:
 
 | Anténa | Zisk | Vertikální šířka svazku |
 |---|---|---|
@@ -86,14 +86,14 @@ o 23 stupních přejde nad hlavami. Dipól je pokryje. Yagi jde ještě dál:
 a 25 stupňů širokém (Amphenol Procom
 7176870), a do stran nic.
 
-Zisk se udává vůči referenci. dBi porovnává s ideální anténou, která
-vysílá stejně do všech směrů. dBd porovnává s půlvlnným dipólem, který
-sám má 2.15 dBi: ani ta nejjednodušší anténa nevysílá nic přímo nahoru
-nebo dolů. Delší dipól, 1.25 vlnové délky, dosáhne 5.2 dBi. Kolineární
-anténa místo toho skládá půlvlnné prvky nad sebe. Čím víc jich složí,
-tím vyšší je zisk. Stlač stejný signál do poloviny prostoru a je tam
-dvakrát silnější: 3 dB. Do čtvrtiny a je 4krát silnější: 6 dB.
-Výrobci uvádějí zisk v dBi. Zákonný limit počítá v dBd, viz
+Zisk se měří vůči referenci. dBi ho vztahuje k ideální anténě, která
+vysílá do všech směrů stejně. dBd ho vztahuje k půlvlnnému dipólu.
+Ten sám o sobě má 2.15 dBi: ani nejjednodušší anténa nevysílá nic přímo
+nahoru ani dolů. Delší dipól o délce 1.25 vlnové délky dosahuje 5.2 dBi. Kolineární
+anténa místo toho skládá půlvlnné prvky nad sebe: čím víc jich naskládá, tím
+vyšší je zisk. Stlač stejný signál do poloviny prostoru a bude tam
+dvakrát silnější: 3 dB. Do čtvrtiny a bude 4krát silnější: 6 dB.
+Výrobci udávají zisk v dBi. Zákonný limit počítá v dBd, viz
 [V rámci zákonného limitu](#legal).
 
 ### Jaký zisk pro tvé místo {#choose-gain}
@@ -123,11 +123,11 @@ má z výroby.
 
 ## Proč svisle {#vertical}
 
-Antény se slyší nejlépe, když míří stejným směrem. Ztráta roste s úhlem
-mezi nimi: 45 stupňů stojí 3 dB, polovinu tvého signálu. Při 90 stupních,
-tedy vodorovná anténa proti svislé, teoreticky nedorazí nic. Mesh síť stojí
-svisle, takže i tvoje anténa. Platí to i pro companion na stole: když ho
-položíš naplocho, všechny uzly kolem tebe slyší hůř.
+Antény se navzájem slyší nejlépe, když míří stejným směrem. Ztráta roste
+s úhlem mezi nimi: 45 stupňů znamená 3 dB, tedy polovinu tvého signálu. Při
+90 stupních (ležící anténa proti svislé) teoreticky nedorazí nic.
+Mesh stojí svisle, takže i tvoje anténa má stát svisle. Totéž platí pro companion
+na stole: když ho položíš naplocho, každý uzel kolem tebe slyší hůř.
 
 ## Konektory {#connectors}
 
@@ -192,19 +192,19 @@ propustné pásmo musí zahrnovat frekvenci tvého presetu.
 ## Montáž {#mounting}
 
 - **Nad okrajem střechy.** Anténa potřebuje volný výhled do všech směrů,
-  které pokrývá. Pomůže i pár metrů nad okolními střechami. Jak výhled
-  ověřit, popisuje [Výběr místa](/repeater-guide/#site) v průvodci repeaterem.
+  které pokrývá. Pomůže i pár metrů nad okolními střechami.
+  Část [Výběr místa](/repeater-guide/#site) v průvodci repeaterem ukazuje,
+  jak výhled zkontrolovat.
 - **Dál od kovu.** Okapy, stožáry, jiné antény a plechové střechy vedle
-  antény mění její vyzařovací diagram a naladění. Namontuj ji na vrchol
-  stožáru, ne vedle něj.
+  antény mění její vyzařovací diagram i naladění. Namontuj ji na vrchol stožáru,
+  ne vedle něj.
 - **Svisle.** Použij vodováhu, viz [Proč svisle](#vertical).
-- **Odkapová smyčka.** Nech kabel pod konektorem prověsit, než povede
-  nahoru nebo dovnitř. Voda pak odkape a nesteče do spoje.
-- **Utěsni každý venkovní konektor.** Voda v konektoru zvyšuje útlum
-  a kolík koroduje. Utěsni ho proti dešti a těsnění každý rok
-  zkontroluj.
-- **Blesk.** Anténa na střeše je terč. Plynová bleskojistka v kabelu při
-  přepětí sepne a svede ho do země. Při uzemnění se řiď částí
+- **Odkapávací smyčka.** Nech kabel viset pod konektorem, než povede nahoru
+  nebo dovnitř. Voda pak odkape a nesteče do spoje.
+- **Utěsni každý venkovní konektor.** Voda v konektoru zvyšuje ztráty
+  a způsobuje korozi kolíku. Utěsni ho proti dešti a těsnění každý rok zkontroluj.
+- **Blesk.** Anténa na střeše je terč. Plynová bleskojistka v kabelu
+  při přepětí sepne a svede ho do země. Při uzemnění se řiď částí
   [Hardware](/repeater-guide/#hardware) v průvodci repeaterem a místními
   předpisy.
 

@@ -2,15 +2,15 @@
 title: Карти покриття
 layout: map
 lead: Дивись, куди сягає mesh-мережа, де стоять вузли та якими шляхами йдуть повідомлення. Ці карти ведуть спільноти по всій Європі.
-description: Живі карти MeshCore, карти покриття та аналізатори пакетів для Європи й окремих країн.
+description: 'Живі карти MeshCore, карти покриття та аналізатори пакетів для Європи й окремих країн: дивись вузли поруч із тобою і куди сягає мережа.'
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '24bfdf6b'
-  seeded: '2026-11-04'
-  fields: {title: '4b9f20a0', lead: 'fedb89bb', description: 'b5719f82'}
-  sections: ['24bfdf6b']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '70c417f2', '9fef7e16']
+  source_hash: '6063c41f'
+  seeded: '2026-12-12'
+  fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
+  sections: ['6063c41f']
+  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
 Вузол з'являється на цих картах, коли його публікує власник або коли його чує
@@ -24,6 +24,6 @@ Flood-повідомлення йде кількома шляхами одноч
 Маршрут на карті здається малоймовірним? Перевір 2 його вузли за допомогою Line of Sight
 у застосунку MeshCore. Як це зробити, показує [посібник із ретрансляторів](/repeater-guide/#check-site).
 
-Цим картам потрібен інтернет, а mesh-мережі не потрібен. [Чому](/network/)
+Цим картам потрібен інтернет, а мережі він не потрібен. Чому так, пояснює сторінка [Мережа](/network/).
 
 Маєш repeater, тобто вузол, який передає повідомлення далі? Задай його позицію командами `set lat` і `set lon`, і карти зможуть його показати. Як це зробити, описано в [посібнику з repeater](/repeater-guide/#config).

@@ -6,42 +6,65 @@ eyebrow: 868 MHz · až 500 mW · bez licence
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd42ee2ac'
-  seeded: '2026-11-21'
+  source_hash: '3c01776d'
+  seeded: '2026-12-12'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['05ee477a', '938c518c', '824ab38e', '662ea23c', '70faf508', 'b9991666', '69d7162f', 'bf712994', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['20ac0371', 'ed2b1adf', '432543ee', '7af42c89', 'd0f7543a', '9ef3580f', '3476aef7', '1bab7bec', 'bbea9a0c', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '957ae975', '98874949', '96d1ebad', 'dbd9fa1f', 'aa06d32b', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', 'e7f16724', 'd2e34ff0', 'bb195cfc', '90338c64', '2b1d995b', '992bed82', '62eb1543', '210f1b66', 'e817b1f7', '63f961dc', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', 'f5cfb426', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', '8aac2b33', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '684c9f4f', 'ede40fa5', 'b295580f', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
-Na repeaterech stojí celý mesh. Companiony, tedy vysílačky, ze kterých posíláš zprávy, je dál nepředávají. Bez repeaterů proto zastihneš jen lidi v přímém dosahu. Repeater na správném místě rozšíří mesh všem kolem sebe. Tento návod vychází z firmwaru MeshCore v1.18.0.
+Na repeaterech stojí mesh. Companiony, tedy rádia, ze kterých píšeš zprávy, zprávy dál nepředávají. Bez repeaterů se proto spojíš jen s lidmi v přímém dosahu. Repeater na správném místě rozšíří mesh pro všechny kolem sebe. Tento návod vychází z firmwaru MeshCore 1.19.0.
 
 Než začneš, promluv si se svou [místní skupinou](/community/). Její členové vědí, kde chybí pokrytí, [jaký preset se ve tvé oblasti používá](/guides/settings/) a jak se repeatery pojmenovávají. Na [mapách pokrytí](/map/) si vyhledej repeatery ve svém okolí a pozdrav ostatní ve veřejných nebo místních [kanálech](/guides/channels/).
 
 ## Potřebuješ ho? {#need}
 
-Repeater přeposílá každou flood zprávu, kterou zachytí, a všechny repeatery v dosahu sdílejí stejný vysílací čas. Kde už na tebe mesh dosáhne, přidá další repeater provoz, ne pokrytí. Možná ti bude stačit companion umístěný vysoko, v půdním okně nebo na balkoně.
+Repeater předává dál každou flood zprávu, kterou zachytí. Všechny repeatery v dosahu
+sdílejí stejný vysílací čas. Kde už tě mesh pokrývá, další repeater přidá provoz,
+ne pokrytí. Může ti stačit companion umístěný vysoko, třeba v podkrovním okně
+nebo na balkoně.
 
 Repeater postav tam, kde chybí pokrytí:
 
 - na [mapách pokrytí](/map/) není poblíž žádný repeater, nebo jsou tam jen takové, které tvůj companion neslyší;
 - tvoje místní skupina říká, že oblast repeater potřebuje.
 
+Mapa ukazuje, kde jsou repeatery, ne to, jestli na ně tvůj companion dosáhne.
+Než se rozhodneš, ověř si to:
+
+- **Vyhledej uzly v okolí.** Tento nástroj v aplikaci MeshCore požádá
+  repeatery v přímém dosahu o odpověď a ukáže, jak dobře tě každý z nich slyší.
+  Tvůj companion potřebuje firmware 1.10.0 nebo novější.
+- **Projdi se.** Obejdi s companionem okolí, pingni repeatery
+  a posílej testovací zprávy. Kde zprávy přestanou procházet, chybí pokrytí.
+- **Sleduj testovací zprávu.** Pošli zprávu do kanálu a vyhledej ji
+  v [analyzátoru](/map/). Ten ukáže, které repeatery ji předaly dál.
+
+V rušné oblasti slyší tvůj repeater mnoho dalších. Pak může stačit nižší
+[vysílací výkon](#erp) a tvůj repeater nepřidává provoz
+ve vzdálených místech.
+
 ## Vyber místo {#site}
 
 Výška je důležitější než výkon. LoRa na 868 MHz se nejlépe šíří při přímé viditelnosti bez překážek. Kopce, budovy a husté stromy ti vezmou mnohem víc dosahu, než kolik vrátí několik miliwattů navíc.
 
-- **Jdi do výšky.** Střecha, stožár, vysoká budova nebo kopec pokryje mnohem víc
-  než parapet. Pomůže i pár metrů nad okolními střechami.
-- **Dej anténě volný výhled.** Namontuj ji nad okraj střechy, dál od kovu, okapů
-  a jiných antén.
+- **Umísti ho co nejvýš.** Střecha, stožár, vysoká budova nebo kopec pokryjí mnohem víc
+  než okenní parapet. Pomůže i pár metrů nad okolními střechami.
+  Příklady najdeš mezi [stanovišti, která používá DTIS](https://www.dtis.io/locaties)
+  v Nizozemsku: 30 repeaterů ve výšce 10 až 208 m. V Drenthe je repeater
+  na [televizní věži v Hoogersmilde](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/).
+- **Neschovávej anténu.** Namontuj ji nad úroveň okraje střechy, mimo kov,
+  okapy a jiné antény.
 - **Ověř si výhled.** Nástroje jako [HeyWhatsThat](https://www.heywhatsthat.com/)
   ukážou, co je z daného místa vidět. Aplikace MeshCore
-  [spočítá, kam odtud repeater dosáhne](#check-site).
-- **Nech volný prostor.** Rádiová cesta potřebuje volný prostor kolem přímé
-  spojnice, nejen samotnou spojnici. Na 868 MHz je to asi 20 m kolem středu
-  cesty dlouhé 5 km. Na cestě dlouhé 20 km je to asi 40 m.
-- **Požádej o svolení.** Získej souhlas majitele střechy nebo stožáru a domluv
-  se, jak se k repeateru dostaneš kvůli údržbě.
+  [spočítá, kam by odtud repeater dosáhl](#check-site).
+- **Nech volný prostor.** Rádiová cesta potřebuje volné místo kolem přímé spojnice,
+  nejen samotnou spojnici. Na 868 MHz je to asi 20 m kolem středu
+  cesty dlouhé 5 km. U cesty dlouhé 20 km je to asi 40 m.
+- **Požádej o svolení.** Získej souhlas majitele střechy nebo stožáru a domluv se,
+  jak se k repeateru dostaneš kvůli údržbě. Pošli mu
+  [Repeater na tvé budově](/guides/host-a-repeater/). Najde tam odpovědi na své
+  otázky a krátkou dohodu k podpisu.
 
 ### Ověř místo v aplikaci {#check-site}
 
@@ -60,8 +83,8 @@ plánovanou výšku zadej v nastavení nástroje. Antenna Coverage na začátku 
 s přijímací anténou ve výšce 1 m. Bez připojené vysílačky začíná Line of Sight
 na 915 MHz: v jeho nastavení zadej frekvenci své [předvolby](/guides/settings/).
 
-Nástroje vycházejí z výškových dat a tvoje rádio netestují. Stromy a nové
-budovy si ověř sám, pak vezmi companion na místo a podívej se, které
+Nástroje počítají z výškových dat a tvoji vysílačku nezkoušejí. Stromy a
+nové budovy si ověř sám, pak vezmi companion na místo a podívej se, které
 repeatery slyší.
 
 ![Line of Sight v aplikaci MeshCore: terén mezi 2 body a prostor, který nad ním signál potřebuje](/media/guides/line-of-sight.webp)
@@ -70,11 +93,27 @@ repeatery slyší.
 
 ## Hardware {#hardware}
 
-- **Deska.** Vyber úspornou desku nRF52, například [Heltec T114](/devices/), RAK WisBlock nebo SenseCAP Solar Node. Desky ESP32 mají vyšší spotřebu (na stránce zařízení mají označení High), takže se na solární napájení provozují těžko.
-- **Anténa.** Použij anténu určenou pro 868 MHz a namontuj ji svisle. Typy, konektory, kabely a montáž popisuje [návod k anténám](/guides/antenna/). Zisk antény se započítává do zákonného limitu výkonu, viz [Zákonné limity](#legal).
-- **Kabel.** Koaxiální kabel měj krátký, nebo použij kabel s nízkým útlumem. Na 868 MHz může pár metrů tenkého kabelu sebrat polovinu výkonu.
-- **Krabička.** Použij krabičku odolnou proti počasí (IP65 nebo lepší) s kabelovou průchodkou a s větracím nebo odtokovým otvorem proti kondenzaci. Měla by mít světlou barvu nebo stínítko proti slunci. Baterie špatně snášejí horko a pod bodem mrazu je nemůžeš nabíjet.
-- **Blesk.** Anténa na střeše je pro blesk terč. Dodržuj místní pravidla pro uzemnění, nebo ji namontuj tam, kde by úder nezasáhl elektroinstalaci budovy.
+- **Deska.** Vyber úspornou desku nRF52, třeba
+  [Heltec T114](/devices/), RAK WisBlock nebo SenseCAP Solar Node. Desky ESP32
+  mají vyšší spotřebu (stránka se zařízeními je označuje jako High). Provoz na solární energii je s nimi proto obtížný.
+- **Anténa.** Použij anténu určenou pro 868 MHz a namontuj ji svisle.
+  [Návod k anténám](/guides/antenna/) popisuje typy, konektory, kabel a
+  montáž. Zisk antény se započítává do zákonného limitu výkonu. Viz
+  [Zákonné limity](#legal).
+- **Kabel.** Koaxiální kabel měj co nejkratší, nebo použij kabel s nízkým útlumem.
+  Na 868 MHz můžeš na pár metrech tenkého kabelu ztratit polovinu výkonu.
+- **Krabice.** Použij vodotěsnou krabici (IP65 nebo lepší) s kabelovou průchodkou.
+  Krabice potřebuje větrací nebo odtokový otvor proti kondenzaci a světlou barvu nebo stínění proti slunci.
+  Baterie v horku trpí a pod bodem mrazu se nedají nabíjet.
+- **Blesk.** Anténa na střeše je pro blesk terčem. Řiď se místními pravidly pro
+  uzemnění, nebo ji namontuj tam, kde by úder blesku nezasáhl
+  elektroinstalaci budovy.
+
+**Prohlédni si hotové stavby.** Česká komunita sdílí
+[stavby repeaterů](https://meshcore.cz/en:hardware:stavby) se seznamem dílů,
+cenami a hodnocením rizika požáru. Jsou to příklady a wiki je neověřila.
+Baterie můžou začít hořet: postav si ho sám, jen když se vyznáš
+v elektronice.
 
 ## Napájení a dimenzování solární sestavy {#power}
 
@@ -90,6 +129,42 @@ a panel:
 
 Příklad výpočtu s předpokládanými hodnotami: repeater se spotřebou 1 Wh za den potřebuje na týdenní rezervu baterii s kapacitou alespoň 7 Wh, tedy přibližně 2 Ah využitelné kapacity při 3.7 V. Pokud PVGIS uvádí, že panel 1 W u tebe v prosinci vyrobí 0.5 Wh za den, potřebuješ panel alespoň 2 W. Panel 3 až 5 W ti nechá rezervu na mraky, sníh a stárnutí.
 
+### Nakloň panel {#panel}
+
+Zimní slunce je nízko, takže panel položený naplocho zachytí málo světla. Otoč ho
+na jih a nakloň o 60 až 70°. Sníh z něj také dřív sklouzne.
+
+Takhle vypadá, kolik ti každý watt panelu dá za průměrný den v prosinci:
+
+| Místo | Vodorovně | Se sklonem 60° |
+| --- | --- | --- |
+| Řím | 1,34 Wh | 3,13 Wh |
+| Mnichov | 0,71 Wh | 1,85 Wh |
+| Amsterdam | 0,37 Wh | 1,08 Wh |
+| Stockholm | 0,08 Wh | 0,54 Wh |
+| Trondheim | 0,01 Wh | 0,08 Wh |
+| Tromsø | 0 Wh | 0 Wh |
+
+Spočítáno v PVGIS 5.2 pro panel natočený na jih se ztrátami 14 %. Stromy,
+budovy a sníh tyto hodnoty snižují. Naposledy ověřeno: 3. prosince 2026.
+
+**Na dalekém severu** slunce repeater přes zimu neutáhne. U Tromsø
+v prosinci a lednu nedá nic, pod žádným úhlem. Vyber místo
+s napájením ze sítě, nebo počítej s tím, že repeater přestane fungovat, dokud se slunce nevrátí.
+
+### Vyber panel podle desky {#panel-voltage}
+
+Příliš vysoké napětí může poškodit solární vstup desky. Než koupíš panel, ověř si limit své desky:
+
+- Základní deska RAK19007 snese
+  [nejvýš 5,5 V](https://docs.rakwireless.com/product-categories/wisblock/rak19007/datasheet/).
+- Pro Heltec T114 doporučuje Heltec
+  [panel s napětím asi 5 V](https://heltec.org/project/mesh-node-t114/).
+- Heltec MeshSolar potřebuje panel s napětím
+  [18 až 24 V](https://resource.heltec.cn/download/MeshSolar/datasheet/MeshSolar_V1.0.0.pdf).
+
+Panel 12 V potřebuje nabíječku určenou právě pro něj, zapojenou mezi panel a baterii.
+
 ## Nastavení {#config}
 
 **Nahraj firmware.** Otevři [webový flasher](https://flasher.meshcore.io) a vyber firmware **Repeater** pro svou desku. Postup nahrání najdeš v části [Začínáme](/get-started/#flash).
@@ -99,14 +174,15 @@ Příklad výpočtu s předpokládanými hodnotami: repeater se spotřebou 1 Wh 
 | Co | Příkaz |
 |---|---|
 | Změň heslo správce | `password <new password>` |
-| Heslo pro hosty, kteří si mohou přečíst jeho stav | `set guest.password <password>` |
+| Heslo pro hosty, kteří můžou číst jeho stav | `set guest.password <password>` |
+| Heslo, se kterým přečteš i jeho senzory (od verze 1.19) | `set ro.password <password>` |
 | Pojmenuj ho | `set name <name>` |
 | Předvolba rádia: frekvence, šířka pásma, SF, CR (projeví se po restartu) | `set radio 869.618,62.5,8,8` |
 | Limit střídy vysílání (duty cycle) v procentech | `set dutycycle 10` |
 | Vysílací výkon rádiového čipu v dBm | `set tx <dBm>` |
-| Poloha, aby se zobrazoval na mapách | `set lat <degrees>` a `set lon <degrees>` |
+| Poloha, aby se zobrazil na mapách | `set lat <degrees>` a `set lon <degrees>` |
 | Kontaktní údaje pro ostatní provozovatele | `set owner.info <text>` |
-| Počet hodin mezi flood adverty, tedy těmi, které slyší celý mesh | `set flood.advert.interval <hours>` |
+| Počet hodin mezi flood adverty, které slyší celý mesh | `set flood.advert.interval <hours>` |
 | Ohlas ho hned | `advert` |
 | Restart | `reboot` |
 
@@ -116,6 +192,20 @@ Heslo pro hosty je na začátku prázdné. Kdokoli se pak může přihlásit jak
 hesla a číst stav repeateru a jeho sousedy. Každý takový dotaz vytváří
 provoz v meshi. Nastav heslo pro hosty a dej ho lidem, kteří ho potřebují.
 
+Od verze 1.19 může mít repeater i heslo jen pro čtení. Kdo se s ním přihlásí,
+vidí i data ze senzorů repeateru, ale nic nezmění. Na začátku je prázdné
+a v tomto stavu ho nikdo nepoužije. Všechna 3 hesla musí být navzájem různá.
+
+**Omez adverty.** Repeater směruje i bez advertů. Jeho adverty ho jen přidají
+do seznamů kontaktů ostatních lidí. Flood advert se šíří jako první
+zpráva: každý repeater, který ho zachytí, ho vyšle znovu, ve výchozím nastavení až přes 8 skoků.
+Repeater ho ve výchozím nastavení vysílá jednou za 47 hodin. Vypni ho příkazem
+`set flood.advert.interval 0`, pokud o něj tvoje [místní skupina](/community/) nežádá.
+Pokud ho necháš, nejdelší interval je 168 hodin. Zero-hop advert
+se dostane jen k uzlům v přímém dosahu a stojí jedno vysílání. Nový repeater
+ho vysílá každé 2 minuty, dokud neuložíš nějaké nastavení. Pokud je chceš ponechat,
+nastav `advert.interval` na 60 až 240 minut.
+
 **Vyber jméno.** Pojmenuj ho tak, jak repeatery pojmenovává tvoje místní skupina.
 Pokud skupinu nemáš, dej do jména zemi, místo a krátký název, například
 `DE-63477-MUF1`. Ostatní provozovatelé pak vidí, kde repeater stojí. Jméno
@@ -123,19 +213,19 @@ pojme nejvýš 31 bajtů a do advertu, který nese i polohu, se jich vejde 23.
 
 Příklad `set radio` výše platí pro EU/UK (Narrow). Místo něj použij hodnoty presetu pro svou oblast: najdeš je podle zemí v části [Doporučená nastavení](/guides/settings/).
 
-**Nastav hodiny.** Bez modulu hodin (RTC) repeater při každém výpadku napájení
-ztratí čas a po restartu ukazuje květen 2024. Za provozu se jeho hodiny navíc
-rozcházejí: předbíhají nebo se zpožďují. Hodiny proto čas od času nastav:
-přihlas se na dálku z aplikace a použij `clock sync`, nebo nastav čas přes USB.
-S modulem RTC to potřebuješ zřídka: modul udrží čas i při výpadku napájení
-a rozchází se mnohem méně. Firmware sám najde modul DS3231, RV3028, PCF8563
-nebo RX8130.
+**Nastav hodiny.** Bez modulu hodin (RTC) repeater při každém výpadku proudu ztratí čas
+a začne znovu od května 2024. Za běhu se mu hodiny také rozcházejí: jdou čím dál víc
+napřed nebo pozadu. Hodiny proto čas od času nastav: přihlas se vzdáleně z aplikace
+a použij `clock sync`, nebo nastav čas přes USB. S modulem RTC to potřebuješ
+málokdy: modul udrží čas i při výpadcích proudu a rozchází se mnohem méně. Firmware
+modul DS3231, RV3028, PCF8563 nebo RX8130 najde sám.
 
 **Deska s GPS** nastaví obojí za tebe. Po `gps on` si repeater každých 30 minut
-převezme čas z GPS a `gps setloc` zkopíruje jeho polohu do `lat` a `lon`. GPS
-spotřebovává energii po celou dobu, kdy je zapnutá. Při napájení ze slunce spusť
-`gps setloc` jednou na místě a pak ji vypni příkazem `gps off`. Hodiny pak znovu
-potřebují `clock sync`.
+převezme čas z GPS a `gps setloc` zapíše polohu z GPS do
+`lat` a `lon`. GPS odebírá energii po celou dobu, kdy je zapnutá. Při solárním
+napájení spusť `gps setloc` jednou na místě a pak GPS vypni příkazem `gps off`. Hodiny
+pak musíš znovu seřídit příkazem `clock sync`. Od verze 1.19 `gps period 1h` probudí GPS
+jednou za hodinu, místo aby zůstávala zapnutá pořád.
 
 **Spravuj ho na dálku.** Jakmile je repeater v meshi, přihlas se k němu z aplikace MeshCore heslem správce. V aplikaci vidíš jeho stav a stejné příkazy zadáváš přes rádio. Některé příkazy fungují jen přes USB, například `set freq` a tovární reset `erase`.
 
@@ -145,7 +235,10 @@ potřebují `clock sync`.
 
 ## Bezdrátová aktualizace {#update}
 
-Když už je repeater nahoře, aktualizuješ ho ze země. Přihlas se z aplikace MeshCore heslem správce, otevři jeho příkazový řádek a zadej `start ota`. Další postup závisí na desce. Jiné desky odpoví `Error` a aktualizuješ je přes USB.
+Jakmile repeater visí vysoko, aktualizuješ ho ze země. Přihlas se v aplikaci
+MeshCore heslem správce, otevři jeho příkazový řádek a zadej
+`start ota`. Postup pro desky nRF52 a ESP32 najdeš níže. Každá jiná deska odpoví `Error`:
+tu aktualizuj přes USB.
 
 **Desky nRF52**, například RAK, Heltec T114, Seeed XIAO a SenseCAP Solar:
 
@@ -163,9 +256,12 @@ Po aktualizaci ukáže `ver`, která verze firmwaru teď běží.
 
 **Desky ESP32**, například Heltec V3 a V4:
 
-1. Ve webovém flasheru si stáhni **non-merged** `.bin` pro svou desku: soubor, který nemá v názvu „merged“.
-2. Zadej `start ota`. Repeater otevře WiFi síť s názvem `MeshCore-OTA` a odpoví adresou své stránky pro nahrání.
-3. V dosahu WiFi připoj telefon nebo notebook k této síti, otevři danou adresu a nahraj soubor.
+1. Z webového flasheru si stáhni **non-merged** `.bin` pro svou desku:
+   soubor, který nemá v názvu „merged“.
+2. Zadej `start ota`. Repeater vytvoří Wi-Fi síť s názvem `MeshCore-OTA`
+   a odpoví adresou své stránky pro nahrání.
+3. V dosahu Wi-Fi připoj telefon nebo notebook k této síti, otevři
+   tu adresu a nahraj soubor.
 
 ## Zákonné limity {#legal}
 

@@ -5,20 +5,26 @@ description: Was meshcore-info.eu über dich speichert, was die Website bei ande
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6c14cbde'
-  seeded: '2026-10-31'
+  source_hash: '418650f5'
+  seeded: '2026-12-12'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', 'd95a599e', '5577774a', '0162b1a7', 'd487d7f9', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '5c266ab2', '7bc756ee', '06869261', '187a6edc', '98a5b59f', 'cc58079c', '118f5506', '19a82552', 'fd1a0c4d', '9ec51846', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Was diese Website nicht tut {#not}
 
-- Sie nutzt keine Analyse-, Statistik- oder Tracking-Skripte, weder eigene noch fremde.
-- Sie lädt ihre Schriften, Styles und Skripte nur von dieser Website. Es gibt keine
-  eingebetteten Videos von anderen Websites, keine Social-Media-Buttons und keine Werbung.
-- Sie hat keine Konten und keine Kommentare. Die zwei Formulare auf der Website, der
-  Schlüsselgenerator und die Kanalauswahl, senden nichts an uns.
+- Sie verwendet keine Analyse-, Statistik- oder Tracking-Skripte, weder eigene
+  noch fremde.
+- Sie lädt Schriften, Styles und Skripte nur von dieser Website. Es gibt keine
+  eingebetteten Videos anderer Websites, keine Social-Media-Buttons und keine
+  Werbung.
+- Sie hat keine Konten und keine Kommentare. Der Schlüsselgenerator, die
+  serielle Konsole und die Postleitzahlsuche auf der Seite „Lokale Gruppen“
+  laufen in deinem Browser: Was du dort eingibst, bleibt auf deinem Gerät.
+- Das Formular auf der Seite „Treffen“ sendet uns nichts. Es öffnet ein
+  GitHub-Issue, in dem deine Antworten schon eingetragen sind. GitHub bekommt
+  sie erst, wenn du dieses Issue absendest.
 
 ## Was in deinem Browser bleibt {#browser}
 
@@ -29,14 +35,14 @@ Seite so, wie du es gewählt hast. Das Cookie enthält nur dieses eine Wort.
 Wenn du nie etwas wählst, setzt die Website kein Cookie. Lösche die
 Website-Daten in deinem Browser, um es zu entfernen.
 
-Die Startseite merkt sich für diesen Tab auch, dass du ihren Eröffnungsfilm
-gesehen hast. Ein zweiter Besuch im selben Tab startet deshalb direkt beim
-Inhalt. Dieser Vermerk verschwindet, wenn du den Tab schließt.
+Die Startseite merkt sich außerdem, dass du ihren Eröffnungsfilm gesehen hast. Das gilt nur
+für diesen Tab. Ein zweiter Besuch im selben Tab führt dich deshalb direkt zum Inhalt.
+Dieser Vermerk verschwindet, wenn du den Tab schließt.
 
-Auf einer Seite mit Checkliste, etwa der
-[Checkliste für den Aufbau](/repeater-guide/#checklist), speichert dein Browser,
-welche Punkte du abgehakt hast. So sind sie noch abgehakt, wenn du
-zurückkommst. Sie bleiben auf deinem Gerät, bis du den Haken wieder entfernst.
+Auf einer Seite mit einer Checkliste, etwa der
+[Repeater-Checkliste](/guides/repeater-checklist/), speichert dein Browser,
+welche Punkte du abgehakt hast. So sind sie noch abgehakt, wenn du zurückkommst.
+Sie bleiben auf deinem Gerät, bis du die Haken wieder entfernst.
 
 Die Startseite liest die bevorzugten Sprachen deines Browsers aus und öffnet
 die passende Sprachversion der Website. Diese Prüfung läuft in deinem Browser
@@ -47,13 +53,13 @@ zur Sprache. Lösche die Website-Daten in deinem Browser, um sie zu entfernen.
 
 ## Was die Website bei anderen Servern abfragt {#requests}
 
-Die Startseite und die Seite „Netzwerk“ zeigen Live-Zahlen von
+Die Startseite und die Seite „Das Netz“ zeigen Live-Zahlen von
 [meshcore-analyzer.eu](https://meshcore-analyzer.eu). Diesen Server betreibt
-dieselbe Gruppe von Freiwilligen. Die Seite „Kanäle finden“ fragt diesen Server
-nach den Kanälen des Landes, das du wählst. Jede Anfrage enthält deine
-IP-Adresse sowie Name und Version deines Browsers (den User-Agent). Auf
-„Kanäle finden“ enthält sie auch das Land, das du gewählt hast. Keine andere
-Seite kontaktiert einen anderen Server.
+dieselbe Gruppe von Freiwilligen. Die Seite „Kanäle finden“ fragt bei diesem Server
+die Kanäle des Landes ab, das du wählst. Jede Anfrage enthält deine
+IP-Adresse sowie Name und Version deines Browsers (den User-Agent). Auf „Kanäle
+finden“ enthält sie außerdem das Land, das du gewählt hast. Keine andere Seite
+kontaktiert einen anderen Server.
 
 ## Was unser Hoster sieht {#host}
 
@@ -64,6 +70,15 @@ jedem Webserver. Die [Datenschutzerklärung](https://www.cloudflare.com/privacyp
 von Cloudflare beschreibt, wie Cloudflare mit diesen Daten umgeht. Cloudflare
 bittet deinen Browser auch, eine fehlgeschlagene Verbindung an Cloudflare zu
 melden. So erkennt Cloudflare Ausfälle.
+
+Manche Seiten gibt es auch in einer Regionalsprache. Auf diesen Seiten fragt
+die Website unseren Hoster, aus welchem Land und welcher Region deine Anfrage
+kommt. So kann sie dir diese Sprache anbieten. Der Hoster ermittelt das aus
+deiner IP-Adresse. Nichts wird gespeichert oder protokolliert. Sobald du eine
+Sprache gewählt hast, fragt die Website nicht mehr.
+
+Der Flasher holt die Firmware-Datei für dein Board über diese Website
+aus den MeshCore-Releases auf GitHub. GitHub sieht unseren Server, nicht dich.
 
 Die Freiwilligen, die diese Website betreiben, schalten die Web-Analyse von
 Cloudflare nicht ein. Sie haben keinen Zugriff auf Logs einzelner Besucher.

@@ -5,11 +5,11 @@ description: Convierte un repetidor ESP32 en un observador de MeshCore con el fi
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7b9a9320'
-  seeded: '2026-10-31'
+  source_hash: '81677637'
+  seeded: '2026-12-12'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '0ccd4a85', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '602a1021']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', '49ad02ce', '19b33688', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', 'f6131e02', '99dc83fb']
+  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Un observador es un nodo que además informa por MQTT de lo que oye, a través
@@ -30,16 +30,17 @@ octubre de 2026.
 ## Qué necesitas {#need}
 
 - Una placa ESP32 con Wi-Fi, como una Heltec V3 o V4, una LilyGo T3S3 o una
-  Xiao S3. En la [release](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
-  aparecen todas las placas. Las placas nRF52, como la RAK4631, no tienen Wi-Fi.
+  Xiao S3. La [release](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
+  enumera todas las placas. Las placas nRF52, como la RAK4631, no tienen Wi-Fi.
 - Una red Wi-Fi de 2.4 GHz donde esté la placa.
-- Un cable USB de datos, y Chrome, Edge u Opera en tu ordenador.
-- El código de aeropuerto más cercano a tu nodo, 3 letras como `AMS` o `BRU`.
-  Con él, los brokers (los servidores que reciben tus informes) saben en qué
-  zona está tu observador.
+- Un cable USB de datos y Chrome, Edge u Opera en tu ordenador.
+- El código del aeropuerto más cercano a tu nodo: 3 letras, como `AMS` o `BRU`.
+  Indica a los brokers (los servidores que reciben tus informes) en qué zona
+  está tu observador. El código no cambia qué mensajes reenvía tu nodo.
+  Eso lo hacen las [regiones](/guides/settings/#traffic).
 
-¿No hay Wi-Fi donde está tu repetidor, pero sí un ordenador al lado?
-En ese caso, [crea una configuración de puente](/guides/mctomqtt/).
+¿No tienes Wi-Fi donde está tu repetidor, pero sí un ordenador a su lado?
+Entonces [crea una configuración de puente](/guides/mctomqtt/).
 
 ## Grabar el firmware {#flash}
 
@@ -137,10 +138,10 @@ Escribe `get mqtt.status`. Verás el estado de cada ranura:
 
 - `ok`: conectada.
 - `wait`: a la ranura le falta un ajuste, como el código de aeropuerto.
-- `disc`: todavía sin conectar. Comprueba tu Wi-Fi con `get wifi.status`.
-- `fail`: la ranura ha fallado 7 veces seguidas, durante unos 20 minutos, y
-  ahora lo intenta una vez cada 30 minutos. Comprueba la dirección y los
-  datos de acceso del broker.
+- `disc`: todavía no está conectada. Comprueba tu Wi-Fi con `get wifi.status`.
+- `fail`: la ranura falló 7 veces seguidas, durante unos 20 minutos, y ahora
+  lo intenta una vez cada 30 minutos. Comprueba la dirección y los datos de
+  acceso del broker.
 - `inactive`: la placa no tiene sitio para esta ranura. Consulta
   [Ranuras de broker](#brokers).
 

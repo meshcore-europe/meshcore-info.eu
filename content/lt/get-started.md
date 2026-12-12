@@ -2,18 +2,18 @@
 title: Kaip pradėti
 lead: Nuo naujos plokštės iki pirmos žinutės tinkle. Tau reikės LoRa plokštės, kompiuterio su Chrome arba Edge ir telefono ar nešiojamojo kompiuterio programėlei.
 description: Įrašyk MeshCore per naršyklę, susiek programėlę, pasirink savo vietovėje naudojamą radijo profilį, išsiųsk pirmą žinutę ir prisijunk prie vietinio kanalo.
-eyebrow: 6 žingsniai · MeshCore v1.18.0
+eyebrow: 6 žingsniai · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '0490a311'
-  seeded: '2026-11-04'
-  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '4fa6fe1e'}
-  sections: ['16c3728c', '5b6d136a', 'df7a1665', '6da9fd7a', 'cb5fb72e', 'a1cf8b26', '1741ed35', '66d00206']
-  blocks: ['16c3728c', '2a70a7ed', '6f8e6f5f', '16c11d47', 'e90b7859', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', 'ae20cb8e', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '53276869', 'f25b16fa', '7c893ae2', '7f5927b4', '26e13713', '39a142cf', 'a786620c', '216897fa', '2d222782', 'a9755900', 'f081b357']
+  source_hash: '13b8196a'
+  seeded: '2026-12-12'
+  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '5e491269'}
+  sections: ['184d22f8', 'c5d171d2', 'df7a1665', '9031b58d', 'cb5fb72e', 'a1cf8b26', 'b5081d3f', '1890977a']
+  blocks: ['184d22f8', '2a70a7ed', '6f8e6f5f', '16c11d47', '4b1b3466', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', '83302cd7', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '2d51322a', 'f25b16fa', '7c893ae2', '7f5927b4', '237d5276', '39a142cf', 'a786620c', '216897fa', 'c28003fc', 'a9755900', 'f081b357']
 ---
 
-Šie žingsniai parašyti pagal MeshCore programinę įrangą v1.18.0 ir 2026 m. spalio mėnesio oficialius įrankius. Skirtingose versijose programėlės meniu pavadinimai gali šiek tiek skirtis.
+Šie žingsniai atitinka MeshCore programinę įrangą 1.19.0 ir oficialius įrankius, kokie jie buvo 2026 m. spalį. Programėlės meniu pavadinimai skirtingose versijose gali šiek tiek skirtis.
 
 ## 1. Pasirink įrenginį {#device}
 
@@ -21,7 +21,7 @@ Tinka bet kuri [įrenginių puslapyje](/devices/) esanti plokštė, prie kurios 
 
 Įsigyk 868 MHz versiją. Komplekte esančios antenos pakanka, o [antenų vadove](/guides/antenna/) rasi, kaip ją patikrinti.
 
-Tavo plokštėje dabar veikia Meshtastic? Įrašęs MeshCore, pakeisi Meshtastic, o šios dvi sistemos tarpusavyje nesusikalba.
+Ar tavo plokštėje dabar veikia Meshtastic? Kai įrašai MeshCore, jis pakeičia Meshtastic, o šios dvi sistemos negali susikalbėti.
 
 {{< callout type="warning" >}}
 Prijunk anteną prieš įjungdamas radiją. LoRa radijas, siųsdamas be antenos, gali sugadinti savo lustą.
@@ -38,7 +38,11 @@ Prijunk anteną prieš įjungdamas radiją. LoRa radijas, siųsdamas be antenos,
 
 ## 3. Įdiek programėlę {#app}
 
-Oficiali MeshCore programėlė skirta Android, iOS, Windows ir macOS sistemoms. Nuorodas į visas versijas rasi svetainėje [meshcore.io](https://meshcore.io). Yra ir internetinė programėlė [app.meshcore.nz](https://app.meshcore.nz), kuri veikia kompiuteryje Chrome arba Edge naršyklėje.
+Oficiali MeshCore programėlė skirta Android, iOS, Windows ir macOS;
+svetainėje [meshcore.io](https://meshcore.io) yra nuorodos į visas versijas. Yra ir
+internetinė programėlė [app.meshcore.nz](https://app.meshcore.nz), kuri veikia
+kompiuterio Chrome arba Edge naršyklėje. Puslapyje [MeshCore programėlės](/apps/)
+rasi visas versijas ir jų kainas.
 
 ## 4. Susiek savo mazgą {#pair}
 
@@ -61,12 +65,21 @@ Abejoji? Tavo [vietinė grupė](/community/) žino, kurį profilį naudoja tavo 
 
 ## 6. Pasisveikink {#hello}
 
-1. **Prisistatyk.** Programėlėje išsiųsk *skelbimą*. „Flood“ skelbimas keliauja per retransliatorius (mazgus, kurie perduoda žinutes toliau), tad visi mesh tinkle gali tave pridėti.
-   Kompanionai patys savęs niekada neskelbia.
-2. **Rask kitus.** Žmonės atsiranda tavo kontaktuose, kai jų skelbimai tave pasiekia. Retransliatoriai pagal numatytuosius nustatymus siunčia flood skelbimą kas 47 valandas, tad gali prireikti 2 dienų, kol tavo sąrašas užsipildys.
-3. **Išsiųsk žinutę.** Atidaryk kontaktą ir rašyk. Pirmoji žinutė pasklinda tinkle flood būdu. Gavėjas atsiunčia atgal maršrutą, kuriuo ji atėjo, o vėlesnės žinutės keliauja juo.
-4. **Prisijunk prie kanalų.** Kanalas **Public** jau nustatytas: viskas, ką ten parašai, pasiekia visus mesh tinkle. Pridėk savo regiono *grotažymės kanalą* (kanalą, kurio pavadinimas prasideda `#`), įvesdamas jo pavadinimą. Tavo [vietinė grupė](/community/) pasakys, kurie kanalai aktyvūs.
-   Nori susitikti su jais gyvai? Pažiūrėk [susitikimus](/meetings/) savo apylinkėse.
+1. **Pranešk apie save.** Programėlėje išsiųsk *skelbimą*. „Flood“ skelbimas
+   keliauja per retransliatorius (mazgus, kurie perduoda žinutes toliau), tad
+   visi mesh tinkle gali tave pridėti.
+   Kompanionai niekada nepraneša apie save automatiškai.
+2. **Rask kitus.** Žmonės atsiranda tavo kontaktuose, kai jų skelbimai tave
+   pasiekia. Retransliatoriai pagal numatytuosius nustatymus siunčia flood
+   skelbimą kas 47 valandas, tad tavo sąrašas gali užsipildyti tik per 2 dienas.
+3. **Išsiųsk žinutę.** Atidaryk kontaktą ir rašyk. Pirmoji žinutė sklinda
+   per visą mesh tinklą (flood). Gavėjas praneša atgal, kokiu maršrutu ji atėjo.
+   Vėlesnės žinutės keliauja tuo maršrutu.
+4. **Prisijunk prie kanalų.** Kanalas **Public** jau nustatytas: viską, ką ten
+   parašai, gauna visi mesh tinkle. Pridėk savo regiono *grotažymės
+   kanalą* (jo pavadinimas prasideda `#`): įvesk jo pavadinimą. Tavo
+   [vietinė grupė](/community/) pasakys, kurie kanalai aktyvūs.
+   Nori su jais susitikti gyvai? Pažiūrėk [susitikimus](/meetings/) savo apylinkėse.
 
 ## Kai kas nors neveikia {#troubleshooting}
 
@@ -76,8 +89,10 @@ Tikriausiai įrašei USB companion versiją. Įrašyk iš naujo ir pasirink Blue
 **Susieti vis nepavyksta.**
 Pašalink įrenginį iš telefono Bluetooth nustatymų, paleisk Bluetooth iš naujo ir vėl susiek naudodamas PIN kodą iš ekrano arba `123456`.
 
-**Mano kontaktuose nieko nėra.**
-Patikrink, ar profilis atitinka tavo vietovę. Išsiųsk „flood“ skelbimą. Jei pasiekiamame atstume nėra kartotuvo, girdėsi tik netoliese esančius radijus. Kartotuvų vietas rasi [žemėlapio puslapyje](/map/).
+**Mano kontaktuose niekas neatsiranda.**
+Patikrink, ar tavo profilis atitinka tavo vietovę. Išsiųsk flood skelbimą. Jei ryšio zonoje nėra
+retransliatoriaus, girdėsi tik netoliese esančias radijo stotis.
+[Žemėlapio puslapyje](/map/) matyti, kur yra retransliatoriai.
 
 **Prie kontakto rodoma „last seen“ prieš kelias dienas, nors jis aktyvus.**
 Viename iš dviejų mazgų nustatytas neteisingas laikas. Companion įrenginys laiką gauna iš tavo telefono. Kartotuvams ir room server įrenginiams (mazgams, kurie saugo žinutes grupei) laiką turi nustatyti jų savininkas.
@@ -88,8 +103,12 @@ Abu turite būti vienas kito kontaktuose. Mazgas išmeta nepažįstamo siuntėjo
 **Seni kontaktai veikia, o nauji niekada neprisijungia.**
 Pirmoji žinutė sklinda po visą tinklą, o kartotuvas ją perduoda toliau tik tada, kai turi tos žinutės regioną. Vėlesnės žinutės keliauja išmoktu maršrutu, ir regiono patikra jų nestabdo. Paklausk savo [vietinės grupės](/community/), kokius regionus turi aplink tave esantys kartotuvai, ir patikrink [savo vietovės nustatymus](/guides/settings/#traffic).
 
-**Programėlė nebeprisijungia prie tavo companion įrenginio.**
-Kai kurios plokštės turi naudotojo mygtuką, pavyzdžiui, kai kurios RAK plokštės ir Heltec T114. Laikyk jį nuspaustą per pirmas 8 sekundes po plokštės paleidimo. Companion įrenginys per USB atveria gelbėjimo konsolę. Svetainės [flasher.meshcore.io](https://flasher.meshcore.io) konsolėje komanda `set pin <pin>` nustato naują Bluetooth PIN kodą, o `erase` išvalo įrenginį.
+**Programėlė nebeprisijungia prie tavo kompaniono.**
+Kai kuriose plokštėse yra naudotojo mygtukas, pavyzdžiui, kai kuriose RAK plokštėse ir Heltec T114.
+Laikyk jį nuspaudęs per pirmąsias 8 sekundes po to, kai plokštė pasileidžia. Kompanionas atidaro
+gelbėjimo konsolę per USB. Svetainės
+[flasher.meshcore.io](https://flasher.meshcore.io) konsolėje komanda `set pin <pin>` nustato
+naują Bluetooth PIN kodą, o `erase` ištrina įrenginį.
 
 **Įrašymo įrankis Linux sistemoje negali atidaryti nuosekliojo prievado.**
 Tavo naudotojui reikia prieigos prie prievado, pavyzdžiui, `sudo setfacl -m u:$USER:rw /dev/ttyUSB0`, arba narystės `dialout` grupėje.

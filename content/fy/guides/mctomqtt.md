@@ -5,18 +5,18 @@ description: Draai meshcoretomqtt op in Raspberry Pi of in oare kompjûter en st
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e0f7daa0'
-  seeded: '2026-10-31'
+  source_hash: '6ea21cd5'
+  seeded: '2026-12-12'
   fields: {title: 'fd2dd667', lead: 'fa0c29ce', description: 'ed719ece'}
-  sections: ['af5761f3', 'dca6b13e', '06316a22', '61b943e5', '55d5754a']
-  blocks: ['af5761f3', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', 'b3d5ca4d', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
+  sections: ['b9f2aee4', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
+  blocks: ['b9f2aee4', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
 ---
 
-In repeater is in node dy't berjochten trochjout. Do wolst syn ferkear op in MQTT-broker
-ha: dyn eigen foar in dashboard of in database, of dy fan de
+In repeater is in node dy't berjochten trochjout. Do wolst it ferkear derfan op in MQTT
+broker hawwe: dyn eigen foar in dashboard of in database, of dy fan de
 [MeshCore Analyzer](https://meshcore-analyzer.eu/). Of dyn repeater hat sels gjin
-WiFi, mar der stiet in Raspberry Pi of in server neist.
-[meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), in ark út de mienskip,
+Wi-Fi, mar der stiet in Raspberry Pi of in server neist.
+[meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), in ark fan de mienskip,
 is de brêge: it stjoert it ferkear fan dy kompjûter út. Dyn repeater bliuwt
 trochjaan, want de brêge lêst allinnich wat de repeater oer USB logt.
 
@@ -38,8 +38,8 @@ ta oan de build fan dyn board:
 
 ## Ynstallearje {#install}
 
-Stek de repeater yn de kompjûter. Draai dêrnei op dy kompjûter it ynstallaasjeskript
-fan meshcoretomqtt:
+Slút de repeater oan op de kompjûter en fier dêrnei op dy kompjûter
+it ynstallaasjeskript fan meshcoretomqtt út:
 
 ```text
 curl -fsSL https://raw.githubusercontent.com/Cisien/meshcoretomqtt/main/install.sh | sudo bash

@@ -1,6 +1,6 @@
 ---
 title: "Promo & press kit"
-lead: "Tell others about meshcore-info.eu with the logo, the images and a ready text. Use them in news and posts, and name meshcore-info.eu as the source."
+lead: "Tell others about meshcore-info.eu with the logo, the images and a ready-made text. Use them in news and posts, and name meshcore-info.eu as the source."
 description: "The logo, images, videos and a short text about meshcore-info.eu, free to use for the press and local groups."
 # Astro only: the downloads live in web/media, which the Hugo build does not serve.
 build:

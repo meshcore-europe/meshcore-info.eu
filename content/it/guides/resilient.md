@@ -5,11 +5,11 @@ description: 'Flood e spam su una mesh MeshCore: come riconoscere ogni tipo, qua
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '500188ff'
-  seeded: '2026-10-31'
+  source_hash: 'f3424fe8'
+  seeded: '2026-12-12'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', '133c764a', 'a3bb5172', 'f4cc9cad', 'ace7b1ee', '89651002', 'f4dfdf59', '764c832c', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', 'e862fb9b', '0046b51f', '25f34d1d', 'c3c3ea52', '853a0f1d', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'fb79c493', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', '537d0930', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', 'ace7b1ee', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
 ---
 
 I messaggi arrivano in ritardo o non arrivano affatto? Public si riempie di
@@ -31,26 +31,24 @@ Le impostazioni nelle tabelle derivano da ciò che fa il firmware. Non tutte
 hanno già fermato un flood su una mesh reale.
 
 {{< callout type="warning" >}}
-Alcune impostazioni di questa pagina richiedono il firmware DMC. **MeshCore**
-1.18.0 standard ha le regioni, i limiti di hop `flood.max.*`, il
-rilevamento dei loop e il duty cycle. Il filtro dei pacchetti, cioè le
-regole con cui il tuo ripetitore scarta la spazzatura, arriva con il
-**firmware DMC** di
-[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Lo stesso
-vale per il gating del duty cycle e per il filtro del companion. Questa
-pagina segue la build di sviluppo DMC 1.18.0 `ecfb2d4` del 19 ottobre 2026;
-la pagina sul [filtro dei pacchetti](/guides/filter/#firmware) spiega dove
-trovarla.
+Alcune impostazioni di questa pagina richiedono il firmware DMC. **MeshCore** 1.19.0
+standard ha le regioni, i limiti di hop `flood.max.*`, il rilevamento dei loop
+e il duty cycle. Il filtro dei pacchetti, cioè le regole con cui il tuo ripetitore
+scarta i pacchetti inutili, è incluso nel **firmware DMC** di
+[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Lo stesso vale
+per il duty-cycle gating e per il filtro companion. Questa pagina si basa sulla dev
+build DMC 1.19.0.1 del 5 dicembre 2026 (`99e4f96`). La pagina
+[filtro dei pacchetti](/guides/filter/#firmware) spiega dove trovarla.
 {{< /callout >}}
 
-| Cosa vedi | Di cosa si tratta | Cosa aiuta |
+| Cosa vedi | Di cosa si tratta | Cosa fare |
 | --- | --- | --- |
-| Richieste ai ripetitori da un solo nodo, giorno e notte, e una mesh che resta lenta per giorni | Una domotica o un bot che chiede troppo spesso lo stato ai ripetitori | `filter on`. Il filtro dei pacchetti lascia quindi passare 5 richieste al minuto. Avvisa il proprietario. |
+| Richieste ai ripetitori da un solo nodo, giorno e notte, e una mesh che resta lenta per giorni | Un sistema di domotica o un bot che chiede troppo spesso lo stato ai ripetitori | `filter on`. Il filtro dei pacchetti lascia poi passare 5 richieste al minuto. Avvisa il proprietario. |
 | Lo stesso tipo di messaggio su un canale, ogni minuto | Un bot che pubblica troppo spesso | [Blocca il canale](/guides/filter/#channel) o [rallenta il mittente](/guides/filter/#sender). Avvisa il proprietario. |
 | Messaggi illeggibili su Public e su altri canali | Un nodo con firmware difettoso o impostazioni radio sbagliate | `filter malformed on` li scarta su Public. Avvisa il proprietario. |
-| L'annuncio di uno stesso nodo ogni pochi minuti | Un nodo impostato per inviare annunci troppo spesso | `filter advert 24` lascia passare l'annuncio di ogni nodo una volta al giorno. `set flood.max.advert 3` tiene gli annunci entro 3 hop. |
-| Messaggi da molto lontano, con regioni che qui non c'entrano | Un bridge che collega più mesh via internet | `set flood.max.unscoped 1`, e inserisci il tuo ripetitore solo nelle [regioni che serve](/guides/settings/#traffic). |
-| Lo stesso messaggio passa più e più volte, con l'ID del tuo ripetitore nel percorso più di una volta | Un ripetitore che modifica i pacchetti e li inoltra, così finiscono in loop | Il rilevamento dei loop è impostato su `minimal` di default. Con `set loop.detect moderate` il ripetitore scarta un loop prima. |
+| L'annuncio di un nodo, ripetuto a pochi minuti di distanza | Un nodo impostato per inviare annunci troppo spesso | `filter advert 24` lascia passare l'annuncio di ogni nodo una volta al giorno. `set flood.max.advert 3` tiene gli annunci entro 3 hop. |
+| Messaggi da lontano, con regioni estranee a questa zona | Un ponte che collega mesh tramite internet | `set flood.max.unscoped 1` e metti il tuo ripetitore solo nelle [regioni che serve](/guides/settings/#traffic). |
+| Lo stesso messaggio passa più e più volte, con l'ID del tuo ripetitore nel percorso più di una volta | Un ripetitore che modifica i pacchetti e li inoltra, così girano in loop | Il rilevamento dei loop è impostato di default su `minimal`. `set loop.detect moderate` scarta prima un loop. |
 
 ## Flood intenzionali {#purpose}
 
@@ -58,15 +56,15 @@ Alcuni flood sono spam: spazzatura inviata apposta per intasare la mesh. Il
 mittente cambia nomi, chiavi e percorsi, quindi nessuna singola regola
 ferma il flood.
 
-| Cosa vedi | Di cosa si tratta | Cosa aiuta |
+| Cosa vedi | Di cosa si tratta | Cosa fare |
 | --- | --- | --- |
-| Tanti nodi nuovi con nomi casuali, ognuno con una chiave nuova | Annunci falsi | `filter rate 04 5 60` lascia passare 5 annunci al minuto. `filter advert` non aiuta: ogni annuncio arriva da una [chiave nuova](#forged). |
-| Messaggi con testo illeggibile da mittenti inventati, spesso datati più di un anno fa | Spam sui canali | `filter malformed on` li scarta su Public. `filter age 60` scarta quelli con data vecchia su Public e sui [canali sorvegliati](/guides/filter/#settings). |
-| Fino a 200 messaggi diretti al minuto verso nodi che non esistono, senza conferme di ritorno | Un flood di messaggi diretti | `filter rate 02 5 60`. La tua app non mostra questi messaggi; un observer sì. |
-| Raffiche di richieste da un nodo verso decine di altri | Spam di richieste | Con `filter on`, il filtro dei pacchetti lascia passare 5 richieste al minuto. |
-| Un messaggio torna 10-20 minuti dopo, con un percorso quasi identico | Replay: una copia inviata di nuovo | Un ripetitore ricorda gli ultimi 160 pacchetti che ha visto, quindi su una mesh trafficata una copia successiva passa di nuovo. `filter age` scarta un messaggio di gruppo più vecchio di quanto consenti. |
-| Messaggi da Public inviati di nuovo con un mittente inventato, a volte con una data vecchia | Spam di eco | `filter age 60`. `filter malformed on` scarta anche una data sbagliata di oltre una settimana. |
-| Un messaggio ogni pochi secondi su più canali, ognuno da un nome nuovo, con domande qualunque | Un'ondata di bot | `filter rate 05 10 60`, e [blocca i canali](/guides/filter/#channel) che nella tua zona nessuno usa. Ogni nome è nuovo, quindi le [regole sul mittente](#forged) non lo colgono. |
+| Molti nodi nuovi con nomi casuali, ognuno con una chiave nuova | Annunci falsi | `filter rate 04 5 60` lascia passare 5 annunci al minuto. `filter advert` non aiuta: ogni annuncio arriva da una [chiave nuova](#forged). |
+| Messaggi con testo illeggibile da mittenti inventati, spesso con una data di più di un anno fa | Spam sui canali | `filter malformed on` li scarta su Public. `filter age 60` scarta quelli con una data vecchia su Public e sui [canali sorvegliati](/guides/filter/#settings). Scarta anche quelli con una data nel futuro. |
+| Fino a 200 messaggi diretti al minuto verso nodi che non esistono, e nessuna conferma di ricezione | Un flood di messaggi diretti | `filter rate 02 5 60`. La tua app non mostra questi messaggi, un observer sì. |
+| Raffiche di richieste da un solo nodo verso decine di altri | Spam di richieste | Con `filter on`, il filtro dei pacchetti lascia passare 5 richieste al minuto. |
+| Un messaggio ritorna da 10 a 20 minuti dopo, con quasi lo stesso percorso | Replay: una copia inviata di nuovo | Un ripetitore ricorda gli ultimi 160 pacchetti che ha visto. Così, su una mesh trafficata, una copia arrivata dopo passa di nuovo. `filter age` scarta un messaggio di gruppo più vecchio di quanto consenti. |
+| Messaggi di Public inviati di nuovo con un mittente inventato, a volte con una data vecchia | Spam a eco | `filter age 60`. `filter malformed on` scarta anche una data sbagliata di più di una settimana. |
+| Un messaggio ogni pochi secondi su più canali, ognuno con un nome nuovo, con domande comuni | Un'ondata di bot | `filter rate 05 10 60`, e [blocca i canali](/guides/filter/#channel) che la tua zona non usa. Ogni nome è nuovo, quindi le [regole sui mittenti](#forged) non la fermano. |
 
 ## Cosa ha funzionato {#worked}
 
@@ -109,7 +107,7 @@ funzionare.
 
 ## Impostazioni per ogni flood {#always}
 
-Queste valgono qualunque cosa intasi la mesh:
+Queste impostazioni aiutano tutto ciò che fa flood nella mesh:
 
 - **Duty cycle al 10%.** Così il tuo ripetitore non trasmette mai più di
   quanto consente la legge, qualunque cosa arrivi. Ne parla la
@@ -144,8 +142,11 @@ get dc.gate.status
 
 {{< dc-gate >}}
 
-Ciò che scarta non compare in `filter stats`. Quando il ripetitore torna
-tranquillo, le regioni tornano, a cominciare dalla più interna.
+Ciò che scarta non compare in `filter stats`. Quando il ripetitore torna calmo,
+le regioni ritornano, a partire dalla più interna. Succede sotto il 25%: la
+soglia del 35% meno un margine di 10. Soglia e margine si cambiano con `set dc.gate.thresh`
+e `set dc.gate.hyst`. Tieni il margine sotto la soglia, altrimenti le regioni
+non ritornano mai. Su una sottobanda all'1% è più adatta una soglia da 10 a 15.
 
 ## Vedere un flood {#see}
 
@@ -163,6 +164,9 @@ ha attraversato meno ripetitori reali, quindi è stata sentita più vicino al
 mittente.
 
 {{< copies >}}
+
+Nei Paesi Bassi, [MC Spam Detector](https://mc-spamdetector.nl/) mostra
+se è in corso un flood ed elenca quelli precedenti.
 
 Sul tuo ripetitore, `filter stats` mostra cosa ha scartato il filtro dei
 pacchetti. `filter stats top` mostra il primo byte degli ID dei nodi

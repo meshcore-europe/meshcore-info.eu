@@ -5,11 +5,11 @@ description: Udělej z ESP32 repeateru MeshCore observer s DMC observer firmware
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7b9a9320'
-  seeded: '2026-10-31'
+  source_hash: '81677637'
+  seeded: '2026-12-12'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '0ccd4a85', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '602a1021']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', '49ad02ce', '19b33688', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', 'f6131e02', '99dc83fb']
+  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Observer je uzel, který navíc přes Wi-Fi hlásí po MQTT, co slyší. Každý
@@ -27,18 +27,18 @@ zdrojového kódu firmwaru, build `32dd8ad` z 19. října 2026.
 
 ## Co potřebuješ {#need}
 
-- Desku ESP32 s Wi-Fi, třeba Heltec V3 nebo V4, LilyGo T3S3 nebo Xiao S3.
-  Všechny desky najdeš ve
-  [vydání](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev).
+- Deska ESP32 s Wi-Fi, třeba Heltec V3 nebo V4, LilyGo T3S3 nebo Xiao S3.
+  Všechny desky najdeš v [releasu](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev).
   Desky nRF52, třeba RAK4631, Wi-Fi nemají.
-- Wi-Fi síť 2.4 GHz v místě, kde deska stojí.
-- Datový USB kabel a v počítači Chrome, Edge nebo Opera.
+- Wi-Fi síť na 2.4 GHz v místě, kde deska bude.
+- Datový USB kabel a na počítači Chrome, Edge nebo Opera.
 - Kód letiště nejblíž tvému uzlu, 3 písmena jako `AMS` nebo `BRU`.
-  Podle něj brokery (servery, které přijímají tvá hlášení) poznají, v jaké
-  oblasti tvůj observer je.
+  Podle něj brokeři (servery, které přijímají tvoje hlášení) poznají, ve
+  které oblasti tvůj observer je. Kód nemění, které zprávy tvůj uzel předává
+  dál. To dělají [regiony](/guides/settings/#traffic).
 
-U repeateru nemáš Wi-Fi, ale stojí vedle něj počítač?
-Místo toho si [sestav konfiguraci mostu](/guides/mctomqtt/).
+Kde máš repeater, tam není Wi-Fi, ale vedle stojí počítač?
+Pak si místo toho [sestav konfiguraci mostu](/guides/mctomqtt/).
 
 ## Nahraj firmware {#flash}
 
@@ -135,9 +135,9 @@ Napiš `get mqtt.status`. U každého slotu uvidíš jeho stav:
 - `ok`: připojeno.
 - `wait`: slotu chybí nějaké nastavení, třeba kód letiště.
 - `disc`: zatím nepřipojeno. Zkontroluj Wi-Fi příkazem `get wifi.status`.
-- `fail`: slot selhal 7krát za sebou, zhruba během 20 minut, a teď to zkouší
-  jednou za 30 minut. Zkontroluj adresu brokeru a přihlašovací údaje.
-- `inactive`: deska nemá pro tento slot místo. Viz
+- `fail`: slot selhal 7krát po sobě během zhruba 20 minut a teď se pokouší
+  připojit jednou za 30 minut. Zkontroluj adresu brokeru a přihlašovací údaje.
+- `inactive`: na desce pro tento slot není místo. Viz
   [Sloty pro brokery](#brokers).
 
 Pak najdi jméno svého repeateru na

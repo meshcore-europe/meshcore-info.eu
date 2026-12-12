@@ -5,8 +5,8 @@ description: "The packet filter of the DMC repeater firmware: what it drops, rea
 ---
 
 A repeater (a node that passes messages on) repeats everything it hears.
-On a busy mesh that includes junk. A bot posts every minute. One node sends
-its advert, the hello that lets others find it, again every few minutes.
+On a busy mesh that includes junk. A bot posts every minute. One node resends
+its advert, the hello that lets others find it, every few minutes.
 Messages arrive that travelled across half the country. Each repeat takes
 airtime from everyone around you. The packet filter lets your repeater drop
 that traffic instead of passing it on. To find out what floods your mesh
@@ -33,7 +33,7 @@ requests to and from your own contacts pass too. It can drop:
 - packets that already passed as many repeaters (hops) as you allow, per
   packet type;
 - more packets of one type than you allow per minute;
-- an advert from a node that already advertised in the last hours;
+- an advert from a node that already sent one in the last hours;
 - floods it heard too faintly to matter;
 - messages on a channel you block;
 - everything that came through one repeater you block;
@@ -56,7 +56,7 @@ firmware from [MQTT on your observer](/guides/mqtt/) has the same filter.
 ## Try it first {#dryrun}
 
 In dry-run, the filter counts every packet it would drop, but still passes
-it on. Size a setting this way before it drops anything:
+it on. Test a setting this way before it drops anything:
 
 ```text
 filter on
@@ -138,17 +138,17 @@ filter sender add Bob 60
 
 Bob's messages on the Public channel and `#test` now pass once a minute; the
 rest is dropped. The filter matches the name in the message, so a sender who
-renames gets past it.
+changes their name gets past it.
 
 A rule that catches too much, such as `filter sender add *` for everyone,
-can leave one sender out:
+can exempt one sender:
 
 ```text
 filter allow add PA1XYZ Public
 ```
 
 PA1XYZ now passes every sender and text rule on Public. Up to 8 exceptions.
-Leave out the channel for every channel the rules read.
+Leave out the channel to cover every channel the rules read.
 
 ### Block one repeater upstream {#path}
 
@@ -211,7 +211,7 @@ up to 6 of any character. So `Bot[0-9]{2,4}` catches Bot12, Bot123 and Bot1234.
 A pattern cannot hold a space: the repeater splits a command at every space.
 Use `.{1}` for one, as in `buy.{1}now`.
 
-Two settings drop more than you may expect:
+These settings drop more than you may expect:
 
 - `filter hash 2` drops nearly all traffic. Nodes send 1-byte path IDs by
   default.
@@ -220,7 +220,7 @@ Two settings drop more than you may expect:
   you cannot reach can take its time from the adverts it hears, with
   `clock mesh on`.
 
-Every setting is kept after a reboot.
+Every setting survives a reboot.
 
 ## What it dropped {#stats}
 

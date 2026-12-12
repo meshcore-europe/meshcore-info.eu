@@ -3,7 +3,7 @@
     "language": "sv",
     "name": "Svenska",
     "managed_by": "community",
-    "updated": "2026-11-30"
+    "updated": "2026-12-12"
   },
   "site_tagline": {
     "value": "Meddelanden utan nät över hela Europa",
@@ -22,6 +22,12 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "f31fb882"
+  },
+  "meta_title.apps": {
+    "value": "MeshCore-app för Android, iOS, PC och webben",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "609c8eb6"
   },
   "meta_title.community": {
     "value": "Lokala MeshCore-grupper i Europa",
@@ -88,6 +94,30 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "feefe939"
+  },
+  "meta_title.guides-room-server": {
+    "value": "Sätt upp en MeshCore room server",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "61ddbf4f"
+  },
+  "meta_title.guides-without-a-repeater": {
+    "value": "MeshCore utan repeater, för grupper",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "2ff4463d"
+  },
+  "meta_title.guides-host-a-repeater": {
+    "value": "En MeshCore-repeater på ditt hus",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "9780bb5c"
+  },
+  "meta_title.found-a-repeater": {
+    "value": "Hittat en MeshCore-repeater? Det här är lådan",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "2831d2f8"
   },
   "meta_title.guides-filter": {
     "value": "Paketfilter för MeshCore-repeaters",
@@ -162,10 +192,10 @@
     "_source": "c9b8cb68"
   },
   "meta_title.support": {
-    "value": "Lös problem med MeshCore",
+    "value": "MeshCore-hjälp: lös ett problem, ta reda på hur",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "2c54394c"
+    "_seeded": "2026-12-12",
+    "_source": "647a0ffc"
   },
   "meta_title.support-no-nodes": {
     "value": "MeshCore ser inga noder",
@@ -202,6 +232,36 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "c9f8e18b"
+  },
+  "meta_title.support-add-contact": {
+    "value": "Så lägger du till en kontakt i MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "f7c11a64"
+  },
+  "meta_title.support-private-message": {
+    "value": "Så skickar du ett privat meddelande i MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "b4e9f0cd"
+  },
+  "meta_title.support-reach-repeater": {
+    "value": "Så ansluter du till en MeshCore-repeater",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "c2efe6be"
+  },
+  "meta_title.support-manage-repeater": {
+    "value": "Så konfigurerar du en MeshCore-repeater på distans",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "fc729a49"
+  },
+  "meta_title.support-change-key": {
+    "value": "Så byter du din offentliga nyckel i MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "920c9aa7"
   },
   "site_description": {
     "value": "Communityguiden till MeshCore i Europa: komma igång, hårdvara, lokala grupper, täckningskartor och repeaters. Icke-kommersiell och öppen källkod.",
@@ -1505,6 +1565,12 @@
     "_seeded": "2026-10-28",
     "_source": "c205924d"
   },
+  "project_cat_network": {
+    "value": "Nätverk",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1744b964"
+  },
   "project_archived": {
     "value": "Arkiverat",
     "_ai": true,
@@ -2291,6 +2357,18 @@
     "_seeded": "2026-10-26",
     "_source": "0eab0a7c"
   },
+  "device.heltec-meshpocket-v2.notes": {
+    "value": "En powerbank med en nod inuti som laddar din telefon trådlöst. Den har GPS och kan också köras som repeater eller room server.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "03434691"
+  },
+  "device.heltec-rc52.notes": {
+    "value": "Ett litet kort utan skärm och utan batterikontakt. Skärm och GPS finns som tilläggskort.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "215ba513"
+  },
   "device.heltec-meshsolar.notes": {
     "value": "Kort för en solrepeater: tar en till fyra celler och en panel på 18 till 24 V. GPS och skärm är tillägg.",
     "_ai": true,
@@ -2465,6 +2543,18 @@
     "_seeded": "2026-11-21",
     "_source": "5f56d266"
   },
+  "community.nl-nodenet-amsterdam.desc": {
+    "value": "Waag Futurelab och Amsterdams kommun testade ett meshnätverk för nödlägen, med 30 noder hos invånare i Amsterdam. Piloten pågick från december 2025 till maj 2026.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "f79fa147"
+  },
+  "community.nl-nodenet-rotterdam.desc": {
+    "value": "Waag Futurelab och Rotterdams kommun undersöker vem i Rotterdamregionen som redan arbetar med meshnätverk. De undersöker också hur staden kan hjälpa till med ett meshnätverk för nödlägen. Pågår till slutet av 2026. Du når teamet via projektsidan.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "a967038e"
+  },
   "community.be-radio-actief.desc": {
     "value": "Belgisk wiki och Discord, startade av radioamatörer som tog MeshCore till Belgien i slutet av 2025. Del av en bredare radiohobbycommunity.",
     "_ai": true,
@@ -2562,10 +2652,10 @@
     "_source": "d0895f3b"
   },
   "community.dk-meshcom-sonderjylland.desc": {
-    "value": "Danska guider om att komma igång, radioinställningar och hårdvara, med en byggdagbok för en solcellsdriven repeater och en liveanalysator.",
+    "value": "Danska guider om att komma igång, radioinställningar och hårdvara, med en byggdagbok för en solcellsrepeater och en liveanalysator.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "77f2c22e"
+    "_seeded": "2026-12-12",
+    "_source": "ac280630"
   },
   "community.se-meshat.desc": {
     "value": "Svensk mötesplats för mesh-nätverk, med forum, Discord och ett Matrix-rum. Den driver MeshCore-tjänster för MQTT och kartor och täcker även andra mesh-projekt.",
@@ -2718,10 +2808,10 @@
     "_source": "2a7d4602"
   },
   "community.de-ffnw.desc": {
-    "value": "Freifunk-förening som sedan 2013 driver ett gemensamt WiFi-mesh i regionen Weser-Ems och nu även driver MeshCore-repeatrar.",
+    "value": "Freifunk-förening som sedan 2013 driver ett wifi-mesh för invånarna i regionen Weser-Ems och nu också driver MeshCore-repeatrar.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "6fd9acc0"
+    "_seeded": "2026-12-12",
+    "_source": "2063a98b"
   },
   "community.de-meshcore-dresden.desc": {
     "value": "Grupp som bygger ett MeshCore-nätverk i och runt Dresden, med sina regioner och kanaler listade.",
@@ -2819,6 +2909,18 @@
     "_seeded": "2026-11-30",
     "_source": "ef379b20"
   },
+  "community.de-the-maesh.desc": {
+    "value": "MeshCore-community för Stuttgartregionen, med stöd från Freifunk Stuttgart. Här finns en startguide, repeaterinställningar, kanalen #stuttgart och regionen de-bw-str.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "c22f5e0f"
+  },
+  "community.de-hessenmesh.desc": {
+    "value": "MeshCore-nätverk för delstaten Hessen, för invånare, räddningstjänster och kommuner, med kanalen #hessen.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "53406626"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Användargrupp för mesh-radio i County Mayo.",
     "_ai": true,
@@ -2884,6 +2986,12 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "5357e7fd"
+  },
+  "community.es-madmesh.desc": {
+    "value": "MeshCore-community för Madrid och centrala Spanien, med installationsguider, repeaterinställningar och regionen es-centro. Dess Telegram-grupp är för hela Spanien.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "6e9fca4b"
   },
   "community.es-nomadmesh.desc": {
     "value": "Community-drivet MeshCore-nätverk i Alpujarras.",
@@ -2952,16 +3060,16 @@
     "_source": "ade9ad40"
   },
   "map.cz-analyzer-backup.desc": {
-    "value": "Andra CoreScope-instansen för det tjeckiska nätet, med ungefär lika många observers som huvudanalysatorn. Använd den när huvudanalysatorn ligger nere.",
+    "value": "Andra CoreScope-instansen för det tjeckiska nätverket, med ungefär lika många observers som huvudanalysatorn. Använd den när huvudanalysatorn ligger nere.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "f789aae5"
+    "_seeded": "2026-12-12",
+    "_source": "9e4cf33d"
   },
   "map.cz-rfa-corescope.desc": {
-    "value": "Liten CoreScope-instans med några observers i en del av Tjeckien. Den tjeckiska gemenskapen listar den som reservanalysator.",
+    "value": "Liten CoreScope-instans med några få observers i en del av Tjeckien. Den tjeckiska communityn listar den som reservanalysator.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "246c8232"
+    "_seeded": "2026-12-12",
+    "_source": "3e7e375c"
   },
   "map.cz-live-map.desc": {
     "value": "Livekarta över det tjeckiska nätet som ritar varje pakets rutt när det kommer in, med nodaktivitet, statistik och siktlinje.",
@@ -3210,10 +3318,10 @@
     "_source": "f3bb8a9a"
   },
   "project.meshcore-regions.desc": {
-    "value": "Community-redigerbar JSON-katalog över MeshCore-regionkoder som används runt om i världen.",
+    "value": "JSON-katalog som communityn kan redigera, med MeshCore-regionkoder som används runt om i världen.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "ea403726"
+    "_seeded": "2026-12-12",
+    "_source": "3e57d205"
   },
   "project.zephcore.desc": {
     "value": "Portering av MeshCore från Arduino till realtidsoperativsystemet Zephyr.",
@@ -3456,10 +3564,10 @@
     "_source": "e955c5f7"
   },
   "project.local-meshcore-analyzer.desc": {
-    "value": "Ett Windows-verktyg som ansluter till din companion-radio och visar hur mycket trafik repeaters nära dig bär, per region, meddelandetyp och kanal. Det hittar också paket som går i loop och ritar rutterna på en karta. Paketdatan stannar på din dator. Gratis för privat, icke-kommersiell användning.",
+    "value": "Ett verktyg för Windows och Linux som ansluter till din companion-radio. Det visar hur mycket trafik repeatrarna nära dig bär, per region, meddelandetyp och kanal. Det hittar också paket som går i loop och ritar rutter på en karta. Paketdatan stannar på din dator. Gratis för privat, icke-kommersiell användning.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "22799ea6"
+    "_seeded": "2026-12-12",
+    "_source": "3136dddf"
   },
   "project.lusofw.desc": {
     "value": "MeshCore-firmware från gemenskapen i Portugal, som också används i Brasilien och Galicien. Den bygger på standard-MeshCore och är fortsatt kompatibel med den, med portugisiska standardvärden som regioner som ställs in utifrån nodens position.",
@@ -3473,11 +3581,23 @@
     "_seeded": "2026-11-30",
     "_source": "e451f2ca"
   },
-  "project.meshcore-ninja.desc": {
-    "value": "En katalog över MeshCore-ekosystemet: regionala nät med sina radioinställningar, enheter, firmwarebyggen och mjukvara. Den har också 3D-utskrivbara höljen och en lista med repeater-kommandon.",
+  "project.dtis.desc": {
+    "value": "Ett nätverk av 30 MeshCore-repeatrar över hela Nederländerna, placerade 10 till 208 m upp hos universitet, högskolor och andra partner. SkyLab installerar dem, med stöd från SURF.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "7b521ff1"
+    "_seeded": "2026-12-12",
+    "_source": "18c5b4fe"
+  },
+  "project.meshcore-ninja.desc": {
+    "value": "En katalog över MeshCore-ekosystemet: regionala nätverk med sina radioinställningar, enheter, firmwarebyggen och mjukvara. Den har också 3D-utskrivbara höljen och en lista över repeaterkommandon.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "7eca93b2"
+  },
+  "project.meshcore-fuota.desc": {
+    "value": "Uppdaterar firmware på MeshCore-repeatrar över LoRa, via själva meshen. Uppdateringen skickas som en patch med ett signerat manifest. En repeater går tillbaka till sin gamla firmware när den nya misslyckas med testuppstarten 3 gånger. Baserad på MeshCore 1.18.0.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "3d638ad5"
   },
   "guides_group_start": {
     "value": "Din första nod",
@@ -3576,10 +3696,10 @@
     "_source": "33ec7ac8"
   },
   "guides_card_resilient_desc": {
-    "value": "Stör något mesh-nätet nära dig? Ta reda på vad det är, och slå på inställningen på din repeater som stoppar det.",
+    "value": "Stör något meshen nära dig? Ta reda på vad det är och slå på inställningen på din repeater som stoppar det.",
     "_ai": true,
-    "_seeded": "2026-10-31",
-    "_source": "a0476ea5"
+    "_seeded": "2026-12-12",
+    "_source": "8a371928"
   },
   "guides_card_filter_title": {
     "value": "Paketfilter",
@@ -3624,10 +3744,10 @@
     "_source": "a13cc6cb"
   },
   "guides_card_cli_desc": {
-    "value": "Kommandona för en repeater, vart och ett med vad det gör.",
+    "value": "En repeaters kommandon, vart och ett med vad det gör.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "977f43d6"
+    "_seeded": "2026-12-12",
+    "_source": "a58dd107"
   },
   "firmware_card_flasher_title": {
     "value": "Flasha",
@@ -3713,6 +3833,18 @@
     "_seeded": "2026-10-26",
     "_source": "8877399e"
   },
+  "area_change_de_hh_regions": {
+    "value": "Lägg till regionerna din repeater betjänar: HanseMesh, Hamburg och norra Tyskland. Utelämna de, eftersom repeatrarna i Hamburg blockerar den.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "0b747464"
+  },
+  "area_change_de_mv_mse_regions": {
+    "value": "Lägg till regionerna din repeater betjänar: Tyskland, Mecklenburg-Vorpommern inom den, och både Mecklenburgische Seenplatte och din ort inom den.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "8d1a3ff5"
+  },
   "area_change_de_mv_regions": {
     "value": "Lägg till de regioner som din repeater betjänar, var och en inuti den ovanför: Europe, Germany, Mecklenburg-Vorpommern och din ort.",
     "_ai": true,
@@ -3761,11 +3893,95 @@
     "_seeded": "2026-10-26",
     "_source": "4e3414d1"
   },
+  "area_change_es_centro_regions": {
+    "value": "Lägg till Spanien och, inom den, centrala Spanien (es-centro). Centrala Spanien blir standardregionen.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "55ad5014"
+  },
+  "area_change_path_hash_3": {
+    "value": "Använd en path hash på 3 byte: den skiljer 16,7 miljoner repeatrar åt i stället för 256.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "bfbf7981"
+  },
+  "area_change_es_centro_max": {
+    "value": "Sluta vidarebefordra flood-paket efter 10 hopp. Standardvärdet i firmware är 64.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1c86cfed"
+  },
+  "area_change_es_centro_max_advert": {
+    "value": "Låt adverts färdas högst 8 hopp, standardvärdet i firmware. MadMesh tillåter fler än de 3 hopp som den här sidan rekommenderar för alla repeatrar.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "65313e39"
+  },
+  "area_change_es_centro_max_unscoped": {
+    "value": "Sluta vidarebefordra paket utan region efter 10 hopp. MadMesh tillåter fler än det 1 hopp som den här sidan rekommenderar för alla repeatrar.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "43fe4b9f"
+  },
+  "area_change_zero_hop_off": {
+    "value": "Stäng av det advert som bara dina direkta grannar hör.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "50df9ac7"
+  },
+  "area_change_flood_advert_24": {
+    "value": "Skicka ditt eget flood-advert var 24:e timme.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "6b7bd03e"
+  },
+  "area_change_es_centro_companion_region": {
+    "value": "Ställ in standardregionen (Default Region Scope) på es-centro. Ge den publika kanalen regionen es.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "10e07232"
+  },
+  "area_change_companion_path_hash_3": {
+    "value": "Ställ in standardstorleken för path hash på 3 byte.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "523d4b4b"
+  },
   "area_preset": {
     "value": "Radioförval",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "6fd605ec"
+  },
+  "area_note_es_centro": {
+    "value": "För Comunidad de Madrid och de delar av Castilla-La Mancha och Castilla y León som ligger mellan Sierra de Guadarrama och Montes de Toledo. Den lokala gruppen valde es-centro som standardregion från 1 december 2026.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "97deda71"
+  },
+  "area_note_de_hh": {
+    "value": "Hamburg med omnejd har använt SF7 sedan 6 december 2026. Appen har ingen förinställning för Hamburg, så välj Netherlands: den har samma värden. På en svag länk kan du använda CR8 i stället för CR5.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1bf184a8"
+  },
+  "area_note_de_mv_mse": {
+    "value": "MSEmesh i distriktet Mecklenburgische Seenplatte använder EU/UK (Narrow) utan ändringar, alltså SF8. Resten av Mecklenburg-Vorpommern använder SF9.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "9627680c"
+  },
+  "area_note_de_mv": {
+    "value": "Mecklenburg-Vorpommern har använt SF9 sedan 1 december 2026, eftersom repeatrarna där är få och står långt isär. Appen har ingen förinställning för det, så välj EU/UK (Narrow) och ställ in spreading factor på 9 manuellt.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "4e5d9cea"
+  },
+  "area_radio_preset_value": {
+    "value": "förinställning: {value}",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1095bf6d"
   },
   "area_note_pt_bridges": {
     "value": "Portugal använder båda förinställningarna, och bryggor för all MeshCore-trafik mellan dem. Portugal 433 kräver ett kort med en 433 MHz-radio.",
@@ -4283,6 +4499,12 @@
     "_seeded": "2026-10-26",
     "_source": "3f05bbfc"
   },
+  "regions_body_flat": {
+    "value": "En region är en kod för ett område. Ge din repeater de regioner den ligger i. Den vidarebefordrar meddelanden för vilken som helst av dem.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "70e3951a"
+  },
   "regions_map_body": {
     "value": "Vilka koder som används skiljer sig per område. Kartan visar regionerna som repeatrarna runt dig använder: använd dem dina grannar använder, annars slänger din repeater deras meddelanden.",
     "_ai": true,
@@ -4628,8 +4850,20 @@
   "cli_build_wifi": {
     "value": "WiFi",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-12",
+    "_source": "337253f2"
+  },
+  "cli_build_screen": {
+    "value": "en skärm",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "bdbecfbb"
+  },
+  "cli_build_buzzer": {
+    "value": "en summer",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "d17d5784"
   },
   "cli_group_operational": {
     "value": "Starta om, återställ och uppdatera",
@@ -4724,8 +4958,14 @@
   "cli_group_wifi": {
     "value": "WiFi",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-12",
+    "_source": "337253f2"
+  },
+  "cli_group_screen": {
+    "value": "Skärm och summer",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "ca1e26ba"
   },
   "cmd_reboot_desc": {
     "value": "Startar om noden direkt, och noden skickar inget svar till dig. Använd det för inställningar som bara börjar gälla efter en omstart.",
@@ -4758,10 +4998,10 @@
     "_source": "39198623"
   },
   "cmd_start_ota_desc": {
-    "value": "Startar en firmwareuppdatering över luften på ESP32- och nRF52-kort som stöder det. ESP32 öppnar en WiFi-accesspunkt, nRF52 startar en Bluetooth-uppdatering.",
+    "value": "Startar en firmwareuppdatering trådlöst på ESP32- och nRF52-kort som stöder det. ESP32 öppnar en WiFi-åtkomstpunkt, nRF52 startar en Bluetooth-uppdatering.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "69bd5985"
+    "_seeded": "2026-12-12",
+    "_source": "fc015cac"
   },
   "cmd_erase_desc": {
     "value": "Raderar nodens filsystem, inklusive inställningar och identitet, bara från seriekonsolen. Använd det för en fabriksåterställning, eftersom du inte kan ångra det.",
@@ -4780,6 +5020,12 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "21526c3a"
+  },
+  "cmd_advert_loc_desc": {
+    "value": "Väljer positionen i adverts: ingen, den aktuella GPS-positionen (share) eller sparade lat och lon (prefs). Det är samma inställning som gps advert, och den fungerar även på en nod utan GPS.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "927622d2"
   },
   "cmd_advert_zerohop_desc": {
     "value": "Skickar en advert bara till direkta grannar, och ingen repeater skickar den vidare. Använd det för att annonsera noden i närheten utan att belasta hela meshen.",
@@ -5093,6 +5339,12 @@
     "_seeded": "2026-10-26",
     "_source": "67348593"
   },
+  "cmd_ro_password_desc": {
+    "value": "Ställer in ett lösenord som låter andra logga in med enbart läsbehörighet. Utelämna lösenordet för att stänga av inloggningar med enbart läsbehörighet.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "807e8fe1"
+  },
   "cmd_owner_info_desc": {
     "value": "Ställer in kontakttext som andra kan begära från noden, till exempel ditt namn. Skriv ett |-tecken överallt där du vill att en ny rad ska börja.",
     "_ai": true,
@@ -5196,10 +5448,10 @@
     "_source": "b8156296"
   },
   "cmd_gps_desc": {
-    "value": "Visar om GPS är på, har en fix och hur många satelliter den ser. Formerna on och off slår på eller av GPS och sparar valet.",
+    "value": "Visar om GPS:en är på, hur gammal dess senaste fix är och hur många satelliter den fixen hade. Formerna on och off slår på eller av GPS:en och sparar valet.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "6b7484f4"
+    "_seeded": "2026-12-12",
+    "_source": "455da595"
   },
   "cmd_gps_diag_desc": {
     "value": "Visar om GPS är påslagen, hur många satelliter den ser och om den har en fix. Använd det när noden inte får någon position.",
@@ -5224,6 +5476,36 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "e7bb3d85"
+  },
+  "cmd_gps_fix_desc": {
+    "value": "Visar positionen för den senaste GPS-fixen, dess satelliter och hur gammal den är. Utan fix visar den hur länge GPS:en har sökt.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "5d53a5ec"
+  },
+  "cmd_gps_once_desc": {
+    "value": "Hämtar en fix nu. En GPS som var avstängd slås på för det och stängs av igen efteråt. Lägg till -s för att också ställa klockan efter GPS-tiden.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "ddcd693c"
+  },
+  "cmd_gps_period_desc": {
+    "value": "Ställer in hur länge GPS:en sover mellan fixar, för att spara ström; med 0 är den alltid på. När du ställer in en period slås GPS:en också på.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1ee5e4b4"
+  },
+  "cmd_gps_firstfix_desc": {
+    "value": "Ställer in hur länge GPS:en får söka efter sin första fix innan den sover till nästa period. Med 0 söker den tills den har en.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "388ce6f2"
+  },
+  "cmd_gps_fix_stats_desc": {
+    "value": "Visar hur länge GPS:en behövde för sin senaste fix efter en start, och den längsta hittills. Den räknar också starterna i rad med och utan fix.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "6010c825"
   },
   "cmd_sensor_list_desc": {
     "value": "Listar sensorhanterarens egna inställningar med deras värden. En lång lista slutar med indexet du fortsätter från.",
@@ -5274,10 +5556,10 @@
     "_source": "7322814d"
   },
   "cmd_bridge_channel_desc": {
-    "value": "Ställer in WiFi-kanalen som en ESP-NOW-bridge använder för sin länk. Varje bridge som pratar med denna behöver samma kanal.",
+    "value": "Ställer in WiFi-kanalen som en ESP-NOW-brygga använder för sin länk. Alla bryggor som pratar med den här behöver samma kanal.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "924d978f"
+    "_seeded": "2026-12-12",
+    "_source": "fa096806"
   },
   "cmd_bridge_secret_desc": {
     "value": "Ställer in den delade hemligheten som förvränger paket på en ESP-NOW-bridge. Använd samma hemlighet på varje bridge som pratar med denna.",
@@ -5297,41 +5579,113 @@
     "_seeded": "2026-10-26",
     "_source": "82dc0ee0"
   },
-  "cmd_tz_offset_desc": {
-    "value": "Ställer in din tidszon i hela timmar från UTC. Companion använder den för klockan på sin skärm.",
+  "cmd_ble_name_desc": {
+    "value": "Ställer in Bluetooth-namnet som din telefon ser vid parkoppling, efter en omstart. Utelämna namnet för att gå tillbaka till MeshCore- följt av nodens namn.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "d2a9942a"
+    "_seeded": "2026-12-12",
+    "_source": "a82d4f85"
+  },
+  "cmd_tz_offset_desc": {
+    "value": "Ställer in din tidszon i timmar från UTC, till exempel 1 eller 5.5. Companion-enheten använder den för klockan på sin skärm.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "ba9e5a1e"
   },
   "cmd_wifi_ssid_desc": {
-    "value": "Visar eller ställer in namnet på WiFi-nätverket som companion ansluter till. Ställ in wifi.pwd också, och starta sedan om för att ansluta.",
+    "value": "Visar eller ställer in namnet på WiFi-nätverket som companion-enheten ansluter till. Ställ in wifi.pwd också och starta sedan om för att ansluta.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "6e53eb6a"
+    "_seeded": "2026-12-12",
+    "_source": "0191acaf"
   },
   "cmd_wifi_pwd_desc": {
-    "value": "Visar eller ställer in WiFi-nätverkets lösenord, och starta om för att tillämpa det. En kontakt du låter skicka kommandon kan också läsa det.",
+    "value": "Visar eller ställer in lösenordet till WiFi-nätverket. Starta om för att tillämpa det. En kontakt som du låter skicka kommandon kan också läsa det.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "15b5453a"
+    "_seeded": "2026-12-12",
+    "_source": "7f2ba41d"
   },
   "cmd_wifi_enabled_desc": {
-    "value": "Slår på WiFi med 1 eller av med 0, efter en omstart. Utan nätverksnamn startar companion inte WiFi.",
+    "value": "Slår på WiFi med 1 eller av med 0, efter en omstart. Utan nätverksnamn startar companion-enheten inte WiFi.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "7dbbf8f1"
+    "_seeded": "2026-12-12",
+    "_source": "119b49e7"
   },
   "cmd_wifi_clear_desc": {
-    "value": "Tar bort WiFi-nätverkets namn och lösenord från companion. Starta om för att tillämpa ändringen.",
+    "value": "Tar bort WiFi-nätverkets namn och lösenord från companion-enheten. Starta om för att tillämpa ändringen.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "29938727"
+    "_seeded": "2026-12-12",
+    "_source": "1b68ba6d"
   },
   "cmd_wifi_status_desc": {
-    "value": "Visar om companion är ansluten till WiFi, och dess IP-adress i ditt nätverk. Companion tar emot anslutningar från appen på den adressen, port 5000.",
+    "value": "Visar om companion-enheten är ansluten till WiFi och dess IP-adress i ditt nätverk. Companion-enheten tar emot anslutningar från appen på den adressen, port 5000.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "38894245"
+    "_seeded": "2026-12-12",
+    "_source": "96529ac0"
+  },
+  "cmd_buzzer_desc": {
+    "value": "Slår på eller av summern på companion-enheten. Det är samma inställning som summerreglaget på kortets skärm.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "14db9bb6"
+  },
+  "cmd_ui_show_clock_desc": {
+    "value": "Visar en klocka på companion-enhetens skärm. Ställ först in din tidszon med tz.offset.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "323d607b"
+  },
+  "cmd_ui_auto_off_delay_desc": {
+    "value": "Ställer in efter hur många sekunder skärmen stängs av. Med 0 är skärmen alltid på.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "343053d7"
+  },
+  "cmd_ui_auto_off_blank_desc": {
+    "value": "Tömmer en e-ink-skärm när den stängs av och försätter dess styrkrets i viloläge. Med 0 ligger den sista bilden kvar, med en vilosymbol över batteriet.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "c64b5004"
+  },
+  "cmd_ui_auto_off_keep_msgs_desc": {
+    "value": "Lämnar en förhandsvisning av ett meddelande på en e-ink-skärm när den stängs av. Det har bara effekt när ui.auto_off_blank är 1.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "be6e778c"
+  },
+  "cmd_ui_max_partial_desc": {
+    "value": "Ställer in efter hur många delvisa uppdateringar en e-ink-skärm ritar om helt. Använd det när bilden ofta blir trasig; det gäller nästa gång skärmen vaknar.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1db89446"
+  },
+  "cmd_ui_backlight_delay_desc": {
+    "value": "Ställer in hur många sekunder bakgrundsbelysningen är på efter att den tänts. Använd -1 för att alltid ha den på och -2 för att alltid ha den av.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "69a4723a"
+  },
+  "cmd_ui_backlight_on_keys_desc": {
+    "value": "Tänder bakgrundsbelysningen när du trycker på en knapp. Ett kort med en knapp för bakgrundsbelysning börjar på 0.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "45d6198c"
+  },
+  "cmd_ui_backlight_on_msgs_desc": {
+    "value": "Tänder bakgrundsbelysningen när ett meddelande kommer.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "936b5c91"
+  },
+  "cmd_ui_nd_name_desc": {
+    "value": "Visar namn på skärmen för nodsökning; med 0 visar den början av varje offentlig nyckel. Med namn får skärmen inte alltid plats med båda signalvärdena.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "67f2cc00"
+  },
+  "cmd_ui_gps_action_desc": {
+    "value": "Väljer vad GPS-knappen på skärmen gör: toggle slår på och av GPS:en, once hämtar en fix. Ett kort med en GPS-brytare börjar på once.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "d4c1db5f"
   },
   "keygen_find_title": {
     "value": "1. Hitta ett ledigt prefix",
@@ -5556,16 +5910,40 @@
     "_source": "2b7ffced"
   },
   "guides_card_support_title": {
-    "value": "Lös ett problem",
+    "value": "Hjälp",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-12",
+    "_source": "b79cac92"
   },
   "guides_card_support_desc": {
-    "value": "Inga noder, borttappade meddelanden, Bluetooth, kartan eller flashern: orsaken och lösningen.",
+    "value": "Lös ett problem, som inga noder eller förlorade meddelanden. Eller ta reda på hur du lägger till en kontakt eller når en repeater.",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "23c9d6dc"
+    "_seeded": "2026-12-12",
+    "_source": "cb5d84b0"
+  },
+  "guides_card_room_server_title": {
+    "value": "Sätt upp en room server",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "f009824a"
+  },
+  "guides_card_room_server_desc": {
+    "value": "En anslagstavla för ditt område: de som var utom räckhåll får inläggen de missade.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "e572565b"
+  },
+  "guides_card_without_a_repeater_title": {
+    "value": "Skicka meddelanden utan repeater",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "89263373"
+  },
+  "guides_card_without_a_repeater_desc": {
+    "value": "För en grupp på vandring, på en båt eller på ett festivalområde: vad som fungerar inom direkt räckvidd, och hur du når längre.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "59e5bc68"
   },
   "ch_count_one": {
     "value": "1 kanal hörd i {country}.",
@@ -6005,6 +6383,48 @@
     "_seeded": "2026-10-26",
     "_source": "8bc96136"
   },
+  "release.v1-19-0.1": {
+    "value": "En repeater eller sensor kan få ett lösenord med enbart läsbehörighet med set ro.password. Lösenorden för admin, gäst och läsbehörighet måste nu skilja sig från varandra.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "843357ec"
+  },
+  "release.v1-19-0.2": {
+    "value": "GPS:en kan spara ström: gps period väcker den med ett intervall, och gps once hämtar en fix. En companion tar också emot GPS-kommandona.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "576d9177"
+  },
+  "release.v1-19-0.3": {
+    "value": "En companion får kommandon för sitt Bluetooth-namn, sin summer, sin batteriavläsning och sina skärminställningar.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "5a460e45"
+  },
+  "release.v1-19-0.4": {
+    "value": "En repeater skickar sina sensorvärden till alla som prenumererar på dem, som en sensor redan gjorde. En sensor kan också rapportera att den har flyttats.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "51695515"
+  },
+  "release.v1-19-0.5": {
+    "value": "En companion med skärm får en klocka som passar små skärmar, och ett joysticklås med en dubbeltryckning på menyn. Den visar inga koordinater innan GPS:en har en fix.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "27d5a496"
+  },
+  "release.v1-19-0.6": {
+    "value": "Nya kort: Heltec MeshPocket V2 och RC52, DFRobot LoRaWAN ESP32-S3 och Raspberry Pi Pico 2 W.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "0254b8d1"
+  },
+  "release.v1-19-0.7": {
+    "value": "Åtgärdat: USB-serie på Xiao ESP32-S3 Wio och klockkretsen på Thinknode M6. En admin förlorar inte längre åtkomst när en nod har sitt högsta antal admins.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "585dde22"
+  },
   "release.v1-18-0.1": {
     "value": "Din companion får en kommandorad: öppna Command Line i appen, version 1.50 eller senare. En kontakt som du ger behörigheten Remote CLI kan skicka kommandon till den över meshen.",
     "_ai": true,
@@ -6036,10 +6456,10 @@
     "_source": "1355f413"
   },
   "release.v1-18-0.6": {
-    "value": "Companion-firmware för Bluetooth klarar också WiFi på flera kort, bland dem Heltec, Wireless Paper, RAK och Xiao S3; ställ in det i appen.",
+    "value": "Companion-firmwaren för Bluetooth klarar också WiFi på flera kort, bland andra Heltec, Wireless Paper, RAK och Xiao S3. Du ställer in det i appen.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "0d070c73"
+    "_seeded": "2026-12-12",
+    "_source": "b8c6f1bf"
   },
   "release.v1-17-1.1": {
     "value": "På kort med extern förstärkare sparas nu inställningen för mottagningsförstärkning. Kontrollera radio.fem.rxgain och radio.rxgain på din repeater efter uppdateringen.",
@@ -6756,16 +7176,28 @@
     "_source": "e6dbc0b0"
   },
   "menu_support": {
-    "value": "Lös ett problem",
+    "value": "Hjälp",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-12",
+    "_source": "b79cac92"
   },
   "menu_support_sub": {
-    "value": "Orsaken och lösningen, per problem",
+    "value": "Lös ett problem eller ta reda på hur",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "a2b02b6f"
+    "_seeded": "2026-12-12",
+    "_source": "453411a2"
+  },
+  "menu_apps": {
+    "value": "MeshCore-appar",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1fea7973"
+  },
+  "menu_apps_sub": {
+    "value": "För din telefon, dator eller webbläsare",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "b553bccc"
   },
   "menu_fw_console": {
     "value": "Seriell konsol",
@@ -6910,6 +7342,30 @@
     "_ai": true,
     "_seeded": "2026-11-21",
     "_source": "29c34a2e"
+  },
+  "menu_guide_room_server": {
+    "value": "Room server",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "68b91cc5"
+  },
+  "menu_guide_room_server_sub": {
+    "value": "En anslagstavla för ditt område",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "bf7976fe"
+  },
+  "menu_guide_without_repeater": {
+    "value": "Utan repeater",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "e35bef65"
+  },
+  "menu_guide_without_repeater_sub": {
+    "value": "Med en grupp på vandring eller på en båt",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "fbb03002"
   },
   "menu_guide_resilient": {
     "value": "Gör mesh-nätet motståndskraftigt",

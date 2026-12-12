@@ -26,7 +26,7 @@ Iedereen kan aan een bijeenkomst meedoen: op locatie, online of op een kanaal op
 
 Bij elke bijeenkomst staat een knop Zet in agenda. Je kunt je ook abonneren op een agendalink voor één groep, voor je land of voor heel Europa. Je agenda-app zet nieuwe bijeenkomsten er dan zelf in. De link werkt ook al voordat een groep zijn eerste bijeenkomst invult.
 
-Op de kaart bij Lokale groepen staat een vierkantje bij een groep met een bijeenkomst op locatie in de komende 30 dagen. Op elke groepskaart staat de volgende bijeenkomst. Op de homepage zie je de volgende 3.
+Op de kaart bij Lokale groepen staat een vierkantje bij een groep met een bijeenkomst op locatie in de komende 30 dagen. Op elke groepskaart staat de volgende bijeenkomst. Op de startpagina zie je de volgende 3.
 
 ## Voeg je groep of je bijeenkomst toe {#add}
 

@@ -5,11 +5,11 @@ description: 'Floods och spam i ett MeshCore-mesh: hur du känner igen varje sor
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '500188ff'
-  seeded: '2026-10-31'
+  source_hash: 'f3424fe8'
+  seeded: '2026-12-12'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', '133c764a', 'a3bb5172', 'f4cc9cad', 'ace7b1ee', '89651002', 'f4dfdf59', '764c832c', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', 'e862fb9b', '0046b51f', '25f34d1d', 'c3c3ea52', '853a0f1d', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'fb79c493', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', '537d0930', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', 'ace7b1ee', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
 ---
 
 Kommer meddelanden fram sent eller inte alls? Fylls Public med skräp? Då är
@@ -30,24 +30,24 @@ Inställningarna i tabellerna bygger på vad firmwaren gör. Inte alla har
 ännu stoppat en flood i ett riktigt mesh.
 
 {{< callout type="warning" >}}
-Vissa inställningar på den här sidan kräver DMC-firmwaren. Standardversionen
-av **MeshCore** 1.18.0 har regioner, hoppgränserna `flood.max.*`,
-loopdetektering och duty cycle. Paketfiltret, reglerna som låter din
-repeater kasta skräp, ingår i **DMC-firmwaren** från
-[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Det gör
-också duty-cycle-spärren och companion-filtret. Den här sidan utgår från
-DMC 1.18.0-utvecklingsversionen `ecfb2d4` från 19 oktober 2026. På sidan om
-[paketfiltret](/guides/filter/#firmware) står var du hämtar den.
+Vissa inställningar på den här sidan kräver DMC-firmwaren. Standardversionen av **MeshCore** 1.19.0
+har regioner, hoppgränserna `flood.max.*`, loopdetektering och duty cycle. Paketfiltret,
+reglerna som låter din repeater kasta skräp, följer med
+**DMC-firmwaren** från
+[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Det gör även
+duty-cycle-spärren och companion-filtret. Sidan utgår från utvecklingsversionen DMC
+1.19.0.1 från den 5 december 2026 (`99e4f96`). Sidan om
+[paketfiltret](/guides/filter/#firmware) visar var du hämtar den.
 {{< /callout >}}
 
-| Det du ser | Vad det är | Det som hjälper |
+| Vad du ser | Vad det är | Vad som hjälper |
 | --- | --- | --- |
-| Förfrågningar till repeatrar från en nod, dag och natt, och ett mesh som är långsamt i flera dagar | En hemautomation eller en bot som frågar repeatrar om deras status för ofta | `filter on`. Paketfiltret släpper då igenom 5 förfrågningar i minuten. Säg till ägaren. |
+| Förfrågningar från en nod till repeatrar, dag och natt, och ett mesh som förblir långsamt i flera dagar | Ett hemautomationssystem eller en bot som frågar repeatrar om deras status för ofta | `filter on`. Paketfiltret släpper då igenom 5 förfrågningar per minut. Säg till ägaren. |
 | Samma sorts meddelande i en kanal, varje minut | En bot som postar för ofta | [Blockera kanalen](/guides/filter/#channel) eller [bromsa avsändaren](/guides/filter/#sender). Säg till ägaren. |
-| Oläsliga meddelanden i Public och andra kanaler | En nod med trasig firmware eller fel radioinställningar | `filter malformed on` kastar dem i Public. Säg till ägaren. |
-| En nods advert med några minuters mellanrum | En nod som är inställd på att skicka advert för ofta | `filter advert 24` släpper igenom varje nods advert en gång per dygn. `set flood.max.advert 3` håller adverts inom 3 hopp. |
-| Meddelanden från långt bort, med regioner som inte hör hemma här | En brygga som kopplar ihop mesh över internet | `set flood.max.unscoped 1`, och lägg din repeater bara i de [regioner den betjänar](/guides/settings/#traffic). |
-| Samma meddelande passerar om och om igen, med din repeaters ID mer än en gång i vägen | En repeater som ändrar paket och skickar dem vidare, så att de går i loop | Loopdetekteringen står på `minimal` som standard. `set loop.detect moderate` stoppar en loop tidigare. |
+| Oläsbara meddelanden i Public och andra kanaler | En nod med trasig firmware eller fel radioinställningar | `filter malformed on` filtrerar bort dem i Public. Säg till ägaren. |
+| En nods advert med några minuters mellanrum | En nod som är inställd på att skicka adverts för ofta | `filter advert 24` släpper igenom varje nods advert en gång per dygn. `set flood.max.advert 3` håller adverts inom 3 hopp. |
+| Meddelanden från långt bort, med regioner som inte hör hemma här | En brygga som kopplar ihop olika mesh över internet | `set flood.max.unscoped 1`, och lägg din repeater bara i de [regioner den täcker](/guides/settings/#traffic). |
+| Samma meddelande kommer förbi om och om igen, med din repeaters ID mer än en gång i vägen | En repeater som ändrar paket och skickar dem vidare, så att de går i en loop | Loopdetekteringen står som standard på `minimal`. `set loop.detect moderate` stoppar en loop tidigare. |
 
 ## Floods med flit {#purpose}
 
@@ -55,15 +55,15 @@ Vissa floods är spam: skräp som någon skickar med flit för att täppa till
 meshen. Avsändaren byter namn, nycklar och vägar, så ingen enskild regel
 stoppar flooden.
 
-| Det du ser | Vad det är | Det som hjälper |
+| Vad du ser | Vad det är | Vad som hjälper |
 | --- | --- | --- |
-| Många nya noder med slumpmässiga namn, var och en med en ny nyckel | Falska adverts | `filter rate 04 5 60` släpper igenom 5 adverts i minuten. `filter advert` hjälper inte: varje advert kommer från en [ny nyckel](#forged). |
-| Meddelanden med oläslig text från påhittade avsändare, ofta daterade för mer än ett år sedan | Kanalspam | `filter malformed on` kastar dem i Public. `filter age 60` kastar de gammaldaterade i Public och i [bevakade kanaler](/guides/filter/#settings). |
-| Upp till 200 direktmeddelanden i minuten till noder som inte finns, och inga kvittenser tillbaka | En flood av direktmeddelanden | `filter rate 02 5 60`. Din app visar inte de här meddelandena, men en observer gör det. |
-| Skurar av förfrågningar från en nod till dussintals andra | Förfrågningsspam | Med `filter on` släpper paketfiltret igenom 5 förfrågningar i minuten. |
-| Ett meddelande kommer tillbaka 10 till 20 minuter senare, med nästan samma väg | Replay: en kopia som skickas igen | En repeater minns de senaste 160 paketen den har sett, så i ett livligt mesh passerar en senare kopia igen. `filter age` kastar ett gruppmeddelande som är äldre än du tillåter. |
-| Meddelanden från Public som skickas igen under en påhittad avsändare, ibland med ett gammalt datum | Ekospam | `filter age 60`. `filter malformed on` kastar också ett datum som avviker mer än en vecka. |
-| Ett meddelande med några sekunders mellanrum i flera kanaler, vart och ett från ett nytt namn, med vanliga frågor | En botvåg | `filter rate 05 10 60`, och [blockera de kanaler](/guides/filter/#channel) som ditt område inte använder. Varje namn är nytt, så [avsändarreglerna](#forged) missar det. |
+| Många nya noder med slumpade namn, var och en med en ny nyckel | Falska adverts | `filter rate 04 5 60` släpper igenom 5 adverts per minut. `filter advert` hjälper inte: varje advert kommer från en [ny nyckel](#forged). |
+| Meddelanden med oläsbar text från påhittade avsändare, ofta daterade mer än ett år bakåt | Kanalspam | `filter malformed on` filtrerar bort dem i Public. `filter age 60` filtrerar bort de gamla i Public och i [bevakade kanaler](/guides/filter/#settings), och även de som är daterade framåt i tiden. |
+| Upp till 200 direktmeddelanden per minut till noder som inte finns, och inga kvittenser tillbaka | En flood av direktmeddelanden | `filter rate 02 5 60`. Din app visar inte de här meddelandena: det gör en observer. |
+| Skurar av förfrågningar från en nod till dussintals andra | Förfrågningsspam | Med `filter on` släpper paketfiltret igenom 5 förfrågningar per minut. |
+| Ett meddelande kommer tillbaka 10 till 20 minuter senare, med nästan samma väg | Replay: en kopia som skickas igen | En repeater minns de senaste 160 paketen den har sett, så i ett livligt mesh släpps en senare kopia igenom igen. `filter age` filtrerar bort ett gruppmeddelande som är äldre än du tillåter. |
+| Meddelanden från Public som skickas igen under en påhittad avsändare, ibland med ett gammalt datum | Ekospam | `filter age 60`. `filter malformed on` filtrerar också bort ett datum som avviker mer än en vecka. |
+| Ett meddelande med några sekunders mellanrum i flera kanaler, varje gång från ett nytt namn, med vanliga frågor | En botvåg | `filter rate 05 10 60`, och [blockera de kanaler](/guides/filter/#channel) som ditt område inte använder. Varje namn är nytt, så [avsändarreglerna](#forged) missar den. |
 
 ## Det här har fungerat {#worked}
 
@@ -103,7 +103,7 @@ kanalblockeringar, regioner och duty cycle fortsätter att fungera.
 
 ## Inställningar för alla floods {#always}
 
-De här håller oavsett vad som floodar meshen:
+Det här hjälper allt som floodar meshen:
 
 - **Duty cycle på 10%.** Då sänder din repeater aldrig mer än lagen
   tillåter, oavsett vad som kommer in. Mer om det i
@@ -139,7 +139,11 @@ get dc.gate.status
 {{< dc-gate >}}
 
 Det som spärren kastar syns inte i `filter stats`. När repeatern är lugn
-igen kommer regionerna tillbaka, den innersta först.
+igen kommer regionerna tillbaka, den innersta först. Det börjar under 25%:
+tröskeln på 35% minus en marginal på 10. Ändra dem med `set dc.gate.thresh`
+och `set dc.gate.hyst`. Håll marginalen under tröskeln, annars kommer
+regionerna aldrig tillbaka. På ett delband med 1% passar en tröskel på 10
+till 15 bättre.
 
 ## Se en flood {#see}
 
@@ -155,6 +159,9 @@ varje kopia bär samma påhittade början. Kopian med kortast väg passerade
 färst äkta repeatrar, så den hördes närmast avsändaren.
 
 {{< copies >}}
+
+I Nederländerna visar [MC Spam Detector](https://mc-spamdetector.nl/) om en flood pågår just nu
+och listar tidigare floods.
 
 På din egen repeater visar `filter stats` vad paketfiltret har kastat.
 `filter stats top` visar den första byten i nod-ID:na bakom flest

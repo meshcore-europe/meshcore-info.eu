@@ -6,15 +6,15 @@ description: Nahraj firmware MeshCore do desky ESP32 přes USB z prohlížeče C
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7ede8ce2'
-  seeded: '2026-10-31'
-  fields: {title: 'f3577cb5', lead: 'eca3ea2b', description: '7304571d'}
-  sections: ['7ede8ce2']
-  blocks: ['7ede8ce2']
+  source_hash: '0f8e6a56'
+  seeded: '2026-12-12'
+  fields: {title: 'f3577cb5', lead: 'eca3ea2b', description: 'b238e65d'}
+  sections: ['0f8e6a56']
+  blocks: ['0f8e6a56']
 ---
 
-Vyber svou desku a její roli. Companion je uzel, ze kterého posíláš zprávy přes
+Vyber si desku a její roli. Companion je uzel, ze kterého posíláš zprávy přes
 Bluetooth nebo USB. Repeater předává zprávy dál. Room server uchovává zprávy
-pro skupinu. Nejnovější vydání MeshCore vybereme
-za tebe. Firmware pochází z vlastních vydání MeshCore na GitHubu. Tento web
-soubor předá dál a nic na něm nemění.
+pro skupinu. Stránka za tebe vybere nejnovější vydání MeshCore. Firmware
+pochází z vydání, která MeshCore sám zveřejňuje na GitHubu. Tento web soubor jen předá a nic
+v něm nemění.

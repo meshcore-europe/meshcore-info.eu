@@ -2,11 +2,11 @@
 title: "What is MeshCore?"
 lead: "MeshCore sends text messages by radio, from node to node. It works without the internet or a subscription."
 description: "MeshCore sends text messages by LoRa radio, node to node, without the internet or a subscription. Node kinds, routing, encryption and the 868 MHz band."
-eyebrow: "MeshCore v1.19.0"
+eyebrow: "MeshCore 1.19.0"
 ---
 
 MeshCore is free software for small LoRa radios. LoRa is a radio technique
-that sends little data far, on very little power. A radio with MeshCore is
+that sends small amounts of data over long distances, on very little power. A radio with MeshCore is
 called a *node*. Paired with the app on your phone or laptop, or with its own
 screen and keyboard, it sends text to people kilometres away. No tower, router or provider sits in between.
 
@@ -57,7 +57,7 @@ community. The mesh reaches as far as their repeaters do.
 
 ## The 3 kinds of node {#roles}
 
-You choose a node's kind when you flash it. Your first node is a companion.
+You choose what kind of node it is when you flash it. Your first node is a companion.
 
 **Companion.** Your own radio. It pairs with the MeshCore app on your phone or
 laptop over Bluetooth or USB; some have their own screen and keyboard. The app
@@ -92,8 +92,8 @@ your messages and the replies can pass different repeaters.
 The receiver confirms each direct message. On a first message the
 confirmation travels with the route and floods back. After that it follows
 the route back. Your app marks a message as arrived only when the confirmation
-reaches you. So the other person may have read it while your app still
-waits. Then the confirmation got lost, or the way back was too weak.
+reaches you. So the other person may have read it while your app is still
+waiting. In that case the confirmation was lost, or the signal back was too weak.
 
 Adverts play no part in routing. Repeaters pass floods and follow routes
 without having heard a single advert. An advert, or a QR code, only adds you
@@ -186,8 +186,8 @@ these examples in November 2026.
 - The council of Hilversum, in the Netherlands,
   [voted 34 to 1 for a trial](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien)
   with a repeater on the town hall tower. The municipality
-  [evaluates it in autumn 2027](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/).
-- Two Dutch safety regions, which organise the response to a crisis, are
+  [will evaluate it in autumn 2027](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/).
+- 2 Dutch safety regions, which organise the response to a crisis, are
   experimenting with MeshCore:
   [South Limburg](https://nos.nl/nieuwsuur/artikel/2607176-communicatie-hulpdiensten-valt-uit-bij-lange-stroomstoring-oplossing-niet-in-zicht)
   and [Drenthe](https://www.rtvdrenthe.nl/nieuws/18438486/hackerspace-drenthe-werkt-aan-een-noodnetwerk-voor-de-provincie).
@@ -200,8 +200,8 @@ Whether the mesh near you works in an emergency, nobody knows.
 
 ## Where the data comes from {#data}
 
-The search on the [local groups](/community/) page finds a place with a copy of
-the free place and postcode lists of [GeoNames](https://www.geonames.org/),
+The search on the [local groups](/community/) page looks up places in a copy of
+the free place and postcode lists from [GeoNames](https://www.geonames.org/),
 licensed under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The copy lives on
 this site. Your search never leaves your device, and no request goes to

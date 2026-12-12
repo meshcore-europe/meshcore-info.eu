@@ -6,11 +6,11 @@ description: Naršyklėje sukurk MeshCore raktą su pasirinktu prefiksu, kad jok
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '009b5708'
-  seeded: '2026-11-02'
+  source_hash: '6377a717'
+  seeded: '2026-12-12'
   fields: {title: 'e798fa1b', lead: 'a855fdb1', description: 'e2c1d5de'}
-  sections: ['009b5708']
-  blocks: ['843e44ff', '2586eaae']
+  sections: ['6377a717']
+  blocks: ['843e44ff', '3fd0fb04']
 ---
 
 Kartotuvas persiunčia žinutes visiems aplinkui. Maršrute MeshCore kiekvieną
@@ -19,6 +19,6 @@ Kai netoli tavęs esantis kartotuvas turi tokį patį prefiksą, iš maršruto n
 kuris iš dviejų persiuntė žinutę. MeshCore raktą parenka atsitiktinai. Čia
 susikuri raktą su norimu prefiksu.
 
-Rinkis 2 baitus. 2026 m. spalio 13 d. [MeshCore Analyzer](https://meshcore-analyzer.eu/)
-užfiksavo, kad Europoje kiekvieną 1 baito prefiksą naudoja daugiau nei vienas kartotuvas.
-Maršruto maišos dydis (siuntėjo nustatymas) lemia, kiek kiekvieno prefikso baitų patenka į maršrutą; žr. [CLI komandas](/guides/cli/).
+Pasirink 2 baitų prefiksą. 2026 m. spalio 13 d. [MeshCore Analyzer](https://meshcore-analyzer.eu/)
+nustatė, kad Europoje kiekvieną 1 baito prefiksą naudoja keli mazgai. Maršruto maišos dydis yra
+siuntėjo nustatymas. Jis lemia, kiek kiekvieno prefikso baitų patenka į maršrutą; žr. [CLI komandas](/guides/cli/).

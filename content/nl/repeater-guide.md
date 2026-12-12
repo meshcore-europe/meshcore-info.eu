@@ -6,42 +6,58 @@ eyebrow: 868 MHz · tot 500 mW · licentievrij
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd42ee2ac'
-  seeded: '2026-11-21'
+  source_hash: '3c01776d'
+  seeded: '2026-12-12'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['05ee477a', '938c518c', '824ab38e', '662ea23c', '70faf508', 'b9991666', '69d7162f', 'bf712994', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['20ac0371', 'ed2b1adf', '432543ee', '7af42c89', 'd0f7543a', '9ef3580f', '3476aef7', '1bab7bec', 'bbea9a0c', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '957ae975', '98874949', '96d1ebad', 'dbd9fa1f', 'aa06d32b', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', 'e7f16724', 'd2e34ff0', 'bb195cfc', '90338c64', '2b1d995b', '992bed82', '62eb1543', '210f1b66', 'e817b1f7', '63f961dc', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', 'f5cfb426', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', '8aac2b33', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '684c9f4f', 'ede40fa5', 'b295580f', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
-De mesh draait op repeaters. Companions, de radio's waarmee je berichten stuurt, geven berichten niet door. Zonder repeaters kom je dus alleen bij mensen in je directe bereik. Een repeater op de juiste plek vergroot de mesh voor iedereen in de omgeving. Deze gids gaat uit van MeshCore-firmware v1.18.0.
+Repeaters dragen de mesh. Companions, de radio's waarmee je berichten stuurt, geven berichten niet door. Zonder repeaters bereik je dus alleen de mensen binnen direct bereik. Een repeater op de juiste plek breidt de mesh uit voor iedereen in de buurt. Deze gids gaat uit van MeshCore-firmware 1.19.0.
 
 Overleg eerst met je [lokale groep](/community/). Die weet waar dekking ontbreekt, [welke preset jouw gebied gebruikt](/guides/settings/) en hoe je repeaters een naam geeft. Zoek op de [dekkingskaarten](/map/) naar repeaters bij jou in de buurt, en zeg hallo op de openbare of lokale [kanalen](/guides/channels/).
 
 ## Heb je er een nodig? {#need}
 
-Een repeater zendt elk flood-bericht dat hij hoort opnieuw uit, en alle repeaters binnen bereik delen dezelfde zendtijd. Waar de mesh je al bereikt, levert nog een repeater meer verkeer op, geen extra dekking. Een hoog geplaatste companion, bij een zolderraam of op een balkon, kan al genoeg zijn.
+Een repeater geeft elk flood-bericht door dat hij hoort. Alle repeaters binnen bereik delen dezelfde zendtijd. Bereikt de mesh je al, dan voegt nog een repeater verkeer toe, geen dekking. Een companion op een hoge plek, bij een zolderraam of op een balkon, kan al genoeg zijn.
 
 Plaats een repeater waar dekking ontbreekt:
 
 - je ziet op de [dekkingskaarten](/map/) geen repeater bij jou in de buurt, of alleen repeaters die je companion niet hoort;
 - je lokale groep zegt dat het gebied er een nodig heeft.
 
+Een kaart laat zien waar repeaters staan, niet of je companion ze bereikt.
+Controleer dat voordat je beslist:
+
+- **Ontdek nodes in de buurt.** Met deze tool in de MeshCore-app vraag je de repeaters binnen direct bereik om te antwoorden. Je ziet dan hoe goed elke repeater je hoort. Je companion heeft firmware 1.10.0 of nieuwer nodig.
+- **Loop een rondje.** Neem je companion mee door het gebied, ping de repeaters en stuur testberichten. Waar ze niet meer aankomen, ontbreekt de dekking.
+- **Volg een testbericht.** Stuur een bericht op een kanaal en zoek het op in een [analyser](/map/). Die laat zien welke repeaters het hebben doorgegeven.
+
+In een druk gebied hoort je repeater veel andere repeaters. Een lager
+[zendvermogen](#erp) kan dan genoeg zijn. Zo veroorzaakt je repeater ver weg
+geen extra verkeer.
+
 ## Kies een locatie {#site}
 
 Hoogte weegt zwaarder dan vermogen. LoRa op 868 MHz komt het verst langs een vrije zichtlijn. Heuvels, gebouwen en dichte bomen kosten veel meer bereik dan een paar extra milliwatt kunnen goedmaken.
 
-- **Ga hoog.** Een dak, een mast, een hoog gebouw of een heuvel bestrijkt veel meer
-  dan een vensterbank. Zelfs een paar meter boven de omliggende daken helpt al.
-- **Houd de antenne vrij.** Monteer hem boven de dakrand, uit de buurt van
+- **Ga hoog.** Een dak, een mast, een hoog gebouw of een heuvel bereikt veel meer
+  dan een vensterbank. Een paar meter boven de daken eromheen helpt al.
+  Voorbeelden vind je bij de [locaties die DTIS gebruikt](https://www.dtis.io/locaties)
+  in Nederland: 30 repeaters, op 10 tot 208 m hoogte. In Drenthe staat een repeater
+  op de [tv-toren bij Hoogersmilde](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/).
+- **Houd de antenne vrij.** Monteer hem boven dakranden, uit de buurt van
   metaal, dakgoten en andere antennes.
-- **Bekijk het uitzicht.** Tools zoals [HeyWhatsThat](https://www.heywhatsthat.com/)
-  laten zien wat je vanaf een plek kunt zien. De MeshCore-app
+- **Bekijk het zicht.** Tools zoals [HeyWhatsThat](https://www.heywhatsthat.com/)
+  laten zien wat je vanaf een locatie kunt zien. De MeshCore-app
   [berekent wat een repeater daar kan bereiken](#check-site).
-- **Zorg voor vrije ruimte.** Een radiopad heeft vrije ruimte rond de directe lijn nodig,
+- **Laat ruimte vrij.** Een radiopad heeft vrije ruimte rond de directe lijn nodig,
   niet alleen de lijn zelf. Op 868 MHz is die ruimte ongeveer 20 m rond het
   midden van een pad van 5 km. Bij 20 km is dat ongeveer 40 m.
-- **Vraag toestemming.** Vraag de eigenaar toestemming voor het dak of de mast,
-  en spreek af hoe je de repeater bereikt voor onderhoud.
+- **Vraag toestemming.** Zorg dat de eigenaar van het dak of de mast akkoord gaat,
+  en spreek af hoe je de repeater voor onderhoud bereikt. Stuur de eigenaar
+  [Een repeater op je gebouw](/guides/host-a-repeater/). Die pagina beantwoordt hun vragen
+  en bevat een korte overeenkomst die ze kunnen ondertekenen.
 
 ### Een locatie controleren in de app {#check-site}
 
@@ -71,11 +87,28 @@ repeaters hij hoort.
 
 ## Hardware {#hardware}
 
-- **Board.** Kies een zuinig nRF52-board zoals de [Heltec T114](/devices/), RAK WisBlock of de SenseCAP Solar Node. ESP32-boards verbruiken meer stroom (op de apparatenpagina staan ze als High), en dat maakt werken op zonne-energie lastig.
-- **Antenne.** Gebruik een antenne die voor 868 MHz is gemaakt en monteer hem verticaal. De [antennegids](/guides/antenna/) behandelt typen, connectoren, kabel en montage. Antennewinst telt mee voor de wettelijke vermogensgrens, zie [Wettelijke grenzen](#legal).
-- **Kabel.** Houd coaxkabel kort, of gebruik kabel met weinig verlies. Op 868 MHz kan een paar meter dunne kabel de helft van je vermogen kosten.
-- **Behuizing.** Gebruik een weerbestendige kast (IP65 of beter) met een kabelwartel, een ventilatie- of afvoergaatje tegen condens, en een lichte kleur of zonnekap. Accu's lijden onder hitte en kun je onder het vriespunt niet opladen.
-- **Bliksem.** Een antenne op een dak is een doelwit. Volg de lokale regels voor aarding, of monteer de antenne op een plek waar een inslag de bedrading van het gebouw niet bereikt.
+- **Board.** Kies een zuinig nRF52-board, zoals de
+  [Heltec T114](/devices/), RAK WisBlock of de SenseCAP Solar Node. ESP32-boards
+  gebruiken meer stroom (de apparatenpagina markeert ze als High). Daardoor is
+  draaien op zonne-energie lastig.
+- **Antenne.** Gebruik een antenne die gemaakt is voor 868 MHz, en monteer die verticaal. De
+  [antennegids](/guides/antenna/) behandelt typen, connectoren, kabel en
+  montage. De versterking van de antenne telt mee voor de wettelijke vermogensgrens. Zie
+  [Wettelijke grenzen](#legal).
+- **Kabel.** Houd coaxkabel kort, of gebruik kabel met weinig verlies. Op 868 MHz
+  kan een paar meter dunne kabel de helft van je vermogen kosten.
+- **Behuizing.** Gebruik een weerbestendige kast (IP65 of beter) met een kabelwartel,
+  een ventilatie- of afvoergat tegen condens, en een lichte kleur of zonnekap.
+  Accu's hebben last van hitte en kun je onder het vriespunt niet laden.
+- **Bliksem.** Een antenne op een dak is een doelwit voor bliksem. Volg de lokale regels voor
+  aarding, of monteer de antenne waar een inslag de bedrading van het gebouw niet
+  bereikt.
+
+**Bekijk complete builds.** De Tsjechische community zet
+[repeater-builds](https://meshcore.cz/en:hardware:stavby) op een rij, met de onderdelen,
+de prijzen en een inschatting van het brandrisico. Het zijn voorbeelden en de wiki heeft ze niet
+gecontroleerd. Accu's kunnen vlam vatten: bouw er alleen zelf een als je verstand hebt van
+elektronica.
 
 ## Stroom en zonnepaneel berekenen {#power}
 
@@ -89,7 +122,43 @@ Bepaal daarna hoe groot de accu en het zonnepaneel moeten zijn:
 3. **Zoek je winterzon op.** De gratis [PVGIS-tool](https://re.jrc.ec.europa.eu/pvg_tools/en/) van de EU toont voor elke locatie hoeveel energie een paneel per maand opwekt. Gebruik de maand met de minste zon.
 4. **Bepaal de grootte van het paneel.** Het paneel moet in die slechtste maand het verbruik van elke dag opwekken, met ruimte voor laadverliezen.
 
-Een uitgewerkt voorbeeld, met aangenomen getallen: een repeater die 1 Wh per dag verbruikt, heeft voor een week reserve een accu van minstens 7 Wh nodig. Dat is ongeveer 2 Ah bruikbare capaciteit bij 3.7 V. Als PVGIS aangeeft dat een paneel van 1 W op jouw locatie in december 0.5 Wh per dag oplevert, heb je minstens een paneel van 2 W nodig. Met 3 tot 5 W houd je marge voor wolken, sneeuw en veroudering.
+Een uitgewerkt voorbeeld, met aangenomen getallen: een repeater die 1 Wh per dag verbruikt, heeft voor een week reserve een accu van minstens 7 Wh nodig. Dat is ongeveer 2 Ah bruikbare capaciteit bij 3,7 V. Als PVGIS aangeeft dat een paneel van 1 W op jouw locatie in december 0,5 Wh per dag oplevert, heb je minstens een paneel van 2 W nodig. Met 3 tot 5 W houd je marge voor wolken, sneeuw en veroudering.
+
+### Kantel het paneel {#panel}
+
+De winterzon staat laag, dus een paneel dat plat ligt, vangt weinig licht. Zet het op het zuiden en kantel het 60 tot 70°. Sneeuw glijdt er dan ook sneller af.
+
+Zoveel levert elke watt paneel op een gemiddelde dag in december:
+
+| Plaats | Plat | 60° gekanteld |
+| --- | --- | --- |
+| Rome | 1,34 Wh | 3,13 Wh |
+| München | 0,71 Wh | 1,85 Wh |
+| Amsterdam | 0,37 Wh | 1,08 Wh |
+| Stockholm | 0,08 Wh | 0,54 Wh |
+| Trondheim | 0,01 Wh | 0,08 Wh |
+| Tromsø | 0 Wh | 0 Wh |
+
+Berekend met PVGIS 5.2 voor een paneel op het zuiden, met 14% verlies. Bomen,
+gebouwen en sneeuw verlagen deze getallen. Laatst gecontroleerd: 3 december 2026.
+
+**In het hoge noorden** houdt de zon een repeater in de winter niet draaiende. Bij
+Tromsø levert ze in december en januari niets op, onder welke hoek dan ook. Kies een plek
+met netstroom, of reken erop dat de repeater stilvalt tot de zon terug is.
+
+### Stem het paneel af op het board {#panel-voltage}
+
+Een te hoge spanning kan de zonne-ingang van een board kapotmaken. Kijk wat de limiet van je board is
+voordat je een paneel koopt:
+
+- Het RAK19007-basisboard verdraagt
+  [maximaal 5,5 V](https://docs.rakwireless.com/product-categories/wisblock/rak19007/datasheet/).
+- Voor de Heltec T114 raadt Heltec
+  [een paneel van ongeveer 5 V](https://heltec.org/project/mesh-node-t114/) aan.
+- De Heltec MeshSolar heeft een paneel van
+  [18 tot 24 V](https://resource.heltec.cn/download/MeshSolar/datasheet/MeshSolar_V1.0.0.pdf) nodig.
+
+Tussen het paneel en de accu hoort een laadregelaar die geschikt is voor een paneel van 12 V.
 
 ## Stel hem in {#config}
 
@@ -99,17 +168,18 @@ Een uitgewerkt voorbeeld, met aangenomen getallen: een repeater die 1 Wh per dag
 
 | Wat | Commando |
 |---|---|
-| Wijzig het beheerderswachtwoord | `password <new password>` |
-| Wachtwoord voor gasten, die de status kunnen lezen | `set guest.password <password>` |
-| Geef hem een naam | `set name <name>` |
+| Het beheerderswachtwoord wijzigen | `password <new password>` |
+| Wachtwoord voor gasten, die de status mogen lezen | `set guest.password <password>` |
+| Wachtwoord om ook de sensoren te lezen, sinds 1.19 | `set ro.password <password>` |
+| Een naam geven | `set name <name>` |
 | Radiopreset: frequentie, bandbreedte, SF, CR (werkt pas na een herstart) | `set radio 869.618,62.5,8,8` |
-| Duty-cycle-limiet, in procent | `set dutycycle 10` |
+| Limiet voor de duty cycle, in procenten | `set dutycycle 10` |
 | Zendvermogen van de radiochip, in dBm | `set tx <dBm>` |
-| Positie, zodat hij op kaarten verschijnt | `set lat <degrees>` en `set lon <degrees>` |
+| Positie, zodat hij op kaarten staat | `set lat <degrees>` en `set lon <degrees>` |
 | Contactgegevens voor andere beheerders | `set owner.info <text>` |
-| Aantal uren tussen flood-adverts, de adverts die de hele mesh hoort | `set flood.advert.interval <hours>` |
-| Kondig hem nu aan | `advert` |
-| Herstart | `reboot` |
+| Aantal uur tussen flood-adverts, de adverts die de hele mesh hoort | `set flood.advert.interval <hours>` |
+| Nu aankondigen | `advert` |
+| Herstarten | `reboot` |
 
 Het standaard beheerderswachtwoord is `password`, en iedereen die daarmee inlogt, wordt beheerder. Wijzig het voordat de repeater de lucht in gaat.
 
@@ -117,6 +187,21 @@ Het gastwachtwoord is standaard leeg. Iedereen kan dan zonder wachtwoord als gas
 inloggen en de status en buren van de repeater bekijken. Elk verzoek geeft
 verkeer op de mesh. Stel een gastwachtwoord in en geef het aan de mensen die het
 nodig hebben.
+
+Sinds 1.19 kan een repeater ook een alleen-lezenwachtwoord hebben. Wie daarmee
+inlogt, leest ook de sensoren van de repeater en wijzigt niets. Het is standaard
+leeg, en dan kan niemand het gebruiken. De 3 wachtwoorden moeten van elkaar
+verschillen.
+
+**Houd adverts beperkt.** Een repeater routeert zonder adverts. Zijn adverts zetten
+hem alleen in de contactenlijsten van anderen. Een flood-advert verspreidt zich als een
+eerste bericht: elke repeater die hem hoort, zendt hem opnieuw uit. Dat gaat standaard
+tot 8 hops ver. Een repeater stuurt er standaard elke 47 uur een. Zet dit uit met
+`set flood.advert.interval 0`, tenzij je [lokale groep](/community/) erom vraagt.
+Laat je hem aanstaan, dan is 168 uur het langste interval. Een zero-hop-advert bereikt
+alleen nodes binnen direct bereik en kost één uitzending. Een nieuwe repeater stuurt
+er elke 2 minuten een, totdat je een instelling opslaat. Wil je ze houden, stel
+`advert.interval` dan in op een waarde tussen 60 en 240 minuten.
 
 **Kies een naam.** Noem hem zoals je lokale groep haar repeaters noemt.
 Zonder groep zet je het land, de plaats en een korte naam erin, zoals
@@ -127,28 +212,31 @@ Het voorbeeld van `set radio` hierboven is EU/UK (Narrow). Gebruik in plaats daa
 
 **Stel de klok in.** Zonder klokmodule (RTC) verliest een repeater de tijd bij
 elke stroomstoring en begint hij weer bij mei 2024. Terwijl hij draait, loopt
-zijn klok ook weg: hij loopt steeds verder voor of achter. Stel de klok daarom af
-en toe in: log op afstand in vanuit de app en gebruik `clock sync`, of stel de
-tijd in via USB. Met een RTC-module hoeft dat zelden: die houdt de tijd ook bij
-tijdens stroomstoringen en loopt veel minder weg. De firmware herkent zelf een DS3231-,
-RV3028-, PCF8563- of RX8130-module.
+zijn klok ook weg: hij loopt steeds verder voor of achter. Stel de klok dus af
+en toe in. Log op afstand in vanuit de app en gebruik `clock sync`, of stel de
+tijd in via USB. Met een RTC-module hoeft dat zelden. Die blijft de tijd
+bijhouden tijdens stroomstoringen en loopt veel minder weg. De firmware herkent
+zelf een DS3231-, RV3028-, PCF8563- of RX8130-module.
 
 **Een board met GPS** stelt beide voor je in. Na `gps on` haalt de repeater
-elke 30 minuten de tijd via GPS, en `gps setloc` kopieert de positie naar
-`lat` en `lon`. De GPS verbruikt stroom zolang hij aan staat. Draait de
-repeater op zonne-energie, voer dan `gps setloc` één keer uit op de locatie en
-zet de GPS uit met `gps off`. Daarna moet je de klok weer met `clock sync`
-gelijkzetten.
+elke 30 minuten de tijd uit de GPS, en `gps setloc` kopieert zijn positie naar
+`lat` en `lon`. De GPS verbruikt stroom zolang hij aanstaat. Werkt de repeater
+op zonne-energie, voer `gps setloc` dan eenmaal uit op de locatie en zet de GPS
+uit met `gps off`. De klok heeft daarna weer `clock sync` nodig. Sinds 1.19 maakt
+`gps period 1h` de GPS elk uur wakker, in plaats van hem aan te laten.
 
 **Op afstand beheren.** Zodra de repeater op de mesh zit, log je vanuit de MeshCore-app in met het beheerderswachtwoord. Daar lees je zijn status af en gebruik je dezelfde commando's via de radio. Sommige commando's werken alleen via USB, zoals `set freq` en de fabrieksreset `erase`.
 
-**De identiteit bewaren.** Typ vóór een erase `get prv.key` via USB en bewaar de getoonde privésleutel op een veilige plek. Na de erase geef je de repeater zijn oude identiteit terug met `set prv.key <key>` en een `reboot`. Nodes die hem kennen, vinden hem dan onder hetzelfde prefix.
+**De identiteit bewaren.** Typ vóór een erase `get prv.key` via USB en bewaar de getoonde privésleutel op een veilige plek. Na de erase geef je de repeater zijn oude identiteit terug met `set prv.key <key>` en een `reboot`. Nodes die hem kennen, vinden hem dan onder dezelfde prefix.
 
 De volledige lijst met commando's staat in de [MeshCore CLI-referentie](https://github.com/meshcore-dev/MeshCore/blob/main/docs/cli_commands.md).
 
 ## Update hem draadloos {#update}
 
-Zodra de repeater hoog hangt, update je hem vanaf de grond. Log vanuit de MeshCore-app in met het beheerderswachtwoord, open de opdrachtregel en typ `start ota`. Wat er daarna gebeurt, hangt af van het board. Andere boards antwoorden `Error`, en die update je via USB.
+Hangt de repeater eenmaal hoog, dan werk je hem bij vanaf de grond. Log vanuit de
+MeshCore-app in met het beheerderswachtwoord, open zijn opdrachtregel en typ
+`start ota`. Hieronder staan de stappen voor nRF52- en ESP32-boards. Elk ander board antwoordt `Error`:
+werk dat bij via USB.
 
 **nRF52-boards**, zoals RAK, Heltec T114, Seeed XIAO en SenseCAP Solar:
 
@@ -166,14 +254,17 @@ Na een update laat `ver` zien welke firmwareversie er nu draait.
 
 **ESP32-boards**, zoals de Heltec V3 en V4:
 
-1. Download via de webflasher de **niet-samengevoegde** `.bin` voor je board: het bestand zonder "merged" in de naam.
-2. Typ `start ota`. De repeater opent een WiFi-netwerk met de naam `MeshCore-OTA` en antwoordt met het adres van zijn uploadpagina.
-3. Verbind binnen WiFi-bereik je telefoon of laptop met dat netwerk, open het adres en upload het bestand.
+1. Download in de webflasher de **non-merged** `.bin` voor je board:
+   het bestand zonder "merged" in de naam.
+2. Typ `start ota`. De repeater opent een wifinetwerk met de naam `MeshCore-OTA`
+   en antwoordt met het adres van zijn uploadpagina.
+3. Verbind je telefoon of laptop binnen wifibereik met dat netwerk, open het
+   adres en upload het bestand.
 
 ## Wettelijke grenzen {#legal}
 
 {{< callout type="legal" verified="2026-10-02" >}}
-De Europese presets van MeshCore liggen in de subband **869.40-869.65 MHz**. In de EU, het Verenigd Koninkrijk, Zwitserland en Noorwegen mogen apparaten met een kort bereik deze subband zonder licentie gebruiken, binnen deze grenzen:
+De Europese presets van MeshCore liggen in de subband **869.40-869.65 MHz**. In de EU, het Verenigd Koninkrijk, Zwitserland en Noorwegen mogen apparaten met een kort bereik deze subband zonder vergunning gebruiken, binnen deze grenzen:
 
 - maximaal **500 mW e.r.p.** uitgestraald vermogen;
 - maximaal **10% duty cycle**: per apparaat niet meer dan 360 seconden zenden in elk uur. Een apparaat mag in plaats daarvan listen-before-talk met adaptive frequency agility gebruiken, zoals gedefinieerd in ETSI EN 300 220-2;
@@ -187,9 +278,9 @@ Bronnen: [CEPT ERC Recommendation 70-03](https://docdb.cept.org/document/845), b
 
 ### Vermogen: e.r.p. en je antenne {#erp}
 
-De grens geldt voor het *uitgestraalde* vermogen, gemeten ten opzichte van een eenvoudige dipoolantenne (e.r.p.). Antennewinst telt mee, kabelverlies trek je ervan af. Fabrikanten geven antennewinst op in dBi, en dat is 2.15 dB meer dan dezelfde winst in dBd (ten opzichte van een dipool). Houd de uitkomst van deze som op maximaal 27 dBm (500 mW):
+De grens geldt voor het *uitgestraalde* vermogen, gemeten ten opzichte van een eenvoudige dipoolantenne (e.r.p.). Antenneversterking telt mee, kabelverlies trek je ervan af. Fabrikanten geven versterking op in dBi, en dat is 2.15 dB meer dan dezelfde versterking in dBd (ten opzichte van een dipool). Houd de uitkomst van deze som op maximaal 27 dBm (500 mW):
 
-> zendvermogen (dBm) + antennewinst (dBi) − kabelverlies (dB) − 2.15 ≤ 27
+> zendvermogen (dBm) + antenneversterking (dBi) − kabelverlies (dB) − 2.15 ≤ 27
 
 - Een board zendt 22 dBm via 1 dB kabelverlies naar een antenne van 5 dBi: 22 + 5 − 1 − 2.15 = 23.85 dBm, ongeveer 240 mW e.r.p. Dat blijft binnen de grens.
 - Een board met een versterker van 30 dBm (1 W) zendt naar een antenne van 3 dBi: 30 + 3 − 2.15 = 30.85 dBm, ongeveer 1.2 W e.r.p. Dat gaat over de grens, dus verlaag het zendvermogen.
@@ -219,6 +310,6 @@ Deze opmerkingen zijn geen juridisch advies. Regels veranderen. Vraag bij twijfe
 
 ## Checklist voor de plaatsing {#checklist}
 
-Ga de [checklist voor repeaters](/guides/repeater-checklist/) door voordat de
+Ga de [checklist voor je repeater](/guides/repeater-checklist/) door voordat de
 repeater de lucht in gaat. Daarin staat elk punt dat je moet controleren, met
 het commando waarmee je het ziet.

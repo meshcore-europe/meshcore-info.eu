@@ -9,8 +9,11 @@ description: "What meshcore-info.eu stores about you, what it asks other servers
 - It runs no analytics, statistics or tracking scripts, ours or anyone else's.
 - It loads its fonts, styles and scripts from this site only. There are no
   embedded videos from other sites, no social media buttons and no ads.
-- It has no accounts or comments. The two forms on the site, the key
-  generator and the channel picker, send nothing to us.
+- It has no accounts or comments. The key generator, the serial console and
+  the postcode search on Local groups run in your browser: what you type
+  there stays on your device.
+- The form on Meetings sends us nothing. It opens a GitHub issue with your
+  answers filled in, and GitHub gets them only when you submit that issue.
 
 ## What stays in your browser {#browser}
 
@@ -20,12 +23,12 @@ meshcore-info.eu and its subdomains, so every page opens the way you chose.
 The cookie holds only that word. If you never pick, the site sets no cookie.
 Clear your browser's site data to remove it.
 
-The home also remembers for this tab that you saw its opening film, so a
-second visit in the same tab opens at the content. That note is gone when you
+The home page also remembers, for this tab only, that you have seen its opening film, so a
+second visit in the same tab goes straight to the content. That note is gone when you
 close the tab.
 
 On a page with a checklist, such as the
-[deployment checklist](/repeater-guide/#checklist), your browser keeps which
+[repeater checklist](/guides/repeater-checklist/), your browser keeps which
 items you ticked, so they are still ticked when you come back. They stay on
 your device until you untick them.
 
@@ -38,7 +41,7 @@ Clear your browser's site data to remove it.
 
 ## What the site asks other servers {#requests}
 
-The home and the Network page show live numbers from
+The home page and the Network page show live numbers from
 [meshcore-analyzer.eu](https://meshcore-analyzer.eu), run by the same group of
 volunteers. The Find channels page asks that server for the channels of the
 country you pick. Each request carries your IP address, your browser's name
@@ -53,6 +56,15 @@ address, the address of the page and your browser's user agent, as with any
 web server. Cloudflare's [privacy policy](https://www.cloudflare.com/privacypolicy/)
 describes how it handles that data. Cloudflare also asks your browser to
 report a failed connection to it, so it can see outages.
+
+Some pages also exist in a regional language. On those pages
+the site asks our host which country and region your request comes from, so
+it can offer that language. The host works that out from your IP address.
+Nothing is stored or logged. Once you have picked a language, the site stops
+asking.
+
+The flasher gets the firmware file for your board through this site, from
+MeshCore's releases on GitHub. GitHub sees our host, not you.
 
 The volunteers who run this site do not switch on Cloudflare's web analytics
 and have no access to logs of individual visitors.

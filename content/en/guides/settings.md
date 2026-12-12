@@ -7,19 +7,19 @@ description: "The MeshCore radio preset per area in Europe, its regions, and the
 
 Each area below uses its own radio preset, or changes a few of MeshCore's
 defaults. Everything not listed stays at the default, so you only change what
-your area changed. A repeater passes messages on for everyone; a companion is
-the node you message from, paired with your phone or laptop over Bluetooth or
+your area changed. A repeater passes messages on for everyone. A companion is
+the node you message from: paired with your phone or laptop over Bluetooth or
 USB, or with its own screen.
 
 The [repeater guide](/repeater-guide/#config) shows how to reach your
 repeater's command line, and the [serial console](/firmware/console/) on this
 site is where you type commands yourself. Under each area you can also send its
-settings over USB. It also lists the [legal limits](/repeater-guide/#legal)
+settings over USB, and see the [legal limits](/repeater-guide/#legal)
 on 868 MHz.
 
 ## Keep traffic down {#traffic}
 
-These settings hold for every area. Each repeater passes on every flood
+These settings apply to every area. Each repeater passes on every flood
 message it hears. One message from you costs one transmission, plus one for
 each repeater that hears it. Under the 10% duty cycle a repeater can send
 about 680 packets an hour, and everyone around it shares that number. A
@@ -38,7 +38,7 @@ to another country can hold that country's region too, such as `fr` on the
 German side of the Rhine. It then passes messages for that region across the
 border. Agree on it with the group on the other side first.
 
-**Limit what your repeater passes on.** Two settings keep traffic that has
+**Limit what your repeater passes on.** These settings keep traffic that has
 no need to travel far close to home:
 
 ```text
@@ -51,7 +51,7 @@ set flood.max.unscoped 1
 - `flood.max.unscoped 1`: a message without a region passes through one
   repeater at most.
 
-**See what adverts cost.** In the Montreal mesh, more than one in six packets
+**See what adverts cost.** In the Montreal mesh, more than 1 in 6 packets
 was an advert: 188,927 of 1,051,112 in 30 days, counted on 20 September 2026.
 Its operators now advise
 [fewer adverts and a lower hop limit](https://lora.reseaulibre.ca/news/2026/09/25/please-limit-adverts-loops-and-floods/).
@@ -62,7 +62,7 @@ values are in the list below.
 
 On a busy mesh, packets collide and messages get lost. Some groups then move
 to a faster preset. A lower spreading factor (SF) sends each packet in less
-time, but hears a little less far.
+time, but does not reach quite as far.
 
 The Dutch community measured this on 6 to 8 March 2026, with 138 node pairs
 from 24 operators. Their
@@ -92,7 +92,7 @@ The share of connections that held stayed within the spread of ordinary days.
 The [results](https://meshcore-analyzer.eu/#sf7-hamburg-results) are in German.
 The repeater operators of HanseMesh then voted 16 to 2 for SF7. Hamburg and its
 surroundings
-[use it since 6 December 2026](https://hansemesh.de/neues/sf7-umstellung-hamburg-6-dezember/).
+[have used it since 6 December 2026](https://hansemesh.de/neues/sf7-umstellung-hamburg-6-dezember/).
 
 **Try less traffic first.** The settings under
 [keep traffic down](#traffic) cost no range. Move to a new preset with

@@ -46,12 +46,12 @@ were out of range. It does not repeat by default.
 
 ## Repeat Mode {#repeat-mode}
 
-With Repeat Mode on, a companion passes messages on too. It exists since
+With Repeat Mode on, a companion passes messages on too. It has existed since
 firmware 1.13 and works on 3 frequencies only: 433.000, 869.495 and
 918.000 MHz. In Europe only 869.495 MHz fits. 433.000 lies just below the
 licence-free band, and 918 has a very tight limit in much of Europe.
 
-Use it as the last option, because of its limits:
+Use it as a last resort, because of its limits:
 
 - **You leave the mesh.** No European preset uses 869.495 MHz. Everyone in
   the group switches to the same 4 radio values, and back afterwards.

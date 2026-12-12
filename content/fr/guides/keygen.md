@@ -6,11 +6,11 @@ description: Crée dans ton navigateur une clé MeshCore avec le préfixe de ton
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '009b5708'
-  seeded: '2026-10-31'
+  source_hash: '6377a717'
+  seeded: '2026-12-12'
   fields: {title: 'e798fa1b', lead: 'a855fdb1', description: 'e2c1d5de'}
-  sections: ['009b5708']
-  blocks: ['843e44ff', '2586eaae']
+  sections: ['6377a717']
+  blocks: ['843e44ff', '3fd0fb04']
 ---
 
 Un répéteur relaie les messages pour tous ceux qui l'entourent. Dans un chemin,
@@ -19,7 +19,6 @@ son préfixe. Si un répéteur proche de toi a le même préfixe, le chemin ne m
 pas lequel des deux a relayé un message. MeshCore choisit la clé au hasard. Ici,
 tu en crées une avec le préfixe que tu veux.
 
-Prends 2 octets. Le 13 octobre 2026, le [MeshCore Analyzer](https://meshcore-analyzer.eu/)
-a constaté que chaque préfixe de 1 octet était partagé en Europe. La taille du hash de chemin,
-un réglage de l'expéditeur, fixe le nombre d'octets de chaque préfixe qui entrent dans
-un chemin ; consulte les [commandes CLI](/guides/cli/).
+Choisis un préfixe de 2 octets. Le 13 octobre 2026, le [MeshCore Analyzer](https://meshcore-analyzer.eu/)
+a constaté que tous les préfixes de 1 octet étaient partagés en Europe. La taille du hachage de chemin, un réglage de
+l'expéditeur, fixe le nombre d'octets de chaque préfixe inscrits dans un chemin ; voir [commandes CLI](/guides/cli/).

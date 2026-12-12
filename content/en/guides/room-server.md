@@ -54,7 +54,7 @@ guest.password` shows yours. Everyone who knows it can read and post. Share it
 with the people you want in the room.
 
 **Let others read without a password**, if you want: `set allow.read.only on`
-lets anyone in to read, but not to post. It starts off, so a wrong password
+lets anyone in to read, but not to post. It is off by default, so a wrong password
 gets no answer.
 
 ## 3. Place it {#place}

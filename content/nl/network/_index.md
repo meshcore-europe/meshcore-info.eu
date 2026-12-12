@@ -16,7 +16,7 @@ translation:
 De mesh houdt zelf niets bij: een bericht gaat van node naar node en is
 daarna weg. Wat je op [dekkingskaarten](/map/) en in statistieken ziet, komt van
 observers. Een observer is een node die ook meldt wat hij hoort. Dat doet hij via MQTT,
-over Wi-Fi of het internet. De melding gaat maar één kant op: er komt niets terug
+over wifi of het internet. De melding gaat maar één kant op: er komt niets terug
 op de mesh. Een repeater (een node die berichten doorgeeft) met observer-firmware
 blijft berichten doorgeven zoals voorheen.
 

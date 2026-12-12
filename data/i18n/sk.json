@@ -3,7 +3,7 @@
     "language": "sk",
     "name": "Slovenčina",
     "managed_by": "community",
-    "updated": "2026-11-30"
+    "updated": "2026-12-12"
   },
   "site_tagline": {
     "value": "Správy mimo siete po celej Európe",
@@ -22,6 +22,12 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "f31fb882"
+  },
+  "meta_title.apps": {
+    "value": "Aplikácia MeshCore pre Android, iOS, PC a web",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "609c8eb6"
   },
   "meta_title.community": {
     "value": "Miestne skupiny MeshCore v Európe",
@@ -88,6 +94,30 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "feefe939"
+  },
+  "meta_title.guides-room-server": {
+    "value": "Nastavenie room servera MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "61ddbf4f"
+  },
+  "meta_title.guides-without-a-repeater": {
+    "value": "MeshCore bez repeatera, pre skupiny",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "2ff4463d"
+  },
+  "meta_title.guides-host-a-repeater": {
+    "value": "Repeater MeshCore na tvojej budove",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "9780bb5c"
+  },
+  "meta_title.found-a-repeater": {
+    "value": "Našiel si repeater MeshCore? Čo je to za krabičku",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "2831d2f8"
   },
   "meta_title.guides-filter": {
     "value": "Filter paketov pre repeatery MeshCore",
@@ -162,10 +192,10 @@
     "_source": "c9b8cb68"
   },
   "meta_title.support": {
-    "value": "Ako vyriešiť problémy s MeshCore",
+    "value": "Pomoc s MeshCore: vyrieš problém, zisti ako na to",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "2c54394c"
+    "_seeded": "2026-12-12",
+    "_source": "647a0ffc"
   },
   "meta_title.support-no-nodes": {
     "value": "MeshCore nevidí žiadne uzly",
@@ -202,6 +232,36 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "c9f8e18b"
+  },
+  "meta_title.support-add-contact": {
+    "value": "Ako pridať kontakt v MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "f7c11a64"
+  },
+  "meta_title.support-private-message": {
+    "value": "Ako poslať súkromnú správu v MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "b4e9f0cd"
+  },
+  "meta_title.support-reach-repeater": {
+    "value": "Ako sa pripojiť k repeateru MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "c2efe6be"
+  },
+  "meta_title.support-manage-repeater": {
+    "value": "Ako na diaľku nastaviť repeater MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "fc729a49"
+  },
+  "meta_title.support-change-key": {
+    "value": "Ako zmeniť svoj verejný kľúč v MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "920c9aa7"
   },
   "site_description": {
     "value": "Komunitný sprievodca po MeshCore v Európe: začiatky, hardvér, miestne skupiny, mapy pokrytia a repeatery. Nekomerčný a open source.",
@@ -1505,6 +1565,12 @@
     "_seeded": "2026-11-02",
     "_source": "c205924d"
   },
+  "project_cat_network": {
+    "value": "Sieť",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1744b964"
+  },
   "project_archived": {
     "value": "Archivované",
     "_ai": true,
@@ -2291,6 +2357,18 @@
     "_seeded": "2026-11-02",
     "_source": "0eab0a7c"
   },
+  "device.heltec-meshpocket-v2.notes": {
+    "value": "Powerbanka s uzlom vo vnútri, ktorá bezdrôtovo nabíja tvoj telefón. Má GPS a funguje aj ako repeater alebo room server.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "03434691"
+  },
+  "device.heltec-rc52.notes": {
+    "value": "Malá doska bez displeja a bez konektora na batériu. Displej a GPS sa dodávajú ako rozširujúce dosky.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "215ba513"
+  },
   "device.heltec-meshsolar.notes": {
     "value": "Doska pre solárny opakovač: zvládne jeden až štyri články a panel 18 až 24 V. GPS a displej sú doplnky.",
     "_ai": true,
@@ -2465,6 +2543,18 @@
     "_seeded": "2026-11-21",
     "_source": "5f56d266"
   },
+  "community.nl-nodenet-amsterdam.desc": {
+    "value": "Waag Futurelab a mesto Amsterdam testovali mesh sieť pre núdzové situácie s 30 uzlami, ktoré prevádzkovali ľudia v Amsterdame. Pilot bežal od decembra 2025 do mája 2026.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "f79fa147"
+  },
+  "community.nl-nodenet-rotterdam.desc": {
+    "value": "Waag Futurelab a mesto Rotterdam zisťujú, kto v regióne Rotterdam už pracuje s mesh sieťami. Skúmajú aj, ako môže mesto pomôcť s mesh sieťou pre núdzové situácie. Beží do konca roka 2026. Tím zastihneš cez stránku projektu.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "a967038e"
+  },
   "community.be-radio-actief.desc": {
     "value": "Belgická wiki a Discord, ktoré založili rádioamatéri, ktorí priniesli MeshCore do Belgicka koncom roka 2025. Patrí do širšej komunity rádiových nadšencov.",
     "_ai": true,
@@ -2564,8 +2654,8 @@
   "community.dk-meshcom-sonderjylland.desc": {
     "value": "Dánske návody na začiatok, nastavenia rádia a hardvér, s denníkom stavby solárneho repeatera a živým analyzátorom.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "77f2c22e"
+    "_seeded": "2026-12-12",
+    "_source": "ac280630"
   },
   "community.se-meshat.desc": {
     "value": "Švédske miesto stretnutí pre mesh siete s fórom, Discord a miestnosťou v Matrixe. Prevádzkuje služby MQTT a mapy pre MeshCore a venuje sa aj iným mesh projektom.",
@@ -2718,10 +2808,10 @@
     "_source": "2a7d4602"
   },
   "community.de-ffnw.desc": {
-    "value": "Spolok Freifunk prevádzkuje od roku 2013 komunitnú WiFi mesh sieť v regióne Weser-Ems. Teraz prevádzkuje aj MeshCore repeatery.",
+    "value": "Spolok Freifunk, ktorý od roku 2013 prevádzkuje komunitnú Wi-Fi mesh sieť v regióne Weser-Ems a teraz prevádzkuje aj repeatery MeshCore.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "6fd9acc0"
+    "_seeded": "2026-12-12",
+    "_source": "2063a98b"
   },
   "community.de-meshcore-dresden.desc": {
     "value": "Skupina buduje sieť MeshCore v Drážďanoch a okolí, so zoznamom svojich regiónov a kanálov.",
@@ -2819,6 +2909,18 @@
     "_seeded": "2026-11-30",
     "_source": "ef379b20"
   },
+  "community.de-the-maesh.desc": {
+    "value": "Komunita MeshCore pre región Stuttgart s podporou Freifunk Stuttgart, s návodom na začiatok, nastaveniami repeatera, kanálom #stuttgart a regiónom de-bw-str.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "c22f5e0f"
+  },
+  "community.de-hessenmesh.desc": {
+    "value": "Sieť MeshCore pre spolkovú krajinu Hesensko, pre obyvateľov, záchranné zložky a obce, s kanálom #hessen.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "53406626"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Skupina používateľov mesh rádií v grófstve Mayo.",
     "_ai": true,
@@ -2884,6 +2986,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "5357e7fd"
+  },
+  "community.es-madmesh.desc": {
+    "value": "Komunita MeshCore pre Madrid a stredné Španielsko s návodmi na nastavenie, nastaveniami repeatera a regiónom es-centro. Jej skupina na Telegrame je pre celé Španielsko.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "6e9fca4b"
   },
   "community.es-nomadmesh.desc": {
     "value": "Komunitná sieť MeshCore v Alpujarras.",
@@ -2954,14 +3062,14 @@
   "map.cz-analyzer-backup.desc": {
     "value": "Druhá inštancia CoreScope pre českú sieť, s približne rovnakým počtom observerov ako hlavný analyzátor. Použi ju, keď hlavný nefunguje.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "f789aae5"
+    "_seeded": "2026-12-12",
+    "_source": "9e4cf33d"
   },
   "map.cz-rfa-corescope.desc": {
     "value": "Malá inštancia CoreScope s niekoľkými observermi v jednej časti Česka. Česká komunita ju uvádza ako záložný analyzátor.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "246c8232"
+    "_seeded": "2026-12-12",
+    "_source": "3e7e375c"
   },
   "map.cz-live-map.desc": {
     "value": "Živá mapa českej siete, ktorá kreslí trasu každého paketu hneď, ako príde. Ukazuje aktivitu uzlov, štatistiky a priamu viditeľnosť.",
@@ -3210,10 +3318,10 @@
     "_source": "f3bb8a9a"
   },
   "project.meshcore-regions.desc": {
-    "value": "Komunitou upraviteľný katalóg kódov regiónov MeshCore v JSON, ktoré sa používajú po celom svete.",
+    "value": "JSON katalóg kódov regiónov MeshCore používaných po celom svete, ktorý môže upravovať komunita.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "ea403726"
+    "_seeded": "2026-12-12",
+    "_source": "3e57d205"
   },
   "project.zephcore.desc": {
     "value": "Port MeshCore z Arduina na operačný systém reálneho času Zephyr.",
@@ -3456,10 +3564,10 @@
     "_source": "e955c5f7"
   },
   "project.local-meshcore-analyzer.desc": {
-    "value": "Nástroj pre Windows, ktorý sa pripojí k tvojmu companion rádiu. Ukáže, koľko prevádzky nesú repeatery v tvojom okolí, podľa regiónu, typu správy a kanála. Nájde aj pakety, ktoré sa točia v slučke, a nakreslí trasy na mapu. Dáta paketov zostávajú v tvojom počítači. Zadarmo na súkromné, nekomerčné použitie.",
+    "value": "Nástroj pre Windows a Linux, ktorý sa pripojí k tvojmu companion rádiu. Ukáže, ktoré repeatery okolo teba prenášajú koľko prevádzky, podľa regiónu, typu správy a kanála. Nájde aj pakety, ktoré sa točia v slučke, a kreslí trasy na mapu. Dáta paketov zostávajú v tvojom počítači. Zadarmo na súkromné, nekomerčné použitie.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "22799ea6"
+    "_seeded": "2026-12-12",
+    "_source": "3136dddf"
   },
   "project.lusofw.desc": {
     "value": "MeshCore firmvér od komunity v Portugalsku, používaný aj v Brazílii a Galícii. Stavia na štandardnom MeshCore a zostáva s ním kompatibilný. Má portugalské predvolené nastavenia, napríklad regióny nastavené podľa polohy uzla.",
@@ -3473,11 +3581,23 @@
     "_seeded": "2026-11-30",
     "_source": "e451f2ca"
   },
-  "project.meshcore-ninja.desc": {
-    "value": "Katalóg ekosystému MeshCore: regionálne siete s ich rádiovými nastaveniami, zariadenia, zostavy firmvéru a softvér. Nájdeš v ňom aj kryty na 3D tlač a zoznam príkazov pre repeater.",
+  "project.dtis.desc": {
+    "value": "Sieť 30 repeaterov MeshCore po celom Holandsku, umiestnených 10 až 208 m vysoko na univerzitách, vysokých školách a u ďalších partnerov. Inštaluje ich SkyLab s podporou SURF.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "7b521ff1"
+    "_seeded": "2026-12-12",
+    "_source": "18c5b4fe"
+  },
+  "project.meshcore-ninja.desc": {
+    "value": "Katalóg ekosystému MeshCore: regionálne siete s ich nastaveniami rádia, zariadenia, buildy firmvéru a softvér. Má aj obaly na 3D tlač a zoznam príkazov repeatera.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "7eca93b2"
+  },
+  "project.meshcore-fuota.desc": {
+    "value": "Aktualizuje firmvér repeaterov MeshCore cez LoRa, priamo cez mesh. Aktualizácia putuje ako záplata s podpísaným manifestom. Repeater sa vráti k starému firmvéru, keď nový 3-krát zlyhá pri testovacom štarte. Založené na MeshCore 1.18.0.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "3d638ad5"
   },
   "guides_group_start": {
     "value": "Tvoj prvý uzol",
@@ -3576,10 +3696,10 @@
     "_source": "33ec7ac8"
   },
   "guides_card_resilient_desc": {
-    "value": "Niečo vo tvojom okolí narúša mesh sieť? Zisti, čo to je, a zapni na svojom opakovači nastavenie, ktoré to zastaví.",
+    "value": "Narúša niečo mesh okolo teba? Zisti, čo to je, a zapni na svojom repeateri nastavenie, ktoré to zastaví.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "a0476ea5"
+    "_seeded": "2026-12-12",
+    "_source": "8a371928"
   },
   "guides_card_filter_title": {
     "value": "Filter paketov",
@@ -3624,10 +3744,10 @@
     "_source": "a13cc6cb"
   },
   "guides_card_cli_desc": {
-    "value": "Príkazy opakovača a pri každom to, čo robí.",
+    "value": "Príkazy repeatera, ku každému to, čo robí.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "977f43d6"
+    "_seeded": "2026-12-12",
+    "_source": "a58dd107"
   },
   "firmware_card_flasher_title": {
     "value": "Nahrať firmvér",
@@ -3713,6 +3833,18 @@
     "_seeded": "2026-11-02",
     "_source": "8877399e"
   },
+  "area_change_de_hh_regions": {
+    "value": "Pridaj regióny, ktoré tvoj repeater obsluhuje: HanseMesh, Hamburg a severné Nemecko. Vynechaj de, lebo repeatery v Hamburgu ho blokujú.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "0b747464"
+  },
+  "area_change_de_mv_mse_regions": {
+    "value": "Pridaj regióny, ktoré tvoj repeater obsluhuje: Nemecko, v ňom Meklenbursko-Predpomoransko a v ňom Mecklenburgische Seenplatte aj tvoje mesto.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "8d1a3ff5"
+  },
   "area_change_de_mv_regions": {
     "value": "Pridaj regióny, ktoré tvoj repeater obsluhuje, každý vnútri toho nad ním: Europe, Germany, Mecklenburg-Vorpommern a tvoje mesto.",
     "_ai": true,
@@ -3761,11 +3893,95 @@
     "_seeded": "2026-11-02",
     "_source": "4e3414d1"
   },
+  "area_change_es_centro_regions": {
+    "value": "Pridaj Španielsko a v ňom stredné Španielsko (es-centro). Stredné Španielsko sa stane predvoleným regiónom.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "55ad5014"
+  },
+  "area_change_path_hash_3": {
+    "value": "Použi 3-bajtový hash cesty: rozlíši 16,7 milióna repeaterov namiesto 256.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "bfbf7981"
+  },
+  "area_change_es_centro_max": {
+    "value": "Prestaň opakovať flood pakety po 10 hopoch. Predvolená hodnota firmvéru je 64.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1c86cfed"
+  },
+  "area_change_es_centro_max_advert": {
+    "value": "Nechaj adverty prejsť najviac 8 hopov, čo je predvolená hodnota firmvéru. MadMesh povoľuje viac ako 3 hopy, ktoré táto stránka odporúča pre každý repeater.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "65313e39"
+  },
+  "area_change_es_centro_max_unscoped": {
+    "value": "Prestaň opakovať pakety bez regiónu po 10 hopoch. MadMesh povoľuje viac ako 1 hop, ktorý táto stránka odporúča pre každý repeater.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "43fe4b9f"
+  },
+  "area_change_zero_hop_off": {
+    "value": "Vypni advert, ktorý počujú len tvoji priami susedia.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "50df9ac7"
+  },
+  "area_change_flood_advert_24": {
+    "value": "Posielaj svoj vlastný flood advert každých 24 hodín.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "6b7bd03e"
+  },
+  "area_change_es_centro_companion_region": {
+    "value": "Nastav predvolený región (Default Region Scope) na es-centro. Verejnému kanálu daj región es.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "10e07232"
+  },
+  "area_change_companion_path_hash_3": {
+    "value": "Nastav predvolenú veľkosť hashu cesty na 3 bajty.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "523d4b4b"
+  },
   "area_preset": {
     "value": "Rádiová predvoľba",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "6fd605ec"
+  },
+  "area_note_es_centro": {
+    "value": "Pre Comunidad de Madrid a časti Castilla-La Mancha a Castilla y León medzi Sierra de Guadarrama a Montes de Toledo. Miestna skupina zvolila es-centro ako predvolený región od 1. decembra 2026.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "97deda71"
+  },
+  "area_note_de_hh": {
+    "value": "Hamburg a okolie používajú SF7 od 6. decembra 2026. Aplikácia nemá predvoľbu pre Hamburg, tak zvoľ Netherlands: má rovnaké hodnoty. Na slabom spojení môžeš použiť CR8 namiesto CR5.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1bf184a8"
+  },
+  "area_note_de_mv_mse": {
+    "value": "MSEmesh v okrese Mecklenburgische Seenplatte používa EU/UK (Narrow) bez zmien, teda SF8. Zvyšok Meklenburska-Predpomoranska používa SF9.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "9627680c"
+  },
+  "area_note_de_mv": {
+    "value": "Meklenbursko-Predpomoransko používa SF9 od 1. decembra 2026, lebo jeho repeatery sú málopočetné a ďaleko od seba. Aplikácia preň nemá predvoľbu, tak zvoľ EU/UK (Narrow) a spreading factor nastav ručne na 9.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "4e5d9cea"
+  },
+  "area_radio_preset_value": {
+    "value": "predvoľba: {value}",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1095bf6d"
   },
   "area_note_pt_bridges": {
     "value": "Portugalsko používa obe predvoľby a mosty prenášajú všetku prevádzku MeshCore medzi nimi. Pre Portugal 433 potrebuješ dosku s rádiom na 433 MHz.",
@@ -4283,6 +4499,12 @@
     "_seeded": "2026-11-02",
     "_source": "3f05bbfc"
   },
+  "regions_body_flat": {
+    "value": "Región je kód pre oblasť. Daj svojmu repeateru regióny, v ktorých sa nachádza. Odovzdáva ďalej správy pre ktorýkoľvek z nich.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "70e3951a"
+  },
   "regions_map_body": {
     "value": "Používané kódy sa v jednotlivých oblastiach líšia. Mapa ukazuje regióny, ktoré používajú opakovače okolo teba: použi tie, ktoré majú tvoji susedia, inak tvoj opakovač ich správy zahodí.",
     "_ai": true,
@@ -4626,10 +4848,22 @@
     "_source": "681e1209"
   },
   "cli_build_wifi": {
-    "value": "WiFi",
+    "value": "Wi-Fi",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-12",
+    "_source": "337253f2"
+  },
+  "cli_build_screen": {
+    "value": "displej",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "bdbecfbb"
+  },
+  "cli_build_buzzer": {
+    "value": "bzučiak",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "d17d5784"
   },
   "cli_group_operational": {
     "value": "Reštart, reset a aktualizácia",
@@ -4722,10 +4956,16 @@
     "_source": "681e1209"
   },
   "cli_group_wifi": {
-    "value": "WiFi",
+    "value": "Wi-Fi",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-12",
+    "_source": "337253f2"
+  },
+  "cli_group_screen": {
+    "value": "Displej a bzučiak",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "ca1e26ba"
   },
   "cmd_reboot_desc": {
     "value": "Okamžite reštartuje uzol a uzol ti nepošle žiadnu odpoveď. Použi ho na použitie nastavení, ktoré začnú platiť až po reštarte.",
@@ -4758,10 +4998,10 @@
     "_source": "39198623"
   },
   "cmd_start_ota_desc": {
-    "value": "Spustí aktualizáciu firmvéru vzduchom na doskách ESP32 a nRF52, ktoré ju podporujú. ESP32 otvorí prístupový bod WiFi, nRF52 spustí aktualizáciu cez Bluetooth.",
+    "value": "Spustí aktualizáciu firmvéru cez vzduch na doskách ESP32 a nRF52, ktoré to podporujú. ESP32 otvorí prístupový bod Wi-Fi, nRF52 spustí aktualizáciu cez Bluetooth.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "69bd5985"
+    "_seeded": "2026-12-12",
+    "_source": "fc015cac"
   },
   "cmd_erase_desc": {
     "value": "Vymaže súborový systém uzla vrátane nastavení a identity, len cez sériovú konzolu. Použi ho na obnovu továrenských nastavení, lebo sa to nedá vrátiť späť.",
@@ -4780,6 +5020,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "21526c3a"
+  },
+  "cmd_advert_loc_desc": {
+    "value": "Vyberá polohu v advertoch: žiadnu, živú polohu z GPS (share) alebo uložené lat a lon (prefs). Je to to isté nastavenie ako gps advert a funguje aj na uzle bez GPS.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "927622d2"
   },
   "cmd_advert_zerohop_desc": {
     "value": "Pošle advert len priamym susedom a žiadny repeater ho neposunie ďalej. Použi ho na ohlásenie uzla v okolí bez zaťaženia celého meshu.",
@@ -5093,6 +5339,12 @@
     "_seeded": "2026-11-02",
     "_source": "67348593"
   },
+  "cmd_ro_password_desc": {
+    "value": "Nastaví heslo, s ktorým sa ľudia prihlásia s prístupom len na čítanie. Ak heslo vynecháš, prihlásenia len na čítanie vypneš.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "807e8fe1"
+  },
   "cmd_owner_info_desc": {
     "value": "Nastaví kontaktný text, ktorý si od uzla môžu vyžiadať iní, napríklad tvoje meno. Znak | napíš všade, kde má začať nový riadok.",
     "_ai": true,
@@ -5196,10 +5448,10 @@
     "_source": "b8156296"
   },
   "cmd_gps_desc": {
-    "value": "Zobrazí, či je GPS zapnuté, či má fix a koľko satelitov vidí. Formy on a off prepnú GPS a voľbu uložia.",
+    "value": "Ukáže, či je GPS zapnutá, aký starý je jej posledný fix a koľko satelitov ten fix mal. Tvary on a off zapnú alebo vypnú GPS a voľbu uložia.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6b7484f4"
+    "_seeded": "2026-12-12",
+    "_source": "455da595"
   },
   "cmd_gps_diag_desc": {
     "value": "Zobrazí, či je GPS zapnuté, koľko satelitov vidí a či má fix. Použi ho, keď uzol nezíska polohu.",
@@ -5224,6 +5476,36 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "e7bb3d85"
+  },
+  "cmd_gps_fix_desc": {
+    "value": "Ukáže polohu posledného GPS fixu, jeho satelity a aký je starý. Bez fixu ukáže, ako dlho GPS hľadá.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "5d53a5ec"
+  },
+  "cmd_gps_once_desc": {
+    "value": "Získa teraz jeden fix. Vypnutá GPS sa na to zapne a potom znova vypne. Pridaj -s, aby sa podľa času z GPS nastavili aj hodiny.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "ddcd693c"
+  },
+  "cmd_gps_period_desc": {
+    "value": "Nastaví, ako dlho GPS spí medzi fixmi, aby šetrila energiu; s 0 zostane zapnutá. Nastavenie periódy GPS aj zapne.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1ee5e4b4"
+  },
+  "cmd_gps_firstfix_desc": {
+    "value": "Nastaví, ako dlho smie GPS hľadať prvý fix, kým zaspí do ďalšej periódy. S 0 hľadá, kým ho nemá.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "388ce6f2"
+  },
+  "cmd_gps_fix_stats_desc": {
+    "value": "Ukáže, ako dlho GPS po štarte potrebovala na posledný fix, a doteraz najdlhší čas. Počíta aj štarty za sebou s fixom a bez neho.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "6010c825"
   },
   "cmd_sensor_list_desc": {
     "value": "Vypíše vlastné nastavenia správcu senzorov s ich hodnotami. Dlhý zoznam končí indexom, od ktorého pokračuješ.",
@@ -5274,10 +5556,10 @@
     "_source": "7322814d"
   },
   "cmd_bridge_channel_desc": {
-    "value": "Nastaví kanál WiFi, ktorý most ESP-NOW používa na svoje spojenie. Každý most, ktorý s týmto komunikuje, potrebuje rovnaký kanál.",
+    "value": "Nastaví kanál Wi-Fi, ktorý ESP-NOW bridge používa na svoje spojenie. Každý bridge, ktorý s týmto komunikuje, potrebuje rovnaký kanál.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "924d978f"
+    "_seeded": "2026-12-12",
+    "_source": "fa096806"
   },
   "cmd_bridge_secret_desc": {
     "value": "Nastaví zdieľané tajomstvo, ktoré šifruje pakety na moste ESP-NOW. Použi rovnaké tajomstvo na každom moste, ktorý s týmto komunikuje.",
@@ -5297,41 +5579,113 @@
     "_seeded": "2026-11-02",
     "_source": "82dc0ee0"
   },
-  "cmd_tz_offset_desc": {
-    "value": "Nastaví tvoje časové pásmo v celých hodinách od UTC. Companion ho používa pre hodiny na displeji.",
+  "cmd_ble_name_desc": {
+    "value": "Nastaví názov Bluetooth, ktorý tvoj telefón vidí pri párovaní, po reštarte. Ak názov vynecháš, vráti sa na MeshCore- a za ním názov uzla.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "d2a9942a"
+    "_seeded": "2026-12-12",
+    "_source": "a82d4f85"
+  },
+  "cmd_tz_offset_desc": {
+    "value": "Nastaví tvoje časové pásmo v hodinách od UTC, napríklad 1 alebo 5.5. Companion ho používa pre hodiny na svojom displeji.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "ba9e5a1e"
   },
   "cmd_wifi_ssid_desc": {
-    "value": "Zobrazí alebo nastaví názov siete WiFi, ku ktorej sa companion pripája. Nastav aj wifi.pwd a na pripojenie reštartuj.",
+    "value": "Ukáže alebo nastaví názov siete Wi-Fi, ku ktorej sa companion pripojí. Nastav aj wifi.pwd a potom reštartuj, aby sa pripojil.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6e53eb6a"
+    "_seeded": "2026-12-12",
+    "_source": "0191acaf"
   },
   "cmd_wifi_pwd_desc": {
-    "value": "Zobrazí alebo nastaví heslo siete WiFi, uplatníš ho reštartom. Môže ho prečítať aj kontakt, ktorému dovolíš posielať príkazy.",
+    "value": "Ukáže alebo nastaví heslo siete Wi-Fi; na použitie reštartuj. Prečítať ho môže aj kontakt, ktorému povolíš posielať príkazy.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "15b5453a"
+    "_seeded": "2026-12-12",
+    "_source": "7f2ba41d"
   },
   "cmd_wifi_enabled_desc": {
-    "value": "Zapne WiFi hodnotou 1 alebo vypne hodnotou 0, po reštarte. Bez názvu siete companion WiFi nespustí.",
+    "value": "Po reštarte zapne Wi-Fi s 1 alebo vypne s 0. Bez názvu siete companion Wi-Fi nespustí.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "7dbbf8f1"
+    "_seeded": "2026-12-12",
+    "_source": "119b49e7"
   },
   "cmd_wifi_clear_desc": {
-    "value": "Odstráni z companionu názov a heslo siete WiFi. Zmenu uplatníš reštartom.",
+    "value": "Odstráni z companiona názov a heslo siete Wi-Fi. Na použitie zmeny reštartuj.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "29938727"
+    "_seeded": "2026-12-12",
+    "_source": "1b68ba6d"
   },
   "cmd_wifi_status_desc": {
-    "value": "Zobrazí, či je companion pripojený k WiFi, a jeho IP adresu v tvojej sieti. Companion na tejto adrese prijíma spojenia z aplikácie, na porte 5000.",
+    "value": "Ukáže, či je companion pripojený k Wi-Fi, a jeho IP adresu v tvojej sieti. Companion prijíma spojenia z aplikácie na tejto adrese, port 5000.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "38894245"
+    "_seeded": "2026-12-12",
+    "_source": "96529ac0"
+  },
+  "cmd_buzzer_desc": {
+    "value": "Zapne alebo vypne bzučiak companiona. Je to to isté nastavenie ako prepínač bzučiaka na displeji dosky.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "14db9bb6"
+  },
+  "cmd_ui_show_clock_desc": {
+    "value": "Zobrazí hodiny na displeji companiona. Najprv si nastav časové pásmo cez tz.offset.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "323d607b"
+  },
+  "cmd_ui_auto_off_delay_desc": {
+    "value": "Nastaví, po koľkých sekundách sa displej vypne. S 0 zostane displej zapnutý.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "343053d7"
+  },
+  "cmd_ui_auto_off_blank_desc": {
+    "value": "Vymaže e-ink displej, keď sa vypne, a uspí jeho radič. S 0 zostane posledný obraz s ikonou spánku nad batériou.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "c64b5004"
+  },
+  "cmd_ui_auto_off_keep_msgs_desc": {
+    "value": "Nechá na e-ink displeji náhľad správy, keď sa vypne. Účinok má len vtedy, keď je ui.auto_off_blank 1.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "be6e778c"
+  },
+  "cmd_ui_max_partial_desc": {
+    "value": "Nastaví, po koľkých čiastočných obnoveniach e-ink displej prekreslí celý obraz. Použi to, keď sa obraz často trhá; platí od ďalšieho prebudenia displeja.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1db89446"
+  },
+  "cmd_ui_backlight_delay_desc": {
+    "value": "Nastaví, koľko sekúnd zostane podsvietenie zapnuté, keď sa zapne. Použi -1, aby zostalo zapnuté, a -2, aby zostalo vypnuté.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "69a4723a"
+  },
+  "cmd_ui_backlight_on_keys_desc": {
+    "value": "Zapne podsvietenie, keď stlačíš tlačidlo. Doska s tlačidlom podsvietenia začína na 0.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "45d6198c"
+  },
+  "cmd_ui_backlight_on_msgs_desc": {
+    "value": "Zapne podsvietenie, keď príde správa.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "936b5c91"
+  },
+  "cmd_ui_nd_name_desc": {
+    "value": "Zobrazí názvy na obrazovke vyhľadávania uzlov; s 0 ukáže začiatok každého verejného kľúča. S názvami sa na obrazovku nie vždy zmestia obe hodnoty signálu.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "67f2cc00"
+  },
+  "cmd_ui_gps_action_desc": {
+    "value": "Vyberá, čo robí tlačidlo GPS na displeji: toggle zapína a vypína GPS, once získa jeden fix. Doska s prepínačom GPS začína na once.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "d4c1db5f"
   },
   "keygen_find_title": {
     "value": "1. Nájdi voľný prefix",
@@ -5556,16 +5910,40 @@
     "_source": "2b7ffced"
   },
   "guides_card_support_title": {
-    "value": "Vyrieš problém",
+    "value": "Pomoc",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-12",
+    "_source": "b79cac92"
   },
   "guides_card_support_desc": {
-    "value": "Žiadne uzly, stratené správy, Bluetooth, mapa alebo flasher: príčina a riešenie.",
+    "value": "Vyrieš problém, napríklad žiadne uzly alebo stratené správy, alebo zisti, ako pridať kontakt či zastihnúť repeater.",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "23c9d6dc"
+    "_seeded": "2026-12-12",
+    "_source": "cb5d84b0"
+  },
+  "guides_card_room_server_title": {
+    "value": "Nastav room server",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "f009824a"
+  },
+  "guides_card_room_server_desc": {
+    "value": "Nástenka správ pre tvoju oblasť: ľudia, ktorí boli mimo dosahu, dostanú príspevky, ktoré zmeškali.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "e572565b"
+  },
+  "guides_card_without_a_repeater_title": {
+    "value": "Správy bez repeatera",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "89263373"
+  },
+  "guides_card_without_a_repeater_desc": {
+    "value": "Pre skupinu na túre, na lodi alebo na festivalovej lúke: čo funguje v priamom dosahu a ako dosiahnuť ďalej.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "59e5bc68"
   },
   "ch_count_one": {
     "value": "Krajina {country}: 1 počutý kanál.",
@@ -6005,6 +6383,48 @@
     "_seeded": "2026-11-02",
     "_source": "8bc96136"
   },
+  "release.v1-19-0.1": {
+    "value": "Repeater alebo senzor môže dostať heslo len na čítanie cez set ro.password. Heslá admina, hosťa a len na čítanie sa teraz musia navzájom líšiť.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "843357ec"
+  },
+  "release.v1-19-0.2": {
+    "value": "GPS môže šetriť energiu: gps period ju budí v intervale a gps once získa jeden fix. Príkazy GPS prijíma aj companion.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "576d9177"
+  },
+  "release.v1-19-0.3": {
+    "value": "Companion dostáva príkazy pre svoj názov Bluetooth, bzučiak, meranie batérie a nastavenia displeja.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "5a460e45"
+  },
+  "release.v1-19-0.4": {
+    "value": "Repeater posiela svoje hodnoty zo senzorov každému, kto sa na ne prihlási, ako to už robil senzor. Senzor vie aj nahlásiť, že sa pohol.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "51695515"
+  },
+  "release.v1-19-0.5": {
+    "value": "Companion s displejom dostáva hodiny, ktoré sa zmestia na malé displeje, a zámok joysticku dvojitým stlačením menu. Kým GPS nemá fix, neukazuje súradnice.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "27d5a496"
+  },
+  "release.v1-19-0.6": {
+    "value": "Nové dosky: Heltec MeshPocket V2 a RC52, DFRobot LoRaWAN ESP32-S3 a Raspberry Pi Pico 2 W.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "0254b8d1"
+  },
+  "release.v1-19-0.7": {
+    "value": "Opravené: USB serial na Xiao ESP32-S3 Wio a čip hodín na Thinknode M6. Admin už nestratí prístup, keď má uzol maximálny počet adminov.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "585dde22"
+  },
   "release.v1-18-0.1": {
     "value": "Tvoj companion dostáva príkazový riadok: otvor Command Line v aplikácii, verzia 1.50 alebo novšia. Kontakt, ktorému dáš oprávnenie Remote CLI, mu môže posielať príkazy cez mesh.",
     "_ai": true,
@@ -6036,10 +6456,10 @@
     "_source": "1355f413"
   },
   "release.v1-18-0.6": {
-    "value": "Firmvér Bluetooth companion zvláda na viacerých doskách aj WiFi, medzi nimi Heltec, Wireless Paper, RAK a Xiao S3; nastavíš ju v aplikácii.",
+    "value": "Firmvér Bluetooth companion zvláda na viacerých doskách aj Wi-Fi, okrem iného na Heltec, Wireless Paper, RAK a Xiao S3; nastav to v aplikácii.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "0d070c73"
+    "_seeded": "2026-12-12",
+    "_source": "b8c6f1bf"
   },
   "release.v1-17-1.1": {
     "value": "Na doskách s externým zosilňovačom sa teraz nastavenie zisku príjmu ukladá. Po aktualizácii skontroluj na opakovači radio.fem.rxgain a radio.rxgain.",
@@ -6756,16 +7176,28 @@
     "_source": "e6dbc0b0"
   },
   "menu_support": {
-    "value": "Vyrieš problém",
+    "value": "Pomoc",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-12",
+    "_source": "b79cac92"
   },
   "menu_support_sub": {
-    "value": "Príčina a riešenie pre každý problém",
+    "value": "Vyrieš problém alebo zisti ako na to",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "a2b02b6f"
+    "_seeded": "2026-12-12",
+    "_source": "453411a2"
+  },
+  "menu_apps": {
+    "value": "Aplikácie MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1fea7973"
+  },
+  "menu_apps_sub": {
+    "value": "Pre tvoj telefón, počítač alebo prehliadač",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "b553bccc"
   },
   "menu_fw_console": {
     "value": "Sériová konzola",
@@ -6910,6 +7342,30 @@
     "_ai": true,
     "_seeded": "2026-11-21",
     "_source": "29c34a2e"
+  },
+  "menu_guide_room_server": {
+    "value": "Room server",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "68b91cc5"
+  },
+  "menu_guide_room_server_sub": {
+    "value": "Nástenka správ pre tvoju oblasť",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "bf7976fe"
+  },
+  "menu_guide_without_repeater": {
+    "value": "Bez repeatera",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "e35bef65"
+  },
+  "menu_guide_without_repeater_sub": {
+    "value": "So skupinou na túre alebo na lodi",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "fbb03002"
   },
   "menu_guide_resilient": {
     "value": "Sprav mesh odolný",

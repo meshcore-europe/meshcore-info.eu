@@ -2,38 +2,38 @@
 title: Réglages recommandés
 layout: settings
 lead: Le préréglage radio de ta zone, et les réglages que tes voisins ont modifiés. Choisis ton pays, applique le préréglage et copie les commandes.
-description: Le préréglage radio MeshCore de chaque zone en Europe, et les réglages de répéteur et de companion que les groupes locaux ont modifiés par rapport aux valeurs par défaut, avec les commandes.
+description: Le préréglage radio MeshCore par zone en Europe, ses régions, et les réglages de répéteur et de companion modifiés par les groupes locaux, avec les commandes.
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '984cea33'
-  seeded: '2026-11-21'
-  fields: {title: 'cfb32983', lead: 'f3f16725', description: 'cb15acd3'}
-  sections: ['39848942', 'a90932af']
-  blocks: ['8c9e88ea', '50ac6063', '85c2203d', '15f91217', 'bdf5fa4e', '7d5318e9', '69d8e70b', '28f83120', 'fe27027b']
+  source_hash: '2c23f83a'
+  seeded: '2026-12-12'
+  fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
+  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Chaque zone ci-dessous utilise son propre préréglage radio, ou modifie quelques
-valeurs par défaut de MeshCore. Tout ce qui n'est pas indiqué garde sa valeur par
-défaut : tu ne changes donc que ce que ta zone a changé. Un répéteur relaie les
-messages pour tout le monde. Un companion est le nœud depuis lequel tu envoies
-tes messages. Tu l'appaires avec ton téléphone ou ton ordinateur portable en
-Bluetooth ou en USB, ou tu utilises son propre écran.
+réglages par défaut de MeshCore. Tout ce qui n'est pas indiqué garde sa valeur par
+défaut. Tu ne changes donc que ce que ta zone a modifié. Un répéteur relaie les
+messages pour tout le monde. Un companion est le nœud depuis lequel tu envoies tes
+messages : appairé à ton téléphone ou ton ordinateur portable par Bluetooth ou
+USB, ou avec son propre écran.
 
-Le [guide du répéteur](/repeater-guide/#config) t'explique comment accéder à la
-ligne de commande de ton répéteur. Avec la [console série](/firmware/console/)
-de ce site, tu tapes toi-même les commandes. Sous chaque zone, tu peux aussi
-envoyer ses réglages en USB. Le guide indique aussi les [limites légales](/repeater-guide/#legal)
+Le [guide du répéteur](/repeater-guide/#config) explique comment accéder à la ligne
+de commande de ton répéteur. Sur ce site, tu tapes toi-même tes commandes dans la
+[console série](/firmware/console/). Sous chaque zone, tu peux aussi envoyer ses
+réglages par USB et voir les [limites légales](/repeater-guide/#legal)
 sur 868 MHz.
 
 ## Limiter le trafic {#traffic}
 
-Ces réglages valent pour toutes les zones. Chaque répéteur relaie chaque message
-en diffusion qu'il capte. Un message que tu envoies coûte une émission, plus une
-pour chaque répéteur qui le capte. Avec un rapport cyclique limité à 10 %, un
-répéteur peut envoyer environ 680 paquets par heure. Tous ceux qui l'entourent
-se partagent ce nombre. Un message qui va plus loin que nécessaire en consomme
-une partie.
+Ces réglages s'appliquent à toutes les zones. Chaque répéteur relaie chaque
+message en diffusion qu'il entend. Un message de ta part coûte une émission, plus
+une pour chaque répéteur qui l'entend. Avec un rapport cyclique de 10 %, un
+répéteur peut envoyer environ 680 paquets par heure. Tous ceux qui l'entourent se
+partagent ce nombre. Un message qui va plus loin que nécessaire en consomme une
+partie.
 
 **Envoie ton message à la plus petite région qui atteint tes destinataires.**
 Les régions s'emboîtent : un pays, une province, un groupe local, chacun avec
@@ -49,8 +49,8 @@ exemple `fr` du côté allemand du Rhin. Il relaie alors les messages de cette
 région par-delà la frontière. Mets-toi d'abord d'accord avec le groupe de
 l'autre côté.
 
-**Limite ce que ton répéteur relaie.** Deux réglages gardent près de chez toi le
-trafic qui n'a pas besoin d'aller loin :
+**Limite ce que ton répéteur relaie.** Ces réglages gardent près de chez toi
+le trafic qui n'a pas besoin d'aller loin :
 
 ```text
 set flood.max.advert 3
@@ -61,3 +61,50 @@ set flood.max.unscoped 1
   parcourent 3 sauts au maximum.
 - `flood.max.unscoped 1` : un message sans région passe par un seul répéteur au
   maximum.
+
+**Regarde ce que coûtent les annonces.** Dans le maillage de Montréal, plus de 1 paquet sur 6 était une annonce : 188 927 sur 1 051 112 en 30 jours, comptés le
+20 septembre 2026. Ses opérateurs conseillent désormais
+[moins d'annonces et une limite de sauts plus basse](https://lora.reseaulibre.ca/news/2026/09/25/please-limit-adverts-loops-and-floods/).
+Ces valeurs concernent Montréal. Si ta zone a modifié ces réglages, ses propres
+valeurs figurent dans la liste ci-dessous.
+
+## Préréglage plus rapide ou moins de trafic ? {#faster}
+
+Sur un maillage chargé, les paquets entrent en collision et des messages se
+perdent. Certains groupes passent alors à un préréglage plus rapide. Avec un spreading
+factor (SF) plus bas, chaque paquet part en moins de temps, mais porte un peu
+moins loin.
+
+La communauté néerlandaise l'a mesuré du 6 au 8 mars 2026, sur 138 paires
+de nœuds de 24 opérateurs. Son
+[rapport de test SF](https://assets.woodwar.com/meshcore_sf_test_report.pdf)
+(PDF) arrive aux résultats suivants :
+
+- Sur les mêmes paires, 33,5 % des traces ont atteint l'autre extrémité en SF8, 59,6 % en
+  SF7 et 51,5 % en SF6.
+- D'après l'estimation du rapport, SF7 est 3 dB moins sensible que SF8.
+- La congestion était la principale cause d'échec des traces. Le spreading
+  factor arrivait en deuxième position.
+
+Dans ce maillage, les paquets plus courts ont compensé les 3 dB. Les Pays-Bas utilisent désormais SF7, et [Dutch MeshCore](https://settings.dutchmeshcore.nl/en/) en donne les réglages étape par étape.
+
+Le Portugal a choisi SF7 pour 868 MHz en octobre 2025. Son
+[étude](https://www.meshcore.pt/en/docs/articles/estudo868) calcule le temps
+que prend chaque paquet. La
+[suite](https://www.meshcore.pt/en/docs/articles/lora-mesh-fundamentals)
+montre pourquoi un canal étroit à 869.618 MHz n'interfère pas avec LoRaWAN, un
+réseau qu'utilisent de nombreux capteurs.
+
+Des groupes de Hambourg et de Kiel ont testé SF7 le 14 novembre 2026, et le
+MeshCore Analyzer a mesuré l'essai. Les observateurs passés à SF7 sont restés
+moins longtemps en réception. La part des connexions maintenues est restée dans la
+fourchette des jours ordinaires. Les [résultats](https://meshcore-analyzer.eu/#sf7-hamburg-results)
+sont en allemand. Les opérateurs de répéteurs de HanseMesh ont ensuite voté à 16
+contre 2 pour SF7. Hambourg et ses environs
+[l'utilisent depuis le 6 décembre 2026](https://hansemesh.de/neues/sf7-umstellung-hamburg-6-dezember/).
+
+**Essaie d'abord de réduire le trafic.** Les réglages de la partie
+[Limiter le trafic](#traffic) ne réduisent pas la portée. Passe à un nouveau
+préréglage en même temps que tous les nœuds de la zone : un nœud n'entend que
+les nœuds réglés sur son propre préréglage. Mets-toi d'accord avec ton
+[groupe local](/community/).

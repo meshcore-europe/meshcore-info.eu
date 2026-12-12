@@ -3,7 +3,7 @@
     "language": "sl",
     "name": "Slovenščina",
     "managed_by": "community",
-    "updated": "2026-11-30"
+    "updated": "2026-12-12"
   },
   "site_tagline": {
     "value": "Sporočila brez omrežja po vsej Evropi",
@@ -22,6 +22,12 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "f31fb882"
+  },
+  "meta_title.apps": {
+    "value": "Aplikacija MeshCore za Android, iOS, računalnik in splet",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "609c8eb6"
   },
   "meta_title.community": {
     "value": "Lokalne skupine MeshCore v Evropi",
@@ -88,6 +94,30 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "feefe939"
+  },
+  "meta_title.guides-room-server": {
+    "value": "Nastavitev sobnega strežnika MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "61ddbf4f"
+  },
+  "meta_title.guides-without-a-repeater": {
+    "value": "MeshCore brez repetitorja, za skupine",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "2ff4463d"
+  },
+  "meta_title.guides-host-a-repeater": {
+    "value": "Repetitor MeshCore na tvoji stavbi",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "9780bb5c"
+  },
+  "meta_title.found-a-repeater": {
+    "value": "Si našel repetitor MeshCore? Kaj je ta škatla",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "2831d2f8"
   },
   "meta_title.guides-filter": {
     "value": "Filter paketov za repetitorje MeshCore",
@@ -162,10 +192,10 @@
     "_source": "c9b8cb68"
   },
   "meta_title.support": {
-    "value": "Odpravi težave z MeshCore",
+    "value": "Pomoč za MeshCore: odpravi težavo, izvedi, kako",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "2c54394c"
+    "_seeded": "2026-12-12",
+    "_source": "647a0ffc"
   },
   "meta_title.support-no-nodes": {
     "value": "MeshCore ne vidi nobenega vozlišča",
@@ -202,6 +232,36 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "c9f8e18b"
+  },
+  "meta_title.support-add-contact": {
+    "value": "Kako dodaš stik v MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "f7c11a64"
+  },
+  "meta_title.support-private-message": {
+    "value": "Kako pošlješ zasebno sporočilo v MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "b4e9f0cd"
+  },
+  "meta_title.support-reach-repeater": {
+    "value": "Kako se povežeš z repetitorjem MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "c2efe6be"
+  },
+  "meta_title.support-manage-repeater": {
+    "value": "Kako na daljavo nastaviš repetitor MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "fc729a49"
+  },
+  "meta_title.support-change-key": {
+    "value": "Kako zamenjaš svoj javni ključ MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "920c9aa7"
   },
   "site_description": {
     "value": "Vodnik skupnosti za MeshCore v Evropi: prvi koraki, strojna oprema, lokalne skupine, zemljevidi pokritosti in repetitorji. Nekomercialno in odprtokodno.",
@@ -1505,6 +1565,12 @@
     "_seeded": "2026-11-02",
     "_source": "c205924d"
   },
+  "project_cat_network": {
+    "value": "Omrežje",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1744b964"
+  },
   "project_archived": {
     "value": "Arhivirano",
     "_ai": true,
@@ -2291,6 +2357,18 @@
     "_seeded": "2026-11-02",
     "_source": "0eab0a7c"
   },
+  "device.heltec-meshpocket-v2.notes": {
+    "value": "Prenosna baterija z vozliščem v notranjosti, ki brezžično polni tvoj telefon. Ima GPS in deluje tudi kot repetitor ali sobni strežnik.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "03434691"
+  },
+  "device.heltec-rc52.notes": {
+    "value": "Majhna plošča brez zaslona in brez priključka za baterijo. Zaslon in GPS sta na voljo kot razširitveni plošči.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "215ba513"
+  },
   "device.heltec-meshsolar.notes": {
     "value": "Plošča za sončni repetitor: sprejme eno do štiri celice in ploščo 18 do 24 V. GPS in zaslon sta dodatka.",
     "_ai": true,
@@ -2465,6 +2543,18 @@
     "_seeded": "2026-11-21",
     "_source": "5f56d266"
   },
+  "community.nl-nodenet-amsterdam.desc": {
+    "value": "Waag Futurelab in mesto Amsterdam sta preizkusila mrežo za izredne razmere s 30 vozlišči pri prebivalcih Amsterdama. Pilotni projekt je tekel od decembra 2025 do maja 2026.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "f79fa147"
+  },
+  "community.nl-nodenet-rotterdam.desc": {
+    "value": "Waag Futurelab in mesto Rotterdam raziskujeta, kdo v regiji Rotterdam že dela z mrežami in kako lahko mesto pomaga z mrežo za izredne razmere. Projekt teče do konca leta 2026. Ekipo dosežeš prek strani projekta.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "a967038e"
+  },
   "community.be-radio-actief.desc": {
     "value": "Belgijski wiki in Discord, ki so ju začeli radioamaterji, ki so konec leta 2025 pripeljali MeshCore v Belgijo. Del širše skupnosti radijskih ljubiteljev.",
     "_ai": true,
@@ -2562,10 +2652,10 @@
     "_source": "d0895f3b"
   },
   "community.dk-meshcom-sonderjylland.desc": {
-    "value": "Danski vodiči za začetek, radijske nastavitve in strojno opremo, z dnevnikom gradnje sončnega repetitorja in analizatorjem v živo.",
+    "value": "Danski vodniki za začetek, radijske nastavitve in strojno opremo, z dnevnikom gradnje sončnega repetitorja in analizatorjem v živo.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "77f2c22e"
+    "_seeded": "2026-12-12",
+    "_source": "ac280630"
   },
   "community.se-meshat.desc": {
     "value": "Švedsko zbirališče za omrežja mesh, s forumom, Discord in sobo Matrix. Upravlja storitve MQTT in zemljevidov za MeshCore ter pokriva tudi druge projekte mesh.",
@@ -2718,10 +2808,10 @@
     "_source": "2a7d4602"
   },
   "community.de-ffnw.desc": {
-    "value": "Društvo Freifunk, ki od leta 2013 vodi skupnostno mrežo WiFi v regiji Weser-Ems, zdaj pa vodi tudi repetitorje MeshCore.",
+    "value": "Društvo Freifunk, ki od leta 2013 v regiji Weser-Ems upravlja skupnostno mrežo Wi-Fi, zdaj pa tudi repetitorje MeshCore.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "6fd9acc0"
+    "_seeded": "2026-12-12",
+    "_source": "2063a98b"
   },
   "community.de-meshcore-dresden.desc": {
     "value": "Skupina, ki gradi omrežje MeshCore v Dresdnu in okolici, s seznamom regij in kanalov.",
@@ -2819,6 +2909,18 @@
     "_seeded": "2026-11-30",
     "_source": "ef379b20"
   },
+  "community.de-the-maesh.desc": {
+    "value": "Skupnost MeshCore za regijo Stuttgart s podporo Freifunk Stuttgart, z vodnikom za začetek, nastavitvami repetitorja, kanalom #stuttgart in regijo de-bw-str.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "c22f5e0f"
+  },
+  "community.de-hessenmesh.desc": {
+    "value": "Omrežje MeshCore za zvezno deželo Hessen, za prebivalce, reševalne službe in občine, s kanalom #hessen.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "53406626"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Skupina uporabnikov radijskih omrežij mesh za grofijo Mayo.",
     "_ai": true,
@@ -2884,6 +2986,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "5357e7fd"
+  },
+  "community.es-madmesh.desc": {
+    "value": "Skupnost MeshCore za Madrid in osrednjo Španijo, z vodniki za nastavitev, nastavitvami repetitorja in regijo es-centro. Njena skupina na Telegram je za vso Španijo.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "6e9fca4b"
   },
   "community.es-nomadmesh.desc": {
     "value": "Skupnostno omrežje MeshCore v Alpujarrah.",
@@ -2954,14 +3062,14 @@
   "map.cz-analyzer-backup.desc": {
     "value": "Druga instanca CoreScope za češko omrežje, s približno toliko opazovalci kot glavni analizator. Uporabi jo, ko glavni ne deluje.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "f789aae5"
+    "_seeded": "2026-12-12",
+    "_source": "9e4cf33d"
   },
   "map.cz-rfa-corescope.desc": {
     "value": "Majhna instanca CoreScope z nekaj opazovalci v enem delu Češke. Češka skupnost jo navaja kot rezervni analizator.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "246c8232"
+    "_seeded": "2026-12-12",
+    "_source": "3e7e375c"
   },
   "map.cz-live-map.desc": {
     "value": "Živi zemljevid češkega omrežja, ki izriše pot vsakega paketa ob prihodu, z aktivnostjo vozlišč, statistiko in vidnostjo.",
@@ -3210,10 +3318,10 @@
     "_source": "f3bb8a9a"
   },
   "project.meshcore-regions.desc": {
-    "value": "Katalog JSON kod regij MeshCore z vsega sveta, ki ga ureja skupnost.",
+    "value": "Katalog kod regij MeshCore z vsega sveta v obliki JSON, ki ga lahko ureja skupnost.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "ea403726"
+    "_seeded": "2026-12-12",
+    "_source": "3e57d205"
   },
   "project.zephcore.desc": {
     "value": "Prenos MeshCore z Arduina na operacijski sistem v realnem času Zephyr.",
@@ -3456,10 +3564,10 @@
     "_source": "e955c5f7"
   },
   "project.local-meshcore-analyzer.desc": {
-    "value": "Orodje za Windows, ki se poveže s tvojim radiem companion in pokaže, koliko prometa prenašajo repetitorji v tvoji bližini, po regiji, vrsti sporočila in kanalu. Najde tudi pakete, ki krožijo, in nariše poti na zemljevid. Podatki o paketih ostanejo na tvojem računalniku. Brezplačno za zasebno, nekomercialno uporabo.",
+    "value": "Orodje za Windows in Linux, ki se poveže s tvojim radiem companion in pokaže, koliko prometa prenašajo repetitorji blizu tebe, po regiji, vrsti sporočila in kanalu. Najde tudi pakete, ki krožijo, in nariše poti na zemljevid. Podatki o paketih ostanejo na tvojem računalniku. Brezplačno za zasebno, nekomercialno uporabo.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "22799ea6"
+    "_seeded": "2026-12-12",
+    "_source": "3136dddf"
   },
   "project.lusofw.desc": {
     "value": "Vdelana programska oprema MeshCore skupnosti na Portugalskem, ki jo uporabljajo tudi v Braziliji in Galiciji. Gradi na standardnem MeshCore in ostaja z njim združljiva, s portugalskimi privzetimi nastavitvami, kot so regije, nastavljene glede na položaj vozlišča.",
@@ -3473,11 +3581,23 @@
     "_seeded": "2026-11-30",
     "_source": "e451f2ca"
   },
-  "project.meshcore-ninja.desc": {
-    "value": "Katalog ekosistema MeshCore: regionalna omrežja z radijskimi nastavitvami, naprave, različice vdelane programske opreme in programska oprema. Vsebuje tudi ohišja za 3D-tisk in seznam ukazov za repetitorje.",
+  "project.dtis.desc": {
+    "value": "Omrežje 30 repetitorjev MeshCore po Nizozemski, nameščenih 10 do 208 m visoko na univerzah, visokih šolah in pri drugih partnerjih. Namešča jih SkyLab ob podpori SURF.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "7b521ff1"
+    "_seeded": "2026-12-12",
+    "_source": "18c5b4fe"
+  },
+  "project.meshcore-ninja.desc": {
+    "value": "Katalog ekosistema MeshCore: regionalna omrežja z radijskimi nastavitvami, naprave, različice vdelane programske opreme in programska oprema. Vsebuje tudi ohišja za 3D-tisk in seznam ukazov za repetitor.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "7eca93b2"
+  },
+  "project.meshcore-fuota.desc": {
+    "value": "Posodablja vdelano programsko opremo repetitorjev MeshCore prek LoRa, kar po mreži sami. Posodobitev potuje kot popravek s podpisanim manifestom. Repetitor se vrne na staro vdelano programsko opremo, ko nova 3-krat ne prestane preizkusnega zagona. Temelji na MeshCore 1.18.0.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "3d638ad5"
   },
   "guides_group_start": {
     "value": "Tvoje prvo vozlišče",
@@ -3576,10 +3696,10 @@
     "_source": "33ec7ac8"
   },
   "guides_card_resilient_desc": {
-    "value": "Nekaj moti omrežje mesh v tvoji bližini? Ugotovi, kaj je, in na repetitorju vklopi nastavitev, ki to ustavi.",
+    "value": "Nekaj moti mrežo blizu tebe? Ugotovi, kaj je, in na repetitorju vklopi nastavitev, ki to ustavi.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "a0476ea5"
+    "_seeded": "2026-12-12",
+    "_source": "8a371928"
   },
   "guides_card_filter_title": {
     "value": "Filter paketov",
@@ -3624,10 +3744,10 @@
     "_source": "a13cc6cb"
   },
   "guides_card_cli_desc": {
-    "value": "Ukazi repetitorja, vsak z opisom, kaj naredi.",
+    "value": "Ukazi repetitorja, vsak s tem, kar naredi.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "977f43d6"
+    "_seeded": "2026-12-12",
+    "_source": "a58dd107"
   },
   "firmware_card_flasher_title": {
     "value": "Naloži",
@@ -3713,6 +3833,18 @@
     "_seeded": "2026-11-02",
     "_source": "8877399e"
   },
+  "area_change_de_hh_regions": {
+    "value": "Dodaj regije, ki jim služi tvoj repetitor: HanseMesh, Hamburg in severna Nemčija. Regije de ne dodaj, ker jo repetitorji v Hamburgu blokirajo.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "0b747464"
+  },
+  "area_change_de_mv_mse_regions": {
+    "value": "Dodaj regije, ki jim služi tvoj repetitor: Nemčijo, znotraj nje Mecklenburg-Vorpommern, znotraj te pa Mecklenburgische Seenplatte in tvoj kraj.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "8d1a3ff5"
+  },
   "area_change_de_mv_regions": {
     "value": "Dodaj regije, ki jim tvoj repetitor služi, vsako znotraj tiste nad njo: Europe, Germany, Mecklenburg-Vorpommern in tvoj kraj.",
     "_ai": true,
@@ -3761,11 +3893,95 @@
     "_seeded": "2026-11-02",
     "_source": "4e3414d1"
   },
+  "area_change_es_centro_regions": {
+    "value": "Dodaj Španijo in znotraj nje osrednjo Španijo (es-centro). Osrednja Španija postane privzeta regija.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "55ad5014"
+  },
+  "area_change_path_hash_3": {
+    "value": "Uporabi 3-bajtni zgoščeni zapis poti: loči 16.7 milijona repetitorjev namesto 256.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "bfbf7981"
+  },
+  "area_change_es_centro_max": {
+    "value": "Ustavi ponavljanje paketov s poplavljanjem po 10 skokih. Privzeta vrednost vdelane programske opreme je 64.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1c86cfed"
+  },
+  "area_change_es_centro_max_advert": {
+    "value": "Najave naj potujejo največ 8 skokov, kar je privzeta vrednost vdelane programske opreme. MadMesh dovoli več kot 3 skoke, ki jih ta stran svetuje za vsak repetitor.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "65313e39"
+  },
+  "area_change_es_centro_max_unscoped": {
+    "value": "Ustavi ponavljanje paketov brez regije po 10 skokih. MadMesh dovoli več kot 1 skok, ki ga ta stran svetuje za vsak repetitor.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "43fe4b9f"
+  },
+  "area_change_zero_hop_off": {
+    "value": "Izklopi najavo, ki jo slišijo samo tvoji neposredni sosedje.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "50df9ac7"
+  },
+  "area_change_flood_advert_24": {
+    "value": "Svojo najavo s poplavljanjem pošlji vsakih 24 ur.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "6b7bd03e"
+  },
+  "area_change_es_centro_companion_region": {
+    "value": "Privzeto regijo (Default Region Scope) nastavi na es-centro. Javnemu kanalu dodeli regijo es.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "10e07232"
+  },
+  "area_change_companion_path_hash_3": {
+    "value": "Privzeto velikost zgoščenega zapisa poti nastavi na 3 bajte.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "523d4b4b"
+  },
   "area_preset": {
     "value": "Radijska prednastavitev",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "6fd605ec"
+  },
+  "area_note_es_centro": {
+    "value": "Za Comunidad de Madrid ter dele Castilla-La Mancha in Castilla y León med Sierra de Guadarrama in Montes de Toledo. Lokalna skupina je es-centro izbrala za privzeto regijo od 1. decembra 2026.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "97deda71"
+  },
+  "area_note_de_hh": {
+    "value": "Hamburg in okolica uporabljata SF7 od 6. decembra 2026. Aplikacija nima prednastavitve za Hamburg, zato izberi Netherlands: ima enake vrednosti. Pri šibki povezavi lahko namesto CR5 uporabiš CR8.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1bf184a8"
+  },
+  "area_note_de_mv_mse": {
+    "value": "MSEmesh v okrožju Mecklenburgische Seenplatte uporablja EU/UK (Narrow) brez sprememb, torej SF8. Preostali Mecklenburg-Vorpommern uporablja SF9.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "9627680c"
+  },
+  "area_note_de_mv": {
+    "value": "Mecklenburg-Vorpommern uporablja SF9 od 1. decembra 2026, ker je repetitorjev malo in so daleč narazen. Aplikacija nima prednastavitve zanj, zato izberi EU/UK (Narrow) in ročno nastavi faktor razširitve na 9.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "4e5d9cea"
+  },
+  "area_radio_preset_value": {
+    "value": "prednastavitev: {value}",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1095bf6d"
   },
   "area_note_pt_bridges": {
     "value": "Portugalska uporablja obe prednastavitvi, mostovi pa prenašajo ves promet MeshCore med njima. Za Portugal 433 potrebuješ ploščico z radiem za 433 MHz.",
@@ -4283,6 +4499,12 @@
     "_seeded": "2026-11-02",
     "_source": "3f05bbfc"
   },
+  "regions_body_flat": {
+    "value": "Regija je koda za območje. Repetitorju dodeli regije, v katerih stoji. Posreduje sporočila za vsako od njih.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "70e3951a"
+  },
   "regions_map_body": {
     "value": "Katere kode so v rabi, je odvisno od območja. Zemljevid kaže regije, ki jih uporabljajo repetitorji okoli tebe: uporabi kode svojih sosedov, sicer tvoj repetitor zavrže njihova sporočila.",
     "_ai": true,
@@ -4626,10 +4848,22 @@
     "_source": "681e1209"
   },
   "cli_build_wifi": {
-    "value": "WiFi",
+    "value": "Wi-Fi",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-12",
+    "_source": "337253f2"
+  },
+  "cli_build_screen": {
+    "value": "zaslon",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "bdbecfbb"
+  },
+  "cli_build_buzzer": {
+    "value": "brenčač",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "d17d5784"
   },
   "cli_group_operational": {
     "value": "Ponovni zagon, ponastavitev in posodobitev",
@@ -4722,10 +4956,16 @@
     "_source": "681e1209"
   },
   "cli_group_wifi": {
-    "value": "WiFi",
+    "value": "Wi-Fi",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-12",
+    "_source": "337253f2"
+  },
+  "cli_group_screen": {
+    "value": "Zaslon in brenčač",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "ca1e26ba"
   },
   "cmd_reboot_desc": {
     "value": "Takoj znova zažene vozlišče, ki ti ne pošlje odgovora. Z njim uveljaviš nastavitve, ki začnejo veljati šele po ponovnem zagonu.",
@@ -4758,10 +4998,10 @@
     "_source": "39198623"
   },
   "cmd_start_ota_desc": {
-    "value": "Zažene brezžično posodobitev vdelane programske opreme na ploščah ESP32 in nRF52, ki to podpirajo. ESP32 odpre dostopno točko WiFi, nRF52 zažene posodobitev prek Bluetooth.",
+    "value": "Zažene posodobitev vdelane programske opreme po zraku na ploščah ESP32 in nRF52, ki to podpirajo. ESP32 odpre dostopno točko Wi-Fi, nRF52 zažene posodobitev prek Bluetooth.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "69bd5985"
+    "_seeded": "2026-12-12",
+    "_source": "fc015cac"
   },
   "cmd_erase_desc": {
     "value": "Izbriše datotečni sistem vozlišča, skupaj z nastavitvami in identiteto, samo prek serijske povezave. Uporabi ga za tovarniško ponastavitev, ker tega ne moreš razveljaviti.",
@@ -4780,6 +5020,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "21526c3a"
+  },
+  "cmd_advert_loc_desc": {
+    "value": "Izbere položaj v najavah: nič, trenutni položaj GPS (share) ali shranjena lat in lon (prefs). To je ista nastavitev kot gps advert in deluje tudi na vozlišču brez GPS.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "927622d2"
   },
   "cmd_advert_zerohop_desc": {
     "value": "Pošlje najavo samo neposrednim sosedom, noben repetitor je ne posreduje naprej. Z njim najaviš vozlišče v bližini, ne da bi obremenil celotno mrežo.",
@@ -5093,6 +5339,12 @@
     "_seeded": "2026-11-02",
     "_source": "67348593"
   },
+  "cmd_ro_password_desc": {
+    "value": "Nastavi geslo, s katerim se ljudje prijavijo z dostopom samo za branje. Izpusti geslo, da izklopiš prijave samo za branje.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "807e8fe1"
+  },
   "cmd_owner_info_desc": {
     "value": "Nastavi kontaktno besedilo, ki ga drugi lahko zahtevajo od vozlišča, na primer tvoje ime. Znak | vtipkaj tam, kjer naj se začne nova vrstica.",
     "_ai": true,
@@ -5196,10 +5448,10 @@
     "_source": "b8156296"
   },
   "cmd_gps_desc": {
-    "value": "Pokaže, ali je GPS vklopljen, ali ima določen položaj in koliko satelitov vidi. Obliki on in off preklopita GPS in shranita izbiro.",
+    "value": "Pokaže, ali je GPS vklopljen, kako star je zadnji fiks in koliko satelitov je imel. Obliki on in off vklopita ali izklopita GPS in shranita izbiro.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6b7484f4"
+    "_seeded": "2026-12-12",
+    "_source": "455da595"
   },
   "cmd_gps_diag_desc": {
     "value": "Pokaže, ali je GPS vklopljen, koliko satelitov vidi in ali ima določen položaj. Uporabi ga, ko vozlišče ne dobi položaja.",
@@ -5224,6 +5476,36 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "e7bb3d85"
+  },
+  "cmd_gps_fix_desc": {
+    "value": "Pokaže položaj zadnjega fiksa GPS, njegove satelite in njegovo starost. Brez fiksa pokaže, kako dolgo GPS že išče.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "5d53a5ec"
+  },
+  "cmd_gps_once_desc": {
+    "value": "Pridobi en fiks takoj. Izklopljen GPS se zanj vklopi in nato spet izklopi. Dodaj -s, da nastaviš tudi uro po času GPS.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "ddcd693c"
+  },
+  "cmd_gps_period_desc": {
+    "value": "Nastavi, kako dolgo GPS spi med fiksi, da varčuje z energijo; z 0 ostane vklopljen. Nastavitev obdobja tudi vklopi GPS.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1ee5e4b4"
+  },
+  "cmd_gps_firstfix_desc": {
+    "value": "Nastavi, kako dolgo sme GPS iskati prvi fiks, preden zaspi do naslednjega obdobja. Z 0 išče, dokler ga ne najde.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "388ce6f2"
+  },
+  "cmd_gps_fix_stats_desc": {
+    "value": "Pokaže, koliko časa je GPS po zagonu potreboval za zadnji fiks, in najdaljši čas doslej. Šteje tudi zaporedne zagone s fiksom in brez njega.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "6010c825"
   },
   "cmd_sensor_list_desc": {
     "value": "Izpiše nastavitve po meri upravljalnika senzorjev z njihovimi vrednostmi. Dolg seznam se konča z indeksom, od katerega nadaljuješ.",
@@ -5274,10 +5556,10 @@
     "_source": "7322814d"
   },
   "cmd_bridge_channel_desc": {
-    "value": "Nastavi kanal WiFi, ki ga most ESP-NOW uporablja za svojo povezavo. Vsak most, ki komunicira s tem, potrebuje enak kanal.",
+    "value": "Nastavi kanal Wi-Fi, ki ga most ESP-NOW uporablja za povezavo. Vsak most, ki komunicira s tem, potrebuje isti kanal.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "924d978f"
+    "_seeded": "2026-12-12",
+    "_source": "fa096806"
   },
   "cmd_bridge_secret_desc": {
     "value": "Nastavi skupno skrivnost, ki šifrira pakete na mostu ESP-NOW. Enako skrivnost uporabi na vsakem mostu, ki komunicira s tem.",
@@ -5297,41 +5579,113 @@
     "_seeded": "2026-11-02",
     "_source": "82dc0ee0"
   },
-  "cmd_tz_offset_desc": {
-    "value": "Nastavi tvoj časovni pas v celih urah od UTC. Companion ga uporablja za uro na svojem zaslonu.",
+  "cmd_ble_name_desc": {
+    "value": "Nastavi ime Bluetooth, ki ga tvoj telefon vidi pri seznanjanju, po ponovnem zagonu. Izpusti ime, da se vrneš na MeshCore- in ime vozlišča.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "d2a9942a"
+    "_seeded": "2026-12-12",
+    "_source": "a82d4f85"
+  },
+  "cmd_tz_offset_desc": {
+    "value": "Nastavi tvoj časovni pas v urah od UTC, na primer 1 ali 5.5. Companion ga uporablja za uro na svojem zaslonu.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "ba9e5a1e"
   },
   "cmd_wifi_ssid_desc": {
-    "value": "Pokaže ali nastavi ime omrežja WiFi, v katero se companion poveže. Nastavi še wifi.pwd, nato za povezavo znova zaženi napravo.",
+    "value": "Pokaže ali nastavi ime omrežja Wi-Fi, ki se mu pridruži companion. Nastavi tudi wifi.pwd, nato ponovno zaženi za povezavo.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6e53eb6a"
+    "_seeded": "2026-12-12",
+    "_source": "0191acaf"
   },
   "cmd_wifi_pwd_desc": {
-    "value": "Pokaže ali nastavi geslo omrežja WiFi, za uveljavitev znova zaženi napravo. Prebere ga lahko tudi stik, ki mu dovoliš pošiljanje ukazov.",
+    "value": "Pokaže ali nastavi geslo omrežja Wi-Fi; ponovno zaženi, da ga uveljaviš. Prebere ga lahko tudi stik, ki mu dovoliš pošiljanje ukazov.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "15b5453a"
+    "_seeded": "2026-12-12",
+    "_source": "7f2ba41d"
   },
   "cmd_wifi_enabled_desc": {
-    "value": "Z 1 vklopi WiFi, z 0 ga izklopi, po ponovnem zagonu. Brez imena omrežja companion ne zažene WiFi.",
+    "value": "Vklopi Wi-Fi z 1 ali ga izklopi z 0, po ponovnem zagonu. Brez imena omrežja companion ne zažene Wi-Fi.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "7dbbf8f1"
+    "_seeded": "2026-12-12",
+    "_source": "119b49e7"
   },
   "cmd_wifi_clear_desc": {
-    "value": "S companiona odstrani ime in geslo omrežja WiFi. Za uveljavitev spremembe znova zaženi napravo.",
+    "value": "Odstrani ime in geslo omrežja Wi-Fi s companiona. Ponovno zaženi, da uveljaviš spremembo.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "29938727"
+    "_seeded": "2026-12-12",
+    "_source": "1b68ba6d"
   },
   "cmd_wifi_status_desc": {
-    "value": "Pokaže, ali je companion povezan z WiFi, in njegov naslov IP v tvojem omrežju. Companion na tem naslovu sprejema povezave aplikacije, vrata 5000.",
+    "value": "Pokaže, ali je companion povezan z Wi-Fi, in njegov naslov IP v tvojem omrežju. Companion na tem naslovu sprejema povezave iz aplikacije, na vratih 5000.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "38894245"
+    "_seeded": "2026-12-12",
+    "_source": "96529ac0"
+  },
+  "cmd_buzzer_desc": {
+    "value": "Vklopi ali izklopi brenčač companiona. To je ista nastavitev kot stikalo za brenčač na zaslonu plošče.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "14db9bb6"
+  },
+  "cmd_ui_show_clock_desc": {
+    "value": "Pokaže uro na zaslonu companiona. Najprej nastavi svoj časovni pas s tz.offset.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "323d607b"
+  },
+  "cmd_ui_auto_off_delay_desc": {
+    "value": "Nastavi, po koliko sekundah se zaslon izklopi. Z 0 ostane zaslon vklopljen.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "343053d7"
+  },
+  "cmd_ui_auto_off_blank_desc": {
+    "value": "Počisti zaslon e-ink, ko se izklopi, in uspava njegov krmilnik. Z 0 ostane zadnja slika, z ikono spanja čez baterijo.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "c64b5004"
+  },
+  "cmd_ui_auto_off_keep_msgs_desc": {
+    "value": "Pusti predogled sporočila na zaslonu e-ink, ko se izklopi. Učinkuje samo, ko je ui.auto_off_blank 1.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "be6e778c"
+  },
+  "cmd_ui_max_partial_desc": {
+    "value": "Nastavi, po koliko delnih osvežitvah zaslon e-ink izriše sliko v celoti. Uporabi ga, ko se slika pogosto trga; velja ob naslednjem prebujanju zaslona.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1db89446"
+  },
+  "cmd_ui_backlight_delay_desc": {
+    "value": "Nastavi, koliko sekund ostane osvetlitev vklopljena, ko se prižge. Uporabi -1, da ostane vklopljena, in -2, da ostane izklopljena.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "69a4723a"
+  },
+  "cmd_ui_backlight_on_keys_desc": {
+    "value": "Prižge osvetlitev, ko pritisneš tipko. Plošča z gumbom za osvetlitev začne pri 0.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "45d6198c"
+  },
+  "cmd_ui_backlight_on_msgs_desc": {
+    "value": "Prižge osvetlitev, ko prispe sporočilo.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "936b5c91"
+  },
+  "cmd_ui_nd_name_desc": {
+    "value": "Pokaže imena na zaslonu za odkrivanje vozlišč; z 0 pokaže začetek vsakega javnega ključa. Z imeni zaslon ne more vedno prikazati obeh vrednosti signala.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "67f2cc00"
+  },
+  "cmd_ui_gps_action_desc": {
+    "value": "Izbere, kaj naredi tipka GPS na zaslonu: toggle vklopi in izklopi GPS, once pridobi en fiks. Plošča s stikalom GPS začne pri once.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "d4c1db5f"
   },
   "keygen_find_title": {
     "value": "1. Poišči prosto predpono",
@@ -5556,16 +5910,40 @@
     "_source": "2b7ffced"
   },
   "guides_card_support_title": {
-    "value": "Odpravi težavo",
+    "value": "Pomoč",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-12",
+    "_source": "b79cac92"
   },
   "guides_card_support_desc": {
-    "value": "Ni vozlišč, izgubljena sporočila, Bluetooth, zemljevid ali flasher: vzrok in rešitev.",
+    "value": "Odpravi težavo, na primer ni vozlišč ali izgubljena sporočila, ali izvedi, kako dodaš stik ali dosežeš repetitor.",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "23c9d6dc"
+    "_seeded": "2026-12-12",
+    "_source": "cb5d84b0"
+  },
+  "guides_card_room_server_title": {
+    "value": "Nastavi sobni strežnik",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "f009824a"
+  },
+  "guides_card_room_server_desc": {
+    "value": "Oglasna deska za tvoje območje: ljudje, ki so bili izven dosega, dobijo zamujene objave.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "e572565b"
+  },
+  "guides_card_without_a_repeater_title": {
+    "value": "Sporočila brez repetitorja",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "89263373"
+  },
+  "guides_card_without_a_repeater_desc": {
+    "value": "Za skupino na pohodu, čolnu ali festivalskem prostoru: kaj deluje v neposrednem dosegu in kako seči dlje.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "59e5bc68"
   },
   "ch_count_one": {
     "value": "1 kanal, slišan v državi {country}.",
@@ -6005,6 +6383,48 @@
     "_seeded": "2026-11-02",
     "_source": "8bc96136"
   },
+  "release.v1-19-0.1": {
+    "value": "Repetitor ali senzor lahko dobi geslo samo za branje z set ro.password. Gesla za skrbnika, gosta in samo za branje se morajo zdaj med seboj razlikovati.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "843357ec"
+  },
+  "release.v1-19-0.2": {
+    "value": "GPS lahko varčuje z energijo: gps period ga zbuja v intervalih, gps once pridobi en fiks. Ukaze GPS sprejema tudi companion.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "576d9177"
+  },
+  "release.v1-19-0.3": {
+    "value": "Companion dobi ukaze za ime Bluetooth, brenčač, odčitek baterije in nastavitve zaslona.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "5a460e45"
+  },
+  "release.v1-19-0.4": {
+    "value": "Repetitor pošilja odčitke senzorjev vsakomur, ki se nanje naroči, kot je to že delal senzor. Senzor lahko tudi sporoči, da se je premaknil.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "51695515"
+  },
+  "release.v1-19-0.5": {
+    "value": "Companion z zaslonom dobi uro, ki ustreza majhnim zaslonom, in zaklep krmilne palice z dvojnim pritiskom v meniju. Pred fiksom GPS ne prikaže koordinat.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "27d5a496"
+  },
+  "release.v1-19-0.6": {
+    "value": "Nove plošče: Heltec MeshPocket V2 in RC52, DFRobot LoRaWAN ESP32-S3 ter Raspberry Pi Pico 2 W.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "0254b8d1"
+  },
+  "release.v1-19-0.7": {
+    "value": "Popravljeno: serijska povezava USB na Xiao ESP32-S3 Wio in čip ure na Thinknode M6. Skrbnik ne izgubi več dostopa, ko ima vozlišče največje število skrbnikov.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "585dde22"
+  },
   "release.v1-18-0.1": {
     "value": "Tvoja spremljevalna naprava dobi ukazno vrstico: v aplikaciji, različice 1.50 ali novejši, odpri Command Line. Stik, ki mu daš dovoljenje Remote CLI, ji lahko pošilja ukaze prek mreže.",
     "_ai": true,
@@ -6036,10 +6456,10 @@
     "_source": "1355f413"
   },
   "release.v1-18-0.6": {
-    "value": "Vdelana programska oprema za spremljevalno napravo Bluetooth na več ploščicah podpira tudi WiFi, med njimi Heltec, Wireless Paper, RAK in Xiao S3; nastavi ga v aplikaciji.",
+    "value": "Vdelana programska oprema companion za Bluetooth podpira tudi Wi-Fi na več ploščah, med njimi Heltec, Wireless Paper, RAK in Xiao S3; nastavi ga v aplikaciji.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "0d070c73"
+    "_seeded": "2026-12-12",
+    "_source": "b8c6f1bf"
   },
   "release.v1-17-1.1": {
     "value": "Na ploščicah z zunanjim ojačevalnikom se nastavitev ojačenja sprejema zdaj shrani. Po posodobitvi na repetitorju preveri radio.fem.rxgain in radio.rxgain.",
@@ -6756,16 +7176,28 @@
     "_source": "e6dbc0b0"
   },
   "menu_support": {
-    "value": "Odpravi težavo",
+    "value": "Pomoč",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-12",
+    "_source": "b79cac92"
   },
   "menu_support_sub": {
-    "value": "Vzrok in rešitev za vsako težavo",
+    "value": "Odpravi težavo ali izvedi, kako",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "a2b02b6f"
+    "_seeded": "2026-12-12",
+    "_source": "453411a2"
+  },
+  "menu_apps": {
+    "value": "Aplikacije MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1fea7973"
+  },
+  "menu_apps_sub": {
+    "value": "Za telefon, računalnik ali brskalnik",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "b553bccc"
   },
   "menu_fw_console": {
     "value": "Serijska konzola",
@@ -6910,6 +7342,30 @@
     "_ai": true,
     "_seeded": "2026-11-21",
     "_source": "29c34a2e"
+  },
+  "menu_guide_room_server": {
+    "value": "Sobni strežnik",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "68b91cc5"
+  },
+  "menu_guide_room_server_sub": {
+    "value": "Oglasna deska za tvoje območje",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "bf7976fe"
+  },
+  "menu_guide_without_repeater": {
+    "value": "Brez repetitorja",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "e35bef65"
+  },
+  "menu_guide_without_repeater_sub": {
+    "value": "S skupino na pohodu ali čolnu",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "fbb03002"
   },
   "menu_guide_resilient": {
     "value": "Naredi mrežo odporno",

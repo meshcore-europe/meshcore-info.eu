@@ -5,11 +5,11 @@ description: Gör en ESP32-repeater till en MeshCore-observer med DMC:s observer
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7b9a9320'
-  seeded: '2026-10-31'
+  source_hash: '81677637'
+  seeded: '2026-12-12'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '0ccd4a85', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '602a1021']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', '49ad02ce', '19b33688', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', 'f6131e02', '99dc83fb']
+  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 En observer är en nod som också rapporterar det den hör över MQTT, via
@@ -28,16 +28,17 @@ från firmwarens källkod i bygget `32dd8ad` från 19 oktober 2026.
 
 ## Det här behöver du {#need}
 
-- Ett ESP32-kort med Wi-Fi, till exempel Heltec V3 eller V4, LilyGo T3S3 eller
-  Xiao S3. [Releasen](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
-  listar alla kort. nRF52-kort som RAK4631 saknar Wi-Fi.
+- Ett ESP32-kort med Wi-Fi, till exempel en Heltec V3 eller V4, en LilyGo T3S3 eller en
+  Xiao S3. I [releasen](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
+  finns alla kort listade. nRF52-kort som RAK4631 har inget Wi-Fi.
 - Ett Wi-Fi-nät på 2.4 GHz där kortet står.
-- En USB-kabel för data, och Chrome, Edge eller Opera på datorn.
+- En USB-datakabel och Chrome, Edge eller Opera på datorn.
 - Flygplatskoden närmast din nod, 3 bokstäver som `AMS` eller `BRU`.
-  Med den vet brokrarna (servrarna som tar emot dina rapporter) vilket område
-  din observer finns i.
+  Den talar om för brokerna (servrarna som tar emot dina rapporter) vilket område
+  din observer finns i. Koden ändrar inte vilka meddelanden din nod
+  skickar vidare. Det gör [regioner](/guides/settings/#traffic).
 
-Har du inget Wi-Fi där repeatern står, men en dator bredvid den?
+Inget Wi-Fi där din repeater står, men en dator bredvid?
 [Bygg en bryggkonfiguration](/guides/mctomqtt/) i stället.
 
 ## Flasha firmwaren {#flash}
@@ -138,7 +139,7 @@ Skriv `get mqtt.status`. Varje plats visar sin status:
 - `disc`: inte ansluten än. Kontrollera ditt Wi-Fi med `get wifi.status`.
 - `fail`: platsen misslyckades 7 gånger i rad, under ungefär 20 minuter, och
   försöker nu en gång var 30:e minut. Kontrollera brokerns adress och inloggning.
-- `inactive`: kortet har inte plats för den här platsen. Se
+- `inactive`: kortet har inte utrymme för den här platsen. Se
   [Broker-platser](#brokers).
 
 Leta sedan efter din repeaters namn på

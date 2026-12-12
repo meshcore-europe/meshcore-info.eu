@@ -6,11 +6,11 @@ description: Vytvoř si v prohlížeči klíč pro MeshCore s prefixem, který s
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '009b5708'
-  seeded: '2026-10-31'
+  source_hash: '6377a717'
+  seeded: '2026-12-12'
   fields: {title: 'e798fa1b', lead: 'a855fdb1', description: 'e2c1d5de'}
-  sections: ['009b5708']
-  blocks: ['843e44ff', '2586eaae']
+  sections: ['6377a717']
+  blocks: ['843e44ff', '3fd0fb04']
 ---
 
 Repeater předává zprávy dál pro všechny ve svém okolí. MeshCore v cestě
@@ -19,7 +19,6 @@ Když má repeater poblíž tebe stejný prefix, z cesty nepoznáš, který z ni
 zprávu předal. MeshCore volí klíč náhodně. Tady si vytvoříš klíč s prefixem,
 který chceš.
 
-Použij 2 bajty. Dne 13. října 2026 zaznamenal [MeshCore Analyzer](https://meshcore-analyzer.eu/)
-v Evropě každý 1bajtový prefix u více repeaterů. Kolik bajtů z každého prefixu
-se zapíše do cesty, určuje velikost hashe cesty. Tu nastavuje odesílatel, viz
-[příkazy CLI](/guides/cli/).
+Zvol si 2bajtový prefix. Dne 13. října 2026 zjistil [MeshCore Analyzer](https://meshcore-analyzer.eu/),
+že v Evropě každý 1bajtový prefix sdílí více uzlů. Velikost hashe cesty (nastavení
+odesílatele) určuje, kolik bajtů z každého prefixu přijde do cesty. Viz [příkazy CLI](/guides/cli/).

@@ -43,7 +43,7 @@ winkellinks of tracking.
 - Zoek de [lokale groep](/community/) bij jou in de buurt, of voeg je eigen groep toe.
 - Voeg de instellingen die in jouw gebied in gebruik zijn toe aan [Aanbevolen instellingen](/guides/settings/).
 - Verbeter alles op de site, net als bij een wiki. Een vrijwilliger controleert elke wijziging
-  voordat die op de site verschijnt. Op [Bijdragen](/contribute/) lees je hoe, met of
+  voordat die op de site verschijnt. Op [Meedoen](/contribute/) lees je hoe, met of
   zonder GitHub-account.
 
 **Waarom dit belangrijk is.** Overal in Europa draaien communities naast elkaar MeshCore.
@@ -51,7 +51,7 @@ Met de juiste instellingen vormen hun meshes samen één mesh.
 
 ## Logo, afbeeldingen en video's {#press-kit}
 
-In de [Promo- & perskit](/press-kit/) vind je het logo, de afbeeldingen en de
+In de [promo- en perskit](/press-kit/) vind je het logo, de afbeeldingen en de
 lanceringsvideo's. Gebruik ze in nieuws en berichten, en noem meshcore-info.eu als bron.
 
 ## De beloftes {#promises}

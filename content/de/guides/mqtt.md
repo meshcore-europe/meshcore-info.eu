@@ -1,22 +1,22 @@
 ---
 title: MQTT auf deinem Observer
-lead: Dein Repeater meldet über WLAN an den MeshCore Analyzer, was er hört. Nachrichten leitet er weiter wie bisher.
+lead: Dein Repeater meldet über WLAN an den MeshCore Analyzer, was er hört. Nachrichten gibt er weiter wie bisher.
 description: Mach aus einem ESP32-Repeater einen MeshCore-Observer mit der DMC-Observer-Firmware. Du flashst sie, stellst WLAN und deinen Flughafencode ein, wählst die Broker und prüfst, ob sie an den MeshCore Analyzer meldet.
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7b9a9320'
-  seeded: '2026-10-31'
+  source_hash: '81677637'
+  seeded: '2026-12-12'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '0ccd4a85', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '602a1021']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', '49ad02ce', '19b33688', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', 'f6131e02', '99dc83fb']
+  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Ein Observer ist ein Knoten, der zusätzlich per MQTT über WLAN meldet, was er
 hört. Jeder Observer zeigt etwas mehr vom Mesh im
 [MeshCore Analyzer](https://meshcore-analyzer.eu/) und auf den
 [Abdeckungskarten](/map/). In dieser Anleitung machst du aus einem Repeater
-(einem Knoten, der Nachrichten weiterleitet) einen Observer. Er leitet
+(einem Knoten, der Nachrichten weitergibt) einen Observer. Er gibt
 weiterhin weiter, und die Meldung geht nur in eine Richtung: Nichts kommt
 zurück ins Mesh.
 
@@ -29,16 +29,17 @@ stammen aus dem Quellcode der Firmware, Build `32dd8ad` vom 19. Oktober 2026.
 
 ## Was du brauchst {#need}
 
-- Ein ESP32-Board mit WLAN, zum Beispiel ein Heltec V3 oder V4, ein LilyGo T3S3
-  oder ein Xiao S3. Das [Release](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
-  nennt alle Boards. nRF52-Boards wie das RAK4631 haben kein WLAN.
-- Ein 2.4-GHz-WLAN dort, wo das Board steht.
+- Ein ESP32-Board mit WLAN, zum Beispiel ein Heltec V3 oder V4, ein LilyGo T3S3 oder ein
+  Xiao S3. Das [Release](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
+  listet alle Boards auf. nRF52-Boards wie das RAK4631 haben kein WLAN.
+- Ein WLAN mit 2.4 GHz dort, wo das Board steht.
 - Ein USB-Datenkabel und Chrome, Edge oder Opera auf deinem Computer.
-- Den Flughafencode, der deinem Knoten am nächsten liegt: 3 Buchstaben wie
-  `AMS` oder `BRU`. Er sagt den Brokern (den Servern, die deine Meldungen
-  empfangen), in welchem Gebiet dein Observer steht.
+- Der Code des Flughafens, der deinem Knoten am nächsten liegt: 3 Buchstaben wie `AMS` oder `BRU`.
+  Er zeigt den Brokern (den Servern, die deine Meldungen empfangen), in welchem Gebiet
+  dein Observer steht. Der Code ändert nicht, welche Nachrichten dein Knoten
+  weitergibt. Das legen [Regionen](/guides/settings/#traffic) fest.
 
-Am Standort deines Repeaters gibt es kein WLAN, aber einen Computer daneben?
+Kein WLAN dort, wo dein Repeater steht, aber ein Computer daneben?
 [Erstelle stattdessen eine Bridge-Konfiguration](/guides/mctomqtt/).
 
 ## Firmware flashen {#flash}
@@ -52,7 +53,7 @@ Standard-MeshCore. Die Observer-Firmware bekommst du über den Flasher in der
    auch die Partitionstabelle. Das App-Update behält den vorhandenen Inhalt
    und ist für spätere Updates gedacht.
 3. Richte deinen Repeater wie gewohnt ein: Name, Funk-Preset und
-   Admin-Passwort, wie in der [Repeater-Anleitung](/repeater-guide/#config).
+   Admin-Passwort, wie im [Repeater-Leitfaden](/repeater-guide/#config).
 
 Diese Firmware ist der **dev**-Build. Wenn du `ota update` eingibst, holt sie
 das Update aus dem dev-Kanal. Im stable-Kanal liegt noch 1.17.1, also bleib
@@ -137,9 +138,9 @@ Gib `get mqtt.status` ein. Zu jedem Slot siehst du den Zustand:
 - `ok`: verbunden.
 - `wait`: Dem Slot fehlt eine Einstellung, etwa der Flughafencode.
 - `disc`: noch nicht verbunden. Prüf dein WLAN mit `get wifi.status`.
-- `fail`: Der Slot ist 7-mal hintereinander gescheitert, über etwa 20 Minuten,
-  und versucht es jetzt einmal alle 30 Minuten. Prüf Adresse und Zugangsdaten
-  des Brokers.
+- `fail`: Der Slot ist innerhalb von etwa 20 Minuten 7 Mal hintereinander
+  gescheitert. Jetzt versucht er es alle 30 Minuten einmal. Prüf Adresse und
+  Anmeldedaten des Brokers.
 - `inactive`: Das Board hat keinen Platz für diesen Slot. Siehe
   [Broker-Slots](#brokers).
 

@@ -1,22 +1,19 @@
 ---
 title: Kaj je MeshCore?
 lead: MeshCore pošilja besedilna sporočila po radiu, od vozlišča do vozlišča. Ne potrebuješ interneta ali naročnine.
-description: 'Kaj MeshCore je in česa ne: vrste vozlišč, usmerjanje, šifriranje in pas 868 MHz.'
-eyebrow: MeshCore v1.18.0
+description: MeshCore pošilja besedilna sporočila po radiu LoRa, od vozlišča do vozlišča, brez interneta ali naročnine. Vrste vozlišč, usmerjanje, šifriranje in pas 868 MHz.
+eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '70b86ac3'
-  seeded: '2026-11-11'
-  fields: {title: '06eda66b', lead: 'c0174569', description: 'c2255f49', eyebrow: '8610c822'}
-  sections: ['aa768ac3', '9e1e2d85', '0a55792c', 'c3de803d', '493b444f', '429f699c', 'f8008f48', 'd516c212', '0894fe81']
-  blocks: ['c3c9c568', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', 'd1df283f', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', 'd5a92bbf', 'b44d4637', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', '5d796ffb', '1a490368', 'f0dd237f', '053d85bc', '02f1fe2f', 'e6b5b258']
+  source_hash: 'd21293b4'
+  seeded: '2026-12-12'
+  fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
-MeshCore je brezplačna programska oprema za majhne radie LoRa. LoRa je radijska tehnika,
-ki z zelo malo energije pošilja malo podatkov daleč. Radiu z MeshCore
-pravimo *vozlišče*. Povežeš ga z aplikacijo na telefonu ali prenosniku, nekateri pa imajo
-svoj zaslon in tipkovnico. Tako pošiljaš besedilo ljudem, ki so kilometre stran. Vmes ni stolpa, usmerjevalnika ali ponudnika.
+MeshCore je brezplačna programska oprema za majhne radijske naprave LoRa. LoRa je radijska tehnika, ki z zelo malo energije pošilja majhne količine podatkov na velike razdalje. Radijski napravi z MeshCore pravimo *vozlišče*. Seznaniš ga z aplikacijo na telefonu ali prenosniku ali pa uporabiš njegov lasten zaslon in tipkovnico. Tako pošiljaš besedilo ljudem, ki so kilometre daleč. Vmes ni nobene bazne postaje, usmerjevalnika ali ponudnika.
 
 Programska oprema je odprtokodna, razvoj poteka na
 [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore) pod licenco
@@ -63,7 +60,7 @@ skupnosti. Mreža seže tako daleč, kot sežejo njihovi repetitorji.
 
 ## 3 vrste vozlišč {#roles}
 
-Vrsto vozlišča izbereš, ko nanj naložiš programsko opremo. Tvoje prvo vozlišče je spremljevalec.
+Vrsto vozlišča izbereš, ko nanj naložiš vdelano programsko opremo. Tvoje prvo vozlišče je companion.
 
 **Spremljevalec.** Tvoj lastni radio. Z aplikacijo MeshCore na telefonu ali
 prenosniku ga povežeš prek povezave Bluetooth ali USB, nekateri pa imajo svoj zaslon in
@@ -88,15 +85,29 @@ se predstavi z *oznanilom*: to je podpisan paket z njegovim imenom in, če tako
 izbereš, položajem. Nekdo se pojavi med tvojimi stiki, ko te doseže eno od njegovih
 oznanil ali ko skeniraš njegovo kodo QR. V aplikaciji je gumb, s katerim pošlješ svoje.
 
-Tvoje prvo sporočilo stiku se razširi s *poplavljanjem*. Vsak repetitor, ki ga
-sliši, ga enkrat posreduje in na poti doda svoj kratki ID. Odgovor prinese ta
-seznam ID-jev nazaj. Od takrat naprej tvoja sporočila temu stiku sledijo zabeleženi
-poti in oddajajo le repetitorji na njej. Ko se pot prekine, aplikacija spet
-uporabi poplavljanje.
+Prvo sporočilo stiku pošlješ s *poplavljanjem*. Vsak repetitor, ki ga sliši,
+ga enkrat posreduje naprej in mu spotoma doda svojo kratko oznako. Odgovor
+prinese ta seznam oznak nazaj. Od tedaj tvoja sporočila temu stiku potujejo po
+zapisani poti in oddajajo le repetitorji na njej. Ko se pot prekine, aplikacija
+spet uporabi poplavljanje. Vsaka smer ima svojo pot, zato lahko tvoja sporočila
+in odgovori potujejo prek različnih repetitorjev.
 
-Sporočila za kanal nimajo enega samega naslova, zato se vedno širijo s poplavljanjem.
+Prejemnik potrdi vsako neposredno sporočilo. Pri prvem sporočilu potrdilo potuje
+skupaj s potjo in se vrne s poplavljanjem. Pozneje se vrne po tej poti. Tvoja
+aplikacija označi sporočilo kot prispelo šele, ko potrdilo pride do tebe. Sogovornik
+ga je torej morda že prebral, tvoja aplikacija pa še čaka. V tem primeru
+se je potrdilo izgubilo ali pa je bil signal v povratni smeri prešibek.
+
+Najave pri usmerjanju nimajo nobene vloge. Repetitorji posredujejo poplavljanje in sledijo potem,
+čeprav niso slišali niti ene najave. Najava ali koda QR te le doda
+med stike druge osebe. Ta potrebuje tvoj javni ključ, da ti lahko pošlje neposredno sporočilo.
+
+Sporočila v kanal nimajo enega naslova, zato vedno potujejo s poplavljanjem. Nihče
+jih ne potrdi: ne vidiš, kdo je sporočilo prejel, vozlišče zunaj dosega pa ga
+zamudi za vedno. Objave za pozneje hrani le [sobni strežnik](#roles).
+
 Repetitorji si zapomnijo, kaj so nedavno posredovali, in zavržejo kopije, ki
-pridejo znova po drugi poti. Sporočilo lahko prečka do 64 repetitorjev oziroma 32, kjer prednastavitev uporablja 2-bajtne
+ponovno prispejo po drugi poti. Sporočilo lahko prečka največ 64 repetitorjev oziroma 32, če prednastavitev uporablja 2-bajtne
 ID-je.
 
 ## Šifriranje in zasebnost {#encryption}
@@ -112,6 +123,10 @@ Kanali so šifrirani s skupnim ključem, zato jih lahko bere tisti, ki ima ta kl
   Pridruži se jim lahko vsak, ki pozna ime, zato jih prav tako obravnavaj kot javne.
 - **Zasebni kanali** uporabljajo naključen ključ, ki ga deliš sam, na primer
   v obliki kode QR.
+
+Ime pošiljatelja v sporočilu na kanalu je navadno besedilo. Nihče ga ne preverja,
+zato lahko vsak, ki ima ključ, piše pod poljubnim imenom. Neposredno sporočilo
+je podpisano s ključem pošiljatelja, zato tam veš, kdo ga je napisal.
 
 Oznanila so podpisana, niso pa šifrirana. Ime tvojega vozlišča in njegov položaj,
 če ga deliš, vidijo vsi v dosegu. Izberi ime, ki ne pove več, kot želiš.
@@ -131,56 +146,63 @@ slišijo. Nekatere države in regije uporabljajo različico: katero, ve tvoja
 
 ## Za kaj ga ljudje uporabljajo {#uses}
 
-- Komunikacija na pohodih, na morju in na festivalih, kjer je mobilno omrežje
-  preobremenjeno ali ga ni.
-- Rezervni kanal za družino ali sosede, ko odpove elektrika ali mobilno
-  omrežje.
-- Rezerva za lokalne oblasti, ko odpovejo njihova običajna omrežja.
-- Lokalni klepet na radiih, ki so v lasti ljudi samih.
-- Povezava ekipe za iskanje in reševanje tam, kjer ni mobilnega omrežja.
-  MeshCore SAR, skupnostna aplikacija na strani [Projekti](/projects/), doda
-  zemljevide in deljene lokacije.
-- Preverjanje oddaljene lokacije z doma. Repetitorji in senzorska vozlišča ti na
-  zahtevo sporočijo napetost baterije in druge meritve.
-- Spremljanje senzorja. Na senzorskem vozlišču teče vdelana programska oprema
-  MeshCore za meritve. Hrani zgodovino napetosti svoje baterije. Če se prijaviš
+- Ohranjanje stika na pohodih, na morju in na festivalih, kjer je mobilno omrežje
+  preobremenjeno ali ga ni. To deluje tudi
+  [brez repetitorja](/guides/without-a-repeater/).
+- Rezervni kanal za družino ali sosede, ko izpade elektrika ali mobilno
+  omrežje. 28. aprila 2025 sta Španija in Portugalska ostali brez elektrike,
+  ponekod do 20 ur.
+- Rezervna povezava za lokalne oblasti, ko njihova običajna omrežja odpovejo. V
+  Amsterdamu sta [Waag in mestna občina](https://waag.org/en/project/nodenet/)
+  to preizkušala od decembra 2025 do maja 2026, s 30 vozlišči MeshCore, ki
+  so jih prebivalci hranili doma.
+  V pokrajini Drenthe sta [varnostna regija in 2 podjetji](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/)
+  za preizkus postavila repetitor na televizijski stolp v Hoogersmildu.
+- Lokalni klepet na radijskih postajah, ki jih imajo ljudje v lasti.
+- Ohranjanje stika z ekipo za iskanje in reševanje tam, kjer ni mobilnega omrežja.
+  MeshCore SAR, aplikacija skupnosti na strani [Projekti](/projects/), doda
+  zemljevide in deljene položaje.
+- Preverjanje oddaljene lokacije od doma. Repetitorji in senzorska vozlišča
+  na tvojo zahtevo sporočijo napetost baterije in druge meritve.
+- Spremljanje senzorja. Senzorsko vozlišče poganja vdelano programsko opremo
+  MeshCore za merjenje. Hrani zgodovino napetosti svoje baterije. Če se prijaviš
   kot skrbnik, te opozori, ko je baterija skoraj prazna. Opozorila za druge
-  meritve dodaš s svojo kodo.
-- Vklop in izklop nečesa na daljavo, na primer črpalke. To dodaš v vdelano
-  programsko opremo senzorja s svojo kodo.
+  meritve dodaš z lastno kodo.
+- Vklapljanje nečesa na daljavo, na primer črpalke. To dodaš v vdelano
+  programsko opremo senzorja z lastno kodo.
 - Eksperimentiranje z radiem, antenami, sončno energijo in odprtokodno
   programsko opremo.
 
 Nekatere oblasti gradijo ali preizkušajo rezervni sistem na osnovi MeshCore. Te primere smo preverili novembra 2026.
 
-- Ciklon Gabrielle je v regiji Tairāwhiti na Novi Zelandiji prekinil vse komunikacijske povezave.
-  Septembra 2025 je regijska služba za izredne razmere MeshCore uvrstila med
-  [vsaj 6 rezervnih načinov komunikacije](https://www.scoop.co.nz/stories/AK2509/S00669.htm).
-  Kot hrbtenico je gradila tudi repetitorje na sončni pogon.
+- Ciklon Gabrielle je v Tairāwhitiju na Novi Zelandiji prekinil vse komunikacije.
+  Septembra 2025 je regijska služba za zaščito in reševanje uvrstila MeshCore
+  [med vsaj 6 rezervnih načinov za komunikacijo](https://www.scoop.co.nz/stories/AK2509/S00669.htm).
+  Za hrbtenico je gradila tudi repetitorje na sončno energijo.
 - Nemško okrožje Bad Kissingen
-  [gradi besedilno mrežo na osnovi MeshCore](https://www.landkreis-badkissingen.de/wirtschaft/digitalisierung/kommunikationsnetze/index.html)
-  za organe oblasti, reševalne službe in objekte kritične infrastrukture. Najprej se povežejo
+  [gradi besedilno omrežje na osnovi MeshCore](https://www.landkreis-badkissingen.de/wirtschaft/digitalisierung/kommunikationsnetze/index.html)
+  za oblasti, reševalne službe in kritične objekte. Prvi se povežejo
   gasilski domovi.
-- Občinski svet mesta Hilversum na Nizozemskem je
+- Občinski svet Hilversuma na Nizozemskem je
   [s 34 glasovi proti 1 podprl preizkus](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien)
   z repetitorjem na stolpu mestne hiše. Občina
   [ga bo ocenila jeseni 2027](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/).
-- Dve nizozemski varnostni regiji, ki organizirata odziv na krizo,
-  preizkušata MeshCore:
+- 2 nizozemski varnostni regiji, ki organizirata odziv na krize, preizkušata
+  MeshCore:
   [Južni Limburg](https://nos.nl/nieuwsuur/artikel/2607176-communicatie-hulpdiensten-valt-uit-bij-lange-stroomstoring-oplossing-niet-in-zicht)
   in [Drenthe](https://www.rtvdrenthe.nl/nieuws/18438486/hackerspace-drenthe-werkt-aan-een-noodnetwerk-voor-de-provincie).
-  V regiji Drenthe pravijo, da je še prezgodaj reči, kako ali kdaj bi ga lahko uporabili.
-- V kraju Dalfsen, prav tako na Nizozemskem, prostovoljci
-  [izvajajo pilotni projekt skupaj z občinami](https://noodnetoverijssel.nl/).
-  Najprej uporabljajo govorne radijske zveze, MeshCore pa kot drugo plast za besedilna sporočila.
+  Drenthe meni, da je še prezgodaj reči, kako ali kdaj bi ga lahko uporabila.
+- V Dalfsnu, prav tako na Nizozemskem, prostovoljci
+  [skupaj z občinami izvajajo pilotni projekt](https://noodnetoverijssel.nl/).
+  Najprej uporabljajo govorne radijske zveze, MeshCore pa kot drugo plast za besedilo.
 
 Nihče ne ve, ali mreža v tvoji bližini deluje v sili.
 
 ## Od kod so podatki {#data}
 
-Iskanje na strani [lokalne skupine](/community/) najde kraj s pomočjo kopije
-brezplačnih seznamov krajev in poštnih številk [GeoNames](https://www.geonames.org/),
+Iskanje na strani [lokalne skupine](/community/) išče kraje v kopiji
+prostih seznamov krajev in poštnih številk iz [GeoNames](https://www.geonames.org/),
 ki so na voljo pod licenco
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Kopija je na
-tem spletnem mestu. Tvoje iskanje nikoli ne zapusti tvoje naprave in na GeoNames ne gre
-nobena zahteva.
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Kopija je shranjena na
+tej spletni strani. Tvoje iskanje nikoli ne zapusti tvoje naprave in GeoNames ne prejme nobene
+zahteve.

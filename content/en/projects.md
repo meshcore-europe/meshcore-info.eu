@@ -2,7 +2,7 @@
 title: "Projects"
 layout: projects
 lead: "What one community builds, the others can use: apps, tools, bridges, libraries, firmware, hardware and documentation."
-description: "MeshCore community projects: apps, analyzers, MQTT and Home Assistant bridges, libraries, firmware forks and hardware designs."
+description: "MeshCore community projects: apps, analysers, MQTT and Home Assistant bridges, libraries, firmware forks and hardware designs."
 ---
 
 Every project links to its code or, when the code is not public, to its site. A licence shows when the

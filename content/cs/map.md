@@ -2,15 +2,15 @@
 title: Mapy pokrytí
 layout: map
 lead: Podívej se, kam mesh dosáhne, kde jsou uzly a jak putují zprávy. Tyto mapy provozují komunity po celé Evropě.
-description: Živé mapy MeshCore, mapy pokrytí a analyzátory paketů pro Evropu i jednotlivé země.
+description: 'Živé mapy MeshCore, mapy pokrytí a analyzátory paketů pro Evropu i jednotlivé země: podívej se na uzly ve svém okolí a kam mesh dosáhne.'
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '24bfdf6b'
-  seeded: '2026-11-04'
-  fields: {title: '4b9f20a0', lead: 'fedb89bb', description: 'b5719f82'}
-  sections: ['24bfdf6b']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '70c417f2', '9fef7e16']
+  source_hash: '6063c41f'
+  seeded: '2026-12-12'
+  fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
+  sections: ['6063c41f']
+  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
 Uzel se na těchto mapách objeví, když ho jeho majitel zveřejní. Nebo když ho
@@ -26,7 +26,7 @@ kopie, která dorazila první. Ostatní kopie se nezaznamenávají.
 Vypadá trasa na mapě nepravděpodobně? Prověř 2 její uzly funkcí Line of Sight
 v aplikaci MeshCore. Postup ukazuje [návod k repeateru](/repeater-guide/#check-site).
 
-Tyto mapy potřebují internet, mesh ho nepotřebuje. [Proč](/network/)
+Tyto mapy potřebují internet, mesh ho nepotřebuje. Proč, vysvětluje stránka [Síť](/network/).
 
 Provozuješ repeater, tedy uzel, který zprávy předává dál? Nastav mu polohu
 pomocí `set lat` a `set lon` a mapy ho dokážou umístit. Jak na to, ukazuje

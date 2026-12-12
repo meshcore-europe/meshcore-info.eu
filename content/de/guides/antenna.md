@@ -1,16 +1,16 @@
 ---
 title: Antennen-Ratgeber
 lead: Die richtige Antenne, gut montiert, reicht weiter als mehr Leistung. Prüf die Antenne an deinem Companion, dann wähl eine für einen Repeater aus, schließ sie an und montier sie.
-description: 'Eine MeshCore-Antenne für 868 MHz auswählen und montieren: Stabantenne am Companion prüfen, Antennentypen und Gewinn, Steckverbinder, Kabelverlust pro Meter, Filter, Montage und wie der Gewinn zur gesetzlichen Grenze zählt.'
+description: 'Wähle und montiere eine MeshCore-Antenne für 868 MHz: Prüfe die Stabantenne deines Companion, Antennentypen und Gewinn, Stecker, Kabelverlust pro Meter, Filter, Montage und wie der Gewinn zum gesetzlichen Grenzwert zählt.'
 eyebrow: Companion und Repeater · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-12'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 Höhe, eine abgestimmte Antenne und ein kurzes Kabel bringen mehr Reichweite
@@ -27,8 +27,8 @@ das ohne Antenne sendet, kann seinen eigenen Chip beschädigen.
 {{< /callout >}}
 
 Die Antenne, die bei deinem Board dabei war, reicht aus. Schraub sie an, halte
-den Knoten aufrecht und schreib los. Eine bessere
-Antenne am Companion bringt wenig; ein Repeater in Reichweite bringt viel.
+den Knoten aufrecht und fang an zu schreiben. Eine bessere Antenne am Companion
+bringt wenig; ein Repeater in Reichweite bringt viel.
 
 Kauf eine eigene Stabantenne nur, wenn die mitgelieferte kaputt ist oder fehlt.
 Nicht jede Stabantenne, die für 868 MHz verkauft wird, ist darauf abgestimmt.
@@ -67,10 +67,10 @@ bevor du sie montierst.
 
 ## Gewinn und Strahlungskeule {#gain}
 
-Gewinn erzeugt keine zusätzliche Leistung. Er nimmt das Signal, das nach oben
-und unten ginge, und schickt es den Horizont entlang. Wie eine Taschenlampe,
-die du bündelst: dieselbe Batterie, ein längerer und schmalerer Strahl. Ein Dipol
-und eine Kollinear-Antenne desselben Herstellers zeigen das:
+Gewinn bringt keine zusätzliche Leistung. Er nimmt das Signal, das sonst nach oben und unten
+ginge, und lenkt es am Horizont entlang. Wie bei einer Taschenlampe, die
+du bündelst: dieselbe Batterie, ein längerer und schmalerer Strahl. Ein Dipol und
+eine Kollinearantenne vom selben Hersteller zeigen das:
 
 | Antenne | Gewinn | Vertikaler Öffnungswinkel |
 |---|---|---|
@@ -91,13 +91,13 @@ Yagi geht noch weiter: 16.6 dBi in einer Keule, 23 Grad hoch
 und 25 Grad breit (Amphenol Procom
 7176870), und nichts zur Seite.
 
-Gewinn gibt man gegenüber einer Referenz an. dBi bezieht sich auf eine ideale Antenne,
-die in jede Richtung gleich sendet. dBd bezieht sich auf einen Halbwellendipol,
+Gewinn misst man gegen eine Referenz. dBi vergleicht mit einer idealen Antenne,
+die in jede Richtung gleich sendet. dBd vergleicht mit einem Halbwellendipol,
 der selbst 2.15 dBi hat: Selbst die einfachste Antenne sendet nichts senkrecht
-nach oben oder unten. Ein längerer Dipol mit 1.25 Wellenlängen erreicht 5.2 dBi.
-Eine Kollinear-Antenne stapelt stattdessen Halbwellenelemente übereinander. Je mehr
-sie stapelt, desto höher ist der Gewinn. Drückst du dasselbe Signal in den halben Raum,
-ist es dort doppelt so stark: 3 dB. In ein Viertel gedrückt, ist es 4-mal so stark: 6 dB.
+nach oben oder unten. Ein längerer Dipol mit 1,25 Wellenlängen erreicht 5.2 dBi.
+Eine Kollinearantenne stapelt dagegen Halbwellenelemente übereinander: Je mehr
+sie stapelt, desto höher der Gewinn. Drück dasselbe Signal in den halben Raum,
+dann ist es dort doppelt so stark: 3 dB. In ein Viertel, 4-mal so stark: 6 dB.
 Hersteller geben den Gewinn in dBi an; die gesetzliche Grenze rechnet in dBd, siehe
 [Innerhalb der gesetzlichen Grenze](#legal).
 
@@ -129,12 +129,12 @@ seiner mitgelieferten Antenne am besten zu ihm.
 
 ## Warum senkrecht {#vertical}
 
-Antennen hören einander am besten, wenn sie in dieselbe Richtung zeigen.
-Der Verlust wächst mit dem Winkel zwischen ihnen: 45 Grad kosten 3 dB,
-also die Hälfte deines Signals. Bei 90 Grad, eine liegende Antenne gegen
-eine aufrechte, kommt theoretisch nichts an. Das Mesh steht aufrecht, also
-stellst du auch deine Antenne aufrecht. Das gilt auch für einen Companion auf dem
-Schreibtisch: Legst du ihn hin, hört jeder Knoten um dich herum weniger.
+Antennen hören sich am besten, wenn sie in dieselbe Richtung zeigen. Der Verlust
+steigt mit dem Winkel zwischen ihnen: 45 Grad kosten 3 dB, die Hälfte deines Signals. Bei
+90 Grad (eine liegende Antenne gegenüber einer stehenden) kommt theoretisch nichts
+an. Das Mesh steht aufrecht, also steht auch deine Antenne aufrecht. Dasselbe gilt
+für einen Companion auf dem Schreibtisch: Legst du ihn flach hin, hört jeder Knoten um dich herum
+weniger.
 
 ## Stecker {#connectors}
 
@@ -200,25 +200,24 @@ Durchlassbereich muss die Frequenz deines Presets enthalten.
 
 ## Montage {#mounting}
 
-- **Über der Dachkante.** Die Antenne braucht freie Sicht in jede
-  Richtung, die sie versorgt. Schon wenige Meter über den umliegenden
-  Dächern helfen. [Standort wählen](/repeater-guide/#site) im
-  Repeater-Ratgeber zeigt dir, wie du die Sicht prüfst.
-- **Abstand zu Metall.** Dachrinnen, Masten, andere Antennen und Metalldächer
-  direkt neben der Antenne verändern ihr Strahlungsmuster und ihre
-  Abstimmung. Montier sie oben auf dem Mast, nicht daneben.
-- **Senkrecht.** Nimm eine Wasserwaage, siehe [Warum senkrecht](#vertical).
-- **Tropfschlaufe.** Lass das Kabel unter dem Steckverbinder durchhängen,
-  bevor es nach oben oder hinein geht. Dann tropft Wasser ab, statt in die
-  Verbindung zu laufen.
-- **Dichte jeden Steckverbinder im Freien ab.** Wasser im Verbinder erhöht
-  den Verlust und lässt den Stift korrodieren. Dichte ihn gegen Regen ab
-  und prüf die Abdichtung jedes Jahr.
-- **Blitz.** Eine Antenne auf dem Dach ist ein Ziel. Ein
-  Gasentladungsableiter im Kabel spricht bei einer Überspannung an und
-  leitet sie zur Erde ab. Halte dich bei der Erdung an
-  [Hardware](/repeater-guide/#hardware) im Repeater-Ratgeber und an deine
-  örtlichen Vorschriften.
+- **Über der Dachkante.** Die Antenne braucht freie Sicht in jede Richtung,
+  die sie versorgt. Schon ein paar Meter über den Dächern ringsum helfen.
+  Der Abschnitt [Standort wählen](/repeater-guide/#site) im Repeater-Leitfaden
+  zeigt, wie du die Sicht prüfst.
+- **Weg von Metall.** Dachrinnen, Masten, andere Antennen und Metalldächer
+  neben der Antenne verändern ihre Richtcharakteristik und Abstimmung. Montier
+  sie oben auf dem Mast, nicht daneben.
+- **Senkrecht.** Nimm eine Wasserwaage; siehe [Warum senkrecht](#vertical).
+- **Tropfschlaufe.** Lass das Kabel unterhalb des Steckers durchhängen, bevor
+  es nach oben oder ins Haus führt. Dann tropft das Wasser ab und läuft nicht
+  in die Verbindung.
+- **Dichte jeden Stecker im Freien ab.** Wasser im Stecker erhöht die Dämpfung
+  und lässt den Stift korrodieren. Dichte ihn gegen Regen ab und prüf die
+  Abdichtung jedes Jahr.
+- **Blitz.** Eine Antenne auf dem Dach ist ein Ziel. Ein Gasentladungsableiter
+  im Kabel spricht bei einer Überspannung an und leitet sie zur Erde ab. Halte
+  dich an [Hardware](/repeater-guide/#hardware) im Repeater-Leitfaden und an die
+  örtlichen Vorschriften zur Erdung.
 
 ## Innerhalb der gesetzlichen Grenze {#legal}
 
@@ -232,7 +231,7 @@ Antennengewinn kommt hinzu, Kabel- und Filterverlust gehen ab. Gewinn in dBi zä
 Eine Kollinear-Antenne mit 5.8 dBi an einem Board mit 22 dBm bleibt innerhalb der Grenze. Dieselbe
 Antenne an einem Board mit Verstärker überschreitet sie, bis du die Sendeleistung
 absenkst. [Leistung: e.r.p. und deine Antenne](/repeater-guide/#erp) im
-Repeater-Ratgeber zeigt die Rechnung und 2 durchgerechnete Beispiele.
+Repeater-Leitfaden zeigt die Rechnung und 2 durchgerechnete Beispiele.
 
 ## Eine Antenne mit einem NanoVNA prüfen {#nanovna}
 
@@ -275,5 +274,5 @@ Stabantennen elektrisch. Der NanoVNA verrät es dir.
 - Wellenlänge: Lichtgeschwindigkeit von [NIST](https://physics.nist.gov/cgi-bin/cuu/Value?c).
 - NanoVNA: [NanoVNA-H](https://github.com/hugen79/NanoVNA-H).
 - Gesetzliche Grenze: [CEPT ERC Recommendation 70-03](https://docdb.cept.org/document/845),
-  Anhang 1, Band h1.7. Den Rest listet der [Repeater-Ratgeber](/repeater-guide/#legal)
+  Anhang 1, Band h1.7. Den Rest listet der [Repeater-Leitfaden](/repeater-guide/#legal)
   auf.

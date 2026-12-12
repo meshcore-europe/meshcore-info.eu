@@ -1,16 +1,16 @@
 ---
 title: Antennegids
 lead: Een goede antenne, goed gemonteerd, reikt verder dan meer vermogen. Controleer eerst de antenne op je companion. Kies daarna een antenne voor een repeater, sluit hem aan en monteer hem.
-description: 'Kies en monteer een MeshCore-antenne voor 868 MHz: een companion-sprietantenne controleren, antennetypes en versterking, connectoren, kabelverlies per meter, filters, montage en hoe versterking meetelt voor de wettelijke grens.'
+description: 'Kies en monteer een MeshCore-antenne voor 868 MHz: bekijk de sprietantenne van je companion, antennetypes en versterking, connectoren, kabelverlies per meter, filters, montage en hoe versterking meetelt voor de wettelijke limiet.'
 eyebrow: Companion en repeater · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-12'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 Hoogte, een afgestemde antenne en een korte kabel leveren meer bereik op
@@ -25,9 +25,7 @@ Sluit de antenne aan voordat je de radio aanzet. Een LoRa-radio die
 zonder antenne zendt, kan zijn eigen chip beschadigen.
 {{< /callout >}}
 
-De antenne die bij je board zat, doet zijn werk. Sluit hem aan, houd de
-node rechtop en begin met berichten sturen. Een betere antenne op een
-companion levert weinig op. Een repeater binnen bereik levert veel op.
+De antenne die bij je board zat, voldoet. Sluit hem aan, houd de node rechtop en begin met berichten sturen. Een betere antenne op een companion levert weinig op. Een repeater binnen bereik levert veel op.
 
 Koop alleen een losse sprietantenne als de meegeleverde kapot is of
 ontbreekt. Niet elke sprietantenne die voor 868 MHz wordt verkocht, is
@@ -67,11 +65,7 @@ antenne met een NanoVNA](#nanovna) voordat je hem monteert.
 
 ## Versterking en de bundel {#gain}
 
-Versterking voegt geen vermogen toe. De antenne neemt het signaal dat
-omhoog en omlaag zou gaan, en stuurt het langs de horizon. Vergelijk het
-met een zaklamp die je scherpstelt: dezelfde batterij, een langere en
-smallere bundel. Een dipool en een collineaire antenne van dezelfde
-fabrikant laten dat zien:
+Versterking voegt geen vermogen toe. Ze neemt het signaal dat omhoog en omlaag zou gaan en stuurt het langs de horizon. Zoals een zaklamp die je scherpstelt: dezelfde batterij, een langere en smallere bundel. Een dipool en een collineaire antenne van dezelfde fabrikant laten dat zien:
 
 | Antenne | Versterking | Verticale bundelbreedte |
 |---|---|---|
@@ -92,16 +86,16 @@ gaat een bundel van 23 graden over hun hoofden heen. Een dipool bereikt
 ze wel. Een Yagi gaat nog verder: 16.6 dBi in een bundel van 23 graden
 hoog en 25 graden breed (Amphenol Procom 7176870), en niets opzij.
 
-Versterking meet je ten opzichte van een referentie. dBi vergelijkt met
-een ideale antenne die in elke richting even sterk zendt. dBd vergelijkt
-met een halvegolfdipool, die zelf 2.15 dBi heeft. Zelfs de eenvoudigste
-antenne zendt namelijk niets recht omhoog of omlaag. Een langere dipool,
-van 1.25 golflengte, haalt 5.2 dBi. Een collineaire antenne stapelt in
-plaats daarvan halvegolfelementen boven elkaar. Hoe meer elementen, hoe
-hoger de versterking. Pers je hetzelfde signaal in de helft van de ruimte,
-dan is het daar twee keer zo sterk: 3 dB. In een kwart is het 4 keer zo
-sterk: 6 dB. Fabrikanten geven versterking op in dBi. De wettelijke grens
-rekent in dBd, zie [Binnen de wettelijke grens](#legal).
+Versterking meet je ten opzichte van een referentie. dBi gaat uit van een
+ideale antenne die in elke richting even sterk zendt. dBd gaat uit van
+een halvegolfdipool, die zelf 2.15 dBi haalt: zelfs de eenvoudigste antenne
+zendt niets recht omhoog of omlaag. Een langere dipool van 1,25 golflengte
+haalt 5.2 dBi. Een collineaire antenne stapelt in plaats daarvan
+halvegolfelementen boven elkaar: hoe meer elementen, hoe hoger de
+versterking. Pers je hetzelfde signaal in de helft van de ruimte, dan is
+het daar dubbel zo sterk: 3 dB. In een kwart is het 4 keer zo sterk: 6 dB.
+Fabrikanten geven versterking op in dBi. De wettelijke grens rekent in dBd,
+zie [Binnen de wettelijke grens](#legal).
 
 ### Welke versterking past bij je locatie {#choose-gain}
 
@@ -131,12 +125,12 @@ geleverd werd, past daar het best bij.
 
 ## Waarom verticaal {#vertical}
 
-Antennes horen elkaar het best als ze dezelfde kant op wijzen. Het
-verlies groeit met de hoek ertussen: 45 graden kost 3 dB, de helft van je
-signaal. Bij 90 graden, een liggende antenne tegenover een staande, komt
-er in theorie niets aan. De mesh staat rechtop, dus jouw antenne ook. Dat
-geldt ook voor een companion op je bureau: leg je hem plat, dan hoort
-elke node om je heen minder.
+Antennes horen elkaar het best als ze dezelfde kant op wijzen. Hoe groter de hoek
+tussen beide, hoe groter het verlies: 45 graden kost 3 dB, de helft van je signaal. Bij
+90 graden, een liggende antenne tegenover een rechtopstaande, komt er in theorie
+niets aan. De mesh staat rechtop, dus jouw antenne ook. Hetzelfde geldt
+voor een companion op je bureau: leg je hem plat, dan hoort elke node om je heen
+minder.
 
 ## Connectoren {#connectors}
 
@@ -204,23 +198,23 @@ doorlaatband moet de frequentie van je preset bevatten.
 ## Montage {#mounting}
 
 - **Boven de dakrand.** De antenne heeft vrij zicht nodig in elke richting
-  die hij bedient. Zelfs een paar meter boven de omliggende daken helpt al.
-  In de repeatergids lees je bij [Kies een locatie](/repeater-guide/#site)
+  die hij moet bestrijken. Zelfs een paar meter boven de daken rondom helpt al.
+  [Kies een locatie](/repeater-guide/#site) in de repeatergids laat zien
   hoe je het zicht controleert.
-- **Uit de buurt van metaal.** Dakgoten, masten, andere antennes en
-  metalen daken naast de antenne veranderen het stralingspatroon en de
-  afstemming. Monteer hem boven op de mast, niet ernaast.
-- **Rechtop.** Gebruik een waterpas, zie [Waarom verticaal](#vertical).
-- **Druiplus.** Laat de kabel onder de connector doorhangen voordat hij
-  omhoog of naar binnen gaat. Water druipt dan af en loopt niet de
+- **Weg van metaal.** Dakgoten, masten, andere antennes en metalen daken
+  naast de antenne veranderen zijn stralingspatroon en afstemming. Monteer hem
+  bovenop de mast, niet ernaast.
+- **Rechtop.** Gebruik een waterpas; zie [Waarom verticaal](#vertical).
+- **Druiplus.** Laat de kabel onder de connector hangen voordat hij omhoog
+  of naar binnen gaat. Het water druppelt er dan af en loopt niet de
   verbinding in.
-- **Dicht elke connector buiten af.** Water in een connector verhoogt het
+- **Dicht elke buitenconnector af.** Water in een connector verhoogt het
   verlies en laat de pin corroderen. Dicht hem af tegen regen en controleer
   de afdichting elk jaar.
-- **Bliksem.** Een antenne op een dak is een doelwit. Een gasontladingsbuis
-  in de kabel slaat door bij een piekspanning en leidt die naar aarde.
-  Volg [Hardware](/repeater-guide/#hardware) in de repeatergids en de
-  plaatselijke regels voor aarding.
+- **Bliksem.** Een antenne op een dak is een doelwit. Een
+  gasontladingsafleider in de kabel slaat aan bij een piekspanning en
+  leidt die af naar aarde. Volg [Hardware](/repeater-guide/#hardware) in de
+  repeatergids en de regels voor aarding die bij jou gelden.
 
 ## Binnen de wettelijke grens {#legal}
 

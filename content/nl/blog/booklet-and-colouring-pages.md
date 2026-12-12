@@ -14,8 +14,7 @@ translation:
 
 Je kunt nu 2 dingen printen om mensen in je buurt over de mesh te vertellen: een
 [boekje](/press-kit/#booklet) dat MeshCore uitlegt, en 9
-[kleurplaten](/wallpapers/#colouring). Beide zijn gratis, dus print er zoveel
-je wilt.
+[kleurplaten](/wallpapers/#colouring). Beide zijn gratis, dus print er zoveel als je wilt.
 
 ## Een boekje om uit te delen {#booklet}
 

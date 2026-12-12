@@ -5,30 +5,30 @@ description: 'El filtro de paquetes del firmware de repetidor DMC: qué descarta
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b07d39a8'
-  seeded: '2026-10-31'
+  source_hash: '55824168'
+  seeded: '2026-12-12'
   fields: {title: '20a3ef1f', lead: 'd948682d', description: 'a8c57a9f'}
-  sections: ['d06c9ddd', 'b1d9a8d1', '2dd3448d', 'ee64176e', 'a3cb880e', '09b568f0', 'a1a4fb68', '95fe64ae', 'dbac19c3', '05123b18', '3fa1bb28', 'e98b2285']
-  blocks: ['b6231504', 'c66e4d9a', 'c0502fb4', 'fa699506', 'f7008037', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '119fc5b9', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', 'f553d783', '1a83fda3', 'b6f87585', '64e2bbfa', 'dc79ca3a', '6ed9acff', 'd3701ccc', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', 'c7b214c1', 'e8da9f3e', '0742c6c4', '7f2f59ae', '2789fc6d', 'ae920329', '7dd6f173', 'e1ca9ac7', 'ac11c47b', 'ec7913ae']
+  sections: ['fe2409ef', '70a2e770', '2dd3448d', '05a62d20', 'a3cb880e', '09b568f0', 'a1a4fb68', '2895401e', 'e4a21f52', '0e401ce5', '7a1ae9b4', '7808ed96']
+  blocks: ['1731966e', 'e01bba5d', 'c0502fb4', 'fa699506', 'efb8021c', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '9556c44f', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', '6684b55e', 'b0047a6f', '1a83fda3', 'b6f87585', '64e2bbfa', '27ce4437', '18957994', '90b74594', '61f2e253', '6ed9acff', '8a076465', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', '0ac58cac', 'e8da9f3e', '902534f1', '55086c8e', 'affc1090', 'b082701f', 'ae920329', '7dd6f173', 'e1ca9ac7', 'a625650b', 'ec7913ae']
 ---
 
 Un repetidor (un nodo que reenvía mensajes) repite todo lo que oye.
 En una malla con mucho tráfico, eso incluye basura. Un bot publica cada minuto.
-Un nodo envía su anuncio, el saludo que permite a otros encontrarlo, cada pocos
-minutos. Llegan mensajes que han cruzado medio país. Cada repetición quita
-tiempo de emisión a todos los que te rodean. Con el filtro de paquetes, tu
-repetidor descarta ese tráfico en lugar de reenviarlo. Para saber primero qué
-inunda tu malla, y qué ayuda además del filtro, consulta
-[Haz la malla más resistente](/guides/resilient/).
+Un nodo reenvía su anuncio, el saludo con el que otros lo encuentran, cada
+pocos minutos. Llegan mensajes que han cruzado medio país. Cada repetición
+quita tiempo en el aire a todos los que te rodean. Con el filtro de paquetes,
+tu repetidor descarta ese tráfico en lugar de reenviarlo. Para saber primero
+qué inunda tu malla, y qué ayuda además del filtro, consulta
+[Haz la malla resistente](/guides/resilient/).
 
 {{< callout type="warning" >}}
 El filtro de paquetes forma parte del **firmware de repetidor DMC**, la versión
-para repetidores de [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore).
-El MeshCore original no tiene filtro de paquetes. Tiene `region denyf *` y
-`set flood.max.unscoped`, en la página de [comandos CLI](/guides/cli/). Esta
-guía sigue la versión de desarrollo 1.18.0 `ecfb2d4` del 19 de octubre de 2026.
-La versión estable 1.17.1 solo tiene los filtros de saltos, frecuencia, canal,
-hash y mensajes dañados. Tampoco tiene modo de prueba (dry-run).
+para repetidor de [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore).
+El MeshCore estándar no tiene filtro de paquetes. Tiene `region denyf *` y
+`set flood.max.unscoped`, que aparecen en la página [Comandos CLI](/guides/cli/). Esta
+guía se basa en la versión dev 1.19.0.1 del 5 de diciembre de 2026 (`99e4f96`). La
+versión estable 1.19.0 no tiene `filter snr`, ni `filter allow`, ni canales
+privados en la lista de vigilancia.
 {{< /callout >}}
 
 ## Qué hace el filtro {#what}
@@ -39,14 +39,17 @@ ni los paquetes que siguen una ruta conocida hacia un nodo. También pasan los
 mensajes directos y las peticiones de y hacia tus propios contactos. Puede
 descartar:
 
-- paquetes que ya han pasado por tantos repetidores (saltos) como permites,
-  según el tipo de paquete;
+- paquetes que ya han pasado por tantos repetidores (saltos) como permites, según
+  el tipo de paquete;
 - más paquetes de un tipo por minuto de los que permites;
-- un anuncio de un nodo que ya se anunció en las últimas horas;
-- mensajes de un canal que bloqueas;
+- un anuncio de un nodo que ya envió uno en las últimas horas;
+- inundaciones que oyó con una señal demasiado débil para que cuenten;
+- mensajes en un canal que bloqueas;
 - todo lo que llegó a través de un repetidor que bloqueas;
-- mensajes de grupo de un remitente o con una palabra, o solo una parte de ellos;
-- mensajes de grupo dañados o más antiguos de lo que permites.
+- mensajes de grupo de un remitente o con una palabra o un patrón, o solo
+  algunos de ellos;
+- mensajes de grupo dañados, o con una fecha más atrás o más adelante de lo
+  que permites.
 
 El filtro está **desactivado** hasta que lo activas. Lo configuras con comandos.
 Escríbelos por USB en la [consola serie](/firmware/console/) de este sitio. O
@@ -61,8 +64,8 @@ observador de [MQTT en tu observador](/guides/mqtt/) tiene el mismo filtro.
 
 ## Pruébalo primero {#dryrun}
 
-En modo de prueba, el filtro cuenta cada paquete que descartaría, pero lo sigue
-reenviando. Así ajustas una configuración antes de que descarte nada:
+En modo de prueba (dry-run), el filtro cuenta cada paquete que descartaría, pero
+lo sigue reenviando. Prueba así un ajuste antes de que descarte nada:
 
 ```text
 filter on
@@ -126,6 +129,12 @@ filter channel add #bot
 
 Tu repetidor sigue oyendo el canal. Ya no lo reenvía a otros repetidores ni a
 los companions (los nodos desde los que la gente envía mensajes). Hasta 16 canales.
+El nombre de un canal empieza por `#`, o es `Public`.
+
+Los canales usan un hash de 1 byte, así que cerca de 1 canal de cada 256
+tiene el mismo que `#bot`. El filtro comprueba también la clave del canal, por lo
+que esos otros canales pasan igualmente. `filter channel add hash #bot` bloquea
+solo por el hash, y por eso descarta también los otros canales.
 
 ### Frena a un remitente {#sender}
 
@@ -136,15 +145,24 @@ filter watch add #test
 filter sender add Bob 60
 ```
 
-Ahora los mensajes de Bob en el canal Public y en `#test` pasan una vez por
-minuto. El resto se descarta. El filtro compara el nombre que aparece en el
+Los mensajes de Bob en el canal Public y en `#test` pasan ahora una vez por
+minuto; el resto se descarta. El filtro se fija en el nombre que aparece en el
 mensaje, así que un remitente que cambia de nombre lo esquiva.
+
+Una regla que abarca demasiado, como `filter sender add *` para todos,
+puede dejar fuera a un remitente:
+
+```text
+filter allow add PA1XYZ Public
+```
+
+Ahora PA1XYZ supera todas las reglas de remitente y de texto en Public. Hasta 8 excepciones.
+Omite el canal para cubrir todos los canales que leen las reglas.
 
 ### Bloquea un repetidor anterior {#path}
 
-Si la basura entra a través de un repetidor, bloquea su prefijo: la primera
-parte de su ID, en hexadecimal (hex). Necesitas la versión de desarrollo 1.18.
-La 1.17.1 no tiene filtro de ruta.
+Cuando la basura entra por un repetidor concreto, bloquea su prefijo: la primera
+parte de su ID, en hexadecimal (hex).
 
 ```text
 filter path add a1b2
@@ -174,18 +192,20 @@ muestra los mismos números con los nombres del firmware, como `TXT_MSG` y `GRP_
 | Comando | Qué hace | Valor inicial |
 | --- | --- | --- |
 | `filter on` / `filter off` | Activa o desactiva el filtro. | desactivado |
-| `filter dryrun on` / `off` | Cuenta los descartes, pero lo sigue reenviando todo. | desactivado |
+| `filter dryrun on` / `off` | Cuenta lo que descartaría, pero lo sigue reenviando todo. | desactivado |
 | `filter hops <type> <max>` | Descarta un tipo que ya ha pasado por este número de repetidores, de 0 a 64. | 32 para mensajes de grupo, 8 para el resto |
-| `filter rate <type> <limit> <secs> [soft]` | Deja pasar como máximo `limit` de un tipo cada `secs`. Con `soft`, el paso se reduce poco a poco de `soft` a `limit`. `0` desactiva el límite. | 20 cada 60 s para mensajes directos y de grupo, 10 para anuncios, 5 para el resto |
-| `filter advert <hours>` | Deja pasar el anuncio de cada nodo una vez cada este número de horas, hasta 720. | 0 (desactivado) |
-| `filter channel add <#name>` | Deja de reenviar un canal. | ninguno |
-| `filter path add <hex>` | Descarta todo lo que llegó a través de un repetidor con este prefijo, de 2 a 8 dígitos hex. | ninguno |
-| `filter sender add <name> [secs] [prob]` | Descarta mensajes de grupo de un remitente, en Public y en los canales vigilados. `Bot*` coincide con cualquier nombre que empiece por Bot. | ninguno |
-| `filter text add <word> [secs] [prob]` | Descarta mensajes de grupo que contienen una palabra, en Public y en los canales vigilados. `^word` solo coincide al principio. | ninguno |
-| `filter watch add <#name>` | Hace que las reglas de remitente y de texto lean también este canal, hasta 4. Public se lee siempre. | Public |
-| `filter malformed on` / `off` | Descarta los mensajes de Public vacíos, dañados o con una fecha desviada más de una semana (la comprobación de fecha espera a que el reloj esté en hora). | desactivado |
-| `filter age <minutes>` / `off` | Descarta los mensajes de grupo más antiguos que esto, en Public y en los canales vigilados, de 1 a 10080. | desactivado |
-| `filter hash <bytes>` | Descarta los paquetes con un ID de ruta más corto que esto, de 1 a 3. | 1 |
+| `filter rate <type> <limit> <secs> [soft]` | Deja pasar como máximo `limit` de un tipo cada `secs`. Con `soft`, el paso disminuye poco a poco de `soft` a `limit`. `0` desactiva el límite. | 20 cada 60 s para mensajes directos y de grupo, 10 para anuncios, 5 para el resto |
+| `filter advert <hours>` | Deja pasar el anuncio de cada nodo una vez en ese número de horas, hasta 720. `filter advert clear` olvida qué nodos ya han pasado. | 0 (desactivado) |
+| `filter snr <dB>` / `off` | No reenvía una inundación recibida por debajo de esta relación señal/ruido, de -30 a 20. | desactivado |
+| `filter channel add <#name>` | Deja de reenviar un canal. `filter channel add hash <#name>` bloquea todos los canales con el mismo hash. | ninguno |
+| `filter path add <hex>` | Descarta todo lo que ha llegado a través de un repetidor con este prefijo, de 2 a 8 dígitos hex. | ninguno |
+| `filter sender add <name> [secs] [prob]` | Descarta mensajes de grupo de un remitente, en Public y en los canales vigilados. `Bot*` coincide con todos los nombres que empiezan por Bot. | ninguno |
+| `filter text add <word> [secs] [prob]` | Descarta mensajes de grupo que contengan una palabra, en Public y en los canales vigilados. `^word` solo coincide al principio, `word$` solo al final. | ninguno |
+| `filter allow add <sender> [channel]` | Permite que un remitente se salte todas las reglas de remitente y de texto, hasta 8. | ninguno |
+| `filter watch add <#name>` | Hace que las reglas de remitente y de texto lean también este canal, hasta 4. Public se lee siempre. `filter watch add <name> <key>` añade un canal privado por su clave, en hex. | Public |
+| `filter malformed on` / `off` | Descarta mensajes de Public vacíos, dañados o con una fecha desfasada más de una semana (la comprobación de fecha espera hasta que el reloj esté en hora). | desactivado |
+| `filter age <minutes>` / `off` | Descarta mensajes de grupo cuya fecha se aleja más de este valor hacia atrás o hacia adelante, en Public y en los canales vigilados, de 1 a 10080. | desactivado |
+| `filter hash <bytes>` | Descarta paquetes con un ID de ruta más corto que este valor, de 1 a 3. | 1 |
 | `filter reset` | Devuelve todos los ajustes a su valor por defecto. | |
 
 Cada `add` tiene su `remove` y su `list`, como `filter channel remove #bot`.
@@ -195,12 +215,16 @@ coincidencias, de 1 a 100. Hasta 8 reglas de remitente y 8 de texto. Los nombres
 y las palabras distinguen mayúsculas y minúsculas. Un nombre tiene hasta 15
 caracteres, y una palabra hasta 23.
 
-Dos ajustes descartan más de lo que quizá esperas:
+Un nombre o una palabra puede ser un patrón. `[0-9]` coincide con una cifra, `{2,4}` repite
+lo anterior de 2 a 4 veces, y `a|b` coincide con una cosa o la otra. `.{0,6}` coincide
+con hasta 6 caracteres cualesquiera. Así, `Bot[0-9]{2,4}` detecta Bot12, Bot123 y Bot1234.
+Un patrón no puede contener espacios: el repetidor corta el comando en cada espacio.
+Usa `.{1}` para un carácter, como en `buy.{1}now`.
 
-- `filter hash 2` descarta casi todo el tráfico. Por defecto, los nodos envían
-  IDs de ruta de 1 byte.
-- `filter age` se fía del reloj de tu repetidor. Ponlo en hora con `clock sync`
-  desde la app, compruébalo con `clock` y empieza con un margen amplio: `filter age 60`.
+Estos ajustes descartan más de lo que quizá esperes:
+
+- `filter hash 2` descarta casi todo el tráfico. Los nodos envían por defecto IDs de ruta de 1 byte.
+- `filter age` se fía del reloj de tu repetidor. Ponlo en hora con `clock sync` desde la app, compruébalo con `clock` y empieza con margen: `filter age 60`. Un repetidor al que no llegas puede tomar la hora de los anuncios que oye, con `clock mesh on`.
 
 Todos los ajustes se conservan tras un reinicio.
 
@@ -213,10 +237,10 @@ Todos los ajustes se conservan tras un reinicio.
 ```
 
 `filter stats <topic>` muestra el detalle de un ajuste. Los temas son
-`hops`, `rate`, `channel`, `hash`, `malformed`, `advert`, `path`, `sender`,
-`text` y `age`. `filter stats top` muestra el primer byte de los IDs de nodo
-que causan más descartes. Muchos nodos comparten ese byte.
-`filter stats air` muestra el tiempo de emisión que ha ahorrado tu repetidor
-al no reenviar estos paquetes.
+`hops`, `rate`, `channel`, `hash`, `malformed`, `advert`, `snr`, `path`,
+`sender`, `text`, `allow` y `age`. `filter stats top` muestra el primer byte de los ID de nodo
+que provocan más descartes. Muchos nodos comparten ese byte.
+`filter stats air` muestra el tiempo de emisión que tu repetidor se ahorró al no
+reenviar estos paquetes.
 
 Los contadores vuelven a 0 tras un reinicio y tras `clear stats`.

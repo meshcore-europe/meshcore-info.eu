@@ -9,7 +9,7 @@ Repeaters carry the mesh. Companions, the radios you message from, do not
 pass messages on, so without
 repeaters you only reach the people in direct range. A repeater in the right
 place extends the mesh for everyone around it. This guide follows MeshCore
-firmware v1.19.0.
+firmware 1.19.0.
 
 Before you start, talk to your [local group](/community/). They know where
 coverage is missing, which [preset your area uses](/guides/settings/) and how to name repeaters. Check the
@@ -18,7 +18,7 @@ or local [channels](/guides/channels/).
 
 ## Do you need one? {#need}
 
-A repeater sends on every flood message it hears, and all repeaters in
+A repeater passes on every flood message it hears, and all repeaters in
 range share the same airtime. Where the mesh already reaches you, one more
 repeater adds traffic, not coverage. A companion placed high, at an attic
 window or on a balcony, can be all you need.
@@ -29,12 +29,12 @@ Put up a repeater where coverage is missing:
   companion does not hear;
 - your local group says the area needs one.
 
-A map shows where repeaters stand, not whether your companion reaches them.
+A map shows where repeaters are, not whether your companion reaches them.
 Check that before you decide:
 
 - **Discover nearby nodes.** This tool in the MeshCore app asks the
   repeaters in direct range to reply, and shows how well each one hears
-  you. Your companion needs firmware v1.10.0 or later.
+  you. Your companion needs firmware 1.10.0 or later.
 - **Walk around.** Take your companion through the area, ping the
   repeaters and send test messages. Where they stop getting through,
   coverage is missing.
@@ -86,7 +86,7 @@ plan in the tool's settings. Antenna Coverage starts with a receiving antenna
 at 1 m. Without a radio connected, Line of Sight starts at 915 MHz: set the
 frequency of your [preset](/guides/settings/) in its settings.
 
-The tools calculate from height data and don't test your radio. Check trees and
+The tools calculate from height data and do not test your radio. Check trees and
 new buildings yourself, then take a companion to the spot and see which
 repeaters it hears.
 
@@ -102,7 +102,7 @@ repeaters it hears.
   running on solar hard.
 - **Antenna.** Use an antenna made for 868 MHz, mounted vertically; the
   [antenna guide](/guides/antenna/) covers types, connectors, cable and
-  mounting. Antenna gain counts toward the legal power limit; see
+  mounting. Antenna gain counts towards the legal power limit; see
   [Legal limits](#legal).
 - **Cable.** Keep coaxial cable short, or use low-loss cable. At 868 MHz a few
   metres of thin cable can lose half your power.
@@ -110,7 +110,7 @@ repeaters it hears.
   vent or drain hole against condensation, and a light colour or sun shade.
   Batteries suffer in heat and cannot be charged below freezing.
 - **Lightning.** An antenna on a roof is a target. Follow local rules for
-  grounding, or mount it where a strike would not reach the building's
+  earthing, or mount it where a strike would not reach the building's
   wiring.
 
 **See complete builds.** The Czech community lists
@@ -169,7 +169,7 @@ with mains power, or expect the repeater to stop until the sun is back.
 
 ### Match the panel to the board {#panel-voltage}
 
-A solar input that gets too many volts can break. Check the limit of your board
+Too many volts can break a board's solar input. Check the limit of your board
 before you buy a panel:
 
 - The RAK19007 base board takes
@@ -240,7 +240,7 @@ area's preset instead: [Recommended settings](/guides/settings/) lists them
 per country.
 
 **Set the clock.** Without a clock module (RTC), a repeater loses the time at
-every power cut and restarts in May 2024. While it runs, its clock also
+every power cut and starts again from May 2024. While it runs, its clock also
 drifts: it runs further ahead or behind. So set the clock now and then: log
 in remotely from the app and use `clock sync`, or set the time over USB. With
 an RTC module you rarely need to: it keeps the time through power cuts and
@@ -271,8 +271,8 @@ The full command list is in the
 
 Once the repeater is up high, you update it from the ground. Log in from the
 MeshCore app with the admin password, open its command line and type
-`start ota`. What follows depends on the board; other boards reply `Error`,
-and you update those over USB.
+`start ota`. The steps for nRF52 and ESP32 boards follow. Any other board replies `Error`:
+update it over USB.
 
 **nRF52 boards**, such as RAK, Heltec T114, Seeed XIAO and SenseCAP Solar:
 
@@ -295,9 +295,9 @@ After an update, `ver` shows the firmware version that runs now.
 
 1. Download the **non-merged** `.bin` for your board from the web flasher:
    the file without "merged" in its name.
-2. Type `start ota`. The repeater opens a WiFi network named `MeshCore-OTA`
+2. Type `start ota`. The repeater opens a Wi-Fi network named `MeshCore-OTA`
    and replies with the address of its upload page.
-3. Within WiFi range, connect your phone or laptop to that network, open the
+3. Within Wi-Fi range, connect your phone or laptop to that network, open the
    address and upload the file.
 
 ## Legal limits {#legal}

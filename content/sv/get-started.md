@@ -2,19 +2,19 @@
 title: Kom igång
 lead: Från ett nytt kort till ditt första meddelande i meshen. Du behöver ett LoRa-kort, en dator med Chrome eller Edge och en telefon eller laptop för appen.
 description: Flasha MeshCore från webbläsaren, parkoppla appen, välj den radioförinställning som ditt område använder, skicka ditt första meddelande och gå med i din lokala kanal.
-eyebrow: 6 steg · MeshCore v1.18.0
+eyebrow: 6 steg · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '0490a311'
-  seeded: '2026-11-04'
-  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '4fa6fe1e'}
-  sections: ['16c3728c', '5b6d136a', 'df7a1665', '6da9fd7a', 'cb5fb72e', 'a1cf8b26', '1741ed35', '66d00206']
-  blocks: ['16c3728c', '2a70a7ed', '6f8e6f5f', '16c11d47', 'e90b7859', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', 'ae20cb8e', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '53276869', 'f25b16fa', '7c893ae2', '7f5927b4', '26e13713', '39a142cf', 'a786620c', '216897fa', '2d222782', 'a9755900', 'f081b357']
+  source_hash: '13b8196a'
+  seeded: '2026-12-12'
+  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '5e491269'}
+  sections: ['184d22f8', 'c5d171d2', 'df7a1665', '9031b58d', 'cb5fb72e', 'a1cf8b26', 'b5081d3f', '1890977a']
+  blocks: ['184d22f8', '2a70a7ed', '6f8e6f5f', '16c11d47', '4b1b3466', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', '83302cd7', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '2d51322a', 'f25b16fa', '7c893ae2', '7f5927b4', '237d5276', '39a142cf', 'a786620c', '216897fa', 'c28003fc', 'a9755900', 'f081b357']
 ---
 
-Stegen utgår från MeshCore-firmware v1.18.0 och de officiella verktygen från
-oktober 2026. Menynamnen i appen kan skilja sig lite mellan versioner.
+Stegen utgår från MeshCore-firmware 1.19.0 och de officiella verktygen som de
+såg ut i oktober 2026. Menynamnen i appen kan skilja sig något mellan versioner.
 
 ## 1. Välj en enhet {#device}
 
@@ -26,8 +26,8 @@ också välja en med egen skärm och eget tangentbord som fungerar fristående.
 Köp 868 MHz-versionen. Den medföljande antennen räcker. I
 [antennguiden](/guides/antenna/) ser du hur du kontrollerar en antenn.
 
-Kör ditt kort Meshtastic nu? När du flashar MeshCore ersätts det, och de två
-systemen kan inte prata med varandra.
+Kör ditt kort Meshtastic nu? MeshCore ersätter Meshtastic när du flashar det, och de två
+kan inte prata med varandra.
 
 {{< callout type="warning" >}}
 Montera antennen innan du slår på radion. En LoRa-radio som sänder utan
@@ -51,10 +51,11 @@ companionens privata nyckel från appen och importerar den efteråt.
 
 ## 3. Installera appen {#app}
 
-Den officiella MeshCore-appen finns för Android, iOS, Windows och macOS. På
-[meshcore.io](https://meshcore.io) hittar du länkar till alla versioner. Det
-finns också en webbapp på [app.meshcore.nz](https://app.meshcore.nz) som
-körs i Chrome eller Edge på en dator.
+Den officiella MeshCore-appen finns för Android, iOS, Windows och macOS.
+[meshcore.io](https://meshcore.io) länkar till alla versioner. Det finns också en
+webbapp på [app.meshcore.nz](https://app.meshcore.nz) som körs i Chrome eller
+Edge på en dator. [MeshCore-appar](/apps/) listar alla versioner och vad de
+kostar.
 
 ## 4. Parkoppla din nod {#pair}
 
@@ -89,21 +90,21 @@ kräver ingen uppdatering av appen.
 
 ## 6. Säg hej {#hello}
 
-1. **Presentera dig.** Skicka en *advert* från appen. En flood-advert
-   färdas genom repeatrarna (noder som skickar meddelanden vidare), så alla
+1. **Presentera dig.** Skicka en *advert* från appen. En "flood"-advert
+   går via repeatrarna (noder som skickar meddelanden vidare), så alla
    i meshen kan lägga till dig.
    Companions presenterar sig aldrig automatiskt.
-2. **Hitta andra.** Andra dyker upp bland dina kontakter när deras adverts når
-   dig. Repeatrar skickar som standard en flood-advert var 47:e timme. Därför
-   kan det ta 2 dagar innan din lista fylls på.
-3. **Skicka ett meddelande.** Öppna en kontakt och skriv. Det första
-   meddelandet sprids som flood i nätverket. Mottagaren skickar tillbaka
-   vägen som meddelandet tog, och senare meddelanden följer den vägen.
-4. **Gå med i kanaler.** Kanalen **Public** finns redan. Allt du skriver
-   där når alla i meshen. Lägg till din regions *hashtagkanal* (ett namn som
-   börjar med `#`) genom att skriva in dess namn. Din
+2. **Hitta andra.** Personer dyker upp bland dina kontakter när deras adverts når
+   dig. Repeatrar skickar som standard en flood-advert var 47:e timme, så det kan
+   ta 2 dagar innan din lista fylls på.
+3. **Skicka ett meddelande.** Öppna en kontakt och skriv. Det första meddelandet
+   floodar meshen. Mottagaren skickar tillbaka vägen som meddelandet tog, och senare
+   meddelanden följer den vägen.
+4. **Gå med i kanaler.** Kanalen **Public** är redan inlagd. Allt du skriver
+   där når alla i meshen. Lägg till din regions *hashtag-kanal* (ett namn som
+   börjar med `#`) genom att skriva in namnet. Din
    [lokala grupp](/community/) berättar vilka kanaler som är aktiva.
-   Vill du träffa dem personligen? Se [träffarna](/meetings/) nära dig.
+   Vill du träffa dem personligen? Kolla [träffarna](/meetings/) nära dig.
 
 ## När något inte fungerar {#troubleshooting}
 
@@ -117,9 +118,9 @@ Ta bort enheten i telefonens Bluetooth-inställningar och starta om Bluetooth.
 Parkoppla sedan igen med PIN-koden på skärmen eller `123456`.
 
 **Ingen dyker upp bland mina kontakter.**
-Kontrollera att din förinställning stämmer med ditt område. Skicka en
-flood-advert. Finns ingen repeater inom räckhåll hör du bara radior i närheten.
-På [kartsidan](/map/) ser du var repeatrarna finns.
+Kontrollera att din förinställning stämmer med ditt område. Skicka en flood-advert. Om
+ingen repeater finns inom räckvidd hör du bara radior i närheten. På
+[kartsidan](/map/) ser du var repeatrarna finns.
 
 **En kontakt visas som "senast sedd" för flera dagar sedan fast hen är aktiv.**
 En av de två noderna har fel tid. En companion hämtar tiden från din telefon.
@@ -141,11 +142,11 @@ vilka regioner repeatrarna runt dig har. Kontrollera också
 [inställningarna för ditt område](/guides/settings/#traffic).
 
 **Appen ansluter inte längre till din companion.**
-Vissa kort har en användarknapp, till exempel några RAK-kort och Heltec T114.
-Håll in den under de första 8 sekunderna efter att kortet startat. Då öppnar
-companionen en räddningskonsol via USB. I konsolen på
-[flasher.meshcore.io](https://flasher.meshcore.io) ställer du in en ny
-Bluetooth-PIN med `set pin <pin>`, och med `erase` raderar du enheten.
+Vissa kort har en användarknapp, till exempel vissa RAK-kort och Heltec T114.
+Håll in den under de första 8 sekunderna efter att kortet har startat. Companionen
+öppnar då en räddningskonsol via USB. I konsolen på
+[flasher.meshcore.io](https://flasher.meshcore.io) ställer `set pin <pin>` in en
+ny Bluetooth-PIN-kod och `erase` raderar enheten.
 
 **Flashern kan inte öppna serieporten i Linux.**
 Din användare behöver åtkomst till porten, till exempel med

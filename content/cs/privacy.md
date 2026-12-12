@@ -5,20 +5,23 @@ description: Co o tobě meshcore-info.eu ukládá, na co se ptá jiných server�
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6c14cbde'
-  seeded: '2026-10-31'
+  source_hash: '418650f5'
+  seeded: '2026-12-12'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', 'd95a599e', '5577774a', '0162b1a7', 'd487d7f9', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '5c266ab2', '7bc756ee', '06869261', '187a6edc', '98a5b59f', 'cc58079c', '118f5506', '19a82552', 'fd1a0c4d', '9ec51846', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Co tento web nedělá {#not}
 
 - Nespouští žádné analytické, statistické ani sledovací skripty, naše ani cizí.
-- Písma, styly a skripty načítá pouze z tohoto webu. Nemá žádná vložená
-  videa z jiných webů, žádná tlačítka sociálních sítí a žádné reklamy.
-- Nemá žádné účty ani komentáře. Dva formuláře na webu, generátor klíčů
-  a výběr kanálu, nám nic neposílají.
+- Písma, styly a skripty načítá jen z tohoto webu. Nemá žádná vložená videa
+  z jiných webů, žádná tlačítka sociálních sítí a žádné reklamy.
+- Nemá účty ani komentáře. Generátor klíčů, sériová konzole a hledání podle
+  PSČ na stránce Místní skupiny běží ve tvém prohlížeči: co tam napíšeš, zůstane
+  na tvém zařízení.
+- Formulář na stránce Setkání nám nic neposílá. Otevře issue na GitHubu
+  s vyplněnými odpověďmi a GitHub je dostane, až když to issue odešleš.
 
 ## Co zůstává v tvém prohlížeči {#browser}
 
@@ -28,14 +31,14 @@ meshcore-info.eu a jeho subdomény, takže se každá stránka otevře podle tv�
 volby. Cookie obsahuje pouze toto slovo. Pokud nic nezvolíš, web žádnou
 cookie nenastaví. Odstraníš ji smazáním dat webu ve svém prohlížeči.
 
-Úvodní stránka si také pro tuto kartu pamatuje, že jsi viděl její úvodní
-film. Druhá návštěva ve stejné kartě se proto otevře rovnou u obsahu. Tato
-poznámka zmizí, když kartu zavřeš.
+Domovská stránka si navíc pamatuje, že jsi už viděl její úvodní film. Platí to
+jen pro tuto kartu, takže při druhé návštěvě ve stejné kartě přejdeš rovnou
+k obsahu. Tento záznam zmizí, když kartu zavřeš.
 
-Na stránce se seznamem k odškrtání, například
-[kontrolním seznamem nasazení](/repeater-guide/#checklist), si prohlížeč
-pamatuje, které položky jsi odškrtl. Když se vrátíš, jsou stále odškrtnuté.
-Zůstávají v tvém zařízení, dokud odškrtnutí nezrušíš.
+Na stránce se seznamem k odškrtávání, třeba na
+[kontrolním seznamu pro repeater](/guides/repeater-checklist/), si tvůj prohlížeč
+pamatuje, které položky jsi odškrtl. Když se vrátíš, jsou pořád odškrtnuté.
+Zůstanou na tvém zařízení, dokud odškrtnutí nezrušíš.
 
 Úvodní stránka přečte jazyky, které tvůj prohlížeč upřednostňuje, a otevře
 odpovídající jazykovou verzi webu. Tato kontrola běží v tvém prohlížeči a
@@ -46,12 +49,12 @@ Odstraníš ho smazáním dat webu ve svém prohlížeči.
 
 ## Na co se web ptá jiných serverů {#requests}
 
-Úvodní stránka a stránka Síť zobrazují živá čísla z
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu). Tento server provozuje
-stejná skupina dobrovolníků. Stránka Najít kanály se tohoto serveru ptá na
-kanály země, kterou vybereš. Každý požadavek obsahuje tvou IP adresu a název a
-verzi tvého prohlížeče (user agent). Na stránce Najít kanály obsahuje také zemi,
-kterou jsi zvolil. Žádná jiná stránka nekontaktuje jiný server.
+Domovská stránka a stránka Síť ukazují živá čísla z
+[meshcore-analyzer.eu](https://meshcore-analyzer.eu). Ten server provozuje stejná skupina
+dobrovolníků. Stránka Najít kanály si od tohoto serveru vyžádá kanály země, kterou
+vybereš. Každý požadavek obsahuje tvou IP adresu, název a verzi tvého prohlížeče (user
+agent) a na stránce Najít kanály i zvolenou zemi. Žádná jiná stránka
+se nepřipojuje k jinému serveru.
 
 ## Co vidí náš hosting {#host}
 
@@ -61,6 +64,15 @@ adresu, adresu stránky a user agent tvého prohlížeče, jako u každého
 webového serveru. [Zásady ochrany soukromí](https://www.cloudflare.com/privacypolicy/)
 Cloudflare popisují, jak s těmito daty zachází. Cloudflare také žádá tvůj
 prohlížeč, aby mu hlásil neúspěšné připojení. Díky tomu vidí výpadky.
+
+Některé stránky existují i v regionálním jazyce. Na těchto stránkách
+se web ptá našeho hostingu, ze které země a regionu tvůj požadavek přichází,
+aby ti mohl nabídnout tento jazyk. Hosting to zjistí z tvé IP adresy.
+Nic se neukládá ani nezaznamenává. Jakmile si jazyk vybereš, web se přestane
+ptát.
+
+Flasher stahuje soubor s firmwarem pro tvou desku z vydání MeshCore na GitHubu, a to
+přes tento web. GitHub vidí náš server, ne tebe.
 
 Dobrovolníci, kteří tento web provozují, nezapínají webovou analytiku
 Cloudflare a nemají přístup k záznamům o jednotlivých návštěvnících.

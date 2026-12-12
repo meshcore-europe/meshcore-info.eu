@@ -5,20 +5,23 @@ description: Kaj meshcore-info.eu shrani o tebi, kaj sprašuje druge strežnike 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6c14cbde'
-  seeded: '2026-11-02'
+  source_hash: '418650f5'
+  seeded: '2026-12-12'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', 'd95a599e', '5577774a', '0162b1a7', 'd487d7f9', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '5c266ab2', '7bc756ee', '06869261', '187a6edc', '98a5b59f', 'cc58079c', '118f5506', '19a82552', 'fd1a0c4d', '9ec51846', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Česa to spletno mesto ne počne {#not}
 
-- Ne uporablja analitike, statistike ali skript za sledenje, ne naših ne tujih.
-- Pisave, sloge in skripte naloži samo s tega spletnega mesta. Nima vdelanih videov
-  z drugih spletnih mest, gumbov družbenih omrežij ali oglasov.
-- Nima računov in komentarjev. Obrazca na spletnem mestu, generator ključev in izbirnik
-  kanalov, nam ne pošiljata ničesar.
+- Ne izvaja analitike, statistike ali skript za sledenje, niti naših niti tujih.
+- Pisave, sloge in skripte nalaga samo s tega spletnega mesta. Nima
+  vgrajenih videov z drugih strani, gumbov družbenih omrežij in oglasov.
+- Nima uporabniških računov in komentarjev. Generator ključev, serijska konzola in
+  iskanje po poštni številki na strani Lokalne skupine delujejo v tvojem
+  brskalniku: kar tam vtipkaš, ostane na tvoji napravi.
+- Obrazec na strani Srečanja nam ne pošlje ničesar. Odpre issue na GitHubu z
+  že vnesenimi odgovori. GitHub jih dobi šele, ko ta issue oddaš.
 
 ## Kaj ostane v tvojem brskalniku {#browser}
 
@@ -28,14 +31,14 @@ in njene poddomene, zato se vsaka stran odpre tako, kot si izbral.
 Piškotek vsebuje samo to besedo. Če ne izbereš ničesar, spletno mesto ne nastavi piškotka.
 Odstraniš ga tako, da v brskalniku izbrišeš podatke spletnega mesta.
 
-Domača stran si za ta zavihek zapomni tudi, da si že videl njen uvodni film, zato
-se ob drugem obisku v istem zavihku odpre pri vsebini. Ta zapis izgine, ko
+Domača stran si samo za ta zavihek zapomni, da si že videl njen uvodni film. Ob
+drugem obisku v istem zavihku zato greš naravnost do vsebine. Ta zapis izgine, ko
 zapreš zavihek.
 
 Na strani s kontrolnim seznamom, kot je
-[kontrolni seznam za postavitev](/repeater-guide/#checklist), brskalnik hrani,
-katere točke si odkljukal, zato so še vedno odkljukane, ko se vrneš. Na tvoji
-napravi ostanejo, dokler jih ne odznačiš.
+[kontrolni seznam za repetitor](/guides/repeater-checklist/), brskalnik hrani,
+katere točke si odkljukal. Ko se vrneš, so še vedno odkljukane. Na tvoji
+napravi ostanejo, dokler kljukic ne odstraniš.
 
 Naslovna stran prebere prednostne jezike tvojega brskalnika in odpre različico
 spletnega mesta v ustreznem jeziku. To preverjanje teče v tvojem brskalniku in ne pošilja
@@ -46,12 +49,12 @@ Odstraniš ga tako, da v brskalniku izbrišeš podatke spletnega mesta.
 
 ## Kaj spletno mesto sprašuje druge strežnike {#requests}
 
-Domača stran in stran Network prikazujeta številke v živo s spletnega mesta
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu), ki ga vodi ista skupina
-prostovoljcev. Stran Find channels od tega strežnika zahteva kanale države, ki
-jo izbereš. Vsaka zahteva vsebuje tvoj naslov IP, ime in različico tvojega
-brskalnika (user agent) in, pri Find channels, državo, ki si jo izbral. Nobena
-druga stran se ne poveže z drugim strežnikom.
+Začetna stran in stran Omrežje prikazujeta sprotne številke iz
+[meshcore-analyzer.eu](https://meshcore-analyzer.eu). Ta strežnik upravlja ista skupina
+prostovoljcev. Stran Iskanje kanalov od tega strežnika zahteva kanale države, ki jo izbereš.
+Vsaka zahteva vsebuje tvoj IP-naslov ter ime in različico tvojega brskalnika (user agent).
+Na strani Iskanje kanalov vsebuje še državo, ki si jo izbral. Nobena druga stran se ne
+poveže z drugim strežnikom.
 
 ## Kaj vidi naš gostitelj {#host}
 
@@ -61,6 +64,15 @@ IP, naslov strani in user agent tvojega brskalnika, kot pri vsakem spletnem
 strežniku. Cloudflarov [pravilnik o zasebnosti](https://www.cloudflare.com/privacypolicy/)
 opisuje, kako ravna s temi podatki. Cloudflare tudi prosi tvoj brskalnik,
 naj mu sporoči neuspešno povezavo, da lahko opazi izpade.
+
+Nekatere strani obstajajo tudi v regionalnem jeziku. Na teh straneh spletno mesto
+vpraša našega gostitelja, iz katere države in regije prihaja tvoja zahteva. Tako
+ti lahko ponudi ta jezik. Gostitelj to ugotovi iz tvojega IP-naslova.
+Nič se ne shrani ali zabeleži. Ko izbereš jezik, spletno mesto neha
+spraševati.
+
+Flasher dobi datoteko z vdelano programsko opremo za tvojo ploščo prek tega spletnega mesta,
+iz izdaj MeshCore na GitHubu. GitHub vidi naš strežnik, ne tebe.
 
 Prostovoljci, ki vodijo to spletno mesto, ne vklopijo Cloudflarove spletne analitike
 in nimajo dostopa do dnevnikov posameznih obiskovalcev.

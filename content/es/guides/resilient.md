@@ -5,11 +5,11 @@ description: 'Inundaciones y spam en una malla MeshCore: cómo reconocer cada ti
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '500188ff'
-  seeded: '2026-10-31'
+  source_hash: 'f3424fe8'
+  seeded: '2026-12-12'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', '133c764a', 'a3bb5172', 'f4cc9cad', 'ace7b1ee', '89651002', 'f4dfdf59', '764c832c', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', 'e862fb9b', '0046b51f', '25f34d1d', 'c3c3ea52', '853a0f1d', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'fb79c493', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', '537d0930', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', 'ace7b1ee', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
 ---
 
 ¿Los mensajes llegan tarde o no llegan? ¿Public se llena de basura? Eso es
@@ -30,25 +30,25 @@ Los ajustes de las tablas se basan en lo que hace el firmware. No todos
 han frenado ya una inundación en una malla real.
 
 {{< callout type="warning" >}}
-Algunos ajustes de esta página necesitan el firmware DMC. **MeshCore** 1.18.0
-de serie trae regiones, los límites de saltos `flood.max.*`, la detección
-de bucles y el ciclo de trabajo. El filtro de paquetes, las reglas con las
-que tu repetidor descarta basura, viene con el **firmware DMC** de
-[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Lo mismo
-pasa con el control por ciclo de trabajo y el filtro del companion. Esta
-página sigue la versión de desarrollo DMC 1.18.0 `ecfb2d4` del 19 de
-octubre de 2026. La página del [filtro de paquetes](/guides/filter/#firmware)
-explica dónde conseguirla.
+Algunos ajustes de esta página necesitan el firmware DMC. **MeshCore** 1.19.0
+de serie tiene regiones, los límites de saltos `flood.max.*`, la detección de
+bucles y el ciclo de trabajo. El filtro de paquetes son las reglas con las que
+tu repetidor descarta la basura. Viene con el **firmware DMC** de
+[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Lo mismo pasa
+con el bloqueo por ciclo de trabajo y el filtro de companion. Esta página se basa en
+la versión de desarrollo DMC 1.19.0.1 del 5 de diciembre de 2026 (`99e4f96`).
+La página del [filtro de paquetes](/guides/filter/#firmware) explica dónde
+conseguirla.
 {{< /callout >}}
 
 | Lo que ves | Qué es | Qué ayuda |
 | --- | --- | --- |
-| Peticiones a repetidores desde un mismo nodo, día y noche, y una malla que sigue lenta durante días | Un sistema domótico o un bot que pide su estado a los repetidores demasiado a menudo | `filter on`. Así el filtro de paquetes deja pasar 5 peticiones por minuto. Avisa al dueño. |
-| El mismo tipo de mensaje en un canal, cada minuto | Un bot que publica demasiado a menudo | [Bloquea el canal](/guides/filter/#channel) o [frena al remitente](/guides/filter/#sender). Avisa al dueño. |
-| Mensajes ilegibles en Public y otros canales | Un nodo con el firmware dañado o una configuración de radio errónea | `filter malformed on` los descarta en Public. Avisa al dueño. |
-| El anuncio de un mismo nodo cada pocos minutos | Un nodo configurado para anunciarse demasiado a menudo | `filter advert 24` deja pasar el anuncio de cada nodo una vez al día. `set flood.max.advert 3` mantiene los anuncios dentro de 3 saltos. |
+| Peticiones de un nodo a los repetidores, día y noche, y una malla que va lenta durante días | Una instalación domótica o un bot que pide su estado a los repetidores con demasiada frecuencia | `filter on`. Así, el filtro de paquetes deja pasar 5 peticiones por minuto. Avisa al dueño. |
+| El mismo tipo de mensaje en un canal, cada minuto | Un bot que publica con demasiada frecuencia | [Bloquea el canal](/guides/filter/#channel) o [frena al remitente](/guides/filter/#sender). Avisa al dueño. |
+| Mensajes ilegibles en Public y otros canales | Un nodo con firmware defectuoso o ajustes de radio incorrectos | `filter malformed on` los descarta en Public. Avisa al dueño. |
+| El anuncio de un nodo cada pocos minutos | Un nodo configurado para enviar anuncios con demasiada frecuencia | `filter advert 24` deja pasar el anuncio de cada nodo una vez al día. `set flood.max.advert 3` limita los anuncios a 3 saltos. |
 | Mensajes de muy lejos, con regiones que no son de aquí | Un puente que une mallas por internet | `set flood.max.unscoped 1`, y pon tu repetidor solo en las [regiones que cubre](/guides/settings/#traffic). |
-| El mismo mensaje pasa una y otra vez, con el ID de tu repetidor más de una vez en su ruta | Un repetidor que modifica paquetes y los reenvía, así que dan vueltas en bucle | La detección de bucles funciona en `minimal` por defecto. Con `set loop.detect moderate` descartas un bucle antes. |
+| El mismo mensaje pasa una y otra vez, con el ID de tu repetidor más de una vez en su ruta | Un repetidor que modifica los paquetes y los reenvía, de modo que entran en bucle | La detección de bucles está en `minimal` por defecto. `set loop.detect moderate` descarta un bucle antes. |
 
 ## Inundaciones a propósito {#purpose}
 
@@ -58,13 +58,13 @@ regla por sí sola frena la inundación.
 
 | Lo que ves | Qué es | Qué ayuda |
 | --- | --- | --- |
-| Muchos nodos nuevos con nombres aleatorios, cada uno con una clave nueva | Anuncios falsos | `filter rate 04 5 60` deja pasar 5 anuncios por minuto. `filter advert` no sirve: cada anuncio viene de una [clave nueva](#forged). |
-| Mensajes con texto ilegible de remitentes inventados, a menudo con fecha de hace más de un año | Spam de canal | `filter malformed on` los descarta en Public. `filter age 60` descarta los de fecha antigua en Public y en los [canales vigilados](/guides/filter/#settings). |
-| Hasta 200 mensajes directos por minuto a nodos que no existen, sin acuses de recibo de vuelta | Una inundación de mensajes directos | `filter rate 02 5 60`. Tu app no muestra estos mensajes; un observer sí. |
-| Ráfagas de peticiones desde un nodo a decenas de otros | Spam de peticiones | Con `filter on`, el filtro de paquetes deja pasar 5 peticiones por minuto. |
-| Un mensaje vuelve 10 a 20 minutos después, con casi la misma ruta | Replay: una copia enviada de nuevo | Un repetidor recuerda los últimos 160 paquetes que ha visto. Por eso, en una malla con mucho tráfico, una copia posterior vuelve a pasar. `filter age` descarta un mensaje de grupo más antiguo de lo que permitas. |
-| Mensajes de Public reenviados con un remitente inventado, a veces con una fecha antigua | Spam de eco | `filter age 60`. `filter malformed on` también descarta una fecha con más de una semana de desfase. |
-| Un mensaje cada pocos segundos en varios canales, cada uno con un nombre nuevo, con preguntas corrientes | Una oleada de bots | `filter rate 05 10 60`, y [bloquea los canales](/guides/filter/#channel) que no se usan en tu zona. Cada nombre es nuevo, así que las [reglas de remitente](#forged) no lo detectan. |
+| Muchos nodos nuevos con nombres aleatorios, cada uno con una clave nueva | Anuncios falsos | `filter rate 04 5 60` deja pasar 5 anuncios por minuto. `filter advert` no ayuda: cada anuncio viene de una [clave nueva](#forged). |
+| Mensajes con texto ilegible de remitentes inventados, a menudo con fecha de hace más de un año | Spam en canales | `filter malformed on` los descarta en Public. `filter age 60` descarta los que tienen fecha antigua en Public y en los [canales vigilados](/guides/filter/#settings), y también los que tienen fecha futura. |
+| Hasta 200 mensajes directos por minuto a nodos que no existen, sin ninguna confirmación de vuelta | Una inundación de mensajes directos | `filter rate 02 5 60`. Tu app no muestra estos mensajes; un observador sí. |
+| Ráfagas de peticiones de un nodo a decenas de otros | Spam de peticiones | Con `filter on`, el filtro de paquetes deja pasar 5 peticiones por minuto. |
+| Un mensaje vuelve entre 10 y 20 minutos después, con casi la misma ruta | Reenvío: una copia enviada otra vez | Un repetidor recuerda los últimos 160 paquetes que vio. Por eso, en una malla con mucho tráfico, una copia posterior vuelve a pasar. `filter age` descarta un mensaje de grupo más antiguo de lo que permites. |
+| Mensajes de Public enviados otra vez con un remitente inventado, a veces con una fecha antigua | Spam de eco | `filter age 60`. `filter malformed on` también descarta una fecha con más de una semana de desfase. |
+| Un mensaje cada pocos segundos en varios canales, cada uno con un nombre nuevo, que hace preguntas corrientes | Una oleada de bots | `filter rate 05 10 60`, y [bloquea los canales](/guides/filter/#channel) que no se usan en tu zona. Cada nombre es nuevo, así que las [reglas de remitente](#forged) no la detectan. |
 
 ## Lo que ha funcionado {#worked}
 
@@ -108,7 +108,7 @@ trabajo siguen funcionando.
 
 ## Ajustes para cualquier inundación {#always}
 
-Estos sirven sea cual sea la inundación:
+Estos ajustes ayudan a todo lo que inunda la malla:
 
 - **Ciclo de trabajo al 10%.** Así tu repetidor nunca transmite más de lo
   que permite la ley, entre lo que entre. La
@@ -144,8 +144,12 @@ get dc.gate.status
 
 {{< dc-gate >}}
 
-Lo que descarta no aparece en `filter stats`. Cuando el repetidor vuelve a
-estar tranquilo, las regiones regresan, empezando por la más interior.
+Lo que descarta no aparece en `filter stats`. Cuando el repetidor vuelve
+a tener poco tráfico, las regiones regresan, primero la más interna. Esto
+ocurre por debajo del 25%: el umbral del 35% menos un margen de 10.
+Cámbialos con `set dc.gate.thresh` y `set dc.gate.hyst`. Mantén el margen
+por debajo del umbral, o las regiones no regresan nunca. En una subbanda
+del 1%, conviene más un umbral de 10 a 15.
 
 ## Ver una inundación {#see}
 
@@ -163,6 +167,9 @@ más corta ha pasado por menos repetidores reales, así que se oyó más cerca
 del remitente.
 
 {{< copies >}}
+
+En los Países Bajos, [MC Spam Detector](https://mc-spamdetector.nl/) muestra
+si hay una inundación en curso y recoge las anteriores.
 
 En tu propio repetidor, `filter stats` muestra lo que descartó el filtro
 de paquetes. `filter stats top` muestra el primer byte de los ID de nodo

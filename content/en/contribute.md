@@ -1,6 +1,6 @@
 ---
 title: "Contribute"
-lead: "This guide is written, checked and translated by volunteers. Here is how to help, with or without a GitHub account."
+lead: "Volunteers write, check and translate this site. Here is how to help, with or without a GitHub account."
 description: "Add your community, a device or a project, review a translation, or improve a guide on meshcore-info.eu."
 ---
 
@@ -16,7 +16,7 @@ takes it from there.
 
 ## Add your community {#community}
 
-Run a local MeshCore group that anyone can join? Fill in the
+Do you run a local MeshCore group that anyone can join? Fill in the
 [community form](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=add-community.yml)
 with the name, the area and the public links. Once added, your group appears
 on the [Local groups](/community/) page in every language.

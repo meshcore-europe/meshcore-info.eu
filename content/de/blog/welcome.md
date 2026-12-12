@@ -24,7 +24,7 @@ Kopiere diesen Text für deine Nachrichtenseite, deinen Newsletter oder deinen G
 
 **Wer und was.** Mit MeshCore schreibst du Nachrichten abseits der üblichen Netze. Kurze
 Texte gehen per Funk von Knoten zu Knoten, ohne Internet und ohne Abo. Repeater
-(kleine LoRa-Funkgeräte) leiten jede Nachricht weiter. Das Mesh
+(kleine LoRa-Funkgeräte) geben jede Nachricht weiter. Das Mesh
 funktioniert auch bei einem Stromausfall oder wenn das Internet ausfällt, solange die Repeater
 Strom haben. Sprache und Fotos
 überträgt es nicht, und es ersetzt keine Notrufdienste. Am

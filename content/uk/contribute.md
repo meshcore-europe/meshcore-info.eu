@@ -1,15 +1,15 @@
 ---
 title: Долучитися
-lead: Цей посібник пишуть, перевіряють і перекладають волонтери. Ось як можна допомогти, з обліковим записом GitHub або без нього.
+lead: Волонтери пишуть, перевіряють і перекладають цей сайт. Ось як допомогти, з акаунтом GitHub або без нього.
 description: Додай свою спільноту, пристрій або проєкт, перевір переклад чи вдоскональ посібник на meshcore-info.eu.
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '1ae1bf12'
-  seeded: '2026-11-21'
-  fields: {title: '97b0c61b', lead: 'e9b40d4d', description: '3bd97cd2'}
-  sections: ['6e9d4b61', 'aca796d7', 'd4848d5b', '09da3428', '4b12bb2c', '645c82d3', 'c755b654']
-  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f2c726cd', '2e9d1fdd', 'b2a902ba', 'b15ce10b', '2be86888', '3db6cb63', '27956f26', 'a252a0ee', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
+  source_hash: '023909c7'
+  seeded: '2026-12-12'
+  fields: {title: '97b0c61b', lead: '676d9d91', description: '3bd97cd2'}
+  sections: ['6e9d4b61', '7b37f7d6', 'd4848d5b', '09da3428', '4b12bb2c', '645c82d3', 'c755b654']
+  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', '2be86888', '3db6cb63', '27956f26', 'a252a0ee', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
 ---
 
 Усе, що є на цьому сайті, зберігається в публічному
@@ -24,9 +24,9 @@ translation:
 
 ## Додай свою спільноту {#community}
 
-Ведеш місцеву групу MeshCore, до якої може приєднатися будь-хто? Заповни
+Ти ведеш місцеву групу MeshCore, до якої може приєднатися будь-хто? Заповни
 [форму спільноти](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=add-community.yml):
-вкажи назву, район і публічні посилання. Після додавання твоя група з'явиться
+вкажи назву, район і публічні посилання. Коли групу додадуть, вона з'явиться
 на сторінці [Місцеві групи](/community/) усіма мовами.
 
 ## Запропонуй пристрій або проєкт {#device-project}

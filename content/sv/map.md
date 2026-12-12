@@ -2,15 +2,15 @@
 title: Täckningskartor
 layout: map
 lead: Se hur långt meshen når, var noderna finns och vilka vägar meddelandena tar. Grupper runt om i Europa driver kartorna.
-description: Livekartor, täckningskartor och paketanalysverktyg för MeshCore i Europa och enskilda länder.
+description: 'Live-kartor för MeshCore, täckningskartor och paketanalysverktyg för Europa och per land: se noderna nära dig och hur långt meshen når.'
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '24bfdf6b'
-  seeded: '2026-11-04'
-  fields: {title: '4b9f20a0', lead: 'fedb89bb', description: 'b5719f82'}
-  sections: ['24bfdf6b']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '70c417f2', '9fef7e16']
+  source_hash: '6063c41f'
+  seeded: '2026-12-12'
+  fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
+  sections: ['6063c41f']
+  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
 En nod syns på kartorna när ägaren publicerar den, eller när en
@@ -26,7 +26,7 @@ för den kopia som kom fram först. De andra sparas inte.
 Ser en rutt på en karta osannolik ut? Kontrollera 2 av ruttens noder med Line of Sight i
 MeshCore-appen. [Repeaterguiden](/repeater-guide/#check-site) visar hur du gör.
 
-Kartorna behöver internet, men det gör inte meshen. [Varför](/network/)
+De här kartorna behöver internet, men det gör inte meshen. [Nätverket](/network/) förklarar varför.
 
 Driver du en repeater, alltså en nod som skickar meddelanden vidare? Ange positionen med `set lat` och `set lon`, så kan kartorna
 placera ut den. I [repeater-guiden](/repeater-guide/#config) ser du hur du gör.

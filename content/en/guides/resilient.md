@@ -34,10 +34,10 @@ duty-cycle gating and the companion filter. This page follows the DMC
 
 | What you see | What it is | What helps |
 | --- | --- | --- |
-| Requests to repeaters from one node, day and night, and a mesh that stays slow for days | A home automation or a bot that asks repeaters for their status too often | `filter on`. The packet filter then passes 5 requests a minute. Tell the owner. |
+| Requests to repeaters from one node, day and night, and a mesh that stays slow for days | A home automation setup or a bot that asks repeaters for their status too often | `filter on`. The packet filter then passes 5 requests a minute. Tell the owner. |
 | The same kind of message on a channel, every minute | A bot that posts too often | [Block the channel](/guides/filter/#channel) or [slow the sender down](/guides/filter/#sender). Tell the owner. |
 | Unreadable messages on Public and other channels | A node with broken firmware or wrong radio settings | `filter malformed on` drops them on Public. Tell the owner. |
-| One node's advert every few minutes | A node set to advert too often | `filter advert 24` passes each node's advert once a day. `set flood.max.advert 3` keeps adverts within 3 hops. |
+| One node's advert every few minutes | A node set to send adverts too often | `filter advert 24` passes each node's advert once a day. `set flood.max.advert 3` keeps adverts within 3 hops. |
 | Messages from far away, with regions that do not belong here | A bridge that links meshes over the internet | `set flood.max.unscoped 1`, and put your repeater only in the [regions it serves](/guides/settings/#traffic). |
 | The same message passes again and again, with your repeater's ID in its path more than once | A repeater that changes packets and passes them on, so they loop | Loop detection runs at `minimal` by default. `set loop.detect moderate` drops a loop sooner. |
 
@@ -94,7 +94,7 @@ working.
 
 ## Settings for every flood {#always}
 
-These hold whatever floods the mesh:
+These help whatever floods the mesh:
 
 - **Duty cycle at 10%.** Your repeater then never transmits more than the
   law allows, whatever comes in. The

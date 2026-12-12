@@ -1,15 +1,15 @@
 ---
 title: Contribuer
-lead: Des bénévoles rédigent, vérifient et traduisent ce guide. Voici comment tu peux aider, avec ou sans compte GitHub.
+lead: Des bénévoles écrivent, vérifient et traduisent ce site. Voici comment aider, avec ou sans compte GitHub.
 description: Ajoute ta communauté, un appareil ou un projet, relis une traduction ou améliore un guide sur meshcore-info.eu.
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '1ae1bf12'
-  seeded: '2026-11-21'
-  fields: {title: '97b0c61b', lead: 'e9b40d4d', description: '3bd97cd2'}
-  sections: ['6e9d4b61', 'aca796d7', 'd4848d5b', '09da3428', '4b12bb2c', '645c82d3', 'c755b654']
-  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f2c726cd', '2e9d1fdd', 'b2a902ba', 'b15ce10b', '2be86888', '3db6cb63', '27956f26', 'a252a0ee', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
+  source_hash: '023909c7'
+  seeded: '2026-12-12'
+  fields: {title: '97b0c61b', lead: '676d9d91', description: '3bd97cd2'}
+  sections: ['6e9d4b61', '7b37f7d6', 'd4848d5b', '09da3428', '4b12bb2c', '645c82d3', 'c755b654']
+  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', '2be86888', '3db6cb63', '27956f26', 'a252a0ee', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
 ---
 
 Tout le contenu de ce site se trouve dans un
@@ -20,8 +20,9 @@ Pas de compte GitHub ? Écris-nous sur [Discord](https://discord.meshcore-info.e
 ## Ajouter ta communauté {#community}
 
 Tu animes un groupe MeshCore local ouvert à tous ? Remplis le
-[formulaire communauté](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=add-community.yml)
-avec le nom, la zone et les liens publics. Une fois ajouté, ton groupe apparaît sur la page [Groupes locaux](/community/) dans toutes les langues.
+[formulaire de communauté](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=add-community.yml)
+avec le nom, la zone et les liens publics. Une fois ajouté, ton groupe apparaît
+sur la page [Groupes locaux](/community/) dans toutes les langues.
 
 ## Proposer un appareil ou un projet {#device-project}
 

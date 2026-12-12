@@ -1,16 +1,16 @@
 ---
 title: Guide des antennes
 lead: La bonne antenne, bien montée, porte plus loin qu'une puissance plus forte. Vérifie l'antenne de ton companion, puis choisis, branche et monte celle d'un répéteur.
-description: 'Choisis et monte une antenne MeshCore pour 868 MHz : vérifie le fouet du companion (ton appareil personnel), les types d''antenne et le gain, les connecteurs, la perte du câble par mètre, les filtres, le montage et la façon dont le gain compte dans la limite légale.'
+description: 'Choisis et installe une antenne MeshCore pour 868 MHz : vérifie le fouet d''un companion, les types d''antennes et le gain, les connecteurs, la perte du câble par mètre, les filtres, le montage et la façon dont le gain compte dans la limite légale.'
 eyebrow: Compagnon et répéteur · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-12'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 La hauteur, une antenne accordée et un câble court t'apportent plus de portée qu'un milliwatt de plus. Ce guide commence par le companion, la radio depuis laquelle tu envoies tes messages. Il traite ensuite de l'antenne d'un répéteur, un nœud qui relaie les messages depuis un toit ou un mât.
@@ -22,9 +22,9 @@ Fixe l'antenne avant d'allumer la radio. Une radio LoRa qui émet sans
 antenne peut endommager sa propre puce.
 {{< /callout >}}
 
-L'antenne fournie avec ta carte fait l'affaire. Fixe-la, tiens le
-nœud droit et commence à envoyer des messages. Une meilleure antenne
-sur un companion apporte peu. Un répéteur à portée apporte beaucoup.
+L'antenne livrée avec ta carte fait l'affaire. Fixe-la, tiens le
+nœud à la verticale et commence à envoyer des messages. Une meilleure
+antenne sur un companion apporte peu. Un répéteur à portée apporte beaucoup.
 
 N'achète une antenne fouet séparée que si celle fournie est cassée ou
 absente. Toutes les antennes fouet vendues pour 868 MHz ne sont pas
@@ -66,10 +66,10 @@ avant de la monter.
 
 ## Le gain et le faisceau {#gain}
 
-Le gain n'ajoute pas de puissance. Il prend le signal qui partirait vers
-le haut et le bas, et l'envoie le long de l'horizon. Comme une lampe
-torche dont tu resserres le faisceau : la même pile, un faisceau plus long et plus
-étroit. Un dipôle et une colinéaire du même fabricant le montrent :
+Le gain n'ajoute pas de puissance. Il prend le signal qui partirait vers le haut et vers le bas
+et le concentre vers l'horizon. Comme une lampe torche que tu focalises : la même pile,
+un faisceau plus long et plus étroit. Un dipôle et une colinéaire du même fabricant
+le montrent :
 
 | Antenne | Gain | Ouverture verticale |
 |---|---|---|
@@ -91,16 +91,15 @@ têtes. Un dipôle les couvre. Une Yagi va plus loin : 16.6 dBi dans un
 faisceau de 23 degrés de haut et 25 degrés de large (Amphenol Procom
 7176870), et rien sur les côtés.
 
-Le gain se mesure par rapport à une référence. Le dBi prend pour référence une
-antenne idéale qui émet autant dans toutes les directions. Le dBd prend pour
-référence un dipôle demi-onde, qui a lui-même 2.15 dBi : même l'antenne la
-plus simple n'émet rien droit vers le haut ou le bas. Un dipôle plus
-long, de 1.25 longueur d'onde, atteint 5.2 dBi. Une colinéaire empile
-plutôt des éléments demi-onde les uns au-dessus des autres. Plus elle en
-empile, plus le gain est élevé. Concentre le même signal dans la moitié
-de l'espace et il y est deux fois plus fort : 3 dB. Dans un quart, 4 fois
-plus fort : 6 dB. Les fabricants indiquent le gain en dBi. La limite
-légale s'exprime en dBd, voir [Dans la limite légale](#legal).
+Le gain se mesure par rapport à une référence. Le dBi se compare à une antenne idéale
+qui émet autant dans toutes les directions. Le dBd se compare à un dipôle
+demi-onde, qui fait lui-même 2.15 dBi : même l'antenne la plus simple n'émet rien
+à la verticale, ni vers le haut ni vers le bas. Un dipôle plus long, de 1.25 longueur d'onde, atteint 5.2 dBi.
+Une antenne colinéaire, elle, empile des éléments demi-onde les uns au-dessus des autres : plus
+elle en empile, plus le gain monte. Concentre le même signal dans la moitié de
+l'espace et il y est deux fois plus fort : 3 dB. Dans un quart, 4 fois plus fort : 6 dB.
+Les fabricants indiquent le gain en dBi. La limite légale s'exprime en dBd, voir
+[Dans la limite légale](#legal).
 
 ### Quel gain pour ton site {#choose-gain}
 
@@ -132,13 +131,7 @@ gain de son antenne d'origine lui convient donc le mieux.
 
 ## Pourquoi à la verticale {#vertical}
 
-Deux antennes s'entendent au mieux quand elles pointent dans le même
-sens. La perte augmente avec l'angle entre elles : 45 degrés coûtent
-3 dB, la moitié de ton signal. À 90 degrés, une antenne couchée face à
-une antenne droite, en théorie rien n'arrive. Le maillage est vertical,
-donc ton antenne l'est aussi. Cela vaut aussi pour un companion sur un
-bureau : si tu le couches à plat, chaque nœud autour de toi entend moins
-bien.
+Deux antennes s'entendent le mieux quand elles sont orientées dans le même sens. La perte augmente avec l'angle entre elles : à 45 degrés, tu perds 3 dB, soit la moitié de ton signal. À 90 degrés, avec une antenne à plat face à une antenne verticale, rien n'arrive en théorie. Dans le maillage, les antennes sont verticales, donc la tienne aussi. C'est pareil pour un companion posé sur un bureau : si tu le couches à plat, chaque nœud autour de toi t'entend moins bien.
 
 ## Connecteurs {#connectors}
 
@@ -206,24 +199,23 @@ d'émission. Sa bande passante doit inclure la fréquence de ton préréglage.
 ## Montage {#mounting}
 
 - **Au-dessus du bord du toit.** L'antenne a besoin d'une vue dégagée
-  dans chaque direction qu'elle dessert. Même quelques mètres au-dessus des
-  toits voisins, c'est déjà utile. [Choisir un site](/repeater-guide/#site) dans
-  le guide du répéteur montre comment vérifier la vue.
+  dans toutes les directions qu'elle couvre. Dépasser les toits voisins
+  de quelques mètres aide déjà. La section [Choisir un site](/repeater-guide/#site)
+  du guide du répéteur montre comment vérifier le dégagement.
 - **Loin du métal.** Les gouttières, les mâts, les autres antennes et les
-  toits en métal près de l'antenne modifient son diagramme de rayonnement et son accord.
+  toits en métal près de l'antenne modifient son diagramme et son accord.
   Monte-la au sommet du mât, pas à côté.
-- **À la verticale.** Utilise un niveau à bulle, voir
-  [Pourquoi à la verticale](#vertical).
+- **À la verticale.** Utilise un niveau à bulle ; vois [Pourquoi à la verticale](#vertical).
 - **Boucle d'égouttement.** Laisse le câble pendre sous le connecteur
-  avant qu'il ne remonte ou ne rentre à l'intérieur. L'eau s'égoutte alors au lieu de
-  couler dans le raccord.
+  avant qu'il remonte ou entre dans le bâtiment. L'eau s'égoutte alors au
+  lieu de couler dans le raccord.
 - **Étanchéifie chaque connecteur extérieur.** L'eau dans un connecteur
-  augmente la perte et corrode la broche. Protège-le de la pluie et
+  augmente les pertes et corrode la broche. Protège-le de la pluie et
   vérifie l'étanchéité chaque année.
 - **Foudre.** Une antenne sur un toit est une cible. Un parafoudre à
-  éclateur à gaz dans le câble se déclenche lors d'une surtension et
-  la dévie vers la terre. Pour la mise à la terre, suis [Matériel](/repeater-guide/#hardware) dans le
-  guide du répéteur et la réglementation locale.
+  tube à gaz placé sur le câble se déclenche lors d'une surtension et
+  la dérive vers la terre. Suis la section [Matériel](/repeater-guide/#hardware)
+  du guide du répéteur et les règles de mise à la terre en vigueur chez toi.
 
 ## Dans la limite légale {#legal}
 

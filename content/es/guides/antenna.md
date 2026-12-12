@@ -1,16 +1,16 @@
 ---
 title: Guía de antenas
 lead: Una buena antena, bien montada, llega más lejos que más potencia. Revisa la antena de tu companion y después elige, conecta y monta una para un repetidor.
-description: 'Elige y monta una antena MeshCore para 868 MHz: revisa el látigo de un companion, tipos de antena y ganancia, conectores, pérdida del cable por metro, filtros, montaje y cómo cuenta la ganancia para el límite legal.'
+description: 'Elige y monta una antena MeshCore para 868 MHz: revisa la antena de látigo del companion, los tipos de antena y su ganancia, los conectores, la pérdida del cable por metro, los filtros, el montaje y cómo cuenta la ganancia para el límite legal.'
 eyebrow: Companion y repetidor · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-12'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 La altura, una antena bien sintonizada y un cable corto dan más alcance
@@ -25,9 +25,9 @@ Conecta la antena antes de encender la radio. Una radio LoRa que transmite
 sin antena puede dañar su propio chip.
 {{< /callout >}}
 
-La antena que venía con tu placa cumple su función. Conéctala, sostén el
+La antena que venía con tu placa cumple su función. Conéctala, mantén el
 nodo en vertical y empieza a enviar mensajes. Una antena mejor en un
-companion aporta poco; un repetidor a tu alcance aporta mucho.
+companion aporta poco; un repetidor al alcance aporta mucho.
 
 Compra un látigo aparte solo si el original está roto o te falta. No todos
 los látigos que se venden para 868 MHz están sintonizados para esa
@@ -68,9 +68,9 @@ antes de montarla.
 
 ## La ganancia y el haz {#gain}
 
-La ganancia no añade potencia. Toma la señal que iría hacia arriba y hacia
-abajo y la envía a lo largo del horizonte. Es como enfocar una linterna: la
-misma pila, un haz más largo y estrecho. Un dipolo y una colineal del mismo
+La ganancia no añade potencia. Toma la señal que iría hacia arriba y hacia abajo
+y la envía a lo largo del horizonte. Es como una linterna que enfocas: la misma
+pila, un haz más largo y más estrecho. Un dipolo y una colineal del mismo
 fabricante lo muestran:
 
 | Antena | Ganancia | Ancho de haz vertical |
@@ -92,16 +92,15 @@ cubre. Una Yagi lleva esto más lejos: 16.6 dBi en un haz de 23 grados de
 alto y 25 grados de ancho (Amphenol Procom 7176870), y nada hacia los
 lados.
 
-La ganancia se mide frente a una referencia. El dBi toma como referencia una
-antena ideal que emite igual en todas las direcciones. El dBd toma como
-referencia un dipolo de media onda, que ya tiene 2.15 dBi: ni siquiera la
-antena más sencilla emite nada justo hacia arriba ni hacia abajo. Un dipolo
-más largo, de 1.25 longitudes de onda, llega a 5.2 dBi. Una colineal, en
-cambio, apila elementos de media onda uno encima de otro: cuantos más apila,
-mayor es la ganancia. Si concentras la misma señal en la mitad del espacio,
-allí es el doble de fuerte: 3 dB. En una cuarta parte, 4 veces más fuerte:
-6 dB. Los fabricantes indican la ganancia en dBi; el límite legal se expresa
-en dBd, mira [Dentro del límite legal](#legal).
+La ganancia se mide frente a una referencia. dBi compara con una antena ideal
+que emite por igual en todas las direcciones. dBd compara con un dipolo de media
+onda, que ya tiene 2.15 dBi: ni siquiera la antena más sencilla emite nada hacia
+arriba ni hacia abajo. Un dipolo más largo, de 1.25 longitudes de onda, llega
+a 5.2 dBi. Una antena colineal, en cambio, apila elementos de media onda uno encima
+de otro: cuantos más apila, mayor es la ganancia. Si concentras la misma señal
+en la mitad del espacio, allí llega el doble de fuerte: 3 dB. En una cuarta
+parte, 4 veces más fuerte: 6 dB. Los fabricantes indican la ganancia en dBi;
+el límite legal se mide en dBd, consulta [Dentro del límite legal](#legal).
 
 ### Qué ganancia para tu emplazamiento {#choose-gain}
 
@@ -132,11 +131,11 @@ ganancia baja con la que venía es la que mejor le va.
 ## Por qué en vertical {#vertical}
 
 Las antenas se oyen mejor cuando apuntan en la misma dirección. La pérdida
-crece con el ángulo entre ellas: 45 grados cuestan 3 dB, la mitad de tu
-señal. A 90 grados, una antena tumbada frente a una vertical, en teoría no
-llega nada. La malla está en vertical, así que tu antena también debe
-estarlo. Esto vale también para un companion en una mesa: si lo tumbas,
-todos los nodos a tu alrededor te oyen peor.
+crece con el ángulo entre ellas: 45 grados cuestan 3 dB, la mitad de tu señal.
+A 90 grados, con una antena tumbada frente a una vertical, en teoría no llega nada.
+La malla está en vertical, así que tu antena también debe estarlo. Lo mismo pasa con
+un companion sobre una mesa: si lo tumbas, todos los nodos a tu alrededor oyen
+menos.
 
 ## Conectores {#connectors}
 
@@ -202,25 +201,24 @@ banda de paso debe incluir la frecuencia de tu preset.
 
 ## Montaje {#mounting}
 
-- **Por encima del borde del tejado.** La antena necesita vista despejada en
-  cada dirección que cubre. Incluso unos pocos metros por encima de los
-  tejados de alrededor ayudan. En la guía de repetidores, [Elige un
-  emplazamiento](/repeater-guide/#site) explica cómo comprobar la vista.
-- **Lejos del metal.** Los canalones, mástiles, otras antenas y tejados
-  metálicos junto a la antena cambian su diagrama y su sintonía. Móntala en
-  lo alto del mástil, no a un lado.
-- **En vertical.** Usa un nivel de burbuja; mira [Por qué en
-  vertical](#vertical).
+- **Por encima del borde del tejado.** La antena necesita una visión despejada
+  en todas las direcciones que cubre. Incluso unos pocos metros por encima de
+  los tejados cercanos ayudan. El apartado [Elige un emplazamiento](/repeater-guide/#site)
+  de la guía del repetidor explica cómo comprobar la visión.
+- **Lejos del metal.** Los canalones, los mástiles, otras antenas y los
+  tejados metálicos junto a la antena alteran su diagrama y su sintonía.
+  Móntala en lo alto del mástil, no a su lado.
+- **En vertical.** Usa un nivel de burbuja; consulta [Por qué en vertical](#vertical).
 - **Bucle de goteo.** Deja que el cable cuelgue por debajo del conector
-  antes de que suba o entre. Así el agua gotea en vez de correr hacia la
-  unión.
-- **Sella cada conector exterior.** El agua en un conector aumenta la
-  pérdida y corroe la clavija. Séllalo contra la lluvia y revisa el sellado
-  cada año.
+  antes de que suba o entre. Así el agua gotea hacia abajo en lugar de
+  meterse en la unión.
+- **Sella todos los conectores exteriores.** El agua en un conector aumenta
+  la pérdida y corroe la clavija. Séllalos contra la lluvia y revisa el
+  sellado cada año.
 - **Rayos.** Una antena en un tejado es un blanco. Un descargador de gas en
-  el cable se dispara con una sobretensión y la deriva a tierra. Para la
-  toma de tierra, sigue [Hardware](/repeater-guide/#hardware) en la guía de
-  repetidores y la normativa local.
+  el cable se dispara con una sobretensión y la desvía a tierra. Sigue el
+  apartado [Hardware](/repeater-guide/#hardware) de la guía del repetidor y
+  las normas de tu zona sobre la toma de tierra.
 
 ## Dentro del límite legal {#legal}
 

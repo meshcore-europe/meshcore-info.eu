@@ -1,16 +1,16 @@
 ---
 title: Antennegids
 lead: De goede antenne, goed monteard, rikt fierder as mear fermogen. Kontrolearje de antenne op dyn companion, en kies, ferbyn en montearje dan ien foar in repeater.
-description: 'In MeshCore-antenne foar 868 MHz kieze en montearje: in companion-sprút kontrolearje, antennetypen en winst, konnektors, kabelferlies per meter, filters, montaazje en hoe''t winst meitelt foar de wetlike limyt.'
+description: 'Kies en monteer in MeshCore-antenne foar 868 MHz: besjoch in companion-sprietantenne, antennetypen en gain, connectors, kabelferlies per meter, filters, montaazje en hoe''t gain meitelt foar de wetlike limyt.'
 eyebrow: Companion en repeater · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-12'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 Hichte, in ôfstimde antenne en in koarte kabel jouwe mear berik as hokker ekstra
@@ -25,9 +25,9 @@ Set de antenne derop foardatsto de radio oansetst. In LoRa-radio dy't
 sûnder antenne útstjoert, kin syn eigen chip skansearje.
 {{< /callout >}}
 
-De antenne dy't by dyn board siet, docht wat er dwaan moat. Set him derop, hâld
-de node rjochtop en begjin mei berjochtsjen. In bettere
-antenne op in companion wint net folle. In repeater binnen berik wint in protte.
+De antenne dy't by dyn board siet, docht syn wurk. Set him derop, hâld de
+node rjocht omheech en begjin mei berjochten stjoeren. In bettere antenne op in
+companion helpt dy net folle. In repeater binnen berik helpt dy in soad.
 
 Keapje allinnich in losse sprút as de meilevere stikken is of ûntbrekt. Net
 elke sprút dy't foar 868 MHz ferkocht wurdt, is dêrop ôfstimd. [Kontrolearje him mei in
@@ -65,10 +65,10 @@ him montearrest.
 
 ## Winst en de bondel {#gain}
 
-Winst foeget gjin fermogen ta. Winst nimt it sinjaal dat omheech en omleech
-gean soe, en stjoert it lâns de kim. Lykas in bûslampe dy'tsto skerpstelst: deselde batterij,
-in langere en smellere bondel. In dipoal en in collinear fan deselde makker
-litte it sjen:
+Fersterking jout gjin ekstra fermogen. Fersterking nimt it sinjaal dat omheech en omleech
+gean soe, en stjoert it lâns de kim. Lykas in bûslampe dy'tsto skerp stelst:
+deselde batterij, in langere en smellere bondel. In dipoal en in collinear fan
+deselde fabrikant litte dat sjen:
 
 | Antenne | Winst | Fertikale bondelbreedte |
 |---|---|---|
@@ -90,14 +90,14 @@ en 25 graden breed (Amphenol Procom
 7176870), en neat nei de kanten.
 
 Winst mjitsto tsjin in referinsje. dBi fergeliket mei in ideale antenne dy't
-yn elke rjochting gelyk stjoert. dBd fergeliket mei in heale-golf-dipoal,
-dy't sels 2.15 dBi hat: sels de ienfâldichste antenne stjoert neat rjocht
-omheech of omleech. In langere dipoal, fan 1.25 golflingten, komt op 5.2 dBi. In collinear
-stapelet ynstee heale-golf-elemininten boppe-inoar: hoe mear er stapelet, hoe
-heger de winst. Parsto itselde sinjaal yn de helte fan de romte, dan is it dêr
-twa kear sa sterk: 3 dB. Yn in kwart is it 4 kear sa sterk: 6 dB.
-Makkers jouwe winst yn dBi. De wetlike limyt telt yn dBd, sjoch
-[Binnen de wetlike limyt](#legal).
+yn elke rjochting itselde stjoert. dBd fergeliket mei in healwelle-dipoal,
+dy't op himsels al 2.15 dBi hat: sels de ienfâldichste antenne stjoert neat rjocht
+omheech of omleech. In langere dipoal, fan 1.25 golflingte, komt op 5.2 dBi. In collinear
+stapelet ynstee healwelle-eleminten boppe elkoar: hoe mear er stapelet, hoe
+heger de winst. Druk itselde sinjaal yn de helte fan 'e romte, en it is dêr
+twa kear sa sterk: 3 dB. Yn in fearnsdiel, 4 kear sa sterk: 6 dB.
+Fabrikanten jouwe de winst op yn dBi; de wetlike grins rekkenet yn dBd, sjoch
+[Binnen de wetlike grins](#legal).
 
 ### Hokker winst foar dyn lokaasje {#choose-gain}
 
@@ -124,11 +124,11 @@ wiist alle kanten út, dus de lege winst dêr't er mei kaam, past him it bêste.
 
 ## Wêrom fertikaal {#vertical}
 
-Antennes hearre inoar it bêste as se deselde kant út wize. It ferlies groeit
+Antennes hearre inoar it bêste as se deselde kant út wize. It ferlies nimt ta
 mei de hoeke tusken harren: 45 graden kostet 3 dB, de helte fan dyn sinjaal. By
 90 graden, in platte antenne tsjin in rjochtopsteande, komt der yn teory neat
-oan. It mesh stiet rjochtop, dus dyn antenne ek. Dat jildt ek
-foar in companion op in buro: lizt er plat, dan heart elke node om dy hinne
+oan. It mesh stiet rjochtop, dus dyn antenne stiet ek rjochtop. Itselde jildt
+foar in companion op in buro: lis him plat, dan heart elke node om dy hinne
 minder.
 
 ## Konnektors {#connectors}
@@ -194,22 +194,22 @@ de frekwinsje fan dyn preset befetsje.
 
 ## Montaazje {#mounting}
 
-- **Boppe de dakrâne.** De antenne hat frij sicht nedich yn elke
-  rjochting dy't er betsjinnet. Sels in pear meter boppe de dakken der omhinne
-  helpt. Yn [Kies in lokaasje](/repeater-guide/#site) yn de repeatergids
-  sjochsto hoe'tsto it sicht kontrolearrest.
+- **Boppe de dakrâne.** De antenne hat frij sicht nedich yn elke rjochting
+  dy't er betsjinnet. Sels in pear meter boppe de dakken om him hinne
+  helpt al. [Kies in plak](/repeater-guide/#site) yn de repeatergids lit sjen
+  hoe'tsto it sicht neigiest.
 - **Fuort fan metaal.** Dakgoaten, mêsten, oare antennes en metalen dakken
-  njonken de antenne feroarje syn patroan en ôfstimming. Montearje him boppe op de
-  mêst, net dernjonken.
-- **Rjochtop.** Brûk in wetterpas, sjoch [Wêrom fertikaal](#vertical).
-- **Drippelbôge.** Lit de kabel ûnder de konnektor hingje foardat er omheech
-  of nei binnen giet. It wetter drippet dan ôf en rint net yn de ferbining.
-- **Slút elke konnektor bûten wetterticht ôf.** Wetter yn in konnektor fergruttet it ferlies
-  en lit de pin roastje. Slút him ôf tsjin rein en kontrolearje de ôfsluting alle jierren.
+  njonken de antenne feroarje syn stralingspatroan en ôfstimming. Montearje
+  him boppe op de mêst, net dernjonken.
+- **Rjochtop.** Brûk in wetterpas; sjoch [Wêrom fertikaal](#vertical).
+- **Drippelloop.** Lit de kabel ûnder de konnektor hingje foardat er omheech
+  of nei binnen giet. Dan drippet it wetter derôf en rint it net yn de ferbining.
+- **Slút elke konnektor bûtendoar ôf.** Wetter yn in konnektor fergruttet it ferlies
+  en lit de pin korrodearje. Slút him wetterticht ôf tsjin rein en sjoch de ôfsluting elk jier nei.
 - **Wjerljocht.** In antenne op in dak is in doelwyt. In gasûntladingsôflieder
-  yn de kabel giet by in oerspanning oan en liedt dy nei de ierde. Folgje
-  [Hardware](/repeater-guide/#hardware) yn de repeatergids en dyn pleatslike
-  regels foar it ierden.
+  yn de kabel slacht by in oerspanning oan en liedt dy ôf nei de ierde. Folgje
+  [Hardware](/repeater-guide/#hardware) yn de repeatergids en dyn lokale
+  regels foar ierding.
 
 ## Binnen de wetlike limyt {#legal}
 

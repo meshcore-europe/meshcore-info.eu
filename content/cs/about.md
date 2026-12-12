@@ -1,23 +1,22 @@
 ---
 title: Co je MeshCore?
 lead: MeshCore posílá textové zprávy rádiem, od uzlu k uzlu. Funguje bez internetu a bez předplatného.
-description: 'Co MeshCore je a co není: druhy uzlů, směrování, šifrování a pásmo 868 MHz.'
-eyebrow: MeshCore v1.18.0
+description: MeshCore posílá textové zprávy rádiem LoRa, od uzlu k uzlu, bez internetu a bez předplatného. Druhy uzlů, směrování, šifrování a pásmo 868 MHz.
+eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '70b86ac3'
-  seeded: '2026-11-11'
-  fields: {title: '06eda66b', lead: 'c0174569', description: 'c2255f49', eyebrow: '8610c822'}
-  sections: ['aa768ac3', '9e1e2d85', '0a55792c', 'c3de803d', '493b444f', '429f699c', 'f8008f48', 'd516c212', '0894fe81']
-  blocks: ['c3c9c568', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', 'd1df283f', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', 'd5a92bbf', 'b44d4637', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', '5d796ffb', '1a490368', 'f0dd237f', '053d85bc', '02f1fe2f', 'e6b5b258']
+  source_hash: 'd21293b4'
+  seeded: '2026-12-12'
+  fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
-MeshCore je svobodný software pro malá rádia LoRa. LoRa je rádiová technika,
-která přenáší málo dat na velkou vzdálenost a s velmi malou spotřebou. Rádiu
-s MeshCore se říká *uzel*. Spáruješ ho s aplikací v telefonu nebo notebooku,
-nebo použiješ jeho vlastní displej a klávesnici. Pak posíláš text lidem
-vzdáleným celé kilometry. Mezi vámi nestojí žádný vysílač, router ani operátor.
+MeshCore je svobodný software pro malá LoRa rádia. LoRa je rádiová technologie,
+která posílá malé množství dat na velké vzdálenosti a spotřebuje přitom velmi málo energie. Rádio s MeshCore
+se nazývá *uzel*. Spáruješ ho s aplikací v telefonu nebo notebooku, nebo použiješ jeho vlastní
+displej a klávesnici. Pak posílá text lidem kilometry daleko. Mezi tebou a nimi nestojí žádný vysílač, router ani operátor.
 
 Software je open source. Vyvíjí se v repozitáři
 [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore) pod licencí
@@ -66,7 +65,7 @@ Mesh sahá tak daleko, kam dosáhnou jejich repeatery.
 
 ## 3 druhy uzlů {#roles}
 
-Druh uzlu zvolíš, když do něj nahráváš firmware. Tvůj první uzel je companion.
+Jaký druh uzlu to bude, si zvolíš při flashování. Tvůj první uzel je companion.
 
 **Companion.** Tvoje vlastní rádio. Spáruješ ho s aplikací MeshCore
 v telefonu nebo notebooku přes Bluetooth nebo USB. Některé mají vlastní
@@ -93,16 +92,28 @@ pokud ji chceš sdílet. Někdo se ti objeví v kontaktech, když k tobě doraz�
 jeho advert, nebo když naskenuješ jeho QR kód. V aplikaci je tlačítko,
 kterým pošleš vlastní advert.
 
-Tvoje první zpráva kontaktu odchází jako *flood*. Každý repeater, který ji
-zachytí, ji jednou předá dál a přidá k ní svoje krátké ID. Odpověď nese
-tenhle seznam ID zpět. Od té chvíle jdou tvoje zprávy tomu kontaktu
-zaznamenanou cestou a vysílají jen repeatery na ní. Když se cesta přeruší,
-aplikace pošle zprávu znovu jako flood.
+Tvoje první zpráva pro kontakt odchází jako *flood*. Každý repeater, který ji
+zachytí, ji jednou předá dál a cestou k ní přidá své krátké ID. Odpověď
+nese tenhle seznam ID zpátky. Od té chvíle jdou tvoje zprávy pro tento kontakt
+po zaznamenané cestě a vysílají jen repeatery na ní. Když se cesta
+přeruší, aplikace pošle zprávu znovu jako flood. Každý směr má vlastní cestu.
+Tvoje zprávy a odpovědi proto můžou procházet přes různé repeatery.
 
-Zprávy do kanálu nemají jednu adresu, takže jdou vždy jako flood. Repeatery
-si pamatují, co nedávno předaly, a kopie, které dorazí znovu jinou cestou,
-zahodí. Zpráva může projít až 64 repeatery, nebo 32, pokud preset používá
-2bajtová ID.
+Příjemce potvrzuje každou přímou zprávu. U první zprávy nese potvrzení cestu
+a vrací se zpátky jako flood. Potom jde po této cestě zpátky. Tvoje aplikace označí zprávu
+jako doručenou, až když k tobě potvrzení dorazí. Druhý člověk ji tedy možná
+už přečetl, zatímco tvoje aplikace pořád čeká. V tom případě se potvrzení ztratilo,
+nebo byl signál zpátky příliš slabý.
+
+Adverty při směrování nehrají žádnou roli. Repeatery předávají floody a drží se cest,
+i když nezachytily jediný advert. Advert nebo QR kód tě jen přidá
+do něčích kontaktů. Ten člověk potřebuje tvůj veřejný klíč, aby ti mohl poslat přímou zprávu.
+
+Zprávy do kanálu nemají jedinou adresu, a proto jdou vždy jako flood. Nikdo
+je nepotvrzuje: nevidíš, kdo zprávu dostal, a uzel mimo dosah o ni přijde
+natrvalo. Příspěvky na později uchovává jen [room server](#roles).
+
+Repeatery si pamatují, co nedávno předaly, a kopie, které dorazí znovu jinou cestou, zahodí. Zpráva může projít až přes 64 repeaterů, nebo přes 32, pokud předvolba používá 2bajtová ID.
 
 ## Šifrování a soukromí {#encryption}
 
@@ -118,6 +129,10 @@ kdo ten klíč má:
   Připojit se může každý, kdo název zná. Ber je proto také jako veřejné.
 - **Soukromé kanály** používají náhodný klíč, který sdílíš sám, třeba
   jako QR kód.
+
+Jméno odesílatele ve zprávě v kanálu je prostý text. Nikdo ho nekontroluje,
+takže kdokoli s klíčem může psát pod jakýmkoli jménem. Přímá zpráva je podepsaná
+klíčem odesílatele, takže tam víš, kdo ji napsal.
 
 Adverty jsou podepsané, ale ne šifrované. Název tvého uzlu a jeho polohu,
 pokud ji sdílíš, vidí každý v dosahu. Vyber si název, který neprozradí víc,
@@ -138,55 +153,62 @@ Některé země a regiony používají variantu. Kterou, ví tvoje
 
 ## K čemu to lidé používají {#uses}
 
-- Spojení na túrách, na moři a na festivalech, kde je mobilní síť
-  přetížená nebo chybí.
-- Záložní kanál pro rodinu nebo sousedy, když vypadne proud nebo mobilní
-  síť.
-- Záloha pro místní úřady, když jejich běžné sítě selžou.
+- Kontakt na túrách, na moři a na festivalech, kde je mobilní síť
+  přetížená nebo chybí. Funguje to i
+  [bez repeateru](/guides/without-a-repeater/).
+- Záložní kanál pro rodinu nebo sousedy, když vypadne proud nebo selžou mobilní
+  sítě. 28. dubna 2025 zůstaly Španělsko a Portugalsko bez proudu, místy
+  až 20 hodin.
+- Záloha pro místní úřady, když selžou jejich běžné sítě. V Amsterdamu to
+  [Waag a město](https://waag.org/en/project/nodenet/) testovaly od prosince
+  2025 do května 2026. Použily 30 uzlů MeshCore, které měli obyvatelé doma.
+  V Drenthe umístily [bezpečnostní region a 2 firmy](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/)
+  repeater na televizní věž v Hoogersmilde, aby to otestovaly.
 - Místní chat na rádiích, která lidé sami vlastní.
 - Spojení pro pátrací a záchranný tým tam, kde není mobilní síť.
   MeshCore SAR, komunitní aplikace v [Projektech](/projects/), přidává mapy
   a sdílené polohy.
 - Kontrola vzdáleného místa z domova. Repeatery a senzorové uzly hlásí
   napětí baterie a další hodnoty, když se zeptáš.
-- Hlídání senzoru. Na senzorovém uzlu běží firmware MeshCore určený k měření.
-  Uchovává historii napětí své baterie. Přihlas se jako admin a uzel tě
-  upozorní, když baterie dochází. Upozornění na jiné hodnoty přidáš
+- Hlídání senzoru. Na senzorovém uzlu běží firmware MeshCore pro měření.
+  Uchovává historii napětí své baterie. Když se přihlásíš jako admin,
+  upozorní tě, až bude baterie docházet. Upozornění na další hodnoty
+  přidáš vlastním kódem.
+- Spínání něčeho na dálku, třeba čerpadla. To přidáš do firmwaru senzoru
   vlastním kódem.
-- Spínání něčeho na dálku, třeba čerpadla. To přidáš do senzorového
-  firmwaru vlastním kódem.
 - Experimenty s rádiem, anténami, solární energií a open source softwarem.
 
 Některé úřady na MeshCore budují nebo testují záložní řešení. Tyto příklady jsme
 ověřili v listopadu 2026.
 
-- Cyklon Gabrielle přerušil veškerou komunikaci v regionu Tairāwhiti na Novém
-  Zélandu. V září 2025 krizové řízení regionu uvedlo MeshCore jako
-  [jeden z nejméně 6 záložních způsobů komunikace](https://www.scoop.co.nz/stories/AK2509/S00669.htm).
-  Jako páteř sítě navíc budovalo solární repeatery.
+- Cyklon Gabrielle přerušil v Tairāwhiti na Novém Zélandu veškerou komunikaci. V
+  září 2025 zařadilo krizové řízení regionu MeshCore mezi
+  [nejméně 6 záložních způsobů komunikace](https://www.scoop.co.nz/stories/AK2509/S00669.htm).
+  Jako páteř také budovalo solární repeatery.
 - Německý okres Bad Kissingen
   [buduje na MeshCore textovou síť](https://www.landkreis-badkissingen.de/wirtschaft/digitalisierung/kommunikationsnetze/index.html)
-  pro úřady, záchranné složky a kritická místa. Jako první se připojují
-  hasičské stanice.
-- Zastupitelstvo nizozemského Hilversumu
-  [hlasovalo 34 ku 1 pro zkušební provoz](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien)
+  pro úřady, záchranné složky a kritická místa. Jako první se připojí
+  hasičské zbrojnice.
+- Zastupitelstvo Hilversumu v Nizozemsku
+  [odhlasovalo poměrem 34 ku 1 zkušební provoz](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien)
   s repeaterem na věži radnice. Obec ho
   [vyhodnotí na podzim 2027](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/).
-- S MeshCore experimentují dva nizozemské bezpečnostní regiony, které
-  řídí reakci na krize:
-  [Jižní Limburg](https://nos.nl/nieuwsuur/artikel/2607176-communicatie-hulpdiensten-valt-uit-bij-lange-stroomstoring-oplossing-niet-in-zicht)
+- S MeshCore experimentují 2 nizozemské bezpečnostní regiony, které organizují
+  reakci na krizi:
+  [Jižní Limburk](https://nos.nl/nieuwsuur/artikel/2607176-communicatie-hulpdiensten-valt-uit-bij-lange-stroomstoring-oplossing-niet-in-zicht)
   a [Drenthe](https://www.rtvdrenthe.nl/nieuws/18438486/hackerspace-drenthe-werkt-aan-een-noodnetwerk-voor-de-provincie).
-  Podle Drenthe je zatím příliš brzy říct, jak nebo kdy by ho mohla použít.
-- V Dalfsenu, rovněž v Nizozemsku,
-  [provozují dobrovolníci pilotní projekt spolu s obcemi](https://noodnetoverijssel.nl/).
-  Primárně používají hlasové rádio a MeshCore jako druhou vrstvu pro text.
+  Podle Drenthe je zatím příliš brzy říct, jak nebo kdy by ho mohla využít.
+- V Dalfsenu, také v Nizozemsku, dobrovolníci
+  [provozují pilotní projekt společně s obcemi](https://noodnetoverijssel.nl/).
+  Primárně používají hlasové radiostanice a MeshCore jako druhou vrstvu pro text.
 
 Jestli mesh ve tvém okolí v nouzi funguje, nikdo neví.
 
 ## Odkud pocházejí data {#data}
 
-Vyhledávání na stránce [místních skupin](/community/) hledá místa v kopii
-volně dostupných seznamů míst a PSČ z [GeoNames](https://www.geonames.org/), pod
-licencí [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Kopie je
-uložená na tomto webu. Tvoje hledání nikdy neopustí tvoje zařízení a na
-GeoNames neodchází žádný požadavek.
+Vyhledávání na stránce [místní skupiny](/community/) hledá místa v kopii
+volně dostupných seznamů míst a PSČ od [GeoNames](https://www.geonames.org/)
+pod licencí
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Kopie je uložená
+přímo na tomto webu. Tvoje hledání nikdy neopustí tvoje zařízení a na GeoNames
+neodejde žádný požadavek.

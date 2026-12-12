@@ -5,11 +5,11 @@ description: 'Floods e spam numa mesh MeshCore: como reconhecer cada tipo, que d
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '500188ff'
-  seeded: '2026-10-31'
+  source_hash: 'f3424fe8'
+  seeded: '2026-12-12'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', '133c764a', 'a3bb5172', 'f4cc9cad', 'ace7b1ee', '89651002', 'f4dfdf59', '764c832c', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', 'e862fb9b', '0046b51f', '25f34d1d', 'c3c3ea52', '853a0f1d', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'fb79c493', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', '537d0930', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', 'ace7b1ee', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
 ---
 
 As mensagens chegam tarde ou não chegam? O Public enche-se de lixo? Isso é
@@ -31,23 +31,23 @@ travaram um flood numa mesh real.
 
 {{< callout type="warning" >}}
 Algumas definições desta página precisam do firmware DMC. O **MeshCore**
-1.18.0 de origem tem regiões, os limites de saltos `flood.max.*`, deteção
-de loops e o duty cycle. O filtro de pacotes, as regras com que o teu
-repetidor descarta lixo, vem com o **firmware DMC** do
-[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). O mesmo vale
-para o duty-cycle gating e o filtro do companion. Esta página segue a build
-de desenvolvimento DMC 1.18.0 `ecfb2d4` de 19 de outubro de 2026. A página
-do [filtro de pacotes](/guides/filter/#firmware) diz onde a obter.
+1.19.0 original tem regiões, os limites de saltos `flood.max.*`, a deteção
+de ciclos e o duty cycle. O filtro de pacotes, as regras que permitem ao teu
+repetidor descartar lixo, vem com o **firmware DMC** da
+[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). O bloqueio
+por duty cycle e o filtro de companion também. Esta página segue a build
+de desenvolvimento DMC 1.19.0.1 de 5 de dezembro de 2026 (`99e4f96`). A
+página do [filtro de pacotes](/guides/filter/#firmware) indica onde a obter.
 {{< /callout >}}
 
 | O que vês | O que é | O que ajuda |
 | --- | --- | --- |
-| Pedidos de um nó a repetidores, dia e noite, e uma mesh que fica lenta durante dias | Uma automação doméstica ou um bot que pede o estado aos repetidores com demasiada frequência | `filter on`. O filtro de pacotes deixa então passar 5 pedidos por minuto. Avisa o dono. |
+| Pedidos de um só nó aos repetidores, dia e noite, e uma mesh que fica lenta durante dias | Uma instalação de domótica ou um bot que pede o estado aos repetidores com demasiada frequência | `filter on`. O filtro de pacotes passa então a deixar passar 5 pedidos por minuto. Avisa o dono. |
 | O mesmo tipo de mensagem num canal, a cada minuto | Um bot que publica com demasiada frequência | [Bloqueia o canal](/guides/filter/#channel) ou [abranda o remetente](/guides/filter/#sender). Avisa o dono. |
 | Mensagens ilegíveis no Public e noutros canais | Um nó com firmware com defeito ou definições de rádio erradas | `filter malformed on` descarta-as no Public. Avisa o dono. |
-| O anúncio de um nó a cada poucos minutos | Um nó configurado para anunciar com demasiada frequência | `filter advert 24` deixa passar o anúncio de cada nó uma vez por dia. `set flood.max.advert 3` mantém os anúncios dentro de 3 saltos. |
-| Mensagens de longe, com regiões que não pertencem aqui | Uma ponte que liga meshes pela internet | `set flood.max.unscoped 1`, e coloca o teu repetidor só nas [regiões que serve](/guides/settings/#traffic). |
-| A mesma mensagem passa uma e outra vez, com o ID do teu repetidor no caminho mais do que uma vez | Um repetidor que altera pacotes e os reencaminha, o que os põe em loop | A deteção de loops corre em `minimal` por omissão. Com `set loop.detect moderate`, o repetidor descarta um loop mais cedo. |
+| O anúncio de um nó a cada poucos minutos | Um nó configurado para enviar anúncios com demasiada frequência | `filter advert 24` deixa passar o anúncio de cada nó uma vez por dia. `set flood.max.advert 3` mantém os anúncios dentro de 3 saltos. |
+| Mensagens de muito longe, com regiões que não são daqui | Uma ponte que liga meshes pela internet | `set flood.max.unscoped 1`, e põe o teu repetidor só nas [regiões que serve](/guides/settings/#traffic). |
+| A mesma mensagem passa vezes sem conta, com o ID do teu repetidor no caminho mais de uma vez | Um repetidor que altera pacotes e os reencaminha, e por isso os pacotes entram em ciclo | A deteção de ciclos está em `minimal` por omissão. `set loop.detect moderate` descarta um ciclo mais cedo. |
 
 ## Floods de propósito {#purpose}
 
@@ -58,12 +58,12 @@ trava o flood.
 | O que vês | O que é | O que ajuda |
 | --- | --- | --- |
 | Muitos nós novos com nomes aleatórios, cada um com uma chave nova | Anúncios falsos | `filter rate 04 5 60` deixa passar 5 anúncios por minuto. `filter advert` não ajuda: cada anúncio vem de uma [chave nova](#forged). |
-| Mensagens com texto ilegível de remetentes inventados, muitas vezes datadas de há mais de um ano | Spam em canais | `filter malformed on` descarta-as no Public. `filter age 60` descarta as de data antiga no Public e nos [canais vigiados](/guides/filter/#settings). |
-| Até 200 mensagens diretas por minuto para nós que não existem, sem confirmações de volta | Um flood de mensagens diretas | `filter rate 02 5 60`. A tua app não mostra estas mensagens. Um observer mostra. |
-| Rajadas de pedidos de um nó para dezenas de outros | Spam de pedidos | Com `filter on`, o filtro de pacotes deixa passar 5 pedidos por minuto. |
-| Uma mensagem volta 10 a 20 minutos depois, com quase o mesmo caminho | Replay: uma cópia enviada de novo | Um repetidor lembra-se dos últimos 160 pacotes que viu. Por isso, numa mesh movimentada, uma cópia posterior passa de novo. `filter age` descarta uma mensagem de grupo mais antiga do que permites. |
-| Mensagens do Public reenviadas com um remetente inventado, às vezes com uma data antiga | Spam de eco | `filter age 60`. `filter malformed on` também descarta uma data desfasada mais de uma semana. |
-| Uma mensagem a cada poucos segundos em vários canais, cada uma de um nome novo, com perguntas banais | Uma vaga de bots | `filter rate 05 10 60`, e [bloqueia os canais](/guides/filter/#channel) que a tua zona não usa. Cada nome é novo, por isso as [regras de remetente](#forged) falham. |
+| Mensagens com texto ilegível de remetentes inventados, muitas vezes com data de há mais de um ano | Spam nos canais | `filter malformed on` descarta-as no Public. `filter age 60` descarta as de data antiga no Public e nos [canais vigiados](/guides/filter/#settings), e também as de data futura. |
+| Até 200 mensagens diretas por minuto para nós que não existem, sem confirmações de volta | Um flood de mensagens diretas | `filter rate 02 5 60`. A tua app não mostra estas mensagens. Um observador mostra-as. |
+| Rajadas de pedidos de um só nó para dezenas de outros | Spam de pedidos | Com `filter on`, o filtro de pacotes deixa passar 5 pedidos por minuto. |
+| Uma mensagem volta 10 a 20 minutos depois, com quase o mesmo caminho | Replay: uma cópia enviada outra vez | Um repetidor lembra-se dos últimos 160 pacotes que viu. Por isso, numa mesh movimentada, uma cópia posterior volta a passar. `filter age` descarta uma mensagem de grupo mais antiga do que permites. |
+| Mensagens do Public enviadas outra vez em nome de um remetente inventado, às vezes com uma data antiga | Spam de eco | `filter age 60`. `filter malformed on` também descarta uma data desfasada em mais de uma semana. |
+| Uma mensagem de poucos em poucos segundos em vários canais, cada uma com um nome novo, com perguntas banais | Uma vaga de bots | `filter rate 05 10 60`, e [bloqueia os canais](/guides/filter/#channel) que a tua zona não usa. Cada nome é novo, por isso as [regras de remetente](#forged) não a apanham. |
 
 ## O que já resultou {#worked}
 
@@ -104,7 +104,7 @@ funcionar.
 
 ## Definições para qualquer flood {#always}
 
-Estas valem seja qual for o flood na mesh:
+Estas definições ajudam tudo o que é enviado em flood pela mesh:
 
 - **Duty cycle a 10%.** Assim, o teu repetidor nunca transmite mais do que
   a lei permite, venha o que vier. O
@@ -140,8 +140,12 @@ get dc.gate.status
 
 {{< dc-gate >}}
 
-O que o gating descarta não aparece em `filter stats`. Quando o repetidor
-volta a ficar calmo, as regiões regressam, a mais interior primeiro.
+O que é descartado não aparece em `filter stats`. Quando o repetidor volta
+a ficar calmo, as regiões regressam, começando pela mais interna. Isto
+acontece abaixo dos 25%: o limiar de 35% menos uma margem de 10. Altera
+estes valores com `set dc.gate.thresh` e `set dc.gate.hyst`. Mantém a
+margem abaixo do limiar, senão as regiões nunca regressam. Numa sub-banda
+de 1%, um limiar de 10 a 15 é mais adequado.
 
 ## Vê um flood {#see}
 
@@ -159,6 +163,9 @@ curto passou pelo menor número de repetidores reais. Por isso foi ouvida
 mais perto do remetente.
 
 {{< copies >}}
+
+Nos Países Baixos, o [MC Spam Detector](https://mc-spamdetector.nl/) mostra
+se há um flood a decorrer neste momento e lista os anteriores.
 
 No teu próprio repetidor, `filter stats` mostra o que o filtro de pacotes
 descartou. `filter stats top` mostra o primeiro byte dos IDs dos nós por

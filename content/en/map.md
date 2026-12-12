@@ -18,7 +18,7 @@ of the copy that arrived first; the others are not recorded.
 Does a route on a map look unlikely? Check 2 of its nodes with Line of Sight in
 the MeshCore app. The [repeater guide](/repeater-guide/#check-site) shows how.
 
-These maps need the internet; the mesh does not. [Why](/network/)
+These maps need the internet; the mesh does not. [The network](/network/) explains why.
 
 Running a repeater, a node that passes messages on? Set its position with `set lat` and `set lon`, and maps
 can place it. The [repeater guide](/repeater-guide/#config) shows how.

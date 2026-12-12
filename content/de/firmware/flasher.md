@@ -2,20 +2,19 @@
 title: Flashen
 layout: flasher
 lead: Spiel MeshCore direkt aus deinem Browser auf dein Board.
-description: Flashe die MeshCore-Firmware über USB aus Chrome, Edge oder Opera auf ein ESP32-Board, oder hol dir die UF2-Datei für ein nRF52-Board. Jedes Board des neuesten Release, für jede Rolle.
+description: Spiel MeshCore-Firmware per USB aus Chrome, Edge oder Opera auf ein ESP32-Board, oder hol dir die UF2-Datei für ein nRF52-Board. Jedes Board im neuesten Release, für jede Rolle.
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7ede8ce2'
-  seeded: '2026-10-31'
-  fields: {title: 'f3577cb5', lead: 'eca3ea2b', description: '7304571d'}
-  sections: ['7ede8ce2']
-  blocks: ['7ede8ce2']
+  source_hash: '0f8e6a56'
+  seeded: '2026-12-12'
+  fields: {title: 'f3577cb5', lead: 'eca3ea2b', description: 'b238e65d'}
+  sections: ['0f8e6a56']
+  blocks: ['0f8e6a56']
 ---
 
-Wähl dein Board und seine Rolle. Ein Companion ist der Knoten, von dem aus du
-per Bluetooth oder USB Nachrichten schreibst. Ein Repeater leitet Nachrichten
-weiter. Ein Room Server speichert Nachrichten für eine Gruppe. Das neueste
-MeshCore-Release ist schon für dich ausgewählt. Die Firmware stammt aus den
-eigenen MeshCore-Releases auf GitHub. Diese Seite reicht die Datei weiter
-und verändert nichts daran.
+Wähle dein Board und seine Rolle. Ein Companion ist der Knoten, über den du per
+Bluetooth oder USB Nachrichten schreibst. Ein Repeater gibt Nachrichten weiter. Ein Room Server speichert Nachrichten
+für eine Gruppe. Die Seite wählt für dich das neueste MeshCore-Release
+aus. Die Firmware stammt aus den eigenen Releases von MeshCore auf GitHub. Diese Seite
+gibt die Datei weiter und ändert nichts daran.

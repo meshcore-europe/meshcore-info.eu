@@ -2,15 +2,15 @@
 title: Dekkingskaarten
 layout: map
 lead: Zie waar de mesh komt, waar nodes staan en hoe berichten reizen. Communities in heel Europa houden deze kaarten bij.
-description: Live MeshCore-kaarten, dekkingskaarten en pakketanalysers voor Europa en afzonderlijke landen.
+description: 'Live MeshCore-kaarten, dekkingskaarten en pakketanalysers voor Europa en per land: zie de nodes bij jou in de buurt en waar de mesh reikt.'
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '24bfdf6b'
-  seeded: '2026-11-04'
-  fields: {title: '4b9f20a0', lead: 'fedb89bb', description: 'b5719f82'}
-  sections: ['24bfdf6b']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '70c417f2', '9fef7e16']
+  source_hash: '6063c41f'
+  seeded: '2026-12-12'
+  fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
+  sections: ['6063c41f']
+  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
 Een node verschijnt op deze kaarten als de eigenaar hem publiceert, of als een
@@ -26,7 +26,7 @@ van de kopie die als eerste aankwam. De andere kopieën worden niet vastgelegd.
 Lijkt een route op een kaart onwaarschijnlijk? Controleer 2 nodes van die route met Line of Sight in
 de MeshCore-app. De [repeatergids](/repeater-guide/#check-site) laat zien hoe dat moet.
 
-Voor deze kaarten heb je internet nodig, voor de mesh niet. [Waarom](/network/)
+Deze kaarten hebben internet nodig, de mesh niet. [Het netwerk](/network/) legt uit waarom.
 
 Beheer je een repeater, een node die berichten doorgeeft? Stel de positie in met `set lat` en `set lon`,
-dan kunnen kaarten hem plaatsen. In de [repeater-handleiding](/repeater-guide/#config) lees je hoe dat werkt.
+dan kunnen kaarten hem plaatsen. In de [repeatergids](/repeater-guide/#config) lees je hoe dat werkt.

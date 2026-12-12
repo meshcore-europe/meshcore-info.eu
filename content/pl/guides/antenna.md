@@ -1,16 +1,16 @@
 ---
 title: Poradnik antenowy
 lead: Dobra antena, dobrze zamontowana, sięga dalej niż większa moc. Sprawdź antenę w swoim companionie, a potem wybierz, podłącz i zamontuj antenę dla przekaźnika.
-description: 'Wybierz i zamontuj antenę MeshCore na 868 MHz: sprawdzenie anteny companiona, typy anten i zysk, złącza, straty kabla na metr, filtry, montaż oraz to, jak zysk wlicza się do limitu prawnego.'
+description: 'Wybierz i zamontuj antenę MeshCore na 868 MHz: sprawdź antenę prętową companion, typy anten i zysk, złącza, straty w kablu na metr, filtry, montaż oraz to, jak zysk wlicza się do limitu prawnego.'
 eyebrow: Companion i przekaźnik · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-12'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 Wysokość, dostrojona antena i krótki kabel dają większy zasięg niż jakikolwiek dodatkowy
@@ -25,9 +25,7 @@ Podłącz antenę, zanim włączysz radio. Radio LoRa, które nadaje bez anteny,
 może uszkodzić własny układ.
 {{< /callout >}}
 
-Antena dołączona do płytki wystarczy. Podłącz ją, trzymaj węzeł pionowo
-i zacznij pisać. Lepsza antena w companionie daje niewiele.
-Przekaźnik w zasięgu daje bardzo dużo.
+Antena dołączona do płytki wystarczy. Podłącz ją, trzymaj węzeł pionowo i zacznij pisać wiadomości. Lepsza antena w companionie niewiele zmienia, a przekaźnik w zasięgu zmienia bardzo dużo.
 
 Kup osobną antenę prętową tylko wtedy, gdy dołączona jest uszkodzona lub jej brak.
 Nie każda antena prętowa sprzedawana na 868 MHz jest dostrojona do tej częstotliwości.
@@ -65,9 +63,10 @@ zamontujesz.
 
 ## Zysk i wiązka {#gain}
 
-Zysk nie dodaje mocy. Antena zabiera sygnał, który poszedłby w górę i w dół,
-i wysyła go wzdłuż horyzontu. Działa to jak latarka, którą ogniskujesz: ta sama bateria,
-dłuższa i węższa wiązka. Widać to na dipolu i kolinearnej tego samego producenta:
+Zysk nie dodaje mocy. Bierze sygnał, który poszedłby w górę i w dół,
+i kieruje go wzdłuż horyzontu. Działa to jak latarka, którą ogniskujesz: ta sama bateria,
+dłuższy i węższy snop światła. Widać to na dipolu i antenie kolinearnej tego samego
+producenta:
 
 | Antena | Zysk | Pionowa szerokość wiązki |
 |---|---|---|
@@ -88,15 +87,15 @@ idzie jeszcze dalej: 16.6 dBi w wiązce o wysokości 23 stopni
 i szerokości 25 stopni (Amphenol Procom
 7176870), a na boki nic.
 
-Zysk podaje się względem punktu odniesienia. dBi to porównanie z idealną anteną, która
-nadaje równo we wszystkich kierunkach. dBd to porównanie z dipolem półfalowym,
-który sam ma 2.15 dBi: nawet najprostsza antena nie nadaje nic prosto
-w górę ani w dół. Dłuższy dipol, 1.25 długości fali, osiąga 5.2 dBi. Kolinearna
-zamiast tego układa elementy półfalowe jeden nad drugim. Im więcej ich ma, tym
+Zysk mierzy się względem punktu odniesienia. dBi odnosi go do idealnej anteny, która
+nadaje jednakowo we wszystkich kierunkach. dBd odnosi go do dipola półfalowego,
+który sam ma 2.15 dBi: nawet najprostsza antena nie nadaje nic pionowo
+w górę ani w dół. Dłuższy dipol, o długości 1.25 fali, osiąga 5.2 dBi. Antena kolinearna
+układa natomiast elementy półfalowe jeden nad drugim: im więcej ich ma, tym
 wyższy zysk. Ściśnij ten sam sygnał w połowę przestrzeni, a będzie tam
-dwa razy silniejszy: 3 dB. W ćwierć przestrzeni, a będzie 4 razy silniejszy: 6 dB.
-Producenci podają zysk w dBi. Limit prawny liczy się w dBd, zobacz
-[W granicach limitu prawnego](#legal).
+dwa razy silniejszy: 3 dB. W ćwierć przestrzeni: 4 razy silniejszy, czyli 6 dB.
+Producenci podają zysk w dBi. Limit prawny podaje się w dBd, zobacz
+[W granicach prawa](#legal).
 
 ### Jaki zysk dla twojego miejsca {#choose-gain}
 
@@ -124,12 +123,12 @@ zysk, z którym przyszedł.
 
 ## Dlaczego pionowo {#vertical}
 
-Anteny słyszą się najlepiej, gdy są skierowane tak samo. Strata rośnie
-wraz z kątem między nimi: 45 stopni kosztuje 3 dB, czyli połowę sygnału. Przy
-90 stopniach, czyli antenie leżącej wobec stojącej, teoretycznie nic
-nie dociera. Siatka stoi pionowo, więc twoja antena też. Dotyczy to również
-companiona na biurku: jeśli go położysz, każdy węzeł wokół ciebie słyszy
-gorzej.
+Anteny najlepiej słyszą się nawzajem, gdy są ustawione tak samo. Strata rośnie
+z kątem między nimi: 45 stopni to strata 3 dB, czyli połowa twojego sygnału. Przy
+90 stopniach, gdy płaska antena stoi naprzeciw pionowej, w teorii nic
+nie dociera. Siatka stoi pionowo, więc twoja antena też ma stać pionowo. To samo dotyczy
+companiona na biurku: jeśli położysz go płasko, każdy węzeł wokół ciebie słyszy
+go słabiej.
 
 ## Złącza {#connectors}
 
@@ -193,22 +192,22 @@ przenoszenia musi obejmować częstotliwość twojego presetu.
 
 ## Montaż {#mounting}
 
-- **Ponad krawędzią dachu.** Antena potrzebuje wolnego widoku w każdym
-  kierunku, który obsługuje. Pomaga nawet kilka metrów ponad okolicznymi dachami.
-  W poradniku przekaźnika rozdział [Wybierz miejsce](/repeater-guide/#site)
-  pokazuje, jak sprawdzić widok.
+- **Nad krawędzią dachu.** Antena potrzebuje otwartej przestrzeni w każdym
+  kierunku, który obsługuje. Pomaga już kilka metrów ponad okolicznymi dachami.
+  Sekcja [Wybierz miejsce](/repeater-guide/#site) w poradniku o przekaźniku pokazuje,
+  jak sprawdzić widoczność.
 - **Z dala od metalu.** Rynny, maszty, inne anteny i metalowe dachy obok
   anteny zmieniają jej charakterystykę i dostrojenie. Zamontuj ją na szczycie
-  masztu, nie obok niego.
-- **Pionowo.** Użyj poziomicy; zobacz [Dlaczego pionowo](#vertical).
-- **Pętla okapowa.** Niech kabel zwisa poniżej złącza, zanim pójdzie w górę
-  lub do środka. Woda wtedy skapuje, zamiast spływać do połączenia.
-- **Uszczelnij każde złącze na zewnątrz.** Woda w złączu zwiększa stratę
-  i powoduje korozję bolca. Uszczelnij je przed deszczem i co roku sprawdzaj uszczelnienie.
-- **Pioruny.** Antena na dachu przyciąga wyładowania. Odgromnik gazowy
-  w kablu zadziała przy przepięciu i odprowadza je do ziemi. Kieruj się
-  rozdziałem [Hardware](/repeater-guide/#hardware) w poradniku przekaźnika i
-  lokalnymi przepisami dotyczącymi uziemienia.
+  masztu, a nie z boku.
+- **Pionowo.** Użyj poziomicy (zobacz [Dlaczego pionowo](#vertical)).
+- **Pętla ociekowa.** Poprowadź kabel tak, by zwisał poniżej złącza, zanim pójdzie w górę
+  lub do budynku. Woda wtedy skapuje z kabla, zamiast spływać do połączenia.
+- **Uszczelnij każde złącze na zewnątrz.** Woda w złączu zwiększa straty
+  i powoduje korozję styku. Zabezpiecz je przed deszczem i co roku sprawdzaj uszczelnienie.
+- **Pioruny.** Antena na dachu jest celem dla piorunów. Odgromnik gazowy
+  w kablu zadziała przy przepięciu i odprowadzi je do ziemi. Uziemienie wykonaj zgodnie
+  z sekcją [Sprzęt](/repeater-guide/#hardware) w poradniku o przekaźniku i lokalnymi
+  przepisami.
 
 ## W granicach limitu prawnego {#legal}
 

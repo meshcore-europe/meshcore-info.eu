@@ -32,7 +32,7 @@ they pay for it, put it up and maintain it. You have no upkeep.
 
 Whether it takes your power depends on how it is built. Outdoors a repeater can
 run on its own battery and a small solar panel, and then no cable goes into the
-building. A cable is possible too, so ask whether this one needs a socket.
+building. It can also run on a cable, so ask whether this one needs a socket.
 Passing messages on takes no Wi-Fi or internet, and the box does not film or
 record.
 
@@ -65,7 +65,7 @@ International Commission on Non-Ionizing Radiation Protection, sets it for the
 public. At this frequency it is
 [4.3 watts per square metre](https://www.icnirp.org/cms/upload/publications/ICNIRPrfgdl2020.pdf).
 We calculated what a repeater comes to at 1 m from its antenna, at full legal
-power and sending nonstop. It stays below 0.07 watts per square metre, less
+power and sending non-stop. It stays below 0.07 watts per square metre, less
 than 2% of the limit. This calculation is ours, made from the legal limits
 above.
 
@@ -76,7 +76,7 @@ fire. Ask which battery is in it, how it is protected, and what lies under the
 box.
 
 An antenna on a roof can be struck by lightning. Each country has its own rules
-for grounding, so ask the builder how they follow yours.
+for earthing, so ask the builder how they follow yours.
 
 The repeater, or the work on it, can damage your building. In the agreement
 below the builder pays for that damage. Ask whether their liability insurance

@@ -20,6 +20,6 @@ schon eingerichtet.
 
 Die Liste unten stammt aus dem [MeshCore Analyzer](https://meshcore-analyzer.eu/).
 Er entschlüsselt die Kanäle, die seine Observer in ganz Europa empfangen. Ein
-Observer ist ein Knoten, der alles Empfangene über MQTT weiterleitet. Die Liste
+Observer ist ein Knoten, der alles Empfangene über MQTT weitergibt. Die Liste
 enthält nur Kanäle, deren Schlüssel jeder kennen kann: die #Kanäle und
 Public. Die Seite zeigt, wie aktiv ein Kanal ist, aber nicht seine Nachrichten.

@@ -5,11 +5,11 @@ description: Urob z repeatera s ESP32 MeshCore observer pomocou firmvéru DMC ob
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7b9a9320'
-  seeded: '2026-11-02'
+  source_hash: '81677637'
+  seeded: '2026-12-12'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '0ccd4a85', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '602a1021']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', '49ad02ce', '19b33688', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', 'f6131e02', '99dc83fb']
+  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Observer je uzol, ktorý navyše cez Wi-Fi a MQTT hlási, čo počuje. Každý
@@ -29,17 +29,18 @@ nižšie pochádzajú zo zdrojového kódu firmvéru, zo zostavy `32dd8ad` z
 
 ## Čo potrebuješ {#need}
 
-- Dosku ESP32 s Wi-Fi, napríklad Heltec V3 alebo V4, LilyGo T3S3 alebo
-  Xiao S3. Všetky dosky nájdeš vo [vydaní](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev).
+- Doska ESP32 s Wi-Fi, napríklad Heltec V3 alebo V4, LilyGo T3S3 alebo
+  Xiao S3. Všetky dosky uvádza [release](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev).
   Dosky nRF52, napríklad RAK4631, Wi-Fi nemajú.
-- Sieť Wi-Fi 2.4 GHz tam, kde doska stojí.
-- Dátový kábel USB a na počítači Chrome, Edge alebo Opera.
-- Kód letiska najbližšieho k tvojmu uzlu: 3 písmená, napríklad `AMS` alebo `BRU`.
-  Podľa neho brokeri (servery, ktoré prijímajú tvoje hlásenia) vedia, v ktorej
-  oblasti je tvoj observer.
+- Sieť Wi-Fi 2.4 GHz v mieste, kde je doska.
+- Dátový kábel USB a v počítači Chrome, Edge alebo Opera.
+- Kód letiska najbližšieho k tvojmu uzlu, 3 písmená, napríklad `AMS` alebo `BRU`.
+  Podľa neho brokery (servery, ktoré prijímajú tvoje hlásenia) vedia, v akej oblasti
+  je tvoj observer. Kód nemení, ktoré správy tvoj uzol posiela ďalej.
+  To určujú [regióny](/guides/settings/#traffic).
 
-Tam, kde stojí tvoj repeater, nemáš Wi-Fi, ale máš vedľa neho počítač?
-Namiesto toho si [zostav bridge config](/guides/mctomqtt/).
+Nemáš Wi-Fi pri repeateri, ale máš vedľa neho počítač?
+Potom si radšej [zostav konfiguráciu mosta](/guides/mctomqtt/).
 
 ## Nahraj firmvér {#flash}
 
@@ -134,11 +135,11 @@ Zadaj `get mqtt.status`. Pri každom slote uvidíš jeho stav:
 > msgs: on, 1: meshcore-analyzer-eu (ok), 2: dutchmeshcore-2 (ok), q:0
 ```
 
-- `ok`: pripojený.
+- `ok`: pripojené.
 - `wait`: slotu chýba nastavenie, napríklad kód letiska.
-- `disc`: zatiaľ nepripojený. Skontroluj Wi-Fi príkazom `get wifi.status`.
-- `fail`: slot zlyhal 7-krát za sebou, počas približne 20 minút, a teraz to
-  skúša raz za 30 minút. Skontroluj adresu brokera a prihlasovacie údaje.
+- `disc`: zatiaľ nepripojené. Skontroluj Wi-Fi príkazom `get wifi.status`.
+- `fail`: slot zlyhal 7-krát za sebou v priebehu približne 20 minút a teraz
+  sa pokúša pripojiť raz za 30 minút. Skontroluj adresu brokera a prihlasovacie údaje.
 - `inactive`: doska nemá miesto pre tento slot. Pozri
   [Sloty pre brokerov](#brokers).
 

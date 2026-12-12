@@ -1,19 +1,19 @@
 ---
 title: Qu'est-ce que MeshCore ?
 lead: MeshCore envoie des messages texte par radio, de nœud en nœud. Pas besoin d'internet ni d'abonnement.
-description: 'Ce qu''est MeshCore et ce qu''il n''est pas : types de nœuds, routage, chiffrement et bande 868 MHz.'
-eyebrow: MeshCore v1.18.0
+description: MeshCore envoie des messages texte par radio LoRa, de nœud à nœud, sans internet ni abonnement. Types de nœuds, routage, chiffrement et bande des 868 MHz.
+eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '70b86ac3'
-  seeded: '2026-11-11'
-  fields: {title: '06eda66b', lead: 'c0174569', description: 'c2255f49', eyebrow: '8610c822'}
-  sections: ['aa768ac3', '9e1e2d85', '0a55792c', 'c3de803d', '493b444f', '429f699c', 'f8008f48', 'd516c212', '0894fe81']
-  blocks: ['c3c9c568', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', 'd1df283f', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', 'd5a92bbf', 'b44d4637', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', '5d796ffb', '1a490368', 'f0dd237f', '053d85bc', '02f1fe2f', 'e6b5b258']
+  source_hash: 'd21293b4'
+  seeded: '2026-12-12'
+  fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
-MeshCore est un logiciel libre pour de petites radios LoRa. LoRa est une technique radio qui transmet peu de données très loin, avec très peu d'énergie. Une radio équipée de MeshCore s'appelle un *nœud*. Tu l'associes à l'application sur ton téléphone ou ton ordinateur, ou tu utilises son propre écran et son clavier. Tu envoies alors du texte à des personnes situées à des kilomètres. Aucune antenne relais, aucun routeur et aucun opérateur ne se trouve entre toi et eux.
+MeshCore est un logiciel libre pour de petites radios LoRa. LoRa est une technique radio qui transmet de petites quantités de données sur de longues distances, avec très peu d'énergie. Une radio équipée de MeshCore s'appelle un *nœud*. Appairé à l'appli de ton téléphone ou de ton ordinateur portable, ou avec son propre écran et son clavier, il envoie du texte à des personnes situées à des kilomètres. Il n'y a ni antenne-relais, ni routeur, ni opérateur entre les deux.
 
 Le logiciel est open source. Son développement se fait sur [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore), sous licence MIT.
 
@@ -55,7 +55,7 @@ Le maillage n'appartient à personne. Chaque nœud et chaque répéteur appartie
 
 ## Les 3 types de nœud {#roles}
 
-Tu choisis le type d'un nœud quand tu installes son micrologiciel. Ton premier nœud est un compagnon.
+Tu choisis le type de nœud au moment où tu flashes le micrologiciel. Ton premier nœud est un companion.
 
 **Compagnon.** Ta propre radio. Tu l'appaires à l'application MeshCore sur ton téléphone ou ton ordinateur, en Bluetooth ou en USB. Certains ont leur propre écran et leur clavier. Tu lis et tu écris dans l'application. Le compagnon garde tes contacts et tes canaux. Il garde aussi les messages arrivés pendant que l'application n'était pas connectée. Un compagnon ne relaie pas les messages des autres.
 
@@ -67,9 +67,30 @@ Tu choisis le type d'un nœud quand tu installes son micrologiciel. Ton premier 
 
 Chaque nœud possède une clé secrète et une clé publique. La clé publique est son identité. Un nœud se fait connaître par une *annonce* : un paquet signé avec son nom et, si tu le souhaites, sa position. Quelqu'un apparaît dans tes contacts dès qu'une de ses annonces t'a atteint, ou quand tu scannes son QR code. L'application a un bouton pour envoyer ta propre annonce.
 
-Ton premier message à un contact part en *diffusion*. Chaque répéteur qui le capte le relaie une fois et y ajoute son court identifiant au passage. La réponse rapporte cette liste d'identifiants. Dès lors, tes messages à ce contact suivent le chemin enregistré, et seuls les répéteurs de ce chemin émettent. Si le chemin est coupé, l'application repasse en diffusion.
+Ton premier message à un contact part en *diffusion*. Chaque répéteur qui
+le capte le relaie une fois et y ajoute son propre identifiant court au passage.
+La réponse rapporte cette liste d'identifiants. Ensuite, tes messages à ce contact
+suivent le chemin enregistré, et seuls les répéteurs de ce chemin émettent. Quand le
+chemin est coupé, l'application repasse en diffusion. Chaque sens a son propre chemin.
+Tes messages et les réponses peuvent donc passer par des répéteurs différents.
 
-Les messages vers un canal n'ont pas d'adresse unique. Ils partent donc toujours en diffusion. Les répéteurs se souviennent de ce qu'ils viennent de relayer. Ils ignorent les copies qui reviennent par un autre chemin. Un message peut traverser jusqu'à 64 répéteurs, ou 32 si le préréglage utilise des identifiants de 2 octets.
+Le destinataire confirme chaque message direct. Pour un premier message, la
+confirmation emporte le chemin et revient par diffusion. Ensuite, elle reprend
+le chemin en sens inverse. Ton application ne marque un message comme arrivé que lorsque la confirmation
+te parvient. L'autre personne l'a donc peut-être déjà lu alors que ton application attend encore.
+Dans ce cas, la confirmation s'est perdue, ou le signal du retour était trop faible.
+
+Les annonces ne jouent aucun rôle dans le routage. Les répéteurs relaient les diffusions et suivent les chemins
+sans avoir capté une seule annonce. Une annonce, ou un QR code, ne fait que t'ajouter
+aux contacts de quelqu'un. Cette personne a besoin de ta clé publique pour t'envoyer un message direct.
+
+Les messages envoyés sur un canal n'ont pas d'adresse unique, donc ils partent toujours en diffusion. Personne
+ne les confirme : tu ne vois pas qui en a reçu un, et un nœud hors de portée le rate
+pour de bon. Seul un [room server](#roles) garde les messages pour plus tard.
+
+Les répéteurs retiennent ce qu'ils ont relayé récemment et rejettent les copies qui arrivent
+à nouveau par une autre route. Un message peut traverser jusqu'à 64 répéteurs, ou 32 si le préréglage utilise des identifiants
+de 2 octets.
 
 ## Chiffrement et vie privée {#encryption}
 
@@ -81,6 +102,8 @@ Les canaux sont chiffrés avec une clé partagée. Qui peut les lire dépend don
 - **Les canaux hashtag**, comme `#utrecht`, tirent leur clé de leur nom. Toute personne qui connaît le nom peut les rejoindre. Considère-les donc aussi comme publics.
 - **Les canaux privés** utilisent une clé aléatoire que tu partages toi-même, par exemple sous forme de QR code.
 
+Dans un message de canal, le nom de l'expéditeur est un simple texte. Rien ne le vérifie : toute personne qui possède la clé peut écrire sous n'importe quel nom. Un message direct est signé avec la clé de l'expéditeur. Dans ce cas, tu sais qui l'a écrit.
+
 Les annonces sont signées mais pas chiffrées. Le nom de ton nœud, et sa position si tu la partages, sont visibles de tous ceux qui sont à portée. Choisis un nom qui n'en dit pas plus que tu ne le veux.
 
 ## La bande 868 MHz en Europe {#band}
@@ -91,54 +114,63 @@ Dans une zone, tout le monde utilise le même préréglage, sinon les radios ne 
 
 ## À quoi les gens l'utilisent {#uses}
 
-- Garder le contact en randonnée, en mer et dans les festivals où le réseau
-  mobile est saturé ou absent.
-- Un canal de secours pour la famille ou les voisins quand le courant ou les
-  réseaux mobiles tombent.
-- Un moyen de secours pour les autorités locales quand leurs réseaux habituels
-  tombent.
+- Rester en contact en randonnée, en mer et dans les festivals, là où le réseau mobile
+  est saturé ou absent. Cela fonctionne aussi
+  [sans répéteur](/guides/without-a-repeater/).
+- Un canal de secours pour la famille ou les voisins quand le courant ou les réseaux mobiles
+  tombent en panne. Le 28 avril 2025, l'Espagne et le Portugal ont été privés de courant,
+  jusqu'à 20 heures par endroits.
+- Une solution de secours pour les autorités locales quand leurs réseaux habituels tombent en panne. À
+  Amsterdam, [Waag et la ville](https://waag.org/en/project/nodenet/)
+  l'ont testée de décembre 2025 à mai 2026, avec 30 nœuds MeshCore que
+  des habitants gardaient chez eux.
+  Dans la Drenthe, la [région de sécurité et 2 entreprises](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) ont installé un
+  répéteur sur la tour de télévision de Hoogersmilde pour la tester.
 - Discuter en local sur des radios que les gens possèdent eux-mêmes.
-- Garder une équipe de recherche et de sauvetage en contact là où il n'y a pas
-  de réseau mobile. MeshCore SAR, une application communautaire présentée dans
-  [Projets](/projects/), ajoute des cartes et le partage de positions.
-- Vérifier un site éloigné depuis chez toi. Les répéteurs et les nœuds capteurs
-  donnent la tension de leur batterie et d'autres mesures quand tu le leur
-  demandes.
-- Surveiller un capteur. Un nœud capteur fait tourner le micrologiciel MeshCore
-  dédié aux mesures. Il garde un historique de la tension de sa batterie.
-  Connecte-toi en admin : il t'alerte quand la batterie devient faible. Tu
-  ajoutes des alertes pour d'autres mesures avec ton propre code.
-- Commander quelque chose à distance, comme une pompe. Tu ajoutes cette fonction
-  au micrologiciel du capteur avec ton propre code.
-- Expérimenter avec la radio, les antennes, l'énergie solaire et les logiciels
-  open source.
+- Garder une équipe de recherche et de sauvetage en contact là où il n'y a pas de réseau mobile.
+  MeshCore SAR, une appli communautaire présentée dans [Projets](/projects/), ajoute des cartes et
+  le partage des positions.
+- Vérifier un site isolé depuis chez toi. Les répéteurs et les nœuds capteurs indiquent
+  la tension de leur batterie et d'autres mesures quand tu le demandes.
+- Surveiller un capteur. Un nœud capteur fait tourner le micrologiciel de MeshCore conçu pour
+  prendre des mesures. Il garde un historique de la tension de sa batterie. Connecte-toi
+  en admin et il t'alerte quand la batterie faiblit. Tu ajoutes des alertes pour
+  d'autres mesures avec ton propre code.
+- Commander quelque chose à distance, comme une pompe. Tu l'ajoutes au micrologiciel
+  du capteur avec ton propre code.
+- Expérimenter avec la radio, les antennes, l'énergie solaire et les logiciels open source.
 
 Certaines autorités mettent en place ou testent une solution de secours basée sur MeshCore. Nous avons vérifié
 ces exemples en novembre 2026.
 
-- Le cyclone Gabrielle a coupé toutes les communications à Tairāwhiti, en Nouvelle-Zélande.
-  En septembre 2025, les services de gestion des urgences de la région ont cité MeshCore parmi
-  [au moins 6 moyens de communication de secours](https://www.scoop.co.nz/stories/AK2509/S00669.htm).
+- Le cyclone Gabrielle a coupé toutes les communications à Tairāwhiti, en Nouvelle-Zélande. En
+  septembre 2025, les services de gestion des urgences de la région ont cité MeshCore parmi
+  [au moins 6 moyens de secours pour communiquer](https://www.scoop.co.nz/stories/AK2509/S00669.htm).
   Ils construisaient aussi des répéteurs solaires pour former l'ossature du réseau.
 - Le district allemand de Bad Kissingen
   [construit un réseau de messagerie texte sur MeshCore](https://www.landkreis-badkissingen.de/wirtschaft/digitalisierung/kommunikationsnetze/index.html)
-  pour les autorités, les services d'urgence et les sites critiques. Les casernes
-  de pompiers se raccordent en premier.
+  pour les autorités, les services d'urgence et les sites critiques. Les casernes de pompiers
+  se connectent en premier.
 - Le conseil municipal de Hilversum, aux Pays-Bas,
-  [a voté par 34 voix contre 1 en faveur d'un essai](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien)
-  avec un répéteur sur la tour de l'hôtel de ville. La commune
-  [en fera le bilan à l'automne 2027](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/).
-- Deux régions de sécurité néerlandaises, qui organisent la gestion des crises,
+  [a voté à 34 voix contre 1 pour un essai](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien)
+  avec un répéteur sur la tour de l'hôtel de ville. La municipalité
+  [l'évaluera à l'automne 2027](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/).
+- 2 régions de sécurité néerlandaises, qui organisent la réponse aux crises,
   expérimentent MeshCore :
-  [le Limbourg-du-Sud](https://nos.nl/nieuwsuur/artikel/2607176-communicatie-hulpdiensten-valt-uit-bij-lange-stroomstoring-oplossing-niet-in-zicht)
+  [le Limbourg du Sud](https://nos.nl/nieuwsuur/artikel/2607176-communicatie-hulpdiensten-valt-uit-bij-lange-stroomstoring-oplossing-niet-in-zicht)
   et [la Drenthe](https://www.rtvdrenthe.nl/nieuws/18438486/hackerspace-drenthe-werkt-aan-een-noodnetwerk-voor-de-provincie).
   Selon la Drenthe, il est trop tôt pour dire comment ou quand elle pourrait s'en servir.
 - À Dalfsen, également aux Pays-Bas, des bénévoles
   [mènent un projet pilote aux côtés des communes](https://noodnetoverijssel.nl/).
-  Ils misent d'abord sur la radio en phonie, puis sur MeshCore comme seconde couche pour les messages texte.
+  Ils misent d'abord sur la radio en phonie, puis sur MeshCore comme seconde couche pour le texte.
 
 Personne ne sait si le maillage près de chez toi fonctionne en cas d'urgence.
 
 ## D'où viennent les données {#data}
 
-La recherche de la page [groupes locaux](/community/) trouve un lieu grâce à une copie des listes libres de lieux et de codes postaux de [GeoNames](https://www.geonames.org/), sous licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cette copie est hébergée sur ce site. Ta recherche ne quitte jamais ton appareil, et aucune requête ne part vers GeoNames.
+La recherche sur la page des [groupes locaux](/community/) cherche les lieux dans une copie
+des listes gratuites de lieux et de codes postaux de [GeoNames](https://www.geonames.org/),
+sous licence
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cette copie est hébergée sur
+ce site. Ta recherche ne quitte jamais ton appareil, et aucune requête n'est envoyée à
+GeoNames.

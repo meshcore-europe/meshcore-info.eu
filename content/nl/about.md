@@ -1,23 +1,19 @@
 ---
 title: Wat is MeshCore?
 lead: MeshCore verstuurt tekstberichten via de radio, van node naar node. Je hebt geen internet of abonnement nodig.
-description: 'Wat MeshCore wel en niet is: soorten nodes, routering, versleuteling en de 868 MHz-band.'
-eyebrow: MeshCore v1.18.0
+description: MeshCore verstuurt tekstberichten via LoRa-radio, van node naar node, zonder internet of abonnement. Soorten nodes, routering, versleuteling en de 868 MHz-band.
+eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '70b86ac3'
-  seeded: '2026-11-11'
-  fields: {title: '06eda66b', lead: 'c0174569', description: 'c2255f49', eyebrow: '8610c822'}
-  sections: ['aa768ac3', '9e1e2d85', '0a55792c', 'c3de803d', '493b444f', '429f699c', 'f8008f48', 'd516c212', '0894fe81']
-  blocks: ['c3c9c568', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', 'd1df283f', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', 'd5a92bbf', 'b44d4637', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', '5d796ffb', '1a490368', 'f0dd237f', '053d85bc', '02f1fe2f', 'e6b5b258']
+  source_hash: 'd21293b4'
+  seeded: '2026-12-12'
+  fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
-MeshCore is gratis software voor kleine LoRa-radio's. LoRa is een radiotechniek
-die weinig data ver verstuurt, met heel weinig stroom. Een radio met MeshCore
-heet een *node*. Je koppelt hem aan de app op je telefoon of laptop, of je
-gebruikt zijn eigen scherm en toetsenbord. Zo stuur je tekst naar mensen die
-kilometers verderop zitten. Er zit geen zendmast, router of provider tussen.
+MeshCore is gratis software voor kleine LoRa-radio's. LoRa is een radiotechniek die kleine hoeveelheden data over grote afstanden verstuurt, met heel weinig stroom. Een radio met MeshCore heet een *node*. Je koppelt hem aan de app op je telefoon of laptop, of je gebruikt zijn eigen scherm en toetsenbord. Zo stuur je tekst naar mensen die kilometers verderop zitten. Er zit geen zendmast, router of provider tussen.
 
 De software is open source. De ontwikkeling gebeurt op
 [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore), onder de
@@ -43,7 +39,7 @@ verwachten, maar die het niet doet.
   helpdesk en geen garantie op dekking. De mesh bestaat waar mensen uit de
   community repeaters hebben geplaatst.
 - **Niet alles op de mesh is privé.** Directe berichten zijn versleuteld. Maar
-  Public en de hashtag-kanalen kan iedereen lezen. De naam van je node en je
+  Public en de hashtagkanalen kan iedereen lezen. De naam van je node en je
   gedeelde positie zijn zichtbaar voor iedereen binnen bereik.
   [Observers](/network/) geven wat ze horen door aan openbare kaarten. Het
   [deel over versleuteling](#encryption) legt uit wat privé blijft.
@@ -67,8 +63,7 @@ de community. De mesh reikt zo ver als hun repeaters.
 
 ## De 3 soorten node {#roles}
 
-Je kiest de soort van een node als je hem flasht. Je eerste node is een
-companion.
+Je kiest wat voor node het wordt wanneer je de firmware erop zet. Je eerste node is een companion.
 
 **Companion.** Je eigen radio. Hij maakt via Bluetooth of USB een koppeling met
 de MeshCore-app op je telefoon of laptop. Sommige hebben een eigen scherm en
@@ -96,17 +91,29 @@ verschijnt in je contacten zodra een van zijn adverts je bereikt heeft, of
 als je zijn QR-code scant. In de app zit een knop om je eigen advert te
 versturen.
 
-Je eerste bericht aan een contact gaat als *flood* de lucht in. Elke repeater die het
-hoort, geeft het één keer door en voegt onderweg zijn eigen korte ID toe. Het
-antwoord neemt die lijst met ID's mee terug. Vanaf dan volgen je berichten aan
-dat contact het vastgelegde pad, en zenden alleen de repeaters op dat pad. Valt
-het pad weg, dan doet de app opnieuw een flood.
+Je eerste bericht aan een contact gaat als *flood* weg. Elke repeater die
+het hoort, geeft het één keer door en voegt onderweg zijn eigen korte ID toe.
+Het antwoord neemt die lijst met ID's mee terug. Vanaf dan volgen je berichten
+aan dat contact de vastgelegde route, en zenden alleen de repeaters op die route.
+Valt de route weg, dan doet de app opnieuw een flood. Elke richting heeft een
+eigen route, dus je berichten en de antwoorden kunnen via verschillende
+repeaters gaan.
 
-Berichten aan een kanaal hebben niet één adres, dus die gaan altijd als
-flood. Repeaters onthouden wat ze kort geleden hebben doorgegeven. Kopieën die
-via een andere route nog eens binnenkomen, gooien ze weg. Een bericht kan
-langs maximaal 64 repeaters gaan, of 32 als de preset ID's van 2 bytes
-gebruikt.
+De ontvanger bevestigt elk direct bericht. Bij een eerste bericht reist de
+bevestiging mee met de route en gaat ze als flood terug. Daarna volgt ze de
+route terug. Je app zet een bericht pas op aangekomen als de bevestiging
+bij jou binnenkomt. De ander kan het dus al gelezen hebben terwijl je app nog wacht.
+In dat geval is de bevestiging verloren gegaan, of was het signaal terug te zwak.
+
+Adverts spelen geen rol bij de routering. Repeaters geven floods door en volgen routes
+zonder ook maar één advert te hebben gehoord. Een advert, of een QR-code, zet je alleen
+in iemands contacten. Die persoon heeft je publieke sleutel nodig om je een direct bericht te sturen.
+
+Berichten in een kanaal zijn niet aan één adres gericht, dus ze gaan altijd als flood.
+Niemand bevestigt ze: je ziet niet wie er een ontving, en een node buiten bereik mist
+het voorgoed. Alleen een [room server](#roles) bewaart berichten voor later.
+
+Repeaters onthouden wat ze kort geleden hebben doorgegeven. Komt een kopie via een andere route nog eens binnen, dan gooien ze die weg. Een bericht kan via maximaal 64 repeaters gaan, of 32 als de preset ID's van 2 bytes gebruikt.
 
 ## Versleuteling en privacy {#encryption}
 
@@ -123,6 +130,10 @@ af van wie die sleutel heeft:
   naam kent, kan meedoen. Beschouw ze dus ook als openbaar.
 - **Privékanalen** gebruiken een willekeurige sleutel die je zelf deelt,
   bijvoorbeeld als QR-code.
+
+De naam van de afzender in een kanaalbericht is gewone tekst. Niets controleert die,
+dus iedereen met de sleutel kan onder elke willekeurige naam schrijven. Een direct bericht is
+ondertekend met de sleutel van de afzender, dus daar weet je wie het geschreven heeft.
 
 Adverts zijn ondertekend, maar niet versleuteld. De naam van je node, en
 zijn positie als je die deelt, ziet iedereen binnen bereik. Kies een naam die
@@ -144,55 +155,62 @@ elkaar niet. Sommige landen en regio's gebruiken een variant: je
 
 ## Waar mensen het voor gebruiken {#uses}
 
-- Contact houden tijdens wandeltochten, op zee en op festivals waar het mobiele
-  netwerk overbelast is of ontbreekt.
+- In contact blijven tijdens wandeltochten, op zee en op festivals waar het mobiele netwerk
+  overbelast is of ontbreekt. Dit werkt ook
+  [zonder repeater](/guides/without-a-repeater/).
 - Een reservekanaal voor familie of buren als stroom of mobiele netwerken
-  uitvallen.
-- Een reserve voor lokale overheden als hun gewone netwerken uitvallen.
-- Lokaal chatten op radio's die mensen zelf bezitten.
+  uitvallen. Op 28 april 2025 viel in Spanje en Portugal de stroom uit, op sommige plekken
+  tot 20 uur lang.
+- Een reserve voor lokale overheden als hun gewone netwerken uitvallen. In
+  Amsterdam testten [Waag en de gemeente](https://waag.org/en/project/nodenet/)
+  dit van december 2025 tot mei 2026, met 30 MeshCore-nodes die
+  bewoners thuis hadden staan.
+  In Drenthe plaatsten [de veiligheidsregio en 2 bedrijven](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) een
+  repeater op de tv-toren bij Hoogersmilde om het te testen.
+- Lokaal chatten op radio's die van mensen zelf zijn.
 - Een zoek- en reddingsteam in contact houden waar geen mobiel netwerk is.
   MeshCore SAR, een community-app op [Projecten](/projects/), voegt kaarten en
   gedeelde locaties toe.
-- Een afgelegen plek vanuit huis controleren. Repeaters en sensornodes melden
-  hun accuspanning en andere metingen als je erom vraagt.
-- Een sensor in de gaten houden. Een sensornode draait de firmware van
-  MeshCore voor metingen. Hij houdt het verloop van zijn accuspanning bij.
-  Log in als admin, dan waarschuwt hij je als de accu bijna leeg is.
-  Waarschuwingen voor andere metingen voeg je toe met je eigen code.
-- Iets op afstand schakelen, zoals een pomp. Dat voeg je met je eigen code toe
-  aan de sensorfirmware.
+- Een afgelegen plek vanuit huis controleren. Repeaters en sensornodes geven hun
+  accuspanning en andere metingen door als je erom vraagt.
+- Een sensor in de gaten houden. Een sensornode draait de firmware van MeshCore om
+  dingen te meten. Hij houdt een geschiedenis van zijn accuspanning bij. Log in als beheerder, dan
+  waarschuwt hij je als de accu bijna leeg is. Waarschuwingen voor andere metingen
+  voeg je toe met je eigen code.
+- Iets op afstand schakelen, zoals een pomp. Dat voeg je met je eigen code toe aan de
+  sensorfirmware.
 - Experimenteren met radio, antennes, zonne-energie en opensourcesoftware.
 
 Sommige overheden bouwen of testen een back-up op basis van MeshCore. We hebben deze voorbeelden in november 2026 gecontroleerd.
 
 - Cycloon Gabrielle legde in Tairāwhiti, Nieuw-Zeeland, alle communicatie plat. In
-  september 2025 noemde de rampenbestrijding van die regio MeshCore
+  september 2025 noemde de crisisorganisatie van de regio MeshCore
   [een van minstens 6 reservemiddelen om te communiceren](https://www.scoop.co.nz/stories/AK2509/S00669.htm).
-  Ze bouwde ook repeaters op zonne-energie als ruggengraat.
+  Daarnaast bouwde ze repeaters op zonne-energie als ruggengraat.
 - Het Duitse district Bad Kissingen
   [bouwt een tekstnetwerk op MeshCore](https://www.landkreis-badkissingen.de/wirtschaft/digitalisierung/kommunikationsnetze/index.html)
   voor overheden, hulpdiensten en vitale locaties. Brandweerkazernes
   sluiten als eerste aan.
 - De gemeenteraad van Hilversum, in Nederland,
   [stemde met 34 tegen 1 voor een proef](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien)
-  met een repeater op de toren van het raadhuis. De gemeente
-  [evalueert de proef in het najaar van 2027](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/).
-- Twee Nederlandse veiligheidsregio's, die de aanpak van een crisis organiseren,
+  met een repeater op de raadhuistoren. De gemeente
+  [evalueert die in het najaar van 2027](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/).
+- 2 Nederlandse veiligheidsregio's, die de aanpak van een crisis organiseren,
   experimenteren met MeshCore:
   [Zuid-Limburg](https://nos.nl/nieuwsuur/artikel/2607176-communicatie-hulpdiensten-valt-uit-bij-lange-stroomstoring-oplossing-niet-in-zicht)
   en [Drenthe](https://www.rtvdrenthe.nl/nieuws/18438486/hackerspace-drenthe-werkt-aan-een-noodnetwerk-voor-de-provincie).
   Volgens Drenthe is het te vroeg om te zeggen hoe of wanneer ze het kan gebruiken.
-- In Dalfsen, ook in Nederland,
-  [draaien vrijwilligers een pilot samen met de gemeenten](https://noodnetoverijssel.nl/).
-  Ze gebruiken eerst spraakradio en MeshCore als tweede laag voor tekst.
+- In Dalfsen, ook in Nederland, voeren vrijwilligers
+  [een pilot uit samen met de gemeenten](https://noodnetoverijssel.nl/).
+  Ze zetten eerst spraakradio in en MeshCore als tweede laag voor tekst.
 
 Of de mesh bij jou in de buurt werkt in een noodsituatie, weet niemand.
 
 ## Waar de gegevens vandaan komen {#data}
 
-De zoekfunctie op de pagina [lokale groepen](/community/) vindt plaatsen in een
-kopie van de gratis lijsten met plaatsen en postcodes van
-[GeoNames](https://www.geonames.org/), met licentie
+De zoekfunctie op de pagina [lokale groepen](/community/) zoekt plaatsen op in een kopie van
+de gratis lijsten met plaatsen en postcodes van [GeoNames](https://www.geonames.org/),
+met de licentie
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Die kopie staat op
-deze site. Je zoekopdracht blijft op je eigen apparaat, en er gaat geen verzoek
-naar GeoNames.
+deze site. Je zoekopdracht blijft altijd op je eigen apparaat, en er gaat geen verzoek naar
+GeoNames.

@@ -5,11 +5,11 @@ description: 'Poplave in spam v mreži MeshCore: kako prepoznaš posamezno vrsto
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '500188ff'
-  seeded: '2026-11-02'
+  source_hash: 'f3424fe8'
+  seeded: '2026-12-12'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', '133c764a', 'a3bb5172', 'f4cc9cad', 'ace7b1ee', '89651002', 'f4dfdf59', '764c832c', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', 'e862fb9b', '0046b51f', '25f34d1d', 'c3c3ea52', '853a0f1d', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'fb79c493', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', '537d0930', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', 'ace7b1ee', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
 ---
 
 Sporočila prihajajo pozno ali sploh ne prispejo? Se Public polni s smetmi? To je
@@ -30,24 +30,24 @@ Nastavitve v tabelah temeljijo na tem, kaj naredi vdelana programska oprema.
 Niso še vse ustavile poplave v resnični mreži.
 
 {{< callout type="warning" >}}
-Nekatere nastavitve na tej strani zahtevajo vdelano programsko opremo DMC.
-Standardni **MeshCore** 1.18.0 ima regije, omejitve skokov `flood.max.*`,
-zaznavanje zank in delovni cikel. Paketni filter, torej pravila, s katerimi
-tvoj repetitor zavrže smeti, je del **vdelane programske opreme DMC** skupine
-[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Del nje sta tudi
-omejevanje po delovnem ciklu in filter za companion. Ta stran se ravna po
-razvojni različici DMC 1.18.0 `ecfb2d4` z dne 19. oktobra 2026. Na strani
+Nekatere nastavitve na tej strani potrebujejo vdelano programsko opremo DMC.
+Standardni **MeshCore** 1.19.0 ima regije, omejitve skokov `flood.max.*`,
+zaznavanje zank in delovni cikel. Paketni filter je nabor pravil, s katerimi tvoj
+repetitor zavrže smeti. Prinese ga **vdelana programska oprema DMC** iz projekta
+[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Enako velja za
+omejevanje po delovnem ciklu in za filter za companion. Ta stran opisuje
+razvojno različico DMC 1.19.0.1 s 5. decembra 2026 (`99e4f96`). Na strani
 [paketni filter](/guides/filter/#firmware) piše, kje jo dobiš.
 {{< /callout >}}
 
 | Kaj vidiš | Kaj je to | Kaj pomaga |
 | --- | --- | --- |
-| Zahteve repetitorjem z enega vozlišča, podnevi in ponoči, ter mreža, ki več dni ostane počasna | Hišna avtomatizacija ali bot, ki repetitorje prepogosto sprašuje po stanju | `filter on`. Paketni filter nato prepusti 5 zahtev na minuto. Obvesti lastnika. |
-| Ista vrsta sporočila na kanalu, vsako minuto | Bot, ki objavlja prepogosto | [Blokiraj kanal](/guides/filter/#channel) ali [upočasni pošiljatelja](/guides/filter/#sender). Obvesti lastnika. |
-| Neberljiva sporočila na Public in drugih kanalih | Vozlišče s pokvarjeno vdelano programsko opremo ali napačnimi radijskimi nastavitvami | `filter malformed on` jih na Public zavrže. Obvesti lastnika. |
-| Najava enega vozlišča vsakih nekaj minut | Vozlišče, ki je nastavljeno na prepogoste najave | `filter advert 24` prepusti najavo vsakega vozlišča enkrat na dan. `set flood.max.advert 3` omeji najave na 3 skoke. |
-| Sporočila od daleč, z regijami, ki ne spadajo sem | Most, ki povezuje mreže prek interneta | `set flood.max.unscoped 1`, repetitor pa uvrsti samo v [regije, ki jih pokriva](/guides/settings/#traffic). |
-| Isto sporočilo gre skozi vedno znova, ID tvojega repetitorja pa je na njegovi poti večkrat | Repetitor, ki pakete spreminja in posreduje naprej, zato krožijo v zanki | Zaznavanje zank privzeto deluje na ravni `minimal`. `set loop.detect moderate` zanko zavrže prej. |
+| Zahteve za repetitorje z enega vozlišča, podnevi in ponoči, in mreža, ki je več dni počasna | Sistem za avtomatizacijo doma ali bot, ki repetitorje prepogosto sprašuje po stanju | `filter on`. Paketni filter nato prepusti 5 zahtev na minuto. Obvesti lastnika. |
+| Ista vrsta sporočil na kanalu, vsako minuto | Bot, ki prepogosto objavlja | [Blokiraj kanal](/guides/filter/#channel) ali [upočasni pošiljatelja](/guides/filter/#sender). Obvesti lastnika. |
+| Neberljiva sporočila na Public in drugih kanalih | Vozlišče s pokvarjeno vdelano programsko opremo ali napačnimi radijskimi nastavitvami | `filter malformed on` jih zavrže na Public. Obvesti lastnika. |
+| Najava istega vozlišča vsakih nekaj minut | Vozlišče, ki je nastavljeno, da prepogosto pošilja najave | `filter advert 24` prepusti najavo vsakega vozlišča enkrat na dan. `set flood.max.advert 3` omeji najave na 3 skoke. |
+| Sporočila od daleč z regijami, ki ne spadajo sem | Most, ki povezuje mreže prek interneta | `set flood.max.unscoped 1` in svoj repetitor dodaj samo v [regije, ki jim služi](/guides/settings/#traffic). |
+| Isto sporočilo pride znova in znova, v njegovi poti pa je ID tvojega repetitorja večkrat | Repetitor, ki spreminja pakete in jih posreduje naprej, zato krožijo v zanki | Zaznavanje zank privzeto deluje na `minimal`. `set loop.detect moderate` zanko zavrže prej. |
 
 ## Namerne poplave {#purpose}
 
@@ -57,13 +57,13 @@ pravilo.
 
 | Kaj vidiš | Kaj je to | Kaj pomaga |
 | --- | --- | --- |
-| Veliko novih vozlišč z naključnimi imeni, vsako z novim ključem | Lažne najave | `filter rate 04 5 60` prepusti 5 najav na minuto. `filter advert` ne pomaga: vsaka najava pride z [novega ključa](#forged). |
-| Sporočila z neberljivim besedilom od izmišljenih pošiljateljev, pogosto z datumom, starejšim od enega leta | Spam na kanalih | `filter malformed on` jih na Public zavrže. `filter age 60` zavrže tista s starim datumom na Public in na [nadzorovanih kanalih](/guides/filter/#settings). |
-| Do 200 neposrednih sporočil na minuto vozliščem, ki ne obstajajo, brez povratnih potrditev | Poplava neposrednih sporočil | `filter rate 02 5 60`. Tvoja aplikacija teh sporočil ne prikaže, opazovalec pa jih pokaže. |
-| Izbruhi zahtev z enega vozlišča več deset drugim | Spam z zahtevami | Z ukazom `filter on` paketni filter prepusti 5 zahtev na minuto. |
-| Sporočilo se vrne 10 do 20 minut pozneje, s skoraj enako potjo | Ponovitev (replay): znova poslana kopija | Repetitor si zapomni zadnjih 160 paketov, ki jih je videl, zato v zasedeni mreži poznejša kopija spet gre skozi. `filter age` zavrže skupinsko sporočilo, ki je starejše, kot dovoliš. |
-| Sporočila s Public, znova poslana pod izmišljenim pošiljateljem, včasih s starim datumom | Odmevni spam | `filter age 60`. `filter malformed on` zavrže tudi datum, ki odstopa za več kot en teden. |
-| Sporočilo vsakih nekaj sekund na več kanalih, vsako z novim imenom, z vsakdanjimi vprašanji | Val botov | `filter rate 05 10 60`, poleg tega [blokiraj kanale](/guides/filter/#channel), ki jih na tvojem območju ne uporabljate. Vsako ime je novo, zato ga [pravila za pošiljatelje](#forged) ne ujamejo. |
+| Veliko novih vozlišč z naključnimi imeni, vsako z novim ključem | Lažne najave | `filter rate 04 5 60` prepusti 5 najav na minuto. `filter advert` ne pomaga: vsaka najava prihaja z [novega ključa](#forged). |
+| Sporočila z neberljivim besedilom od izmišljenih pošiljateljev, pogosto z datumom, starejšim od enega leta | Spam na kanalih | `filter malformed on` jih zavrže na Public. `filter age 60` zavrže tista s starim datumom na Public in na [spremljanih kanalih](/guides/filter/#settings). Zavrže tudi tista z datumom v prihodnosti. |
+| Do 200 neposrednih sporočil na minuto vozliščem, ki ne obstajajo, brez potrditev v odgovor | Poplava neposrednih sporočil | `filter rate 02 5 60`. Tvoja aplikacija teh sporočil ne prikaže, opazovalec pa jih. |
+| Izbruhi zahtev z enega vozlišča na več deset drugih | Spam z zahtevami | Z `filter on` paketni filter prepusti 5 zahtev na minuto. |
+| Sporočilo se vrne 10 do 20 minut pozneje, s skoraj enako potjo | Ponovitev: znova poslana kopija | Repetitor si zapomni zadnjih 160 paketov, ki jih je videl. Zato v zasedeni mreži poznejša kopija znova pride skozi. `filter age` zavrže skupinsko sporočilo, starejše od dovoljenega. |
+| Sporočila s Public, znova poslana pod izmišljenim pošiljateljem, včasih s starim datumom | Spam z odmevi | `filter age 60`. `filter malformed on` zavrže tudi datum, ki odstopa za več kot en teden. |
+| Sporočilo vsakih nekaj sekund na več kanalih, vsakič z novim imenom, z običajnimi vprašanji | Val botov | `filter rate 05 10 60` in [blokiraj kanale](/guides/filter/#channel), ki jih na tvojem območju ne uporabljate. Vsako ime je novo, zato ga [pravila za pošiljatelje](#forged) zgrešijo. |
 
 ## Kaj je delovalo {#worked}
 
@@ -103,7 +103,7 @@ cikel še naprej delujejo.
 
 ## Nastavitve za vsako poplavo {#always}
 
-Te nastavitve veljajo, ne glede na to, kaj preplavlja mrežo:
+Te nastavitve pomagajo, ne glede na to, kaj poplavlja mrežo:
 
 - **Delovni cikel na 10%.** Tvoj repetitor potem nikoli ne oddaja več, kot dovoli
   zakon, ne glede na to, kaj prihaja. To pojasnjuje
@@ -136,8 +136,10 @@ get dc.gate.status
 
 {{< dc-gate >}}
 
-Kar pri tem zavrže, se v `filter stats` ne pokaže. Ko se repetitor spet umiri, se
-regije vrnejo, najprej najbolj notranja.
+Kar repetitor zavrže, se ne pokaže v `filter stats`. Ko je repetitor spet miren, se regije
+vrnejo, najprej najbolj notranja. To se začne pod 25 %: prag 35 % minus rezerva 10. Spremeniš
+ju z `set dc.gate.thresh` in `set dc.gate.hyst`. Rezerva naj bo nižja od praga,
+sicer se regije nikoli ne vrnejo. Na podpasu z 1 % je primernejši prag med 10 in 15.
 
 ## Kako vidiš poplavo {#see}
 
@@ -154,6 +156,9 @@ kopija ima isti izmišljeni začetek. Kopija z najkrajšo potjo je šla skozi na
 resničnih repetitorjev, zato so jo slišali najbliže pošiljatelju.
 
 {{< copies >}}
+
+Na Nizozemskem [MC Spam Detector](https://mc-spamdetector.nl/) pokaže,
+ali poplavljanje poteka zdaj, in navede prejšnja.
 
 Na tvojem repetitorju `filter stats` pokaže, kaj je paketni filter zavrgel.
 `filter stats top` pokaže prvi bajt ID-jev vozlišč, od katerih je največ zavrženih

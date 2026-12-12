@@ -5,11 +5,11 @@ description: 'Flood i spam w siatce MeshCore: jak rozpoznać każdy rodzaj, któ
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '500188ff'
-  seeded: '2026-10-31'
+  source_hash: 'f3424fe8'
+  seeded: '2026-12-12'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', '133c764a', 'a3bb5172', 'f4cc9cad', 'ace7b1ee', '89651002', 'f4dfdf59', '764c832c', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', 'e862fb9b', '0046b51f', '25f34d1d', 'c3c3ea52', '853a0f1d', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'fb79c493', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', '537d0930', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', 'ace7b1ee', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
 ---
 
 Wiadomości docierają z opóźnieniem albo wcale? Kanał Public zapełnia się
@@ -31,25 +31,23 @@ Ustawienia w tabelach wynikają z tego, co robi firmware. Nie każde z nich
 zatrzymało już flood w prawdziwej siatce.
 
 {{< callout type="warning" >}}
-Niektóre ustawienia na tej stronie wymagają firmware DMC. Standardowy
-**MeshCore** 1.18.0 ma regiony, limity skoków `flood.max.*`, wykrywanie
-pętli i cykl pracy. Filtr pakietów, czyli reguły, dzięki którym twój
-przekaźnik odrzuca śmieci, jest częścią **firmware DMC** od
-[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). To samo
-dotyczy blokowania według cyklu pracy i filtra companiona. Ta strona opisuje
-wersję deweloperską DMC 1.18.0 `ecfb2d4` z 19 października 2026. Na stronie
-[filtra pakietów](/guides/filter/#firmware) znajdziesz informację, skąd ją
-pobrać.
+Niektóre ustawienia na tej stronie wymagają firmware DMC. Standardowy **MeshCore** 1.19.0
+ma regiony, limity skoków `flood.max.*`, wykrywanie pętli i duty cycle. Filtr pakietów,
+czyli reguły, dzięki którym twój przekaźnik odrzuca śmieci, jest dostępny w **firmware DMC** od
+[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Tak samo jest
+z bramkowaniem według duty cycle i z filtrem companion. Ta strona opiera się na wersji deweloperskiej DMC
+1.19.0.1 z 5 grudnia 2026 (`99e4f96`). Na stronie
+[filtr pakietów](/guides/filter/#firmware) znajdziesz informację, skąd ją pobrać.
 {{< /callout >}}
 
 | Co widzisz | Co to jest | Co pomaga |
 | --- | --- | --- |
-| Zapytania do przekaźników z jednego węzła, w dzień i w nocy, a siatka całymi dniami działa wolno | Automatyka domowa albo bot, który zbyt często pyta przekaźniki o ich status | `filter on`. Filtr pakietów przepuszcza wtedy 5 zapytań na minutę. Daj znać właścicielowi. |
+| Zapytania do przekaźników z jednego węzła, w dzień i w nocy, a siatka działa wolno przez wiele dni | Automatyka domowa albo bot, który zbyt często pyta przekaźniki o ich status | `filter on`. Filtr pakietów przepuszcza wtedy 5 zapytań na minutę. Daj znać właścicielowi. |
 | Ten sam rodzaj wiadomości na kanale, co minutę | Bot, który publikuje zbyt często | [Zablokuj kanał](/guides/filter/#channel) albo [spowolnij nadawcę](/guides/filter/#sender). Daj znać właścicielowi. |
-| Nieczytelne wiadomości na kanale Public i innych kanałach | Węzeł z uszkodzonym firmware albo błędnymi ustawieniami radia | `filter malformed on` odrzuca je na kanale Public. Daj znać właścicielowi. |
-| Ogłoszenie jednego węzła co kilka minut | Węzeł ustawiony tak, że wysyła ogłoszenia zbyt często | `filter advert 24` przepuszcza ogłoszenie każdego węzła raz na dobę. `set flood.max.advert 3` ogranicza ogłoszenia do 3 skoków. |
-| Wiadomości z daleka, z regionami, które tu nie pasują | Most, który łączy siatki przez internet | `set flood.max.unscoped 1`. Przypisz też swój przekaźnik tylko do [regionów, które obsługuje](/guides/settings/#traffic). |
-| Ta sama wiadomość przechodzi raz po raz, a ID twojego przekaźnika jest w jej ścieżce więcej niż raz | Przekaźnik, który zmienia pakiety i przekazuje je dalej, więc krążą w pętli | Wykrywanie pętli działa domyślnie na poziomie `minimal`. Po `set loop.detect moderate` przekaźnik odrzuca pętlę wcześniej. |
+| Nieczytelne wiadomości na kanale Public i innych kanałach | Węzeł z uszkodzonym firmware albo złymi ustawieniami radia | `filter malformed on` odrzuca je na kanale Public. Daj znać właścicielowi. |
+| Ogłoszenie jednego węzła co kilka minut | Węzeł ustawiony na zbyt częste wysyłanie ogłoszeń | `filter advert 24` przepuszcza ogłoszenie każdego węzła raz na dobę. `set flood.max.advert 3` ogranicza zasięg ogłoszeń do 3 skoków. |
+| Wiadomości z daleka, z regionami spoza tej okolicy | Most, który łączy siatki przez internet | `set flood.max.unscoped 1`. Przypisz też swój przekaźnik tylko do [regionów, które obsługuje](/guides/settings/#traffic). |
+| Ta sama wiadomość przechodzi wielokrotnie, a ID twojego przekaźnika jest w jej ścieżce więcej niż raz | Przekaźnik, który zmienia pakiety i przekazuje je dalej, więc krążą w pętli | Wykrywanie pętli działa domyślnie na poziomie `minimal`. `set loop.detect moderate` odrzuca pętlę wcześniej. |
 
 ## Flood celowy {#purpose}
 
@@ -60,12 +58,12 @@ floodu.
 | Co widzisz | Co to jest | Co pomaga |
 | --- | --- | --- |
 | Wiele nowych węzłów z losowymi nazwami, każdy z nowym kluczem | Fałszywe ogłoszenia | `filter rate 04 5 60` przepuszcza 5 ogłoszeń na minutę. `filter advert` nie pomaga: każde ogłoszenie pochodzi z [nowego klucza](#forged). |
-| Wiadomości z nieczytelnym tekstem od zmyślonych nadawców, często z datą sprzed ponad roku | Spam na kanałach | `filter malformed on` odrzuca je na kanale Public. `filter age 60` odrzuca te ze starą datą na kanale Public i na [obserwowanych kanałach](/guides/filter/#settings). |
-| Do 200 wiadomości prywatnych na minutę do nieistniejących węzłów, bez żadnych potwierdzeń w odpowiedzi | Flood wiadomości prywatnych | `filter rate 02 5 60`. Twoja aplikacja nie pokazuje tych wiadomości. Widzi je observer. |
-| Serie zapytań z jednego węzła do dziesiątek innych | Spam zapytaniami | Przy `filter on` filtr pakietów przepuszcza 5 zapytań na minutę. |
-| Wiadomość wraca po 10 do 20 minutach, z prawie tą samą ścieżką | Replay: ponownie wysłana kopia | Przekaźnik pamięta ostatnie 160 pakietów, które widział. W ruchliwej siatce późniejsza kopia przechodzi więc ponownie. `filter age` odrzuca wiadomość grupową starszą, niż pozwalasz. |
-| Wiadomości z kanału Public wysłane ponownie pod zmyślonym nadawcą, czasem ze starą datą | Spam echem | `filter age 60`. `filter malformed on` odrzuca też datę przesuniętą o ponad tydzień. |
-| Co kilka sekund wiadomość na kilku kanałach, za każdym razem od nowej nazwy, ze zwykłymi pytaniami | Fala botów | `filter rate 05 10 60`. [Zablokuj też kanały](/guides/filter/#channel), których twoja okolica nie używa. Każda nazwa jest nowa, więc [reguły nadawcy](#forged) jej nie łapią. |
+| Wiadomości z nieczytelnym tekstem od zmyślonych nadawców, często z datą sprzed ponad roku | Spam na kanałach | `filter malformed on` odrzuca je na kanale Public. `filter age 60` odrzuca te ze starą datą na kanale Public i na [obserwowanych kanałach](/guides/filter/#settings). Odrzuca też te z datą z przyszłości. |
+| Do 200 wiadomości prywatnych na minutę do węzłów, które nie istnieją, i brak potwierdzeń zwrotnych | Flood wiadomości prywatnych | `filter rate 02 5 60`. Twoja aplikacja nie pokazuje tych wiadomości. Zobaczysz je w obserwatorze. |
+| Serie zapytań z jednego węzła do kilkudziesięciu innych | Spam zapytań | Przy `filter on` filtr pakietów przepuszcza 5 zapytań na minutę. |
+| Wiadomość wraca po 10 do 20 minutach, z niemal tą samą ścieżką | Replay: ponownie wysłana kopia | Przekaźnik pamięta ostatnie 160 pakietów, które widział. W ruchliwej siatce późniejsza kopia przechodzi więc ponownie. `filter age` odrzuca wiadomość grupową starszą, niż pozwalasz. |
+| Wiadomości z kanału Public wysłane ponownie w imieniu zmyślonego nadawcy, czasem ze starą datą | Spam typu echo | `filter age 60`. `filter malformed on` odrzuca też wiadomości z datą przesuniętą o ponad tydzień. |
+| Wiadomość co kilka sekund na kilku kanałach, za każdym razem pod nową nazwą, ze zwykłymi pytaniami | Fala botów | `filter rate 05 10 60`. [Zablokuj też kanały](/guides/filter/#channel), których twoja okolica nie używa. Każda nazwa jest nowa, więc [reguły dla nadawców](#forged) jej nie wychwytują. |
 
 ## Co zadziałało {#worked}
 
@@ -106,7 +104,7 @@ kanałów, regiony i cykl pracy działają dalej.
 
 ## Ustawienia na każdy flood {#always}
 
-Te ustawienia działają bez względu na to, co zalewa siatkę:
+Te ustawienia pomagają bez względu na to, co zalewa siatkę:
 
 - **Cykl pracy 10%.** Twój przekaźnik nigdy wtedy nie nadaje dłużej, niż
   pozwala prawo, cokolwiek do niego dociera. Opisuje to
@@ -141,9 +139,11 @@ get dc.gate.status
 
 {{< dc-gate >}}
 
-To, co ta funkcja odrzuca, nie pojawia się w `filter stats`. Gdy na
-przekaźniku znów jest spokojnie, regiony wracają, od najbardziej
-wewnętrznego.
+Tego, co odrzuca, nie widać w `filter stats`. Gdy przekaźnik znów ma mało pracy,
+regiony wracają, najpierw ten najbardziej wewnętrzny. Zaczyna się to poniżej 25%:
+to próg 35% minus margines 10. Próg i margines zmienisz poleceniami `set dc.gate.thresh`
+i `set dc.gate.hyst`. Trzymaj margines poniżej progu, bo inaczej regiony
+nigdy nie wrócą. W podpaśmie 1% lepiej pasuje próg od 10 do 15.
 
 ## Zobacz flood {#see}
 
@@ -161,6 +161,9 @@ przez najmniej prawdziwych przekaźników, więc usłyszano ją najbliżej
 nadawcy.
 
 {{< copies >}}
+
+W Holandii [MC Spam Detector](https://mc-spamdetector.nl/) pokazuje,
+czy właśnie trwa flood, i podaje listę wcześniejszych.
 
 Na swoim przekaźniku `filter stats` pokazuje, co odrzucił filtr pakietów.
 `filter stats top` pokazuje pierwszy bajt ID węzłów, które stoją za

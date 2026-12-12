@@ -1,22 +1,22 @@
 ---
 title: Was ist MeshCore?
 lead: MeshCore schickt Textnachrichten per Funk von Knoten zu Knoten. Dafür brauchst du weder Internet noch Abo.
-description: 'Was MeshCore ist und was nicht: Knotenarten, Routing, Verschlüsselung und das 868-MHz-Band.'
-eyebrow: MeshCore v1.18.0
+description: MeshCore sendet Textnachrichten per LoRa-Funk von Knoten zu Knoten, ohne Internet und ohne Abo. Knotenarten, Routing, Verschlüsselung und das 868-MHz-Band.
+eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '70b86ac3'
-  seeded: '2026-11-11'
-  fields: {title: '06eda66b', lead: 'c0174569', description: 'c2255f49', eyebrow: '8610c822'}
-  sections: ['aa768ac3', '9e1e2d85', '0a55792c', 'c3de803d', '493b444f', '429f699c', 'f8008f48', 'd516c212', '0894fe81']
-  blocks: ['c3c9c568', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', 'd1df283f', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', 'd5a92bbf', 'b44d4637', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', '5d796ffb', '1a490368', 'f0dd237f', '053d85bc', '02f1fe2f', 'e6b5b258']
+  source_hash: 'd21293b4'
+  seeded: '2026-12-12'
+  fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
-MeshCore ist freie Software für kleine LoRa-Funkgeräte. LoRa ist eine Funktechnik,
-die wenige Daten mit sehr wenig Strom weit überträgt. Ein Funkgerät mit MeshCore
+MeshCore ist freie Software für kleine LoRa-Funkgeräte. LoRa ist eine Funktechnik, die
+kleine Datenmengen mit sehr wenig Strom über große Entfernungen sendet. Ein Funkgerät mit MeshCore
 heißt *Knoten*. Du koppelst es mit der App auf deinem Handy oder Laptop oder nutzt
-seinen eigenen Bildschirm und seine Tastatur. Dann schickst du damit Text an Menschen, die Kilometer entfernt sind. Dazwischen gibt es keinen Funkmast, keinen Router und keinen Anbieter.
+seinen eigenen Bildschirm und seine Tastatur. Dann schickst du Text an Menschen, die Kilometer entfernt sind. Dazwischen steht kein Mast, kein Router und kein Anbieter.
 
 Die Software ist Open Source. Sie wird unter der MIT-Lizenz bei
 [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore) entwickelt.
@@ -65,7 +65,7 @@ der Community. Das Mesh reicht so weit wie ihre Repeater.
 
 ## Die 3 Arten von Knoten {#roles}
 
-Die Art eines Knotens legst du beim Flashen fest. Dein erster Knoten ist ein Companion.
+Welche Art von Knoten es ist, wählst du beim Flashen. Dein erster Knoten ist ein Companion.
 
 **Companion.** Dein eigenes Funkgerät. Du koppelst es per Bluetooth oder USB mit
 der MeshCore-App auf deinem Handy oder Laptop. Manche haben einen eigenen
@@ -77,7 +77,7 @@ App nicht verbunden war. Ein Companion gibt keine Nachrichten für andere weiter
 Die meisten laufen mit Solarstrom. Einen eigenen brauchst du nur dort, wo das
 Mesh noch nicht hinkommt. Er hat keine eigene App. Du richtest ihn per USB ein
 oder meldest dich mit einem Passwort an und verwaltest ihn über Funk. Wie das
-geht, zeigt die [Repeater-Anleitung](/repeater-guide/).
+geht, zeigt der [Repeater-Leitfaden](/repeater-guide/).
 
 **Room Server.** Ein kleines Schwarzes Brett im Mesh. Wenn du dich anmeldest,
 bekommst du die Beiträge, die du außer Reichweite verpasst hast, bis zu den
@@ -93,15 +93,27 @@ seiner Position. Jemand erscheint in deinen Kontakten, nachdem dich eines
 seiner Adverts erreicht hat oder wenn du seinen QR-Code scannst. Mit einem Button in der App sendest du dein eigenes.
 
 Deine erste Nachricht an einen Kontakt geht als *Flood* raus. Jeder Repeater,
-der sie hört, gibt sie einmal weiter und hängt unterwegs seine eigene kurze ID
-an. Die Antwort bringt diese Liste von IDs zurück. Ab dann folgen deine
-Nachrichten an diesen Kontakt dem aufgezeichneten Pfad, und nur die Repeater
-darauf senden. Reißt der Pfad ab, schickt die App wieder eine Flood.
+der sie hört, gibt sie einmal weiter und hängt unterwegs seine eigene kurze ID an.
+Die Antwort bringt diese ID-Liste zurück. Von da an folgen deine Nachrichten an
+diesen Kontakt dem gespeicherten Pfad, und nur die Repeater auf diesem Pfad senden.
+Bricht der Pfad ab, sendet die App wieder als Flood. Jede Richtung hat einen eigenen Pfad.
+Deine Nachrichten und die Antworten können also über verschiedene Repeater laufen.
 
-Nachrichten an einen Kanal haben keine einzelne Adresse. Sie gehen deshalb immer
-als Flood raus. Repeater merken sich, was sie zuletzt weitergegeben haben, und
-verwerfen Kopien, die über einen anderen Weg noch einmal ankommen. Eine Nachricht
-kann bis zu 64 Repeater durchlaufen, oder 32, wenn das Preset 2-Byte-IDs nutzt.
+Der Empfänger bestätigt jede Direktnachricht. Bei einer ersten Nachricht nimmt die
+Bestätigung den Pfad mit und geht als Flood zurück. Danach folgt sie dem Pfad
+zurück. Deine App zeigt eine Nachricht erst als angekommen an, wenn die Bestätigung
+bei dir eintrifft. Die andere Person hat sie also vielleicht schon gelesen, während deine
+App noch wartet. Dann ging die Bestätigung verloren, oder das Signal auf dem Rückweg war zu schwach.
+
+Adverts spielen für das Routing keine Rolle. Repeater geben Floods weiter und folgen Routen,
+ohne ein einziges Advert gehört zu haben. Ein Advert oder ein QR-Code trägt dich nur
+bei jemandem als Kontakt ein. Diese Person braucht deinen öffentlichen Schlüssel, um dir eine Direktnachricht zu schicken.
+
+Nachrichten an einen Kanal haben keine einzelne Adresse, deshalb gehen sie immer als Flood raus.
+Niemand bestätigt sie: Du siehst nicht, wer eine empfangen hat, und ein Knoten außer Reichweite
+verpasst sie endgültig. Nur ein [Room Server](#roles) speichert Beiträge für später.
+
+Repeater merken sich, was sie kürzlich weitergegeben haben, und verwerfen Kopien, die auf einem anderen Weg erneut ankommen. Eine Nachricht kann bis zu 64 Repeater durchlaufen, oder 32, wenn das Preset 2-Byte-IDs verwendet.
 
 ## Verschlüsselung und Privatsphäre {#encryption}
 
@@ -119,6 +131,10 @@ hängt also davon ab, wer diesen Schlüssel hat:
 - **Private Kanäle** nutzen einen zufälligen Schlüssel, den du selbst teilst, zum
   Beispiel als QR-Code.
 
+Der Absendername in einer Kanalnachricht ist einfacher Text. Niemand prüft ihn,
+also kann jeder mit dem Schlüssel unter beliebigem Namen schreiben. Eine
+Direktnachricht ist mit dem Schlüssel des Absenders signiert, dort weißt du also, wer sie geschrieben hat.
+
 Adverts sind signiert, aber nicht verschlüsselt. Den Namen deines Knotens und
 seine Position, falls du sie teilst, sieht jeder in Reichweite. Wähl einen Namen,
 der nicht mehr verrät, als du willst.
@@ -130,7 +146,7 @@ Lizenz nutzen darf. Das europäische Funk-Preset EU/UK (Narrow) liegt auf
 869.618 MHz mit einem 62.5-kHz-Kanal. Das liegt im Teilband 869.40-869.65 MHz,
 das bis zu 500 mW e.r.p. erlaubt. Ein Gerät darf dort höchstens 10% der Zeit
 senden. Die Einzelheiten und die Grenzen pro Land findest du im
-[rechtlichen Abschnitt der Repeater-Anleitung](/repeater-guide/#legal).
+[rechtlichen Abschnitt des Repeater-Leitfadens](/repeater-guide/#legal).
 
 Alle in einer Gegend nutzen dasselbe Preset, sonst hören sich ihre Funkgeräte
 nicht. Manche Länder und Regionen nutzen eine Variante: Deine
@@ -138,22 +154,29 @@ nicht. Manche Länder und Regionen nutzen eine Variante: Deine
 
 ## Wofür Leute es nutzen {#uses}
 
-- Mit anderen in Kontakt bleiben: beim Wandern, auf See und auf Festivals, wo das Mobilfunknetz
-  überlastet ist oder fehlt.
+- Beim Wandern, auf See und auf Festivals in Kontakt bleiben, wo das Mobilfunknetz
+  überlastet ist oder fehlt. Das geht auch
+  [ohne Repeater](/guides/without-a-repeater/).
 - Ein Ersatzkanal für Familie oder Nachbarn, wenn Strom oder Mobilfunknetze
-  ausfallen.
-- Ein Ersatz für lokale Behörden, wenn ihre üblichen Netze ausfallen.
-- Lokaler Chat auf Funkgeräten, die man selbst besitzt.
+  ausfallen. Am 28. April 2025 fiel in Spanien und Portugal der Strom aus, an manchen
+  Orten bis zu 20 Stunden lang.
+- Ein Ersatz für lokale Behörden, wenn ihre üblichen Netze ausfallen. In
+  Amsterdam haben [Waag und die Stadt](https://waag.org/en/project/nodenet/)
+  das von Dezember 2025 bis Mai 2026 getestet, mit 30 MeshCore-Knoten, die
+  Bewohner bei sich zu Hause hatten.
+  In Drenthe haben die [Sicherheitsregion und 2 Firmen](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) einen
+  Repeater auf dem Fernsehturm in Hoogersmilde installiert, um es zu testen.
+- Lokaler Chat auf Funkgeräten, die den Leuten selbst gehören.
 - Ein Such- und Rettungsteam in Kontakt halten, wo es kein Mobilfunknetz gibt.
   MeshCore SAR, eine Community-App unter [Projekte](/projects/), ergänzt Karten und
   geteilte Standorte.
-- Einen abgelegenen Standort von zu Hause aus prüfen. Repeater und Sensorknoten melden
-  ihre Batteriespannung und andere Messwerte, wenn du sie abfragst.
-- Einen Sensor überwachen. Auf einem Sensorknoten läuft die MeshCore-Firmware für
-  Messungen. Er speichert einen Verlauf seiner Batteriespannung. Meldest du dich als
-  Admin an, warnt er dich, wenn die Batterie schwach wird. Warnungen für andere
+- Einen entfernten Standort von zu Hause aus prüfen. Repeater und Sensorknoten melden
+  ihre Akkuspannung und andere Messwerte, wenn du sie abfragst.
+- Einen Sensor überwachen. Auf einem Sensorknoten läuft die MeshCore-Firmware zum
+  Messen. Er speichert einen Verlauf seiner Akkuspannung. Meldest du dich als
+  Admin an, warnt er dich, wenn der Akku schwach wird. Warnungen für andere
   Messwerte ergänzt du mit eigenem Code.
-- Etwas aus der Ferne schalten, etwa eine Pumpe. Das ergänzt du in der
+- Etwas aus der Ferne schalten, zum Beispiel eine Pumpe. Das ergänzt du in der
   Sensor-Firmware mit eigenem Code.
 - Mit Funk, Antennen, Solarstrom und Open-Source-Software experimentieren.
 
@@ -162,31 +185,30 @@ Einige Behörden bauen oder testen eine Rückfallebene auf Basis von MeshCore. W
 - Der Zyklon Gabrielle legte in Tairāwhiti, Neuseeland, die gesamte Kommunikation lahm. Im
   September 2025 nannte der Katastrophenschutz der Region MeshCore
   [einen von mindestens 6 Ausweichwegen für die Kommunikation](https://www.scoop.co.nz/stories/AK2509/S00669.htm).
-  Der Katastrophenschutz baute außerdem Solar-Repeater als Rückgrat auf.
-- Der deutsche Landkreis Bad Kissingen
-  [baut ein Textnetz auf Basis von MeshCore auf](https://www.landkreis-badkissingen.de/wirtschaft/digitalisierung/kommunikationsnetze/index.html).
-  Es ist für Behörden, Rettungsdienste und kritische Einrichtungen gedacht. Die Feuerwehrhäuser
-  kommen zuerst ans Netz.
+  Er baute außerdem Solar-Repeater als Rückgrat auf.
+- Der Landkreis Bad Kissingen baut für Behörden, Einsatzkräfte und kritische Standorte
+  [ein Textnetz auf MeshCore-Basis auf](https://www.landkreis-badkissingen.de/wirtschaft/digitalisierung/kommunikationsnetze/index.html).
+  Die Feuerwachen gehen zuerst ans Netz.
 - Der Gemeinderat von Hilversum in den Niederlanden
-  [stimmte mit 34 zu 1 für einen Probebetrieb](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien)
+  [stimmte mit 34 zu 1 für einen Testbetrieb](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien)
   mit einem Repeater auf dem Rathausturm. Die Gemeinde
   [wertet ihn im Herbst 2027 aus](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/).
-- Zwei niederländische Sicherheitsregionen (sie organisieren die Bewältigung von Krisen)
+- 2 niederländische Sicherheitsregionen, die die Krisenbewältigung organisieren,
   experimentieren mit MeshCore:
   [Süd-Limburg](https://nos.nl/nieuwsuur/artikel/2607176-communicatie-hulpdiensten-valt-uit-bij-lange-stroomstoring-oplossing-niet-in-zicht)
   und [Drenthe](https://www.rtvdrenthe.nl/nieuws/18438486/hackerspace-drenthe-werkt-aan-een-noodnetwerk-voor-de-provincie).
-  Drenthe hält es für zu früh, um zu sagen, wie oder wann die Region MeshCore nutzen könnte.
-- In Dalfsen, ebenfalls in den Niederlanden,
-  [betreiben Freiwillige ein Pilotprojekt gemeinsam mit den Gemeinden](https://noodnetoverijssel.nl/).
-  Sie setzen zuerst auf Sprechfunk und nutzen MeshCore als zweite Ebene für Text.
+  Laut Drenthe ist es zu früh, um zu sagen, wie oder wann es MeshCore einsetzen könnte.
+- In Dalfsen, ebenfalls in den Niederlanden, betreiben Freiwillige
+  [gemeinsam mit den Gemeinden einen Pilotversuch](https://noodnetoverijssel.nl/).
+  Sie nutzen in erster Linie Sprechfunk und MeshCore als zweite Ebene für Text.
 
 Ob das Mesh in deiner Nähe im Notfall funktioniert, weiß niemand.
 
 ## Woher die Daten kommen {#data}
 
-Die Suche auf der Seite [lokale Gruppen](/community/) findet Orte mithilfe einer
-Kopie der freien Orts- und Postleitzahlenlisten von [GeoNames](https://www.geonames.org/),
+Die Suche auf der Seite [lokale Gruppen](/community/) sucht Orte in einer Kopie
+der freien Orts- und Postleitzahllisten von [GeoNames](https://www.geonames.org/),
 lizenziert unter
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Die Kopie liegt auf
-dieser Website. Deine Suche verlässt dein Gerät nie, und keine Anfrage geht an
+dieser Website. Deine Suche verlässt nie dein Gerät, und es geht keine Anfrage an
 GeoNames.

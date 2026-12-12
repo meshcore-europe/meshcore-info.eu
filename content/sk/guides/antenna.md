@@ -1,16 +1,16 @@
 ---
 title: Sprievodca anténami
 lead: Správna a dobre namontovaná anténa dosiahne ďalej než vyšší výkon. Skontroluj anténu na svojom companione, potom pre repeater jednu vyber, pripoj a namontuj.
-description: 'Vyber a namontuj anténu pre MeshCore na 868 MHz: kontrola prútovej antény companiona, typy antén a zisk, konektory, útlm kábla na meter, filtre, montáž a započítanie zisku do zákonného limitu.'
+description: 'Vyber a namontuj MeshCore anténu pre 868 MHz: skontroluj prútovú anténu companion zariadenia, typy antén a zisk, konektory, útlm kábla na meter, filtre, montáž a to, ako sa zisk započítava do zákonného limitu.'
 eyebrow: Companion a repeater · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-12'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 Výška, naladená anténa a krátky kábel ti pridajú viac dosahu než akýkoľvek
@@ -25,9 +25,9 @@ Anténu pripoj skôr, než rádio zapneš. Rádio LoRa, ktoré vysiela bez anté
 si môže poškodiť vlastný čip.
 {{< /callout >}}
 
-Anténa dodaná s doskou stačí. Pripoj ju, drž uzol zvislo a začni
-posielať správy. Lepšia anténa na companione prinesie málo, repeater v dosahu
-prinesie veľa.
+Anténa dodaná k tvojej doske poslúži. Pripoj ju, postav uzol zvisle
+a začni posielať správy. Lepšia anténa na companione prinesie málo.
+Repeater v dosahu prinesie veľa.
 
 Samostatnú prútovú anténu kúp len vtedy, keď je dodaná anténa pokazená alebo
 chýba. Nie každá prútová anténa predávaná na 868 MHz je na túto frekvenciu
@@ -63,9 +63,10 @@ sú vyrobené pre 915 MHz. Skôr než anténu namontuješ,
 
 ## Zisk a lúč {#gain}
 
-Zisk výkon nepridáva. Signál, ktorý by išiel hore a dole, nasmeruje pozdĺž
-obzoru. Je to ako baterka, ktorú zaostríš: rovnaká batéria, dlhší a užší lúč.
-Ukazujú to dipól a kolineárna anténa od toho istého výrobcu:
+Zisk nepridáva výkon. Berie signál, ktorý by išiel hore a dole,
+a posiela ho pozdĺž obzoru. Je to ako baterka, ktorú zaostríš: rovnaká batéria,
+dlhší a užší lúč. Vidno to na dipóle a kolineárnej anténe od rovnakého
+výrobcu:
 
 | Anténa | Zisk | Vertikálna šírka lúča |
 |---|---|---|
@@ -84,14 +85,15 @@ ponad ich hlavy, dipól ich pokryje. Yagi ide ešte ďalej: 16.6 dBi v lúči
 vysokom 23 stupňov a širokom 25 stupňov (Amphenol Procom 7176870) a do strán
 nič.
 
-Zisk sa udáva voči referencii. dBi porovnáva s ideálnou anténou, ktorá vysiela
-rovnako do všetkých smerov. dBd porovnáva s polvlnným dipólom, ktorý sám má
-2.15 dBi: aj najjednoduchšia anténa nevysiela nič priamo nahor ani nadol. Dlhší
-dipól s dĺžkou 1.25 vlnovej dĺžky dosiahne 5.2 dBi. Kolineárna anténa namiesto
-toho ukladá polvlnné prvky nad seba: čím viac ich má, tým vyšší je zisk. Keď
-rovnaký signál stlačíš do polovičného priestoru, je tam dvakrát silnejší: 3 dB.
-Do štvrtiny je 4-krát silnejší: 6 dB. Výrobcovia udávajú zisk v dBi,
-zákonný limit sa počíta v dBd, pozri [V rámci zákonného limitu](#legal).
+Zisk sa meria vzhľadom na referenciu. dBi ho porovnáva s ideálnou anténou, ktorá
+vysiela rovnako do všetkých smerov. dBd ho porovnáva s polvlnovým dipólom,
+ktorý sám má 2.15 dBi: ani najjednoduchšia anténa nevysiela nič priamo
+nahor ani nadol. Dlhší dipól s dĺžkou 1.25 vlnovej dĺžky dosiahne 5.2 dBi. Kolineárna
+anténa namiesto toho ukladá polvlnové prvky nad seba: čím viac ich má, tým
+vyšší je zisk. Ak vtesnáš rovnaký signál do polovice priestoru, je tam
+dvakrát silnejší: 3 dB. Do štvrtiny je 4-krát silnejší: 6 dB.
+Výrobcovia uvádzajú zisk v dBi; zákonný limit počíta v dBd, pozri
+[V rámci zákonného limitu](#legal).
 
 ### Aký zisk pre tvoje miesto {#choose-gain}
 
@@ -118,10 +120,10 @@ smerom, preto mu najlepšie vyhovuje nízky zisk dodanej antény.
 ## Prečo zvislo {#vertical}
 
 Antény sa navzájom počujú najlepšie, keď mieria rovnakým smerom. Strata rastie
-s uhlom medzi nimi: 45 stupňov stojí 3 dB, teda polovicu signálu. Pri 90
-stupňoch, keď je vodorovná anténa oproti zvislej, teoreticky nepríde nič. Antény
-v sieti mesh stoja zvislo, takže tvoja tiež. Platí to aj pre companion na stole:
-keď ho položíš naplocho, všetky uzly okolo teba počujú menej.
+s uhlom medzi nimi: 45 stupňov stojí 3 dB, polovicu tvojho signálu. Pri
+90 stupňoch, teda ležiaca anténa oproti zvislej, teoreticky nepríde
+nič. Mesh stojí zvislo, takže aj tvoja anténa má stáť zvislo. To isté platí pre companion
+na stole: ak ho položíš naplocho, každý uzol okolo teba počuje menej.
 
 ## Konektory {#connectors}
 
@@ -184,21 +186,21 @@ zahŕňať frekvenciu tvojej predvoľby.
 
 ## Montáž {#mounting}
 
-- **Nad okrajom strechy.** Anténa potrebuje voľný výhľad do každého smeru, ktorý
-  pokrýva. Pomôže aj niekoľko metrov nad okolitými strechami. V sprievodcovi
-  k repeateru v časti [Vyber miesto](/repeater-guide/#site) nájdeš, ako výhľad
-  overiť.
-- **Ďalej od kovu.** Odkvapy, stožiare, iné antény a kovové strechy vedľa antény
-  menia jej vyžarovací diagram a naladenie. Namontuj ju na vrchol stožiara, nie
-  vedľa neho.
-- **Zvislo.** Použi vodováhu, pozri [Prečo zvislo](#vertical).
-- **Odkvapová slučka.** Kábel nechaj pod konektorom prevesiť, než povedie nahor
-  alebo dovnútra. Voda potom odkvapne a nestečie do spoja.
-- **Utesni každý vonkajší konektor.** Voda v konektore zvyšuje útlm a spôsobuje
-  koróziu kolíka. Utesni ho proti dažďu a každý rok tesnenie skontroluj.
-- **Blesk.** Anténa na streche je terčom. Plynový zvodič v kábli pri prepätí
-  zareaguje a odvedie ho do zeme. Pri uzemnení sa riaď časťou
-  [Hardvér](/repeater-guide/#hardware) v sprievodcovi k repeateru a miestnymi
+- **Nad okrajom strechy.** Anténa potrebuje voľný výhľad do každého smeru,
+  ktorý pokrýva. Pomôže aj pár metrov nad okolitými strechami.
+  [Výber miesta](/repeater-guide/#site) v sprievodcovi repeaterom ukazuje,
+  ako výhľad skontrolovať.
+- **Ďalej od kovu.** Odkvapy, stožiare, iné antény a plechové strechy vedľa
+  antény menia jej vyžarovací diagram a naladenie. Anténu namontuj na vrchol
+  stožiara, nie vedľa neho.
+- **Zvislo.** Použi vodováhu; pozri [Prečo zvislo](#vertical).
+- **Odkvapová slučka.** Nechaj kábel visieť pod konektorom, než pôjde hore
+  alebo dnu. Voda potom odkvapká a nesteká do spoja.
+- **Utesni každý vonkajší konektor.** Voda v konektore zvyšuje útlm
+  a kolík koroduje. Utesni ho proti dažďu a tesnenie skontroluj každý rok.
+- **Blesk.** Anténa na streche je terč. Plynová bleskoistka v kábli pri
+  prepätí zopne a odvedie ho do zeme. Pri uzemnení sa riaď časťou
+  [Hardvér](/repeater-guide/#hardware) v sprievodcovi repeaterom a miestnymi
   predpismi.
 
 ## V rámci zákonného limitu {#legal}

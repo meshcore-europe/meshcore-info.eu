@@ -5,11 +5,11 @@ description: 'Floods und Spam in einem MeshCore-Mesh: wie du jede Art erkennst, 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '500188ff'
-  seeded: '2026-10-31'
+  source_hash: 'f3424fe8'
+  seeded: '2026-12-12'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', '133c764a', 'a3bb5172', 'f4cc9cad', 'ace7b1ee', '89651002', 'f4dfdf59', '764c832c', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', 'e862fb9b', '0046b51f', '25f34d1d', 'c3c3ea52', '853a0f1d', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'fb79c493', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', '537d0930', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', 'ace7b1ee', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
 ---
 
 Kommen Nachrichten spät oder gar nicht an? Füllt sich Public mit Müll? Das
@@ -32,25 +32,24 @@ Die Einstellungen in den Tabellen leiten sich aus dem ab, was die Firmware
 tut. Nicht jede hat schon einen Flood in einem echten Mesh gestoppt.
 
 {{< callout type="warning" >}}
-Manche Einstellungen auf dieser Seite brauchen die DMC-Firmware. Die
-Standard-Firmware **MeshCore** 1.18.0 hat Regionen, die Hop-Limits
-`flood.max.*`, die Schleifenerkennung und den Duty Cycle. Den Paketfilter
-bringt die **DMC-Firmware** von
-[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore) mit. Mit seinen
-Regeln verwirft dein Repeater Müll. Auch Duty-Cycle-Gating und der
-Companion-Filter kommen mit der DMC-Firmware. Diese Seite bezieht sich auf
-den DMC-Dev-Build 1.18.0 `ecfb2d4` vom 19. Oktober 2026. Auf der Seite zum
+Manche Einstellungen auf dieser Seite brauchen die DMC-Firmware. Das normale
+**MeshCore** 1.19.0 hat Regionen, die Hop-Limits `flood.max.*`, die
+Schleifenerkennung und den Duty Cycle. Der Paketfilter, also die Regeln, mit
+denen dein Repeater Müll verwirft, kommt mit der **DMC-Firmware** von
+[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Das gilt auch
+für Duty-Cycle-Gating und den Companion-Filter. Diese Seite richtet sich nach
+dem DMC-Dev-Build 1.19.0.1 vom 5. Dezember 2026 (`99e4f96`). Auf der Seite
 [Paketfilter](/guides/filter/#firmware) steht, wo du ihn bekommst.
 {{< /callout >}}
 
 | Was du siehst | Was es ist | Was hilft |
 | --- | --- | --- |
-| Anfragen an Repeater von einem Knoten, Tag und Nacht, und ein Mesh, das tagelang langsam bleibt | Eine Hausautomation oder ein Bot fragt Repeater zu oft nach ihrem Status | `filter on`. Der Paketfilter lässt dann 5 Anfragen pro Minute durch. Sag dem Besitzer Bescheid. |
-| Dieselbe Art Nachricht in einem Kanal, jede Minute | Ein Bot postet zu oft | [Sperr den Kanal](/guides/filter/#channel) oder [brems den Absender aus](/guides/filter/#sender). Sag dem Besitzer Bescheid. |
-| Unlesbare Nachrichten in Public und anderen Kanälen | Ein Knoten mit defekter Firmware oder falschen Funkeinstellungen | `filter malformed on` verwirft sie in Public. Sag dem Besitzer Bescheid. |
-| Der Advert eines Knotens alle paar Minuten | Ein Knoten sendet zu oft Adverts | `filter advert 24` lässt den Advert jedes Knotens einmal am Tag durch. `set flood.max.advert 3` begrenzt Adverts auf 3 Hops. |
-| Nachrichten von weit weg, mit Regionen, die nicht hierher gehören | Eine Brücke verbindet Meshes über das Internet | `set flood.max.unscoped 1`. Trag für deinen Repeater außerdem nur die [Regionen, die er versorgt](/guides/settings/#traffic), ein. |
-| Dieselbe Nachricht kommt immer wieder durch, mit der ID deines Repeaters mehr als einmal im Pfad | Ein Repeater verändert Pakete und gibt sie weiter, sodass sie kreisen | Die Schleifenerkennung läuft standardmäßig auf `minimal`. Mit `set loop.detect moderate` verwirft dein Repeater eine Schleife früher. |
+| Tag und Nacht Anfragen eines Knotens an Repeater, und ein Mesh, das tagelang langsam bleibt | Eine Hausautomation oder ein Bot, der Repeater zu oft nach ihrem Status fragt | `filter on`. Der Paketfilter lässt dann 5 Anfragen pro Minute durch. Sag dem Besitzer Bescheid. |
+| Jede Minute dieselbe Art Nachricht auf einem Kanal | Ein Bot, der zu oft postet | [Sperr den Kanal](/guides/filter/#channel) oder [brems den Absender aus](/guides/filter/#sender). Sag dem Besitzer Bescheid. |
+| Unlesbare Nachrichten auf Public und anderen Kanälen | Ein Knoten mit defekter Firmware oder falschen Funkeinstellungen | `filter malformed on` verwirft sie auf Public. Sag dem Besitzer Bescheid. |
+| Alle paar Minuten das Advert desselben Knotens | Ein Knoten, der so eingestellt ist, dass er zu oft Adverts sendet | `filter advert 24` lässt das Advert jedes Knotens einmal am Tag durch. `set flood.max.advert 3` begrenzt Adverts auf 3 Hops. |
+| Nachrichten von weit her, mit Regionen, die nicht hierher gehören | Eine Brücke, die Meshes über das Internet verbindet | `set flood.max.unscoped 1`, und trag deinen Repeater nur in die [Regionen ein, die er bedient](/guides/settings/#traffic). |
+| Dieselbe Nachricht kommt immer wieder vorbei, mit der ID deines Repeaters mehr als einmal im Pfad | Ein Repeater, der Pakete verändert und weitergibt, sodass sie kreisen | Die Schleifenerkennung läuft standardmäßig auf `minimal`. `set loop.detect moderate` verwirft eine Schleife früher. |
 
 ## Floods mit Absicht {#purpose}
 
@@ -60,13 +59,13 @@ keine einzelne Regel den Flood.
 
 | Was du siehst | Was es ist | Was hilft |
 | --- | --- | --- |
-| Viele neue Knoten mit zufälligen Namen, jeder mit einem neuen Schlüssel | Gefälschte Adverts | `filter rate 04 5 60` lässt 5 Adverts pro Minute durch. `filter advert` hilft nicht: Jeder Advert kommt von einem [neuen Schlüssel](#forged). |
-| Nachrichten mit unlesbarem Text von erfundenen Absendern, oft mehr als ein Jahr zurückdatiert | Kanal-Spam | `filter malformed on` verwirft sie in Public. `filter age 60` verwirft die alt datierten in Public und in [überwachten Kanälen](/guides/filter/#settings). |
-| Bis zu 200 Direktnachrichten pro Minute an Knoten, die es nicht gibt, und keine Bestätigungen zurück | Ein Flood aus Direktnachrichten | `filter rate 02 5 60`. Deine App zeigt diese Nachrichten nicht an, ein Observer schon. |
-| Schübe von Anfragen von einem Knoten an Dutzende andere | Anfrage-Spam | Mit `filter on` lässt der Paketfilter 5 Anfragen pro Minute durch. |
-| Eine Nachricht kommt 10 bis 20 Minuten später zurück, mit fast demselben Pfad | Replay: eine erneut gesendete Kopie | Ein Repeater merkt sich die letzten 160 Pakete, die er gesehen hat. In einem ausgelasteten Mesh kommt eine spätere Kopie deshalb wieder durch. `filter age` verwirft eine Gruppennachricht, die älter ist, als du erlaubst. |
-| Nachrichten aus Public, erneut gesendet unter einem erfundenen Absender, manchmal mit altem Datum | Echo-Spam | `filter age 60`. `filter malformed on` verwirft auch ein Datum, das mehr als eine Woche abweicht. |
-| Alle paar Sekunden eine Nachricht in mehreren Kanälen, jede von einem neuen Namen, mit Alltagsfragen | Eine Bot-Welle | `filter rate 05 10 60`. [Sperr außerdem die Kanäle](/guides/filter/#channel), die in deiner Gegend niemand nutzt. Jeder Name ist neu, daher greifen die [Absender-Regeln](#forged) nicht. |
+| Viele neue Knoten mit zufälligen Namen, jeder mit einem neuen Schlüssel | Gefälschte Adverts | `filter rate 04 5 60` lässt 5 Adverts pro Minute durch. `filter advert` hilft nicht: Jedes Advert kommt von einem [neuen Schlüssel](#forged). |
+| Nachrichten mit unlesbarem Text von erfundenen Absendern, oft mehr als ein Jahr zurückdatiert | Kanal-Spam | `filter malformed on` verwirft sie auf Public. `filter age 60` verwirft die zurückdatierten auf Public und auf [beobachteten Kanälen](/guides/filter/#settings), dazu auch die vorausdatierten. |
+| Bis zu 200 Direktnachrichten pro Minute an Knoten, die es nicht gibt, und es kommen keine Bestätigungen zurück | Ein Flood aus Direktnachrichten | `filter rate 02 5 60`. Deine App zeigt diese Nachrichten nicht an, ein Observer schon. |
+| Anfrageschübe von einem Knoten an Dutzende andere | Anfrage-Spam | Mit `filter on` lässt der Paketfilter 5 Anfragen pro Minute durch. |
+| Eine Nachricht kommt 10 bis 20 Minuten später zurück, mit fast demselben Pfad | Replay: eine Kopie, die jemand erneut sendet | Ein Repeater merkt sich die letzten 160 Pakete, die er gesehen hat. In einem stark ausgelasteten Mesh kommt eine spätere Kopie deshalb wieder durch. `filter age` verwirft eine Gruppennachricht, die älter ist, als du erlaubst. |
+| Nachrichten aus Public, die jemand unter einem erfundenen Absender erneut sendet, manchmal mit einem alten Datum | Echo-Spam | `filter age 60`. `filter malformed on` verwirft auch ein Datum, das mehr als eine Woche abweicht. |
+| Alle paar Sekunden eine Nachricht auf mehreren Kanälen, jede unter einem neuen Namen, mit alltäglichen Fragen | Eine Bot-Welle | `filter rate 05 10 60`, und [sperr die Kanäle](/guides/filter/#channel), die deine Gegend nicht nutzt. Jeder Name ist neu, deshalb greifen die [Absenderregeln](#forged) nicht. |
 
 ## Was funktioniert hat {#worked}
 
@@ -110,7 +109,7 @@ Regionen und der Duty Cycle wirken weiter.
 
 ## Einstellungen für jeden Flood {#always}
 
-Diese greifen, egal womit jemand das Mesh flutet:
+Diese Einstellungen helfen bei allem, was per Flood durchs Mesh geht:
 
 - **Duty Cycle auf 10%.** Dein Repeater sendet dann nie mehr, als das Gesetz
   erlaubt, egal was hereinkommt. Mehr dazu im
@@ -118,7 +117,7 @@ Diese greifen, egal womit jemand das Mesh flutet:
 - **Regionen und Hop-Limits.** Eine Region ist das Gebiet, in dem eine
   Nachricht bleibt. Ein Repeater gibt nur Nachrichten aus seinen Regionen
   weiter, und `flood.max.*` hält den Verkehr in der Nähe. Beides steht in
-  [Verkehr gering halten](/guides/settings/#traffic).
+  [Datenverkehr gering halten](/guides/settings/#traffic).
 - **Der Paketfilter für einen stark ausgelasteten Repeater.** Die
   [fertigen Einstellungen](/guides/filter/#busy) halbieren Gruppennachrichten
   und Adverts. Probier sie zuerst im [Dry-Run](/guides/filter/#dryrun) aus:
@@ -146,8 +145,12 @@ get dc.gate.status
 
 {{< dc-gate >}}
 
-Was dabei verworfen wird, erscheint nicht in `filter stats`. Wird es auf dem
-Repeater wieder ruhig, kommen die Regionen zurück, die innerste zuerst.
+Was er verwirft, taucht nicht in `filter stats` auf. Wird es auf dem Repeater
+wieder ruhig, kommen die Regionen zurück, die innerste zuerst. Das beginnt
+unter 25%: die Schwelle von 35% minus eine Spanne von 10. Ändern kannst du
+beides mit `set dc.gate.thresh` und `set dc.gate.hyst`. Halte die Spanne
+unter der Schwelle, sonst kommen die Regionen nie zurück. Auf einem
+1%-Subband passt eine Schwelle von 10 bis 15 besser.
 
 ## Einen Flood sehen {#see}
 
@@ -164,6 +167,9 @@ erfundenen Anfang. Die Kopie mit dem kürzesten Pfad ging durch die wenigsten
 echten Repeater. Sie wurde also am nächsten am Absender gehört.
 
 {{< copies >}}
+
+In den Niederlanden zeigt der [MC Spam Detector](https://mc-spamdetector.nl/),
+ob gerade ein Flood läuft, und listet frühere auf.
 
 Auf deinem eigenen Repeater zeigt `filter stats`, was der Paketfilter
 verworfen hat. `filter stats top` zeigt das erste Byte der Knoten-IDs, von

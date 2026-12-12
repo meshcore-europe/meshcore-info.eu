@@ -28,8 +28,8 @@ that checks it.
 Each task takes a few steps, most of them in the app.
 
 - [Add a contact](/support/add-contact/): from an advert or with a QR code.
-- [Send a private message](/support/private-message/): to one contact, end to
-  end encrypted.
+- [Send a private message](/support/private-message/): to one contact, encrypted
+  end to end.
 - [Reach a repeater](/support/reach-repeater/): log in over the mesh and check
   that it answers.
 - [Manage a repeater](/support/manage-repeater/): change its settings over the

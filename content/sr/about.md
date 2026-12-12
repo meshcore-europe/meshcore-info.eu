@@ -1,22 +1,19 @@
 ---
 title: Šta je MeshCore?
 lead: MeshCore šalje tekstualne poruke radio-talasima, od čvora do čvora. Za to ti ne trebaju internet ni pretplata.
-description: 'Šta MeshCore jeste, a šta nije: vrste čvorova, rutiranje, enkripcija i opseg od 868 MHz.'
-eyebrow: MeshCore v1.18.0
+description: MeshCore šalje tekstualne poruke preko LoRa radija, od čvora do čvora, bez interneta i pretplate. Vrste čvorova, rutiranje, enkripcija i opseg od 868 MHz.
+eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '70b86ac3'
-  seeded: '2026-11-11'
-  fields: {title: '06eda66b', lead: 'c0174569', description: 'c2255f49', eyebrow: '8610c822'}
-  sections: ['aa768ac3', '9e1e2d85', '0a55792c', 'c3de803d', '493b444f', '429f699c', 'f8008f48', 'd516c212', '0894fe81']
-  blocks: ['c3c9c568', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', 'd1df283f', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', 'd5a92bbf', 'b44d4637', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', '5d796ffb', '1a490368', 'f0dd237f', '053d85bc', '02f1fe2f', 'e6b5b258']
+  source_hash: 'd21293b4'
+  seeded: '2026-12-12'
+  fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
-MeshCore je besplatan softver za male LoRa radio-uređaje. LoRa je radio-tehnika
-koja šalje malo podataka daleko, uz vrlo malu potrošnju energije. Radio-uređaj sa MeshCore softverom
-zove se *čvor*. Možeš ga upariti sa aplikacijom na telefonu ili laptopu, a neki imaju sopstveni
-ekran i tastaturu. Tako šalješ tekst ljudima koji su kilometrima daleko. Između tebe i njih nema antenskog stuba, rutera ni operatera.
+MeshCore je besplatan softver za male LoRa radio-uređaje. LoRa je radio-tehnika koja šalje male količine podataka na velike daljine, uz vrlo malo energije. Radio-uređaj sa MeshCore-om zove se *čvor*. Uparen sa aplikacijom na tvom telefonu ili laptopu, ili preko sopstvenog ekrana i tastature, šalje tekst ljudima kilometrima daleko. Između nema tornja, rutera ni provajdera.
 
 Softver je otvorenog koda. Razvija se na adresi
 [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore), pod MIT
@@ -89,16 +86,24 @@ se predstavlja *advertom*: to je potpisani paket sa njegovim imenom i, ako
 tako izabereš, pozicijom. Neko se pojavljuje među tvojim kontaktima kada do tebe stigne njegov
 advert ili kada skeniraš njegov QR kôd. U aplikaciji postoji dugme kojim šalješ svoj advert.
 
-Tvoja prva poruka nekom kontaktu odlazi kao *flood*. Svaki repetitor koji
+Tvoja prva poruka nekom kontaktu ide kao *flood*. Svaki repetitor koji
 je čuje prenosi je jednom i usput dodaje svoj kratki ID. Odgovor
-vraća taj spisak ID-jeva. Od tada tvoje poruke tom kontaktu
-idu zabeleženom rutom i emituju ih samo repetitori na njoj. Kada se ruta
-prekine, aplikacija ponovo šalje flood.
+vraća taj spisak ID-ova. Od tada tvoje poruke tom kontaktu
+idu zabeleženom putanjom i šalju ih samo repetitori na njoj. Kada se putanja
+prekine, aplikacija ponovo šalje flood. Svaki smer ima sopstvenu putanju, pa
+tvoje poruke i odgovori mogu da prođu preko različitih repetitora.
 
-Poruke na kanalu nemaju jednu adresu, pa uvek idu kao flood.
-Repetitori pamte šta su nedavno preneli i odbacuju kopije koje ponovo stignu
-drugom rutom. Poruka može da prođe kroz najviše 64 repetitora, ili 32 tamo gde preset koristi 2-bajtne
-ID-jeve.
+Primalac potvrđuje svaku direktnu poruku. Kod prve poruke potvrda putuje zajedno sa putanjom i vraća se kao flood. Posle toga potvrda prati putanju nazad. Tvoja aplikacija označava poruku kao stiglu tek kada potvrda stigne do tebe. Zato je druga osoba možda već pročitala poruku dok tvoja aplikacija još čeka. U tom slučaju se potvrda izgubila ili je povratni signal bio preslab.
+
+Adverti nemaju nikakvu ulogu u rutiranju. Repetitori prenose floodove i prate putanje
+a da nisu čuli nijedan advert. Advert, ili QR kôd, samo te dodaje
+u nečije kontakte. Toj osobi treba tvoj javni ključ da bi ti poslala direktnu poruku.
+
+Poruke u kanalu nemaju jednu adresu, pa se uvek šalju kao flood. Niko
+ih ne potvrđuje: ne vidiš ko je poruku primio, a čvor van dometa je
+zauvek propušta. Samo [room server](#roles) čuva objave za kasnije.
+
+Repetitori pamte šta su nedavno prosledili i odbacuju kopije koje ponovo stignu drugim putem. Poruka može da pređe najviše 64 repetitora, ili 32 kada preset koristi ID-ove od 2 bajta.
 
 ## Šifrovanje i privatnost {#encryption}
 
@@ -114,6 +119,10 @@ zavisi ko može da ih čita:
   Svako ko zna ime može da se pridruži, zato i njih smatraj javnim.
 - **Privatni kanali** koriste nasumičan ključ koji sam deliš, na primer
   kao QR kôd.
+
+Ime pošiljaoca u poruci na kanalu je običan tekst. Niko ga ne proverava, pa
+svako ko ima ključ može da piše pod bilo kojim imenom. Direktnu poruku pošiljalac
+potpisuje svojim ključem, pa tu znaš ko ju je napisao.
 
 Adverti su potpisani, ali nisu šifrovani. Ime tvog čvora i njegova pozicija, ako
 je deliš, vidljivi su svima u dometu. Izaberi ime koje ne otkriva više
@@ -135,56 +144,63 @@ međusobno. Neke zemlje i regioni koriste varijantu: tvoja
 
 ## Za šta ga ljudi koriste {#uses}
 
-- Da ostaneš u vezi na planinarenju, na moru i na festivalima gde je mobilna mreža
-  preopterećena ili je nema.
-- Rezervni kanal za porodicu ili komšije kada nestane struje ili mobilne
-  mreže.
-- Rezerva za lokalne vlasti kada njihove uobičajene mreže otkažu.
-- Lokalni čet na radio-uređajima koje ljudi sami poseduju.
-- Da tim za potragu i spasavanje ostane u vezi tamo gde nema mobilne mreže.
-  MeshCore SAR, aplikacija zajednice sa stranice [Projekti](/projects/), dodaje mape i
+- Da ostaneš u kontaktu na planinarenju, na moru i na festivalima gde je mobilna mreža
+  preopterećena ili je nema. Ovo radi i
+  [bez repetitora](/guides/without-a-repeater/).
+- Rezervni kanal za porodicu ili komšije kada nestane struje ili padne mobilna
+  mreža. Španija i Portugal su 28. aprila 2025. ostali bez struje, ponegde i
+  do 20 sati.
+- Rezerva za lokalne vlasti kada njihove uobičajene mreže otkažu. U
+  Amsterdamu su [Waag i grad](https://waag.org/en/project/nodenet/)
+  to testirali od decembra 2025. do maja 2026, sa 30 MeshCore čvorova koje su
+  stanovnici držali kod kuće.
+  U Drentu su [bezbednosni region i 2 firme](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) postavili
+  repetitor na TV toranj u Hogersmildeu da bi to testirali.
+- Lokalno dopisivanje preko radio-uređaja koje ljudi sami poseduju.
+- Da tim za potragu i spasavanje ostane u kontaktu tamo gde nema mobilne mreže.
+  MeshCore SAR, aplikacija zajednice na stranici [Projekti](/projects/), dodaje mape i
   deljene lokacije.
 - Da od kuće proveriš udaljenu lokaciju. Repetitori i senzorski čvorovi javljaju
   napon baterije i druga merenja kada ih pitaš.
-- Da pratiš senzor. Senzorski čvor pokreće MeshCore firmver za merenje.
-  On čuva istoriju napona svoje baterije. Prijavi se kao admin i on
-  te upozorava kada je baterija pri kraju. Upozorenja za druga merenja dodaješ
+- Da pratiš senzor. Na senzorskom čvoru radi MeshCore firmver za merenje.
+  On čuva istoriju napona svoje baterije. Kada se prijaviš kao admin,
+  javlja ti kad baterija oslabi. Upozorenja za druga merenja dodaješ
   sopstvenim kodom.
-- Da nešto uključiš ili isključiš na daljinu, na primer pumpu. To dodaješ u firmver
-  senzora sopstvenim kodom.
-- Da eksperimentišeš sa radiom, antenama, solarnom energijom i softverom otvorenog koda.
+- Da nešto uključiš ili isključiš na daljinu, na primer pumpu. To dodaješ u senzorski
+  firmver sopstvenim kodom.
+- Eksperimentisanje sa radiom, antenama, solarnom energijom i softverom otvorenog koda.
 
 Neki organi vlasti grade ili testiraju rezervni sistem na MeshCore-u. Ove primere smo proverili
 u novembru 2026.
 
-- Ciklon Gabrijela prekinuo je sve veze u oblasti Tairāwhiti, na Novom Zelandu. U
-  septembru 2025. tamošnja služba za vanredne situacije navela je MeshCore kao
+- Ciklon Gabrijela je prekinuo svu komunikaciju u Tairavitiju, na Novom Zelandu. U
+  septembru 2025. služba za vanredne situacije tog regiona navela je MeshCore kao
   [jedan od najmanje 6 rezervnih načina komunikacije](https://www.scoop.co.nz/stories/AK2509/S00669.htm).
-  Služba je gradila i solarne repetitore kao okosnicu mreže.
-- Nemački okrug Bad Kissingen
+  Služba je takođe gradila solarne repetitore kao okosnicu mreže.
+- Nemački okrug Bad Kisingen
   [gradi mrežu za tekstualne poruke na MeshCore-u](https://www.landkreis-badkissingen.de/wirtschaft/digitalisierung/kommunikationsnetze/index.html)
   za organe vlasti, hitne službe i kritične objekte. Prve se
   povezuju vatrogasne stanice.
 - Opštinsko veće Hilversuma, u Holandiji,
   [glasalo je 34 prema 1 za probni rad](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien)
-  uz repetitor na tornju gradske kuće. Opština
-  [ocenjuje probni rad na jesen 2027.](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/)
-- Dva holandska bezbednosna regiona, koji organizuju reagovanje u kriznim situacijama,
+  sa repetitorom na tornju gradske kuće. Opština
+  [će ga oceniti u jesen 2027](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/).
+- 2 holandska bezbednosna regiona, koji organizuju reagovanje u kriznim situacijama,
   eksperimentišu sa MeshCore-om:
   [Južni Limburg](https://nos.nl/nieuwsuur/artikel/2607176-communicatie-hulpdiensten-valt-uit-bij-lange-stroomstoring-oplossing-niet-in-zicht)
-  i [Drente](https://www.rtvdrenthe.nl/nieuws/18438486/hackerspace-drenthe-werkt-aan-een-noodnetwerk-voor-de-provincie).
-  Drente smatra da je prerano reći kako ili kada bi ga mogla koristiti.
+  i [Drent](https://www.rtvdrenthe.nl/nieuws/18438486/hackerspace-drenthe-werkt-aan-een-noodnetwerk-voor-de-provincie).
+  Drent smatra da je prerano reći kako ili kada bi mogao da ga koristi.
 - U Dalfsenu, takođe u Holandiji, volonteri
-  [vode pilot-projekat zajedno sa opštinama](https://noodnetoverijssel.nl/).
-  Prvo koriste glasovni radio, a MeshCore kao drugi sloj za tekst.
+  [vode pilot-projekat u saradnji sa opštinama](https://noodnetoverijssel.nl/).
+  Prvo koriste govornu radio-vezu, a MeshCore kao drugi sloj za tekst.
 
 Da li mesh u tvojoj blizini radi u hitnom slučaju, to niko ne zna.
 
 ## Odakle potiču podaci {#data}
 
-Pretraga na stranici [lokalnih grupa](/community/) pronalazi mesto pomoću kopije
+Pretraga na stranici [lokalne grupe](/community/) traži mesta u kopiji
 besplatnih spiskova mesta i poštanskih brojeva sa sajta [GeoNames](https://www.geonames.org/),
 pod licencom
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Kopija se nalazi na
-ovom sajtu. Tvoja pretraga nikada ne napušta tvoj uređaj i nijedan zahtev ne ide ka
-sajtu GeoNames.
+ovom sajtu. Tvoja pretraga nikad ne napušta tvoj uređaj i nijedan zahtev ne odlazi
+na GeoNames.

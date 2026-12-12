@@ -1,7 +1,7 @@
 ---
 title: "Antenna guide"
 lead: "The right antenna, mounted well, reaches further than more power. Check the antenna on your companion, then choose, connect and mount one for a repeater."
-description: "Choose and mount a MeshCore antenna for 868 MHz: check a companion whip, antenna types and gain, connectors, cable loss per metre, filters, mounting and how gain counts toward the legal limit."
+description: "Choose and mount a MeshCore antenna for 868 MHz: check a companion whip, antenna types and gain, connectors, cable loss per metre, filters, mounting and how gain counts towards the legal limit."
 eyebrow: "Companion and repeater · 868 MHz"
 ---
 
@@ -19,7 +19,7 @@ transmits without an antenna can damage its own chip.
 
 The antenna that came with your board does the job. Attach it, hold the
 node upright, and start messaging. A better
-antenna on a companion wins little; a repeater within reach wins a lot.
+antenna on a companion gains little; a repeater in range gains a lot.
 
 Buy a separate whip only when the supplied one is broken or missing. Not
 every whip sold for 868 MHz is tuned for it. [Check it with a
@@ -60,7 +60,7 @@ mount it.
 
 Gain does not add power. It takes the signal that would go up and down
 and sends it along the horizon. Like a torch you focus: the same battery,
-a longer and narrower beam. A dipole and a collinear of the same maker
+a longer and narrower beam. A dipole and a collinear from the same maker
 show it:
 
 | Antenna | Gain | Vertical beamwidth |
@@ -82,7 +82,7 @@ takes this further: 16.6 dBi in a beam 23 degrees tall
 and 25 degrees wide (Amphenol Procom
 7176870), and nothing to the sides.
 
-Gain counts against a reference. dBi compares with an ideal antenna that
+Gain is measured against a reference. dBi compares with an ideal antenna that
 sends equally in every direction. dBd compares with a half-wave dipole,
 which has 2.15 dBi itself: even the simplest antenna sends nothing straight
 up or down. A longer dipole, 1.25 wavelengths, reaches 5.2 dBi. A collinear
@@ -120,7 +120,7 @@ hand points every way, so the low gain it came with suits it best.
 Antennas hear each other best when they point the same way. The loss grows
 with the angle between them: 45 degrees costs 3 dB, half your signal. At
 90 degrees, a flat antenna against an upright one, in theory nothing
-arrives. The mesh stands upright, so your antenna does too. This also holds
+arrives. The mesh stands upright, so your antenna does too. The same goes
 for a companion on a desk: lay it flat and every node around you hears
 less.
 
@@ -200,9 +200,9 @@ your preset's frequency.
 - **Seal every outdoor connector.** Water in a connector raises the loss
   and corrodes the pin. Seal it against rain and check the seal each year.
 - **Lightning.** An antenna on a roof is a target. A gas discharge arrestor
-  in the cable fires on a surge and sends it to ground. Follow
+  in the cable fires on a surge and sends it to earth. Follow
   [Hardware](/repeater-guide/#hardware) in the repeater guide and your local
-  rules for grounding.
+  rules for earthing.
 
 ## Within the legal limit {#legal}
 

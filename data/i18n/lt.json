@@ -3,7 +3,7 @@
     "language": "lt",
     "name": "Lietuvių",
     "managed_by": "community",
-    "updated": "2026-11-30"
+    "updated": "2026-12-12"
   },
   "site_tagline": {
     "value": "Žinutės be tinklo visoje Europoje",
@@ -22,6 +22,12 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "f31fb882"
+  },
+  "meta_title.apps": {
+    "value": "MeshCore programėlė Android, iOS, kompiuteriui ir naršyklei",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "609c8eb6"
   },
   "meta_title.community": {
     "value": "MeshCore vietinės grupės Europoje",
@@ -88,6 +94,30 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "feefe939"
+  },
+  "meta_title.guides-room-server": {
+    "value": "MeshCore kambario serverio nustatymas",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "61ddbf4f"
+  },
+  "meta_title.guides-without-a-repeater": {
+    "value": "MeshCore be retransliatoriaus, grupėms",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "2ff4463d"
+  },
+  "meta_title.guides-host-a-repeater": {
+    "value": "MeshCore retransliatorius ant tavo pastato",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "9780bb5c"
+  },
+  "meta_title.found-a-repeater": {
+    "value": "Radai MeshCore retransliatorių? Kas ta dėžutė",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "2831d2f8"
   },
   "meta_title.guides-filter": {
     "value": "Paketų filtras MeshCore retransliatoriams",
@@ -162,10 +192,10 @@
     "_source": "c9b8cb68"
   },
   "meta_title.support": {
-    "value": "MeshCore problemų sprendimas",
+    "value": "MeshCore pagalba: išspręsk problemą, sužinok, kaip",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "2c54394c"
+    "_seeded": "2026-12-12",
+    "_source": "647a0ffc"
   },
   "meta_title.support-no-nodes": {
     "value": "MeshCore nemato jokių mazgų",
@@ -202,6 +232,36 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "c9f8e18b"
+  },
+  "meta_title.support-add-contact": {
+    "value": "Kaip pridėti kontaktą MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "f7c11a64"
+  },
+  "meta_title.support-private-message": {
+    "value": "Kaip išsiųsti privačią žinutę MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "b4e9f0cd"
+  },
+  "meta_title.support-reach-repeater": {
+    "value": "Kaip prisijungti prie MeshCore retransliatoriaus",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "c2efe6be"
+  },
+  "meta_title.support-manage-repeater": {
+    "value": "Kaip nuotoliniu būdu konfigūruoti MeshCore retransliatorių",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "fc729a49"
+  },
+  "meta_title.support-change-key": {
+    "value": "Kaip pakeisti savo MeshCore viešąjį raktą",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "920c9aa7"
   },
   "site_description": {
     "value": "Bendruomenės vadovas apie MeshCore Europoje: pradžia, įranga, vietos grupės, aprėpties žemėlapiai ir kartotuvai. Nekomercinis ir atvirojo kodo.",
@@ -1505,6 +1565,12 @@
     "_seeded": "2026-11-02",
     "_source": "c205924d"
   },
+  "project_cat_network": {
+    "value": "Tinklas",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1744b964"
+  },
   "project_archived": {
     "value": "Archyvuota",
     "_ai": true,
@@ -2291,6 +2357,18 @@
     "_seeded": "2026-11-02",
     "_source": "0eab0a7c"
   },
+  "device.heltec-meshpocket-v2.notes": {
+    "value": "Išorinė baterija su mazgu viduje, kuri belaidžiu būdu įkrauna tavo telefoną. Ji turi GPS ir veikia ir kaip retransliatorius ar kambario serveris.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "03434691"
+  },
+  "device.heltec-rc52.notes": {
+    "value": "Maža plokštė be ekrano ir be baterijos jungties. Ekranas ir GPS tiekiami kaip išplėtimo plokštės.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "215ba513"
+  },
   "device.heltec-meshsolar.notes": {
     "value": "Plokštė saulės kartotuvui: tinka nuo vieno iki keturių elementų ir 18–24 V saulės baterija. GPS ir ekranas yra priedai.",
     "_ai": true,
@@ -2465,6 +2543,18 @@
     "_seeded": "2026-11-21",
     "_source": "5f56d266"
   },
+  "community.nl-nodenet-amsterdam.desc": {
+    "value": "Waag Futurelab ir Amsterdamo miestas išbandė mesh tinklą ekstremalioms situacijoms su 30 mazgų pas Amsterdamo gyventojus. Bandomasis projektas vyko nuo 2025 m. gruodžio iki 2026 m. gegužės.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "f79fa147"
+  },
+  "community.nl-nodenet-rotterdam.desc": {
+    "value": "Waag Futurelab ir Roterdamo miestas tiria, kas Roterdamo regione jau dirba su mesh tinklais ir kaip miestas gali padėti kurti mesh tinklą ekstremalioms situacijoms. Projektas vyksta iki 2026 m. pabaigos. Su komanda gali susisiekti per projekto puslapį.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "a967038e"
+  },
   "community.be-radio-actief.desc": {
     "value": "Belgijos wiki ir Discord, kuriuos įkūrė radijo mėgėjai, 2025 m. pabaigoje atvežę MeshCore į Belgiją. Tai platesnės radijo mėgėjų bendruomenės dalis.",
     "_ai": true,
@@ -2562,10 +2652,10 @@
     "_source": "d0895f3b"
   },
   "community.dk-meshcom-sonderjylland.desc": {
-    "value": "Gidai danų kalba apie pradžią, radijo nustatymus ir įrangą, su saulės retransliatoriaus statybos dienoraščiu ir gyvu analizatoriumi.",
+    "value": "Daniški vadovai apie pradžią, radijo nustatymus ir aparatinę įrangą, su saulės energija maitinamo retransliatoriaus statybos dienoraščiu ir gyvu analizatoriumi.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "77f2c22e"
+    "_seeded": "2026-12-12",
+    "_source": "ac280630"
   },
   "community.se-meshat.desc": {
     "value": "Švedijos mesh tinklų susitikimo vieta su forumu, Discord ir Matrix kambariu. Ji prižiūri MeshCore MQTT ir žemėlapių paslaugas, apima ir kitus mesh projektus.",
@@ -2718,10 +2808,10 @@
     "_source": "2a7d4602"
   },
   "community.de-ffnw.desc": {
-    "value": "Freifunk asociacija, kuri nuo 2013 m. Vėzerio-Emso regione palaiko bendruomenės WiFi mesh tinklą. Dabar ji palaiko ir MeshCore retransliatorius.",
+    "value": "Freifunk asociacija, kuri nuo 2013 m. palaiko bendruomeninį Wi-Fi mesh tinklą Vėzerio-Emso regione, o dabar valdo ir MeshCore retransliatorius.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "6fd9acc0"
+    "_seeded": "2026-12-12",
+    "_source": "2063a98b"
   },
   "community.de-meshcore-dresden.desc": {
     "value": "Grupė, kurianti MeshCore tinklą Drezdene ir jo apylinkėse. Pateikiami jos regionai ir kanalai.",
@@ -2819,6 +2909,18 @@
     "_seeded": "2026-11-30",
     "_source": "ef379b20"
   },
+  "community.de-the-maesh.desc": {
+    "value": "MeshCore bendruomenė Štutgarto regionui, remiama Freifunk Stuttgart, su pradžios vadovu, retransliatoriaus nustatymais, kanalu #stuttgart ir regionu de-bw-str.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "c22f5e0f"
+  },
+  "community.de-hessenmesh.desc": {
+    "value": "MeshCore tinklas Heseno žemei, skirtas gyventojams, gelbėjimo tarnyboms ir savivaldybėms, su kanalu #hessen.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "53406626"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Mesh radijo naudotojų grupė Mayo grafystėje.",
     "_ai": true,
@@ -2884,6 +2986,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "5357e7fd"
+  },
+  "community.es-madmesh.desc": {
+    "value": "MeshCore bendruomenė Madridui ir centrinei Ispanijai, su nustatymo vadovais, retransliatoriaus nustatymais ir regionu es-centro. Jos Telegram grupė skirta visai Ispanijai.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "6e9fca4b"
   },
   "community.es-nomadmesh.desc": {
     "value": "Bendruomenės MeshCore tinklas Alpucharo regione.",
@@ -2952,16 +3060,16 @@
     "_source": "ade9ad40"
   },
   "map.cz-analyzer-backup.desc": {
-    "value": "Antroji CoreScope instancija Čekijos tinklui, su maždaug tiek pat stebėtojų kaip pagrindinis analizatorius. Naudok ją, kai pagrindinis neveikia.",
+    "value": "Antroji CoreScope instancija Čekijos tinklui, su maždaug tiek pat stebėtojų kiek pagrindinis analizatorius. Naudok ją, kai pagrindinis neveikia.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "f789aae5"
+    "_seeded": "2026-12-12",
+    "_source": "9e4cf33d"
   },
   "map.cz-rfa-corescope.desc": {
     "value": "Maža CoreScope instancija su keliais stebėtojais vienoje Čekijos dalyje. Čekijos bendruomenė ją nurodo kaip atsarginį analizatorių.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "246c8232"
+    "_seeded": "2026-12-12",
+    "_source": "3e7e375c"
   },
   "map.cz-live-map.desc": {
     "value": "Gyvas Čekijos tinklo žemėlapis, kuris braižo kiekvieno paketo maršrutą jam atkeliavus. Jame matyti mazgų aktyvumas, statistika ir tiesioginis matomumas.",
@@ -3212,8 +3320,8 @@
   "project.meshcore-regions.desc": {
     "value": "Bendruomenės redaguojamas JSON katalogas su MeshCore regionų kodais, naudojamais visame pasaulyje.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "ea403726"
+    "_seeded": "2026-12-12",
+    "_source": "3e57d205"
   },
   "project.zephcore.desc": {
     "value": "MeshCore perkėlimas iš Arduino į Zephyr realaus laiko operacinę sistemą.",
@@ -3456,10 +3564,10 @@
     "_source": "e955c5f7"
   },
   "project.local-meshcore-analyzer.desc": {
-    "value": "Windows įrankis, kuris jungiasi prie tavo kompaniono radijo ir rodo, kiek srauto perduoda retransliatoriai šalia tavęs, pagal regioną, žinutės tipą ir kanalą. Jis taip pat randa paketus, kurie sukasi ratu, ir nubraižo maršrutus žemėlapyje. Paketų duomenys lieka tavo kompiuteryje. Nemokamas asmeniniam, nekomerciniam naudojimui.",
+    "value": "Įrankis Windows ir Linux, kuris jungiasi prie tavo kompaniono radijo ir rodo, kiek srauto perduoda retransliatoriai šalia tavęs, pagal regioną, žinutės tipą ir kanalą. Jis taip pat randa ratu sukančius paketus ir braižo maršrutus žemėlapyje. Paketų duomenys lieka tavo kompiuteryje. Nemokamas privačiam, nekomerciniam naudojimui.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "22799ea6"
+    "_seeded": "2026-12-12",
+    "_source": "3136dddf"
   },
   "project.lusofw.desc": {
     "value": "MeshCore programinė įranga iš Portugalijos bendruomenės, naudojama ir Brazilijoje bei Galisijoje. Ji remiasi standartine MeshCore ir lieka su ja suderinama, su portugališkais numatytaisiais nustatymais, pavyzdžiui, regionais pagal mazgo padėtį.",
@@ -3473,11 +3581,23 @@
     "_seeded": "2026-11-30",
     "_source": "e451f2ca"
   },
+  "project.dtis.desc": {
+    "value": "30 MeshCore retransliatorių tinklas visoje Nyderlandų teritorijoje, įrengtas 10–208 m aukštyje universitetuose, kolegijose ir pas kitus partnerius. Juos įrengia SkyLab, remiama SURF.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "18c5b4fe"
+  },
   "project.meshcore-ninja.desc": {
     "value": "MeshCore ekosistemos katalogas: regioniniai tinklai su jų radijo nustatymais, įrenginiai, programinės įrangos versijos ir programos. Jame taip pat yra 3D spausdinami korpusai ir retransliatoriaus komandų sąrašas.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "7b521ff1"
+    "_seeded": "2026-12-12",
+    "_source": "7eca93b2"
+  },
+  "project.meshcore-fuota.desc": {
+    "value": "Atnaujina MeshCore retransliatorių programinę įrangą per LoRa, per patį mesh tinklą. Atnaujinimas keliauja kaip pataisa su pasirašytu manifestu. Retransliatorius grįžta prie senos programinės įrangos, kai nauja 3 kartus nepraeina bandomojo paleidimo. Paremta MeshCore 1.18.0.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "3d638ad5"
   },
   "guides_group_start": {
     "value": "Tavo pirmasis mazgas",
@@ -3576,10 +3696,10 @@
     "_source": "33ec7ac8"
   },
   "guides_card_resilient_desc": {
-    "value": "Kažkas trikdo tinklą šalia tavęs? Išsiaiškink, kas tai, ir įjunk retransliatoriaus nustatymą, kuris tai sustabdo.",
+    "value": "Kažkas trikdo mesh tinklą šalia tavęs? Sužinok, kas tai, ir įjunk retransliatoriaus nustatymą, kuris tai sustabdo.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "a0476ea5"
+    "_seeded": "2026-12-12",
+    "_source": "8a371928"
   },
   "guides_card_filter_title": {
     "value": "Paketų filtras",
@@ -3624,10 +3744,10 @@
     "_source": "a13cc6cb"
   },
   "guides_card_cli_desc": {
-    "value": "Retransliatoriaus komandos ir ką kiekviena jų daro.",
+    "value": "Retransliatoriaus komandos, kiekviena su paaiškinimu, ką ji daro.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "977f43d6"
+    "_seeded": "2026-12-12",
+    "_source": "a58dd107"
   },
   "firmware_card_flasher_title": {
     "value": "Įrašyk",
@@ -3713,6 +3833,18 @@
     "_seeded": "2026-11-02",
     "_source": "8877399e"
   },
+  "area_change_de_hh_regions": {
+    "value": "Pridėk regionus, kuriuos aptarnauja tavo retransliatorius: HanseMesh, Hamburgą ir šiaurės Vokietiją. Nepridėk de, nes Hamburgo retransliatoriai jį blokuoja.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "0b747464"
+  },
+  "area_change_de_mv_mse_regions": {
+    "value": "Pridėk regionus, kuriuos aptarnauja tavo retransliatorius: Vokietiją, joje Meklenburgą-Pomeraniją, o joje Meklenburgische Seenplatte ir savo miestą.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "8d1a3ff5"
+  },
   "area_change_de_mv_regions": {
     "value": "Pridėk regionus, kuriuos aptarnauja tavo retransliatorius, kiekvieną aukštesniojo viduje: Europe, Germany, Mecklenburg-Vorpommern ir tavo miestą.",
     "_ai": true,
@@ -3761,11 +3893,95 @@
     "_seeded": "2026-11-02",
     "_source": "4e3414d1"
   },
+  "area_change_es_centro_regions": {
+    "value": "Pridėk Ispaniją ir joje centrinę Ispaniją (es-centro). Centrinė Ispanija tampa numatytuoju regionu.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "55ad5014"
+  },
+  "area_change_path_hash_3": {
+    "value": "Naudok 3 baitų maršruto maišą: jis atskiria 16,7 milijono retransliatorių vietoj 256.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "bfbf7981"
+  },
+  "area_change_es_centro_max": {
+    "value": "Nebekartok flood paketų po 10 šuolių. Programinės įrangos numatytoji reikšmė yra 64.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1c86cfed"
+  },
+  "area_change_es_centro_max_advert": {
+    "value": "Leisk skelbimams nukeliauti daugiausia 8 šuolius, kaip numato programinė įranga. MadMesh leidžia daugiau nei 3 šuolius, kuriuos šis puslapis pataria kiekvienam retransliatoriui.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "65313e39"
+  },
+  "area_change_es_centro_max_unscoped": {
+    "value": "Nebekartok paketų be regiono po 10 šuolių. MadMesh leidžia daugiau nei 1 šuolį, kurį šis puslapis pataria kiekvienam retransliatoriui.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "43fe4b9f"
+  },
+  "area_change_zero_hop_off": {
+    "value": "Išjunk skelbimą, kurį girdi tik tavo tiesioginiai kaimynai.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "50df9ac7"
+  },
+  "area_change_flood_advert_24": {
+    "value": "Siųsk savo flood skelbimą kas 24 valandas.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "6b7bd03e"
+  },
+  "area_change_es_centro_companion_region": {
+    "value": "Nustatyk numatytąjį regioną (Default Region Scope) į es-centro. Viešajam kanalui priskirk regioną es.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "10e07232"
+  },
+  "area_change_companion_path_hash_3": {
+    "value": "Nustatyk numatytąjį maršruto maišos dydį į 3 baitus.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "523d4b4b"
+  },
   "area_preset": {
     "value": "Radijo profilis",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "6fd605ec"
+  },
+  "area_note_es_centro": {
+    "value": "Madrido bendruomenei ir Kastilijos-La Mančos bei Kastilijos ir Leono dalims tarp Sierra de Guadarrama ir Montes de Toledo. Vietinė grupė pasirinko es-centro numatytuoju regionu nuo 2026 m. gruodžio 1 d.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "97deda71"
+  },
+  "area_note_de_hh": {
+    "value": "Hamburgas ir apylinkės nuo 2026 m. gruodžio 6 d. naudoja SF7. Programėlė neturi profilio Hamburgui, todėl pasirink Netherlands: jo reikšmės tokios pačios. Esant silpnam ryšiui, vietoj CR5 gali naudoti CR8.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1bf184a8"
+  },
+  "area_note_de_mv_mse": {
+    "value": "MSEmesh Meklenburgische Seenplatte apskrityje naudoja EU/UK (Narrow) be pakeitimų, taigi SF8. Likusi Meklenburgo-Pomeranijos dalis naudoja SF9.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "9627680c"
+  },
+  "area_note_de_mv": {
+    "value": "Meklenburgas-Pomeranija nuo 2026 m. gruodžio 1 d. naudoja SF9, nes jos retransliatorių mažai ir jie toli vienas nuo kito. Programėlė neturi jai profilio, todėl pasirink EU/UK (Narrow) ir rankiniu būdu nustatyk sklaidos faktorių 9.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "4e5d9cea"
+  },
+  "area_radio_preset_value": {
+    "value": "profilis: {value}",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1095bf6d"
   },
   "area_note_pt_bridges": {
     "value": "Portugalijoje naudojami abu profiliai, o tiltai perduoda visą MeshCore srautą tarp jų. Portugal 433 reikia plokštės su 433 MHz radiju.",
@@ -4283,6 +4499,12 @@
     "_seeded": "2026-11-02",
     "_source": "3f05bbfc"
   },
+  "regions_body_flat": {
+    "value": "Regionas yra vietovės kodas. Priskirk savo retransliatoriui regionus, kuriuose jis yra. Jis perduoda žinutes bet kuriam iš jų.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "70e3951a"
+  },
   "regions_map_body": {
     "value": "Naudojami kodai skiriasi pagal vietovę. Žemėlapyje matai regionus, kuriuos naudoja aplinkiniai retransliatoriai: naudok tuos pačius kaip kaimynai, kitaip tavo retransliatorius atmes jų žinutes.",
     "_ai": true,
@@ -4626,10 +4848,22 @@
     "_source": "681e1209"
   },
   "cli_build_wifi": {
-    "value": "WiFi",
+    "value": "Wi-Fi",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-12",
+    "_source": "337253f2"
+  },
+  "cli_build_screen": {
+    "value": "ekranas",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "bdbecfbb"
+  },
+  "cli_build_buzzer": {
+    "value": "garsinis signalas",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "d17d5784"
   },
   "cli_group_operational": {
     "value": "Paleidimas iš naujo, atstatymas ir atnaujinimas",
@@ -4722,10 +4956,16 @@
     "_source": "681e1209"
   },
   "cli_group_wifi": {
-    "value": "WiFi",
+    "value": "Wi-Fi",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-12",
+    "_source": "337253f2"
+  },
+  "cli_group_screen": {
+    "value": "Ekranas ir garsinis signalas",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "ca1e26ba"
   },
   "cmd_reboot_desc": {
     "value": "Iš karto paleidžia mazgą iš naujo, ir mazgas tau neatsako. Naudok tam, kad įsigaliotų nustatymai, veikiantys tik po paleidimo iš naujo.",
@@ -4758,10 +4998,10 @@
     "_source": "39198623"
   },
   "cmd_start_ota_desc": {
-    "value": "Pradeda programinės aparatinės įrangos atnaujinimą oru ją palaikančiose ESP32 ir nRF52 plokštėse. ESP32 atveria WiFi prieigos tašką, nRF52 pradeda atnaujinimą per Bluetooth.",
+    "value": "Paleidžia programinės įrangos atnaujinimą oru ESP32 ir nRF52 plokštėse, kurios tai palaiko. ESP32 atidaro Wi-Fi prieigos tašką, nRF52 paleidžia Bluetooth atnaujinimą.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "69bd5985"
+    "_seeded": "2026-12-12",
+    "_source": "fc015cac"
   },
   "cmd_erase_desc": {
     "value": "Ištrina mazgo failų sistemą su nustatymais ir tapatybe, veikia tik per nuoseklųjį ryšį. Naudok gamykliniam atstatymui, nes atšaukti negalėsi.",
@@ -4780,6 +5020,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "21526c3a"
+  },
+  "cmd_advert_loc_desc": {
+    "value": "Pasirenka padėtį skelbimuose: jokios, gyvą GPS padėtį (share) arba išsaugotus lat ir lon (prefs). Tai tas pats nustatymas kaip gps advert, ir jis veikia ir mazge be GPS.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "927622d2"
   },
   "cmd_advert_zerohop_desc": {
     "value": "Siunčia skelbimą tik tiesioginiams kaimynams, ir joks retransliatorius jo neperduoda. Naudok, kad apie mazgą sužinotų netoliese, neapkraunant viso mesh tinklo.",
@@ -5093,6 +5339,12 @@
     "_seeded": "2026-11-02",
     "_source": "67348593"
   },
+  "cmd_ro_password_desc": {
+    "value": "Nustato slaptažodį, kuriuo žmonės gali prisijungti tik skaitymo teisėmis. Praleisk slaptažodį, kad išjungtum prisijungimus tik skaitymui.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "807e8fe1"
+  },
   "cmd_owner_info_desc": {
     "value": "Nustato kontaktinį tekstą, pavyzdžiui, tavo vardą, kurio kiti gali paprašyti iš mazgo. Įvesk simbolį | ten, kur turi prasidėti nauja eilutė.",
     "_ai": true,
@@ -5196,10 +5448,10 @@
     "_source": "b8156296"
   },
   "cmd_gps_desc": {
-    "value": "Rodo, ar GPS įjungtas, ar turi fiksaciją ir kiek palydovų mato. Formos on ir off perjungia GPS ir išsaugo pasirinkimą.",
+    "value": "Rodo, ar GPS įjungtas, kiek senas paskutinis jo nustatymas ir kiek palydovų jis turėjo. Formos on ir off įjungia ar išjungia GPS ir išsaugo pasirinkimą.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6b7484f4"
+    "_seeded": "2026-12-12",
+    "_source": "455da595"
   },
   "cmd_gps_diag_desc": {
     "value": "Rodo, ar GPS įjungtas, kiek palydovų mato ir ar turi fiksaciją. Naudok, kai mazgas negauna padėties.",
@@ -5224,6 +5476,36 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "e7bb3d85"
+  },
+  "cmd_gps_fix_desc": {
+    "value": "Rodo paskutinio GPS nustatymo padėtį, jo palydovus ir kiek jis senas. Be nustatymo rodo, kiek laiko GPS jau ieško.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "5d53a5ec"
+  },
+  "cmd_gps_once_desc": {
+    "value": "Gauna vieną nustatymą dabar. Išjungtas GPS tam įsijungia ir po to vėl išsijungia. Pridėk -s, kad laikrodis taip pat būtų nustatytas pagal GPS laiką.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "ddcd693c"
+  },
+  "cmd_gps_period_desc": {
+    "value": "Nustato, kiek laiko GPS miega tarp nustatymų, kad taupytų energiją; su 0 jis lieka įjungtas. Nustačius periodą, GPS taip pat įsijungia.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1ee5e4b4"
+  },
+  "cmd_gps_firstfix_desc": {
+    "value": "Nustato, kiek laiko GPS gali ieškoti pirmojo nustatymo, prieš užmigdamas iki kito periodo. Su 0 jis ieško, kol randa.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "388ce6f2"
+  },
+  "cmd_gps_fix_stats_desc": {
+    "value": "Rodo, kiek laiko GPS prireikė paskutiniam nustatymui po paleidimo, ir ilgiausią iki šiol. Jis taip pat skaičiuoja paleidimus iš eilės su nustatymu ir be jo.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "6010c825"
   },
   "cmd_sensor_list_desc": {
     "value": "Išvardija jutiklių tvarkyklės pasirinktinius nustatymus su jų reikšmėmis. Ilgas sąrašas baigiasi indeksu, nuo kurio tęsi.",
@@ -5274,10 +5556,10 @@
     "_source": "7322814d"
   },
   "cmd_bridge_channel_desc": {
-    "value": "Nustato WiFi kanalą, kurį ESP-NOW tiltas naudoja savo jungčiai. Kiekvienam su šiuo tiltu bendraujančiam tiltui reikia to paties kanalo.",
+    "value": "Nustato Wi-Fi kanalą, kurį ESP-NOW tiltas naudoja ryšiui. Kiekvienam tiltui, kuris bendrauja su šiuo, reikia to paties kanalo.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "924d978f"
+    "_seeded": "2026-12-12",
+    "_source": "fa096806"
   },
   "cmd_bridge_secret_desc": {
     "value": "Nustato bendrą slaptą raktą, kuris šifruoja paketus ESP-NOW tilte. Naudok tą patį raktą kiekviename su šiuo tiltu bendraujančiame tilte.",
@@ -5297,41 +5579,113 @@
     "_seeded": "2026-11-02",
     "_source": "82dc0ee0"
   },
-  "cmd_tz_offset_desc": {
-    "value": "Nustato tavo laiko juostą sveikomis valandomis nuo UTC. Kompanionas ją naudoja laikrodžiui savo ekrane.",
+  "cmd_ble_name_desc": {
+    "value": "Nustato Bluetooth pavadinimą, kurį tavo telefonas mato susiejimo metu, po perkrovimo. Praleisk pavadinimą, kad grįžtum prie MeshCore- ir mazgo pavadinimo.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "d2a9942a"
+    "_seeded": "2026-12-12",
+    "_source": "a82d4f85"
+  },
+  "cmd_tz_offset_desc": {
+    "value": "Nustato tavo laiko juostą valandomis nuo UTC, pavyzdžiui 1 arba 5.5. Kompanionas ją naudoja laikrodžiui savo ekrane.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "ba9e5a1e"
   },
   "cmd_wifi_ssid_desc": {
-    "value": "Rodo arba nustato WiFi tinklo, prie kurio jungiasi kompanionas, vardą. Taip pat nustatyk wifi.pwd, tada paleisk iš naujo, kad prisijungtum.",
+    "value": "Rodo arba nustato Wi-Fi tinklo, prie kurio jungiasi kompanionas, pavadinimą. Nustatyk ir wifi.pwd, tada perkrauk, kad prisijungtum.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6e53eb6a"
+    "_seeded": "2026-12-12",
+    "_source": "0191acaf"
   },
   "cmd_wifi_pwd_desc": {
-    "value": "Rodo arba nustato WiFi tinklo slaptažodį; kad įsigaliotų, paleisk iš naujo. Jį gali perskaityti ir kontaktas, kuriam leidi siųsti komandas.",
+    "value": "Rodo arba nustato Wi-Fi tinklo slaptažodį; perkrauk, kad jis įsigaliotų. Kontaktas, kuriam leidi siųsti komandas, irgi gali jį perskaityti.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "15b5453a"
+    "_seeded": "2026-12-12",
+    "_source": "7f2ba41d"
   },
   "cmd_wifi_enabled_desc": {
-    "value": "Įjungia WiFi su 1 arba išjungia su 0, po paleidimo iš naujo. Be tinklo vardo kompanionas WiFi nepaleidžia.",
+    "value": "Įjungia Wi-Fi su 1 arba išjungia su 0, po perkrovimo. Be tinklo pavadinimo kompanionas Wi-Fi nepaleidžia.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "7dbbf8f1"
+    "_seeded": "2026-12-12",
+    "_source": "119b49e7"
   },
   "cmd_wifi_clear_desc": {
-    "value": "Pašalina WiFi tinklo vardą ir slaptažodį iš kompaniono. Kad pakeitimas įsigaliotų, paleisk iš naujo.",
+    "value": "Pašalina Wi-Fi tinklo pavadinimą ir slaptažodį iš kompaniono. Perkrauk, kad pakeitimas įsigaliotų.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "29938727"
+    "_seeded": "2026-12-12",
+    "_source": "1b68ba6d"
   },
   "cmd_wifi_status_desc": {
-    "value": "Rodo, ar kompanionas prisijungęs prie WiFi, ir jo IP adresą tavo tinkle. Kompanionas priima programėlės ryšius tuo adresu, per prievadą 5000.",
+    "value": "Rodo, ar kompanionas prisijungęs prie Wi-Fi, ir jo IP adresą tavo tinkle. Kompanionas priima programėlės ryšius tuo adresu, prievadu 5000.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "38894245"
+    "_seeded": "2026-12-12",
+    "_source": "96529ac0"
+  },
+  "cmd_buzzer_desc": {
+    "value": "Įjungia arba išjungia kompaniono garsinį signalą. Tai tas pats nustatymas kaip garsinio signalo jungiklis plokštės ekrane.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "14db9bb6"
+  },
+  "cmd_ui_show_clock_desc": {
+    "value": "Rodo laikrodį kompaniono ekrane. Pirmiausia nustatyk savo laiko juostą su tz.offset.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "323d607b"
+  },
+  "cmd_ui_auto_off_delay_desc": {
+    "value": "Nustato, po kiek sekundžių ekranas išsijungia. Su 0 ekranas lieka įjungtas.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "343053d7"
+  },
+  "cmd_ui_auto_off_blank_desc": {
+    "value": "Išvalo e-ink ekraną, kai jis išsijungia, ir užmigdo jo valdiklį. Su 0 lieka paskutinis vaizdas su miego piktograma virš baterijos.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "c64b5004"
+  },
+  "cmd_ui_auto_off_keep_msgs_desc": {
+    "value": "Palieka žinutės peržiūrą e-ink ekrane, kai jis išsijungia. Tai veikia tik tada, kai ui.auto_off_blank yra 1.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "be6e778c"
+  },
+  "cmd_ui_max_partial_desc": {
+    "value": "Nustato, po kiek dalinių atnaujinimų e-ink ekranas persipiešia visas. Naudok, kai vaizdas dažnai trūkinėja; tai įsigalioja kitą kartą pabudus ekranui.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1db89446"
+  },
+  "cmd_ui_backlight_delay_desc": {
+    "value": "Nustato, kiek sekundžių foninis apšvietimas lieka įjungtas po įsijungimo. Naudok -1, kad jis liktų įjungtas, ir -2, kad liktų išjungtas.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "69a4723a"
+  },
+  "cmd_ui_backlight_on_keys_desc": {
+    "value": "Įjungia foninį apšvietimą, kai paspaudi mygtuką. Plokštė su apšvietimo mygtuku pradeda nuo 0.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "45d6198c"
+  },
+  "cmd_ui_backlight_on_msgs_desc": {
+    "value": "Įjungia foninį apšvietimą, kai ateina žinutė.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "936b5c91"
+  },
+  "cmd_ui_nd_name_desc": {
+    "value": "Rodo pavadinimus mazgų paieškos ekrane; su 0 rodo kiekvieno viešojo rakto pradžią. Su pavadinimais ekrane ne visada telpa abi signalo reikšmės.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "67f2cc00"
+  },
+  "cmd_ui_gps_action_desc": {
+    "value": "Pasirenka, ką daro GPS mygtukas ekrane: toggle įjungia ir išjungia GPS, once gauna vieną nustatymą. Plokštė su GPS jungikliu pradeda nuo once.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "d4c1db5f"
   },
   "keygen_find_title": {
     "value": "1. Rask laisvą priešdėlį",
@@ -5556,16 +5910,40 @@
     "_source": "2b7ffced"
   },
   "guides_card_support_title": {
-    "value": "Išspręsk problemą",
+    "value": "Pagalba",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-12",
+    "_source": "b79cac92"
   },
   "guides_card_support_desc": {
-    "value": "Nėra mazgų, dingsta žinutės, Bluetooth, žemėlapis ar diegimo įrankis: priežastis ir sprendimas.",
+    "value": "Išspręsk problemą, pavyzdžiui, kai nėra mazgų ar dingsta žinutės, arba sužinok, kaip pridėti kontaktą ar pasiekti retransliatorių.",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "23c9d6dc"
+    "_seeded": "2026-12-12",
+    "_source": "cb5d84b0"
+  },
+  "guides_card_room_server_title": {
+    "value": "Nustatyk kambario serverį",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "f009824a"
+  },
+  "guides_card_room_server_desc": {
+    "value": "Skelbimų lenta tavo vietovei: žmonės, kurie buvo už ryšio ribų, gauna praleistus įrašus.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "e572565b"
+  },
+  "guides_card_without_a_repeater_title": {
+    "value": "Žinutės be retransliatoriaus",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "89263373"
+  },
+  "guides_card_without_a_repeater_desc": {
+    "value": "Grupei žygyje, laive ar festivalio lauke: kas veikia tiesioginiame ryšio nuotolyje ir kaip pasiekti toliau.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "59e5bc68"
   },
   "ch_count_one": {
     "value": "Šalyje {country} girdimas 1 kanalas.",
@@ -6005,6 +6383,48 @@
     "_seeded": "2026-11-02",
     "_source": "8bc96136"
   },
+  "release.v1-19-0.1": {
+    "value": "Retransliatoriui ar jutikliui galima nustatyti tik skaitymo slaptažodį su set ro.password. Administratoriaus, svečio ir tik skaitymo slaptažodžiai dabar turi skirtis vienas nuo kito.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "843357ec"
+  },
+  "release.v1-19-0.2": {
+    "value": "GPS gali taupyti energiją: gps period jį pažadina tam tikru intervalu, o gps once gauna vieną nustatymą. Kompanionas irgi priima GPS komandas.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "576d9177"
+  },
+  "release.v1-19-0.3": {
+    "value": "Kompanionas gauna komandas savo Bluetooth pavadinimui, garsiniam signalui, baterijos rodmeniui ir ekrano nustatymams.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "5a460e45"
+  },
+  "release.v1-19-0.4": {
+    "value": "Retransliatorius siunčia savo jutiklių rodmenis visiems, kurie jų užsiprenumeruoja, kaip jau darė jutiklis. Jutiklis taip pat gali pranešti, kad pajudėjo.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "51695515"
+  },
+  "release.v1-19-0.5": {
+    "value": "Kompanionas su ekranu gauna mažiems ekranams tinkantį laikrodį ir vairalazdės užraktą dvigubu meniu paspaudimu. Jis nerodo koordinačių, kol GPS neturi nustatymo.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "27d5a496"
+  },
+  "release.v1-19-0.6": {
+    "value": "Naujos plokštės: Heltec MeshPocket V2 ir RC52, DFRobot LoRaWAN ESP32-S3 ir Raspberry Pi Pico 2 W.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "0254b8d1"
+  },
+  "release.v1-19-0.7": {
+    "value": "Pataisyta: USB serial ryšys Xiao ESP32-S3 Wio ir laikrodžio lustas Thinknode M6. Administratorius nebepraranda prieigos, kai mazgas turi didžiausią administratorių skaičių.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "585dde22"
+  },
   "release.v1-18-0.1": {
     "value": "Tavo kompanionas gauna komandų eilutę: programėlėje, 1.50 ar naujesnės versijos, atidaryk Command Line. Kontaktas, kuriam suteiki Remote CLI leidimą, gali siųsti jam komandas per tinklą.",
     "_ai": true,
@@ -6036,10 +6456,10 @@
     "_source": "1355f413"
   },
   "release.v1-18-0.6": {
-    "value": "Bluetooth kompaniono mikroprograma keliose plokštėse veikia ir per WiFi, tarp jų Heltec, Wireless Paper, RAK ir Xiao S3; nustatyk tai programėlėje.",
+    "value": "Bluetooth kompaniono programinė įranga keliose plokštėse veikia ir per Wi-Fi, tarp jų Heltec, Wireless Paper, RAK ir Xiao S3; nustatyk tai programėlėje.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "0d070c73"
+    "_seeded": "2026-12-12",
+    "_source": "b8c6f1bf"
   },
   "release.v1-17-1.1": {
     "value": "Plokštėse su išoriniu stiprintuvu priėmimo stiprinimo nustatymas dabar išsaugomas. Atnaujinęs patikrink radio.fem.rxgain ir radio.rxgain savo kartotuve.",
@@ -6756,16 +7176,28 @@
     "_source": "e6dbc0b0"
   },
   "menu_support": {
-    "value": "Išspręsk problemą",
+    "value": "Pagalba",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-12",
+    "_source": "b79cac92"
   },
   "menu_support_sub": {
-    "value": "Priežastis ir sprendimas kiekvienai problemai",
+    "value": "Išspręsk problemą arba sužinok, kaip",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "a2b02b6f"
+    "_seeded": "2026-12-12",
+    "_source": "453411a2"
+  },
+  "menu_apps": {
+    "value": "MeshCore programėlės",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1fea7973"
+  },
+  "menu_apps_sub": {
+    "value": "Telefonui, kompiuteriui ar naršyklei",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "b553bccc"
   },
   "menu_fw_console": {
     "value": "Nuoseklioji konsolė",
@@ -6910,6 +7342,30 @@
     "_ai": true,
     "_seeded": "2026-11-21",
     "_source": "29c34a2e"
+  },
+  "menu_guide_room_server": {
+    "value": "Kambario serveris",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "68b91cc5"
+  },
+  "menu_guide_room_server_sub": {
+    "value": "Skelbimų lenta tavo vietovei",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "bf7976fe"
+  },
+  "menu_guide_without_repeater": {
+    "value": "Be retransliatoriaus",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "e35bef65"
+  },
+  "menu_guide_without_repeater_sub": {
+    "value": "Su grupe žygyje ar laive",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "fbb03002"
   },
   "menu_guide_resilient": {
     "value": "Padaryk tinklą atsparų",

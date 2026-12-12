@@ -2,19 +2,18 @@
 title: Prvi koraki
 lead: Od nove plošče do prvega sporočila v omrežju mesh. Potrebuješ ploščo LoRa, računalnik z brskalnikom Chrome ali Edge ter telefon ali prenosnik za aplikacijo.
 description: Iz brskalnika naloži MeshCore, poveži aplikacijo, izberi radijsko prednastavitev svojega območja, pošlji prvo sporočilo in se pridruži lokalnemu kanalu.
-eyebrow: 6 korakov · MeshCore v1.18.0
+eyebrow: 6 korakov · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '0490a311'
-  seeded: '2026-11-04'
-  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '4fa6fe1e'}
-  sections: ['16c3728c', '5b6d136a', 'df7a1665', '6da9fd7a', 'cb5fb72e', 'a1cf8b26', '1741ed35', '66d00206']
-  blocks: ['16c3728c', '2a70a7ed', '6f8e6f5f', '16c11d47', 'e90b7859', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', 'ae20cb8e', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '53276869', 'f25b16fa', '7c893ae2', '7f5927b4', '26e13713', '39a142cf', 'a786620c', '216897fa', '2d222782', 'a9755900', 'f081b357']
+  source_hash: '13b8196a'
+  seeded: '2026-12-12'
+  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '5e491269'}
+  sections: ['184d22f8', 'c5d171d2', 'df7a1665', '9031b58d', 'cb5fb72e', 'a1cf8b26', 'b5081d3f', '1890977a']
+  blocks: ['184d22f8', '2a70a7ed', '6f8e6f5f', '16c11d47', '4b1b3466', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', '83302cd7', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '2d51322a', 'f25b16fa', '7c893ae2', '7f5927b4', '237d5276', '39a142cf', 'a786620c', '216897fa', 'c28003fc', 'a9755900', 'f081b357']
 ---
 
-Ti koraki veljajo za vdelano programsko opremo MeshCore v1.18.0 in uradna orodja
-iz oktobra 2026. Imena menijev v aplikaciji se med različicami lahko nekoliko razlikujejo.
+Ti koraki veljajo za vdelano programsko opremo MeshCore 1.19.0 in uradna orodja, kakršna so bila oktobra 2026. Imena menijev v aplikaciji se lahko med različicami nekoliko razlikujejo.
 
 ## 1. Izberi napravo {#device}
 
@@ -26,8 +25,8 @@ izbereš model z lastnim zaslonom in tipkovnico, ki deluje samostojno.
 Kupi različico za 868 MHz. Priložena antena zadostuje, v
 [vodniku po antenah](/guides/antenna/) pa piše, kako anteno preveriš.
 
-Na tvoji plošči zdaj teče Meshtastic? Ko naložiš MeshCore, ta zamenja Meshtastic,
-sistema pa med seboj ne komunicirata.
+Ali na tvoji plošči zdaj teče Meshtastic? Ko naložiš MeshCore, ta nadomesti Meshtastic,
+in sistema med seboj ne moreta komunicirati.
 
 {{< callout type="warning" >}}
 Anteno priklopi, preden vklopiš radio. Radio LoRa, ki oddaja brez antene,
@@ -52,9 +51,10 @@ in ga pozneje uvozi.
 ## 3. Namesti aplikacijo {#app}
 
 Uradna aplikacija MeshCore je na voljo za Android, iOS, Windows in macOS.
-Povezave do vseh različic najdeš na [meshcore.io](https://meshcore.io). Na voljo je
-tudi spletna aplikacija na [app.meshcore.nz](https://app.meshcore.nz), ki na računalniku
-deluje v brskalniku Chrome ali Edge.
+Povezave do vseh različic najdeš na [meshcore.io](https://meshcore.io). Na voljo je tudi
+spletna aplikacija na [app.meshcore.nz](https://app.meshcore.nz), ki deluje v brskalniku Chrome ali
+Edge na računalniku. Na strani [Aplikacije MeshCore](/apps/) so naštete vse različice in njihove
+cene.
 
 ## 4. Poveži svoje vozlišče {#pair}
 
@@ -88,19 +88,20 @@ prednastavitev ne zahteva posodobitve aplikacije.
 
 ## 6. Pozdravi {#hello}
 
-1. **Najavi se.** V aplikaciji pošlji *najavo*. Najava s »poplavljanjem« potuje prek
-   repetitorjev (vozlišč, ki sporočila posredujejo naprej), zato te lahko doda
-   vsak v mreži.
+1. **Najavi se.** V aplikaciji pošlji *najavo*. Najava s »poplavljanjem« potuje
+   prek repetitorjev (vozlišč, ki sporočila posredujejo naprej), zato te lahko
+   doda vsak v mreži.
    Companioni se nikoli ne najavijo samodejno.
-2. **Poišči druge.** Ljudje se prikažejo med tvojimi stiki, ko te dosežejo njihove najave.
-   Repetitorji privzeto pošljejo najavo s poplavljanjem vsakih 47 ur. Zato lahko traja
-   2 dni, da se tvoj seznam napolni.
-3. **Pošlji sporočilo.** Odpri stik in piši. Prvo sporočilo se po omrežju razširi s poplavljanjem.
-   Prejemnik ti sporoči pot, po kateri je prišlo, in poznejša sporočila gredo po tej poti.
-4. **Pridruži se kanalom.** Kanal **Public** je že nastavljen. Vse, kar napišeš tam,
-   doseže vse v mreži. Dodaj *kanal s ključnikom* svoje regije (ime se začne z `#`):
-   vtipkaj njegovo ime. Tvoja [lokalna skupina](/community/) ti bo povedala,
-   kateri kanali so dejavni.
+2. **Poišči druge.** Ljudje se pojavijo med tvojimi stiki, ko te doseže njihova
+   najava. Repetitorji privzeto pošljejo najavo s poplavljanjem vsakih 47 ur, zato
+   lahko traja 2 dni, da se tvoj seznam napolni.
+3. **Pošlji sporočilo.** Odpri stik in piši. Prvo sporočilo se po mreži širi s
+   poplavljanjem. Prejemnik ti sporoči pot, po kateri je prišlo, poznejša
+   sporočila pa sledijo tej poti.
+4. **Pridruži se kanalom.** Kanal **Public** je že nastavljen. Vse, kar napišeš
+   tam, doseže vsakogar v mreži. *Kanal s ključnikom* svoje regije (ime se začne z `#`)
+   dodaš tako, da vtipkaš njegovo ime. Tvoja
+   [lokalna skupina](/community/) ti pove, kateri kanali so dejavni.
    Bi jih rad spoznal v živo? Oglej si [srečanja](/meetings/) v svoji bližini.
 
 ## Ko kaj ne deluje {#troubleshooting}
@@ -114,10 +115,10 @@ zato drži telefon blizu.
 Odstrani napravo iz nastavitev Bluetootha na telefonu, znova zaženi Bluetooth in se
 ponovno poveži s PIN-om z zaslona ali s `123456`.
 
-**Med mojimi stiki ni nikogar.**
-Preveri, ali se tvoja prednastavitev ujema z območjem. Pošlji advert flood. Če v dosegu
-ni repetitorja, boš slišal samo bližnje radie. Lokacije repetitorjev najdeš na
-[strani z zemljevidom](/map/).
+**Med mojimi stiki se ne pojavi nihče.**
+Preveri, ali prednastavitev ustreza tvojemu območju. Pošlji najavo s poplavljanjem. Če v dosegu ni
+repetitorja, slišiš samo radijske postaje v bližini. Na
+[strani z zemljevidom](/map/) vidiš, kje so repetitorji.
 
 **Pri stiku piše „last seen“ pred več dnevi, čeprav je aktiven.**
 Eno od obeh vozlišč ima napačen čas. Companion dobi čas s tvojega telefona. Pri
@@ -137,10 +138,11 @@ regije ne ustavi. Svojo [lokalno skupino](/community/) vprašaj, katere regije i
 repetitorji v tvoji bližini, in preveri [nastavitve za svoje območje](/guides/settings/#traffic).
 
 **Aplikacija se ne poveže več s tvojim companionom.**
-Nekatere plošče imajo uporabniški gumb, na primer nekatere plošče RAK in Heltec T114.
-Drži ga pritisnjenega v prvih 8 sekundah po zagonu plošče. Companion nato prek USB odpre
-reševalno konzolo. V konzoli na [flasher.meshcore.io](https://flasher.meshcore.io) z ukazom
-`set pin <pin>` nastaviš nov PIN za Bluetooth, z `erase` pa izbrišeš napravo.
+Nekatere plošče imajo uporabniško tipko, na primer nekatere plošče RAK in Heltec T114.
+Drži jo v prvih 8 sekundah po zagonu plošče. Companion prek USB odpre
+reševalno konzolo. V konzoli na
+[flasher.meshcore.io](https://flasher.meshcore.io) ukaz `set pin <pin>` nastavi
+nov PIN za Bluetooth, ukaz `erase` pa izbriše napravo.
 
 **Orodje za nalaganje v Linuxu ne more odpreti serijskih vrat.**
 Tvoj uporabnik potrebuje dostop do vrat, na primer

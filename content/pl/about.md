@@ -1,19 +1,22 @@
 ---
 title: Czym jest MeshCore?
 lead: MeshCore przesyła wiadomości tekstowe drogą radiową, od węzła do węzła. Działa bez internetu i bez abonamentu.
-description: 'Czym MeshCore jest, a czym nie jest: rodzaje węzłów, routing, szyfrowanie i pasmo 868 MHz.'
-eyebrow: MeshCore v1.18.0
+description: MeshCore wysyła wiadomości tekstowe przez radio LoRa, od węzła do węzła, bez internetu i abonamentu. Rodzaje węzłów, routing, szyfrowanie i pasmo 868 MHz.
+eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '70b86ac3'
-  seeded: '2026-11-11'
-  fields: {title: '06eda66b', lead: 'c0174569', description: 'c2255f49', eyebrow: '8610c822'}
-  sections: ['aa768ac3', '9e1e2d85', '0a55792c', 'c3de803d', '493b444f', '429f699c', 'f8008f48', 'd516c212', '0894fe81']
-  blocks: ['c3c9c568', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', 'd1df283f', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', 'd5a92bbf', 'b44d4637', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', '5d796ffb', '1a490368', 'f0dd237f', '053d85bc', '02f1fe2f', 'e6b5b258']
+  source_hash: 'd21293b4'
+  seeded: '2026-12-12'
+  fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
-MeshCore to darmowe oprogramowanie dla małych radiostacji LoRa. LoRa to technika radiowa, która przesyła niewiele danych na duże odległości przy bardzo małym poborze mocy. Radio z MeshCore nazywamy *węzłem*. Łączysz go z aplikacją na telefonie lub laptopie albo korzystasz z jego własnego ekranu i klawiatury. Wtedy wysyłasz tekst do ludzi oddalonych o wiele kilometrów. Po drodze nie ma masztu, routera ani operatora.
+MeshCore to darmowe oprogramowanie dla małych radiów LoRa. LoRa to technika radiowa,
+która przesyła małe ilości danych na duże odległości, zużywając bardzo mało energii. Radio z MeshCore
+nazywa się *węzłem*. Gdy sparujesz je z aplikacją na telefonie lub laptopie albo użyjesz jego własnego
+ekranu i klawiatury, wyślesz tekst do ludzi oddalonych o wiele kilometrów. Nie pośredniczy w tym żaden maszt, router ani operator.
 
 Oprogramowanie jest otwarte. Powstaje w repozytorium
 [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore) na licencji MIT.
@@ -68,9 +71,30 @@ Rodzaj węzła wybierasz podczas wgrywania firmware. Twój pierwszy węzeł to c
 
 Każdy węzeł ma klucz tajny i klucz publiczny. Klucz publiczny to jego tożsamość. Węzeł przedstawia się *ogłoszeniem*: to podpisany pakiet z jego nazwą i, jeśli chcesz, z jego pozycją. Ktoś pojawia się w twoich kontaktach, gdy dotrze do ciebie jedno z jego ogłoszeń albo gdy zeskanujesz jego kod QR. Własne ogłoszenie wysyłasz przyciskiem w aplikacji.
 
-Twoja pierwsza wiadomość do kontaktu idzie jako *flood*. Każdy przekaźnik, który ją usłyszy, przekazuje ją raz i dopisuje po drodze swój krótki identyfikator. Odpowiedź przynosi tę listę identyfikatorów z powrotem. Od tej chwili twoje wiadomości do tego kontaktu idą zapisaną ścieżką i nadają tylko przekaźniki na tej ścieżce. Gdy ścieżka się zerwie, aplikacja znów wysyła flood.
+Twoja pierwsza wiadomość do kontaktu idzie w sieć jako *flood*. Każdy przekaźnik, który
+ją usłyszy, przekazuje ją raz i po drodze dopisuje swój krótki identyfikator. Odpowiedź
+wraca z tą listą identyfikatorów. Od tej chwili twoje wiadomości do tego kontaktu
+idą zapisaną trasą i nadają tylko leżące na niej przekaźniki. Gdy trasa się zerwie,
+aplikacja znów wysyła flood. Każdy kierunek ma własną trasę, więc
+twoje wiadomości i odpowiedzi mogą przechodzić przez różne przekaźniki.
 
-Wiadomości do kanału nie mają jednego adresu, więc zawsze idą jako flood. Przekaźniki pamiętają, co ostatnio przekazały, i odrzucają kopie, które docierają ponownie inną drogą. Wiadomość może przejść przez maksymalnie 64 przekaźniki. Gdy preset używa 2-bajtowych identyfikatorów, limit wynosi 32.
+Odbiorca potwierdza każdą wiadomość prywatną. Przy pierwszej wiadomości
+potwierdzenie wraca jako flood i niesie ze sobą trasę. Potem wraca
+tą trasą. Twoja aplikacja oznacza wiadomość jako dostarczoną dopiero wtedy, gdy
+potwierdzenie do ciebie dotrze. Druga osoba mogła więc już ją przeczytać, a twoja aplikacja
+wciąż czeka. Wtedy potwierdzenie zaginęło albo sygnał w drodze powrotnej był za słaby.
+
+Ogłoszenia nie odgrywają żadnej roli w wyznaczaniu tras. Przekaźniki przesyłają dalej floody i trzymają się tras,
+nawet jeśli nie odebrały ani jednego ogłoszenia. Ogłoszenie albo kod QR tylko dodaje cię
+do czyichś kontaktów. Ta osoba potrzebuje twojego klucza publicznego, żeby wysłać ci wiadomość prywatną.
+
+Wiadomości na kanale nie mają jednego adresata, więc zawsze rozchodzą się jako flood.
+Nikt ich nie potwierdza: nie widzisz, kto je odebrał, a węzeł poza zasięgiem
+traci taką wiadomość na zawsze. Tylko [room server](#roles) przechowuje posty na później.
+
+Przekaźniki pamiętają, co niedawno przekazały, i odrzucają kopie, które docierają
+ponownie inną drogą. Wiadomość może przejść przez maksymalnie 64 przekaźniki albo 32, gdy preset używa 2-bajtowych
+identyfikatorów.
 
 ## Szyfrowanie i prywatność {#encryption}
 
@@ -82,6 +106,10 @@ Kanały są szyfrowane wspólnym kluczem. To, kto może je czytać, zależy wię
 - **Kanały z hashtagiem**, takie jak `#utrecht`, biorą klucz ze swojej nazwy. Każdy, kto zna nazwę, może dołączyć, więc traktuj je również jako publiczne.
 - **Kanały prywatne** używają losowego klucza, który sam udostępniasz, na przykład jako kod QR.
 
+Nazwa nadawcy w wiadomości na kanale to zwykły tekst. Nikt jej nie sprawdza, więc
+każdy, kto ma klucz, może pisać pod dowolną nazwą. Wiadomość prywatną nadawca podpisuje
+swoim kluczem, więc wiesz, kto ją napisał.
+
 Ogłoszenia są podpisane, ale nie szyfrowane. Nazwę twojego węzła i jego pozycję, jeśli ją udostępniasz, widzą wszyscy w zasięgu. Wybierz nazwę, która nie zdradza więcej, niż chcesz.
 
 ## Pasmo 868 MHz w Europie {#band}
@@ -92,50 +120,62 @@ Wszyscy w danym obszarze używają tego samego presetu, bo inaczej ich radia si�
 
 ## Do czego ludzie go używają {#uses}
 
-- Łączność na wędrówkach, na morzu i na festiwalach, gdzie sieć komórkowa
-  jest przeciążona albo jej nie ma.
-- Zapasowy kanał dla rodziny lub sąsiadów, gdy zabraknie prądu albo padnie
-  sieć komórkowa.
-- Łączność zapasowa dla lokalnych władz, gdy zawiodą ich zwykłe sieci.
-- Lokalny czat na radiach, które ludzie sami posiadają.
-- Łączność w zespole poszukiwawczo-ratowniczym tam, gdzie nie ma sieci komórkowej.
-  MeshCore SAR, aplikacja społeczności opisana w [Projektach](/projects/), dodaje
-  mapy i udostępnianie lokalizacji.
-- Sprawdzanie odległego miejsca z domu. Przekaźniki i węzły z czujnikami
-  podają napięcie baterii i inne odczyty, gdy o nie poprosisz.
-- Monitorowanie czujnika. Węzeł z czujnikiem ma firmware MeshCore przeznaczony
-  do pomiarów. Przechowuje historię napięcia swojej baterii. Zaloguj się
-  jako admin, a ostrzeże cię, gdy bateria będzie słaba. Ostrzeżenia dla innych
-  odczytów dodajesz własnym kodem.
-- Przełączanie czegoś na odległość, na przykład pompy. Tę funkcję dodajesz
-  do firmware czujnika własnym kodem.
-- Eksperymentowanie z radiem, antenami, energią słoneczną i otwartym oprogramowaniem.
+- Kontakt na wędrówkach, na morzu i na festiwalach, gdzie sieć komórkowa
+  jest przeciążona albo jej nie ma. Działa to też
+  [bez przekaźnika](/guides/without-a-repeater/).
+- Zapasowy kanał dla rodziny lub sąsiadów, gdy zawiedzie prąd albo sieć
+  komórkowa. 28 kwietnia 2025 r. Hiszpania i Portugalia straciły prąd, miejscami
+  nawet na 20 godzin.
+- Zapasowa łączność dla władz lokalnych, gdy zawiodą ich zwykłe sieci.
+  W Amsterdamie [Waag i miasto](https://waag.org/en/project/nodenet/)
+  testowały to od grudnia 2025 do maja 2026 na 30 węzłach MeshCore, które
+  mieszkańcy trzymali w domu.
+  W Drenthe [region bezpieczeństwa i 2 firmy](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) postawiły
+  przekaźnik na wieży telewizyjnej w Hoogersmilde, żeby to przetestować.
+- Lokalny czat na radiostacjach, które ludzie mają na własność.
+- Łączność zespołu poszukiwawczo-ratowniczego tam, gdzie nie ma sieci komórkowej.
+  MeshCore SAR, aplikacja społeczności opisana w [Projektach](/projects/), dodaje mapy
+  i udostępnianie pozycji.
+- Sprawdzanie odległego miejsca z domu. Przekaźniki i węzły z czujnikami podają
+  napięcie baterii i inne odczyty, gdy o nie poprosisz.
+- Monitorowanie czujnika. Węzeł z czujnikiem korzysta z firmware MeshCore do
+  pomiarów. Przechowuje historię napięcia swojej baterii. Gdy zalogujesz się jako
+  admin, ostrzeże cię, kiedy bateria się rozładowuje. Alerty dla innych odczytów
+  dodajesz własnym kodem.
+- Przełączanie czegoś z daleka, na przykład pompy. Dodajesz to do firmware
+  czujnika własnym kodem.
+- Eksperymenty z radiem, antenami, zasilaniem słonecznym i otwartym oprogramowaniem.
 
 Niektóre instytucje publiczne budują lub testują zapasową łączność opartą na MeshCore. Te przykłady sprawdziliśmy w listopadzie 2026 r.
 
-- Cyklon Gabrielle odciął całą łączność w regionie Tairāwhiti w Nowej Zelandii. We
-  wrześniu 2025 r. regionalne służby zarządzania kryzysowego uznały MeshCore za
+- Cyklon Gabrielle odciął całą łączność w Tairāwhiti w Nowej Zelandii. We
+  wrześniu 2025 r. regionalne służby zarządzania kryzysowego wymieniły MeshCore jako
   [jeden z co najmniej 6 zapasowych sposobów komunikacji](https://www.scoop.co.nz/stories/AK2509/S00669.htm).
   Budowały też przekaźniki zasilane energią słoneczną jako szkielet sieci.
 - Niemiecki powiat Bad Kissingen
-  [buduje sieć tekstową na MeshCore](https://www.landkreis-badkissingen.de/wirtschaft/digitalisierung/kommunikationsnetze/index.html)
+  [buduje sieć do wiadomości tekstowych opartą na MeshCore](https://www.landkreis-badkissingen.de/wirtschaft/digitalisierung/kommunikationsnetze/index.html)
   dla urzędów, służb ratunkowych i obiektów infrastruktury krytycznej. Jako pierwsze
   podłączają się remizy strażackie.
 - Rada miasta Hilversum w Holandii
-  [zagłosowała 34 do 1 za testem](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien)
-  z przekaźnikiem na wieży ratusza. Gmina
-  [oceni go jesienią 2027 r.](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/).
-- Dwa holenderskie regiony bezpieczeństwa, które organizują reagowanie na kryzys,
+  [przegłosowała próbę stosunkiem głosów 34 do 1](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien).
+  Próba obejmuje przekaźnik na wieży ratusza. Gmina
+  [oceni ją jesienią 2027 r.](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/)
+- 2 holenderskie regiony bezpieczeństwa, które organizują reagowanie na kryzysy,
   testują MeshCore:
   [Limburgia Południowa](https://nos.nl/nieuwsuur/artikel/2607176-communicatie-hulpdiensten-valt-uit-bij-lange-stroomstoring-oplossing-niet-in-zicht)
   i [Drenthe](https://www.rtvdrenthe.nl/nieuws/18438486/hackerspace-drenthe-werkt-aan-een-noodnetwerk-voor-de-provincie).
-  Według Drenthe jest za wcześnie, by określić, jak i kiedy mogłoby z niego korzystać.
+  Drenthe uważa, że jest za wcześnie, by powiedzieć, jak i kiedy mogłaby z niego korzystać.
 - W Dalfsen, również w Holandii, wolontariusze
-  [prowadzą pilotaż wspólnie z gminami](https://noodnetoverijssel.nl/).
-  W pierwszej kolejności używają radia głosowego, a MeshCore jako drugiej warstwy do tekstu.
+  [prowadzą pilotaż razem z gminami](https://noodnetoverijssel.nl/).
+  Najpierw korzystają z łączności radiowej głosem, a MeshCore to druga warstwa do wiadomości tekstowych.
 
 Czy siatka w twojej okolicy zadziała w sytuacji awaryjnej, tego nikt nie wie.
 
 ## Skąd pochodzą dane {#data}
 
-Wyszukiwarka na stronie [lokalnych grup](/community/) znajduje miejscowość dzięki kopii darmowych list miejscowości i kodów pocztowych z [GeoNames](https://www.geonames.org/), udostępnionych na licencji [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Ta kopia znajduje się w tym serwisie. Wyszukiwanie nie opuszcza twojego urządzenia i żadne zapytanie nie trafia do GeoNames.
+Wyszukiwarka na stronie [lokalnych grup](/community/) szuka miejscowości w kopii
+darmowych list miejscowości i kodów pocztowych z [GeoNames](https://www.geonames.org/),
+udostępnionych na licencji
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Ta kopia jest przechowywana na
+tej stronie. Twoje wyszukiwanie nie opuszcza twojego urządzenia i żadne zapytanie nie trafia
+do GeoNames.

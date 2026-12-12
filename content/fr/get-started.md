@@ -2,19 +2,19 @@
 title: Bien démarrer
 lead: D'une carte neuve à ton premier message sur le maillage. Il te faut une carte LoRa, un ordinateur avec Chrome ou Edge, et un téléphone ou un portable pour l'application.
 description: Installe MeshCore depuis ton navigateur, appaire l'application, choisis le préréglage radio de ta zone, envoie ton premier message et rejoins ton canal local.
-eyebrow: 6 étapes · MeshCore v1.18.0
+eyebrow: 6 étapes · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '0490a311'
-  seeded: '2026-11-04'
-  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '4fa6fe1e'}
-  sections: ['16c3728c', '5b6d136a', 'df7a1665', '6da9fd7a', 'cb5fb72e', 'a1cf8b26', '1741ed35', '66d00206']
-  blocks: ['16c3728c', '2a70a7ed', '6f8e6f5f', '16c11d47', 'e90b7859', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', 'ae20cb8e', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '53276869', 'f25b16fa', '7c893ae2', '7f5927b4', '26e13713', '39a142cf', 'a786620c', '216897fa', '2d222782', 'a9755900', 'f081b357']
+  source_hash: '13b8196a'
+  seeded: '2026-12-12'
+  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '5e491269'}
+  sections: ['184d22f8', 'c5d171d2', 'df7a1665', '9031b58d', 'cb5fb72e', 'a1cf8b26', 'b5081d3f', '1890977a']
+  blocks: ['184d22f8', '2a70a7ed', '6f8e6f5f', '16c11d47', '4b1b3466', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', '83302cd7', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '2d51322a', 'f25b16fa', '7c893ae2', '7f5927b4', '237d5276', '39a142cf', 'a786620c', '216897fa', 'c28003fc', 'a9755900', 'f081b357']
 ---
 
-Ces étapes suivent le micrologiciel MeshCore v1.18.0 et les outils officiels
-d'octobre 2026. Les noms des menus de l'application peuvent varier un peu d'une version à l'autre.
+Ces étapes correspondent au micrologiciel MeshCore 1.19.0 et aux outils officiels
+dans leur version d'octobre 2026. Les noms des menus de l'appli peuvent varier légèrement d'une version à l'autre.
 
 ## 1. Choisis un appareil {#device}
 
@@ -28,7 +28,7 @@ Prends la version 868 MHz. L'antenne fournie fait l'affaire. Le
 [guide des antennes](/guides/antenna/) explique comment en vérifier une.
 
 Ta carte tourne sous Meshtastic en ce moment ? En flashant MeshCore, tu le remplaces,
-et les deux ne communiquent pas entre eux.
+et les deux ne peuvent pas communiquer entre eux.
 
 {{< callout type="warning" >}}
 Branche l'antenne avant d'allumer la radio. Une radio LoRa qui émet sans
@@ -53,9 +53,10 @@ privée de ton companion depuis l'application, puis importe-la après.
 ## 3. Installe l'application {#app}
 
 L'application officielle MeshCore existe pour Android, iOS, Windows et macOS.
-Tu trouves le lien vers chaque version sur [meshcore.io](https://meshcore.io).
-Il existe aussi une application web sur [app.meshcore.nz](https://app.meshcore.nz),
-qui tourne dans Chrome ou Edge sur un ordinateur.
+[meshcore.io](https://meshcore.io) renvoie vers toutes les versions. Il existe aussi
+une appli web sur [app.meshcore.nz](https://app.meshcore.nz), qui tourne dans
+Chrome ou Edge sur un ordinateur. [Applis MeshCore](/apps/) recense toutes les
+versions et leur prix.
 
 ## 4. Appaire ton nœud {#pair}
 
@@ -90,22 +91,21 @@ nouveau préréglage ne demande donc aucune mise à jour de l'application.
 
 ## 6. Dis bonjour {#hello}
 
-1. **Annonce-toi.** Envoie une *annonce* depuis l'application. Une annonce en
-   « diffusion » passe par les répéteurs (les nœuds qui relaient les messages).
-   Tout le monde sur le maillage peut ainsi t'ajouter.
-   Les companions ne s'annoncent jamais automatiquement.
-2. **Trouve les autres.** Les gens apparaissent dans tes contacts quand leurs
-   annonces te parviennent. Par défaut, les répéteurs envoient une annonce en
-   diffusion toutes les 47 heures. Ta liste peut donc mettre 2 jours à se remplir.
-3. **Envoie un message.** Ouvre un contact et écris. Le premier message part en
-   diffusion sur le réseau. Le destinataire renvoie le chemin que le message a
-   suivi, et les messages suivants prennent ce chemin.
-4. **Rejoins des canaux.** Le canal **Public** est déjà configuré. Tout ce que
-   tu y écris atteint tout le monde sur le maillage. Ajoute le *canal hashtag*
-   de ta région (un nom qui commence par `#`) en tapant son nom. Ton
+1. **Annonce-toi.** Envoie une *annonce* depuis l'application. Une annonce en « diffusion »
+   passe par les répéteurs (des nœuds qui relaient les messages). Tout le monde
+   sur le maillage peut alors t'ajouter.
+   Un companion ne s'annonce jamais automatiquement.
+2. **Trouve les autres.** Les gens apparaissent dans tes contacts dès que leurs annonces
+   te parviennent. Par défaut, les répéteurs envoient une annonce en diffusion toutes les 47 heures.
+   Ta liste peut donc mettre 2 jours à se remplir.
+3. **Envoie un message.** Ouvre un contact et écris. Le premier message part en diffusion
+   sur le maillage. Le destinataire te renvoie le chemin emprunté, et les messages
+   suivants passent par ce chemin.
+4. **Rejoins des canaux.** Le canal **Public** est déjà configuré. Tout ce que tu
+   y écris parvient à tout le monde sur le maillage. Ajoute le *canal hashtag* de ta région
+   (un nom qui commence par `#`) en tapant son nom. Ton
    [groupe local](/community/) te dira quels canaux sont actifs.
-   Tu veux rencontrer ses membres en personne ? Consulte les
-   [rencontres](/meetings/) près de chez toi.
+   Tu veux les rencontrer en personne ? Consulte les [rencontres](/meetings/) près de chez toi.
 
 ## Quand quelque chose ne marche pas {#troubleshooting}
 
@@ -119,8 +119,8 @@ Supprime l'appareil des réglages Bluetooth de ton téléphone, redémarre le
 Bluetooth, puis appaire à nouveau avec le code PIN affiché à l'écran ou `123456`.
 
 **Personne n'apparaît dans mes contacts.**
-Vérifie que ton préréglage correspond à ta zone. Envoie une annonce en diffusion.
-S'il n'y a aucun répéteur à portée, tu n'entendras que les radios proches. La
+Vérifie que ton préréglage correspond à ta zone. Envoie une annonce en diffusion. S'il
+n'y a aucun répéteur à portée, tu n'entends que les radios proches. La
 [page de la carte](/map/) montre où se trouvent les répéteurs.
 
 **Un contact affiche « vu pour la dernière fois » il y a des jours alors qu'il est actif.**
@@ -144,8 +144,8 @@ régions les répéteurs autour de toi gèrent, et vérifie
 
 **L'application ne se connecte plus à ton companion.**
 Certaines cartes ont un bouton utilisateur, comme certaines cartes RAK et la
-Heltec T114. Maintiens-le enfoncé pendant les 8 premières secondes après le
-démarrage de la carte. Le companion ouvre alors une console de secours en USB.
+Heltec T114. Maintiens-le enfoncé dans les 8 premières secondes après le
+démarrage de la carte. Le companion ouvre alors une console de secours via USB.
 Dans la console sur [flasher.meshcore.io](https://flasher.meshcore.io),
 `set pin <pin>` définit un nouveau code PIN Bluetooth et `erase` efface
 l'appareil.

@@ -1,16 +1,16 @@
 ---
 title: Vodnik po antenah
 lead: Prava antena, dobro nameščena, seže dlje kot večja moč. Preveri anteno na svojem companionu, nato izberi, priključi in namesti anteno za repetitor.
-description: 'Izberi in namesti anteno MeshCore za 868 MHz: preverjanje paličaste antene na companionu, vrste anten in dobitek, konektorji, izgube kabla na meter, filtri, montaža in vpliv dobitka na zakonsko omejitev.'
+description: 'Izberi in namesti anteno MeshCore za 868 MHz: preveri paličasto anteno companiona, vrste anten in dobitek, konektorje, izgubo v kablu na meter, filtre, montažo in kako se dobitek šteje v zakonsko omejitev.'
 eyebrow: Companion in repetitor · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-12'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 Višina, uglašena antena in kratek kabel ti prinesejo več dosega kot vsak dodatni
@@ -25,9 +25,9 @@ Anteno priključi, preden vklopiš radio. Radio LoRa, ki oddaja brez antene,
 si lahko poškoduje čip.
 {{< /callout >}}
 
-Antena, priložena ploščici, zadošča. Priključi jo, drži vozlišče
-pokonci in začni pošiljati sporočila. Boljša antena na companionu ti prinese
-malo, repetitor v dosegu pa veliko.
+Antena, ki je priložena plošči, opravi svoje. Priključi jo, postavi vozlišče
+pokonci in začni pošiljati sporočila. Boljša antena na companionu prinese malo.
+Repetitor v dosegu prinese veliko.
 
 Ločeno paličasto anteno kupi samo, če je priložena pokvarjena ali je ni.
 Ni vsaka paličasta antena, ki jo prodajajo za 868 MHz, tudi uglašena za to
@@ -65,10 +65,9 @@ namestiš.
 
 ## Dobitek in snop {#gain}
 
-Dobitek ne dodaja moči. Signal, ki bi šel navzgor in navzdol, usmeri vzdolž
-obzorja. Podobno je z žepno svetilko, ki ji izostriš snop: baterija je
-ista, snop pa daljši in ožji. To se vidi pri dipolu in kolinearni anteni istega
-proizvajalca:
+Dobitek ne dodaja moči. Signal, ki bi šel navzgor in navzdol, usmeri
+vzdolž obzorja. Kot svetilka, ki jo izostriš: ista baterija, daljši in
+ožji snop. To pokažeta dipol in kolinearna antena istega proizvajalca:
 
 | Antena | Dobitek | Navpična širina snopa |
 |---|---|---|
@@ -87,15 +86,15 @@ stopinj čez njihove glave, dipol pa jih pokrije. Yagi gre še dlje: 16.6 dBi v
 snopu, visokem 23 stopinj in širokem 25 stopinj (Amphenol Procom 7176870), ob
 straneh pa nič.
 
-Dobitek se meri glede na referenco. dBi ga primerja z idealno anteno, ki
-oddaja enako v vse smeri. dBd ga primerja s polvalnim dipolom, ki ima sam
-2.15 dBi: že najpreprostejša antena ne odda ničesar naravnost navzgor ali
+Dobitek se meri glede na referenco. dBi primerja z idealno anteno, ki
+oddaja enako v vse smeri. dBd primerja s polvalnim dipolom, ki ima sam
+2.15 dBi: tudi najpreprostejša antena ne oddaja nič naravnost navzgor ali
 navzdol. Daljši dipol, dolg 1.25 valovne dolžine, doseže 5.2 dBi. Kolinearna
-antena namesto tega zlaga polvalne elemente enega nad drugega: več jih zloži,
-večji je dobitek. Če isti signal stisneš v polovico prostora, je tam dvakrat
-močnejši: 3 dB. Če ga stisneš v četrtino, je 4-krat močnejši: 6 dB. Proizvajalci
-navajajo dobitek v dBi, zakonska omejitev pa se računa v dBd, glej
-[Znotraj zakonske omejitve](#legal).
+antena namesto tega zlaga polvalne elemente drugega nad drugega: več jih
+zloži, večji je dobitek. Isti signal stisni v pol prostora in je tam dvakrat
+močnejši: 3 dB. V četrtino je 4-krat močnejši: 6 dB.
+Proizvajalci navajajo dobitek v dBi, zakonska omejitev pa šteje v dBd, glej
+[V zakonskih mejah](#legal).
 
 ### Kateri dobitek ustreza tvoji lokaciji {#choose-gain}
 
@@ -123,12 +122,11 @@ priložene antene.
 
 ## Zakaj navpično {#vertical}
 
-Anteni se najbolje slišita, kadar kažeta v isto smer. Izguba raste s kotom
-med njima: pri 45 stopinjah izgubiš 3 dB, polovico svojega signala. Pri 90
-stopinjah, torej med vodoravno in pokončno anteno, v teoriji ne pride nič.
-Antene v mreži stojijo pokonci, zato naj stoji tudi tvoja. To velja tudi za
-companion na mizi: če ga položiš vodoravno, te vsa vozlišča okoli tebe slišijo
-slabše.
+Anteni se najbolje slišita, kadar sta obrnjeni v isto smer. Izguba raste
+s kotom med njima: pri 45 stopinjah izgubiš 3 dB, polovico signala. Pri
+90 stopinjah, ko je ena antena ležeča in druga pokončna, v teoriji ne pride nič.
+Mreža stoji pokonci, zato naj bo pokonci tudi tvoja antena. Enako velja za companion na
+mizi: če ga položiš vodoravno, te vsako vozlišče okoli tebe sliši slabše.
 
 ## Konektorji {#connectors}
 
@@ -192,22 +190,22 @@ mora vsebovati frekvenco tvoje prednastavitve.
 
 ## Montaža {#mounting}
 
-- **Nad robom strehe.** Antena potrebuje prost pogled v vse smeri, ki jih
-  pokriva. Pomaga že nekaj metrov višine nad okoliškimi strehami. V vodniku za
-  repetitorje razdelek [Izberi lokacijo](/repeater-guide/#site) pokaže, kako
-  preveriš pogled.
+- **Nad robom strehe.** Antena potrebuje prost pogled v vsako smer, ki jo
+  pokriva. Pomaga že nekaj metrov nad okoliškimi strehami. Razdelek
+  [Izberi lokacijo](/repeater-guide/#site) v vodniku za repetitor pokaže,
+  kako preveriš pogled.
 - **Stran od kovine.** Žlebovi, drogovi, druge antene in kovinske strehe ob
-  anteni spremenijo njen vzorec sevanja in uglasitev. Namesti jo na vrh droga,
-  ne ob njem.
-- **Pokonci.** Uporabi vodno tehtnico, glej [Zakaj navpično](#vertical).
-- **Odkapna zanka.** Pusti, da kabel visi pod konektorjem, preden gre navzgor ali
-  v notranjost. Voda tako odkaplja in ne teče v spoj.
-- **Zatesni vsak zunanji konektor.** Voda v konektorju poveča izgube in povzroči
-  korozijo pina. Zatesni ga proti dežju in tesnjenje vsako leto preveri.
-- **Strela.** Antena na strehi je tarča. Plinski odvodnik v kablu se ob prenapetosti
-  sproži in jo odvede v zemljo. Pri ozemljitvi upoštevaj razdelek
-  [Strojna oprema](/repeater-guide/#hardware) v vodniku za repetitorje in
-  lokalne predpise.
+  anteni spremenijo njen snop in uglasitev. Namesti jo na vrh droga, ne ob
+  drog.
+- **Pokonci.** Uporabi libelo; glej [Zakaj navpično](#vertical).
+- **Odkapna zanka.** Pusti, da kabel visi pod konektorjem, preden gre
+  navzgor ali noter. Voda potem odkaplja, namesto da bi stekla v spoj.
+- **Zatesni vsak zunanji konektor.** Voda v konektorju poveča izgube in
+  razjeda pin. Zatesni ga pred dežjem in tesnilo preveri vsako leto.
+- **Strela.** Antena na strehi je tarča. Plinski odvodnik prenapetosti v
+  kablu se ob sunku sproži in ga odvede v zemljo. Za ozemljitev upoštevaj
+  razdelek [Strojna oprema](/repeater-guide/#hardware) v vodniku za
+  repetitor in lokalne predpise.
 
 ## Znotraj zakonske omejitve {#legal}
 

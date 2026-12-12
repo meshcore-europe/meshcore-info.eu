@@ -3,7 +3,7 @@
     "language": "nl",
     "name": "Nederlands",
     "managed_by": "community",
-    "updated": "2026-11-30"
+    "updated": "2026-12-12"
   },
   "site_tagline": {
     "value": "Berichten zonder netwerk, door heel Europa",
@@ -22,6 +22,12 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "f31fb882"
+  },
+  "meta_title.apps": {
+    "value": "MeshCore-app voor Android, iOS, pc en web",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "609c8eb6"
   },
   "meta_title.community": {
     "value": "Lokale MeshCore-groepen in Europa",
@@ -88,6 +94,30 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "feefe939"
+  },
+  "meta_title.guides-room-server": {
+    "value": "Een MeshCore room server opzetten",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "61ddbf4f"
+  },
+  "meta_title.guides-without-a-repeater": {
+    "value": "MeshCore zonder repeater, voor groepen",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "2ff4463d"
+  },
+  "meta_title.guides-host-a-repeater": {
+    "value": "Een MeshCore-repeater op je gebouw",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "9780bb5c"
+  },
+  "meta_title.found-a-repeater": {
+    "value": "Een MeshCore-repeater gevonden? Dit is het kastje",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "2831d2f8"
   },
   "meta_title.guides-filter": {
     "value": "Pakketfilter voor MeshCore-repeaters",
@@ -162,10 +192,10 @@
     "_source": "c9b8cb68"
   },
   "meta_title.support": {
-    "value": "MeshCore-problemen oplossen",
+    "value": "MeshCore-hulp: los een probleem op, ontdek hoe het werkt",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "2c54394c"
+    "_seeded": "2026-12-12",
+    "_source": "647a0ffc"
   },
   "meta_title.support-no-nodes": {
     "value": "MeshCore ziet geen nodes",
@@ -202,6 +232,36 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "c9f8e18b"
+  },
+  "meta_title.support-add-contact": {
+    "value": "Een contact toevoegen in MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "f7c11a64"
+  },
+  "meta_title.support-private-message": {
+    "value": "Een privébericht sturen in MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "b4e9f0cd"
+  },
+  "meta_title.support-reach-repeater": {
+    "value": "Verbinding maken met een MeshCore-repeater",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "c2efe6be"
+  },
+  "meta_title.support-manage-repeater": {
+    "value": "Een MeshCore-repeater op afstand instellen",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "fc729a49"
+  },
+  "meta_title.support-change-key": {
+    "value": "Je publieke sleutel in MeshCore wijzigen",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "920c9aa7"
   },
   "site_description": {
     "value": "De communitygids voor MeshCore in Europa: beginnen, hardware, lokale groepen, dekkingskaarten en repeaters. Niet-commercieel en open source.",
@@ -1062,7 +1122,7 @@
     "_source": "e05f95a2"
   },
   "conn_wifi": {
-    "value": "WiFi",
+    "value": "Wifi",
     "_ai": true,
     "_seeded": "2026-10-21",
     "_source": "337253f2"
@@ -1505,6 +1565,12 @@
     "_seeded": "2026-10-28",
     "_source": "c205924d"
   },
+  "project_cat_network": {
+    "value": "Netwerk",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1744b964"
+  },
   "project_archived": {
     "value": "Gearchiveerd",
     "_ai": true,
@@ -1806,7 +1872,7 @@
     "_source": "1d3af30f"
   },
   "rz_gate_step_calm": {
-    "value": "Onder 35%: je repeater stuurt elke regio door die hij heeft.",
+    "value": "Onder 35%: je repeater geeft elke regio door die hij heeft.",
     "_ai": true,
     "_seeded": "2026-10-31",
     "_source": "a144fa31"
@@ -2160,7 +2226,7 @@
     "_source": "4a867424"
   },
   "device.heltec-wifi-lora-32-v3.notes": {
-    "value": "Een kaal bordje: voeg een behuizing, een antenne en een accu toe. De ESP32 verbruikt te veel stroom voor een kleine repeater op zonne-energie.",
+    "value": "Een kaal board: voeg een behuizing, een antenne en een accu toe. De ESP32 verbruikt te veel stroom voor een kleine repeater op zonne-energie.",
     "_ai": true,
     "_seeded": "2026-10-21",
     "_source": "bc29e2c9"
@@ -2172,7 +2238,7 @@
     "_source": "5c626e8a"
   },
   "device.heltec-mesh-node-t114.notes": {
-    "value": "Zuinig nRF52-bordje en een veelgebruikte basis voor repeaters op zonne-energie. Scherm en GPS kies je bij het bestellen; daarmee kost het meer dan 25 euro.",
+    "value": "Zuinig nRF52-board en een veelgebruikte basis voor repeaters op zonne-energie. Scherm en GPS kies je bij het bestellen; daarmee kost het meer dan 25 euro.",
     "_ai": true,
     "_seeded": "2026-10-21",
     "_source": "f1999a30"
@@ -2226,7 +2292,7 @@
     "_source": "e18363be"
   },
   "device.seeed-xiao-nrf52840-wio-sx1262.notes": {
-    "value": "Een piepklein stapeltje van twee bordjes. Soldeer er een accu op voor draagbaar gebruik.",
+    "value": "Een piepklein stapeltje van twee boards. Soldeer er een accu op voor draagbaar gebruik.",
     "_ai": true,
     "_seeded": "2026-10-21",
     "_source": "3063cd1d"
@@ -2290,6 +2356,18 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "0eab0a7c"
+  },
+  "device.heltec-meshpocket-v2.notes": {
+    "value": "Een powerbank met een node erin, die je telefoon draadloos oplaadt. Hij heeft GPS en werkt ook als repeater of room server.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "03434691"
+  },
+  "device.heltec-rc52.notes": {
+    "value": "Een klein board zonder scherm of batterijaansluiting. Het scherm en de GPS zijn er als uitbreidingsboards.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "215ba513"
   },
   "device.heltec-meshsolar.notes": {
     "value": "Board voor een repeater op zonne-energie: werkt met één tot vier cellen en een paneel van 18 tot 24 V. GPS en een scherm zijn uitbreidingen.",
@@ -2412,7 +2490,7 @@
     "_source": "9eadd1b5"
   },
   "device.seeed-xiao-esp32s3-wio-sx1262.notes": {
-    "value": "De XIAO-kit met een ESP32 in plaats van de nRF52: Wi-Fi, maar meer stroomverbruik.",
+    "value": "De XIAO-kit met een ESP32 in plaats van de nRF52: wifi, maar meer stroomverbruik.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "0e783fe9"
@@ -2464,6 +2542,18 @@
     "_ai": true,
     "_seeded": "2026-11-21",
     "_source": "5f56d266"
+  },
+  "community.nl-nodenet-amsterdam.desc": {
+    "value": "Waag Futurelab en de gemeente Amsterdam testten een meshnetwerk voor noodsituaties, met 30 nodes bij Amsterdammers thuis. De pilot liep van december 2025 tot mei 2026.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "f79fa147"
+  },
+  "community.nl-nodenet-rotterdam.desc": {
+    "value": "Waag Futurelab en de gemeente Rotterdam onderzoeken wie in de regio Rotterdam al met meshnetwerken werkt. Ze kijken ook hoe de stad kan helpen met een meshnetwerk voor noodsituaties. Loopt tot eind 2026. Je bereikt het team via de projectpagina.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "a967038e"
   },
   "community.be-radio-actief.desc": {
     "value": "Belgische wiki en Discord, gestart door radioamateurs die MeshCore eind 2025 naar België brachten. Onderdeel van een bredere radiohobbycommunity.",
@@ -2562,10 +2652,10 @@
     "_source": "d0895f3b"
   },
   "community.dk-meshcom-sonderjylland.desc": {
-    "value": "Deense handleidingen over beginnen, radio-instellingen en hardware, met een bouwverslag van een repeater op zonne-energie en een live analyzer.",
+    "value": "Deense handleidingen over beginnen, radio-instellingen en hardware, met een bouwverslag van een repeater op zonne-energie en een live analyser.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "77f2c22e"
+    "_seeded": "2026-12-12",
+    "_source": "ac280630"
   },
   "community.se-meshat.desc": {
     "value": "Zweedse ontmoetingsplek voor meshnetwerken, met een forum, Discord en een Matrix-room. Ze draait MeshCore MQTT- en kaartdiensten en behandelt ook andere meshprojecten.",
@@ -2628,7 +2718,7 @@
     "_source": "3fa83721"
   },
   "community.gb-meshhub-uk.desc": {
-    "value": "Hub voor het hele Verenigd Koninkrijk met communitytools, kaarten en evenementen voor MeshCore-gebruikers en andere meshcommunity's.",
+    "value": "Hub voor het hele Verenigd Koninkrijk met communitytools, kaarten en evenementen voor MeshCore-gebruikers en andere meshcommunities.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "050038cc"
@@ -2718,10 +2808,10 @@
     "_source": "2a7d4602"
   },
   "community.de-ffnw.desc": {
-    "value": "Freifunk-vereniging die sinds 2013 een WiFi-mesh voor de gemeenschap in de regio Weser-Ems beheert. Ze beheert nu ook MeshCore-repeaters.",
+    "value": "Freifunk-vereniging die sinds 2013 een wifi-meshnetwerk voor de gemeenschap in de regio Weser-Ems beheert en nu ook MeshCore-repeaters draait.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "6fd9acc0"
+    "_seeded": "2026-12-12",
+    "_source": "2063a98b"
   },
   "community.de-meshcore-dresden.desc": {
     "value": "Groep die een MeshCore-netwerk in en rond Dresden bouwt, met een lijst van regio's en kanalen.",
@@ -2819,6 +2909,18 @@
     "_seeded": "2026-11-30",
     "_source": "ef379b20"
   },
+  "community.de-the-maesh.desc": {
+    "value": "MeshCore-community voor de regio Stuttgart, gesteund door Freifunk Stuttgart, met een startgids, repeaterinstellingen, het kanaal #stuttgart en de regio de-bw-str.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "c22f5e0f"
+  },
+  "community.de-hessenmesh.desc": {
+    "value": "MeshCore-netwerk voor de deelstaat Hessen, voor inwoners, hulpdiensten en gemeenten, met het kanaal #hessen.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "53406626"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Gebruikersgroep voor meshradio in County Mayo.",
     "_ai": true,
@@ -2884,6 +2986,12 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "5357e7fd"
+  },
+  "community.es-madmesh.desc": {
+    "value": "MeshCore-community voor Madrid en Midden-Spanje, met installatiegidsen, repeaterinstellingen en de regio es-centro. De Telegram-groep is voor heel Spanje.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "6e9fca4b"
   },
   "community.es-nomadmesh.desc": {
     "value": "Community-MeshCore-netwerk in de Alpujarras.",
@@ -2952,16 +3060,16 @@
     "_source": "ade9ad40"
   },
   "map.cz-analyzer-backup.desc": {
-    "value": "Tweede CoreScope-instantie voor het Tsjechische netwerk, met ongeveer evenveel observers als de hoofdanalyzer. Gebruik deze als de hoofdanalyzer niet werkt.",
+    "value": "Tweede CoreScope-instantie voor het Tsjechische netwerk, met ongeveer evenveel observers als de hoofdanalyser. Gebruik hem als de hoofdanalyser uitvalt.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "f789aae5"
+    "_seeded": "2026-12-12",
+    "_source": "9e4cf33d"
   },
   "map.cz-rfa-corescope.desc": {
-    "value": "Kleine CoreScope-instantie met een paar observers in één deel van Tsjechië. De Tsjechische community noemt deze als reserve-analyzer.",
+    "value": "Kleine CoreScope-instantie met een paar observers in één deel van Tsjechië. De Tsjechische community noemt hem een reserve-analyser.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "246c8232"
+    "_seeded": "2026-12-12",
+    "_source": "3e7e375c"
   },
   "map.cz-live-map.desc": {
     "value": "Live kaart van het Tsjechische netwerk die de route van elk pakket tekent zodra het binnenkomt, met node-activiteit, statistieken en zichtlijn.",
@@ -3210,10 +3318,10 @@
     "_source": "f3bb8a9a"
   },
   "project.meshcore-regions.desc": {
-    "value": "Door de community bewerkbare JSON-catalogus van MeshCore-regiocodes die wereldwijd worden gebruikt.",
+    "value": "JSON-catalogus van MeshCore-regiocodes uit de hele wereld, die de community zelf bijwerkt.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "ea403726"
+    "_seeded": "2026-12-12",
+    "_source": "3e57d205"
   },
   "project.zephcore.desc": {
     "value": "Port van MeshCore van Arduino naar het realtime besturingssysteem Zephyr.",
@@ -3246,7 +3354,7 @@
     "_source": "637e2726"
   },
   "project.lora-harvester-box.desc": {
-    "value": "Open-hardwarebord dat een STM32WL LoRa-chip combineert met een energy harvester, voor LoRa-nodes met heel laag verbruik, waaronder MeshCore.",
+    "value": "Open-hardwareboard dat een STM32WL LoRa-chip combineert met een energy harvester, voor LoRa-nodes met heel laag verbruik, waaronder MeshCore.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "6ecc7144"
@@ -3426,7 +3534,7 @@
     "_source": "1235f40d"
   },
   "project.mesh-loader.desc": {
-    "value": "Dual boot voor de Heltec WiFi LoRa 32 V3 en V4: bewaar twee firmwares op één bord en wissel ertussen.",
+    "value": "Dual boot voor de Heltec WiFi LoRa 32 V3 en V4: bewaar twee firmwares op één board en wissel ertussen.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "be49552e"
@@ -3456,10 +3564,10 @@
     "_source": "e955c5f7"
   },
   "project.local-meshcore-analyzer.desc": {
-    "value": "Een Windows-programma dat verbinding maakt met je companion-radio. Het laat zien hoeveel verkeer repeaters bij jou in de buurt doorgeven, per regio, berichttype en kanaal. Het vindt ook pakketten die rondjes draaien en tekent de routes op een kaart. De pakketgegevens blijven op je computer. Gratis voor privé- en niet-commercieel gebruik.",
+    "value": "Een tool voor Windows en Linux die verbinding maakt met je companion-radio. Hij toont hoeveel verkeer de repeaters bij jou in de buurt doorgeven, per regio, berichttype en kanaal. Hij vindt ook pakketten die rondjes draaien en tekent routes op een kaart. De pakketgegevens blijven op je computer. Gratis voor privé, niet-commercieel gebruik.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "22799ea6"
+    "_seeded": "2026-12-12",
+    "_source": "3136dddf"
   },
   "project.lusofw.desc": {
     "value": "MeshCore-firmware van de community in Portugal, ook gebruikt in Brazilië en Galicië. Ze bouwt voort op standaard MeshCore en blijft daarmee compatibel. Ze heeft Portugese standaardinstellingen, zoals regio's die worden ingesteld op basis van de positie van de node.",
@@ -3473,11 +3581,23 @@
     "_seeded": "2026-11-30",
     "_source": "e451f2ca"
   },
-  "project.meshcore-ninja.desc": {
-    "value": "Een catalogus van het MeshCore-ecosysteem: regionale netwerken met hun radio-instellingen, apparaten, firmwarebuilds en software. Je vindt er ook 3D-printbare behuizingen en een lijst met repeater-commando's.",
+  "project.dtis.desc": {
+    "value": "Een netwerk van 30 MeshCore-repeaters verspreid over Nederland, op 10 tot 208 m hoogte bij universiteiten, hogescholen en andere partners. SkyLab installeert ze, met steun van SURF.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "7b521ff1"
+    "_seeded": "2026-12-12",
+    "_source": "18c5b4fe"
+  },
+  "project.meshcore-ninja.desc": {
+    "value": "Een catalogus van het MeshCore-ecosysteem: regionale netwerken met hun radio-instellingen, apparaten, firmwarebuilds en software. Je vindt er ook 3D-printbare behuizingen en een lijst met repeatercommando's.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "7eca93b2"
+  },
+  "project.meshcore-fuota.desc": {
+    "value": "Werkt de firmware van MeshCore-repeaters bij via LoRa, door de mesh zelf. De update gaat als patch met een ondertekend manifest. Een repeater gaat terug naar zijn oude firmware als de nieuwe 3 keer zijn testopstart niet doorstaat. Gebaseerd op MeshCore 1.18.0.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "3d638ad5"
   },
   "guides_group_start": {
     "value": "Je eerste node",
@@ -3576,10 +3696,10 @@
     "_source": "33ec7ac8"
   },
   "guides_card_resilient_desc": {
-    "value": "Verstoort iets de mesh bij jou in de buurt? Zoek uit wat het is, en zet op je repeater de instelling aan die het stopt.",
+    "value": "Verstoort iets de mesh bij jou in de buurt? Ontdek wat het is en zet de instelling op je repeater aan die het tegenhoudt.",
     "_ai": true,
-    "_seeded": "2026-10-31",
-    "_source": "a0476ea5"
+    "_seeded": "2026-12-12",
+    "_source": "8a371928"
   },
   "guides_card_filter_title": {
     "value": "Pakketfilter",
@@ -3626,8 +3746,8 @@
   "guides_card_cli_desc": {
     "value": "De commando's van een repeater, elk met wat het doet.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "977f43d6"
+    "_seeded": "2026-12-12",
+    "_source": "a58dd107"
   },
   "firmware_card_flasher_title": {
     "value": "Flashen",
@@ -3713,6 +3833,18 @@
     "_seeded": "2026-10-26",
     "_source": "8877399e"
   },
+  "area_change_de_hh_regions": {
+    "value": "Voeg de regio's toe die je repeater bedient: HanseMesh, Hamburg en Noord-Duitsland. Laat de weg, want de repeaters in Hamburg blokkeren die.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "0b747464"
+  },
+  "area_change_de_mv_mse_regions": {
+    "value": "Voeg de regio's toe die je repeater bedient: Duitsland, daarbinnen Mecklenburg-Vorpommern, en daarbinnen de Mecklenburgische Seenplatte en je woonplaats.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "8d1a3ff5"
+  },
   "area_change_de_mv_regions": {
     "value": "Voeg de regio's toe die je repeater bedient, elk binnen de regio erboven: Europa, Duitsland, Mecklenburg-Vorpommern en je woonplaats.",
     "_ai": true,
@@ -3761,11 +3893,95 @@
     "_seeded": "2026-10-26",
     "_source": "4e3414d1"
   },
+  "area_change_es_centro_regions": {
+    "value": "Voeg Spanje toe en, daarbinnen, Midden-Spanje (es-centro). Midden-Spanje wordt de standaardregio.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "55ad5014"
+  },
+  "area_change_path_hash_3": {
+    "value": "Gebruik een padhash van 3 bytes: die onderscheidt 16,7 miljoen repeaters in plaats van 256.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "bfbf7981"
+  },
+  "area_change_es_centro_max": {
+    "value": "Stop met het doorgeven van floodpakketten na 10 hops. De firmware gebruikt standaard 64.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1c86cfed"
+  },
+  "area_change_es_centro_max_advert": {
+    "value": "Laat adverts maximaal 8 hops reizen, de standaardwaarde van de firmware. MadMesh staat meer toe dan de 3 hops die deze pagina voor elke repeater aanraadt.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "65313e39"
+  },
+  "area_change_es_centro_max_unscoped": {
+    "value": "Stop met het doorgeven van pakketten zonder regio na 10 hops. MadMesh staat meer toe dan de 1 hop die deze pagina voor elke repeater aanraadt.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "43fe4b9f"
+  },
+  "area_change_zero_hop_off": {
+    "value": "Zet de advert uit die alleen je directe buren horen.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "50df9ac7"
+  },
+  "area_change_flood_advert_24": {
+    "value": "Stuur elke 24 uur je eigen flood-advert.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "6b7bd03e"
+  },
+  "area_change_es_centro_companion_region": {
+    "value": "Zet de standaardregio (Default Region Scope) op es-centro. Geef het openbare kanaal de regio es.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "10e07232"
+  },
+  "area_change_companion_path_hash_3": {
+    "value": "Zet de standaardgrootte van de padhash op 3 bytes.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "523d4b4b"
+  },
   "area_preset": {
     "value": "Radiopreset",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "6fd605ec"
+  },
+  "area_note_es_centro": {
+    "value": "Voor de Comunidad de Madrid en de delen van Castilla-La Mancha en Castilla y León tussen de Sierra de Guadarrama en de Montes de Toledo. De lokale groep koos es-centro als standaardregio vanaf 1 december 2026.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "97deda71"
+  },
+  "area_note_de_hh": {
+    "value": "Hamburg en omgeving gebruiken sinds 6 december 2026 SF7. De app heeft geen preset voor Hamburg, dus kies Netherlands: die heeft dezelfde waarden. Op een zwakke verbinding kun je CR8 gebruiken in plaats van CR5.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1bf184a8"
+  },
+  "area_note_de_mv_mse": {
+    "value": "MSEmesh in het district Mecklenburgische Seenplatte gebruikt EU/UK (Narrow) zonder wijzigingen, dus SF8. De rest van Mecklenburg-Vorpommern gebruikt SF9.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "9627680c"
+  },
+  "area_note_de_mv": {
+    "value": "Mecklenburg-Vorpommern gebruikt sinds 1 december 2026 SF9, omdat de repeaters er schaars zijn en ver uit elkaar staan. De app heeft er geen preset voor, dus kies EU/UK (Narrow) en zet de spreading factor zelf op 9.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "4e5d9cea"
+  },
+  "area_radio_preset_value": {
+    "value": "preset: {value}",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1095bf6d"
   },
   "area_note_pt_bridges": {
     "value": "Portugal gebruikt beide presets, en bridges brengen al het MeshCore-verkeer tussen de twee over. Voor Portugal 433 heb je een board met een 433 MHz-radio nodig.",
@@ -4283,6 +4499,12 @@
     "_seeded": "2026-10-26",
     "_source": "3f05bbfc"
   },
+  "regions_body_flat": {
+    "value": "Een regio is een code voor een gebied. Geef je repeater de regio's waarin hij staat. Hij geeft berichten door voor elk van die regio's.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "70e3951a"
+  },
   "regions_map_body": {
     "value": "Welke codes in gebruik zijn verschilt per gebied. De kaart toont de regio's die de repeaters om je heen gebruiken: gebruik dezelfde als je buren, anders laat je repeater hun berichten vallen.",
     "_ai": true,
@@ -4626,10 +4848,22 @@
     "_source": "681e1209"
   },
   "cli_build_wifi": {
-    "value": "WiFi",
+    "value": "Wifi",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-12",
+    "_source": "337253f2"
+  },
+  "cli_build_screen": {
+    "value": "een scherm",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "bdbecfbb"
+  },
+  "cli_build_buzzer": {
+    "value": "een zoemer",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "d17d5784"
   },
   "cli_group_operational": {
     "value": "Herstarten, resetten en updaten",
@@ -4722,10 +4956,16 @@
     "_source": "681e1209"
   },
   "cli_group_wifi": {
-    "value": "WiFi",
+    "value": "Wifi",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-12",
+    "_source": "337253f2"
+  },
+  "cli_group_screen": {
+    "value": "Scherm en zoemer",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "ca1e26ba"
   },
   "cmd_reboot_desc": {
     "value": "Herstart de node direct, en de node stuurt je geen antwoord. Gebruik het om instellingen toe te passen die pas na een herstart werken.",
@@ -4758,10 +4998,10 @@
     "_source": "39198623"
   },
   "cmd_start_ota_desc": {
-    "value": "Start een firmware-update over de lucht op ESP32- en nRF52-boards die dat ondersteunen. ESP32 opent een WiFi-accesspoint, nRF52 start een Bluetooth-update.",
+    "value": "Start een draadloze firmware-update op ESP32- en nRF52-boards die dat ondersteunen. ESP32 opent een wifitoegangspunt, nRF52 start een Bluetooth-update.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "69bd5985"
+    "_seeded": "2026-12-12",
+    "_source": "fc015cac"
   },
   "cmd_erase_desc": {
     "value": "Wist het bestandssysteem van de node, inclusief instellingen en identiteit, alleen via serieel. Gebruik het voor een fabrieksreset, want je kunt het niet ongedaan maken.",
@@ -4781,6 +5021,12 @@
     "_seeded": "2026-10-26",
     "_source": "21526c3a"
   },
+  "cmd_advert_loc_desc": {
+    "value": "Kiest de positie in adverts: geen, de live GPS-positie (share) of de opgeslagen lat en lon (prefs). Het is dezelfde instelling als gps advert, en het werkt ook op een node zonder GPS.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "927622d2"
+  },
   "cmd_advert_zerohop_desc": {
     "value": "Stuurt een advert alleen naar directe buren, en geen repeater geeft hem door. Gebruik het om de node in de buurt aan te kondigen zonder de hele mesh te belasten.",
     "_ai": true,
@@ -4788,7 +5034,7 @@
     "_source": "dfbc07b6"
   },
   "cmd_advert_interval_desc": {
-    "value": "Stelt in hoe vaak, in minuten, de node een zero-hop advert naar zijn buren stuurt. Gebruik 0 om ze te stoppen; elke opgeslagen wijziging stopt ook intervallen onder 60.",
+    "value": "Stelt in hoe vaak, in minuten, de node een zero-hop-advert naar zijn buren stuurt. Gebruik 0 om ze te stoppen; elke opgeslagen wijziging stopt ook intervallen onder 60.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "f99f3d5f"
@@ -4968,7 +5214,7 @@
     "_source": "d14313eb"
   },
   "cmd_repeat_desc": {
-    "value": "Zet het doorsturen van pakketten van andere nodes aan of uit. Zet het uit om een node in de lucht te houden zonder te repeaten. Een room server weigert het aan te zetten.",
+    "value": "Zet het doorgeven van pakketten van andere nodes aan of uit. Zet het uit om een node in de lucht te houden zonder te repeaten. Een room server weigert het aan te zetten.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "c66ee723"
@@ -5046,13 +5292,13 @@
     "_source": "dee460b4"
   },
   "cmd_flood_max_unscoped_desc": {
-    "value": "Stelt de hop-limiet in voor flood-pakketten zonder regio. Verlaag het om dat verkeer dicht bij huis te houden.",
+    "value": "Stelt de hoplimiet in voor flood-pakketten zonder regio. Verlaag het om dat verkeer dicht bij huis te houden.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "1003a06a"
   },
   "cmd_flood_max_advert_desc": {
-    "value": "Stelt de hop-limiet in voor de flood-adverts die deze node repeat. Verlaag het om te voorkomen dat adverts de hele mesh doorkruisen.",
+    "value": "Stelt de hoplimiet in voor de flood-adverts die deze node repeat. Verlaag het om te voorkomen dat adverts de hele mesh doorkruisen.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "57c129b9"
@@ -5092,6 +5338,12 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "67348593"
+  },
+  "cmd_ro_password_desc": {
+    "value": "Stelt een wachtwoord in waarmee mensen inloggen met alleen-lezentoegang. Laat het wachtwoord weg om alleen-lezen-logins uit te zetten.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "807e8fe1"
   },
   "cmd_owner_info_desc": {
     "value": "Stelt contacttekst in die anderen bij de node kunnen opvragen, zoals je naam. Typ een |-teken overal waar je een nieuwe regel wilt laten beginnen.",
@@ -5196,10 +5448,10 @@
     "_source": "b8156296"
   },
   "cmd_gps_desc": {
-    "value": "Toont of de GPS aan staat, een fix heeft en hoeveel satellieten hij ziet. De vormen on en off schakelen de GPS en slaan de keuze op.",
+    "value": "Toont of de GPS aan staat, hoe oud de laatste fix is en hoeveel satellieten die fix had. Met on en off zet je de GPS aan of uit en wordt de keuze opgeslagen.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "6b7484f4"
+    "_seeded": "2026-12-12",
+    "_source": "455da595"
   },
   "cmd_gps_diag_desc": {
     "value": "Toont of de GPS is ingeschakeld, hoeveel satellieten hij ziet en of hij een fix heeft. Gebruik het wanneer de node geen positie krijgt.",
@@ -5224,6 +5476,36 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "e7bb3d85"
+  },
+  "cmd_gps_fix_desc": {
+    "value": "Toont de positie van de laatste GPS-fix, de satellieten en hoe oud de fix is. Zonder fix toont het hoe lang de GPS al zoekt.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "5d53a5ec"
+  },
+  "cmd_gps_once_desc": {
+    "value": "Haalt nu één fix op. Een GPS die uit stond, gaat daarvoor aan en daarna weer uit. Voeg -s toe om ook de klok op de GPS-tijd te zetten.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "ddcd693c"
+  },
+  "cmd_gps_period_desc": {
+    "value": "Stelt in hoe lang de GPS slaapt tussen fixes, om stroom te sparen; met 0 blijft hij aan. Een periode instellen zet de GPS ook aan.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1ee5e4b4"
+  },
+  "cmd_gps_firstfix_desc": {
+    "value": "Stelt in hoe lang de GPS mag zoeken naar zijn eerste fix voordat hij slaapt tot de volgende periode. Met 0 zoekt hij tot hij er een heeft.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "388ce6f2"
+  },
+  "cmd_gps_fix_stats_desc": {
+    "value": "Toont hoe lang de GPS na een start nodig had voor zijn laatste fix, en de langste tijd tot nu toe. Hij telt ook de starts op rij met en zonder fix.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "6010c825"
   },
   "cmd_sensor_list_desc": {
     "value": "Geeft de aangepaste instellingen van de sensormanager met hun waarden. Een lange lijst eindigt met de index waar je vanaf verdergaat.",
@@ -5274,10 +5556,10 @@
     "_source": "7322814d"
   },
   "cmd_bridge_channel_desc": {
-    "value": "Stelt het WiFi-kanaal in dat een ESP-NOW-bridge voor zijn verbinding gebruikt. Elke bridge die met deze praat heeft hetzelfde kanaal nodig.",
+    "value": "Stelt het wifikanaal in dat een ESP-NOW-bridge voor zijn verbinding gebruikt. Elke bridge die met deze praat, heeft hetzelfde kanaal nodig.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "924d978f"
+    "_seeded": "2026-12-12",
+    "_source": "fa096806"
   },
   "cmd_bridge_secret_desc": {
     "value": "Stelt het gedeelde geheim in dat pakketten op een ESP-NOW-bridge versleutelt. Gebruik hetzelfde geheim op elke bridge die met deze praat.",
@@ -5297,41 +5579,113 @@
     "_seeded": "2026-10-26",
     "_source": "82dc0ee0"
   },
-  "cmd_tz_offset_desc": {
-    "value": "Stelt je tijdzone in hele uren ten opzichte van UTC in. De companion gebruikt het voor de klok op zijn scherm.",
+  "cmd_ble_name_desc": {
+    "value": "Stelt na een herstart de Bluetooth-naam in die je telefoon ziet bij de koppeling. Laat de naam weg om terug te gaan naar MeshCore- gevolgd door de naam van de node.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "d2a9942a"
+    "_seeded": "2026-12-12",
+    "_source": "a82d4f85"
+  },
+  "cmd_tz_offset_desc": {
+    "value": "Stelt je tijdzone in als uren ten opzichte van UTC, zoals 1 of 5.5. De companion gebruikt die voor de klok op zijn scherm.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "ba9e5a1e"
   },
   "cmd_wifi_ssid_desc": {
-    "value": "Toont of stelt de naam in van het WiFi-netwerk waar de companion mee verbindt. Stel ook wifi.pwd in, en herstart daarna om te verbinden.",
+    "value": "Toont of stelt de naam in van het wifinetwerk waarmee de companion verbindt. Stel ook wifi.pwd in en herstart dan om te verbinden.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "6e53eb6a"
+    "_seeded": "2026-12-12",
+    "_source": "0191acaf"
   },
   "cmd_wifi_pwd_desc": {
-    "value": "Toont of stelt het wachtwoord van het WiFi-netwerk in, en herstart om het toe te passen. Een contact dat je commando's laat sturen kan het ook lezen.",
+    "value": "Toont of stelt het wachtwoord van het wifinetwerk in; herstart om het toe te passen. Een contact dat je commando's laat sturen, kan het ook lezen.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "15b5453a"
+    "_seeded": "2026-12-12",
+    "_source": "7f2ba41d"
   },
   "cmd_wifi_enabled_desc": {
-    "value": "Zet WiFi aan met 1 of uit met 0, na een herstart. Zonder netwerknaam start de companion WiFi niet.",
+    "value": "Zet wifi na een herstart aan met 1 of uit met 0. Zonder netwerknaam start de companion geen wifi.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "7dbbf8f1"
+    "_seeded": "2026-12-12",
+    "_source": "119b49e7"
   },
   "cmd_wifi_clear_desc": {
-    "value": "Verwijdert de naam en het wachtwoord van het WiFi-netwerk van de companion. Herstart om de wijziging toe te passen.",
+    "value": "Verwijdert de naam en het wachtwoord van het wifinetwerk uit de companion. Herstart om de wijziging toe te passen.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "29938727"
+    "_seeded": "2026-12-12",
+    "_source": "1b68ba6d"
   },
   "cmd_wifi_status_desc": {
-    "value": "Toont of de companion met WiFi is verbonden, en zijn IP-adres in jouw netwerk. De companion accepteert verbindingen van de app op dat adres, poort 5000.",
+    "value": "Toont of de companion met wifi verbonden is, en zijn IP-adres in je netwerk. De companion accepteert op dat adres verbindingen van de app, op poort 5000.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "38894245"
+    "_seeded": "2026-12-12",
+    "_source": "96529ac0"
+  },
+  "cmd_buzzer_desc": {
+    "value": "Zet de zoemer van de companion aan of uit. Het is dezelfde instelling als de zoemerschakelaar op het scherm van het board.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "14db9bb6"
+  },
+  "cmd_ui_show_clock_desc": {
+    "value": "Toont een klok op het scherm van de companion. Stel eerst je tijdzone in met tz.offset.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "323d607b"
+  },
+  "cmd_ui_auto_off_delay_desc": {
+    "value": "Stelt in na hoeveel seconden het scherm uitgaat. Met 0 blijft het scherm aan.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "343053d7"
+  },
+  "cmd_ui_auto_off_blank_desc": {
+    "value": "Wist een e-inkscherm als het uitgaat en laat de controller slapen. Met 0 blijft het laatste beeld staan, met een slaapicoon over de batterij.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "c64b5004"
+  },
+  "cmd_ui_auto_off_keep_msgs_desc": {
+    "value": "Laat een berichtvoorbeeld op een e-inkscherm staan als het uitgaat. Het werkt alleen zolang ui.auto_off_blank op 1 staat.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "be6e778c"
+  },
+  "cmd_ui_max_partial_desc": {
+    "value": "Stelt in na hoeveel gedeeltelijke verversingen een e-inkscherm volledig opnieuw tekent. Gebruik het als het beeld vaak scheurt; het geldt zodra het scherm weer ontwaakt.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1db89446"
+  },
+  "cmd_ui_backlight_delay_desc": {
+    "value": "Stelt in hoeveel seconden de achtergrondverlichting aan blijft nadat ze aangaat. Gebruik -1 om ze aan te houden en -2 om ze uit te houden.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "69a4723a"
+  },
+  "cmd_ui_backlight_on_keys_desc": {
+    "value": "Zet de achtergrondverlichting aan als je op een toets drukt. Een board met een knop voor de achtergrondverlichting begint op 0.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "45d6198c"
+  },
+  "cmd_ui_backlight_on_msgs_desc": {
+    "value": "Zet de achtergrondverlichting aan als er een bericht binnenkomt.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "936b5c91"
+  },
+  "cmd_ui_nd_name_desc": {
+    "value": "Toont namen op het scherm voor node discovery; met 0 toont het het begin van elke publieke sleutel. Met namen passen niet altijd beide signaalwaarden op het scherm.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "67f2cc00"
+  },
+  "cmd_ui_gps_action_desc": {
+    "value": "Kiest wat de GPS-toets op het scherm doet: toggle zet de GPS aan en uit, once haalt één fix op. Een board met een GPS-schakelaar begint op once.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "d4c1db5f"
   },
   "keygen_find_title": {
     "value": "1. Zoek een vrije prefix",
@@ -5544,7 +5898,7 @@
     "_source": "2fe4a2e8"
   },
   "guides_card_channels_title": {
-    "value": "Vind kanalen",
+    "value": "Kanalen vinden",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "9905513b"
@@ -5556,16 +5910,40 @@
     "_source": "2b7ffced"
   },
   "guides_card_support_title": {
-    "value": "Een probleem oplossen",
+    "value": "Hulp",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-12",
+    "_source": "b79cac92"
   },
   "guides_card_support_desc": {
-    "value": "Geen nodes, verloren berichten, Bluetooth, de kaart of de flasher: de oorzaak en de oplossing.",
+    "value": "Los een probleem op, zoals geen nodes of verloren berichten. Of ontdek hoe je een contact toevoegt of een repeater bereikt.",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "23c9d6dc"
+    "_seeded": "2026-12-12",
+    "_source": "cb5d84b0"
+  },
+  "guides_card_room_server_title": {
+    "value": "Een room server opzetten",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "f009824a"
+  },
+  "guides_card_room_server_desc": {
+    "value": "Een prikbord voor je omgeving: wie buiten bereik was, krijgt de berichten die hij miste.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "e572565b"
+  },
+  "guides_card_without_a_repeater_title": {
+    "value": "Berichten zonder repeater",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "89263373"
+  },
+  "guides_card_without_a_repeater_desc": {
+    "value": "Voor een groep op een wandeltocht, een boot of een festivalterrein: wat werkt binnen direct bereik, en hoe je verder komt.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "59e5bc68"
   },
   "ch_count_one": {
     "value": "1 kanaal gehoord in {country}.",
@@ -5670,7 +6048,7 @@
     "_source": "574c32a6"
   },
   "net_way_board_desc": {
-    "value": "Flash observer-firmware op een LoRa-board. Het meldt zelfstandig via Wi-Fi, dag en nacht.",
+    "value": "Flash observer-firmware op een LoRa-board. Het meldt zelfstandig via wifi, dag en nacht.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "1742bfea"
@@ -5778,7 +6156,7 @@
     "_source": "fb6f7c93"
   },
   "planned.guides-filter.lead": {
-    "value": "Laat je repeater verkeer dat hij niet moet doorsturen tegenhouden, met het pakketfilter.",
+    "value": "Laat je repeater verkeer dat hij niet moet doorgeven tegenhouden, met het pakketfilter.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "ef203a0d"
@@ -5832,7 +6210,7 @@
     "_source": "e17c85cc"
   },
   "planned.guides-mqtt.need.desc": {
-    "value": "Een board met observer-firmware en WiFi, en het adres van een broker.",
+    "value": "Een board met observer-firmware en wifi, en het adres van een broker.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "f9b88653"
@@ -5844,7 +6222,7 @@
     "_source": "74a883a0"
   },
   "planned.guides-mqtt.settings.desc": {
-    "value": "De WiFi-, broker- en topic-instellingen die je board nodig heeft.",
+    "value": "De wifi-, broker- en topic-instellingen die je board nodig heeft.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "3d2f63e9"
@@ -5916,7 +6294,7 @@
     "_source": "a6245d5e"
   },
   "net_data_node_body": {
-    "value": "Anderen zien zijn naam, zijn publieke sleutel, zijn soort en zijn positie als je die deelt. Je directe berichten blijven versleuteld. Berichten op Public en op hashtag-kanalen zijn voor iedereen leesbaar, ook voor de Analyzer.",
+    "value": "Anderen zien zijn naam, zijn publieke sleutel, zijn soort en zijn positie als je die deelt. Je directe berichten blijven versleuteld. Berichten op Public en op hashtagkanalen zijn voor iedereen leesbaar, ook voor de Analyzer.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "0f5e507d"
@@ -6005,6 +6383,48 @@
     "_seeded": "2026-10-26",
     "_source": "8bc96136"
   },
+  "release.v1-19-0.1": {
+    "value": "Een repeater of sensor kan met set ro.password een alleen-lezenwachtwoord krijgen. De wachtwoorden voor beheerder, gast en alleen-lezen moeten nu van elkaar verschillen.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "843357ec"
+  },
+  "release.v1-19-0.2": {
+    "value": "De GPS kan stroom sparen: gps period wekt hem met een interval, en gps once haalt één fix op. Een companion accepteert de GPS-commando's ook.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "576d9177"
+  },
+  "release.v1-19-0.3": {
+    "value": "Een companion krijgt commando's voor zijn Bluetooth-naam, zoemer, batterijmeting en scherminstellingen.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "5a460e45"
+  },
+  "release.v1-19-0.4": {
+    "value": "Een repeater stuurt zijn sensormetingen naar iedereen die erop abonneert, zoals een sensor al deed. Een sensor kan ook melden dat hij verplaatst is.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "51695515"
+  },
+  "release.v1-19-0.5": {
+    "value": "Een companion met scherm krijgt een klok die op kleine schermen past, en een joystickvergrendeling met een dubbele druk op het menu. Hij toont geen coördinaten voordat de GPS een fix heeft.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "27d5a496"
+  },
+  "release.v1-19-0.6": {
+    "value": "Nieuwe boards: Heltec MeshPocket V2 en RC52, DFRobot LoRaWAN ESP32-S3 en Raspberry Pi Pico 2 W.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "0254b8d1"
+  },
+  "release.v1-19-0.7": {
+    "value": "Opgelost: USB-serieel op de Xiao ESP32-S3 Wio en de klokchip op de Thinknode M6. Een beheerder verliest geen toegang meer als een node zijn maximale aantal admins heeft.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "585dde22"
+  },
   "release.v1-18-0.1": {
     "value": "Je companion krijgt een opdrachtregel: open Command Line in de app, versie 1.50 of nieuwer. Een contact dat je de Remote CLI-rechten geeft, kan hem via de mesh commando's sturen.",
     "_ai": true,
@@ -6036,10 +6456,10 @@
     "_source": "1355f413"
   },
   "release.v1-18-0.6": {
-    "value": "De Bluetooth-companionfirmware doet op meerdere boards ook WiFi, waaronder Heltec, Wireless Paper, RAK en Xiao S3; stel het in via de app.",
+    "value": "De Bluetooth-companionfirmware doet op meerdere boards ook wifi, waaronder Heltec, Wireless Paper, RAK en Xiao S3; je stelt het in de app in.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "0d070c73"
+    "_seeded": "2026-12-12",
+    "_source": "b8c6f1bf"
   },
   "release.v1-17-1.1": {
     "value": "Op boards met een externe versterker wordt de ontvangstversterking nu opgeslagen. Controleer radio.fem.rxgain en radio.rxgain op je repeater na het updaten.",
@@ -6756,16 +7176,28 @@
     "_source": "e6dbc0b0"
   },
   "menu_support": {
-    "value": "Een probleem oplossen",
+    "value": "Hulp",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-12",
+    "_source": "b79cac92"
   },
   "menu_support_sub": {
-    "value": "De oorzaak en de oplossing, per probleem",
+    "value": "Los een probleem op of ontdek hoe het werkt",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "a2b02b6f"
+    "_seeded": "2026-12-12",
+    "_source": "453411a2"
+  },
+  "menu_apps": {
+    "value": "MeshCore-apps",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1fea7973"
+  },
+  "menu_apps_sub": {
+    "value": "Voor je telefoon, computer of browser",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "b553bccc"
   },
   "menu_fw_console": {
     "value": "Seriële console",
@@ -6910,6 +7342,30 @@
     "_ai": true,
     "_seeded": "2026-11-21",
     "_source": "29c34a2e"
+  },
+  "menu_guide_room_server": {
+    "value": "Room server",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "68b91cc5"
+  },
+  "menu_guide_room_server_sub": {
+    "value": "Een prikbord voor je omgeving",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "bf7976fe"
+  },
+  "menu_guide_without_repeater": {
+    "value": "Zonder repeater",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "e35bef65"
+  },
+  "menu_guide_without_repeater_sub": {
+    "value": "Met een groep op een wandeltocht of een boot",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "fbb03002"
   },
   "menu_guide_resilient": {
     "value": "Maak de mesh weerbaar",

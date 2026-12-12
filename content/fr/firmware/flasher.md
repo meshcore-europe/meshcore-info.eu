@@ -6,15 +6,11 @@ description: Flashe le micrologiciel MeshCore sur une carte ESP32 en USB depuis 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7ede8ce2'
-  seeded: '2026-10-31'
-  fields: {title: 'f3577cb5', lead: 'eca3ea2b', description: '7304571d'}
-  sections: ['7ede8ce2']
-  blocks: ['7ede8ce2']
+  source_hash: '0f8e6a56'
+  seeded: '2026-12-12'
+  fields: {title: 'f3577cb5', lead: 'eca3ea2b', description: 'b238e65d'}
+  sections: ['0f8e6a56']
+  blocks: ['0f8e6a56']
 ---
 
-Choisis ta carte et son rôle. Un companion est le nœud depuis lequel tu envoies
-tes messages, en Bluetooth ou en USB. Un répéteur relaie les messages. Un room
-server conserve les messages d'un groupe. Le site choisit pour toi la version
-la plus récente de MeshCore. Le micrologiciel provient des versions officielles
-de MeshCore sur GitHub. Ce site transmet le fichier sans rien y changer.
+Choisis ta carte et son rôle. Un companion est le nœud depuis lequel tu envoies tes messages, par Bluetooth ou USB. Un répéteur transmet les messages plus loin. Un room server garde les messages pour un groupe. La page choisit pour toi la version de MeshCore la plus récente. Le micrologiciel vient des versions officielles de MeshCore sur GitHub. Ce site transmet le fichier et n'y change rien.

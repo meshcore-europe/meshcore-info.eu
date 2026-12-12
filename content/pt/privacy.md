@@ -5,20 +5,24 @@ description: O que o meshcore-info.eu guarda sobre ti, o que pede a outros servi
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6c14cbde'
-  seeded: '2026-10-31'
+  source_hash: '418650f5'
+  seeded: '2026-12-12'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', 'd95a599e', '5577774a', '0162b1a7', 'd487d7f9', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '5c266ab2', '7bc756ee', '06869261', '187a6edc', '98a5b59f', 'cc58079c', '118f5506', '19a82552', 'fd1a0c4d', '9ec51846', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## O que este site não faz {#not}
 
-- Não corre scripts de análise, estatísticas ou rastreio, nossos ou de terceiros.
-- Carrega as fontes, os estilos e os scripts apenas deste site. Não há
-  vídeos incorporados de outros sites, nem botões de redes sociais, nem anúncios.
-- Não tem contas nem comentários. Os dois formulários do site, o gerador
-  de chaves e o seletor de canais, não nos enviam nada.
+- Não corre scripts de análise, estatísticas ou rastreio, sejam nossos ou de terceiros.
+- Carrega as fontes, os estilos e os scripts só a partir deste site. Não há
+  vídeos incorporados de outros sites, botões de redes sociais nem anúncios.
+- Não tem contas nem comentários. O gerador de chaves, a consola série e a
+  pesquisa por código postal em Grupos locais correm no teu browser: o que
+  escreves aí fica no teu dispositivo.
+- O formulário em Encontros não nos envia nada. Abre uma issue no GitHub com
+  as tuas respostas preenchidas, e o GitHub só as recebe quando submetes essa
+  issue.
 
 ## O que fica no teu browser {#browser}
 
@@ -28,14 +32,14 @@ definido em meshcore-info.eu e nos seus subdomínios. Assim, cada página abre c
 O cookie guarda apenas essa palavra. Se nunca escolheres, o site não define nenhum cookie.
 Para o remover, apaga os dados do site no teu browser.
 
-A página inicial também regista, neste separador, que já viste o filme de abertura.
-Assim, uma segunda visita no mesmo separador abre logo no conteúdo. Esse registo
-desaparece quando fechas o separador.
+A página inicial também se lembra, só para este separador, de que já viste o filme de abertura.
+Assim, numa segunda visita no mesmo separador, vais diretamente para o conteúdo. Essa nota desaparece quando
+fechas o separador.
 
 Numa página com uma lista de verificação, como a
-[lista de verificação de instalação](/repeater-guide/#checklist), o teu browser guarda os
-itens que marcaste. Assim, continuam marcados quando voltas. Ficam no
-teu dispositivo até os desmarcares.
+[lista de verificação do repetidor](/guides/repeater-checklist/), o teu browser
+guarda os itens que marcaste, por isso continuam marcados quando voltares. Ficam
+no teu dispositivo até os desmarcares.
 
 A página inicial lê as línguas preferidas do teu browser e abre a
 versão do site na língua correspondente. Essa verificação corre no teu browser e
@@ -46,10 +50,10 @@ Para a remover, apaga os dados do site no teu browser.
 
 ## O que o site pede a outros servidores {#requests}
 
-A página inicial e a página Rede mostram números em tempo real de
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu). Esse servidor é gerido pelo
-mesmo grupo de voluntários. A página Encontrar canais pede a esse servidor os canais do
-país que escolhes. Cada pedido leva o teu endereço IP, o nome e a versão do teu
+A página inicial e a página Rede mostram números em direto de
+[meshcore-analyzer.eu](https://meshcore-analyzer.eu), gerido pelo mesmo grupo de
+voluntários. A página Encontrar canais pede a esse servidor os canais do
+país que escolhes. Cada pedido inclui o teu endereço IP, o nome e a versão do teu
 browser (o user agent) e, em Encontrar canais, o país que escolheste. Nenhuma
 outra página contacta outro servidor.
 
@@ -61,6 +65,15 @@ o endereço da página e o user agent do teu browser, como em qualquer
 servidor web. A [política de privacidade](https://www.cloudflare.com/privacypolicy/)
 da Cloudflare descreve como trata esses dados. A Cloudflare também pede ao teu browser
 que lhe comunique as ligações falhadas, para poder detetar falhas de serviço.
+
+Algumas páginas também existem numa língua regional. Nessas páginas,
+o site pergunta ao nosso fornecedor de alojamento de que país e região vem o teu pedido,
+para te poder oferecer essa língua. O fornecedor deduz isso a partir do teu endereço IP.
+Nada é guardado nem registado. Depois de escolheres uma língua, o site deixa
+de perguntar.
+
+O flasher vai buscar o ficheiro de firmware da tua placa através deste site,
+às versões publicadas do MeshCore no GitHub. O GitHub vê o nosso servidor, não te vê a ti.
 
 Os voluntários que gerem este site não ativam a análise web da Cloudflare
 e não têm acesso a registos de visitantes individuais.

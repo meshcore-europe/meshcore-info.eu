@@ -2,41 +2,30 @@
 title: Aanbevolen instellingen
 layout: settings
 lead: De radiopreset in jouw omgeving, en de instellingen die je buren hebben aangepast. Kies je land, stel de preset in en kopieer de commando's.
-description: De MeshCore-radiopreset per gebied in Europa, en de instellingen voor repeaters en companions die lokale groepen anders hebben ingesteld dan de standaard, met de commando's.
+description: De MeshCore-radiopreset per gebied in Europa, de regio's daarvan, en de repeater- en companion-instellingen die lokale groepen hebben aangepast, met de commando's.
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '984cea33'
-  seeded: '2026-11-21'
-  fields: {title: 'cfb32983', lead: 'f3f16725', description: 'cb15acd3'}
-  sections: ['39848942', 'a90932af']
-  blocks: ['8c9e88ea', '50ac6063', '85c2203d', '15f91217', 'bdf5fa4e', '7d5318e9', '69d8e70b', '28f83120', 'fe27027b']
+  source_hash: '2c23f83a'
+  seeded: '2026-12-12'
+  fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
+  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
-Elk gebied hieronder heeft een eigen radiopreset, of past een paar standaardwaarden
-van MeshCore aan. Alles wat er niet staat, blijft op de standaardwaarde. Je past
-dus alleen aan wat jouw gebied heeft aangepast. Een repeater stuurt berichten door
-voor iedereen. Een companion is de node waarmee jij berichten verstuurt. Je koppelt
-hem via Bluetooth of USB aan je telefoon of laptop, of hij heeft een eigen scherm.
+Elk gebied hieronder gebruikt een eigen radiopreset, of wijzigt een paar standaardinstellingen van MeshCore. Alles wat er niet bij staat, blijft op de standaardwaarde, dus je wijzigt alleen wat jouw gebied heeft gewijzigd. Een repeater geeft berichten door voor iedereen. Een companion is de node waarmee je berichten stuurt: gekoppeld aan je telefoon of laptop via Bluetooth of USB, of met een eigen scherm.
 
-In de [repeatergids](/repeater-guide/#config) lees je hoe je bij de opdrachtregel
-van je repeater komt. In de [seriële console](/firmware/console/) op deze site typ
-je zelf commando's. Onder elk gebied kun je de instellingen ook via USB versturen.
-De gids noemt ook de [wettelijke grenzen](/repeater-guide/#legal) op 868 MHz.
+De [repeatergids](/repeater-guide/#config) laat zien hoe je de opdrachtregel van je repeater bereikt. Op de [seriële console](/firmware/console/) van deze site typ je zelf commando's. Onder elk onderdeel kun je de instellingen daarvan ook via USB versturen. Bekijk ook de [wettelijke grenzen](/repeater-guide/#legal) op 868 MHz.
 
 ## Houd het verkeer laag {#traffic}
 
-Deze instellingen gelden voor elk gebied. Elke repeater stuurt elk flood-bericht
-door dat hij ontvangt. Eén bericht van jou kost één uitzending, plus één voor elke
-repeater die het ontvangt. Met de duty cycle van 10% kan een repeater ongeveer 680
-pakketten per uur versturen. Iedereen in de buurt deelt dat aantal. Een bericht dat
-verder reist dan nodig, verbruikt daar een deel van.
+Deze instellingen gelden voor elk gebied. Elke repeater geeft elk flood-bericht door dat hij hoort. Eén bericht van jou kost één uitzending, plus één voor elke repeater die het hoort. Bij een duty cycle van 10% kan een repeater ongeveer 680 pakketten per uur sturen. Iedereen in de buurt deelt dat aantal. Een bericht dat verder reist dan nodig, gebruikt daar een deel van op.
 
 **Stuur naar de kleinste regio waarmee je de mensen bereikt aan wie je schrijft.**
 Regio's vallen binnen elkaar: een land, een provincie, een lokale groep, elk met een
 eigen code, zoals `nl`, `nl-ov` en `nl-ov-zwo`. Een bericht voor `nl-ov-zwo` blijft
-bij de repeaters in die groep. Een repeater stuurt alleen de regio's door die hij
-zelf heeft. Heeft hij `nl`, dan stuurt hij `nl-ov` nog niet door. Zet elke repeater
+bij de repeaters in die groep. Een repeater geeft alleen de regio's door die hij
+zelf heeft. Heeft hij `nl`, dan geeft hij `nl-ov` nog niet door. Zet elke repeater
 in elke regio die hij bedient, en alleen in die regio's. Je [lokale groep](/community/)
 weet welke dat zijn.
 
@@ -45,8 +34,8 @@ vlak bij een ander land kan ook de regio van dat land hebben, zoals `fr` aan de
 Duitse kant van de Rijn. Hij geeft berichten voor die regio dan door over de grens.
 Spreek dit eerst af met de groep aan de andere kant.
 
-**Beperk wat je repeater doorstuurt.** Met twee instellingen houd je verkeer dat
-niet ver hoeft te reizen dicht bij huis:
+**Beperk wat je repeater doorgeeft.** Met deze instellingen blijft verkeer
+dat niet ver hoeft te reizen dicht bij huis:
 
 ```text
 set flood.max.advert 3
@@ -56,3 +45,51 @@ set flood.max.unscoped 1
 - `flood.max.advert 3`: adverts, waarmee een node zich bij de mesh meldt,
   reizen hooguit 3 hops.
 - `flood.max.unscoped 1`: een bericht zonder regio gaat via hooguit één repeater.
+
+**Kijk wat adverts kosten.** In de mesh van Montreal was meer dan 1 op de 6 pakketten
+een advert: 188.927 van de 1.051.112 in 30 dagen, geteld op 20 september 2026.
+De beheerders daar adviseren nu
+[minder adverts en een lagere hoplimiet](https://lora.reseaulibre.ca/news/2026/09/25/please-limit-adverts-loops-and-floods/).
+Die waarden gelden voor Montreal. Heeft jouw gebied deze instellingen aangepast, dan
+staan de waarden van jouw gebied in de lijst hieronder.
+
+## Snellere preset of minder verkeer? {#faster}
+
+Op een drukke mesh botsen pakketten en raken berichten kwijt. Sommige groepen stappen dan
+over op een snellere preset. Met een lagere spreading factor (SF) is elk pakket korter in de lucht,
+maar het bereik is iets kleiner.
+
+De Nederlandse community mat dit van 6 tot en met 8 maart 2026, met 138 nodeparen
+van 24 beheerders. Hun
+[SF-testrapport](https://assets.woodwar.com/meshcore_sf_test_report.pdf)
+(PDF) kwam tot deze uitkomsten:
+
+- Op dezelfde paren bereikte op SF8 33,5% van de traces de andere kant, op
+  SF7 59,6% en op SF6 51,5%.
+- Volgens de schatting in het rapport is SF7 3 dB minder gevoelig dan SF8.
+- Drukte op de mesh was de belangrijkste oorzaak van mislukte traces. De spreading factor
+  kwam op de tweede plaats.
+
+In die mesh wogen de kortere pakketten op tegen de 3 dB. Nederland gebruikt nu
+SF7, en [Dutch MeshCore](https://settings.dutchmeshcore.nl/en/) beschrijft de
+instellingen stap voor stap.
+
+Portugal koos in oktober 2025 voor SF7 op 868 MHz. De Portugese
+[studie](https://www.meshcore.pt/en/docs/articles/estudo868) berekent hoelang
+elk pakket in de lucht is. Het
+[vervolgartikel](https://www.meshcore.pt/en/docs/articles/lora-mesh-fundamentals)
+laat zien waarom een smal kanaal op 869.618 MHz uit de buurt blijft van LoRaWAN,
+een netwerk dat veel sensoren gebruiken.
+
+Op 14 november 2026 testten groepen in Hamburg en Kiel SF7, en de MeshCore
+Analyzer deed de metingen. Observers die overstapten op SF7, waren minder lang bezig met ontvangen.
+Het aandeel verbindingen dat standhield, bleef binnen de spreiding van gewone dagen.
+De [resultaten](https://meshcore-analyzer.eu/#sf7-hamburg-results) staan in het Duits.
+De repeaterbeheerders van HanseMesh stemden daarna met 16 tegen 2 voor SF7. Hamburg en
+omgeving
+[gebruiken het sinds 6 december 2026](https://hansemesh.de/neues/sf7-umstellung-hamburg-6-dezember/).
+
+**Beperk eerst het verkeer.** De instellingen onder
+[houd het verkeer laag](#traffic) kosten geen bereik. Zet alle nodes in het
+gebied tegelijk over op een nieuwe preset: een node hoort alleen nodes op zijn eigen preset.
+Spreek dit af in je [lokale groep](/community/).

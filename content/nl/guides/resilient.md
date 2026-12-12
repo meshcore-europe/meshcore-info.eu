@@ -5,11 +5,11 @@ description: 'Floods en spam op een MeshCore-mesh: hoe je elke soort herkent, we
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '500188ff'
-  seeded: '2026-10-31'
+  source_hash: 'f3424fe8'
+  seeded: '2026-12-12'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', '133c764a', 'a3bb5172', 'f4cc9cad', 'ace7b1ee', '89651002', 'f4dfdf59', '764c832c', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', 'e862fb9b', '0046b51f', '25f34d1d', 'c3c3ea52', '853a0f1d', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'fb79c493', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', '537d0930', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', 'ace7b1ee', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
 ---
 
 Komen berichten laat of helemaal niet aan? Loopt Public vol met rommel? Dan
@@ -31,24 +31,24 @@ De instellingen in de tabellen volgen uit wat de firmware doet. Niet elke
 instelling heeft al een flood op een echte mesh gestopt.
 
 {{< callout type="warning" >}}
-Sommige instellingen op deze pagina vragen om de DMC-firmware. Standaard
-**MeshCore** 1.18.0 heeft regio's, de hoplimieten `flood.max.*`,
-lusdetectie en de duty cycle. Het pakketfilter, de regels waarmee je
-repeater rommel laat vallen, zit in de **DMC-firmware** van
-[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Dat geldt ook
-voor duty-cycle gating en het companionfilter. Deze pagina volgt de DMC
-1.18.0 dev-build `ecfb2d4` van 19 oktober 2026. Op de pagina over het
+Sommige instellingen op deze pagina werken alleen met de DMC-firmware. Standaard **MeshCore** 1.19.0
+heeft regio's, de hoplimieten `flood.max.*`, lusdetectie en de duty
+cycle. Het pakketfilter (de regels waarmee je repeater rommel weggooit) zit
+in de **DMC-firmware** van
+[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Dat geldt ook voor
+duty-cycle gating en het companion-filter. Deze pagina gaat uit van de DMC
+1.19.0.1 dev-build van 5 december 2026 (`99e4f96`). Op de pagina over het
 [pakketfilter](/guides/filter/#firmware) lees je waar je die haalt.
 {{< /callout >}}
 
 | Wat je ziet | Wat het is | Wat helpt |
 | --- | --- | --- |
-| Dag en nacht verzoeken van één node aan repeaters, en een mesh die dagenlang traag blijft | Een domotica-systeem of een bot die repeaters te vaak om hun status vraagt | `filter on`. Het pakketfilter laat dan 5 verzoeken per minuut door. Laat het de eigenaar weten. |
-| Elke minuut hetzelfde soort bericht op een kanaal | Een bot die te vaak post | [Blokkeer het kanaal](/guides/filter/#channel) of [rem de afzender af](/guides/filter/#sender). Laat het de eigenaar weten. |
-| Onleesbare berichten op Public en andere kanalen | Een node met kapotte firmware of verkeerde radio-instellingen | `filter malformed on` laat ze op Public vallen. Laat het de eigenaar weten. |
-| Om de paar minuten een advert van dezelfde node | Een node die te vaak adverts stuurt | `filter advert 24` laat van elke node één advert per dag door. `set flood.max.advert 3` houdt adverts binnen 3 hops. |
-| Berichten van ver weg, met regio's die hier niet horen | Een brug die meshes via internet koppelt | `set flood.max.unscoped 1`, en zet je repeater alleen in de [regio's die hij bedient](/guides/settings/#traffic). |
-| Hetzelfde bericht komt steeds opnieuw langs, met de ID van je repeater meer dan eens in het pad | Een repeater die pakketten aanpast en doorgeeft, waardoor ze rondzingen | Lusdetectie staat standaard op `minimal`. Met `set loop.detect moderate` valt een lus eerder weg. |
+| Verzoeken aan repeaters van één node, dag en nacht, en een mesh die dagenlang traag blijft | Een domoticasysteem of een bot die repeaters te vaak om hun status vraagt | `filter on`. Het pakketfilter laat dan 5 verzoeken per minuut door. Laat het de eigenaar weten. |
+| Elke minuut hetzelfde soort bericht op een kanaal | Een bot die te vaak berichten plaatst | [Blokkeer het kanaal](/guides/filter/#channel) of [rem de afzender af](/guides/filter/#sender). Laat het de eigenaar weten. |
+| Onleesbare berichten op Public en andere kanalen | Een node met kapotte firmware of verkeerde radio-instellingen | `filter malformed on` gooit ze op Public weg. Laat het de eigenaar weten. |
+| Om de paar minuten een advert van één node | Een node die ingesteld is om te vaak adverts te sturen | `filter advert 24` laat de advert van elke node één keer per dag door. `set flood.max.advert 3` houdt adverts binnen 3 hops. |
+| Berichten van ver weg, met regio's die hier niet thuishoren | Een brug die meshes via het internet verbindt | `set flood.max.unscoped 1`, en zet je repeater alleen in de [regio's die hij bedient](/guides/settings/#traffic). |
+| Hetzelfde bericht komt steeds opnieuw langs, met de ID van je repeater meer dan eens in het pad | Een repeater die pakketten verandert en doorgeeft, zodat ze rondjes draaien | Lusdetectie staat standaard op `minimal`. Met `set loop.detect moderate` gooit je repeater een lus eerder weg. |
 
 ## Floods met opzet {#purpose}
 
@@ -59,12 +59,12 @@ stopt geen enkele regel de flood op zichzelf.
 | Wat je ziet | Wat het is | Wat helpt |
 | --- | --- | --- |
 | Veel nieuwe nodes met willekeurige namen, elk met een nieuwe sleutel | Nep-adverts | `filter rate 04 5 60` laat 5 adverts per minuut door. `filter advert` helpt niet: elke advert komt van een [nieuwe sleutel](#forged). |
-| Berichten met onleesbare tekst van verzonnen afzenders, vaak met een datum van meer dan een jaar geleden | Kanaalspam | `filter malformed on` laat ze op Public vallen. `filter age 60` laat de oud gedateerde vallen op Public en op [bewaakte kanalen](/guides/filter/#settings). |
-| Tot 200 directe berichten per minuut aan nodes die niet bestaan, en geen ontvangstbevestigingen terug | Een flood van directe berichten | `filter rate 02 5 60`. Je app toont deze berichten niet, een observer wel. |
-| Salvo's verzoeken van één node aan tientallen andere | Verzoekspam | Met `filter on` laat het pakketfilter 5 verzoeken per minuut door. |
-| Een bericht komt 10 tot 20 minuten later terug, met bijna hetzelfde pad | Replay: een kopie die opnieuw verstuurd is | Een repeater onthoudt de laatste 160 pakketten die hij zag. Op een drukke mesh komt een latere kopie dus weer door. `filter age` laat een groepsbericht vallen dat ouder is dan jij toestaat. |
-| Berichten uit Public, opnieuw verstuurd onder een verzonnen afzender, soms met een oude datum | Echospam | `filter age 60`. `filter malformed on` laat ook een datum vallen die er meer dan een week naast zit. |
-| Om de paar seconden een bericht op meerdere kanalen, elk van een nieuwe naam, met gewone vragen | Een botgolf | `filter rate 05 10 60`, en [blokkeer de kanalen](/guides/filter/#channel) die jouw omgeving niet gebruikt. Elke naam is nieuw, dus de [afzenderregels](#forged) missen hem. |
+| Berichten met onleesbare tekst van verzonnen afzenders, vaak met een datum van meer dan een jaar geleden | Kanaalspam | `filter malformed on` gooit ze op Public weg. `filter age 60` gooit de berichten met een oude datum weg op Public en op [gevolgde kanalen](/guides/filter/#settings). Dat geldt ook voor berichten met een datum in de toekomst. |
+| Tot 200 directe berichten per minuut naar nodes die niet bestaan, en er komen geen ontvangstbevestigingen terug | Een flood van directe berichten | `filter rate 02 5 60`. Je app toont deze berichten niet. Een observer wel. |
+| Plotselinge reeksen verzoeken van één node naar tientallen andere | Verzoekspam | Met `filter on` laat het pakketfilter 5 verzoeken per minuut door. |
+| Een bericht komt 10 tot 20 minuten later terug, met bijna hetzelfde pad | Replay: een kopie die opnieuw is verstuurd | Een repeater onthoudt de laatste 160 pakketten die hij heeft gezien. Op een drukke mesh komt een latere kopie dus weer door. `filter age` gooit een groepsbericht weg dat ouder is dan jij toestaat. |
+| Berichten uit Public, opnieuw verstuurd onder een verzonnen afzender, soms met een oude datum | Echospam | `filter age 60`. `filter malformed on` gooit ook berichten weg met een datum die meer dan een week afwijkt. |
+| Om de paar seconden een bericht op meerdere kanalen, elk van een nieuwe naam, met gewone vragen | Een botgolf | `filter rate 05 10 60`, en [blokkeer de kanalen](/guides/filter/#channel) die je omgeving niet gebruikt. Elke naam is nieuw, dus de [regels voor afzenders](#forged) vangen hem niet. |
 
 ## Wat gewerkt heeft {#worked}
 
@@ -106,7 +106,7 @@ kanaalblokkades, regio's en de duty cycle blijven werken.
 
 ## Instellingen voor elke flood {#always}
 
-Deze werken, welke flood de mesh ook treft:
+Deze instellingen helpen alles wat via flood door de mesh gaat:
 
 - **Duty cycle op 10%.** Je repeater zendt dan nooit meer dan de wet toestaat,
   wat er ook binnenkomt. De [repeatergids](/repeater-guide/#duty-cycle) legt
@@ -141,8 +141,11 @@ get dc.gate.status
 
 {{< dc-gate >}}
 
-Wat hiermee wegvalt, zie je niet in `filter stats`. Wordt de repeater weer
-rustig, dan komen de regio's terug, de binnenste eerst.
+Wat hij laat vallen, zie je niet in `filter stats`. Is de repeater weer rustig,
+dan komen de regio's terug, de binnenste eerst. Dat begint onder 25%: de
+drempel van 35% min een marge van 10. Je verandert ze met `set dc.gate.thresh`
+en `set dc.gate.hyst`. Houd de marge onder de drempel, anders komen de regio's
+nooit terug. Op een subband van 1% past een drempel van 10 tot 15 beter.
 
 ## Een flood zien {#see}
 
@@ -160,6 +163,9 @@ pad ging langs de minste echte repeaters. Die is dus het dichtst bij de
 afzender gehoord.
 
 {{< copies >}}
+
+In Nederland zie je op [MC Spam Detector](https://mc-spamdetector.nl/) of er
+nu een flood loopt. De site toont ook eerdere floods.
 
 Op je eigen repeater zie je met `filter stats` wat het pakketfilter liet
 vallen. `filter stats top` toont de eerste byte van de node-ID's achter de

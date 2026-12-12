@@ -5,30 +5,30 @@ description: 'Filter paketa u DMC firmveru za repetitore: šta odbacuje, gotova 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b07d39a8'
-  seeded: '2026-11-02'
+  source_hash: '55824168'
+  seeded: '2026-12-12'
   fields: {title: '20a3ef1f', lead: 'd948682d', description: 'a8c57a9f'}
-  sections: ['d06c9ddd', 'b1d9a8d1', '2dd3448d', 'ee64176e', 'a3cb880e', '09b568f0', 'a1a4fb68', '95fe64ae', 'dbac19c3', '05123b18', '3fa1bb28', 'e98b2285']
-  blocks: ['b6231504', 'c66e4d9a', 'c0502fb4', 'fa699506', 'f7008037', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '119fc5b9', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', 'f553d783', '1a83fda3', 'b6f87585', '64e2bbfa', 'dc79ca3a', '6ed9acff', 'd3701ccc', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', 'c7b214c1', 'e8da9f3e', '0742c6c4', '7f2f59ae', '2789fc6d', 'ae920329', '7dd6f173', 'e1ca9ac7', 'ac11c47b', 'ec7913ae']
+  sections: ['fe2409ef', '70a2e770', '2dd3448d', '05a62d20', 'a3cb880e', '09b568f0', 'a1a4fb68', '2895401e', 'e4a21f52', '0e401ce5', '7a1ae9b4', '7808ed96']
+  blocks: ['1731966e', 'e01bba5d', 'c0502fb4', 'fa699506', 'efb8021c', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '9556c44f', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', '6684b55e', 'b0047a6f', '1a83fda3', 'b6f87585', '64e2bbfa', '27ce4437', '18957994', '90b74594', '61f2e253', '6ed9acff', '8a076465', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', '0ac58cac', 'e8da9f3e', '902534f1', '55086c8e', 'affc1090', 'b082701f', 'ae920329', '7dd6f173', 'e1ca9ac7', 'a625650b', 'ec7913ae']
 ---
 
-Repetitor (čvor koji prosleđuje poruke) ponavlja sve što čuje.
-U opterećenoj mreži među tim ima i smeća. Neki bot objavljuje poruku svakog minuta. Neki čvor
-na svakih nekoliko minuta ponovo šalje svoj advert, pozdrav po kojem ga drugi pronalaze.
-Stižu i poruke koje su prešle pola zemlje. Svako ponavljanje oduzima
-vreme emitovanja svima oko tebe. Uz filter paketa tvoj repetitor odbacuje
-takav saobraćaj i ne prosleđuje ga. Da prvo saznaš šta preplavljuje tvoju mrežu
-i šta još pomaže osim filtera, pogledaj
-[Kako da mreža bude otpornija](/guides/resilient/).
+Repetitor (čvor koji prosleđuje poruke dalje) ponavlja sve što čuje.
+Na zauzetoj mesh mreži među tim ima i smeća. Neki bot šalje poruku svakog minuta. Jedan čvor ponovo šalje
+svoj advert, pozdrav po kome ga drugi pronalaze, na svakih nekoliko minuta.
+Stižu poruke koje su prešle pola zemlje. Svako ponavljanje oduzima
+vreme u etru svima oko tebe. Filterom paketa tvoj repetitor odbacuje
+taj saobraćaj umesto da ga prosledi. Kako da prvo otkriješ šta preplavljuje tvoju mesh mrežu
+i šta pomaže pored filtera, pročitaj u vodiču
+[Učini mesh mrežu otpornom](/guides/resilient/).
 
 {{< callout type="warning" >}}
-Filter paketa je deo **DMC firmvera za repetitore**, verzije
-[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore) za repetitore. Standardni
+Filter paketa je deo **DMC firmvera za repetitor**, verzije za repetitor iz projekta
+[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Standardni
 MeshCore nema filter paketa. Ima `region denyf *` i
 `set flood.max.unscoped`, opisane na stranici [CLI komande](/guides/cli/). Ovaj
-vodič prati dev verziju 1.18.0 `ecfb2d4` od 19. oktobra 2026. Stabilna
-verzija 1.17.1 ima samo filtere za hopove, učestalost, kanale, hash i neispravne poruke.
-Nema ni dry-run.
+vodič prati dev build 1.19.0.1 od 5. decembra 2026. (`99e4f96`). Stabilni
+build 1.19.0 nema `filter snr`, nema `filter allow` i nema privatne
+kanale na listi praćenja.
 {{< /callout >}}
 
 ## Šta filter radi {#what}
@@ -38,14 +38,17 @@ svim čvorovima u dometu). Nikad ne dira ono što tvoj repetitor sam šalje,
 niti pakete koji poznatom rutom idu do jednog čvora. Prolaze i direktne poruke
 i zahtevi od tvojih kontakata i ka njima. Filter može da odbaci:
 
-- pakete koji su već prošli kroz onoliko repetitora (hopova) koliko dozvoljavaš,
-  posebno za svaki tip paketa;
-- više paketa jednog tipa u minutu nego što dozvoljavaš;
+- pakete koji su već prošli onoliko repetitora (hopova) koliko dozvoliš, po
+  tipu paketa;
+- više paketa jednog tipa u minutu nego što dozvoliš;
 - advert čvora koji je već poslao advert u poslednjih nekoliko sati;
+- flood pakete koje je primio preslabo da bi bili bitni;
 - poruke na kanalu koji blokiraš;
-- sve što je prošlo kroz jedan repetitor koji blokiraš;
-- grupne poruke jednog pošiljaoca ili s jednom rečju, ili samo deo njih;
-- grupne poruke koje su neispravne ili starije nego što dozvoljavaš.
+- sve što je stiglo preko jednog repetitora koji blokiraš;
+- grupne poruke jednog pošiljaoca ili sa određenom reči ili šablonom, ili
+  samo neke od njih;
+- grupne poruke koje su oštećene ili imaju datum dalje u prošlosti ili
+  budućnosti nego što dozvoliš.
 
 Filter je **isključen** dok ga ne uključiš. Podešavaš ga komandama. Možeš da ih
 ukucaš preko USB-a u [serijskoj konzoli](/firmware/console/) na ovom sajtu. Možeš i da ih
@@ -60,8 +63,8 @@ firmver iz vodiča [MQTT na tvom observeru](/guides/mqtt/) ima isti filter.
 
 ## Prvo isprobaj {#dryrun}
 
-U dry-run režimu filter broji svaki paket koji bi odbacio, ali ga ipak
-prosleđuje. Tako možeš da odmeriš podešavanje pre nego što filter išta odbaci:
+U probnom režimu (dry-run) filter broji svaki paket koji bi odbacio, ali ga ipak
+prosleđuje. Ovako isprobaj podešavanje pre nego što filter išta odbaci:
 
 ```text
 filter on
@@ -123,8 +126,14 @@ restarta prolazi po jedan advert svakog čvora. Dokumentacija firmvera ovde navo
 filter channel add #bot
 ```
 
-Tvoj repetitor i dalje čuje kanal. Više ga ne prosleđuje drugim
-repetitorima i companion uređajima (čvorovima s kojih ljudi šalju poruke). Najviše 16 kanala.
+Tvoj repetitor i dalje čuje taj kanal. Više ga ne prosleđuje drugim
+repetitorima i companion čvorovima (čvorovima sa kojih ljudi šalju poruke). Najviše 16 kanala.
+Ime kanala počinje sa `#` ili glasi `Public`.
+
+Kanali dele heš od 1 bajta, pa oko 1 kanal od 256 ima isti heš kao
+`#bot`. Filter proverava i ključ kanala, pa ti drugi kanali i dalje
+prolaze. `filter channel add hash #bot` blokira samo po hešu i zato
+odbacuje i te druge kanale.
 
 ### Uspori jednog pošiljaoca {#sender}
 
@@ -135,15 +144,21 @@ filter watch add #test
 filter sender add Bob 60
 ```
 
-Bobove poruke na kanalu Public i na `#test` sada prolaze jednom u minutu, a
-ostale se odbacuju. Filter proverava ime u poruci, pa ga pošiljalac koji promeni ime
-zaobilazi.
+Bobove poruke na kanalu Public i na `#test` sada prolaze jednom u minutu. Ostale se odbacuju. Filter proverava ime u poruci, pa pošiljalac koji promeni ime prolazi kroz filter.
+
+Pravilo koje obuhvata previše, na primer `filter sender add *` za sve,
+može da izuzme jednog pošiljaoca:
+
+```text
+filter allow add PA1XYZ Public
+```
+
+PA1XYZ sada prolazi sva pravila za pošiljaoce i tekst na kanalu Public. Najviše 8 izuzetaka.
+Izostavi kanal da bi izuzetak važio za sve kanale koje pravila čitaju.
 
 ### Blokiraj jedan repetitor na putanji {#path}
 
-Kad smeće stiže kroz jedan repetitor, blokiraj njegov prefiks: prvi
-deo njegovog ID-a, u heksadecimalnom zapisu (hex). Za to ti treba dev verzija 1.18. Verzija 1.17.1
-nema filter putanje.
+Kad smeće stiže preko jednog repetitora, blokiraj njegov prefiks: prvi deo njegovog ID-a, u heksadecimalnom zapisu (hex).
 
 ```text
 filter path add a1b2
@@ -172,20 +187,22 @@ brojeve s nazivima iz firmvera, kao što su `TXT_MSG` i `GRP_TXT`:
 
 | Komanda | Šta radi | Početna vrednost |
 | --- | --- | --- |
-| `filter on` / `filter off` | Uključuje ili isključuje filter. | isključeno |
-| `filter dryrun on` / `off` | Broji odbacivanja, ali i dalje sve prosleđuje. | isključeno |
-| `filter hops <type> <max>` | Odbacuje tip paketa koji je već prošao kroz ovoliko repetitora, od 0 do 64. | 32 za grupne poruke, 8 za ostale |
-| `filter rate <type> <limit> <secs> [soft]` | Prosleđuje najviše `limit` paketa jednog tipa na svakih `secs` sekundi. Sa `soft` prosleđivanje postepeno opada od `soft` do `limit`. `0` isključuje ograničenje. | 20 na 60 s za direktne i grupne poruke, 10 za adverte, 5 za ostale |
-| `filter advert <hours>` | Propušta advert svakog čvora jednom na ovoliko sati, najviše 720. | 0 (isključeno) |
-| `filter channel add <#name>` | Prestaje da prosleđuje kanal. | nema |
-| `filter path add <hex>` | Odbacuje sve što je prošlo kroz repetitor s ovim prefiksom, od 2 do 8 hex cifara. | nema |
-| `filter sender add <name> [secs] [prob]` | Odbacuje grupne poruke pošiljaoca na kanalu Public i na praćenim kanalima. `Bot*` obuhvata svako ime koje počinje sa Bot. | nema |
-| `filter text add <word> [secs] [prob]` | Odbacuje grupne poruke koje sadrže reč, na kanalu Public i na praćenim kanalima. `^word` se poklapa samo na početku. | nema |
-| `filter watch add <#name>` | Pravila za pošiljaoce i tekst čitaju i ovaj kanal, a možeš da dodaš do 4 kanala. Public se uvek čita. | Public |
-| `filter malformed on` / `off` | Odbacuje Public poruke koje su prazne, neispravne ili s datumom koji odstupa više od nedelju dana (provera datuma čeka da sat bude podešen). | isključeno |
-| `filter age <minutes>` / `off` | Odbacuje grupne poruke starije od ove vrednosti, na kanalu Public i na praćenim kanalima, od 1 do 10080. | isključeno |
+| `filter on` / `filter off` | Uključuje ili isključuje filter. | isključen |
+| `filter dryrun on` / `off` | Broji odbacivanja, ali i dalje prosleđuje sve. | isključen |
+| `filter hops <type> <max>` | Odbacuje pakete tog tipa koji su već prošli kroz ovoliko repetitora, od 0 do 64. | 32 za grupne poruke, 8 za ostale |
+| `filter rate <type> <limit> <secs> [soft]` | Propušta najviše `limit` paketa jednog tipa na `secs` sekundi. Uz `soft`, propuštanje postepeno opada od `soft` do `limit`. `0` isključuje ograničenje. | 20 na 60 s za direktne i grupne poruke, 10 za adverte, 5 za ostale |
+| `filter advert <hours>` | Propušta advert svakog čvora jednom na ovoliko sati, najviše 720. `filter advert clear` briše evidenciju o čvorovima koji su već prošli. | 0 (isključeno) |
+| `filter snr <dB>` / `off` | Ne prosleđuje flood primljen sa odnosom signal/šum ispod ove vrednosti, od -30 do 20. | isključen |
+| `filter channel add <#name>` | Više ne prosleđuje taj kanal. `filter channel add hash <#name>` blokira svaki kanal sa istim hešom. | nijedan |
+| `filter path add <hex>` | Odbacuje sve što je stiglo preko repetitora sa ovim prefiksom, od 2 do 8 hex cifara. | nijedan |
+| `filter sender add <name> [secs] [prob]` | Odbacuje grupne poruke jednog pošiljaoca, na kanalu Public i kanalima na listi praćenja. `Bot*` obuhvata svako ime koje počinje sa Bot. | nijedan |
+| `filter text add <word> [secs] [prob]` | Odbacuje grupne poruke koje sadrže određenu reč, na kanalu Public i kanalima na listi praćenja. `^word` obuhvata reč samo na početku, `word$` samo na kraju. | nijedan |
+| `filter allow add <sender> [channel]` | Izuzima pošiljaoca iz svih pravila za pošiljaoce i tekst, najviše 8. | nijedan |
+| `filter watch add <#name>` | Pravila za pošiljaoce i tekst čitaju i ovaj kanal, najviše 4. Public se uvek čita. `filter watch add <name> <key>` dodaje privatni kanal po njegovom ključu, u hex zapisu. | Public |
+| `filter malformed on` / `off` | Odbacuje poruke na kanalu Public koje su prazne, oštećene ili im datum odstupa više od nedelju dana (provera datuma čeka da se podesi sat). | isključen |
+| `filter age <minutes>` / `off` | Odbacuje grupne poruke čiji datum odstupa više od ove vrednosti, unazad ili unapred, na kanalu Public i kanalima na listi praćenja, od 1 do 10080. | isključen |
 | `filter hash <bytes>` | Odbacuje pakete čiji je ID putanje kraći od ove vrednosti, od 1 do 3. | 1 |
-| `filter reset` | Vraća svako podešavanje na početnu vrednost. | |
+| `filter reset` | Vraća sva podešavanja na podrazumevane vrednosti. | |
 
 Svako `add` ima svoje `remove` i `list`, na primer `filter channel remove #bot`.
 U pravilima za pošiljaoce i tekst `secs` propušta jednu poruku na toliko sekundi.
@@ -193,12 +210,19 @@ U pravilima za pošiljaoce i tekst `secs` propušta jednu poruku na toliko sekun
 pravila za pošiljaoce i 8 pravila za tekst. Imena i reči razlikuju velika i mala slova. Ime ima najviše
 15 znakova, a reč najviše 23.
 
-Dva podešavanja odbacuju više nego što možda očekuješ:
+Ime ili reč može biti šablon. `[0-9]` odgovara jednoj cifri, `{2,4}` ponavlja
+ono što stoji ispred 2 do 4 puta, a `a|b` odgovara jednom ili drugom. `.{0,6}` odgovara
+najviše 6 bilo kojih znakova. Tako `Bot[0-9]{2,4}` hvata Bot12, Bot123 i Bot1234.
+Šablon ne sme da sadrži razmak: repetitor deli komandu na svakom razmaku.
+Za jedan razmak koristi `.{1}`, kao u `buy.{1}now`.
 
-- `filter hash 2` odbacuje skoro sav saobraćaj. Čvorovi podrazumevano šalju ID-ove putanje
-  od 1 bajta.
-- `filter age` se oslanja na sat tvog repetitora. Podesi ga sa `clock sync` iz
-  aplikacije, proveri ga sa `clock` i kreni s velikom rezervom: `filter age 60`.
+Ova podešavanja odbacuju više nego što očekuješ:
+
+- `filter hash 2` odbacuje skoro sav saobraćaj. Čvorovi podrazumevano šalju ID putanje od 1 bajta.
+- `filter age` se oslanja na sat tvog repetitora. Podesi ga komandom `clock sync` iz
+  aplikacije, proveri ga komandom `clock` i počni s izdašnom granicom: `filter age 60`. Repetitor
+  kom ne možeš da pristupiš može da preuzme vreme iz adverta koje čuje, uz
+  `clock mesh on`.
 
 Svako podešavanje ostaje sačuvano posle restarta.
 
@@ -211,10 +235,10 @@ Svako podešavanje ostaje sačuvano posle restarta.
 ```
 
 `filter stats <topic>` prikazuje detalje za jedno podešavanje. Teme su
-`hops`, `rate`, `channel`, `hash`, `malformed`, `advert`, `path`, `sender`,
-`text` i `age`. `filter stats top` prikazuje prvi bajt ID-ova čvorova
-koji stoje iza najviše odbacivanja. Mnogo čvorova ima isti taj bajt.
-`filter stats air` prikazuje vreme emitovanja koje je tvoj repetitor uštedeo jer ove
-pakete nije prosledio.
+`hops`, `rate`, `channel`, `hash`, `malformed`, `advert`, `snr`, `path`,
+`sender`, `text`, `allow` i `age`. `filter stats top` prikazuje prvi bajt ID-a čvorova
+koji su izazvali najviše odbacivanja. Taj bajt deli mnogo čvorova.
+`filter stats air` prikazuje koliko je vremena u etru tvoj repetitor uštedeo jer ove
+pakete nije prosledio dalje.
 
 Brojači ponovo kreću od 0 posle restarta i posle `clear stats`.

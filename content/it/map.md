@@ -2,15 +2,15 @@
 title: Mappe di copertura
 layout: map
 lead: Guarda fin dove arriva la mesh, dove si trovano i nodi e come viaggiano i messaggi. Queste mappe le gestiscono comunità di tutta Europa.
-description: Mappe MeshCore in tempo reale, mappe di copertura e analizzatori di pacchetti per l'Europa e per i singoli paesi.
+description: 'Mappe MeshCore in tempo reale, mappe di copertura e analizzatori di pacchetti per l''Europa e per paese: vedi i nodi vicino a te e fin dove arriva la mesh.'
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '24bfdf6b'
-  seeded: '2026-11-04'
-  fields: {title: '4b9f20a0', lead: 'fedb89bb', description: 'b5719f82'}
-  sections: ['24bfdf6b']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '70c417f2', '9fef7e16']
+  source_hash: '6063c41f'
+  seeded: '2026-12-12'
+  fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
+  sections: ['6063c41f']
+  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
 Un nodo compare su queste mappe quando il suo proprietario lo pubblica, oppure
@@ -28,7 +28,7 @@ Un percorso su una mappa ti sembra improbabile? Controlla 2 dei suoi nodi con
 Line of Sight nell'app MeshCore. La [guida ai ripetitori](/repeater-guide/#check-site)
 spiega come fare.
 
-Queste mappe hanno bisogno di internet, la mesh no. [Perché](/network/)
+Queste mappe hanno bisogno di internet, la mesh no. [La rete](/network/) spiega perché.
 
 Gestisci un ripetitore, cioè un nodo che inoltra i messaggi? Imposta la sua
 posizione con `set lat` e `set lon`, così le mappe possono collocarlo. La

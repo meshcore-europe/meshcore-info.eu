@@ -1,19 +1,22 @@
 ---
 title: Kas yra MeshCore?
 lead: MeshCore perduoda tekstines žinutes radijo bangomis, nuo mazgo iki mazgo. Jam nereikia nei interneto, nei abonemento.
-description: 'Kas yra MeshCore ir kas ne: mazgų tipai, maršrutizavimas, šifravimas ir 868 MHz juosta.'
-eyebrow: MeshCore v1.18.0
+description: MeshCore siunčia tekstines žinutes LoRa radijo ryšiu, nuo mazgo iki mazgo, be interneto ir be prenumeratos. Mazgų tipai, maršrutizavimas, šifravimas ir 868 MHz dažnių juosta.
+eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '70b86ac3'
-  seeded: '2026-11-11'
-  fields: {title: '06eda66b', lead: 'c0174569', description: 'c2255f49', eyebrow: '8610c822'}
-  sections: ['aa768ac3', '9e1e2d85', '0a55792c', 'c3de803d', '493b444f', '429f699c', 'f8008f48', 'd516c212', '0894fe81']
-  blocks: ['c3c9c568', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', 'd1df283f', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', 'd5a92bbf', 'b44d4637', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', '5d796ffb', '1a490368', 'f0dd237f', '053d85bc', '02f1fe2f', 'e6b5b258']
+  source_hash: 'd21293b4'
+  seeded: '2026-12-12'
+  fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
-MeshCore yra nemokama programinė įranga mažiems LoRa radijo įrenginiams. LoRa yra radijo technologija: ji perduoda nedaug duomenų toli ir naudoja labai mažai energijos. Radijo įrenginys su MeshCore vadinamas *mazgu*. Susiek jį su programėle telefone ar nešiojamajame kompiuteryje arba naudok jo paties ekraną ir klaviatūrą. Taip galėsi siųsti tekstą žmonėms, esantiems už kilometrų. Tarp tavęs ir jų nėra jokio bokšto, maršrutizatoriaus ar paslaugų teikėjo.
+MeshCore yra nemokama programinė įranga mažiems LoRa radijo įrenginiams. LoRa yra radijo technologija,
+kuri perduoda nedidelius duomenų kiekius dideliais atstumais ir naudoja labai mažai energijos. Radijo įrenginys, kuriame veikia MeshCore,
+vadinamas *mazgu*. Susietas su programėle tavo telefone ar nešiojamajame kompiuteryje arba su savo
+ekranu ir klaviatūra, jis siunčia tekstą žmonėms už kelių kilometrų. Tarp tavęs ir jų nėra jokio bokšto, maršrutizatoriaus ar paslaugų teikėjo.
 
 Programinės įrangos kodas yra atviras. Ji kuriama saugykloje [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore) pagal MIT licenciją.
 
@@ -55,7 +58,7 @@ Mesh tinklas niekam nepriklauso. Kiekvienas mazgas ir kiekvienas retransliatoriu
 
 ## 3 mazgų rūšys {#roles}
 
-Mazgo rūšį pasirenki, kai įrašai jam programinę įrangą. Tavo pirmasis mazgas yra kompanionas.
+Kokio tipo bus mazgas, pasirenki įrašydamas į jį programinę įrangą. Tavo pirmasis mazgas yra kompanionas.
 
 **Kompanionas.** Tai tavo asmeninis radijo įrenginys. Su MeshCore programėle telefone ar nešiojamajame kompiuteryje jį susieji per Bluetooth arba USB, o kai kurie kompanionai turi savo ekraną ir klaviatūrą. Programėlėje skaitai ir rašai žinutes. Kompanionas saugo tavo kontaktus ir kanalus, taip pat žinutes, atėjusias, kol programėlė nebuvo prijungta. Kitų žinučių kompanionas neperduoda.
 
@@ -67,9 +70,30 @@ Mazgo rūšį pasirenki, kai įrašai jam programinę įrangą. Tavo pirmasis ma
 
 Kiekvienas mazgas turi slaptąjį ir viešąjį raktą. Viešasis raktas yra mazgo tapatybė. Mazgas apie save praneša *skelbimu*: tai pasirašytas paketas su jo pavadinimu ir, jei nori, vieta. Žmogus atsiranda tavo kontaktuose, kai tave pasiekia vienas iš jo skelbimų arba kai nuskenuoji jo QR kodą. Programėlėje yra mygtukas, kuriuo išsiunti savo skelbimą.
 
-Pirmoji tavo žinutė kontaktui iškeliauja *užtvindymu*. Kiekvienas ją išgirdęs retransliatorius perduoda ją vieną kartą ir pakeliui prideda savo trumpą ID. Atsakymas parneša šį ID sąrašą atgal. Nuo tada tavo žinutės tam kontaktui keliauja įrašytu maršrutu, o siunčia tik jame esantys retransliatoriai. Kai maršrutas nutrūksta, programėlė vėl siunčia užtvindymu.
+Tavo pirmoji žinutė kontaktui išsiunčiama kaip *flood*. Kiekvienas ją išgirdęs retransliatorius
+ją persiunčia vieną kartą ir pakeliui prideda savo trumpą ID. Atsakymas
+parneša tą ID sąrašą atgal. Nuo tada tavo žinutės tam kontaktui
+keliauja įrašytu maršrutu ir jas siunčia tik tame maršrute esantys retransliatoriai. Kai maršrutas
+nutrūksta, programėlė vėl siunčia flood. Kiekviena kryptis turi savo maršrutą, todėl
+tavo žinutės ir atsakymai gali eiti per skirtingus retransliatorius.
 
-Kanalo žinutės neturi vieno adresato, todėl visada keliauja užtvindymu. Retransliatoriai įsimena, ką neseniai perdavė, ir atmeta kopijas, kurios dar kartą atkeliauja kitu maršrutu. Žinutė gali pereiti per iki 64 retransliatorių, o jei profilis naudoja 2 baitų ID, per iki 32.
+Gavėjas patvirtina kiekvieną tiesioginę žinutę. Per pirmąją žinutę patvirtinimas
+keliauja kartu su maršrutu ir grįžta flood būdu. Vėliau jis grįžta
+tuo pačiu maršrutu. Tavo programėlė pažymi, kad žinutė pristatyta, tik kai patvirtinimas
+pasiekia tave. Todėl kitas žmogus gali būti jau perskaitęs žinutę, o tavo programėlė vis dar
+laukia. Tokiu atveju patvirtinimas pasimetė arba grįžtantis signalas buvo per silpnas.
+
+Skelbimai maršrutizavime nedalyvauja. Retransliatoriai persiunčia flood paketus ir laikosi maršrutų,
+net neišgirdę nė vieno skelbimo. Skelbimas arba QR kodas tik įtraukia tave
+į kieno nors kontaktus. Tam žmogui reikia tavo viešojo rakto, kad galėtų atsiųsti tau tiesioginę žinutę.
+
+Žinutės kanalui neturi vieno adresato, todėl jos visada siunčiamos flood būdu. Niekas
+jų nepatvirtina: nematai, kas žinutę gavo, o mazgas už ryšio zonos ribų
+jos niekada nebegaus. Įrašus vėlesniam laikui saugo tik [kambario serveris](#roles).
+
+Retransliatoriai įsimena, ką neseniai persiuntė, ir atmeta kopijas, kurios vėl atkeliauja kitu
+maršrutu. Žinutė gali pereiti per daugiausia 64 retransliatorius arba per 32, jei profilis naudoja 2 baitų
+ID.
 
 ## Šifravimas ir privatumas {#encryption}
 
@@ -81,6 +105,10 @@ Kanalai šifruojami bendru raktu, todėl tai, kas gali juos skaityti, priklauso 
 - **Grotažymių kanalai**, tokie kaip `#utrecht`, raktą gauna iš savo pavadinimo. Prisijungti gali kiekvienas, kas žino pavadinimą, todėl laikyk juos irgi viešais.
 - **Privatūs kanalai** naudoja atsitiktinį raktą, kuriuo dalijiesi pats, pavyzdžiui, QR kodu.
 
+Siuntėjo vardas kanalo žinutėje yra paprastas tekstas. Niekas jo netikrina, todėl
+bet kas, turintis raktą, gali rašyti bet kokiu vardu. Tiesioginė žinutė pasirašoma
+siuntėjo raktu, todėl ten žinai, kas ją parašė.
+
 Skelbimai pasirašomi, bet nešifruojami. Tavo mazgo pavadinimą ir vietą, jei ja dalijiesi, mato visi, esantys ryšio zonoje. Rinkis pavadinimą, kuris neatskleidžia daugiau, nei nori.
 
 ## 868 MHz juosta Europoje {#band}
@@ -91,50 +119,61 @@ Visi vienos vietovės žmonės naudoja tą patį profilį, kitaip jų radijo įr
 
 ## Kam žmonės jį naudoja {#uses}
 
-- Ryšys žygiuose, jūroje ir festivaliuose, kur mobilusis tinklas
-  perkrautas arba jo nėra.
-- Atsarginis ryšio kanalas šeimai ar kaimynams, kai dingsta elektra ar
-  mobilusis ryšys.
-- Atsarginis ryšys vietos valdžios institucijoms, kai neveikia jų įprasti tinklai.
-- Vietiniai pokalbiai per radijo stotis, kurias žmonės turi patys.
-- Ryšys paieškos ir gelbėjimo komandai ten, kur nėra mobiliojo tinklo.
-  Bendruomenės programėlė MeshCore SAR (rasi ją [Projektuose](/projects/))
-  prideda žemėlapius ir bendrinamas buvimo vietas.
-- Nutolusios vietos patikra iš namų. Retransliatoriai ir jutiklių mazgai praneša
+- Ryšiui palaikyti žygiuose, jūroje ir festivaliuose, kur mobiliojo ryšio tinklas
+  perkrautas arba jo nėra. Tai veikia ir
+  [be retransliatoriaus](/guides/without-a-repeater/).
+- Atsarginiam kanalui šeimai ar kaimynams, kai dingsta elektra arba mobilusis ryšys.
+  2025 m. balandžio 28 d. Ispanijoje ir Portugalijoje dingo elektra, kai kur
+  net iki 20 valandų.
+- Atsarginiam ryšiui vietos valdžiai, kai sutrinka jos įprasti tinklai.
+  Amsterdame [Waag ir miestas](https://waag.org/en/project/nodenet/)
+  tai išbandė nuo 2025 m. gruodžio iki 2026 m. gegužės su 30 MeshCore mazgų,
+  kuriuos gyventojai laikė namuose.
+  Drentėje [saugumo regionas ir 2 įmonės](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/)
+  pastatė retransliatorių ant Hogersmildės televizijos bokšto, kad tai išbandytų.
+- Vietiniams pokalbiams per radijo stoteles, kurios priklauso patiems žmonėms.
+- Paieškos ir gelbėjimo komandos ryšiui ten, kur nėra mobiliojo ryšio tinklo.
+  MeshCore SAR, bendruomenės programėlė iš [Projektų](/projects/), prideda žemėlapius
+  ir bendrinamas buvimo vietas.
+- Nutolusios vietos patikrinimui iš namų. Retransliatoriai ir jutiklių mazgai praneša
   savo baterijos įtampą ir kitus rodmenis, kai jų paprašai.
-- Jutiklio stebėjimas. Jutiklio mazge veikia MeshCore matavimų programinė įranga.
-  Jis saugo savo baterijos įtampos istoriją. Prisijunk kaip administratorius, ir jis
-  įspės tave, kai baterija senka. Įspėjimus apie kitus rodmenis pridedi
+- Jutiklio stebėjimui. Jutiklio mazge veikia MeshCore matavimų programinė įranga.
+  Jis saugo savo baterijos įtampos istoriją. Prisijungęs kaip administratorius,
+  gausi įspėjimą, kai baterija senka. Įspėjimus kitiems rodmenims pridedi
   savo kodu.
-- Toli esančio įrenginio, pavyzdžiui, siurblio, įjungimas ir išjungimas. Šią
-  funkciją prie jutiklio programinės įrangos pridedi savo kodu.
-- Eksperimentai su radiju, antenomis, saulės energija ir atvirojo kodo programine įranga.
+- Ko nors toli esančio, pavyzdžiui, siurblio, įjungimui ir išjungimui. Tai pridedi
+  prie jutiklio programinės įrangos savo kodu.
+- Eksperimentams su radiju, antenomis, saulės energija ir atvirojo kodo programine įranga.
 
 Kai kurios valdžios institucijos kuria arba bando atsarginį ryšį MeshCore pagrindu. Šiuos pavyzdžius patikrinome 2026 m. lapkritį.
 
-- Ciklonas Gabrielle nutraukė visą ryšį Naujosios Zelandijos Tairāwhiti regione. 2025 m.
-  rugsėjį regiono ekstremaliųjų situacijų valdymo tarnyba paskelbė MeshCore
+- Ciklonas Gabrielle nutraukė visą ryšį Tairāwhiti regione, Naujojoje Zelandijoje. 2025 m.
+  rugsėjį regiono ekstremaliųjų situacijų valdymo tarnyba įvardijo MeshCore
   [vienu iš bent 6 atsarginių ryšio būdų](https://www.scoop.co.nz/stories/AK2509/S00669.htm).
   Tinklo pagrindui ji taip pat statė saulės energija maitinamus retransliatorius.
 - Vokietijos Bad Kisingeno apskritis
-  [MeshCore pagrindu kuria tekstinių žinučių tinklą](https://www.landkreis-badkissingen.de/wirtschaft/digitalisierung/kommunikationsnetze/index.html)
-  valdžios institucijoms, pagalbos tarnyboms ir svarbiems objektams. Pirmosios
-  jungiasi gaisrinės.
+  [kuria tekstinių žinučių tinklą MeshCore pagrindu](https://www.landkreis-badkissingen.de/wirtschaft/digitalisierung/kommunikationsnetze/index.html)
+  valdžios institucijoms, skubiosios pagalbos tarnyboms ir svarbiems objektams. Pirmosios
+  prisijungia gaisrinės.
 - Nyderlandų Hilversumo miesto taryba
   [34 balsais prieš 1 pritarė bandymui](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien)
   su retransliatoriumi ant rotušės bokšto. Savivaldybė
   [bandymą įvertins 2027 m. rudenį](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/).
-- Du Nyderlandų saugos regionai, atsakingi už reagavimą į krizes,
+- 2 Nyderlandų saugumo regionai, kurie organizuoja reagavimą į krizes,
   išbando MeshCore:
   [Pietų Limburgas](https://nos.nl/nieuwsuur/artikel/2607176-communicatie-hulpdiensten-valt-uit-bij-lange-stroomstoring-oplossing-niet-in-zicht)
   ir [Drentė](https://www.rtvdrenthe.nl/nieuws/18438486/hackerspace-drenthe-werkt-aan-een-noodnetwerk-voor-de-provincie).
-  Drentės teigimu, dar per anksti sakyti, kaip ar kada ji galėtų jį naudoti.
+  Drentė teigia, kad dar per anksti sakyti, kaip ar kada galėtų jį naudoti.
 - Dalfsene, taip pat Nyderlanduose, savanoriai
-  [kartu su savivaldybėmis vykdo bandomąjį projektą](https://noodnetoverijssel.nl/).
+  [vykdo bandomąjį projektą kartu su savivaldybėmis](https://noodnetoverijssel.nl/).
   Pirmiausia jie naudoja balso radijo ryšį, o MeshCore yra antrasis sluoksnis tekstinėms žinutėms.
 
 Ar mesh tinklas tavo apylinkėse veiks ekstremalioje situacijoje, niekas nežino.
 
 ## Iš kur gaunami duomenys {#data}
 
-Paieška [vietos grupių](/community/) puslapyje randa vietą pagal nemokamų [GeoNames](https://www.geonames.org/) vietovių ir pašto kodų sąrašų kopiją. Šiems sąrašams taikoma [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licencija. Kopija laikoma šioje svetainėje. Tavo paieška lieka tavo įrenginyje, o į GeoNames nekeliauja jokia užklausa.
+Paieška [vietos grupių](/community/) puslapyje vietovių ieško nemokamų vietovių ir pašto kodų sąrašų kopijoje iš [GeoNames](https://www.geonames.org/).
+Šie sąrašai platinami pagal licenciją
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Kopija saugoma
+šioje svetainėje. Tavo paieška niekada nepalieka tavo įrenginio, ir jokia užklausa nesiunčiama į
+GeoNames.

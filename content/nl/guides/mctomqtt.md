@@ -5,14 +5,20 @@ description: Draai meshcoretomqtt op een Raspberry Pi of een andere computer. Zo
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e0f7daa0'
-  seeded: '2026-10-31'
+  source_hash: '6ea21cd5'
+  seeded: '2026-12-12'
   fields: {title: 'fd2dd667', lead: 'fa0c29ce', description: 'ed719ece'}
-  sections: ['af5761f3', 'dca6b13e', '06316a22', '61b943e5', '55d5754a']
-  blocks: ['af5761f3', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', 'b3d5ca4d', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
+  sections: ['b9f2aee4', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
+  blocks: ['b9f2aee4', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
 ---
 
-Een repeater is een node die berichten doorgeeft. Je wilt het verkeer ervan op een MQTT-broker hebben: op je eigen broker voor een dashboard of een database, of op die van de [MeshCore Analyzer](https://meshcore-analyzer.eu/). Of je repeater heeft zelf geen Wi-Fi, maar er staat een Raspberry Pi of een server naast. [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), een tool uit de community, is de bridge: die verstuurt het verkeer vanaf die computer. Je repeater blijft doorgeven, want de bridge leest alleen wat de repeater via USB logt.
+Een repeater is een node die berichten doorgeeft. Je wilt het verkeer ervan op een MQTT-broker
+hebben: je eigen broker voor een dashboard of een database, of die van de
+[MeshCore Analyzer](https://meshcore-analyzer.eu/). Of je repeater heeft zelf geen
+wifi, maar er staat een Raspberry Pi of een server naast.
+[meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), een tool uit de community,
+is de brug: die stuurt het verkeer vanaf die computer door. Je repeater blijft
+berichten doorgeven, want de brug leest alleen wat de repeater via USB logt.
 
 ## Wat je nodig hebt {#need}
 
@@ -34,7 +40,7 @@ Sluit de repeater aan op de computer. Draai daarna op die computer het installat
 curl -fsSL https://raw.githubusercontent.com/Cisien/meshcoretomqtt/main/install.sh | sudo bash
 ```
 
-Het script installeert de bridge als service die met de computer meestart. Het vraagt ook naar welke brokers het moet versturen. De Analyzer staat niet in die lijst. Die voeg je toe in het configuratiebestand hieronder. Je eigen instellingen staan in `/etc/mctomqtt/config.d/99-user.toml`. Een update overschrijft dat bestand nooit.
+Het script installeert de brug als service die met de computer meestart. Het vraagt ook naar welke brokers het moet versturen. De Analyzer staat niet in die lijst. Die voeg je toe in het configuratiebestand hieronder. Je eigen instellingen staan in `/etc/mctomqtt/config.d/99-user.toml`. Een update overschrijft dat bestand nooit.
 
 ## Brokers {#brokers}
 

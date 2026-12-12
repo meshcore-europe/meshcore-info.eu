@@ -1,15 +1,15 @@
 ---
 title: Mitmachen
-lead: Freiwillige schreiben, prüfen und übersetzen diesen Leitfaden. Hier erfährst du, wie du helfen kannst, mit oder ohne GitHub-Konto.
+lead: Freiwillige schreiben, prüfen und übersetzen diese Website. So kannst du helfen, mit oder ohne GitHub-Konto.
 description: Trag deine Community, ein Gerät oder ein Projekt ein, prüf eine Übersetzung oder verbessere einen Leitfaden auf meshcore-info.eu.
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '1ae1bf12'
-  seeded: '2026-11-21'
-  fields: {title: '97b0c61b', lead: 'e9b40d4d', description: '3bd97cd2'}
-  sections: ['6e9d4b61', 'aca796d7', 'd4848d5b', '09da3428', '4b12bb2c', '645c82d3', 'c755b654']
-  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f2c726cd', '2e9d1fdd', 'b2a902ba', 'b15ce10b', '2be86888', '3db6cb63', '27956f26', 'a252a0ee', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
+  source_hash: '023909c7'
+  seeded: '2026-12-12'
+  fields: {title: '97b0c61b', lead: '676d9d91', description: '3bd97cd2'}
+  sections: ['6e9d4b61', '7b37f7d6', 'd4848d5b', '09da3428', '4b12bb2c', '645c82d3', 'c755b654']
+  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', '2be86888', '3db6cb63', '27956f26', 'a252a0ee', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
 ---
 
 Alles auf dieser Website liegt in einem öffentlichen
@@ -24,10 +24,10 @@ kümmert sich dann darum.
 
 ## Deine Community eintragen {#community}
 
-Du leitest eine lokale MeshCore-Gruppe, der jeder beitreten kann? Füll das
+Betreibst du eine lokale MeshCore-Gruppe, der jeder beitreten kann? Füll das
 [Community-Formular](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=add-community.yml)
-mit dem Namen, dem Gebiet und den öffentlichen Links aus. Nach der Aufnahme erscheint deine Gruppe
-in jeder Sprache auf der Seite [Lokale Gruppen](/community/).
+mit dem Namen, dem Gebiet und den öffentlichen Links aus. Sobald sie eingetragen ist,
+erscheint deine Gruppe in jeder Sprache auf der Seite [Lokale Gruppen](/community/).
 
 ## Ein Gerät oder ein Projekt vorschlagen {#device-project}
 
@@ -46,7 +46,7 @@ Die Übersetzungen liegen in einem eigenen Repository,
 musst du den Code der Website nie anfassen. Sprichst du eine der Sprachen
 gut, kannst du sie verbessern:
 
-1. Öffne die Seite und klick auf „Help improve this translation“. Damit öffnest du
+1. Öffne die Seite und klick auf „Hilf mit, diese Übersetzung zu verbessern“. Damit öffnest du
    die Datei auf GitHub, wo du sie im Browser bearbeiten kannst.
 2. Verbessere die Formulierungen. Lass Links, Code, Zahlen und Namen wie MeshCore
    genau so, wie sie sind.
@@ -79,9 +79,9 @@ steht, wie du auf deinem eigenen Computer an der Website arbeitest.
 
 ## Stand der Übersetzungen {#coverage}
 
-„Reviewed“ heißt: Ein Mensch hat die Übersetzung geprüft. „Machine“ heißt: maschinell übersetzt
-und noch nicht geprüft. „Outdated“ heißt: Der englische Text hat sich nach der Übersetzung geändert.
-„Missing“ heißt: Für die Seite gibt es noch keine Übersetzung.
+„Geprüft“ heißt: Ein Mensch hat die Übersetzung geprüft. „Maschinell“ heißt: maschinell übersetzt
+und noch nicht geprüft. „Veraltet“ heißt: Der englische Text hat sich nach der Übersetzung geändert.
+„Fehlt“ heißt: Für die Seite gibt es noch keine Übersetzung.
 
 {{< coverage >}}
 

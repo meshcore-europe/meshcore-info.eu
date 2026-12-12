@@ -1,23 +1,19 @@
 ---
 title: Repeater-Leitfaden
-lead: Ein hoch platzierter Repeater leitet Nachrichten für alle in seiner Umgebung weiter, über eine ganze Stadt oder ein ganzes Tal. Such dir einen Standort, versorge ihn mit Solarstrom, richte ihn ein und halte dich an die gesetzlichen Vorgaben.
+lead: Ein hoch platzierter Repeater gibt Nachrichten für alle in seiner Umgebung weiter, über eine ganze Stadt oder ein ganzes Tal. Such dir einen Standort, versorge ihn mit Solarstrom, richte ihn ein und halte dich an die gesetzlichen Vorgaben.
 description: 'Einen MeshCore-Repeater in Europa planen, mit Strom versorgen, konfigurieren und legal betreiben: Standortwahl, Solarauslegung, CLI-Einstellungen, Sendeleistung und Duty-Cycle-Grenzen bei 868 MHz.'
 eyebrow: 868 MHz · bis 500 mW · lizenzfrei
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd42ee2ac'
-  seeded: '2026-11-21'
+  source_hash: '3c01776d'
+  seeded: '2026-12-12'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['05ee477a', '938c518c', '824ab38e', '662ea23c', '70faf508', 'b9991666', '69d7162f', 'bf712994', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['20ac0371', 'ed2b1adf', '432543ee', '7af42c89', 'd0f7543a', '9ef3580f', '3476aef7', '1bab7bec', 'bbea9a0c', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '957ae975', '98874949', '96d1ebad', 'dbd9fa1f', 'aa06d32b', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', 'e7f16724', 'd2e34ff0', 'bb195cfc', '90338c64', '2b1d995b', '992bed82', '62eb1543', '210f1b66', 'e817b1f7', '63f961dc', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', 'f5cfb426', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', '8aac2b33', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '684c9f4f', 'ede40fa5', 'b295580f', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
-Repeater tragen das Mesh. Companions, also die Funkgeräte, mit denen du Nachrichten
-schreibst, leiten keine Nachrichten weiter. Ohne Repeater erreichst du deshalb nur
-die Leute in direkter Reichweite. Ein Repeater am richtigen Ort erweitert das Mesh
-für alle in seiner Umgebung. Dieser Leitfaden bezieht sich auf die MeshCore-Firmware
-v1.18.0.
+Repeater tragen das Mesh. Companions, also die Funkgeräte, mit denen du Nachrichten schreibst, geben keine Nachrichten weiter. Ohne Repeater erreichst du darum nur die Leute in direkter Reichweite. Ein Repeater am richtigen Ort erweitert das Mesh für alle in seiner Umgebung. Dieser Leitfaden bezieht sich auf die MeshCore-Firmware 1.19.0.
 
 Sprich vor dem Start mit deiner [lokalen Gruppe](/community/). Sie weiß, wo die
 Abdeckung fehlt, welches [Preset deine Gegend nutzt](/guides/settings/) und wie man
@@ -26,11 +22,10 @@ Nähe und sag Hallo in den öffentlichen oder lokalen [Kanälen](/guides/channel
 
 ## Brauchst du einen? {#need}
 
-Ein Repeater sendet jede Flood-Nachricht weiter, die er empfängt. Alle Repeater in
+Ein Repeater gibt jede Flood-Nachricht weiter, die er empfängt. Alle Repeater in
 Reichweite teilen sich dieselbe Sendezeit. Wo das Mesh dich schon erreicht, bringt
-ein weiterer Repeater mehr Verkehr und keine zusätzliche Abdeckung. Ein hoch
-platzierter Companion, etwa an einem Dachfenster oder auf dem Balkon, kann schon
-reichen.
+ein weiterer Repeater mehr Verkehr, aber keine Abdeckung. Ein hoch platzierter Companion,
+etwa am Dachbodenfenster oder auf dem Balkon, kann schon alles sein, was du brauchst.
 
 Stell einen Repeater dort auf, wo Abdeckung fehlt:
 
@@ -38,25 +33,45 @@ Stell einen Repeater dort auf, wo Abdeckung fehlt:
   solche, die dein Companion nicht empfängt.
 - Deine lokale Gruppe sagt, dass die Gegend einen braucht.
 
+Eine Karte zeigt, wo Repeater stehen, aber nicht, ob dein Companion sie erreicht.
+Prüf das, bevor du dich entscheidest:
+
+- **Knoten in der Nähe suchen.** Dieses Werkzeug in der MeshCore-App bittet die
+  Repeater in direkter Reichweite um eine Antwort. Es zeigt, wie gut dich jeder
+  einzelne hört. Dein Companion braucht dafür Firmware 1.10.0 oder neuer.
+- **Lauf die Gegend ab.** Nimm deinen Companion mit, pinge die Repeater an
+  und schick Testnachrichten. Wo sie nicht mehr durchkommen, fehlt die
+  Abdeckung.
+- **Verfolge eine Testnachricht.** Schick eine Nachricht in einem Kanal und schlag sie
+  in einem [Analyser](/map/) nach. Er zeigt, welche Repeater sie weitergegeben haben.
+
+In einer belebten Gegend hört dein Repeater viele andere. Dann kann eine niedrigere
+[Sendeleistung](#erp) reichen. Sie verhindert auch, dass dein Repeater weit entfernt
+zusätzlichen Verkehr erzeugt.
+
 ## Standort wählen {#site}
 
 Höhe schlägt Leistung. LoRa auf 868 MHz kommt bei freier Sichtlinie am weitesten.
 Hügel, Gebäude und dichte Bäume kosten weit mehr Reichweite, als ein paar
 zusätzliche Milliwatt zurückholen.
 
-- **Geh in die Höhe.** Ein Dach, ein Mast, ein hohes Gebäude oder ein Hügel
-  deckt weit mehr ab als eine Fensterbank. Schon ein paar Meter über den Dächern
-  ringsum helfen.
-- **Halte die Antenne frei.** Montiere sie über den Dachkanten, mit Abstand zu
-  Metall, Dachrinnen und anderen Antennen.
+- **Geh in die Höhe.** Ein Dach, ein Mast, ein hohes Gebäude oder ein Hügel deckt
+  weit mehr ab als eine Fensterbank. Schon ein paar Meter über den Dächern ringsum helfen.
+  Beispiele findest du bei den [Standorten von DTIS](https://www.dtis.io/locaties) in
+  den Niederlanden: 30 Repeater, 10 bis 208 m hoch. In Drenthe steht ein Repeater
+  auf dem [Fernsehturm bei Hoogersmilde](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/).
+- **Halte die Antenne frei.** Montier sie über den Dachkanten, weg von Metall,
+  Regenrinnen und anderen Antennen.
 - **Prüf die Sicht.** Werkzeuge wie [HeyWhatsThat](https://www.heywhatsthat.com/)
-  zeigen, was man von einem Standort aus sieht. Die MeshCore-App
+  zeigen, was von einem Standort aus sichtbar ist. Die MeshCore-App
   [berechnet, was ein Repeater dort erreichen kann](#check-site).
-- **Lass Freiraum.** Ein Funkpfad braucht freien Raum rund um die direkte Linie,
-  nicht nur die Linie selbst. Bei 868 MHz sind das in der Mitte eines 5 km langen
-  Pfads etwa 20 m rundherum. Auf 20 km sind es etwa 40 m.
-- **Frag um Erlaubnis.** Hol dir die Zustimmung des Eigentümers für Dach oder Mast
-  und vereinbare, wie du den Repeater für die Wartung erreichst.
+- **Lass Platz frei.** Ein Funkpfad braucht freien Raum rund um die direkte Linie,
+  nicht nur die Linie selbst. Bei 868 MHz sind das etwa 20 m rund um die
+  Mitte eines 5 km langen Pfads. Auf 20 km sind es etwa 40 m.
+- **Hol dir die Erlaubnis.** Lass dir Dach oder Mast vom Eigentümer genehmigen. Vereinbare,
+  wie du für die Wartung an den Repeater kommst. Schick ihm
+  [Ein Repeater auf deinem Gebäude](/guides/host-a-repeater/). Die Seite beantwortet seine
+  Fragen und enthält eine kurze Vereinbarung zum Unterschreiben.
 
 ### Standort in der App prüfen {#check-site}
 
@@ -74,8 +89,8 @@ Am Computer wählst du **Add Point** im Menü des Werkzeugs und gibst die Koordi
 
 Beide Werkzeuge gehen anfangs von einer Antennenhöhe von 5 m an deinem Standort aus. Stell deshalb in den Einstellungen des Werkzeugs die Höhe ein, die du planst. Antenna Coverage geht anfangs von einer Empfangsantenne auf 1 m aus. Ohne verbundenes Funkgerät startet Line of Sight mit 915 MHz: Stell in seinen Einstellungen die Frequenz deines [Presets](/guides/settings/) ein.
 
-Die Werkzeuge rechnen mit Höhendaten und testen dein Funkgerät nicht. Prüf Bäume und
-neue Gebäude selbst, nimm dann einen Companion mit an den Ort und schau, welche
+Die Werkzeuge rechnen mit Höhendaten und testen dein Funkgerät nicht. Prüf Bäume
+und neue Gebäude selbst. Geh dann mit einem Companion an den Ort und schau, welche
 Repeater er empfängt.
 
 ![Line of Sight in der MeshCore-App: das Gelände zwischen 2 Punkten und der Raum, den das Signal darüber braucht](/media/guides/line-of-sight.webp)
@@ -84,30 +99,35 @@ Repeater er empfängt.
 
 ## Hardware {#hardware}
 
-- **Board.** Wähl ein sparsames nRF52-Board wie das [Heltec T114](/devices/),
-  RAK WisBlock oder den SenseCAP Solar Node. ESP32-Boards brauchen mehr Strom (die
-  Geräteseite kennzeichnet sie mit High). Mit Solarstrom lassen sie sich deshalb
-  schwer betreiben.
-- **Antenne.** Nimm eine Antenne für 868 MHz und montiere sie senkrecht. Der
-  [Antennen-Leitfaden](/guides/antenna/) behandelt Typen, Stecker, Kabel und
-  Montage. Der Antennengewinn zählt zur gesetzlichen Leistungsgrenze, siehe
+- **Board.** Wähl ein sparsames nRF52-Board wie das
+  [Heltec T114](/devices/), RAK WisBlock oder den SenseCAP Solar Node. ESP32-Boards
+  brauchen mehr Strom (die Geräteseite markiert sie mit High). Das macht den
+  Betrieb mit Solarstrom schwierig.
+- **Antenne.** Nutze eine Antenne, die für 868 MHz gebaut ist, und montier sie senkrecht. Der
+  [Antennen-Ratgeber](/guides/antenna/) erklärt Typen, Stecker, Kabel und
+  Montage. Der Antennengewinn zählt zur gesetzlichen Leistungsgrenze. Siehe
   [Gesetzliche Grenzen](#legal).
-- **Kabel.** Halte das Koaxialkabel kurz oder nimm verlustarmes Kabel. Bei
-  868 MHz können ein paar Meter dünnes Kabel die Hälfte deiner Leistung schlucken.
-- **Gehäuse.** Nimm eine wetterfeste Box (IP65 oder besser) mit Kabelverschraubung
-  und einem Lüftungs- oder Ablaufloch gegen Kondenswasser. Sie sollte hell sein oder
-  einen Sonnenschutz haben. Akkus leiden unter Hitze und lassen sich unter dem
-  Gefrierpunkt nicht laden.
+- **Kabel.** Halte das Koaxialkabel kurz oder nutze verlustarmes Kabel. Bei 868 MHz
+  können ein paar Meter dünnes Kabel die Hälfte deiner Leistung kosten.
+- **Gehäuse.** Eine wetterfeste Box (IP65 oder besser) mit Kabelverschraubung,
+  einem Lüftungs- oder Ablaufloch gegen Kondenswasser und heller Farbe oder Sonnenschutz.
+  Akkus leiden unter Hitze und lassen sich unter dem Gefrierpunkt nicht laden.
 - **Blitz.** Eine Antenne auf dem Dach ist ein Ziel. Halte dich an die örtlichen
-  Regeln zur Erdung oder montiere sie so, dass ein Einschlag die Elektrik des
-  Gebäudes nicht erreicht.
+  Regeln zur Erdung oder montier sie dort, wo ein Einschlag die Leitungen
+  im Gebäude nicht erreicht.
+
+**Komplette Aufbauten ansehen.** Die tschechische Community listet
+[Repeater-Aufbauten](https://meshcore.cz/en:hardware:stavby) mit Teilen,
+Preisen und einer Einschätzung des Brandrisikos. Es sind Beispiele, und das Wiki hat sie
+nicht geprüft. Akkus können in Brand geraten: Bau nur dann selbst einen, wenn du dich mit
+Elektronik auskennst.
 
 ## Strom und Solarauslegung {#power}
 
 Ein Solar-Repeater muss die dunkelsten Wochen des Winters überstehen.
 Schalte zuerst den Stromsparmodus ein: Nach `powersaving on` schläft der Repeater
 zwischen den Paketen. Das funktioniert auf nRF52-Boards und auf ESP32-Boards,
-deren Firmware keine Bridge hat. Dimensioniere dann Akku und Solarmodul:
+deren Firmware keine Bridge hat. Dimensioniere dann Akku und Solarpanel:
 
 1. **Miss den Verbrauch.** Häng den konfigurierten Repeater für einen Tag an ein
    USB-Strommessgerät. Lies die verbrauchte Energie in Wattstunden (Wh) ab. Der
@@ -127,6 +147,42 @@ etwa 2 Ah nutzbare Kapazität bei 3,7 V. Liefert ein 1-W-Panel an deinem Standor
 laut PVGIS im Dezember 0,5 Wh pro Tag, brauchst du mindestens ein 2-W-Panel. Mit
 3 bis 5 W hast du Reserve für Wolken, Schnee und Alterung.
 
+### Panel neigen {#panel}
+
+Die Wintersonne steht tief, deshalb fängt ein flach liegendes Panel wenig Licht ein. Richte es
+nach Süden aus und neige es um 60 bis 70°. Schnee rutscht dann auch schneller ab.
+
+So viel liefert jedes Watt Panelleistung an einem durchschnittlichen Tag im Dezember:
+
+| Ort | Flach | 60° geneigt |
+| --- | --- | --- |
+| Rom | 1,34 Wh | 3,13 Wh |
+| München | 0,71 Wh | 1,85 Wh |
+| Amsterdam | 0,37 Wh | 1,08 Wh |
+| Stockholm | 0,08 Wh | 0,54 Wh |
+| Trondheim | 0,01 Wh | 0,08 Wh |
+| Tromsø | 0 Wh | 0 Wh |
+
+Berechnet mit PVGIS 5.2 für ein nach Süden ausgerichtetes Panel und 14 % Verluste. Bäume,
+Gebäude und Schnee senken diese Werte. Zuletzt geprüft: 3. Dezember 2026.
+
+**Im hohen Norden** bringt die Sonne einen Repeater nicht über den Winter. Bei
+Tromsø liefert sie im Dezember und Januar nichts, egal in welchem Winkel. Wähl einen
+Standort mit Netzstrom oder rechne damit, dass der Repeater ausfällt, bis die Sonne zurück ist.
+
+### Panel passend zum Board wählen {#panel-voltage}
+
+Zu hohe Spannung kann den Solareingang eines Boards zerstören. Prüf den Grenzwert deines Boards, bevor du ein Panel kaufst:
+
+- Die Basisplatine RAK19007 verträgt
+  [höchstens 5,5 V](https://docs.rakwireless.com/product-categories/wisblock/rak19007/datasheet/).
+- Für das Heltec T114 empfiehlt Heltec
+  [ein Panel mit etwa 5 V](https://heltec.org/project/mesh-node-t114/).
+- Das Heltec MeshSolar braucht ein Panel mit
+  [18 bis 24 V](https://resource.heltec.cn/download/MeshSolar/datasheet/MeshSolar_V1.0.0.pdf).
+
+Ein 12-V-Panel braucht einen passenden Laderegler zwischen Panel und Akku.
+
 ## Einrichten {#config}
 
 **Flashen.** Öffne den [Web-Flasher](https://flasher.meshcore.io) und wähl die
@@ -141,14 +197,15 @@ kannst auch jedes serielle Terminal mit 115200 Baud nutzen. Die wichtigsten Befe
 |---|---|
 | Admin-Passwort ändern | `password <new password>` |
 | Passwort für Gäste, die seinen Status lesen können | `set guest.password <password>` |
-| Namen geben | `set name <name>` |
-| Funk-Preset: Frequenz, Bandbreite, SF, CR (gilt nach Neustart) | `set radio 869.618,62.5,8,8` |
+| Passwort, um auch seine Sensoren zu lesen, ab 1.19 | `set ro.password <password>` |
+| Namen vergeben | `set name <name>` |
+| Funk-Preset: Frequenz, Bandbreite, SF, CR (wirkt nach Neustart) | `set radio 869.618,62.5,8,8` |
 | Duty-Cycle-Grenze in Prozent | `set dutycycle 10` |
 | Sendeleistung des Funkchips in dBm | `set tx <dBm>` |
 | Position, damit er auf Karten erscheint | `set lat <degrees>` und `set lon <degrees>` |
 | Kontaktdaten für andere Betreiber | `set owner.info <text>` |
 | Stunden zwischen Flood-Adverts, die das ganze Mesh hört | `set flood.advert.interval <hours>` |
-| Jetzt bekannt machen | `advert` |
+| Jetzt ankündigen | `advert` |
 | Neu starten | `reboot` |
 
 Das Standard-Admin-Passwort ist `password`. Wer sich damit anmeldet, wird Admin.
@@ -158,6 +215,21 @@ Das Gastpasswort ist anfangs leer. Dann kann sich jeder ohne Passwort als Gast
 anmelden und den Status und die Nachbarn des Repeaters abrufen. Jede Anfrage
 erzeugt Verkehr im Mesh. Leg ein Gastpasswort fest und gib es den Leuten, die es
 brauchen.
+
+Seit 1.19 kann ein Repeater zusätzlich ein Nur-Lese-Passwort haben. Wer sich damit
+anmeldet, liest auch die Sensoren des Repeaters, ändert aber nichts. Anfangs ist es
+leer, und solange kann es niemand nutzen. Die 3 Passwörter müssen sich voneinander
+unterscheiden.
+
+**Sende wenige Adverts.** Ein Repeater gibt auch ohne Adverts weiter. Seine Adverts
+bringen ihn nur in die Kontaktlisten anderer Leute. Ein Flood-Advert verbreitet sich wie
+eine erste Nachricht: Jeder Repeater, der es hört, sendet es erneut. Standardmäßig
+geht das über bis zu 8 Hops. Ein Repeater sendet standardmäßig alle 47 Stunden einen.
+Schalte ihn mit `set flood.advert.interval 0` ab, es sei denn, deine
+[lokale Gruppe](/community/) wünscht ihn. Behältst du ihn, sind 168 Stunden das längste
+Intervall. Ein Zero-Hop-Advert erreicht nur Knoten in direkter Reichweite und kostet
+eine Aussendung. Ein neuer Repeater sendet alle 2 Minuten einen, bis du eine Einstellung
+speicherst. Willst du sie behalten, stell `advert.interval` auf 60 bis 240 Minuten.
 
 **Namen wählen.** Benenne ihn so, wie deine lokale Gruppe ihre Repeater benennt.
 Ohne Gruppe schreib das Land, den Ort und einen kurzen Namen hinein, etwa
@@ -169,18 +241,19 @@ Werte des Presets deiner Gegend: [Empfohlene Einstellungen](/guides/settings/)
 listet sie pro Land auf.
 
 **Uhr stellen.** Ohne Uhrenmodul (RTC) verliert ein Repeater bei jedem Stromausfall
-die Uhrzeit und startet danach wieder im Mai 2024. Im Betrieb driftet seine Uhr außerdem: Sie
-geht immer weiter vor oder nach. Stell die Uhr deshalb ab und zu: Melde dich per Fernzugriff
-aus der App an und nutze `clock sync`, oder stell die Uhrzeit per USB ein. Mit
-einem RTC-Modul musst du das selten tun: Es behält die Uhrzeit auch bei Stromausfällen und
-driftet viel weniger. Die Firmware erkennt ein DS3231-, RV3028-, PCF8563- oder
+die Uhrzeit und fängt wieder bei Mai 2024 an. Im laufenden Betrieb driftet seine Uhr außerdem:
+Sie geht immer weiter vor oder nach. Stell die Uhr deshalb ab und zu: Melde dich
+in der App per Fernzugriff an und nutze `clock sync`, oder stell die Zeit per USB.
+Mit einem RTC-Modul musst du das selten tun: Es hält die Zeit auch bei Stromausfällen
+und driftet viel weniger. Die Firmware erkennt ein DS3231-, RV3028-, PCF8563- oder
 RX8130-Modul von selbst.
 
-**Ein Board mit GPS** stellt beides für dich ein. Nach `gps on` holt sich der
-Repeater alle 30 Minuten die Uhrzeit vom GPS. `gps setloc` kopiert seine Position
-in `lat` und `lon`. Das GPS verbraucht die ganze Zeit Strom, solange es eingeschaltet ist. Bei
-Solarbetrieb führst du `gps setloc` einmal am Standort aus und schaltest das GPS mit
-`gps off` ab. Die Uhr braucht danach wieder `clock sync`.
+**Ein Board mit GPS** stellt beides für dich ein. Nach `gps on` holt sich der Repeater
+alle 30 Minuten die Zeit vom GPS, und `gps setloc` überträgt seine Position in
+`lat` und `lon`. Das GPS verbraucht Strom, solange es eingeschaltet ist. Im Solarbetrieb
+führst du `gps setloc` einmal am Standort aus und schaltest das GPS mit `gps off` ab. Die
+Uhr musst du dann wieder mit `clock sync` stellen. Seit 1.19 weckt `gps period 1h` das GPS einmal
+pro Stunde, statt es dauerhaft eingeschaltet zu lassen.
 
 **Aus der Ferne verwalten.** Sobald er im Mesh ist, meldest du dich in der
 MeshCore-App mit dem Admin-Passwort an. Dort liest du seinen Status ab und nutzt
@@ -197,10 +270,10 @@ Die vollständige Befehlsliste steht in der
 
 ## Über Funk aktualisieren {#update}
 
-Hängt der Repeater erst oben, aktualisierst du ihn vom Boden aus. Melde dich in der
-MeshCore-App mit dem Admin-Passwort an, öffne seine Kommandozeile und gib
-`start ota` ein. Was dann passiert, hängt vom Board ab. Andere Boards antworten mit
-`Error`, die aktualisierst du per USB.
+Sobald der Repeater hoch oben hängt, aktualisierst du ihn vom Boden aus. Melde dich
+in der MeshCore-App mit dem Admin-Passwort an, öffne seine Kommandozeile und gib
+`start ota` ein. Unten folgen die Schritte für nRF52- und ESP32-Boards. Jedes andere Board antwortet mit `Error`:
+Aktualisiere es per USB.
 
 **nRF52-Boards** wie RAK, Heltec T114, Seeed XIAO und SenseCAP Solar:
 
@@ -222,11 +295,11 @@ Nach einem Update zeigt `ver` die Firmware-Version, die jetzt läuft.
 
 **ESP32-Boards** wie Heltec V3 und V4:
 
-1. Lade im Web-Flasher die **nicht zusammengeführte** `.bin` für dein Board
-   herunter: die Datei ohne „merged“ im Namen.
-2. Gib `start ota` ein. Der Repeater öffnet ein WiFi-Netz namens `MeshCore-OTA` und
-   antwortet mit der Adresse seiner Upload-Seite.
-3. Verbinde dich in WiFi-Reichweite mit Handy oder Laptop mit diesem Netz, öffne
+1. Lade aus dem Web-Flasher die **nicht zusammengeführte** `.bin`-Datei für dein Board herunter:
+   die Datei ohne "merged" im Namen.
+2. Gib `start ota` ein. Der Repeater öffnet ein WLAN namens `MeshCore-OTA`
+   und antwortet mit der Adresse seiner Upload-Seite.
+3. Verbinde in WLAN-Reichweite dein Handy oder deinen Laptop mit diesem Netz, öffne
    die Adresse und lade die Datei hoch.
 
 ## Gesetzliche Grenzen {#legal}

@@ -2,55 +2,54 @@
 title: Empfohlene Einstellungen
 layout: settings
 lead: Das Funk-Preset deiner Gegend und die Einstellungen, die deine Nachbarn geändert haben. Wähl dein Land, stell das Preset ein und kopier die Befehle.
-description: Das MeshCore-Funk-Preset für jede Gegend in Europa und die Repeater- und Companion-Einstellungen, die lokale Gruppen gegenüber den Standardwerten geändert haben, mit den Befehlen.
+description: Das MeshCore-Funk-Preset für jedes Gebiet in Europa, seine Regionen und die Repeater- und Companion-Einstellungen, die lokale Gruppen geändert haben, mit den Befehlen.
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '984cea33'
-  seeded: '2026-11-21'
-  fields: {title: 'cfb32983', lead: 'f3f16725', description: 'cb15acd3'}
-  sections: ['39848942', 'a90932af']
-  blocks: ['8c9e88ea', '50ac6063', '85c2203d', '15f91217', 'bdf5fa4e', '7d5318e9', '69d8e70b', '28f83120', 'fe27027b']
+  source_hash: '2c23f83a'
+  seeded: '2026-12-12'
+  fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
+  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
-Jede der folgenden Gegenden nutzt ihr eigenes Funk-Preset oder ändert einige
-Standardwerte von MeshCore. Alles, was nicht aufgeführt ist, bleibt beim
-Standardwert. Du änderst also nur, was deine Gegend geändert hat. Ein Repeater
-leitet Nachrichten für alle weiter. Ein Companion ist der Knoten, von dem aus du
-schreibst. Du koppelst ihn per Bluetooth oder USB mit deinem Handy oder Laptop,
-oder er hat einen eigenen Bildschirm.
+Jedes der folgenden Gebiete nutzt ein eigenes Funk-Preset oder ändert einige
+Standardwerte von MeshCore. Alles, was hier nicht steht, bleibt beim Standardwert,
+du änderst also nur, was dein Gebiet geändert hat. Ein Repeater gibt Nachrichten
+für alle weiter. Ein Companion ist der Knoten, von dem aus du Nachrichten
+schickst: per Bluetooth oder USB mit deinem Handy oder Laptop gekoppelt oder
+mit eigenem Bildschirm.
 
-Im [Repeater-Leitfaden](/repeater-guide/#config) steht, wie du auf die
-Kommandozeile deines Repeaters kommst. In der [seriellen Konsole](/firmware/console/)
-auf dieser Website tippst du Befehle selbst ein. Unter jeder Gegend kannst du
-ihre Einstellungen auch per USB senden. Der Leitfaden nennt außerdem die
-[gesetzlichen Grenzen](/repeater-guide/#legal) auf 868 MHz.
+Der [Repeater-Leitfaden](/repeater-guide/#config) zeigt, wie du die
+Kommandozeile deines Repeaters erreichst. In der [seriellen Konsole](/firmware/console/)
+auf dieser Website tippst du Befehle selbst ein. Unter jedem Bereich kannst du
+auch dessen Einstellungen per USB senden. Sieh dir außerdem die
+[gesetzlichen Grenzen](/repeater-guide/#legal) für 868 MHz an.
 
 ## Datenverkehr gering halten {#traffic}
 
-Diese Einstellungen gelten für jede Gegend. Jeder Repeater leitet jede
-Flood-Nachricht weiter, die er empfängt. Eine Nachricht von dir kostet eine
-Aussendung, plus eine für jeden Repeater, der sie empfängt. Bei 10 % Duty Cycle
-kann ein Repeater etwa 680 Pakete pro Stunde senden. Alle in seiner Umgebung
-teilen sich diese Zahl. Eine Nachricht, die weiter reist als nötig, verbraucht
-einen Teil davon.
+Diese Einstellungen gelten für jedes Gebiet. Jeder Repeater gibt jede Flood-Nachricht
+weiter, die er hört. Eine Nachricht von dir kostet eine Aussendung, dazu eine für
+jeden Repeater, der sie hört. Bei einem Duty Cycle von 10 % kann ein Repeater
+etwa 680 Pakete pro Stunde senden. Alle in seiner Umgebung teilen sich diese Zahl.
+Eine Nachricht, die weiter läuft als nötig, verbraucht einen Teil davon.
 
 **Sende an die kleinste Region, die deine Empfänger erreicht.**
 Regionen sind ineinander verschachtelt: ein Land, eine Provinz, eine lokale
 Gruppe. Jede hat einen eigenen Code, etwa `nl`, `nl-ov` und `nl-ov-zwo`. Eine
 Nachricht für `nl-ov-zwo` bleibt bei den Repeatern dieser Gruppe. Ein Repeater
-leitet nur die Regionen weiter, die er selbst führt. Führt er `nl`, leitet er
+gibt nur die Regionen weiter, die er selbst führt. Führt er `nl`, gibt er
 deshalb noch kein `nl-ov` weiter. Trag jeden Repeater in jede Region ein, die
 er bedient, und nur in diese. Welche das sind, weiß deine
 [lokale Gruppe](/community/).
 
 **In Grenznähe stimmst du die Regionen mit deinen Nachbarn ab.** Ein Repeater
 in der Nähe eines anderen Landes kann auch dessen Region führen, etwa `fr` auf der
-deutschen Seite des Rheins. Er leitet dann Nachrichten für diese Region über die
+deutschen Seite des Rheins. Er gibt dann Nachrichten für diese Region über die
 Grenze weiter. Sprich das vorher mit der Gruppe auf der anderen Seite ab.
 
-**Begrenze, was dein Repeater weiterleitet.** Mit zwei Einstellungen bleibt
-Datenverkehr, der nicht weit reisen muss, in der Nähe:
+**Begrenze, was dein Repeater weitergibt.** Mit diesen Einstellungen bleibt
+Datenverkehr, der nicht weit reisen muss, in deiner Nähe:
 
 ```text
 set flood.max.advert 3
@@ -61,3 +60,49 @@ set flood.max.unscoped 1
   macht, reisen höchstens 3 Hops weit.
 - `flood.max.unscoped 1`: Eine Nachricht ohne Region läuft höchstens durch
   einen Repeater.
+
+**Sieh dir an, was Adverts kosten.** Im Mesh von Montreal war mehr als 1 von 6 Paketen
+ein Advert: 188.927 von 1.051.112 in 30 Tagen, gezählt am 20. September 2026.
+Die Betreiber dort raten jetzt zu
+[weniger Adverts und einem niedrigeren Hop-Limit](https://lora.reseaulibre.ca/news/2026/09/25/please-limit-adverts-loops-and-floods/).
+Diese Werte gelten für Montreal. Hat deine Gegend diese Einstellungen geändert,
+stehen ihre eigenen Werte in der Liste unten.
+
+## Schnelleres Preset oder weniger Datenverkehr? {#faster}
+
+In einem stark genutzten Mesh stoßen Pakete zusammen und Nachrichten gehen verloren. Manche Gruppen wechseln dann zu einem schnelleren Preset. Ein niedrigerer Spreading Factor (SF) sendet jedes Paket in kürzerer Zeit. Dafür reicht er nicht ganz so weit.
+
+Die niederländische Community hat das vom 6. bis 8. März 2026 mit 138 Knotenpaaren
+von 24 Betreibern gemessen. Ihr
+[SF-Testbericht](https://assets.woodwar.com/meshcore_sf_test_report.pdf)
+(PDF) kam zu diesen Ergebnissen:
+
+- Bei denselben Paaren erreichten mit SF8 33,5 % der Traces die Gegenseite,
+  mit SF7 59,6 % und mit SF6 51,5 %.
+- Nach der Schätzung des Berichts hört SF7 3 dB schlechter als SF8.
+- Überlastung war die Hauptursache für fehlgeschlagene Traces. Der Spreading
+  Factor stand an zweiter Stelle.
+
+In diesem Mesh haben die kürzeren Pakete die 3 dB wettgemacht. Die Niederlande
+nutzen jetzt SF7, und [Dutch MeshCore](https://settings.dutchmeshcore.nl/en/) erklärt
+die Einstellungen Schritt für Schritt.
+
+Portugal hat sich im Oktober 2025 für SF7 auf 868 MHz entschieden. Seine
+[Studie](https://www.meshcore.pt/en/docs/articles/estudo868) berechnet die
+Zeit, die jedes Paket braucht. Die
+[Folgestudie](https://www.meshcore.pt/en/docs/articles/lora-mesh-fundamentals)
+zeigt, warum ein schmaler Kanal auf 869.618 MHz nicht mit LoRaWAN in die Quere
+kommt, einem Netz, das viele Sensoren nutzen.
+
+Gruppen in Hamburg und Kiel testeten am 14. November 2026 SF7, und der MeshCore
+Analyzer hat den Test gemessen. Observer, die auf SF7 umgestellt hatten, verbrachten weniger Zeit mit dem Empfang.
+Der Anteil der Verbindungen, die hielten, blieb innerhalb der Schwankung normaler Tage.
+Die [Ergebnisse](https://meshcore-analyzer.eu/#sf7-hamburg-results) gibt es auf Deutsch.
+Die Repeater-Betreiber von HanseMesh stimmten danach mit 16 zu 2 Stimmen für SF7. Hamburg und
+Umgebung
+[nutzen es seit dem 6. Dezember 2026](https://hansemesh.de/neues/sf7-umstellung-hamburg-6-dezember/).
+
+**Versuch es zuerst mit weniger Datenverkehr.** Die Einstellungen unter
+[Datenverkehr gering halten](#traffic) kosten keine Reichweite. Wechsle mit
+allen Knoten im Gebiet gleichzeitig auf ein neues Preset: Ein Knoten hört nur
+Knoten mit seinem eigenen Preset. Sprich das in deiner [lokalen Gruppe](/community/) ab.

@@ -2,19 +2,18 @@
 title: Začínáme
 lead: Od nové desky k první zprávě v mesh síti. Potřebuješ LoRa desku, počítač s Chrome nebo Edge a telefon nebo notebook pro aplikaci.
 description: Nahraj MeshCore z prohlížeče, spáruj aplikaci, vyber rádiové nastavení své oblasti, pošli první zprávu a připoj se k místnímu kanálu.
-eyebrow: 6 kroků · MeshCore v1.18.0
+eyebrow: 6 kroků · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '0490a311'
-  seeded: '2026-11-04'
-  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '4fa6fe1e'}
-  sections: ['16c3728c', '5b6d136a', 'df7a1665', '6da9fd7a', 'cb5fb72e', 'a1cf8b26', '1741ed35', '66d00206']
-  blocks: ['16c3728c', '2a70a7ed', '6f8e6f5f', '16c11d47', 'e90b7859', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', 'ae20cb8e', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '53276869', 'f25b16fa', '7c893ae2', '7f5927b4', '26e13713', '39a142cf', 'a786620c', '216897fa', '2d222782', 'a9755900', 'f081b357']
+  source_hash: '13b8196a'
+  seeded: '2026-12-12'
+  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '5e491269'}
+  sections: ['184d22f8', 'c5d171d2', 'df7a1665', '9031b58d', 'cb5fb72e', 'a1cf8b26', 'b5081d3f', '1890977a']
+  blocks: ['184d22f8', '2a70a7ed', '6f8e6f5f', '16c11d47', '4b1b3466', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', '83302cd7', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '2d51322a', 'f25b16fa', '7c893ae2', '7f5927b4', '237d5276', '39a142cf', 'a786620c', '216897fa', 'c28003fc', 'a9755900', 'f081b357']
 ---
 
-Tento postup vychází z firmwaru MeshCore v1.18.0 a oficiálních nástrojů
-z října 2026. Názvy nabídek v aplikaci se mohou mezi verzemi trochu lišit.
+Tyto kroky odpovídají firmwaru MeshCore 1.19.0 a oficiálním nástrojům ve stavu z října 2026. Názvy nabídek v aplikaci se mohou mezi verzemi trochu lišit.
 
 ## 1. Vyber zařízení {#device}
 
@@ -27,8 +26,8 @@ samostatně.
 Kup verzi pro 868 MHz. Přiložená anténa stačí. Jak ji zkontrolovat, najdeš
 v [průvodci anténami](/guides/antenna/).
 
-Na tvé desce teď běží Meshtastic? Nahráním MeshCore ho nahradíš a tyto dva
-systémy spolu nekomunikují.
+Běží teď na tvé desce Meshtastic? Nahráním MeshCore ho nahradíš a ty dva systémy spolu
+neumějí komunikovat.
 
 {{< callout type="warning" >}}
 Než rádio zapneš, připoj anténu. LoRa rádio, které vysílá bez antény, si
@@ -52,10 +51,11 @@ klíč svého companionu. Potom ho znovu naimportuj.
 
 ## 3. Nainstaluj aplikaci {#app}
 
-Oficiální aplikace MeshCore existuje pro Android, iOS, Windows a macOS.
+Oficiální aplikace MeshCore je k dispozici pro Android, iOS, Windows a macOS.
 Odkazy na všechny verze najdeš na [meshcore.io](https://meshcore.io). Na
-počítači můžeš použít i webovou aplikaci na [app.meshcore.nz](https://app.meshcore.nz),
-která běží v Chrome nebo Edge.
+počítači můžeš použít i webovou aplikaci na [app.meshcore.nz](https://app.meshcore.nz).
+Běží v Chrome nebo Edge. Na stránce [Aplikace MeshCore](/apps/) najdeš
+všechny verze a jejich cenu.
 
 ## 4. Spáruj svůj uzel {#pair}
 
@@ -90,21 +90,19 @@ preset proto nevyžaduje aktualizaci aplikace.
 ## 6. Pozdrav ostatní {#hello}
 
 1. **Ohlas se.** Pošli z aplikace *advert*. Advert typu „flood“ projde přes
-   repeatery (uzly, které zprávy předávají dál). Tak si tě může přidat každý
-   v mesh síti.
-   Companiony se nikdy neohlašují samy.
-2. **Najdi ostatní.** Lidé se objeví v tvých kontaktech, jakmile k tobě
-   dorazí jejich adverty. Repeatery ve výchozím nastavení posílají flood advert
-   každých 47 hodin. Naplnění seznamu tak může trvat 2 dny.
-3. **Pošli zprávu.** Otevři kontakt a napiš. První zpráva se šíří sítí jako
-   flood. Příjemce ti pošle zpět cestu, kterou zpráva prošla, a další zprávy
-   jdou touto cestou.
-4. **Přidej se do kanálů.** Kanál **Public** už máš nastavený. Cokoli tam
-   napíšeš, dorazí ke všem v mesh síti. Přidej *hashtagový kanál* svého regionu
-   (název začínající `#`) tak, že napíšeš jeho název. Tvoje
+   repeatery (uzly, které zprávy předávají dál). Díky tomu si tě může přidat každý v mesh síti.
+   Companiony se nikdy neohlašují automaticky.
+2. **Najdi ostatní.** Lidé se objeví v tvých kontaktech, jakmile k tobě dorazí
+   jejich adverty. Repeatery ve výchozím nastavení posílají flood advert každých
+   47 hodin. Naplnění tvého seznamu proto může trvat 2 dny.
+3. **Pošli zprávu.** Otevři kontakt a piš. První zpráva projde mesh sítí
+   jako flood. Příjemce ti nahlásí cestu, kterou zpráva prošla. Další
+   zprávy pak jdou po této cestě.
+4. **Připoj se ke kanálům.** Kanál **Public** je už nastavený. Co do něj
+   napíšeš, dostane každý v mesh síti. Přidej *hashtagový kanál* svého
+   regionu (název začíná na `#`) tak, že napíšeš jeho název. Tvoje
    [místní skupina](/community/) ti řekne, které kanály jsou aktivní.
-   Chceš se s nimi setkat osobně? Podívej se na [setkání](/meetings/) ve
-   svém okolí.
+   Chceš se s nimi potkat osobně? Podívej se na [setkání](/meetings/) ve svém okolí.
 
 ## Když něco nefunguje {#troubleshooting}
 
@@ -117,10 +115,10 @@ Drž telefon blízko.
 Odeber zařízení v nastavení Bluetooth na telefonu a restartuj Bluetooth.
 Potom spáruj znovu s PINem z displeje nebo s `123456`.
 
-**V kontaktech se nikdo neobjevuje.**
-Zkontroluj, že tvůj preset odpovídá tvé oblasti. Pošli flood advert. Pokud
-v dosahu není žádný repeater, uslyšíš jen blízká rádia. Kde repeatery jsou,
-ukazuje [stránka s mapou](/map/).
+**V kontaktech se mi nikdo neobjevuje.**
+Zkontroluj, jestli tvoje předvolba odpovídá tvé oblasti. Pošli flood advert. Pokud
+v dosahu není žádný repeater, uslyšíš jen rádia ve tvé blízkosti. Kde jsou
+repeatery, ukazuje [stránka s mapou](/map/).
 
 **Kontakt ukazuje „naposledy viděn“ před několika dny, i když je aktivní.**
 Jeden z obou uzlů má špatný čas. Companion bere čas z tvého telefonu.
@@ -140,11 +138,11 @@ regionu nezastaví. Zeptej se své [místní skupiny](/community/), jaké
 regiony mají repeatery ve tvém okolí. Zkontroluj taky [nastavení pro tvou oblast](/guides/settings/#traffic).
 
 **Aplikace se už nepřipojí k tvému companionu.**
-Některé desky mají uživatelské tlačítko, třeba některé desky RAK a Heltec T114.
-Podrž ho během prvních 8 sekund po startu desky. Companion pak otevře
+Některé desky mají uživatelské tlačítko, například některé desky RAK a Heltec T114.
+Drž ho během prvních 8 sekund po startu desky. Companion pak otevře
 záchrannou konzoli přes USB. V konzoli na
-[flasher.meshcore.io](https://flasher.meshcore.io) nastavíš příkazem
-`set pin <pin>` nový Bluetooth PIN. Příkaz `erase` zařízení vymaže.
+[flasher.meshcore.io](https://flasher.meshcore.io) nastavíš příkazem `set pin <pin>`
+nový Bluetooth PIN. Příkaz `erase` zařízení smaže.
 
 **Flasher na Linuxu nedokáže otevřít sériový port.**
 Tvůj uživatelský účet potřebuje přístup k portu, například přes

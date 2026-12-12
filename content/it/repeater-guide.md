@@ -6,42 +6,64 @@ eyebrow: 868 MHz · fino a 500 mW · senza licenza
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd42ee2ac'
-  seeded: '2026-11-21'
+  source_hash: '3c01776d'
+  seeded: '2026-12-12'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['05ee477a', '938c518c', '824ab38e', '662ea23c', '70faf508', 'b9991666', '69d7162f', 'bf712994', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['20ac0371', 'ed2b1adf', '432543ee', '7af42c89', 'd0f7543a', '9ef3580f', '3476aef7', '1bab7bec', 'bbea9a0c', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '957ae975', '98874949', '96d1ebad', 'dbd9fa1f', 'aa06d32b', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', 'e7f16724', 'd2e34ff0', 'bb195cfc', '90338c64', '2b1d995b', '992bed82', '62eb1543', '210f1b66', 'e817b1f7', '63f961dc', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', 'f5cfb426', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', '8aac2b33', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '684c9f4f', 'ede40fa5', 'b295580f', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
-I ripetitori reggono la mesh. I companion, cioè le radio da cui invii i messaggi, non inoltrano i messaggi. Senza ripetitori raggiungi solo chi è nel tuo raggio diretto. Un ripetitore nel posto giusto estende la mesh per tutti quelli intorno. Questa guida segue il firmware MeshCore v1.18.0.
+I ripetitori reggono la mesh. I companion, le radio da cui scrivi, non ritrasmettono i messaggi, quindi senza ripetitori raggiungi solo chi è nella tua portata diretta. Un ripetitore nel posto giusto amplia la mesh per tutti quelli che ha intorno. Questa guida si basa sul firmware MeshCore 1.19.0.
 
 Prima di iniziare, parla con il tuo [gruppo locale](/community/). Sanno dove manca copertura, quale [preset usa la tua zona](/guides/settings/) e che nome dare ai ripetitori. Guarda le [mappe di copertura](/map/) per trovare i ripetitori vicini e saluta sui [canali](/guides/channels/) pubblici o locali.
 
 ## Ti serve davvero? {#need}
 
-Un ripetitore ritrasmette ogni messaggio flood che sente. Tutti i ripetitori in portata condividono lo stesso tempo di trasmissione. Dove la mesh ti raggiunge già, un ripetitore in più aggiunge traffico, non copertura. Un companion messo in alto, a una finestra della soffitta o su un balcone, può bastarti.
+Un ripetitore ritrasmette ogni messaggio flood che riceve, e tutti i ripetitori a portata si dividono lo stesso tempo di trasmissione. Dove la mesh ti raggiunge già, un ripetitore in più aggiunge traffico, non copertura. Un companion messo in alto, alla finestra della soffitta o sul balcone, può bastarti.
 
 Installa un ripetitore dove manca copertura:
 
 - le [mappe di copertura](/map/) non mostrano ripetitori vicino a te, o solo ripetitori che il tuo companion non sente;
 - il tuo gruppo locale dice che la zona ne ha bisogno.
 
+Una mappa mostra dove sono i ripetitori, non se il tuo companion li raggiunge.
+Verificalo prima di decidere:
+
+- **Scopri i nodi vicini.** Questa funzione dell'app MeshCore chiede ai
+  ripetitori a portata diretta di rispondere e mostra quanto bene ognuno
+  ti sente. Sul tuo companion serve il firmware 1.10.0 o successivo.
+- **Fai un giro.** Porta il tuo companion in giro per la zona, fai il ping
+  ai ripetitori e invia messaggi di prova. Dove i messaggi non passano più,
+  manca la copertura.
+- **Segui un messaggio di prova.** Invia un messaggio su un canale e
+  cercalo su un [analizzatore](/map/). Lì vedi quali ripetitori l'hanno
+  ritrasmesso.
+
+In una zona trafficata il tuo ripetitore ne sente molti altri. In quel caso può bastare una
+[potenza di trasmissione](#erp) più bassa, che evita al tuo ripetitore di aggiungere
+traffico in zone lontane.
+
 ## Scegli il sito {#site}
 
 L'altezza conta più della potenza. A 868 MHz il segnale LoRa viaggia meglio in vista ottica libera. Colline, edifici e alberi fitti tolgono molta più portata di quanta ne recuperino pochi milliwatt in più.
 
-- **Sali in alto.** Un tetto, un palo, un edificio alto o una collina coprono molto più
-  di un davanzale. Anche pochi metri sopra i tetti circostanti aiutano.
-- **Tieni l'antenna libera.** Montala sopra il bordo del tetto, lontano dal
-  metallo, dalle grondaie e da altre antenne.
+- **Sali in alto.** Un tetto, un traliccio, un edificio alto o una collina
+  coprono molto più di un davanzale. Anche pochi metri sopra i tetti circostanti
+  aiutano. Per qualche esempio, guarda i [siti che usa DTIS](https://www.dtis.io/locaties)
+  nei Paesi Bassi: 30 ripetitori, da 10 a 208 m di altezza. In Drenthe, un
+  ripetitore si trova sulla [torre TV di Hoogersmilde](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/).
+- **Tieni l'antenna libera.** Montala sopra i bordi del tetto, lontano da
+  metallo, grondaie e altre antenne.
 - **Controlla la visuale.** Strumenti come [HeyWhatsThat](https://www.heywhatsthat.com/)
   mostrano cosa si vede da un punto. L'app MeshCore
-  [calcola cosa può raggiungere un ripetitore in quel punto](#check-site).
-- **Lascia spazio libero.** Un percorso radio ha bisogno di spazio libero attorno alla linea diretta,
-  non solo della linea stessa. A 868 MHz quello spazio è di circa 20 m attorno al
-  centro di un percorso di 5 km. Su 20 km è di circa 40 m.
-- **Chiedi il permesso.** Ottieni il consenso del proprietario per il tetto o il palo e accordati
-  su come raggiungerai il ripetitore per la manutenzione.
+  [calcola fin dove arriva un ripetitore in quel punto](#check-site).
+- **Lascia spazio libero.** Un percorso radio ha bisogno di spazio libero intorno
+  alla linea diretta, non solo della linea stessa. A 868 MHz quello spazio è di circa
+  20 m intorno al centro di un percorso di 5 km. Su 20 km è di circa 40 m.
+- **Chiedi il permesso.** Ottieni il consenso del proprietario per il tetto o il
+  traliccio e accordati su come raggiungerai il ripetitore per la manutenzione.
+  Mandagli [Un ripetitore sul tuo edificio](/guides/host-a-repeater/). Risponde
+  alle sue domande e contiene un breve accordo da firmare.
 
 ### Controlla un sito nell'app {#check-site}
 
@@ -60,9 +82,7 @@ inserisci nelle impostazioni dello strumento l'altezza che prevedi. Antenna Cove
 parte con un'antenna ricevente a 1 m. Senza una radio collegata, Line of Sight parte
 da 915 MHz: nelle sue impostazioni inserisci la frequenza del tuo [preset](/guides/settings/).
 
-Gli strumenti fanno calcoli sui dati altimetrici e non testano la tua radio. Controlla tu alberi ed
-edifici nuovi, poi porta un companion sul posto e guarda quali
-ripetitori riceve.
+Gli strumenti calcolano in base ai dati di altitudine e non testano la tua radio. Controlla tu alberi ed edifici nuovi, poi porta un companion sul posto e guarda quali ripetitori sente.
 
 ![Line of Sight nell'app MeshCore: il terreno tra 2 punti e lo spazio che serve al segnale sopra di esso](/media/guides/line-of-sight.webp)
 
@@ -70,11 +90,29 @@ ripetitori riceve.
 
 ## Hardware {#hardware}
 
-- **Scheda.** Scegli una scheda nRF52 a basso consumo come la [Heltec T114](/devices/), RAK WisBlock o il SenseCAP Solar Node. Le schede ESP32 consumano di più (la pagina dei dispositivi le segna come High), e così l'alimentazione solare diventa difficile.
-- **Antenna.** Usa un'antenna fatta per 868 MHz, montata in verticale; la [guida alle antenne](/guides/antenna/) tratta tipi, connettori, cavi e montaggio. Il guadagno d'antenna rientra nel limite legale di potenza; vedi [Limiti di legge](#legal).
-- **Cavo.** Usa un cavo coassiale corto, oppure un cavo a bassa perdita. A 868 MHz pochi metri di cavo sottile possono dimezzare la tua potenza.
-- **Contenitore.** Una scatola stagna (IP65 o superiore) con pressacavo, un foro di sfiato o di drenaggio contro la condensa, e un colore chiaro o un parasole. Le batterie soffrono il caldo e non si possono caricare sotto zero.
-- **Fulmini.** Un'antenna sul tetto è un bersaglio. Segui le norme locali sulla messa a terra, o montala dove un fulmine non raggiungerebbe l'impianto elettrico dell'edificio.
+- **Scheda.** Scegli una scheda nRF52 a basso consumo, come la
+  [Heltec T114](/devices/), RAK WisBlock o il SenseCAP Solar Node. Le schede
+  ESP32 consumano di più (la pagina dei dispositivi le indica come High), e
+  questo rende difficile l'alimentazione solare.
+- **Antenna.** Usa un'antenna pensata per 868 MHz, montata in verticale. La
+  [guida alle antenne](/guides/antenna/) tratta tipi, connettori, cavo e
+  montaggio. Il guadagno dell'antenna conta ai fini del limite legale di potenza:
+  vedi [Limiti legali](#legal).
+- **Cavo.** Tieni corto il cavo coassiale, o usa un cavo a bassa perdita. A
+  868 MHz pochi metri di cavo sottile possono farti perdere metà della potenza.
+- **Contenitore.** Una scatola resistente alle intemperie (IP65 o superiore)
+  con un pressacavo, un foro di sfiato o di scarico contro la condensa e un
+  colore chiaro o un parasole. Le batterie soffrono il caldo e non si possono
+  caricare sotto lo zero.
+- **Fulmini.** Un'antenna sul tetto è un bersaglio. Segui le norme locali per
+  la messa a terra, o montala dove un fulmine non possa raggiungere l'impianto
+  elettrico dell'edificio.
+
+**Guarda alcuni montaggi completi.** La comunità ceca elenca
+[montaggi di ripetitori](https://meshcore.cz/en:hardware:stavby) con componenti,
+prezzi e una valutazione del rischio di incendio. Sono esempi e la wiki non li
+ha verificati. Le batterie possono prendere fuoco: costruiscine uno tu solo
+se conosci l'elettronica.
 
 ## Alimentazione e dimensionamento solare {#power}
 
@@ -90,6 +128,42 @@ un bridge. Poi dimensiona la batteria e il pannello:
 
 Un esempio pratico, con numeri ipotetici: un ripetitore che consuma 1 Wh al giorno richiede una batteria di almeno 7 Wh per una settimana di riserva, circa 2 Ah di capacità utile a 3.7 V. Se PVGIS dice che un pannello da 1 W nel tuo sito dà 0.5 Wh al giorno a dicembre, ti serve un pannello di almeno 2 W. Con 3-5 W hai margine per nuvole, neve e invecchiamento.
 
+### Inclina il pannello {#panel}
+
+Il sole d'inverno resta basso, quindi un pannello posato in piano ne raccoglie poco. Orientalo a sud e inclinalo tra 60 e 70°. Anche la neve scivola via prima.
+
+Ecco quanto rende ogni watt di pannello in una giornata media di dicembre:
+
+| Luogo | In piano | Inclinato a 60° |
+| --- | --- | --- |
+| Roma | 1,34 Wh | 3,13 Wh |
+| Monaco di Baviera | 0,71 Wh | 1,85 Wh |
+| Amsterdam | 0,37 Wh | 1,08 Wh |
+| Stoccolma | 0,08 Wh | 0,54 Wh |
+| Trondheim | 0,01 Wh | 0,08 Wh |
+| Tromsø | 0 Wh | 0 Wh |
+
+Calcolato con PVGIS 5.2 per un pannello orientato a sud, con perdite del 14%. Alberi,
+edifici e neve abbassano questi valori. Ultima verifica: 3 dicembre 2026.
+
+**All'estremo nord**, il sole non basta a tenere acceso un ripetitore per tutto l'inverno. Vicino
+a Tromsø a dicembre e gennaio non dà nulla, con qualsiasi inclinazione. Scegli un posto
+con l'alimentazione di rete, o metti in conto che il ripetitore si fermi finché il sole non torna.
+
+### Abbina il pannello alla scheda {#panel-voltage}
+
+Una tensione troppo alta può danneggiare l'ingresso solare di una scheda. Controlla il limite della tua scheda
+prima di comprare un pannello:
+
+- La scheda base RAK19007 accetta
+  [al massimo 5,5 V](https://docs.rakwireless.com/product-categories/wisblock/rak19007/datasheet/).
+- Per la Heltec T114, Heltec consiglia
+  [un pannello di circa 5 V](https://heltec.org/project/mesh-node-t114/).
+- La Heltec MeshSolar richiede un pannello da
+  [18 a 24 V](https://resource.heltec.cn/download/MeshSolar/datasheet/MeshSolar_V1.0.0.pdf).
+
+Un pannello da 12 V richiede un caricatore apposito, tra il pannello e la batteria.
+
 ## Configuralo {#config}
 
 **Flash.** Usa il [web flasher](https://flasher.meshcore.io) e scegli il firmware **Repeater** per la tua scheda. Trovi i passaggi per il flash in [Inizia](/get-started/#flash).
@@ -100,11 +174,12 @@ Un esempio pratico, con numeri ipotetici: un ripetitore che consuma 1 Wh al gior
 |---|---|
 | Cambia la password di amministratore | `password <new password>` |
 | Password per gli ospiti, che possono leggerne lo stato | `set guest.password <password>` |
+| Password per leggere anche i sensori, dalla 1.19 | `set ro.password <password>` |
 | Dagli un nome | `set name <name>` |
 | Preset radio: frequenza, larghezza di banda, SF, CR (riavvia per applicarlo) | `set radio 869.618,62.5,8,8` |
 | Limite di duty cycle, in percentuale | `set dutycycle 10` |
 | Potenza di trasmissione del chip radio, in dBm | `set tx <dBm>` |
-| Posizione, per farlo apparire sulle mappe | `set lat <degrees>` e `set lon <degrees>` |
+| Posizione, così compare sulle mappe | `set lat <degrees>` e `set lon <degrees>` |
 | Recapiti per gli altri gestori | `set owner.info <text>` |
 | Ore tra gli annunci flood, quelli che sente tutta la mesh | `set flood.advert.interval <hours>` |
 | Annuncialo subito | `advert` |
@@ -117,6 +192,18 @@ password e leggere lo stato del ripetitore e i suoi vicini. Ogni richiesta è
 traffico sulla mesh. Imposta una password per gli ospiti e dalla a chi ne
 ha bisogno.
 
+Dalla 1.19 un ripetitore può avere anche una password di sola lettura. Chi accede con questa password legge anche i sensori del ripetitore, ma non modifica nulla. All'inizio è vuota, e in quel caso nessuno può usarla. Le 3 password devono essere diverse tra loro.
+
+**Limita gli annunci.** Un ripetitore instrada anche senza annunci. I suoi annunci
+servono solo a metterlo nelle liste dei contatti degli altri. Un annuncio flood si
+diffonde come un primo messaggio: ogni ripetitore che lo sente lo ritrasmette, fino
+a 8 hop per impostazione predefinita. Di base un ripetitore ne invia uno ogni 47 ore.
+Disattivalo con `set flood.advert.interval 0`, a meno che il tuo
+[gruppo locale](/community/) non lo chieda. Se lo tieni, l'intervallo più lungo è di
+168 ore. Un annuncio zero-hop raggiunge solo i nodi a portata diretta e costa una sola
+trasmissione. Un ripetitore nuovo ne invia uno ogni 2 minuti, finché non salvi
+un'impostazione. Se vuoi tenerli, imposta `advert.interval` tra 60 e 240 minuti.
+
 **Scegli un nome.** Chiamalo come il tuo gruppo locale chiama i suoi ripetitori.
 Se non hai un gruppo, mettici il paese, il luogo e un nome breve, per esempio
 `DE-63477-MUF1`. Così gli altri gestori vedono dove si trova il ripetitore. Un nome
@@ -125,17 +212,19 @@ può avere fino a 31 byte, e in un annuncio che contiene anche una posizione ne 
 L'esempio `set radio` qui sopra è EU/UK (Narrow). Usa invece i valori del preset della tua zona: in [Impostazioni consigliate](/guides/settings/) li trovi per paese.
 
 **Regola l'orologio.** Senza un modulo orologio (RTC), un ripetitore perde l'ora
-a ogni interruzione di corrente e riparte da maggio 2024. Anche mentre è acceso, il suo orologio
-deriva: va sempre più avanti o più indietro. Quindi regola l'orologio ogni tanto: accedi
-da remoto dall'app e usa `clock sync`, oppure imposta l'ora via USB. Con
-un modulo RTC devi farlo di rado: il modulo tiene l'ora anche senza corrente e
-deriva molto meno. Il firmware riconosce da solo un modulo DS3231, RV3028, PCF8563 o RX8130.
+a ogni interruzione di corrente e riparte da maggio 2024. Inoltre, mentre è acceso,
+il suo orologio si sfasa: va sempre più avanti o più indietro. Quindi regola l'orologio
+ogni tanto: accedi da remoto dall'app e usa `clock sync`, oppure imposta l'ora via USB.
+Con un modulo RTC ti serve di rado: conserva l'ora anche senza corrente e si sfasa
+molto meno. Il firmware riconosce da solo un modulo DS3231, RV3028, PCF8563 o
+RX8130.
 
-**Una scheda con GPS** li imposta entrambi al posto tuo. Dopo `gps on` il ripetitore prende
+**Una scheda con GPS** imposta entrambi al posto tuo. Dopo `gps on` il ripetitore prende
 l'ora dal GPS ogni 30 minuti, e `gps setloc` copia la sua posizione in
-`lat` e `lon`. Il GPS consuma energia per tutto il tempo in cui resta acceso. Con l'alimentazione solare,
-esegui `gps setloc` una volta sul posto e spegni il GPS con `gps off`. Dopo, l'orologio
-richiede di nuovo `clock sync`.
+`lat` e `lon`. Il GPS consuma corrente per tutto il tempo in cui resta acceso. Con l'alimentazione solare, esegui
+`gps setloc` una volta sul posto e spegni il GPS con `gps off`. Dopo, per l'orologio
+serve di nuovo `clock sync`. Dalla versione 1.19, `gps period 1h` attiva il GPS una volta
+all'ora invece di tenerlo sempre acceso.
 
 **Gestiscilo da remoto.** Quando è nella mesh, accedi dall'app MeshCore con la password di amministratore. Lì leggi il suo stato e usi gli stessi comandi via radio. Alcuni comandi funzionano solo via USB, come `set freq` e il reset di fabbrica `erase`.
 
@@ -145,7 +234,10 @@ L'elenco completo dei comandi è nel [riferimento CLI di MeshCore](https://githu
 
 ## Aggiornalo via radio {#update}
 
-Quando il ripetitore è in alto, lo aggiorni da terra. Accedi dall'app MeshCore con la password di amministratore, apri la sua riga di comando e digita `start ota`. Il seguito dipende dalla scheda; le altre schede rispondono `Error`, e quelle le aggiorni via USB.
+Una volta che il ripetitore è in alto, lo aggiorni da terra. Accedi dall'app
+MeshCore con la password di amministratore, apri la sua riga di comando e digita
+`start ota`. Qui sotto trovi i passaggi per le schede nRF52 ed ESP32. Qualsiasi altra scheda risponde `Error`:
+aggiornala via USB.
 
 **Schede nRF52**, come RAK, Heltec T114, Seeed XIAO e SenseCAP Solar:
 
@@ -163,9 +255,12 @@ Dopo un aggiornamento, `ver` mostra la versione del firmware che gira ora.
 
 **Schede ESP32**, come le Heltec V3 e V4:
 
-1. Scarica dal web flasher il `.bin` **non-merged** per la tua scheda: il file senza "merged" nel nome.
-2. Digita `start ota`. Il ripetitore apre una rete WiFi chiamata `MeshCore-OTA` e risponde con l'indirizzo della sua pagina di caricamento.
-3. Nel raggio del WiFi, collega il telefono o il portatile a quella rete, apri l'indirizzo e carica il file.
+1. Scarica dal web flasher il `.bin` **non-merged** per la tua scheda:
+   il file senza "merged" nel nome.
+2. Digita `start ota`. Il ripetitore apre una rete Wi-Fi chiamata `MeshCore-OTA`
+   e risponde con l'indirizzo della sua pagina di caricamento.
+3. Quando sei nel raggio del Wi-Fi, collega il telefono o il portatile a quella rete, apri
+   l'indirizzo e carica il file.
 
 ## Limiti di legge {#legal}
 

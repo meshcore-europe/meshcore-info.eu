@@ -27,9 +27,9 @@ Repeaters send a flood advert on their own, but only every 47 hours by default.
 A quiet mesh can look empty for a day after you join. To see a repeater sooner,
 ask its owner, or your [local group](/community/), to send an advert.
 
-## 3. A repeater is within reach {#reach}
+## 3. A repeater is in range {#reach}
 
-Your companion does not pass messages on. Without a repeater in reach, you only
+Your companion does not pass messages on. Without a repeater in range, you only
 hear the radios close to you. Indoors, walls cut the range.
 
 - Take the node outside or to a high window, and send a flood advert again.

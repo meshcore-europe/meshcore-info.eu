@@ -1,16 +1,16 @@
 ---
 title: Guida alle antenne
 lead: Un'antenna giusta, montata bene, arriva più lontano di una potenza maggiore. Controlla l'antenna del tuo companion, poi scegli, collega e monta quella per un ripetitore.
-description: 'Scegli e monta un''antenna MeshCore per 868 MHz: controllo dello stilo di un companion, tipi di antenna e guadagno, connettori, perdita del cavo per metro, filtri, montaggio e come il guadagno conta per il limite di legge.'
+description: 'Scegli e monta un''antenna MeshCore per 868 MHz: verifica la stilo di un companion, i tipi di antenna e il guadagno, i connettori, la perdita del cavo per metro, i filtri, il montaggio e come il guadagno conta per il limite di legge.'
 eyebrow: Companion e ripetitore · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-12'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 L'altezza, un'antenna accordata e un cavo corto danno più portata di qualsiasi
@@ -25,9 +25,9 @@ Collega l'antenna prima di accendere la radio. Una radio LoRa che
 trasmette senza antenna può danneggiare il proprio chip.
 {{< /callout >}}
 
-L'antenna fornita con la scheda fa il suo lavoro. Collegala, tieni il
-nodo in verticale e inizia a scrivere. Un'antenna migliore
-su un companion rende poco; un ripetitore a portata rende molto.
+L'antenna fornita con la tua scheda fa il suo dovere. Collegala, tieni il
+nodo in verticale e inizia a inviare messaggi. Un'antenna migliore
+su un companion ti dà poco; un ripetitore a portata ti dà molto.
 
 Compra uno stilo separato solo se quello fornito è rotto o manca. Non
 tutti gli stili venduti per 868 MHz sono accordati su questa frequenza. [Controllalo con un
@@ -66,9 +66,9 @@ montarla.
 ## Guadagno e fascio {#gain}
 
 Il guadagno non aggiunge potenza. Prende il segnale che andrebbe verso l'alto e verso il basso
-e lo manda lungo l'orizzonte. Come una torcia che metti a fuoco: stessa batteria,
-fascio più lungo e più stretto. Un dipolo e una collineare dello stesso produttore
-lo dimostrano:
+e lo manda lungo l'orizzonte. Come una torcia che metti a fuoco: la stessa batteria,
+un fascio più lungo e più stretto. Lo mostrano un dipolo e una collineare dello stesso
+produttore:
 
 | Antenna | Guadagno | Apertura verticale del fascio |
 |---|---|---|
@@ -89,14 +89,14 @@ va oltre: 16.6 dBi in un fascio alto 23 gradi
 e largo 25 gradi (Amphenol Procom
 7176870), e niente ai lati.
 
-Il guadagno si misura rispetto a un riferimento. Il dBi prende come riferimento un'antenna ideale che
-trasmette in modo uguale in ogni direzione. Il dBd prende come riferimento un dipolo a mezz'onda,
-che ha già 2.15 dBi: anche l'antenna più semplice non manda nulla dritto
-in alto o in basso. Un dipolo più lungo, di 1.25 lunghezze d'onda, arriva a 5.2 dBi. Una collineare
-invece impila elementi a mezz'onda uno sopra l'altro: più ne impila, più
-sale il guadagno. Se comprimi lo stesso segnale in metà spazio, lì è
-due volte più forte: 3 dB. In un quarto, 4 volte più forte: 6 dB.
-I produttori indicano il guadagno in dBi; il limite di legge è espresso in dBd, vedi
+Il guadagno si misura rispetto a un riferimento. dBi confronta con un'antenna ideale
+che trasmette allo stesso modo in ogni direzione. dBd confronta con un dipolo a mezz'onda,
+che ha già 2.15 dBi: anche l'antenna più semplice non trasmette nulla dritto
+verso l'alto o verso il basso. Un dipolo più lungo, di 1.25 lunghezze d'onda, arriva a 5.2 dBi.
+Una collineare invece impila elementi a mezz'onda uno sopra l'altro: più ne impila,
+più alto è il guadagno. Concentra lo stesso segnale in metà dello spazio e lì
+è forte il doppio: 3 dB. In un quarto, 4 volte più forte: 6 dB.
+I produttori indicano il guadagno in dBi; il limite di legge conta in dBd, vedi
 [Entro il limite di legge](#legal).
 
 ### Quale guadagno per il tuo sito {#choose-gain}
@@ -125,10 +125,10 @@ mano punta in ogni direzione, quindi gli si adatta meglio il basso guadagno con 
 ## Perché in verticale {#vertical}
 
 Le antenne si sentono meglio quando puntano nella stessa direzione. La perdita cresce
-con l'angolo tra loro: 45 gradi costano 3 dB, metà del segnale. A
-90 gradi, un'antenna orizzontale contro una verticale, in teoria non
-arriva nulla. La mesh sta in verticale, quindi deve starci anche la tua antenna. Vale anche
-per un companion sulla scrivania: se lo appoggi piatto, tutti i nodi attorno a te sentono
+con l'angolo tra loro: a 45 gradi perdi 3 dB, metà del tuo segnale. A
+90 gradi, con un'antenna orizzontale e una verticale, in teoria non
+arriva nulla. La mesh sta in verticale, quindi anche la tua antenna deve stare in verticale. Lo stesso vale
+per un companion sulla scrivania: se lo appoggi in orizzontale, ogni nodo intorno a te sente
 meno.
 
 ## Connettori {#connectors}
@@ -193,22 +193,22 @@ la frequenza del tuo preset.
 
 ## Montaggio {#mounting}
 
-- **Sopra il bordo del tetto.** L'antenna ha bisogno di vista libera in ogni
-  direzione che copre. Anche pochi metri sopra i tetti intorno
-  aiutano. In [Scegli un sito](/repeater-guide/#site) della guida al ripetitore trovi
-  come controllare la vista.
-- **Lontano dal metallo.** Grondaie, pali, altre antenne e tetti in metallo vicino
-  all'antenna ne cambiano il diagramma e l'accordo. Montala in cima al
+- **Sopra il bordo del tetto.** L'antenna deve vedere libero in ogni
+  direzione che copre. Bastano anche pochi metri sopra i tetti
+  circostanti. La sezione [Scegli un sito](/repeater-guide/#site) della guida al ripetitore spiega
+  come controllare la visuale.
+- **Lontano dal metallo.** Grondaie, pali, altre antenne e tetti in metallo vicini
+  all'antenna ne alterano il diagramma e l'accordatura. Montala in cima al
   palo, non di fianco.
 - **In verticale.** Usa una livella a bolla; vedi [Perché in verticale](#vertical).
-- **Ansa di gocciolamento.** Fai pendere il cavo sotto il connettore prima che salga
+- **Ansa di gocciolamento.** Fai pendere il cavo sotto il connettore prima che risalga
   o entri. Così l'acqua gocciola via invece di scorrere nel giunto.
-- **Sigilla ogni connettore all'aperto.** L'acqua in un connettore aumenta la perdita
-  e corrode il pin. Sigillalo contro la pioggia e controlla la sigillatura ogni anno.
+- **Sigilla ogni connettore all'aperto.** L'acqua in un connettore aumenta le perdite
+  e corrode il pin. Proteggilo dalla pioggia e controlla la sigillatura ogni anno.
 - **Fulmini.** Un'antenna sul tetto è un bersaglio. Uno scaricatore a gas
-  sul cavo interviene durante una sovratensione e la scarica a terra. Per la messa a terra segui
-  [Hardware](/repeater-guide/#hardware) nella guida al ripetitore e le norme
-  locali.
+  sul cavo interviene in caso di sovratensione e la scarica a terra. Segui
+  la sezione [Hardware](/repeater-guide/#hardware) della guida al ripetitore e le norme
+  locali sulla messa a terra.
 
 ## Entro il limite di legge {#legal}
 

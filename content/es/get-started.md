@@ -2,19 +2,19 @@
 title: Primeros pasos
 lead: De una placa nueva a tu primer mensaje en la malla. Necesitas una placa LoRa, un ordenador con Chrome o Edge, y un móvil o portátil para la app.
 description: Instala MeshCore desde el navegador, empareja la app, elige el preset de radio de tu zona, envía tu primer mensaje y únete a tu canal local.
-eyebrow: 6 pasos · MeshCore v1.18.0
+eyebrow: 6 pasos · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '0490a311'
-  seeded: '2026-11-04'
-  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '4fa6fe1e'}
-  sections: ['16c3728c', '5b6d136a', 'df7a1665', '6da9fd7a', 'cb5fb72e', 'a1cf8b26', '1741ed35', '66d00206']
-  blocks: ['16c3728c', '2a70a7ed', '6f8e6f5f', '16c11d47', 'e90b7859', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', 'ae20cb8e', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '53276869', 'f25b16fa', '7c893ae2', '7f5927b4', '26e13713', '39a142cf', 'a786620c', '216897fa', '2d222782', 'a9755900', 'f081b357']
+  source_hash: '13b8196a'
+  seeded: '2026-12-12'
+  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '5e491269'}
+  sections: ['184d22f8', 'c5d171d2', 'df7a1665', '9031b58d', 'cb5fb72e', 'a1cf8b26', 'b5081d3f', '1890977a']
+  blocks: ['184d22f8', '2a70a7ed', '6f8e6f5f', '16c11d47', '4b1b3466', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', '83302cd7', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '2d51322a', 'f25b16fa', '7c893ae2', '7f5927b4', '237d5276', '39a142cf', 'a786620c', '216897fa', 'c28003fc', 'a9755900', 'f081b357']
 ---
 
-Estos pasos siguen el firmware MeshCore v1.18.0 y las herramientas oficiales de
-octubre de 2026. Los nombres de los menús de la app pueden variar un poco entre versiones.
+Estos pasos se basan en el firmware 1.19.0 de MeshCore y en las herramientas oficiales tal como
+estaban en octubre de 2026. Los nombres de los menús de la app pueden cambiar un poco de una versión a otra.
 
 ## 1. Elige un dispositivo {#device}
 
@@ -26,8 +26,8 @@ con pantalla y teclado propios que funcione de forma autónoma.
 Compra la versión de 868 MHz. La antena incluida cumple su función. En la
 [guía de antenas](/guides/antenna/) ves cómo comprobar una.
 
-¿Tu placa lleva ahora Meshtastic? Si flasheas MeshCore, lo reemplaza, y los dos
-no se entienden entre sí.
+¿Tu placa lleva ahora Meshtastic? Si flasheas MeshCore, lo sustituye, y los dos
+no se pueden comunicar entre sí.
 
 {{< callout type="warning" >}}
 Conecta la antena antes de encender la radio. Si una radio LoRa transmite
@@ -51,10 +51,11 @@ desde la app. Después, vuelve a importarla.
 
 ## 3. Instala la app {#app}
 
-La app oficial de MeshCore existe para Android, iOS, Windows y macOS.
-En [meshcore.io](https://meshcore.io) encuentras los enlaces a todas las versiones. También hay una
+La app oficial de MeshCore está disponible para Android, iOS, Windows y macOS.
+En [meshcore.io](https://meshcore.io) encuentras el enlace a cada versión. También hay una
 app web en [app.meshcore.nz](https://app.meshcore.nz) que funciona en Chrome o
-Edge en un ordenador.
+Edge desde un ordenador. En [Apps de MeshCore](/apps/) ves todas las versiones y lo que
+cuesta cada una.
 
 ## 4. Empareja tu nodo {#pair}
 
@@ -88,19 +89,19 @@ necesita actualizar la app.
 
 ## 6. Saluda {#hello}
 
-1. **Preséntate.** Envía un *anuncio* desde la app. Un anuncio de "inundación"
-   recorre los repetidores (nodos que reenvían mensajes). Así, todos en la
-   malla pueden añadirte.
+1. **Anúnciate.** Envía un *anuncio* desde la app. Un anuncio de "inundación"
+   recorre los repetidores (nodos que reenvían mensajes), así que todos
+   en la malla pueden añadirte.
    Los companions nunca se anuncian de forma automática.
-2. **Encuentra a otros.** La gente aparece en tus contactos en cuanto te llegan sus
-   anuncios. Por defecto, los repetidores envían un anuncio de inundación cada 47 horas.
-   Por eso, tu lista puede tardar 2 días en llenarse.
+2. **Encuentra a otros.** La gente aparece en tus contactos cuando te llegan
+   sus anuncios. Por defecto, los repetidores envían un anuncio de inundación
+   cada 47 horas, así que tu lista puede tardar 2 días en llenarse.
 3. **Envía un mensaje.** Abre un contacto y escribe. El primer mensaje inunda
-   la red. El receptor te devuelve la ruta que siguió, y los mensajes
-   posteriores siguen esa ruta.
+   la malla. El receptor te devuelve la ruta que siguió, y los mensajes
+   siguientes van por esa ruta.
 4. **Únete a canales.** El canal **Public** ya viene configurado. Todo lo que
-   escribas ahí llega a todos en la malla. Añade el *canal hashtag* de tu región
-   (un nombre que empieza por `#`) escribiendo su nombre. Tu
+   escribas ahí llega a todos en la malla. Añade el *canal hashtag* de tu
+   región (un nombre que empieza por `#`) escribiendo su nombre. Tu
    [grupo local](/community/) te dirá qué canales están activos.
    ¿Quieres conocerlos en persona? Mira los [encuentros](/meetings/) cerca de ti.
 
@@ -116,9 +117,9 @@ Elimina el dispositivo de los ajustes de Bluetooth del móvil, reinicia el Bluet
 y vuelve a emparejar con el PIN de la pantalla o con `123456`.
 
 **No aparece nadie en mis contactos.**
-Comprueba que tu preset coincide con el de tu zona. Envía un anuncio por inundación. Si no hay
-ningún repetidor a tu alcance, solo oirás las radios cercanas. En la
-[página del mapa](/map/) ves dónde hay repetidores.
+Comprueba que tu preajuste es el de tu zona. Envía un anuncio de inundación. Si no
+hay ningún repetidor a tu alcance, solo oirás las radios cercanas; la
+[página del mapa](/map/) muestra dónde hay repetidores.
 
 **Un contacto aparece como "visto por última vez" hace días, aunque está activo.**
 Uno de los dos nodos tiene la hora mal. Un companion toma la hora de
@@ -137,10 +138,10 @@ región del mensaje. Los mensajes siguientes van por una ruta aprendida, y ningu
 de región los detiene. Pregunta a tu [grupo local](/community/) qué regiones tienen los repetidores
 de tu entorno, y revisa [los ajustes para tu zona](/guides/settings/#traffic).
 
-**La app ya no conecta con tu companion.**
-Algunas placas tienen un botón de usuario, como algunas placas RAK y el Heltec T114.
-Mantenlo pulsado durante los primeros 8 segundos tras arrancar la placa. El companion abre
-entonces una consola de rescate por USB. En la consola de
+**La app ya no se conecta a tu companion.**
+Algunas placas tienen un botón de usuario, como algunas placas RAK y la Heltec T114.
+Mantenlo pulsado en los primeros 8 segundos tras arrancar la placa. El companion abre
+una consola de rescate por USB. En la consola de
 [flasher.meshcore.io](https://flasher.meshcore.io), `set pin <pin>` fija un
 nuevo PIN de Bluetooth y `erase` borra el dispositivo.
 

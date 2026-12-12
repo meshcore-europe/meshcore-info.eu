@@ -1,16 +1,16 @@
 ---
 title: Antenų vadovas
 lead: Tinkama ir gerai sumontuota antena pasiekia toliau nei didesnė galia. Patikrink savo companion anteną, tada kartotuvui pasirink, prijunk ir sumontuok tinkamą anteną.
-description: 'Kaip pasirinkti ir sumontuoti MeshCore anteną 868 MHz dažniui: companion strypinės antenos patikra, antenų tipai ir stiprinimas, jungtys, kabelio nuostoliai metrui, filtrai, montavimas ir stiprinimo įtaka teisinei ribai.'
+description: 'Išsirink ir sumontuok MeshCore anteną 868 MHz dažniui: patikrink kompaniono strypinę anteną, antenų tipus ir stiprinimą, jungtis, kabelio nuostolius metrui, filtrus, montavimą ir kaip stiprinimas įskaičiuojamas į leistiną ribą.'
 eyebrow: Companion ir kartotuvas · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-12'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 Aukštis, suderinta antena ir trumpas kabelis duoda daugiau nuotolio nei bet
@@ -25,9 +25,9 @@ Pirma prijunk anteną, tik tada įjunk radiją. LoRa radijas, siųsdamas be
 antenos, gali sugadinti savo paties lustą.
 {{< /callout >}}
 
-Antenos, kurią gavai su plokšte, pakanka. Prijunk ją, laikyk mazgą
-vertikaliai ir pradėk rašyti žinutes. Geresnė companion antena duoda
-nedaug, o kartotuvas pasiekiamu atstumu duoda labai daug.
+Antena, kurią gavai su plokšte, savo darbą atlieka. Prijunk ją, laikyk mazgą
+stačiai ir pradėk rašyti žinutes. Geresnė kompaniono
+antena duoda nedaug, o retransliatorius ryšio zonoje duoda daug.
 
 Atskirą strypinę anteną pirk tik tada, kai gautoji sugedusi arba jos nėra. Ne
 kiekviena 868 MHz dažniui parduodama strypinė antena tam dažniui suderinta.
@@ -68,10 +68,10 @@ parduodamos antenos pagamintos 915 MHz dažniui. Prieš montuodamas anteną,
 
 ## Stiprinimas ir spindulys {#gain}
 
-Stiprinimas nepadidina galios. Antena paima signalą, kuris eitų aukštyn ir
-žemyn, ir nukreipia jį išilgai horizonto. Tai kaip sufokusuotas žibintuvėlis:
-baterija ta pati, o spindulys ilgesnis ir siauresnis. Tai matyti palyginus to
-paties gamintojo dipolį ir kolinearinę anteną:
+Stiprinimas neprideda galios. Jis paima signalą, kuris eitų aukštyn ir žemyn,
+ir nukreipia jį išilgai horizonto. Kaip žibintuvėlis, kurio šviesą
+sufokusuoji: ta pati baterija, bet spindulys ilgesnis ir siauresnis. Tai matyti
+palyginus to paties gamintojo dipolį ir kolinearinę anteną:
 
 | Antena | Stiprinimas | Vertikalus spindulio plotis |
 |---|---|---|
@@ -91,15 +91,15 @@ Ant stogo tau reikia plokščio spindulio. Ant kalvos, aukštai virš mazgų,
 antena šiuo keliu eina dar toliau: 16.6 dBi spindulyje, kurio aukštis 23 laipsniai,
 o plotis 25 laipsniai (Amphenol Procom 7176870), ir nieko į šonus.
 
-Stiprinimas skaičiuojamas lyginant su atskaitos antena. dBi lygina su idealia antena,
-kuri siunčia vienodai į visas puses. dBd lygina su pusės bangos dipoliu, kurio
-paties stiprinimas yra 2.15 dBi: net paprasčiausia antena nesiunčia nieko tiesiai
-aukštyn ar žemyn. Ilgesnis 1.25 bangos ilgio dipolis pasiekia 5.2 dBi. Kolinearinė
-antena vietoj to išdėsto pusės bangos elementus vieną virš kito: kuo jų daugiau,
-tuo didesnis stiprinimas. Suspausk tą patį signalą į perpus mažesnę erdvę, ir ten
-jis bus dvigubai stipresnis: 3 dB. Suspausk į ketvirtadalį, ir jis bus 4 kartus
+Stiprinimas matuojamas lyginant su atskaitos antena. dBi rodo stiprinimą, palyginti su idealia antena,
+kuri spinduliuoja vienodai į visas puses. dBd rodo stiprinimą, palyginti su pusbangiu dipoliu,
+kurio paties stiprinimas yra 2.15 dBi: net paprasčiausia antena nespinduliuoja
+tiesiai aukštyn ar žemyn. Ilgesnis, 1.25 bangos ilgio dipolis pasiekia 5.2 dBi.
+Kolinearinė antena vietoj to dėlioja pusbangius elementus vieną virš kito: kuo
+daugiau jų, tuo didesnis stiprinimas. Suspausk tą patį signalą į perpus mažesnę
+erdvę ir ten jis bus dvigubai stipresnis: 3 dB. Į ketvirtadalį, ir jis bus 4 kartus
 stipresnis: 6 dB. Gamintojai stiprinimą nurodo dBi, o teisinė riba skaičiuojama
-dBd, žr. [Neviršyk teisinės ribos](#legal).
+dBd; žr. [Neviršijant teisinės ribos](#legal).
 
 ### Koks stiprinimas tinka tavo vietai {#choose-gain}
 
@@ -129,12 +129,12 @@ stiprinimo antena, su kuria jį gavai.
 
 ## Kodėl vertikaliai {#vertical}
 
-Antenos geriausiai girdi viena kitą, kai yra nukreiptos ta pačia kryptimi.
-Nuostoliai didėja kartu su kampu tarp jų: 45 laipsnių kampas atima 3 dB, pusę tavo
-signalo. Esant 90 laipsnių, kai viena antena gulsčia, o kita vertikali, teoriškai
-neatkeliauja nieko. Tinklo antenos stovi vertikaliai, tad taip turi stovėti ir
-tavoji. Tai galioja ir companion ant stalo: paguldyk jį, ir visi aplinkiniai
-mazgai girdės prasčiau.
+Antenos geriausiai girdi viena kitą, kai jos nukreiptos ta pačia kryptimi. Nuostolis
+auga kartu su kampu tarp jų: 45 laipsnių kampas atima 3 dB, pusę tavo signalo.
+Esant 90 laipsnių kampui, kai antena guli, o kita stovi, teoriškai neateina
+nieko. Mesh tinklo antenos stovi vertikaliai, todėl ir tavo antena turi stovėti. Tas
+pats galioja kompanionui ant stalo: jei jį paguldysi, kiekvienas mazgas aplink tave
+girdės prasčiau.
 
 ## Jungtys {#connectors}
 
@@ -199,21 +199,21 @@ tavo profilio dažnį.
 
 ## Montavimas {#mounting}
 
-- **Virš stogo krašto.** Antenai reikia laisvo matomumo į kiekvieną aptarnaujamą
-  pusę. Net keli metrai virš aplinkinių stogų jau padeda. Kaip patikrinti
-  matomumą, rasi kartotuvo vadovo skyriuje [Pasirink vietą](/repeater-guide/#site).
-- **Toliau nuo metalo.** Lietvamzdžiai, stiebai, kitos antenos ir metaliniai
-  stogai šalia antenos keičia jos spinduliuotės diagramą ir suderinimą. Montuok ją
-  ant stiebo viršaus, ne šalia jo.
-- **Vertikaliai.** Naudok gulsčiuką, žr. [Kodėl vertikaliai](#vertical).
-- **Lašėjimo kilpa.** Leisk kabeliui nusvirti žemiau jungties, prieš jam kylant
-  aukštyn ar einant į vidų. Tada vanduo nulaša, o ne teka į jungtį.
-- **Sandarink kiekvieną lauko jungtį.** Jungtyje esantis vanduo didina nuostolius
-  ir ėda kaištį. Užsandarink ją nuo lietaus ir kasmet tikrink sandarinimą.
-- **Žaibas.** Antena ant stogo yra taikinys. Kabelyje įtaisytas dujinis iškroviklis
-  suveikia per viršįtampį ir nukreipia jį į įžeminimą. Dėl įžeminimo vadovaukis
-  kartotuvo vadovo skyriumi [Įranga](/repeater-guide/#hardware) ir vietinėmis
-  taisyklėmis.
+- **Virš stogo krašto.** Antenai reikia laisvo matomumo kiekviena kryptimi, kurią
+  ji aptarnauja. Padeda net keli metrai virš aplinkinių stogų. Retransliatoriaus
+  vadovo skyriuje [Pasirink vietą](/repeater-guide/#site) parodyta, kaip patikrinti matomumą.
+- **Toliau nuo metalo.** Latakai, stiebai, kitos antenos ir metaliniai stogai
+  šalia antenos keičia jos spinduliuotės diagramą ir suderinimą. Montuok ją
+  stiebo viršuje, o ne šone.
+- **Vertikaliai.** Naudok gulsčiuką; žr. [Kodėl vertikaliai](#vertical).
+- **Lašėjimo kilpa.** Leisk kabeliui nusvirti žemiau jungties, o tik tada vesk
+  jį aukštyn ar vidun. Tada vanduo nulaša ir nesubėga į jungtį.
+- **Sandarink kiekvieną lauko jungtį.** Vanduo jungtyje didina nuostolius ir
+  sukelia kontakto koroziją. Apsaugok jungtį nuo lietaus ir kasmet patikrink sandarinimą.
+- **Žaibas.** Antena ant stogo yra taikinys. Dujinis viršįtampių ribotuvas kabelyje
+  suveikia per viršįtampį ir nukreipia jį į žemę. Įžemindamas laikykis
+  retransliatoriaus vadovo skyriaus [Įranga](/repeater-guide/#hardware) ir vietinių
+  taisyklių.
 
 ## Neviršyk teisinės ribos {#legal}
 

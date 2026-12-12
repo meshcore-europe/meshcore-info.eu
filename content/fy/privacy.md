@@ -5,20 +5,23 @@ description: Wat meshcore-info.eu oer dy bewarret, wat de side oan oare servers 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6c14cbde'
-  seeded: '2026-10-31'
+  source_hash: '418650f5'
+  seeded: '2026-12-12'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', 'd95a599e', '5577774a', '0162b1a7', 'd487d7f9', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '5c266ab2', '7bc756ee', '06869261', '187a6edc', '98a5b59f', 'cc58079c', '118f5506', '19a82552', 'fd1a0c4d', '9ec51846', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Wat dizze side net docht {#not}
 
-- Se draait gjin analytics, statistyk of trackingskripts, net fan ús en net fan oaren.
-- Se laadt har lettertypen, stilen en skripts allinne fan dizze side. Der binne gjin
-  ynbêde fideo's fan oare siden, gjin knoppen fan sosjale media en gjin advertinsjes.
-- Se hat gjin akkounts of reaksjes. De twa formulieren op de side, de kaaigenerator
-  en de kanaalkiezer, stjoere neat nei ús.
+- It draait gjin analytics, statistyk of trackingscripts, net fan ús en ek net fan oaren.
+- It laadt syn lettertypen, stilen en scripts allinnich fan dizze side. Der binne
+  gjin ynbêde fideo's fan oare siden, gjin knoppen foar sosjale media en gjin advertinsjes.
+- It hat gjin akkounts of reaksjes. De kaaigenerator, de seriële konsole en
+  it sykjen op postkoade by Lokale groepen draaie yn dyn browser: wat do dêr
+  yntypest, bliuwt op dyn apparaat.
+- It formulier by Gearkomsten stjoert ús neat. It iepenet in GitHub-issue mei
+  dyn antwurden al ynfolle, en GitHub krijt se pas as do dat issue yntsjinnest.
 
 ## Wat yn dyn browser bliuwt {#browser}
 
@@ -29,14 +32,14 @@ it keazen hast. De cookie befettet allinne dat iene wurd. Kiest do noait, dan
 set de side gjin cookie. Wiskje de sidegegevens fan dyn browser om him fuort
 te heljen.
 
-De startside ûnthâldt foar dit ljepblêd ek dat do de iepeningsfilm sjoen hast.
-Sa iepenet in twadde besite yn itselde ljepblêd by de ynhâld. Dy notysje is
+De startside ûnthâldt ek, allinne foar dit ljepblêd, datst de iepeningsfilm sjoen hast.
+In twadde besite yn itselde ljepblêd giet dan streekrjocht nei de ynhâld. Dy notysje is
 fuort as do it ljepblêd slutest.
 
-Op in side mei in kontrolelist, lykas de
-[ynsetlist](/repeater-guide/#checklist), bewarret dyn browser hokker items do
-ôfvinkt hast. Sa binne se noch ôfvinkt as do weromkomst. Se bliuwe op dyn
-apparaat oant do de fakjes wer leech makkest.
+Op in side mei in kontrôlelist, lykas de
+[repeater-kontrôlelist](/guides/repeater-checklist/), ûnthâldt dyn browser hokker
+punten do oankrúst hast. Sa binne se noch oankrúst as do weromkomst. Se bliuwe op
+dyn apparaat oant do it krúske wer weihellest.
 
 De foarside lêst de foarkarstalen fan dyn browser en iepenet de passende
 taalferzje fan de side. Dy kontrôle rint yn dyn browser en stjoert neat. As
@@ -48,11 +51,11 @@ om him fuort te heljen.
 ## Wat de side oare servers freget {#requests}
 
 De startside en de side Netwurk litte live sifers sjen fan
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu). Deselde groep frijwilligers
-draait dy server. De side Kanalen fine freget dy server om de kanalen fan it
-lân dat do kiest. Elk fersyk befettet dyn IP-adres en de namme en ferzje fan
-dyn browser (de user agent). Op Kanalen fine befettet it ek it lân dat do keazen
-hast. Gjin oare side nimt kontakt op mei in oare server.
+[meshcore-analyzer.eu](https://meshcore-analyzer.eu), in server fan deselde groep
+frijwilligers. De side Kanalen fine freget dy server om de kanalen fan it
+lân datst kiest. By elk fersyk giet dyn IP-adres mei, de namme en ferzje fan
+dyn browser (de user agent) en, by Kanalen fine, it lân datst keazen hast. Gjin
+oare side makket ferbining mei in oare server.
 
 ## Wat ús host sjocht {#host}
 
@@ -63,6 +66,14 @@ webserver. It [privacybelied](https://www.cloudflare.com/privacypolicy/) fan
 Cloudflare beskriuwt hoe't it bedriuw dy gegevens behannelet. Cloudflare freget
 dyn browser ek om in mislearre ferbining oan Cloudflare te melden. Sa kin it
 bedriuw steuringen sjen.
+
+Guon siden besteane ek yn in regionale taal. Op dy siden freget de side
+ús host út hokker lân en regio dyn fersyk komt. Sa kin de side dy taal
+oanbiede. De host bepaalt dat oan de hân fan dyn IP-adres. Der wurdt neat bewarre of
+fêstlein. As do in taal keazen hast, hâldt de side op mei freegjen.
+
+De flasher hellet it firmwarebestân foar dyn board fia dizze side op, út de
+releases fan MeshCore op GitHub. GitHub sjocht ús host, net dy.
 
 De frijwilligers dy't dizze side draaie, sette de webanalytics fan Cloudflare
 net oan. Se hawwe gjin tagong ta logs fan yndividuele besikers.

@@ -5,11 +5,11 @@ description: Zamień przekaźnik ESP32 w obserwatora MeshCore dzięki firmware D
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7b9a9320'
-  seeded: '2026-10-31'
+  source_hash: '81677637'
+  seeded: '2026-12-12'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '0ccd4a85', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '602a1021']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', '49ad02ce', '19b33688', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', 'f6131e02', '99dc83fb']
+  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Obserwator to węzeł, który dodatkowo zgłasza przez MQTT i Wi-Fi to, co słyszy. Każdy obserwator pokazuje trochę więcej siatki w
@@ -24,13 +24,15 @@ MeshCore 1.18.0. Standardowy MeshCore nie obsługuje MQTT. Wszystkie polecenia p
 
 ## Czego potrzebujesz {#need}
 
-- Płytki ESP32 z Wi-Fi, na przykład Heltec V3 lub V4, LilyGo T3S3 albo
-  Xiao S3. Pełną listę płytek znajdziesz w [wydaniu](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev).
-  Płytki nRF52, na przykład RAK4631, nie mają Wi-Fi.
-- Sieci Wi-Fi 2.4 GHz w miejscu, gdzie stoi płytka.
-- Kabla USB do przesyłu danych oraz Chrome, Edge lub Opery na komputerze.
-- Kodu lotniska najbliższego twojemu węzłowi. To 3 litery, na przykład `AMS` lub `BRU`.
-  Dzięki niemu brokery (serwery, które odbierają twoje zgłoszenia) wiedzą, w jakim rejonie działa twój obserwator.
+- Płytka ESP32 z Wi-Fi, na przykład Heltec V3 lub V4, LilyGo T3S3 albo
+  Xiao S3. Wszystkie płytki znajdziesz w [wydaniu](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev).
+  Płytki nRF52, takie jak RAK4631, nie mają Wi-Fi.
+- Sieć Wi-Fi 2.4 GHz w miejscu, gdzie stoi płytka.
+- Kabel USB do transmisji danych oraz Chrome, Edge lub Opera na komputerze.
+- Kod lotniska najbliższego twojemu węzłowi, 3 litery, na przykład `AMS` lub `BRU`.
+  Ten kod informuje brokerów (serwery, które odbierają twoje zgłoszenia), w jakim
+  obszarze jest twój obserwator. Kod nie zmienia tego, które wiadomości
+  przekazuje twój węzeł. Za to odpowiadają [regiony](/guides/settings/#traffic).
 
 Nie masz Wi-Fi przy przekaźniku, ale obok stoi komputer?
 W takim razie [przygotuj konfigurację mostka](/guides/mctomqtt/).
@@ -112,11 +114,12 @@ Wpisz `get mqtt.status`. Przy każdym slocie zobaczysz jego stan:
 > msgs: on, 1: meshcore-analyzer-eu (ok), 2: dutchmeshcore-2 (ok), q:0
 ```
 
-- `ok`: połączony.
+- `ok`: połączono.
 - `wait`: w slocie brakuje ustawienia, na przykład kodu lotniska.
-- `disc`: jeszcze bez połączenia. Sprawdź Wi-Fi poleceniem `get wifi.status`.
-- `fail`: slot 7 razy z rzędu nie zdołał się połączyć, w ciągu około 20 minut. Teraz próbuje raz na 30 minut. Sprawdź adres brokera i dane logowania.
-- `inactive`: płytka nie ma miejsca na ten slot. Zobacz
+- `disc`: jeszcze nie połączono. Sprawdź Wi-Fi poleceniem `get wifi.status`.
+- `fail`: slot 7 razy z rzędu zakończył się błędem, w ciągu około 20 minut, i teraz
+  próbuje raz na 30 minut. Sprawdź adres brokera i dane logowania.
+- `inactive`: płytka nie ma miejsca na ten slot. Zajrzyj do sekcji
   [Sloty brokerów](#brokers).
 
 Potem poszukaj nazwy swojego przekaźnika na

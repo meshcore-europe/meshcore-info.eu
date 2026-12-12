@@ -5,29 +5,30 @@ description: 'Filter paketov vo firmvéri DMC pre repeatre: čo zahadzuje, hotov
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b07d39a8'
-  seeded: '2026-11-02'
+  source_hash: '55824168'
+  seeded: '2026-12-12'
   fields: {title: '20a3ef1f', lead: 'd948682d', description: 'a8c57a9f'}
-  sections: ['d06c9ddd', 'b1d9a8d1', '2dd3448d', 'ee64176e', 'a3cb880e', '09b568f0', 'a1a4fb68', '95fe64ae', 'dbac19c3', '05123b18', '3fa1bb28', 'e98b2285']
-  blocks: ['b6231504', 'c66e4d9a', 'c0502fb4', 'fa699506', 'f7008037', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '119fc5b9', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', 'f553d783', '1a83fda3', 'b6f87585', '64e2bbfa', 'dc79ca3a', '6ed9acff', 'd3701ccc', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', 'c7b214c1', 'e8da9f3e', '0742c6c4', '7f2f59ae', '2789fc6d', 'ae920329', '7dd6f173', 'e1ca9ac7', 'ac11c47b', 'ec7913ae']
+  sections: ['fe2409ef', '70a2e770', '2dd3448d', '05a62d20', 'a3cb880e', '09b568f0', 'a1a4fb68', '2895401e', 'e4a21f52', '0e401ce5', '7a1ae9b4', '7808ed96']
+  blocks: ['1731966e', 'e01bba5d', 'c0502fb4', 'fa699506', 'efb8021c', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '9556c44f', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', '6684b55e', 'b0047a6f', '1a83fda3', 'b6f87585', '64e2bbfa', '27ce4437', '18957994', '90b74594', '61f2e253', '6ed9acff', '8a076465', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', '0ac58cac', 'e8da9f3e', '902534f1', '55086c8e', 'affc1090', 'b082701f', 'ae920329', '7dd6f173', 'e1ca9ac7', 'a625650b', 'ec7913ae']
 ---
 
-Repeater (uzol, ktorý posúva správy ďalej) opakuje všetko, čo zachytí.
-V rušnej sieti je v tom aj balast. Bot prispieva každú minútu. Ďalší uzol
-každých pár minút znova vysiela svoj advert, teda pozdrav, podľa ktorého ho ostatní nájdu.
-Prichádzajú správy, ktoré precestovali pol krajiny. Každé opakovanie berie
-vysielací čas všetkým okolo teba. Vďaka filtru paketov tvoj repeater takú prevádzku
-zahodí a neposunie ju ďalej. Najprv zisti, čo tvoju sieť zaplavuje a čo okrem filtra pomáha:
-pozri návod [Odolná sieť](/guides/resilient/).
+Repeater (uzol, ktorý posiela správy ďalej) opakuje všetko, čo počuje.
+V rušnom meshi to zahŕňa aj nepotrebnú prevádzku. Bot posiela správu každú minútu.
+Jeden uzol každých pár minút znova vysiela svoj advert (pozdrav, vďaka ktorému ho ostatní nájdu).
+Prichádzajú správy, ktoré prešli cez polovicu krajiny. Každé opakovanie berie
+vysielací čas všetkým okolo teba. S paketovým filtrom tvoj repeater takú
+prevádzku zahodí a nepošle ju ďalej. Ako najprv zistiť, čo tvoj mesh zahlcuje,
+a čo okrem filtra pomáha, nájdeš v návode
+[Urob mesh odolný](/guides/resilient/).
 
 {{< callout type="warning" >}}
-Filter paketov je súčasťou **firmvéru DMC pre repeatre**, teda repeatrovej
+Paketový filter je súčasťou **DMC repeater firmvéru**, teda repeater
 verzie [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Štandardný
-MeshCore filter paketov nemá. Má príkazy `region denyf *` a
-`set flood.max.unscoped`, ktoré nájdeš na stránke [príkazov CLI](/guides/cli/).
-Tento návod vychádza z vývojovej verzie 1.18.0 `ecfb2d4` z 19. októbra 2026. Stabilná
-verzia 1.17.1 má iba filtre hopov, rýchlosti, kanálov, hashu a poškodených správ.
-Nemá ani dry-run.
+MeshCore paketový filter nemá. Má `region denyf *` a
+`set flood.max.unscoped`, ktoré nájdeš na stránke [CLI príkazy](/guides/cli/).
+Tento návod vychádza z dev verzie 1.19.0.1 z 5. decembra 2026 (`99e4f96`).
+Stabilná verzia 1.19.0 nemá `filter snr`, nemá `filter allow` a nemá
+súkromné kanály v zozname sledovaných.
 {{< /callout >}}
 
 ## Čo filter robí {#what}
@@ -37,14 +38,17 @@ všetkým uzlom v dosahu). Nikdy sa nedotkne toho, čo tvoj repeater vysiela sá
 ani paketov, ktoré idú známou trasou k jednému uzlu. Prejdú aj priame správy a
 požiadavky od tvojich kontaktov a pre ne. Filter môže zahodiť:
 
-- pakety, ktoré už prešli toľkými repeatrami (hopmi), koľko povolíš, zvlášť
-  pre každý typ paketu;
+- pakety, ktoré už prešli cez toľko repeaterov (hopov), koľko povolíš, pre
+  každý typ paketu zvlášť;
 - viac paketov jedného typu za minútu, než povolíš;
-- advert od uzla, ktorý už advert vyslal počas posledných hodín;
-- správy na kanáli, ktorý zablokuješ;
-- všetko, čo prišlo cez jeden repeater, ktorý zablokuješ;
-- skupinové správy od jedného odosielateľa alebo s jedným slovom, prípadne iba niektoré z nich;
-- skupinové správy, ktoré sú poškodené alebo staršie, než povolíš.
+- advert od uzla, ktorý už jeden poslal v posledných hodinách;
+- floody, ktoré počul tak slabo, že na nich nezáleží;
+- správy na kanáli, ktorý blokuješ;
+- všetko, čo prišlo cez jeden repeater, ktorý blokuješ;
+- skupinové správy od jedného odosielateľa alebo s jedným slovom či vzorom,
+  alebo iba niektoré z nich;
+- skupinové správy, ktoré sú poškodené alebo majú dátum posunutý ďalej do
+  minulosti či budúcnosti, než povolíš.
 
 Filter je **vypnutý**, kým ho nezapneš. Nastavuješ ho príkazmi. Zadaj ich cez USB
 v [sériovej konzole](/firmware/console/) na tomto webe. Alebo ich pošli
@@ -59,7 +63,7 @@ pre observer z návodu [MQTT na tvojom observeri](/guides/mqtt/).
 ## Najprv to vyskúšaj {#dryrun}
 
 V režime dry-run filter započíta každý paket, ktorý by zahodil, ale aj tak ho
-posunie ďalej. Takto si nastavenie vyladíš skôr, než filter niečo zahodí:
+pošle ďalej. Takto nastavenie vyskúšaš skôr, než niečo zahodí:
 
 ```text
 filter on
@@ -120,8 +124,14 @@ prejde od každého uzla jeden advert. Dokumentácia samotného firmvéru tu nas
 filter channel add #bot
 ```
 
-Tvoj repeater kanál stále počuje. Už ho však neposúva ďalším repeatrom ani
-companionom (uzlom, z ktorých ľudia píšu správy). Zablokovať môžeš najviac 16 kanálov.
+Tvoj repeater ten kanál stále počuje. Už ho ale neposiela ďalej iným
+repeaterom a companionom (uzlom, z ktorých ľudia píšu správy). Najviac 16 kanálov.
+Názov kanála začína znakom `#` alebo je to `Public`.
+
+Kanály používajú 1-bajtový hash, takže približne 1 kanál z 256 má rovnaký hash ako
+`#bot`. Filter kontroluje aj kľúč kanála, takže tieto ostatné kanály
+prejdú. `filter channel add hash #bot` blokuje iba podľa hashu, a preto
+zahodí aj tieto ostatné kanály.
 
 ### Spomaľ jedného odosielateľa {#sender}
 
@@ -132,14 +142,24 @@ filter watch add #test
 filter sender add Bob 60
 ```
 
-Bobove správy na kanáli Public a na `#test` teraz prejdú raz za minútu. Ostatné
-filter zahodí. Filter porovnáva meno v správe, takže odosielateľ ho po premenovaní obíde.
+Bobove správy na kanáli Public a `#test` teraz prejdú raz za minútu. Zvyšok filter
+zahodí. Filter porovnáva meno v správe, takže odosielateľ, ktorý si zmení meno,
+ho obíde.
+
+Z pravidla, ktoré zachytí príliš veľa, napríklad `filter sender add *` pre všetkých,
+môžeš jedného odosielateľa vyňať:
+
+```text
+filter allow add PA1XYZ Public
+```
+
+PA1XYZ teraz na kanáli Public prejde všetkými pravidlami pre odosielateľov a text. Najviac 8 výnimiek.
+Kanál vynechaj, ak má výnimka platiť pre všetky kanály, ktoré pravidlá sledujú.
 
 ### Zablokuj jeden repeater na trase {#path}
 
-Keď balast prichádza cez jeden repeater, zablokuj jeho prefix: prvú časť
-jeho ID v šestnástkovej sústave (hex). Potrebuješ na to vývojovú verziu 1.18. Verzia 1.17.1
-filter trasy nemá.
+Keď nevyžiadaná prevádzka prichádza cez jeden repeater, zablokuj jeho prefix: prvú
+časť jeho ID v šestnástkovej sústave (hex).
 
 ```text
 filter path add a1b2
@@ -168,19 +188,21 @@ Typy paketov sa zadávajú číslom. Na repeatri `filter types` zobrazí rovnak�
 
 | Príkaz | Čo robí | Predvolene |
 | --- | --- | --- |
-| `filter on` / `filter off` | Zapne alebo vypne filter. | vypnuté |
-| `filter dryrun on` / `off` | Počíta zahodenia, ale všetko posúva ďalej. | vypnuté |
-| `filter hops <type> <max>` | Zahodí pakety daného typu, ktoré už prešli týmto počtom repeatrov, 0 až 64. | 32 pre skupinové správy, 8 pre ostatné |
-| `filter rate <type> <limit> <secs> [soft]` | Za `secs` prepustí najviac `limit` paketov daného typu. So `soft` sa prepúšťanie postupne znižuje od `soft` po `limit`. `0` limit vypne. | 20 za 60 s pre priame a skupinové správy, 10 pre adverty, 5 pre ostatné |
-| `filter advert <hours>` | Advert každého uzla prepustí raz za tento počet hodín, najviac 720. | 0 (vypnuté) |
-| `filter channel add <#name>` | Prestane posúvať kanál ďalej. | žiadne |
+| `filter on` / `filter off` | Zapne alebo vypne filter. | vypnutý |
+| `filter dryrun on` / `off` | Počíta zahodené pakety, ale aj tak všetko pošle ďalej. | vypnutý |
+| `filter hops <type> <max>` | Zahodí pakety daného typu, ktoré už prešli cez toľko repeaterov, 0 až 64. | 32 pre skupinové správy, 8 pre ostatné |
+| `filter rate <type> <limit> <secs> [soft]` | Prepustí najviac `limit` paketov daného typu za `secs` sekúnd. So `soft` prepúšťanie postupne klesá od `soft` po `limit`. `0` limit vypne. | 20 za 60 s pre priame a skupinové správy, 10 pre adverty, 5 pre ostatné |
+| `filter advert <hours>` | Prepustí advert každého uzla raz za daný počet hodín, najviac 720. `filter advert clear` zabudne, ktoré uzly už prešli. | 0 (vypnuté) |
+| `filter snr <dB>` / `off` | Neposiela ďalej flood prijatý s nižším odstupom signálu od šumu, -30 až 20. | vypnutý |
+| `filter channel add <#name>` | Prestane posielať ďalej správy kanála. `filter channel add hash <#name>` blokuje každý kanál s rovnakým hashom. | žiadne |
 | `filter path add <hex>` | Zahodí všetko, čo prišlo cez repeater s týmto prefixom, 2 až 8 hex číslic. | žiadne |
-| `filter sender add <name> [secs] [prob]` | Zahodí skupinové správy od odosielateľa na kanáli Public a na sledovaných kanáloch. `Bot*` zodpovedá každému menu, ktoré začína na Bot. | žiadne |
-| `filter text add <word> [secs] [prob]` | Zahodí skupinové správy s daným slovom na kanáli Public a na sledovaných kanáloch. `^word` hľadá zhodu iba na začiatku. | žiadne |
-| `filter watch add <#name>` | Pravidlá pre odosielateľov a text budú čítať aj tento kanál, najviac 4. Public čítajú vždy. | Public |
-| `filter malformed on` / `off` | Zahodí správy na kanáli Public, ktoré sú prázdne, poškodené alebo majú dátum posunutý o viac než týždeň (kontrola dátumu čaká na nastavenie hodín). | vypnuté |
-| `filter age <minutes>` / `off` | Zahodí skupinové správy staršie než táto hodnota na kanáli Public a na sledovaných kanáloch, 1 až 10080. | vypnuté |
-| `filter hash <bytes>` | Zahodí pakety s kratším ID trasy, než je táto hodnota, 1 až 3. | 1 |
+| `filter sender add <name> [secs] [prob]` | Zahodí skupinové správy od odosielateľa na kanáli Public a sledovaných kanáloch. `Bot*` zachytí každé meno, ktoré začína na Bot. | žiadne |
+| `filter text add <word> [secs] [prob]` | Zahodí skupinové správy so slovom na kanáli Public a sledovaných kanáloch. `^word` zachytí slovo iba na začiatku, `word$` iba na konci. | žiadne |
+| `filter allow add <sender> [channel]` | Pustí odosielateľa cez všetky pravidlá pre odosielateľov a text, najviac 8. | žiadne |
+| `filter watch add <#name>` | Pravidlá pre odosielateľov a text budú čítať aj tento kanál, najviac 4. Kanál Public čítajú vždy. `filter watch add <name> <key>` pridá súkromný kanál podľa jeho kľúča v hexadecimálnom tvare. | Public |
+| `filter malformed on` / `off` | Zahodí správy na kanáli Public, ktoré sú prázdne, poškodené alebo majú dátum posunutý o viac než týždeň (kontrola dátumu čaká, kým nie sú nastavené hodiny). | vypnutý |
+| `filter age <minutes>` / `off` | Zahodí skupinové správy s dátumom posunutým do minulosti alebo budúcnosti o viac, než je táto hodnota, na kanáli Public a sledovaných kanáloch, 1 až 10080. | vypnutý |
+| `filter hash <bytes>` | Zahodí pakety s kratším ID cesty, než je táto hodnota, 1 až 3. | 1 |
 | `filter reset` | Vráti všetky nastavenia na predvolené hodnoty. | |
 
 Každé `add` má aj `remove` a `list`, napríklad `filter channel remove #bot`.
@@ -189,14 +211,18 @@ V pravidlách pre odosielateľov a text `secs` prepustí jednu správu za daný 
 pravidiel pre odosielateľov a 8 pravidiel pre text. V menách a slovách sa rozlišujú malé a veľké
 písmená. Meno má najviac 15 znakov, slovo najviac 23.
 
-Dve nastavenia zahadzujú viac, než možno čakáš:
+Meno alebo slovo môže byť vzor. `[0-9]` zachytí jednu číslicu, `{2,4}` zopakuje
+to, čo je pred ním, 2 až 4-krát, a `a|b` zachytí jedno alebo druhé. `.{0,6}` zachytí
+najviac 6 ľubovoľných znakov. Vzor `Bot[0-9]{2,4}` teda zachytí Bot12, Bot123 aj Bot1234.
+Vzor nemôže obsahovať medzeru: repeater rozdelí príkaz pri každej medzere.
+Namiesto medzery použi `.{1}`, ako v `buy.{1}now`.
 
-- `filter hash 2` zahodí takmer všetku prevádzku. Uzly predvolene posielajú
-  1-bajtové ID trasy.
-- `filter age` sa spolieha na hodiny tvojho repeatra. Nastav ich z aplikácie príkazom
-  `clock sync`, skontroluj ich príkazom `clock` a začni so štedrou hodnotou: `filter age 60`.
+Tieto nastavenia zahodia viac, než možno čakáš:
 
-Všetky nastavenia zostanú zachované aj po reštarte.
+- `filter hash 2` zahodí takmer všetku prevádzku. Uzly predvolene posielajú 1-bajtové ID cesty.
+- `filter age` sa spolieha na hodiny tvojho repeatra. Nastav ich príkazom `clock sync` z aplikácie a skontroluj príkazom `clock`. Začni s veľkorysou hodnotou: `filter age 60`. Repeater, ku ktorému sa nedostaneš, môže brať čas z advertov, ktoré počuje, ak mu zadáš `clock mesh on`.
+
+Každé nastavenie zostane zachované aj po reštarte.
 
 ## Čo filter zahodil {#stats}
 
@@ -207,10 +233,10 @@ Všetky nastavenia zostanú zachované aj po reštarte.
 ```
 
 `filter stats <topic>` zobrazí podrobnosti k jednému nastaveniu. Témy sú
-`hops`, `rate`, `channel`, `hash`, `malformed`, `advert`, `path`, `sender`,
-`text` a `age`. `filter stats top` zobrazí prvý bajt ID uzlov, za ktorými je
-najviac zahodení. Tento bajt má spoločný veľa uzlov.
-`filter stats air` ukáže vysielací čas, ktorý tvoj repeater ušetril tým, že tieto
-pakety neposunul ďalej.
+`hops`, `rate`, `channel`, `hash`, `malformed`, `advert`, `snr`, `path`,
+`sender`, `text`, `allow` a `age`. `filter stats top` zobrazí prvý bajt ID uzlov,
+od ktorých filter zahodil najviac paketov. Tento bajt má spoločný veľa uzlov.
+`filter stats air` zobrazí vysielací čas, ktorý tvoj repeater ušetril tým, že
+tieto pakety neposlal ďalej.
 
 Počítadlá začnú znova od 0 po reštarte a po príkaze `clear stats`.

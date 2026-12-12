@@ -5,11 +5,11 @@ description: Transforme un répéteur ESP32 en observateur MeshCore avec le micr
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7b9a9320'
-  seeded: '2026-10-31'
+  source_hash: '81677637'
+  seeded: '2026-12-12'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '0ccd4a85', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '602a1021']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', '49ad02ce', '19b33688', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', 'f6131e02', '99dc83fb']
+  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Un observateur est un nœud qui transmet aussi ce qu'il entend par MQTT, via
@@ -29,17 +29,18 @@ ci-dessous viennent du code source du micrologiciel, version `32dd8ad` du
 
 ## Ce qu'il te faut {#need}
 
-- Une carte ESP32 avec Wi-Fi, comme une Heltec V3 ou V4, une LilyGo T3S3 ou
-  une Xiao S3. La [release](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
+- Une carte ESP32 avec Wi-Fi, comme une Heltec V3 ou V4, une LilyGo T3S3 ou une
+  Xiao S3. La [release](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
   liste toutes les cartes. Les cartes nRF52 comme la RAK4631 n'ont pas de Wi-Fi.
 - Un réseau Wi-Fi 2.4 GHz à l'endroit où se trouve la carte.
 - Un câble USB de données, et Chrome, Edge ou Opera sur ton ordinateur.
-- Le code d'aéroport le plus proche de ton nœud, 3 lettres comme `AMS` ou
-  `BRU`. Grâce à lui, les brokers (les serveurs qui reçoivent tes rapports)
-  savent dans quelle zone se trouve ton observateur.
+- Le code de l'aéroport le plus proche de ton nœud, 3 lettres comme `AMS` ou `BRU`.
+  Il indique aux brokers (les serveurs qui reçoivent tes rapports) dans quelle zone
+  se trouve ton observateur. Le code ne change pas les messages que ton nœud
+  relaie. Les [régions](/guides/settings/#traffic) s'en chargent.
 
-Pas de Wi-Fi près de ton répéteur, mais un ordinateur à côté ?
-[Crée plutôt une configuration de passerelle](/guides/mctomqtt/).
+Pas de Wi-Fi là où se trouve ton répéteur, mais un ordinateur à côté ?
+[Crée plutôt une config de pont](/guides/mctomqtt/).
 
 ## Flasher le micrologiciel {#flash}
 
@@ -140,9 +141,9 @@ Tape `get mqtt.status`. Chaque emplacement affiche son état :
 - `ok` : connecté.
 - `wait` : il manque un réglage à l'emplacement, comme le code d'aéroport.
 - `disc` : pas encore connecté. Vérifie ton Wi-Fi avec `get wifi.status`.
-- `fail` : l'emplacement a échoué 7 fois de suite, sur environ 20 minutes. Il
+- `fail` : l'emplacement a échoué 7 fois de suite, en 20 minutes environ, et
   réessaie maintenant une fois toutes les 30 minutes. Vérifie l'adresse et
-  les identifiants du broker.
+  l'identifiant du broker.
 - `inactive` : la carte n'a pas de place pour cet emplacement. Consulte
   [Emplacements de broker](#brokers).
 

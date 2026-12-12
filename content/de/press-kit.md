@@ -21,7 +21,7 @@ translation:
 Einstellungen, Anleitungen und Tools, die die lokalen Meshes teilen.
 
 **In 1 Absatz.** MeshCore überträgt Nachrichten per Funk, ohne Internet und ohne Abo.
-Kleine LoRa-Funkgeräte, sogenannte Repeater, leiten jede Nachricht weiter, und
+Kleine LoRa-Funkgeräte, sogenannte Repeater, geben jede Nachricht weiter, und
 in ganz Europa wachsen ihre Meshes zu einem zusammen. Regionen, also die Gebiete, in denen eine Nachricht
 bleibt, halten den Verkehr lokal, deshalb hängen deine Einstellungen davon ab, wo du wohnst. meshcore-info.eu sammelt diese Einstellungen,
 die Anleitungen und die Tools an einem Ort, in 33 Sprachen. Außerdem zeigt dir die Website

@@ -13,7 +13,7 @@ translation:
   blocks: ['23d23121', 'dc5d49c3', '94204792']
 ---
 
-Jedes Projekt verlinkt auf seinen Code. Ist der Code nicht öffentlich, führt der Link zur Website. Hat der Code eine Lizenz, steht sie dabei. Jedes Projekt stammt von seinen eigenen Machern. Dokumentation und Support findest du deshalb auf der jeweiligen Projektseite. Ein Firmware-Fork ist eine veränderte Kopie von MeshCore und keine offizielle Firmware. Er kann sich anders verhalten. MeshCore-Knoten haben Rollen: Ein Companion ist das Funkgerät, von dem aus du Nachrichten schreibst. Ein Repeater leitet Nachrichten weiter. Ein Room Server führt ein gemeinsames Nachrichtenbrett. Ein Observer lädt hoch, was er empfängt.
+Jedes Projekt verlinkt auf seinen Code. Ist der Code nicht öffentlich, führt der Link zur Website. Hat der Code eine Lizenz, steht sie dabei. Jedes Projekt stammt von seinen eigenen Machern. Dokumentation und Support findest du deshalb auf der jeweiligen Projektseite. Ein Firmware-Fork ist eine veränderte Kopie von MeshCore und keine offizielle Firmware. Er kann sich anders verhalten. MeshCore-Knoten haben Rollen: Ein Companion ist das Funkgerät, von dem aus du Nachrichten schreibst. Ein Repeater gibt Nachrichten weiter. Ein Room Server führt ein gemeinsames Nachrichtenbrett. Ein Observer lädt hoch, was er empfängt.
 
 Diese Seite ist eine Auswahl. Eine längere Liste findest du bei
 [awesome-meshcore](https://meshcore.live/).

@@ -2,20 +2,19 @@
 title: Primi passi
 lead: Da una scheda nuova al tuo primo messaggio sulla mesh. Ti servono una scheda LoRa, un computer con Chrome o Edge e un telefono o un portatile per l'app.
 description: Installa MeshCore dal browser, abbina l'app, scegli il preset radio della tua zona, invia il primo messaggio ed entra nel canale locale.
-eyebrow: 6 passaggi · MeshCore v1.18.0
+eyebrow: 6 passaggi · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '0490a311'
-  seeded: '2026-11-04'
-  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '4fa6fe1e'}
-  sections: ['16c3728c', '5b6d136a', 'df7a1665', '6da9fd7a', 'cb5fb72e', 'a1cf8b26', '1741ed35', '66d00206']
-  blocks: ['16c3728c', '2a70a7ed', '6f8e6f5f', '16c11d47', 'e90b7859', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', 'ae20cb8e', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '53276869', 'f25b16fa', '7c893ae2', '7f5927b4', '26e13713', '39a142cf', 'a786620c', '216897fa', '2d222782', 'a9755900', 'f081b357']
+  source_hash: '13b8196a'
+  seeded: '2026-12-12'
+  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '5e491269'}
+  sections: ['184d22f8', 'c5d171d2', 'df7a1665', '9031b58d', 'cb5fb72e', 'a1cf8b26', 'b5081d3f', '1890977a']
+  blocks: ['184d22f8', '2a70a7ed', '6f8e6f5f', '16c11d47', '4b1b3466', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', '83302cd7', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '2d51322a', 'f25b16fa', '7c893ae2', '7f5927b4', '237d5276', '39a142cf', 'a786620c', '216897fa', 'c28003fc', 'a9755900', 'f081b357']
 ---
 
-Questi passaggi si basano sul firmware MeshCore v1.18.0 e sugli strumenti
-ufficiali di ottobre 2026. I nomi dei menu nell'app possono cambiare un po'
-da una versione all'altra.
+Questi passaggi si basano sul firmware MeshCore 1.19.0 e sugli strumenti ufficiali com'erano
+a ottobre 2026. Nell'app i nomi dei menu possono cambiare un po' da una versione all'altra.
 
 ## 1. Scegli un dispositivo {#device}
 
@@ -27,8 +26,8 @@ alternativa ne scegli uno con schermo e tastiera propri, che funziona da solo.
 Prendi la versione a 868 MHz. L'antenna in dotazione va bene; la
 [guida alle antenne](/guides/antenna/) spiega come verificarne una.
 
-Sulla tua scheda ora gira Meshtastic? Se installi MeshCore, lo sostituisci, e
-i due sistemi non comunicano tra loro.
+La tua scheda ora monta Meshtastic? Se installi MeshCore, Meshtastic viene sostituito, e i due
+non possono comunicare tra loro.
 
 {{< callout type="warning" >}}
 Collega l'antenna prima di accendere la radio. Se una radio LoRa trasmette
@@ -52,10 +51,11 @@ prima dall'app la chiave privata del companion e poi reimportala.
 
 ## 3. Installa l'app {#app}
 
-L'app ufficiale MeshCore esiste per Android, iOS, Windows e macOS;
-[meshcore.io](https://meshcore.io) rimanda a tutte le versioni. C'è anche
-un'app web su [app.meshcore.nz](https://app.meshcore.nz), che funziona in
-Chrome o Edge su un computer.
+L'app ufficiale MeshCore è disponibile per Android, iOS, Windows e macOS;
+[meshcore.io](https://meshcore.io) rimanda a tutte le versioni. Esiste anche
+un'app web su [app.meshcore.nz](https://app.meshcore.nz) che funziona in Chrome
+o Edge da computer. [App MeshCore](/apps/) elenca tutte le versioni e
+quanto costano.
 
 ## 4. Abbina il tuo nodo {#pair}
 
@@ -92,21 +92,21 @@ preset non richiede un aggiornamento dell'app.
 
 ## 6. Saluta {#hello}
 
-1. **Fatti conoscere.** Invia un *annuncio* dall'app. Un annuncio "flood"
-   passa attraverso i ripetitori (nodi che inoltrano i messaggi), così
-   tutti sulla mesh possono aggiungerti.
+1. **Annunciati.** Invia un *annuncio* dall'app. Un annuncio "flood" passa
+   attraverso i ripetitori (nodi che inoltrano i messaggi), così chiunque
+   sulla mesh può aggiungerti.
    I companion non si annunciano mai in automatico.
 2. **Trova gli altri.** Le persone compaiono nei tuoi contatti quando i loro
-   annunci ti raggiungono. Di default i ripetitori inviano un annuncio flood
+   annunci ti raggiungono. Per impostazione predefinita i ripetitori inviano un annuncio flood
    ogni 47 ore, quindi la tua lista può impiegare 2 giorni a riempirsi.
 3. **Invia un messaggio.** Apri un contatto e scrivi. Il primo messaggio va
-   in flood sulla rete; il destinatario ti rimanda il percorso seguito, e i
-   messaggi successivi usano quel percorso.
+   in flood sulla mesh; il destinatario ti rimanda il percorso seguito e i
+   messaggi successivi seguono quel percorso.
 4. **Entra nei canali.** Il canale **Public** è già configurato; quello che
-   scrivi lì arriva a tutti sulla mesh. Aggiungi il *canale hashtag* della
+   scrivi lì raggiunge tutti sulla mesh. Aggiungi il *canale hashtag* della
    tua regione (un nome che inizia con `#`) digitandone il nome. Il tuo
    [gruppo locale](/community/) ti dirà quali canali sono attivi.
-   Vuoi conoscerli di persona? Guarda gli [incontri](/meetings/) vicino a te.
+   Vuoi incontrarli di persona? Guarda gli [incontri](/meetings/) vicino a te.
 
 ## Quando qualcosa non funziona {#troubleshooting}
 
@@ -119,10 +119,10 @@ una portata ridotta; tieni il telefono vicino.
 Rimuovi il dispositivo dalle impostazioni Bluetooth del telefono, riavvia il
 Bluetooth e abbinalo di nuovo con il PIN sullo schermo o con `123456`.
 
-**Non compare nessuno tra i miei contatti.**
-Controlla che il preset corrisponda alla tua zona. Invia un annuncio flood.
-Se non c'è un ripetitore a portata, sentirai solo le radio vicine; la
-[pagina della mappa](/map/) mostra dove si trovano i ripetitori.
+**Nei miei contatti non compare nessuno.**
+Controlla che il tuo preset corrisponda alla tua zona. Invia un annuncio flood. Se
+non c'è nessun ripetitore a portata, senti solo le radio vicine; la
+[pagina della mappa](/map/) mostra dove sono i ripetitori.
 
 **Un contatto risulta "visto l'ultima volta" giorni fa, anche se è attivo.**
 Uno dei due nodi ha l'ora sbagliata. Un companion prende l'ora dal tuo
@@ -144,11 +144,11 @@ che nessun controllo di regione blocca. Chiedi al tuo
 controlla [le impostazioni per la tua zona](/guides/settings/#traffic).
 
 **L'app non si collega più al tuo companion.**
-Alcune schede hanno un pulsante utente, per esempio alcune schede RAK e
-l'Heltec T114. Tienilo premuto nei primi 8 secondi dopo l'avvio della
-scheda. Il companion apre una console di emergenza via USB. Nella console su
-[flasher.meshcore.io](https://flasher.meshcore.io), `set pin <pin>` imposta
-un nuovo PIN Bluetooth ed `erase` cancella il dispositivo.
+Alcune schede hanno un pulsante utente, come alcune schede RAK e l'Heltec T114.
+Tienilo premuto entro i primi 8 secondi dall'avvio della scheda. Il companion apre
+una console di recupero via USB. Nella console su
+[flasher.meshcore.io](https://flasher.meshcore.io), `set pin <pin>` imposta un
+nuovo PIN Bluetooth e `erase` azzera il dispositivo.
 
 **Su Linux il flasher non riesce ad aprire la porta seriale.**
 Il tuo utente deve avere accesso alla porta, per esempio con

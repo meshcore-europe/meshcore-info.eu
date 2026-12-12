@@ -1,16 +1,16 @@
 ---
 title: Guia de antenas
 lead: A antena certa, bem montada, chega mais longe do que mais potência. Verifica a antena do teu companion e depois escolhe, liga e monta uma para um repetidor.
-description: 'Escolhe e monta uma antena MeshCore para 868 MHz: verificar a antena de chicote de um companion, tipos de antena e ganho, conectores, perda do cabo por metro, filtros, montagem e como o ganho conta para o limite legal.'
+description: 'Escolhe e monta uma antena MeshCore para 868 MHz: verifica a antena de chicote de um companion, os tipos de antena e o ganho, os conectores, a perda do cabo por metro, os filtros, a montagem e como o ganho conta para o limite legal.'
 eyebrow: Companion e repetidor · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-12'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 A altura, uma antena afinada e um cabo curto dão mais alcance do que
@@ -25,9 +25,9 @@ Coloca a antena antes de ligares o rádio. Um rádio LoRa que
 transmite sem antena pode danificar o seu próprio chip.
 {{< /callout >}}
 
-A antena que veio com a tua placa serve. Coloca-a, segura o
-nó na vertical e começa a enviar mensagens. Uma antena melhor
-num companion traz pouco; um repetidor ao teu alcance traz muito.
+A antena que veio com a tua placa cumpre a função. Liga-a, segura o
+nó na vertical e começa a enviar mensagens. Com uma antena
+melhor num companion ganhas pouco; com um repetidor ao alcance ganhas muito.
 
 Compra uma antena whip à parte só quando a fornecida estiver partida ou em falta.
 Nem todas as whip vendidas para 868 MHz estão afinadas para essa frequência.
@@ -69,7 +69,7 @@ a montares.
 
 O ganho não acrescenta potência. Pega no sinal que iria para cima e para baixo
 e envia-o ao longo do horizonte. É como uma lanterna que focas: a mesma pilha,
-um feixe mais longo e mais estreito. Um dipolo e um colinear do mesmo fabricante
+um feixe mais longo e mais estreito. Um dipolo e uma colinear do mesmo fabricante
 mostram-no:
 
 | Antena | Ganho | Abertura vertical do feixe |
@@ -92,13 +92,13 @@ e 25 graus de largura (Amphenol Procom
 7176870), e nada para os lados.
 
 O ganho mede-se em relação a uma referência. O dBi compara com uma antena ideal que
-emite por igual em todas as direções. O dBd compara com um dipolo de meia onda,
-que tem por si só 2.15 dBi: nem a antena mais simples emite alguma coisa a direito
-para cima ou para baixo. Um dipolo mais comprido, de 1.25 comprimentos de onda, chega a 5.2 dBi.
-Um colinear, por sua vez, empilha elementos de meia onda uns sobre os outros: quanto mais empilha,
-maior o ganho. Comprime o mesmo sinal em metade do espaço e ali fica
+emite da mesma forma em todas as direções. O dBd compara com um dipolo de meia onda,
+que tem 2.15 dBi: até a antena mais simples não emite nada diretamente
+para cima ou para baixo. Um dipolo mais longo, de 1.25 comprimentos de onda, chega aos 5.2 dBi. Um colinear
+empilha antes elementos de meia onda uns sobre os outros: quanto mais empilha, maior
+o ganho. Se meteres o mesmo sinal em metade do espaço, fica ali
 duas vezes mais forte: 3 dB. Num quarto, 4 vezes mais forte: 6 dB.
-Os fabricantes indicam o ganho em dBi; o limite legal conta-se em dBd, consulta
+Os fabricantes indicam o ganho em dBi; o limite legal conta em dBd, vê
 [Dentro do limite legal](#legal).
 
 ### Que ganho para o teu local {#choose-gain}
@@ -128,12 +128,12 @@ veio é o que lhe serve melhor.
 
 ## Porquê na vertical {#vertical}
 
-As antenas ouvem-se melhor quando apontam na mesma direção. A perda
-aumenta com o ângulo entre elas: 45 graus custam 3 dB, metade do teu
-sinal. A 90 graus, uma antena deitada contra uma vertical, em teoria não
-chega nada. A mesh está na vertical, por isso a tua antena também tem de estar. Isto
-vale também para um companion numa secretária: se o deitares, todos os
-nós à tua volta ouvem menos.
+As antenas ouvem-se melhor quando apontam na mesma direção. A perda aumenta
+com o ângulo entre elas: 45 graus custam 3 dB, metade do teu sinal. A
+90 graus, com uma antena deitada e a outra na vertical, em teoria não
+chega nada. A mesh está na vertical, por isso a tua antena também fica. O mesmo se aplica
+a um companion em cima da secretária: se o deitares, todos os nós à tua volta ouvem
+menos.
 
 ## Conectores {#connectors}
 
@@ -198,23 +198,22 @@ e a banda passante tem de incluir a frequência do teu preset.
 
 ## Montagem {#mounting}
 
-- **Acima da beira do telhado.** A antena precisa de vista desimpedida em
-  todas as direções que serve. Mesmo poucos metros acima dos telhados à
-  volta ajudam. Em [Escolher um local](/repeater-guide/#site), no guia do
-  repetidor, vês como verificar a vista.
-- **Longe de metal.** Caleiras, mastros, outras antenas e telhados de
-  metal junto à antena alteram o diagrama e a afinação. Monta-a no topo
-  do mastro, não ao lado.
-- **Na vertical.** Usa um nível de bolha. Vê [Porquê na vertical](#vertical).
-- **Laço de escorrimento.** Deixa o cabo descer abaixo do conector antes de
-  subir ou entrar. Assim, a água pinga em vez de escorrer para a junta.
-- **Veda todos os conectores exteriores.** Água num conector aumenta a
-  perda e corrói o pino. Veda-o contra a chuva e verifica a vedação todos
-  os anos.
-- **Raios.** Uma antena num telhado é um alvo. Um descarregador de gás no
-  cabo dispara com uma sobretensão e envia-a para a terra. Segue
-  [Hardware](/repeater-guide/#hardware) no guia do repetidor e as regras
-  locais para a ligação à terra.
+- **Acima da linha dos telhados.** A antena precisa de visibilidade desimpedida em todas
+  as direções que cobre. Mesmo poucos metros acima dos telhados vizinhos
+  já ajudam. [Escolhe um local](/repeater-guide/#site), no guia do repetidor, mostra
+  como verificar a visibilidade.
+- **Longe de metal.** Caleiras, mastros, outras antenas e telhados de metal junto
+  à antena alteram o diagrama de radiação e a sintonia. Monta-a no topo do mastro, não ao
+  lado dele.
+- **Na vertical.** Usa um nível de bolha; vê [Porquê na vertical](#vertical).
+- **Laço de gotejamento.** Deixa o cabo descer abaixo do conector antes de subir
+  ou entrar. Assim a água pinga do cabo e não escorre para a junção.
+- **Veda todos os conectores exteriores.** A água num conector aumenta a perda
+  e corrói o pino. Veda-o contra a chuva e verifica a vedação todos os anos.
+- **Raios.** Uma antena num telhado é um alvo. Um descarregador de gás
+  no cabo dispara perante uma sobretensão e desvia-a para a terra. Segue
+  [Hardware](/repeater-guide/#hardware), no guia do repetidor, e as regras locais
+  para a ligação à terra.
 
 ## Dentro do limite legal {#legal}
 

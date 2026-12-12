@@ -5,11 +5,11 @@ description: Paversk ESP32 retransliatorių MeshCore stebėtoju su DMC observer 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7b9a9320'
-  seeded: '2026-11-02'
+  source_hash: '81677637'
+  seeded: '2026-12-12'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '0ccd4a85', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '602a1021']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', '49ad02ce', '19b33688', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', 'f6131e02', '99dc83fb']
+  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Stebėtojas (observer) yra mazgas, kuris per Wi-Fi ir MQTT dar praneša, ką girdi.
@@ -28,17 +28,18 @@ toliau pateiktas komandas paėmėme iš programinės įrangos šaltinio kodo (ve
 
 ## Ko tau reikia {#need}
 
-- ESP32 plokštės su Wi-Fi, pavyzdžiui, Heltec V3 ar V4, LilyGo T3S3 arba
-  Xiao S3. [Laidos puslapyje](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
+- ESP32 plokštė su Wi-Fi, pavyzdžiui, Heltec V3 ar V4, LilyGo T3S3 ar
+  Xiao S3. [Leidime](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
   išvardytos visos plokštės. nRF52 plokštės, pavyzdžiui, RAK4631, neturi Wi-Fi.
-- 2.4 GHz Wi-Fi tinklo toje vietoje, kur stovi plokštė.
-- USB duomenų kabelio ir Chrome, Edge arba Opera naršyklės kompiuteryje.
-- Tavo mazgui artimiausio oro uosto 3 raidžių kodo, pavyzdžiui, `AMS` arba `BRU`.
-  Pagal jį brokeriai (serveriai, kurie gauna tavo pranešimus) žino, kurioje
-  vietovėje yra tavo stebėtojas.
+- 2.4 GHz Wi-Fi tinklas ten, kur yra plokštė.
+- USB duomenų kabelis ir Chrome, Edge ar Opera tavo kompiuteryje.
+- Tavo mazgui artimiausio oro uosto kodas iš 3 raidžių, pavyzdžiui, `AMS` ar `BRU`.
+  Jis nurodo brokeriams (serveriams, kurie gauna tavo ataskaitas), kurioje vietovėje
+  yra tavo stebėtojas. Kodas nekeičia, kurias žinutes tavo mazgas
+  perduoda toliau. Tai lemia [regionai](/guides/settings/#traffic).
 
 Prie retransliatoriaus nėra Wi-Fi, bet šalia yra kompiuteris?
-Tada [susikurk tilto konfigūraciją](/guides/mctomqtt/).
+Tada [sukurk tilto konfigūraciją](/guides/mctomqtt/).
 
 ## Programinės įrangos įrašymas {#flash}
 
@@ -135,10 +136,9 @@ tada prievadų taisyklė negalioja.
 - `ok`: prisijungta.
 - `wait`: lizdui trūksta nustatymo, pavyzdžiui, oro uosto kodo.
 - `disc`: dar neprisijungta. Patikrink Wi-Fi komanda `get wifi.status`.
-- `fail`: lizdui nepavyko prisijungti 7 kartus iš eilės per maždaug 20 minučių
-  ir dabar jis bando kartą per 30 minučių. Patikrink brokerio adresą ir
-  prisijungimo duomenis.
-- `inactive`: plokštėje šiam lizdui nėra vietos. Žr.
+- `fail`: lizdui nepavyko prisijungti 7 kartus iš eilės, per maždaug 20 minučių.
+  Dabar jis bando kartą per 30 minučių. Patikrink brokerio adresą ir prisijungimo duomenis.
+- `inactive`: plokštėje nėra vietos šiam lizdui. Žr.
   [Brokerių lizdai](#brokers).
 
 Tada ieškok savo retransliatoriaus pavadinimo

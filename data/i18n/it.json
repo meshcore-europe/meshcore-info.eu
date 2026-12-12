@@ -3,7 +3,7 @@
     "language": "it",
     "name": "Italiano",
     "managed_by": "community",
-    "updated": "2026-11-30"
+    "updated": "2026-12-12"
   },
   "site_tagline": {
     "value": "Messaggi senza rete in tutta Europa",
@@ -22,6 +22,12 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "f31fb882"
+  },
+  "meta_title.apps": {
+    "value": "App MeshCore per Android, iOS, PC e web",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "609c8eb6"
   },
   "meta_title.community": {
     "value": "Gruppi locali MeshCore in Europa",
@@ -88,6 +94,30 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "feefe939"
+  },
+  "meta_title.guides-room-server": {
+    "value": "Configurare un room server MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "61ddbf4f"
+  },
+  "meta_title.guides-without-a-repeater": {
+    "value": "MeshCore senza ripetitore, per gruppi",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "2ff4463d"
+  },
+  "meta_title.guides-host-a-repeater": {
+    "value": "Un ripetitore MeshCore sul tuo edificio",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "9780bb5c"
+  },
+  "meta_title.found-a-repeater": {
+    "value": "Hai trovato un ripetitore MeshCore? Cos'è quella scatola",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "2831d2f8"
   },
   "meta_title.guides-filter": {
     "value": "Filtro pacchetti per ripetitori MeshCore",
@@ -162,10 +192,10 @@
     "_source": "c9b8cb68"
   },
   "meta_title.support": {
-    "value": "Risolvere i problemi di MeshCore",
+    "value": "Aiuto MeshCore: risolvi un problema, scopri come fare",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "2c54394c"
+    "_seeded": "2026-12-12",
+    "_source": "647a0ffc"
   },
   "meta_title.support-no-nodes": {
     "value": "MeshCore non vede nessun nodo",
@@ -202,6 +232,36 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "c9f8e18b"
+  },
+  "meta_title.support-add-contact": {
+    "value": "Come aggiungere un contatto in MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "f7c11a64"
+  },
+  "meta_title.support-private-message": {
+    "value": "Come inviare un messaggio privato in MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "b4e9f0cd"
+  },
+  "meta_title.support-reach-repeater": {
+    "value": "Come collegarti a un ripetitore MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "c2efe6be"
+  },
+  "meta_title.support-manage-repeater": {
+    "value": "Come configurare un ripetitore MeshCore da remoto",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "fc729a49"
+  },
+  "meta_title.support-change-key": {
+    "value": "Come cambiare la tua chiave pubblica MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "920c9aa7"
   },
   "site_description": {
     "value": "La guida della community a MeshCore in Europa: primi passi, hardware, gruppi locali, mappe di copertura e ripetitori. Non commerciale e open source.",
@@ -1505,6 +1565,12 @@
     "_seeded": "2026-10-28",
     "_source": "c205924d"
   },
+  "project_cat_network": {
+    "value": "Rete",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1744b964"
+  },
   "project_archived": {
     "value": "Archiviato",
     "_ai": true,
@@ -2291,6 +2357,18 @@
     "_seeded": "2026-10-26",
     "_source": "0eab0a7c"
   },
+  "device.heltec-meshpocket-v2.notes": {
+    "value": "Un power bank con un nodo all'interno che ricarica il telefono in wireless. Ha il GPS e funziona anche come ripetitore o room server.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "03434691"
+  },
+  "device.heltec-rc52.notes": {
+    "value": "Una piccola scheda senza schermo e senza connettore per la batteria. Schermo e GPS sono disponibili come schede di espansione.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "215ba513"
+  },
   "device.heltec-meshsolar.notes": {
     "value": "Scheda per un ripetitore solare: accetta da una a quattro celle e un pannello da 18 a 24 V. GPS e schermo sono accessori.",
     "_ai": true,
@@ -2465,6 +2543,18 @@
     "_seeded": "2026-11-21",
     "_source": "5f56d266"
   },
+  "community.nl-nodenet-amsterdam.desc": {
+    "value": "Waag Futurelab e il Comune di Amsterdam hanno testato una rete mesh per le emergenze, con 30 nodi ospitati da abitanti di Amsterdam. Il progetto pilota è durato da dicembre 2025 a maggio 2026.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "f79fa147"
+  },
+  "community.nl-nodenet-rotterdam.desc": {
+    "value": "Waag Futurelab e il Comune di Rotterdam cercano chi nella regione di Rotterdam lavora già con reti mesh. Studiano anche come la città può aiutare con una rete mesh per le emergenze. Il progetto dura fino alla fine del 2026. Puoi contattare il team tramite la pagina del progetto.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "a967038e"
+  },
   "community.be-radio-actief.desc": {
     "value": "Wiki e Discord belgi, avviati da radioamatori che hanno portato MeshCore in Belgio a fine 2025. Parte di una più ampia comunità di appassionati di radio.",
     "_ai": true,
@@ -2562,10 +2652,10 @@
     "_source": "d0895f3b"
   },
   "community.dk-meshcom-sonderjylland.desc": {
-    "value": "Guide in danese su come iniziare, impostazioni radio e hardware, con il diario di costruzione di un ripetitore solare e un analizzatore dal vivo.",
+    "value": "Guide in danese su come iniziare, impostazioni radio e hardware, con il diario di costruzione di un ripetitore solare e un analizzatore in tempo reale.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "77f2c22e"
+    "_seeded": "2026-12-12",
+    "_source": "ac280630"
   },
   "community.se-meshat.desc": {
     "value": "Punto d'incontro svedese per le reti mesh, con forum, Discord e una stanza Matrix. Gestisce servizi MQTT e mappe MeshCore e copre anche altri progetti mesh.",
@@ -2718,10 +2808,10 @@
     "_source": "2a7d4602"
   },
   "community.de-ffnw.desc": {
-    "value": "Associazione Freifunk che dal 2013 gestisce una rete mesh WiFi comunitaria nella regione Weser-Ems e ora gestisce anche ripetitori MeshCore.",
+    "value": "Associazione Freifunk che dal 2013 gestisce una rete mesh Wi-Fi comunitaria nella regione Weser-Ems e ora gestisce anche ripetitori MeshCore.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "6fd9acc0"
+    "_seeded": "2026-12-12",
+    "_source": "2063a98b"
   },
   "community.de-meshcore-dresden.desc": {
     "value": "Gruppo che costruisce una rete MeshCore a Dresda e dintorni, con l'elenco delle sue regioni e dei suoi canali.",
@@ -2819,6 +2909,18 @@
     "_seeded": "2026-11-30",
     "_source": "ef379b20"
   },
+  "community.de-the-maesh.desc": {
+    "value": "Community MeshCore per la regione di Stoccarda, sostenuta da Freifunk Stuttgart, con una guida per iniziare, impostazioni per ripetitori, il canale #stuttgart e la regione de-bw-str.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "c22f5e0f"
+  },
+  "community.de-hessenmesh.desc": {
+    "value": "Rete MeshCore per il land dell'Assia, per residenti, servizi di emergenza e comuni, con il canale #hessen.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "53406626"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Gruppo di utenti di radio mesh per la contea di Mayo.",
     "_ai": true,
@@ -2879,6 +2981,12 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "5357e7fd"
+  },
+  "community.es-madmesh.desc": {
+    "value": "Community MeshCore per Madrid e la Spagna centrale, con guide di configurazione, impostazioni per ripetitori e la regione es-centro. Il suo gruppo Telegram è per tutta la Spagna.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "6e9fca4b"
   },
   "community.es-nomadmesh.desc": {
     "value": "Rete MeshCore comunitaria nelle Alpujarras.",
@@ -2949,14 +3057,14 @@
   "map.cz-analyzer-backup.desc": {
     "value": "Seconda istanza CoreScope per la rete ceca, con circa tanti observer quanti l'analizzatore principale. Usala quando quello principale non funziona.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "f789aae5"
+    "_seeded": "2026-12-12",
+    "_source": "9e4cf33d"
   },
   "map.cz-rfa-corescope.desc": {
-    "value": "Piccola istanza CoreScope con alcuni observer in una zona della Repubblica Ceca. La community ceca la indica come analizzatore di riserva.",
+    "value": "Piccola istanza CoreScope con pochi observer in una zona della Repubblica Ceca. La community ceca la elenca come analizzatore di riserva.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "246c8232"
+    "_seeded": "2026-12-12",
+    "_source": "3e7e375c"
   },
   "map.cz-live-map.desc": {
     "value": "Mappa live della rete ceca che disegna il percorso di ogni pacchetto appena arriva, con attività dei nodi, statistiche e linea di vista.",
@@ -3205,10 +3313,10 @@
     "_source": "f3bb8a9a"
   },
   "project.meshcore-regions.desc": {
-    "value": "Catalogo JSON modificabile dalla community dei codici regione MeshCore usati nel mondo.",
+    "value": "Catalogo JSON, modificabile dalla community, dei codici di regione MeshCore usati nel mondo.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "ea403726"
+    "_seeded": "2026-12-12",
+    "_source": "3e57d205"
   },
   "project.zephcore.desc": {
     "value": "Port di MeshCore da Arduino al sistema operativo in tempo reale Zephyr.",
@@ -3451,10 +3559,10 @@
     "_source": "e955c5f7"
   },
   "project.local-meshcore-analyzer.desc": {
-    "value": "Uno strumento per Windows che si collega alla tua radio companion. Mostra quanto traffico gestisce ogni ripetitore vicino a te, per regione, tipo di messaggio e canale. Trova anche i pacchetti che girano in tondo e disegna i percorsi su una mappa. I dati dei pacchetti restano sul tuo computer. Gratuito per uso privato e non commerciale.",
+    "value": "Uno strumento per Windows e Linux che si collega alla tua radio companion. Mostra quanto traffico portano i ripetitori vicino a te, per regione, tipo di messaggio e canale. Trova anche i pacchetti che girano in tondo e disegna i percorsi su una mappa. I dati dei pacchetti restano sul tuo computer. Gratuito per uso privato e non commerciale.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "22799ea6"
+    "_seeded": "2026-12-12",
+    "_source": "3136dddf"
   },
   "project.lusofw.desc": {
     "value": "Firmware MeshCore della community portoghese, usato anche in Brasile e in Galizia. Si basa su MeshCore standard e resta compatibile con esso, con impostazioni predefinite portoghesi come le regioni ricavate dalla posizione del nodo.",
@@ -3468,11 +3576,23 @@
     "_seeded": "2026-11-30",
     "_source": "e451f2ca"
   },
-  "project.meshcore-ninja.desc": {
-    "value": "Un catalogo dell'ecosistema MeshCore: reti regionali con le loro impostazioni radio, dispositivi, build del firmware e software. Contiene anche case stampabili in 3D e un elenco di comandi per ripetitori.",
+  "project.dtis.desc": {
+    "value": "Una rete di 30 ripetitori MeshCore in tutti i Paesi Bassi, posizionati da 10 a 208 m di altezza presso università, istituti superiori e altri partner. SkyLab li installa, con il supporto di SURF.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "7b521ff1"
+    "_seeded": "2026-12-12",
+    "_source": "18c5b4fe"
+  },
+  "project.meshcore-ninja.desc": {
+    "value": "Un catalogo dell'ecosistema MeshCore: reti regionali con le loro impostazioni radio, dispositivi, build del firmware e software. Ha anche custodie stampabili in 3D e un elenco dei comandi per ripetitori.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "7eca93b2"
+  },
+  "project.meshcore-fuota.desc": {
+    "value": "Aggiorna il firmware dei ripetitori MeshCore via LoRa, attraverso la mesh stessa. L'aggiornamento viaggia come patch con un manifest firmato. Un ripetitore torna al firmware precedente se quello nuovo fallisce l'avvio di prova 3 volte. Basato su MeshCore 1.18.0.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "3d638ad5"
   },
   "guides_group_start": {
     "value": "Il tuo primo nodo",
@@ -3573,8 +3693,8 @@
   "guides_card_resilient_desc": {
     "value": "Qualcosa disturba la mesh vicino a te? Scopri cos'è e attiva sul tuo ripetitore l'impostazione che lo blocca.",
     "_ai": true,
-    "_seeded": "2026-10-31",
-    "_source": "a0476ea5"
+    "_seeded": "2026-12-12",
+    "_source": "8a371928"
   },
   "guides_card_filter_title": {
     "value": "Filtro dei pacchetti",
@@ -3619,10 +3739,10 @@
     "_source": "a13cc6cb"
   },
   "guides_card_cli_desc": {
-    "value": "I comandi di un ripetitore, ciascuno con la sua funzione.",
+    "value": "I comandi di un ripetitore, ognuno con ciò che fa.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "977f43d6"
+    "_seeded": "2026-12-12",
+    "_source": "a58dd107"
   },
   "firmware_card_flasher_title": {
     "value": "Flash",
@@ -3708,6 +3828,18 @@
     "_seeded": "2026-10-26",
     "_source": "8877399e"
   },
+  "area_change_de_hh_regions": {
+    "value": "Aggiungi le regioni servite dal tuo ripetitore: HanseMesh, Amburgo e Germania settentrionale. Non aggiungere de, perché i ripetitori di Amburgo la bloccano.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "0b747464"
+  },
+  "area_change_de_mv_mse_regions": {
+    "value": "Aggiungi le regioni servite dal tuo ripetitore: Germania, al suo interno Meclemburgo-Pomerania Anteriore, e al suo interno sia la Mecklenburgische Seenplatte sia la tua città.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "8d1a3ff5"
+  },
   "area_change_de_mv_regions": {
     "value": "Aggiungi le regioni servite dal tuo ripetitore, ognuna dentro quella superiore: Europe, Germany, Mecklenburg-Vorpommern e la tua città.",
     "_ai": true,
@@ -3756,11 +3888,95 @@
     "_seeded": "2026-10-26",
     "_source": "4e3414d1"
   },
+  "area_change_es_centro_regions": {
+    "value": "Aggiungi la Spagna e, al suo interno, la Spagna centrale (es-centro). La Spagna centrale diventa la regione predefinita.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "55ad5014"
+  },
+  "area_change_path_hash_3": {
+    "value": "Usa un hash del percorso da 3 byte: distingue 16,7 milioni di ripetitori invece di 256.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "bfbf7981"
+  },
+  "area_change_es_centro_max": {
+    "value": "Smetti di ripetere i pacchetti flood dopo 10 hop. Il valore predefinito del firmware è 64.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1c86cfed"
+  },
+  "area_change_es_centro_max_advert": {
+    "value": "Lascia viaggiare gli annunci per al massimo 8 hop, il valore predefinito del firmware. MadMesh consente più dei 3 hop che questa pagina consiglia per ogni ripetitore.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "65313e39"
+  },
+  "area_change_es_centro_max_unscoped": {
+    "value": "Smetti di ripetere i pacchetti senza regione dopo 10 hop. MadMesh consente più dell'1 hop che questa pagina consiglia per ogni ripetitore.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "43fe4b9f"
+  },
+  "area_change_zero_hop_off": {
+    "value": "Disattiva l'annuncio che sentono solo i tuoi vicini diretti.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "50df9ac7"
+  },
+  "area_change_flood_advert_24": {
+    "value": "Invia il tuo annuncio flood ogni 24 ore.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "6b7bd03e"
+  },
+  "area_change_es_centro_companion_region": {
+    "value": "Imposta la regione predefinita (Default Region Scope) su es-centro. Assegna al canale pubblico la regione es.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "10e07232"
+  },
+  "area_change_companion_path_hash_3": {
+    "value": "Imposta la dimensione predefinita dell'hash del percorso a 3 byte.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "523d4b4b"
+  },
   "area_preset": {
     "value": "Preset radio",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "6fd605ec"
+  },
+  "area_note_es_centro": {
+    "value": "Per la Comunidad de Madrid e le parti di Castilla-La Mancha e Castilla y León tra la Sierra de Guadarrama e i Montes de Toledo. Il gruppo locale ha scelto es-centro come regione predefinita dal 1 dicembre 2026.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "97deda71"
+  },
+  "area_note_de_hh": {
+    "value": "Amburgo e dintorni usano SF7 dal 6 dicembre 2026. L'app non ha un preset per Amburgo, quindi scegli Netherlands: ha gli stessi valori. Su un collegamento debole puoi usare CR8 invece di CR5.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1bf184a8"
+  },
+  "area_note_de_mv_mse": {
+    "value": "MSEmesh nel distretto della Mecklenburgische Seenplatte usa EU/UK (Narrow) senza modifiche, quindi SF8. Il resto del Meclemburgo-Pomerania Anteriore usa SF9.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "9627680c"
+  },
+  "area_note_de_mv": {
+    "value": "Il Meclemburgo-Pomerania Anteriore usa SF9 dal 1 dicembre 2026, perché i suoi ripetitori sono pochi e distanti. L'app non ha un preset per questa zona, quindi scegli EU/UK (Narrow) e imposta a mano lo spreading factor a 9.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "4e5d9cea"
+  },
+  "area_radio_preset_value": {
+    "value": "preset: {value}",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1095bf6d"
   },
   "area_note_pt_bridges": {
     "value": "Il Portogallo usa entrambi i preset, e dei bridge trasportano tutto il traffico MeshCore tra i due. Portugal 433 richiede una scheda con radio a 433 MHz.",
@@ -4278,6 +4494,12 @@
     "_seeded": "2026-10-26",
     "_source": "3f05bbfc"
   },
+  "regions_body_flat": {
+    "value": "Una regione è un codice per un'area. Assegna al tuo ripetitore le regioni in cui si trova. Il ripetitore inoltra i messaggi per ognuna di esse.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "70e3951a"
+  },
   "regions_map_body": {
     "value": "Quali codici sono in uso varia da area ad area. La mappa mostra le regioni usate dai ripetitori intorno a te: usa quelle dei tuoi vicini, altrimenti il tuo ripetitore scarta i loro messaggi.",
     "_ai": true,
@@ -4621,10 +4843,22 @@
     "_source": "681e1209"
   },
   "cli_build_wifi": {
-    "value": "WiFi",
+    "value": "Wi-Fi",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-12",
+    "_source": "337253f2"
+  },
+  "cli_build_screen": {
+    "value": "uno schermo",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "bdbecfbb"
+  },
+  "cli_build_buzzer": {
+    "value": "un cicalino",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "d17d5784"
   },
   "cli_group_operational": {
     "value": "Riavvio, reset e aggiornamento",
@@ -4717,10 +4951,16 @@
     "_source": "681e1209"
   },
   "cli_group_wifi": {
-    "value": "WiFi",
+    "value": "Wi-Fi",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-12",
+    "_source": "337253f2"
+  },
+  "cli_group_screen": {
+    "value": "Schermo e cicalino",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "ca1e26ba"
   },
   "cmd_reboot_desc": {
     "value": "Riavvia subito il nodo, e il nodo non ti invia alcuna risposta. Usalo per applicare impostazioni che hanno effetto solo dopo un riavvio.",
@@ -4753,10 +4993,10 @@
     "_source": "39198623"
   },
   "cmd_start_ota_desc": {
-    "value": "Avvia un aggiornamento del firmware via radio sulle schede ESP32 e nRF52 che lo supportano. ESP32 apre un access point WiFi, nRF52 avvia un aggiornamento Bluetooth.",
+    "value": "Avvia un aggiornamento del firmware via etere sulle schede ESP32 e nRF52 che lo supportano. ESP32 apre un access point Wi-Fi, nRF52 avvia un aggiornamento via Bluetooth.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "69bd5985"
+    "_seeded": "2026-12-12",
+    "_source": "fc015cac"
   },
   "cmd_erase_desc": {
     "value": "Cancella il file system del nodo, comprese impostazioni e identità, solo da seriale. Usalo per un ripristino di fabbrica, perché non puoi annullarlo.",
@@ -4775,6 +5015,12 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "21526c3a"
+  },
+  "cmd_advert_loc_desc": {
+    "value": "Sceglie la posizione negli annunci: nessuna, la posizione GPS in tempo reale (share) o lat e lon salvate (prefs). È la stessa impostazione di gps advert e funziona anche su un nodo senza GPS.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "927622d2"
   },
   "cmd_advert_zerohop_desc": {
     "value": "Invia un annuncio solo ai vicini diretti, e nessun ripetitore lo passa oltre. Usalo per annunciare il nodo nelle vicinanze senza caricare tutta la mesh.",
@@ -5088,6 +5334,12 @@
     "_seeded": "2026-10-26",
     "_source": "67348593"
   },
+  "cmd_ro_password_desc": {
+    "value": "Imposta una password che permette di accedere in sola lettura. Ometti la password per disattivare gli accessi in sola lettura.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "807e8fe1"
+  },
   "cmd_owner_info_desc": {
     "value": "Imposta un testo di contatto che gli altri possono richiedere al nodo, come il tuo nome. Scrivi un carattere | dove vuoi che inizi una nuova riga.",
     "_ai": true,
@@ -5191,10 +5443,10 @@
     "_source": "b8156296"
   },
   "cmd_gps_desc": {
-    "value": "Mostra se il GPS è acceso, ha un fix e quanti satelliti vede. Le forme on e off commutano il GPS e salvano la scelta.",
+    "value": "Mostra se il GPS è acceso, quanto è vecchio l'ultimo fix e quanti satelliti aveva. Le forme on e off accendono o spengono il GPS e salvano la scelta.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "6b7484f4"
+    "_seeded": "2026-12-12",
+    "_source": "455da595"
   },
   "cmd_gps_diag_desc": {
     "value": "Mostra se il GPS è acceso, quanti satelliti vede e se ha un fix. Usalo quando il nodo non ottiene una posizione.",
@@ -5219,6 +5471,36 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "e7bb3d85"
+  },
+  "cmd_gps_fix_desc": {
+    "value": "Mostra la posizione dell'ultimo fix GPS, i suoi satelliti e quanto è vecchio. Senza fix, mostra da quanto tempo il GPS sta cercando.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "5d53a5ec"
+  },
+  "cmd_gps_once_desc": {
+    "value": "Ottiene subito un fix. Un GPS spento si accende per farlo e poi si rispegne. Aggiungi -s per impostare anche l'orologio dall'ora GPS.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "ddcd693c"
+  },
+  "cmd_gps_period_desc": {
+    "value": "Imposta quanto a lungo il GPS dorme tra un fix e l'altro, per risparmiare energia; con 0 resta acceso. Impostare un periodo accende anche il GPS.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1ee5e4b4"
+  },
+  "cmd_gps_firstfix_desc": {
+    "value": "Imposta per quanto tempo il GPS può cercare il primo fix prima di dormire fino al periodo successivo. Con 0 cerca finché non lo trova.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "388ce6f2"
+  },
+  "cmd_gps_fix_stats_desc": {
+    "value": "Mostra quanto tempo ha impiegato il GPS per l'ultimo fix dopo un avvio, e il tempo più lungo finora. Conta anche gli avvii consecutivi con fix e senza.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "6010c825"
   },
   "cmd_sensor_list_desc": {
     "value": "Elenca le impostazioni personalizzate del gestore sensori con i loro valori. Una lista lunga termina con l'indice da cui continuare.",
@@ -5269,10 +5551,10 @@
     "_source": "7322814d"
   },
   "cmd_bridge_channel_desc": {
-    "value": "Imposta il canale WiFi che un bridge ESP-NOW usa per il suo collegamento. Ogni bridge che parla con questo ha bisogno dello stesso canale.",
+    "value": "Imposta il canale Wi-Fi che un bridge ESP-NOW usa per il suo collegamento. Ogni bridge che comunica con questo deve usare lo stesso canale.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "924d978f"
+    "_seeded": "2026-12-12",
+    "_source": "fa096806"
   },
   "cmd_bridge_secret_desc": {
     "value": "Imposta il segreto condiviso che cifra i pacchetti su un bridge ESP-NOW. Usa lo stesso segreto su ogni bridge che parla con questo.",
@@ -5292,41 +5574,113 @@
     "_seeded": "2026-10-26",
     "_source": "82dc0ee0"
   },
-  "cmd_tz_offset_desc": {
-    "value": "Imposta il tuo fuso orario in ore intere rispetto a UTC. Il companion lo usa per l'orologio sul suo schermo.",
+  "cmd_ble_name_desc": {
+    "value": "Imposta il nome Bluetooth che il telefono vede durante l'abbinamento, dopo un riavvio. Ometti il nome per tornare a MeshCore- seguito dal nome del nodo.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "d2a9942a"
+    "_seeded": "2026-12-12",
+    "_source": "a82d4f85"
+  },
+  "cmd_tz_offset_desc": {
+    "value": "Imposta il tuo fuso orario in ore rispetto a UTC, come 1 o 5.5. Il companion lo usa per l'orologio sul suo schermo.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "ba9e5a1e"
   },
   "cmd_wifi_ssid_desc": {
-    "value": "Mostra o imposta il nome della rete WiFi a cui il companion si collega. Imposta anche wifi.pwd, poi riavvia per connetterti.",
+    "value": "Mostra o imposta il nome della rete Wi-Fi a cui si collega il companion. Imposta anche wifi.pwd, poi riavvia per connetterti.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "6e53eb6a"
+    "_seeded": "2026-12-12",
+    "_source": "0191acaf"
   },
   "cmd_wifi_pwd_desc": {
-    "value": "Mostra o imposta la password della rete WiFi, e riavvia per applicarla. Anche un contatto a cui permetti di inviare comandi può leggerla.",
+    "value": "Mostra o imposta la password della rete Wi-Fi; riavvia per applicarla. Anche un contatto a cui permetti di inviare comandi può leggerla.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "15b5453a"
+    "_seeded": "2026-12-12",
+    "_source": "7f2ba41d"
   },
   "cmd_wifi_enabled_desc": {
-    "value": "Attiva il WiFi con 1 o lo disattiva con 0, dopo un riavvio. Senza un nome di rete, il companion non avvia il WiFi.",
+    "value": "Attiva il Wi-Fi con 1 o lo disattiva con 0, dopo un riavvio. Senza un nome di rete, il companion non avvia il Wi-Fi.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "7dbbf8f1"
+    "_seeded": "2026-12-12",
+    "_source": "119b49e7"
   },
   "cmd_wifi_clear_desc": {
-    "value": "Rimuove nome e password della rete WiFi dal companion. Riavvia per applicare la modifica.",
+    "value": "Rimuove dal companion il nome e la password della rete Wi-Fi. Riavvia per applicare la modifica.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "29938727"
+    "_seeded": "2026-12-12",
+    "_source": "1b68ba6d"
   },
   "cmd_wifi_status_desc": {
-    "value": "Mostra se il companion è connesso al WiFi, e il suo indirizzo IP nella tua rete. Il companion accetta connessioni dall'app su quell'indirizzo, porta 5000.",
+    "value": "Mostra se il companion è connesso al Wi-Fi e il suo indirizzo IP nella tua rete. Il companion accetta connessioni dall'app su quell'indirizzo, porta 5000.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "38894245"
+    "_seeded": "2026-12-12",
+    "_source": "96529ac0"
+  },
+  "cmd_buzzer_desc": {
+    "value": "Accende o spegne il cicalino del companion. È la stessa impostazione dell'interruttore del cicalino sullo schermo della scheda.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "14db9bb6"
+  },
+  "cmd_ui_show_clock_desc": {
+    "value": "Mostra un orologio sullo schermo del companion. Prima imposta il tuo fuso orario con tz.offset.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "323d607b"
+  },
+  "cmd_ui_auto_off_delay_desc": {
+    "value": "Imposta dopo quanti secondi lo schermo si spegne. Con 0 lo schermo resta acceso.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "343053d7"
+  },
+  "cmd_ui_auto_off_blank_desc": {
+    "value": "Pulisce uno schermo e-ink quando si spegne e mette in sospensione il suo controller. Con 0 resta l'ultima immagine, con un'icona di sospensione sopra la batteria.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "c64b5004"
+  },
+  "cmd_ui_auto_off_keep_msgs_desc": {
+    "value": "Lascia un'anteprima dei messaggi su uno schermo e-ink quando si spegne. Ha effetto solo se ui.auto_off_blank è 1.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "be6e778c"
+  },
+  "cmd_ui_max_partial_desc": {
+    "value": "Imposta dopo quanti aggiornamenti parziali uno schermo e-ink si ridisegna per intero. Usalo quando l'immagine si deforma spesso; vale dal prossimo risveglio dello schermo.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1db89446"
+  },
+  "cmd_ui_backlight_delay_desc": {
+    "value": "Imposta per quanti secondi la retroilluminazione resta accesa dopo l'accensione. Usa -1 per tenerla accesa e -2 per tenerla spenta.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "69a4723a"
+  },
+  "cmd_ui_backlight_on_keys_desc": {
+    "value": "Accende la retroilluminazione quando premi un tasto. Una scheda con un pulsante per la retroilluminazione parte da 0.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "45d6198c"
+  },
+  "cmd_ui_backlight_on_msgs_desc": {
+    "value": "Accende la retroilluminazione quando arriva un messaggio.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "936b5c91"
+  },
+  "cmd_ui_nd_name_desc": {
+    "value": "Mostra i nomi nella schermata di scoperta dei nodi; con 0 mostra l'inizio di ogni chiave pubblica. Con i nomi, lo schermo non sempre riesce a mostrare entrambi i valori del segnale.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "67f2cc00"
+  },
+  "cmd_ui_gps_action_desc": {
+    "value": "Sceglie cosa fa il tasto GPS sullo schermo: toggle accende e spegne il GPS, once ottiene un fix. Una scheda con un interruttore GPS parte da once.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "d4c1db5f"
   },
   "keygen_find_title": {
     "value": "1. Trova un prefisso libero",
@@ -5551,16 +5905,40 @@
     "_source": "2b7ffced"
   },
   "guides_card_support_title": {
-    "value": "Risolvi un problema",
+    "value": "Aiuto",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-12",
+    "_source": "b79cac92"
   },
   "guides_card_support_desc": {
-    "value": "Nessun nodo, messaggi persi, Bluetooth, la mappa o il flasher: la causa e la soluzione.",
+    "value": "Risolvi un problema, come nessun nodo o messaggi persi, o scopri come aggiungere un contatto o raggiungere un ripetitore.",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "23c9d6dc"
+    "_seeded": "2026-12-12",
+    "_source": "cb5d84b0"
+  },
+  "guides_card_room_server_title": {
+    "value": "Configura un room server",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "f009824a"
+  },
+  "guides_card_room_server_desc": {
+    "value": "Una bacheca di messaggi per la tua zona: chi era fuori portata riceve i post che si è perso.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "e572565b"
+  },
+  "guides_card_without_a_repeater_title": {
+    "value": "Messaggi senza ripetitore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "89263373"
+  },
+  "guides_card_without_a_repeater_desc": {
+    "value": "Per un gruppo in escursione, su una barca o al campo di un festival: cosa funziona a portata diretta e come arrivare più lontano.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "59e5bc68"
   },
   "ch_count_one": {
     "value": "1 canale ascoltato in {country}.",
@@ -6000,6 +6378,48 @@
     "_seeded": "2026-10-26",
     "_source": "8bc96136"
   },
+  "release.v1-19-0.1": {
+    "value": "Un ripetitore o un sensore può avere una password di sola lettura con set ro.password. Le password admin, guest e di sola lettura ora devono essere diverse tra loro.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "843357ec"
+  },
+  "release.v1-19-0.2": {
+    "value": "Il GPS può risparmiare energia: gps period lo sveglia a intervalli e gps once ottiene un fix. Anche un companion accetta i comandi GPS.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "576d9177"
+  },
+  "release.v1-19-0.3": {
+    "value": "Un companion riceve comandi per il nome Bluetooth, il cicalino, la lettura della batteria e le impostazioni dello schermo.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "5a460e45"
+  },
+  "release.v1-19-0.4": {
+    "value": "Un ripetitore invia le letture dei suoi sensori a chi si iscrive, come già faceva un sensore. Un sensore può anche segnalare di essersi spostato.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "51695515"
+  },
+  "release.v1-19-0.5": {
+    "value": "Un companion con schermo riceve un orologio adatto agli schermi piccoli e un blocco del joystick con una doppia pressione sul menu. Non mostra coordinate prima che il GPS abbia un fix.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "27d5a496"
+  },
+  "release.v1-19-0.6": {
+    "value": "Nuove schede: Heltec MeshPocket V2 e RC52, DFRobot LoRaWAN ESP32-S3 e Raspberry Pi Pico 2 W.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "0254b8d1"
+  },
+  "release.v1-19-0.7": {
+    "value": "Corretti: la seriale USB sullo Xiao ESP32-S3 Wio e il chip dell'orologio sul Thinknode M6. Un admin non perde più l'accesso quando un nodo ha il numero massimo di admin.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "585dde22"
+  },
   "release.v1-18-0.1": {
     "value": "Il tuo companion ha una riga di comando: apri Command Line nell'app, versione 1.50 o successiva. Un contatto a cui dai il permesso Remote CLI può inviargli comandi attraverso la mesh.",
     "_ai": true,
@@ -6031,10 +6451,10 @@
     "_source": "1355f413"
   },
   "release.v1-18-0.6": {
-    "value": "Il firmware companion Bluetooth gestisce anche il WiFi su diverse schede, tra cui Heltec, Wireless Paper, RAK e Xiao S3; lo configuri nell'app.",
+    "value": "Il firmware companion Bluetooth supporta anche il Wi-Fi su diverse schede, tra cui Heltec, Wireless Paper, RAK e Xiao S3; configuralo nell'app.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "0d070c73"
+    "_seeded": "2026-12-12",
+    "_source": "b8c6f1bf"
   },
   "release.v1-17-1.1": {
     "value": "Sulle schede con amplificatore esterno, l'impostazione del guadagno in ricezione ora viene salvata. Controlla radio.fem.rxgain e radio.rxgain sul tuo ripetitore dopo l'aggiornamento.",
@@ -6751,16 +7171,28 @@
     "_source": "e6dbc0b0"
   },
   "menu_support": {
-    "value": "Risolvi un problema",
+    "value": "Aiuto",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-12",
+    "_source": "b79cac92"
   },
   "menu_support_sub": {
-    "value": "La causa e la soluzione, per ogni problema",
+    "value": "Risolvi un problema o scopri come fare",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "a2b02b6f"
+    "_seeded": "2026-12-12",
+    "_source": "453411a2"
+  },
+  "menu_apps": {
+    "value": "App MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1fea7973"
+  },
+  "menu_apps_sub": {
+    "value": "Per telefono, computer o browser",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "b553bccc"
   },
   "menu_fw_console": {
     "value": "Console seriale",
@@ -6905,6 +7337,30 @@
     "_ai": true,
     "_seeded": "2026-11-21",
     "_source": "29c34a2e"
+  },
+  "menu_guide_room_server": {
+    "value": "Room server",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "68b91cc5"
+  },
+  "menu_guide_room_server_sub": {
+    "value": "Una bacheca di messaggi per la tua zona",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "bf7976fe"
+  },
+  "menu_guide_without_repeater": {
+    "value": "Senza ripetitore",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "e35bef65"
+  },
+  "menu_guide_without_repeater_sub": {
+    "value": "Con un gruppo in escursione o in barca",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "fbb03002"
   },
   "menu_guide_resilient": {
     "value": "Rendi la mesh resiliente",

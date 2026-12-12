@@ -6,11 +6,11 @@ description: Napravi MeshCore ključ sa prefiksom po svom izboru, u pregledaču,
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '009b5708'
-  seeded: '2026-11-02'
+  source_hash: '6377a717'
+  seeded: '2026-12-12'
   fields: {title: 'e798fa1b', lead: 'a855fdb1', description: 'e2c1d5de'}
-  sections: ['009b5708']
-  blocks: ['843e44ff', '2586eaae']
+  sections: ['6377a717']
+  blocks: ['843e44ff', '3fd0fb04']
 ---
 
 Repetitor prosleđuje poruke za sve oko sebe. U putanji MeshCore označava
@@ -19,6 +19,6 @@ to je njegov prefiks. Kada repetitor u tvojoj blizini ima isti prefiks, iz putan
 ne možeš da vidiš koji je od ta dva prosledio poruku. MeshCore bira ključ nasumično. Ovde
 praviš ključ sa prefiksom koji želiš.
 
-Uzmi 2 bajta. [MeshCore Analyzer](https://meshcore-analyzer.eu/) je 13. oktobra 2026.
-zabeležio da u Evropi nijedan prefiks od 1 bajta nije bio jedinstven. Veličina heša putanje, podešavanje
-pošiljaoca, određuje koliko bajtova svakog prefiksa ulazi u putanju; pogledaj [CLI komande](/guides/cli/).
+Izaberi prefiks od 2 bajta. Dana 13. oktobra 2026. [MeshCore Analyzer](https://meshcore-analyzer.eu/)
+je utvrdio da se svaki prefiks od 1 bajta u Evropi deli. Veličina hasha putanje je podešavanje
+pošiljaoca i određuje koliko bajtova svakog prefiksa ulazi u putanju. Pogledaj [CLI komande](/guides/cli/).

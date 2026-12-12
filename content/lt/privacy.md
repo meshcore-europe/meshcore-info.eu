@@ -5,18 +5,24 @@ description: Ką meshcore-info.eu saugo apie tave, ko klausia kitų serverių ir
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6c14cbde'
-  seeded: '2026-11-02'
+  source_hash: '418650f5'
+  seeded: '2026-12-12'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', 'd95a599e', '5577774a', '0162b1a7', 'd487d7f9', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '5c266ab2', '7bc756ee', '06869261', '187a6edc', '98a5b59f', 'cc58079c', '118f5506', '19a82552', 'fd1a0c4d', '9ec51846', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Ko ši svetainė nedaro {#not}
 
-- Ji nenaudoja analitikos, statistikos ar sekimo scenarijų: nei mūsų, nei svetimų.
-- Šriftus, stilius ir scenarijus ji įkelia tik iš šios svetainės. Joje nėra įterptų vaizdo įrašų iš kitų svetainių, socialinių tinklų mygtukų ir reklamos.
-- Joje nėra paskyrų ir komentarų. Dvi svetainės formos, raktų generatorius ir kanalų parinkiklis, mums nieko nesiunčia.
+- Ji nenaudoja jokių analitikos, statistikos ar sekimo scenarijų, nei mūsų, nei kitų.
+- Šriftus, stilius ir scenarijus ji įkelia tik iš šios svetainės. Čia nėra
+  įterptų vaizdo įrašų iš kitų svetainių, socialinių tinklų mygtukų ir reklamų.
+- Joje nėra paskyrų ir komentarų. Raktų generatorius, nuoseklioji konsolė ir
+  pašto kodo paieška puslapyje Vietinės grupės veikia tavo naršyklėje: tai, ką ten
+  įvedi, lieka tavo įrenginyje.
+- Forma puslapyje Susitikimai mums nieko nesiunčia. Ji atidaro GitHub užklausą
+  su jau įrašytais tavo atsakymais, o GitHub juos gauna tik tada, kai tą užklausą
+  pateiki.
 
 ## Kas lieka tavo naršyklėje {#browser}
 
@@ -26,14 +32,14 @@ todėl kiekvienas puslapis atsidaro taip, kaip pasirinkai.
 Slapuke yra tik tas žodis. Jei nieko nepasirenki, svetainė slapuko nenustato.
 Kad jį pašalintum, išvalyk naršyklės svetainių duomenis.
 
-Pagrindinis puslapis šioje kortelėje taip pat įsimena, kad matei jo įžanginį filmą, todėl
-antrą kartą toje pačioje kortelėje jis atsidaro ties turiniu. Šis įrašas išnyksta, kai
-uždarai kortelę.
+Pradinis puslapis tik šiam skirtukui įsimena, kad jau matei jo įžanginį filmuką. Todėl
+antrą kartą apsilankęs tame pačiame skirtuke iškart matai turinį. Ši žymė dingsta, kai
+uždarai skirtuką.
 
 Puslapyje su kontroliniu sąrašu, pavyzdžiui,
-[diegimo kontroliniu sąrašu](/repeater-guide/#checklist), tavo naršyklė saugo, kuriuos
-punktus pažymėjai, todėl grįžus jie vis dar pažymėti. Žymės lieka tavo įrenginyje, kol
-jas nuimi.
+[retransliatoriaus kontroliniu sąrašu](/guides/repeater-checklist/), tavo naršyklė įsimena,
+kuriuos punktus pažymėjai. Kai sugrįši, jie vis dar bus pažymėti. Žymės lieka tavo
+įrenginyje, kol jas nuimsi.
 
 Pagrindinis puslapis perskaito tavo naršyklės pageidaujamas kalbas ir atidaro atitinkamos
 kalbos svetainės versiją. Šis patikrinimas vyksta tavo naršyklėje ir nieko nesiunčia.
@@ -43,12 +49,12 @@ Kad ją pašalintum, išvalyk naršyklės svetainių duomenis.
 
 ## Ko svetainė klausia kitų serverių {#requests}
 
-Pagrindinis puslapis ir puslapis „Network“ rodo realiojo laiko skaičius iš
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu). Šį serverį valdo ta pati savanorių
-grupė. Puslapis „Find channels“ klausia šio serverio apie tavo pasirinktos šalies kanalus.
-Kiekvienoje užklausoje yra tavo IP adresas, naršyklės pavadinimas ir versija (user agent),
-o puslapyje „Find channels“ ir tavo pasirinkta šalis. Joks kitas puslapis į kitus serverius
-nesikreipia.
+Pagrindinis puslapis ir puslapis Tinklas rodo realaus laiko skaičius iš
+[meshcore-analyzer.eu](https://meshcore-analyzer.eu). Tą serverį prižiūri ta pati
+savanorių grupė. Puslapis Rasti kanalus prašo to serverio tavo pasirinktos šalies
+kanalų. Kiekviena užklausa perduoda tavo IP adresą, naršyklės pavadinimą
+ir versiją (user agent), o puslapyje Rasti kanalus ir tavo pasirinktą šalį. Joks
+kitas puslapis nesikreipia į jokį kitą serverį.
 
 ## Ką mato mūsų prieglobos teikėjas {#host}
 
@@ -58,6 +64,14 @@ ir tavo naršyklės user agent, kaip ir bet kurio žiniatinklio serverio atveju.
 Cloudflare [privatumo politika](https://www.cloudflare.com/privacypolicy/) aprašo, kaip įmonė
 tvarko šiuos duomenis. Cloudflare taip pat prašo tavo naršyklės pranešti jai apie nepavykusį
 prisijungimą, kad matytų veikimo sutrikimus.
+
+Kai kurie puslapiai yra ir regionine kalba. Tuose puslapiuose svetainė klausia mūsų
+prieglobos teikėjo, iš kurios šalies ir regiono siunčiama tavo užklausa. Taip ji gali
+pasiūlyti tą kalbą. Prieglobos teikėjas tai nustato pagal tavo IP adresą.
+Niekas nesaugoma ir neregistruojama. Kai pasirenki kalbą, svetainė nebeklausia.
+
+Įrašymo įrankis tavo plokštės programinės įrangos failą gauna per šią svetainę
+iš MeshCore leidimų GitHub. GitHub mato mūsų serverį, o ne tave.
 
 Šią svetainę valdantys savanoriai neįjungia Cloudflare žiniatinklio analitikos ir neturi
 prieigos prie atskirų lankytojų žurnalų.

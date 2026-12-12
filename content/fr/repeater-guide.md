@@ -6,35 +6,46 @@ eyebrow: 868 MHz · jusqu'à 500 mW · sans licence
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd42ee2ac'
-  seeded: '2026-11-21'
+  source_hash: '3c01776d'
+  seeded: '2026-12-12'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['05ee477a', '938c518c', '824ab38e', '662ea23c', '70faf508', 'b9991666', '69d7162f', 'bf712994', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['20ac0371', 'ed2b1adf', '432543ee', '7af42c89', 'd0f7543a', '9ef3580f', '3476aef7', '1bab7bec', 'bbea9a0c', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '957ae975', '98874949', '96d1ebad', 'dbd9fa1f', 'aa06d32b', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', 'e7f16724', 'd2e34ff0', 'bb195cfc', '90338c64', '2b1d995b', '992bed82', '62eb1543', '210f1b66', 'e817b1f7', '63f961dc', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', 'f5cfb426', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', '8aac2b33', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '684c9f4f', 'ede40fa5', 'b295580f', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
-Les répéteurs font vivre le maillage. Les compagnons, les radios depuis lesquelles tu envoies tes messages, ne relaient rien. Sans répéteurs, tu n'atteins donc que les personnes à portée directe. Un répéteur bien placé étend le maillage pour tout le monde autour de lui. Ce guide correspond au micrologiciel MeshCore v1.18.0.
+Les répéteurs portent le maillage. Les companions, les radios depuis lesquelles tu envoies tes messages, ne relaient pas les messages. Sans répéteurs, tu n'atteins que les personnes à portée directe. Un répéteur bien placé étend le maillage pour tout le monde autour de lui. Ce guide se base sur le micrologiciel MeshCore 1.19.0.
 
 Avant de commencer, parle avec ton [groupe local](/community/). Ses membres savent où la couverture manque, [quel préréglage ta zone utilise](/guides/settings/) et comment nommer les répéteurs. Cherche les répéteurs proches de chez toi sur les [cartes de couverture](/map/), et passe dire bonjour sur les [canaux](/guides/channels/) publics ou locaux.
 
 ## As-tu besoin d'un répéteur ? {#need}
 
-Un répéteur retransmet chaque message en diffusion qu'il capte, et tous les répéteurs à portée se partagent le même temps d'antenne. Là où le maillage t'atteint déjà, un répéteur de plus ajoute du trafic, pas de couverture. Un compagnon placé en hauteur, à une fenêtre des combles ou sur un balcon, peut te suffire.
+Un répéteur retransmet chaque message en diffusion qu'il capte. Tous les répéteurs à portée partagent le même temps d'antenne. Là où le maillage t'atteint déjà, un répéteur de plus ajoute du trafic, pas de la couverture. Un companion placé en hauteur, à une lucarne ou sur un balcon, peut te suffire.
 
 Installe un répéteur là où la couverture manque :
 
 - les [cartes de couverture](/map/) n'indiquent aucun répéteur près de chez toi, ou seulement des répéteurs que ton compagnon ne capte pas ;
 - ton groupe local dit que la zone en a besoin.
 
+Une carte montre où se trouvent les répéteurs, pas si ton companion les atteint.
+Vérifie-le avant de te décider :
+
+- **Découvre les nœuds proches.** Cet outil de l'app MeshCore demande aux répéteurs à portée directe de répondre, et indique à quel point chacun t'entend bien. Ton companion doit avoir le micrologiciel 1.10.0 ou plus récent.
+- **Promène-toi.** Emporte ton companion dans la zone, envoie un ping aux répéteurs et envoie des messages de test. Là où ils ne passent plus, la couverture manque.
+- **Suis un message de test.** Envoie un message sur un canal et retrouve-le sur un [analyseur](/map/). Il montre quels répéteurs l'ont relayé.
+
+Dans une zone dense, ton répéteur en capte beaucoup d'autres. Une
+[puissance d'émission](#erp) plus faible peut alors suffire, et elle empêche ton répéteur
+d'ajouter du trafic loin de chez toi.
+
 ## Choisir un site {#site}
 
 La hauteur compte plus que la puissance. À 868 MHz, LoRa se propage le mieux quand la ligne de vue est dégagée. Les collines, les bâtiments et les arbres denses font perdre bien plus de portée que quelques milliwatts de plus n'en font gagner.
 
-- **Monte haut.** Un toit, un mât, un grand bâtiment ou une colline couvre bien plus qu'un rebord de fenêtre. Quelques mètres au-dessus des toits voisins font déjà la différence.
-- **Dégage l'antenne.** Fixe-la au-dessus des bords du toit, loin du métal, des gouttières et des autres antennes.
-- **Vérifie la vue.** Des outils comme [HeyWhatsThat](https://www.heywhatsthat.com/) montrent ce qu'on voit depuis un lieu. L'application MeshCore [calcule ce qu'un répéteur placé là peut atteindre](#check-site).
-- **Garde de l'espace libre.** Un chemin radio a besoin d'espace libre autour de la ligne directe, pas seulement sur la ligne elle-même. À 868 MHz, cet espace fait environ 20 m autour du milieu d'un chemin de 5 km. Sur 20 km, il atteint environ 40 m.
-- **Demande l'autorisation.** Obtiens l'accord du propriétaire pour le toit ou le mât, et fixe avec lui comment tu accéderas au répéteur pour l'entretien.
+- **Monte en hauteur.** Un toit, un mât, un grand bâtiment ou une colline couvre bien plus qu'un rebord de fenêtre. Même quelques mètres au-dessus des toits alentour, ça aide. Pour des exemples, regarde les [sites qu'utilise DTIS](https://www.dtis.io/locaties) aux Pays-Bas : 30 répéteurs, entre 10 et 208 m de haut. Dans la Drenthe, un répéteur est installé sur la [tour de télévision de Hoogersmilde](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/).
+- **Garde l'antenne dégagée.** Monte-la au-dessus des bords du toit, loin du métal, des gouttières et des autres antennes.
+- **Vérifie la visibilité.** Des outils comme [HeyWhatsThat](https://www.heywhatsthat.com/) montrent ce qu'on voit depuis un endroit. L'app MeshCore [calcule ce qu'un répéteur placé là peut atteindre](#check-site).
+- **Prévois du dégagement.** Un chemin radio a besoin d'espace libre autour de la ligne directe, pas seulement de la ligne elle-même. À 868 MHz, cet espace fait environ 20 m autour du milieu d'un chemin de 5 km. Sur 20 km, il fait environ 40 m.
+- **Demande l'autorisation.** Obtiens l'accord du propriétaire du toit ou du mât. Mets-toi d'accord avec lui sur la façon d'accéder au répéteur pour l'entretien. Envoie-lui [Un répéteur sur ton bâtiment](/guides/host-a-repeater/). Ce guide répond à ses questions et contient un court accord à signer.
 
 ### Vérifier un site dans l'application {#check-site}
 
@@ -60,11 +71,27 @@ Les outils calculent à partir de données d'altitude et ne testent pas ta radio
 
 ## Matériel {#hardware}
 
-- **Carte.** Choisis une carte nRF52 à faible consommation, comme la [Heltec T114](/devices/), la RAK WisBlock ou le SenseCAP Solar Node. Les cartes ESP32 consomment davantage (la page des appareils les indique comme High), ce qui rend l'alimentation solaire difficile.
-- **Antenne.** Utilise une antenne conçue pour 868 MHz, montée à la verticale. Le [guide des antennes](/guides/antenna/) traite des types, des connecteurs, du câble et du montage. Le gain de l'antenne compte dans la limite légale de puissance : consulte [Limites légales](#legal).
-- **Câble.** Utilise un câble coaxial court, ou du câble à faibles pertes. À 868 MHz, quelques mètres de câble fin peuvent te faire perdre la moitié de ta puissance.
-- **Boîtier.** Un boîtier étanche (IP65 ou mieux) avec un presse-étoupe, un trou d'aération ou d'écoulement contre la condensation, et une couleur claire ou un pare-soleil. Les batteries souffrent de la chaleur et ne peuvent pas se charger quand il gèle.
-- **Foudre.** Une antenne sur un toit est une cible. Respecte les règles locales de mise à la terre, ou fixe-la là où la foudre n'atteindrait pas le câblage du bâtiment.
+- **Carte.** Choisis une carte nRF52 basse consommation, comme la
+  [Heltec T114](/devices/), une RAK WisBlock ou le SenseCAP Solar Node. Les cartes ESP32
+  consomment davantage (la page des appareils les signale comme High). Avec elles, tenir sur un panneau solaire devient difficile.
+- **Antenne.** Utilise une antenne conçue pour le 868 MHz, montée à la verticale. Le
+  [guide des antennes](/guides/antenna/) présente les types, les connecteurs, le câble et
+  le montage. Le gain de l'antenne compte dans la limite légale de puissance : consulte
+  [Limites légales](#legal).
+- **Câble.** Garde un câble coaxial court, ou prends un câble à faibles pertes. À 868 MHz, quelques
+  mètres de câble fin peuvent te faire perdre la moitié de ta puissance.
+- **Boîtier.** Prends un boîtier étanche (IP65 ou mieux) avec un presse-étoupe, un
+  évent ou un trou d'évacuation contre la condensation, et une couleur claire ou un pare-soleil.
+  Les batteries supportent mal la chaleur et ne se rechargent pas en dessous de zéro.
+- **Foudre.** Une antenne sur un toit est une cible. Suis les règles locales de
+  mise à la terre, ou installe-la là où la foudre n'atteindrait pas le câblage électrique
+  du bâtiment.
+
+**Découvre des montages complets.** La communauté tchèque recense des
+[montages de répéteurs](https://meshcore.cz/en:hardware:stavby) avec leurs pièces,
+leurs prix et une évaluation du risque d'incendie. Ce sont des exemples, et le wiki ne les a pas
+vérifiés. Les batteries peuvent prendre feu : n'en monte un toi-même que si tu t'y connais en
+électronique.
 
 ## Alimentation et dimensionnement solaire {#power}
 
@@ -77,6 +104,43 @@ Un répéteur solaire doit tenir pendant les semaines les plus sombres de l'hive
 
 Voici un exemple chiffré, avec des valeurs supposées. Un répéteur qui consomme 1 Wh par jour a besoin d'une batterie d'au moins 7 Wh pour une semaine de réserve, soit environ 2 Ah de capacité utile à 3.7 V. Si PVGIS indique qu'un panneau de 1 W produit 0.5 Wh par jour en décembre sur ton site, il te faut au moins un panneau de 2 W. Avec 3 à 5 W, tu gardes une marge pour les nuages, la neige et le vieillissement.
 
+### Incline le panneau {#panel}
+
+Le soleil d'hiver reste bas, alors un panneau posé à plat capte peu. Oriente-le
+au sud et incline-le de 60 à 70°. La neige en glisse aussi plus tôt.
+
+Voici ce que produit chaque watt de panneau par une journée moyenne de décembre :
+
+| Lieu | À plat | Incliné à 60° |
+| --- | --- | --- |
+| Rome | 1,34 Wh | 3,13 Wh |
+| Munich | 0,71 Wh | 1,85 Wh |
+| Amsterdam | 0,37 Wh | 1,08 Wh |
+| Stockholm | 0,08 Wh | 0,54 Wh |
+| Trondheim | 0,01 Wh | 0,08 Wh |
+| Tromsø | 0 Wh | 0 Wh |
+
+Calculé avec PVGIS 5.2 pour un panneau orienté au sud, avec 14 % de pertes. Les arbres,
+les bâtiments et la neige font baisser ces chiffres. Dernière vérification : 3 décembre 2026.
+
+**Dans le Grand Nord**, le soleil ne suffit pas à faire tourner un répéteur tout l'hiver. Près
+de Tromsø, il ne fournit rien en décembre et en janvier, quel que soit l'angle. Choisis un emplacement
+raccordé au secteur, ou attends-toi à ce que le répéteur s'arrête jusqu'au retour du soleil.
+
+### Adapte le panneau à la carte {#panel-voltage}
+
+Une tension trop élevée peut griller l'entrée solaire d'une carte. Vérifie la limite de ta carte
+avant d'acheter un panneau :
+
+- La carte de base RAK19007 accepte
+  [5,5 V au maximum](https://docs.rakwireless.com/product-categories/wisblock/rak19007/datasheet/).
+- Pour la Heltec T114, Heltec conseille
+  [un panneau d'environ 5 V](https://heltec.org/project/mesh-node-t114/).
+- La Heltec MeshSolar a besoin d'un panneau de
+  [18 à 24 V](https://resource.heltec.cn/download/MeshSolar/datasheet/MeshSolar_V1.0.0.pdf).
+
+Un panneau de 12 V demande un chargeur prévu pour lui, placé entre le panneau et la batterie.
+
 ## Le configurer {#config}
 
 **Flashe.** Utilise le [flasheur web](https://flasher.meshcore.io) et choisis le micrologiciel **Repeater** pour ta carte. Les étapes de flashage se trouvent dans [Bien démarrer](/get-started/#flash).
@@ -85,21 +149,26 @@ Voici un exemple chiffré, avec des valeurs supposées. Un répéteur qui consom
 
 | Quoi | Commande |
 |---|---|
-| Changer le mot de passe administrateur | `password <new password>` |
-| Mot de passe des invités, qui peuvent consulter son état | `set guest.password <password>` |
-| Lui donner un nom | `set name <name>` |
+| Changer le mot de passe admin | `password <new password>` |
+| Mot de passe des invités, qui peuvent lire son état | `set guest.password <password>` |
+| Mot de passe pour lire aussi ses capteurs, depuis la version 1.19 | `set ro.password <password>` |
+| Le nommer | `set name <name>` |
 | Préréglage radio : fréquence, bande passante, SF, CR (redémarre pour l'appliquer) | `set radio 869.618,62.5,8,8` |
 | Limite du rapport cyclique, en pourcentage | `set dutycycle 10` |
 | Puissance d'émission de la puce radio, en dBm | `set tx <dBm>` |
 | Position, pour qu'il apparaisse sur les cartes | `set lat <degrees>` et `set lon <degrees>` |
 | Coordonnées pour les autres opérateurs | `set owner.info <text>` |
-| Nombre d'heures entre les annonces en diffusion, celles que tout le maillage reçoit | `set flood.advert.interval <hours>` |
-| L'annoncer tout de suite | `advert` |
+| Heures entre deux annonces en diffusion, celles que tout le maillage entend | `set flood.advert.interval <hours>` |
+| L'annoncer maintenant | `advert` |
 | Redémarrer | `reboot` |
 
 Le mot de passe administrateur par défaut est `password`, et toute personne qui se connecte avec ce mot de passe devient administrateur. Change-le avant de mettre le répéteur en service.
 
 Le mot de passe invité est vide au départ. N'importe qui peut alors se connecter en invité sans mot de passe et consulter l'état du répéteur et ses voisins. Chaque requête crée du trafic sur le maillage. Définis un mot de passe invité et donne-le aux personnes qui en ont besoin.
+
+Depuis la version 1.19, un répéteur peut aussi avoir un mot de passe en lecture seule. Qui se connecte avec ce mot de passe lit aussi les capteurs du répéteur, sans rien modifier. Au départ, il est vide, et personne ne peut alors s'en servir. Les 3 mots de passe doivent tous être différents.
+
+**Limite les annonces.** Un répéteur route sans annonces. Ses annonces ne font que l'ajouter aux listes de contacts des autres. Une annonce en diffusion se propage comme un premier message : chaque répéteur qui la capte la renvoie, jusqu'à 8 sauts par défaut. Par défaut, un répéteur en envoie une toutes les 47 heures. Désactive-la avec `set flood.advert.interval 0`, sauf si ton [groupe local](/community/) la demande. Si tu la gardes, l'intervalle le plus long est de 168 heures. Une annonce à zéro saut n'atteint que les nœuds à portée directe et coûte une seule émission. Un nouveau répéteur en envoie une toutes les 2 minutes jusqu'à ce que tu enregistres un paramètre. Pour les garder, règle `advert.interval` entre 60 et 240 minutes.
 
 **Choisis un nom.** Donne-lui un nom dans le style des répéteurs de ton groupe local.
 Sans groupe, indiques-y le pays, le lieu et un nom court, par exemple
@@ -109,18 +178,19 @@ fait jusqu'à 31 octets, et 23 tiennent dans une annonce qui contient aussi une 
 L'exemple `set radio` ci-dessus correspond à EU/UK (Narrow). Utilise plutôt les valeurs du préréglage de ta zone : la page [Réglages recommandés](/guides/settings/) les indique par pays.
 
 **Règle l'horloge.** Sans module d'horloge (RTC), un répéteur perd l'heure à
-chaque coupure de courant et redémarre en mai 2024. Pendant qu'il tourne, son horloge
-dérive aussi : elle avance ou retarde de plus en plus. Règle donc l'horloge de temps en
-temps : connecte-toi à distance depuis l'application et utilise `clock sync`, ou règle
-l'heure par USB. Avec un module RTC, tu en as rarement besoin : il garde l'heure malgré
-les coupures et dérive beaucoup moins. Le micrologiciel détecte de lui-même un module DS3231,
-RV3028, PCF8563 ou RX8130.
+chaque coupure de courant et repart de mai 2024. Pendant qu'il tourne, son horloge
+dérive aussi : elle avance ou retarde de plus en plus. Remets donc l'horloge à l'heure de temps en temps :
+connecte-toi à distance depuis l'app et utilise `clock sync`, ou règle l'heure par USB.
+Avec un module RTC, tu en as rarement besoin : il garde l'heure pendant les coupures
+et dérive bien moins. Le micrologiciel détecte de lui-même un module DS3231, RV3028,
+PCF8563 ou RX8130.
 
 **Une carte avec GPS** règle les deux pour toi. Après `gps on`, le répéteur reprend
 l'heure du GPS toutes les 30 minutes, et `gps setloc` copie sa position dans
-`lat` et `lon`. Le GPS consomme du courant tant qu'il reste allumé. Sur un site solaire, lance
-`gps setloc` une fois sur place, puis éteins le GPS avec `gps off`. Tu dois
-ensuite relancer `clock sync` pour l'horloge.
+`lat` et `lon`. Le GPS consomme de l'énergie tant qu'il est allumé. Sur une installation solaire, lance
+`gps setloc` une fois sur place, puis éteins le GPS avec `gps off`. L'horloge
+demande alors un nouveau `clock sync`. Depuis la version 1.19, `gps period 1h` réveille le GPS une
+fois par heure au lieu de le laisser allumé.
 
 **Gère-le à distance.** Une fois le répéteur sur le maillage, connecte-toi depuis l'application MeshCore avec le mot de passe administrateur. Tu y consultes son état et tu y utilises les mêmes commandes par radio. Certaines commandes ne fonctionnent que par USB, comme `set freq` et la réinitialisation d'usine `erase`.
 
@@ -130,7 +200,10 @@ La liste complète des commandes se trouve dans la [référence CLI de MeshCore]
 
 ## Le mettre à jour à distance {#update}
 
-Une fois le répéteur installé en hauteur, tu le mets à jour depuis le sol. Connecte-toi depuis l'application MeshCore avec le mot de passe administrateur, ouvre sa ligne de commande et tape `start ota`. La suite dépend de la carte. Les autres cartes répondent `Error`, et tu les mets à jour par USB.
+Une fois le répéteur installé en hauteur, tu le mets à jour depuis le sol. Connecte-toi dans
+l'application MeshCore avec le mot de passe administrateur, ouvre sa ligne de commande et tape
+`start ota`. Les étapes pour les cartes nRF52 et ESP32 sont décrites plus bas. Toute autre carte répond `Error` :
+mets-la à jour par USB.
 
 **Cartes nRF52**, comme RAK, Heltec T114, Seeed XIAO et SenseCAP Solar :
 
@@ -148,9 +221,12 @@ Après une mise à jour, `ver` affiche la version du micrologiciel qui tourne ma
 
 **Cartes ESP32**, comme les Heltec V3 et V4 :
 
-1. Télécharge depuis le flasheur web le `.bin` **non fusionné** pour ta carte : le fichier sans « merged » dans son nom.
-2. Tape `start ota`. Le répéteur ouvre un réseau WiFi nommé `MeshCore-OTA` et répond avec l'adresse de sa page d'envoi.
-3. À portée WiFi, connecte ton téléphone ou ton ordinateur portable à ce réseau, ouvre l'adresse et envoie le fichier.
+1. Télécharge sur le flasheur web le `.bin` **non fusionné** de ta carte :
+   le fichier dont le nom ne contient pas « merged ».
+2. Tape `start ota`. Le répéteur ouvre un réseau Wi-Fi nommé `MeshCore-OTA`
+   et répond en indiquant l'adresse de sa page d'envoi.
+3. À portée du Wi-Fi, connecte ton téléphone ou ton ordinateur à ce réseau, ouvre
+   l'adresse et envoie le fichier.
 
 ## Limites légales {#legal}
 

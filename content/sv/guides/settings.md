@@ -2,37 +2,32 @@
 title: Rekommenderade inställningar
 layout: settings
 lead: Radioförinställningen i ditt område och inställningarna som dina grannar har ändrat. Välj ditt land, ställ in förinställningen och kopiera kommandona.
-description: MeshCores radioförinställning per område i Europa, och de repeater- och companion-inställningar som lokala grupper har ändrat från standardvärdena, med kommandona.
+description: MeshCore-förinställningen för radio per område i Europa, dess regioner och de repeater- och companion-inställningar som lokala grupper har ändrat, med kommandona.
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '984cea33'
-  seeded: '2026-11-21'
-  fields: {title: 'cfb32983', lead: 'f3f16725', description: 'cb15acd3'}
-  sections: ['39848942', 'a90932af']
-  blocks: ['8c9e88ea', '50ac6063', '85c2203d', '15f91217', 'bdf5fa4e', '7d5318e9', '69d8e70b', '28f83120', 'fe27027b']
+  source_hash: '2c23f83a'
+  seeded: '2026-12-12'
+  fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
+  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
-Varje område nedan använder en egen radioförinställning eller ändrar några av
-MeshCores standardvärden. Allt som inte står med behåller standardvärdet. Du
-ändrar alltså bara det som ditt område har ändrat. En repeater skickar vidare
-meddelanden åt alla. En companion är noden du skickar meddelanden från. Du
-parkopplar den med din telefon eller dator via Bluetooth eller USB, eller så
-har den en egen skärm.
+Varje område nedan använder sin egen radioförinställning eller ändrar några av MeshCores
+standardvärden. Allt som inte står med behåller standardvärdet. Du ändrar alltså bara det
+som ditt område ändrade. En repeater skickar vidare meddelanden åt alla. En companion är
+den nod du skickar meddelanden från. Du parkopplar den med din telefon eller bärbara dator via
+Bluetooth eller USB, eller så har den en egen skärm.
 
-I [repeater-guiden](/repeater-guide/#config) ser du hur du når din repeaters
-kommandorad. I [seriekonsolen](/firmware/console/) här på sajten skriver du
-själv in kommandon. Under varje område kan du också skicka dess inställningar
-via USB. Där står också de [lagliga gränserna](/repeater-guide/#legal) för
-868 MHz.
+[Repeaterguiden](/repeater-guide/#config) visar hur du når kommandoraden på din repeater. På den här webbplatsen skriver du själv kommandon i [seriekonsolen](/firmware/console/). Under varje område kan du också skicka dess inställningar via USB och se de [lagliga gränserna](/repeater-guide/#legal) på 868 MHz.
 
 ## Håll nere trafiken {#traffic}
 
-De här inställningarna gäller för alla områden. Varje repeater skickar vidare
-alla flood-meddelanden den hör. Ett meddelande från dig kostar en sändning,
-plus en för varje repeater som hör det. Med en arbetscykel på 10 % kan en
-repeater sända ungefär 680 paket i timmen. Alla runt omkring den delar på det
-antalet. Ett meddelande som går längre än det behöver förbrukar en del av dem.
+De här inställningarna gäller i alla områden. Varje repeater skickar vidare alla flood-meddelanden
+den hör. Ett meddelande från dig kostar en sändning, plus en för varje repeater
+som hör det. Med en duty cycle på 10% kan en repeater skicka ungefär 680 paket i timmen.
+Alla runt omkring den delar på det antalet. Ett meddelande som når längre än det behöver
+tar en del av det i onödan.
 
 **Skicka till den minsta region som når dem du skriver till.** Regioner ligger
 inuti varandra: ett land, en provins, en lokal grupp, var och en med en egen kod,
@@ -47,8 +42,8 @@ ett annat land kan också ha det landets region, till exempel `fr` på tyska
 sidan av Rhen. Den skickar då vidare meddelanden för den regionen över gränsen.
 Kom först överens om det med gruppen på andra sidan.
 
-**Begränsa vad din repeater skickar vidare.** Med två inställningar håller du
-trafik som inte behöver gå långt kvar i närheten:
+**Begränsa vad din repeater skickar vidare.** De här inställningarna håller trafik
+nära hemmet när den inte behöver nå långt:
 
 ```text
 set flood.max.advert 3
@@ -59,3 +54,49 @@ set flood.max.unscoped 1
   högst 3 hopp.
 - `flood.max.unscoped 1`: ett meddelande utan region går genom högst en
   repeater.
+
+**Se vad adverts kostar.** I meshen i Montreal var mer än 1 av 6 paket
+en advert: 188 927 av 1 051 112 på 30 dagar, räknat den 20 september 2026.
+Operatörerna där rekommenderar nu
+[färre adverts och en lägre hoppgräns](https://lora.reseaulibre.ca/news/2026/09/25/please-limit-adverts-loops-and-floods/).
+De värdena gäller för Montreal. Om ditt område har ändrat de här inställningarna,
+finns områdets egna värden i listan nedan.
+
+## Snabbare förinställning eller mindre trafik? {#faster}
+
+På ett mesh med mycket trafik krockar paket och meddelanden går förlorade. Vissa grupper byter då till en snabbare förinställning. En lägre spreading factor (SF) skickar varje paket på kortare tid, men når inte riktigt lika långt.
+
+Den nederländska communityn mätte det här den 6 till 8 mars 2026, med 138 nodpar
+från 24 operatörer. Deras
+[SF-testrapport](https://assets.woodwar.com/meshcore_sf_test_report.pdf)
+(PDF) kom fram till följande:
+
+- På samma par nådde 33,5 % av spårningarna andra änden på SF8, 59,6 % på
+  SF7 och 51,5 % på SF6.
+- Enligt rapportens uppskattning hör SF7 3 dB sämre än SF8.
+- Trängsel var huvudorsaken till misslyckade spårningar. Spridningsfaktorn kom
+  på andra plats.
+
+I det meshet vägde de kortare paketen upp för de 3 dB. Nederländerna använder nu
+SF7, och [Dutch MeshCore](https://settings.dutchmeshcore.nl/en/) visar
+inställningarna steg för steg.
+
+Portugal valde SF7 för 868 MHz i oktober 2025. Deras
+[studie](https://www.meshcore.pt/en/docs/articles/estudo868) räknar ut
+hur lång tid varje paket tar. 
+[Uppföljningen](https://www.meshcore.pt/en/docs/articles/lora-mesh-fundamentals)
+visar varför en smal kanal på 869.618 MHz håller sig undan LoRaWAN, ett nätverk
+som många sensorer använder.
+
+Grupper i Hamburg och Kiel testade SF7 den 14 november 2026, och MeshCore
+Analyzer mätte resultatet. Observers som bytte till SF7 tog emot under kortare tid.
+Andelen förbindelser som höll låg inom variationen för vanliga dagar.
+[Resultaten](https://meshcore-analyzer.eu/#sf7-hamburg-results) finns på tyska.
+Därefter röstade repeateroperatörerna i HanseMesh 16 mot 2 för SF7. Hamburg med
+omnejd
+[har använt det sedan den 6 december 2026](https://hansemesh.de/neues/sf7-umstellung-hamburg-6-dezember/).
+
+**Testa först att minska trafiken.** Inställningarna under
+[håll nere trafiken](#traffic) kostar ingen räckvidd. Byt till en ny förinställning
+på alla noder i området samtidigt: en nod hör bara noder med samma förinställning.
+Kom överens om det i din [lokala grupp](/community/).

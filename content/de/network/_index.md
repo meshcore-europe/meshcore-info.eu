@@ -18,7 +18,7 @@ und ist dann weg. Was du auf [Abdeckungskarten](/map/) und in Statistiken
 siehst, stammt von Observern. Ein Observer ist ein Knoten, der zusätzlich per
 MQTT meldet, was er hört. Das läuft über WiFi oder das Internet. Die Meldung
 geht nur in eine Richtung: Nichts gelangt zurück ins Mesh. Ein Repeater (ein
-Knoten, der Nachrichten weitergibt) mit Observer-Firmware leitet wie bisher
+Knoten, der Nachrichten weitergibt) mit Observer-Firmware gibt wie bisher
 weiter.
 
 Observer in ganz Europa melden an den [MeshCore Analyzer](https://meshcore-analyzer.eu/)
@@ -30,6 +30,6 @@ auf dieser Website.
 {{< callout type="tip" >}}
 Das Mesh braucht nichts davon. Die Tools helfen dir nur, es zu sehen und zu planen. Die Meldungen der Observer, der Analyzer, diese Karten
 und Tools laufen über das Internet. Bei einem Stromausfall oder ohne Internet fallen sie aus. Das
-Mesh leitet Nachrichten weiterhin per Funk weiter, über jeden Repeater, der noch
+Mesh gibt Nachrichten weiterhin per Funk weiter, über jeden Repeater, der noch
 Strom hat, etwa die mit Solarstrom.
 {{< /callout >}}

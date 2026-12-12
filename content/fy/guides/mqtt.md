@@ -5,11 +5,11 @@ description: Meitsje fan in ESP32-repeater in MeshCore-observer mei de DMC-obser
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7b9a9320'
-  seeded: '2026-10-31'
+  source_hash: '81677637'
+  seeded: '2026-12-12'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '0ccd4a85', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '602a1021']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', '49ad02ce', '19b33688', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', 'f6131e02', '99dc83fb']
+  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 In observer is in node dy't fia Wi-Fi ek oer MQTT trochjout wat er heart.
@@ -29,16 +29,17 @@ komt út de boarnekoade fan de firmware, bou `32dd8ad` fan 19 oktober 2026.
 ## Wat do nedich hast {#need}
 
 - In ESP32-board mei Wi-Fi, lykas in Heltec V3 of V4, in LilyGo T3S3 of in
-  Xiao S3. Yn de [release](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
-  stiet elk board. nRF52-boards lykas de RAK4631 hawwe gjin Wi-Fi.
-- In Wi-Fi-netwurk fan 2.4 GHz op it plak dêr't it board stiet.
+  Xiao S3. De [release](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
+  neamt alle boards. nRF52-boards lykas de RAK4631 hawwe gjin Wi-Fi.
+- In 2.4 GHz Wi-Fi-netwurk dêr't it board stiet.
 - In USB-datakabel, en Chrome, Edge of Opera op dyn kompjûter.
-- De fleanfjildkoade it tichtst by dyn node, 3 letters lykas `AMS` of `BRU`.
+- De koade fan it fleanfjild dat it tichtst by dyn node leit, 3 letters lykas `AMS` of `BRU`.
   Dêrmei witte de brokers (de servers dy't dyn rapporten ûntfange) yn hokker
-  gebiet dyn observer stiet.
+  gebiet dyn observer stiet. De koade feroaret net hokker berjochten dyn node
+  trochstjoert. Dat dogge [regio's](/guides/settings/#traffic).
 
-Hast gjin Wi-Fi by dyn repeater, mar wol in kompjûter dêrnêst?
-[Meitsje dan in bridge-konfiguraasje](/guides/mctomqtt/).
+Gjin Wi-Fi dêr't dyn repeater stiet, mar wol in kompjûter dêrneist?
+[Bou dan in brêgekonfiguraasje](/guides/mctomqtt/).
 
 ## De firmware flashe {#flash}
 
@@ -135,9 +136,9 @@ Typ `get mqtt.status`. Elk slot lit syn status sjen:
 - `ok`: ferbûn.
 - `wait`: it slot mist in ynstelling, lykas de fleanfjildkoade.
 - `disc`: noch net ferbûn. Kontrolearje dyn Wi-Fi mei `get wifi.status`.
-- `fail`: it slot is 7 kear efterinoar mislearre, oer sa'n 20 minuten, en
+- `fail`: it slot is 7 kear efterinoar mislearre, yn sawat 20 minuten, en
   besiket it no ien kear yn de 30 minuten. Kontrolearje it adres en de
-  oanmelding fan de broker.
+  oanmeldgegevens fan de broker.
 - `inactive`: it board hat gjin romte foar dit slot. Sjoch
   [Brokerslots](#brokers).
 

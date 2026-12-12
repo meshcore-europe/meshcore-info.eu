@@ -1,15 +1,15 @@
 ---
 title: Meedoen
-lead: Vrijwilligers schrijven, controleren en vertalen deze gids. Zo help je mee, met of zonder GitHub-account.
+lead: Vrijwilligers schrijven, controleren en vertalen deze site. Zo kun je helpen, met of zonder GitHub-account.
 description: Voeg je community, een apparaat of een project toe, controleer een vertaling of verbeter een gids op meshcore-info.eu.
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '1ae1bf12'
-  seeded: '2026-11-21'
-  fields: {title: '97b0c61b', lead: 'e9b40d4d', description: '3bd97cd2'}
-  sections: ['6e9d4b61', 'aca796d7', 'd4848d5b', '09da3428', '4b12bb2c', '645c82d3', 'c755b654']
-  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f2c726cd', '2e9d1fdd', 'b2a902ba', 'b15ce10b', '2be86888', '3db6cb63', '27956f26', 'a252a0ee', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
+  source_hash: '023909c7'
+  seeded: '2026-12-12'
+  fields: {title: '97b0c61b', lead: '676d9d91', description: '3bd97cd2'}
+  sections: ['6e9d4b61', '7b37f7d6', 'd4848d5b', '09da3428', '4b12bb2c', '645c82d3', 'c755b654']
+  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', '2be86888', '3db6cb63', '27956f26', 'a252a0ee', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
 ---
 
 Alles op deze site staat in een openbare
@@ -24,10 +24,10 @@ pakt het daarna op.
 
 ## Voeg je community toe {#community}
 
-Heb je een lokale MeshCore-groep waar iedereen lid van kan worden? Vul dan het
+Organiseer je een lokale MeshCore-groep waar iedereen zich bij kan aansluiten? Vul dan het
 [communityformulier](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=add-community.yml)
-in met de naam, het gebied en de openbare links. Zodra je groep is toegevoegd, staat die
-in elke taal op de pagina [Lokale groepen](/community/).
+in met de naam, het gebied en de openbare links. Zodra je groep is toegevoegd,
+staat die in elke taal op de pagina [Lokale groepen](/community/).
 
 ## Stel een apparaat of een project voor {#device-project}
 
@@ -41,7 +41,7 @@ Heb je voor MeshCore een app, tool, bridge of hardwareontwerp met openbare bronc
 Pagina's in andere talen beginnen als machinevertaling en dat staat er bovenaan bij. De vertalingen staan in een eigen repository,
 [meshcore-info.eu_i18n](https://github.com/meshcore-europe/meshcore-info.eu_i18n). Je hoeft de code van de site dus nooit aan te raken. Spreek je een van de talen goed? Dan kun je de vertaling verbeteren:
 
-1. Open de pagina en klik op "Help improve this translation". Je komt dan bij
+1. Open de pagina en klik op "Help deze vertaling verbeteren". Je komt dan bij
    het bestand op GitHub, waar je het in je browser kunt bewerken.
 2. Verbeter de tekst. Laat links, code, getallen en namen als MeshCore
    precies staan zoals ze zijn.
@@ -74,9 +74,9 @@ lees je hoe je op je eigen computer aan de site werkt.
 
 ## Status van de vertalingen {#coverage}
 
-"Reviewed" betekent dat een persoon de pagina heeft gecontroleerd. "Machine" betekent machinaal vertaald en nog niet gecontroleerd.
-"Outdated" betekent dat de Engelse tekst is veranderd nadat de vertaling is gemaakt.
-"Missing" betekent dat de pagina nog geen vertaling heeft.
+"Nagekeken" betekent dat een persoon de pagina heeft gecontroleerd. "Machinaal" betekent machinaal vertaald en nog niet gecontroleerd.
+"Verouderd" betekent dat de Engelse tekst is veranderd nadat de vertaling is gemaakt.
+"Ontbreekt" betekent dat de pagina nog geen vertaling heeft.
 
 {{< coverage >}}
 

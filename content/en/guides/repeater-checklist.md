@@ -7,15 +7,15 @@ description: "A checklist for a MeshCore repeater before it goes on a roof or ma
 A repeater on a roof is hard to reach, so check it while it is still on your
 desk. The [repeater guide](/repeater-guide/) explains every step. The values,
 such as the preset and the hop limits, come from the
-[settings of your area](/guides/settings/). Type the commands over USB, for
+[settings for your area](/guides/settings/). Type the commands over USB, for
 example in the [serial console](/firmware/console/). This list follows
-MeshCore firmware v1.19.0.
+MeshCore firmware 1.19.0.
 
 ## Before you start {#start}
 
 - [ ] The [coverage maps](/map/) or your [local group](/community/) say the
       area needs a repeater. See [Do you need one?](/repeater-guide/#need)
-- [ ] The owner of the site agreed, and you can reach the repeater for
+- [ ] The owner of the site has agreed, and you can reach the repeater for
       maintenance. See [A repeater on your building](/guides/host-a-repeater/).
 - [ ] Battery and panel are sized for the worst winter month. See
       [Power and solar sizing](/repeater-guide/#power).
@@ -26,7 +26,7 @@ MeshCore firmware v1.19.0.
       [Set it up](/repeater-guide/#config).
 - [ ] On an nRF52 board, the reply to `get bootloader.ver` has `OTAFIX` in
       it. See [Update it over the air](/repeater-guide/#update).
-- [ ] `get radio` shows the preset of your area.
+- [ ] `get radio` shows your area's preset.
 - [ ] `get dutycycle` shows 10. See [Duty cycle](/repeater-guide/#duty-cycle).
 - [ ] `get tx` plus your antenna gain stays within 500 mW e.r.p. See
       [Power: e.r.p. and your antenna](/repeater-guide/#erp).
@@ -35,11 +35,11 @@ MeshCore firmware v1.19.0.
 - [ ] `get name` shows the name your local group uses for its repeaters.
 - [ ] `get lat` and `get lon` show the position of the site.
 - [ ] `get owner.info` shows how other operators reach you.
-- [ ] `region` shows the regions of your area. `get flood.max.advert` and
+- [ ] `region` shows your area's regions. `get flood.max.advert` and
       `get flood.max.unscoped` show its hop limits. See
       [Keep traffic down](/guides/settings/#traffic).
-- [ ] You stored the private key from `get prv.key` somewhere safe.
-- [ ] `clock` shows the time of this moment, in UTC.
+- [ ] You have stored the private key from `get prv.key` somewhere safe.
+- [ ] `clock` shows the current time, in UTC.
 - [ ] On solar, `powersaving` shows `on`.
 
 ## On the roof {#roof}
@@ -57,5 +57,5 @@ MeshCore firmware v1.19.0.
 ## Before you leave {#leave}
 
 - [ ] From a distance, your companion reaches the repeater in the app.
-- [ ] You sent `advert`, so nodes across the mesh learn about the repeater.
+- [ ] You have sent `advert`, so nodes across the mesh learn about the repeater.
 - [ ] Your [local group](/community/) knows it is up.

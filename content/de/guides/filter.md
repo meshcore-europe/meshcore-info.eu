@@ -5,30 +5,30 @@ description: 'Der Paketfilter der DMC-Repeater-Firmware: was er verwirft, fertig
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b07d39a8'
-  seeded: '2026-10-31'
+  source_hash: '55824168'
+  seeded: '2026-12-12'
   fields: {title: '20a3ef1f', lead: 'd948682d', description: 'a8c57a9f'}
-  sections: ['d06c9ddd', 'b1d9a8d1', '2dd3448d', 'ee64176e', 'a3cb880e', '09b568f0', 'a1a4fb68', '95fe64ae', 'dbac19c3', '05123b18', '3fa1bb28', 'e98b2285']
-  blocks: ['b6231504', 'c66e4d9a', 'c0502fb4', 'fa699506', 'f7008037', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '119fc5b9', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', 'f553d783', '1a83fda3', 'b6f87585', '64e2bbfa', 'dc79ca3a', '6ed9acff', 'd3701ccc', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', 'c7b214c1', 'e8da9f3e', '0742c6c4', '7f2f59ae', '2789fc6d', 'ae920329', '7dd6f173', 'e1ca9ac7', 'ac11c47b', 'ec7913ae']
+  sections: ['fe2409ef', '70a2e770', '2dd3448d', '05a62d20', 'a3cb880e', '09b568f0', 'a1a4fb68', '2895401e', 'e4a21f52', '0e401ce5', '7a1ae9b4', '7808ed96']
+  blocks: ['1731966e', 'e01bba5d', 'c0502fb4', 'fa699506', 'efb8021c', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '9556c44f', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', '6684b55e', 'b0047a6f', '1a83fda3', 'b6f87585', '64e2bbfa', '27ce4437', '18957994', '90b74594', '61f2e253', '6ed9acff', '8a076465', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', '0ac58cac', 'e8da9f3e', '902534f1', '55086c8e', 'affc1090', 'b082701f', 'ae920329', '7dd6f173', 'e1ca9ac7', 'a625650b', 'ec7913ae']
 ---
 
 Ein Repeater (ein Knoten, der Nachrichten weitergibt) wiederholt alles, was er hört.
-In einem belebten Mesh gehört dazu auch Müll. Ein Bot postet jede Minute. Ein Knoten
-sendet alle paar Minuten erneut sein Advert, also das Hallo, über das andere ihn finden.
-Es kommen Nachrichten an, die durch das halbe Land gereist sind. Jede Wiederholung
-kostet alle in deiner Umgebung Sendezeit. Mit dem Paketfilter verwirft dein Repeater
-diesen Verkehr, statt ihn weiterzugeben. Was dein Mesh zuerst flutet und was
-außer dem Filter hilft, findest du unter
-[Das Mesh widerstandsfähig machen](/guides/resilient/).
+In einem viel genutzten Mesh ist da auch Müll dabei. Ein Bot postet jede Minute. Ein Knoten
+sendet sein Advert (das Hallo, mit dem andere ihn finden) alle paar Minuten neu.
+Es kommen Nachrichten an, die quer durchs halbe Land gelaufen sind. Jede Wiederholung
+nimmt allen um dich herum Sendezeit weg. Mit dem Paketfilter verwirft dein Repeater
+diesen Verkehr, statt ihn weiterzugeben. Wie du zuerst herausfindest, was dein Mesh flutet,
+und was außer dem Filter hilft, steht unter
+[Mach das Mesh widerstandsfähig](/guides/resilient/).
 
 {{< callout type="warning" >}}
-Der Paketfilter gehört zur **DMC-Repeater-Firmware**, dem Repeater-Build von
-[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Das normale
-MeshCore hat keinen Paketfilter. Es hat `region denyf *` und
+Der Paketfilter ist Teil der **DMC-Repeater-Firmware**, des Repeater-Builds
+von [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Das Standard-MeshCore
+hat keinen Paketfilter. Dort gibt es `region denyf *` und
 `set flood.max.unscoped`, beschrieben auf der Seite [CLI-Befehle](/guides/cli/).
-Diese Anleitung folgt dem 1.18.0-Dev-Build `ecfb2d4` vom 19. Oktober 2026. Der
-stabile Build 1.17.1 hat nur die Filter für Hops, Rate, Kanal, Hash und defekte
-Pakete. Einen Dry-Run hat er auch nicht.
+Diese Anleitung bezieht sich auf den Dev-Build 1.19.0.1 vom 5. Dezember 2026 (`99e4f96`).
+Der stabile Build 1.19.0 kennt kein `filter snr`, kein `filter allow` und keine
+privaten Kanäle auf der Beobachtungsliste.
 {{< /callout >}}
 
 ## Was der Filter macht {#what}
@@ -39,19 +39,22 @@ ebenso Pakete, die einem bekannten Pfad zu einem Knoten folgen. Auch
 Direktnachrichten und Anfragen von und an deine eigenen Kontakte kommen durch.
 Er kann Folgendes verwerfen:
 
-- Pakete, die schon so viele Repeater (Hops) durchlaufen haben, wie du erlaubst,
-  je Pakettyp;
+- Pakete, die schon so viele Repeater (Hops) passiert haben, wie du erlaubst, je
+  Pakettyp;
 - mehr Pakete eines Typs pro Minute, als du erlaubst;
-- ein Advert von einem Knoten, der sich in den letzten Stunden schon gemeldet hat;
+- ein Advert von einem Knoten, der in den letzten Stunden schon eines gesendet hat;
+- Floods, die er so schwach empfangen hat, dass sie keine Rolle spielen;
 - Nachrichten auf einem Kanal, den du sperrst;
 - alles, was über einen Repeater kam, den du sperrst;
-- Gruppennachrichten von einem Absender oder mit einem bestimmten Wort, auf Wunsch nur einen Teil davon;
-- Gruppennachrichten, die defekt sind oder älter, als du erlaubst.
+- Gruppennachrichten von einem Absender oder mit einem Wort oder Muster, oder nur
+  einen Teil davon;
+- Gruppennachrichten, die beschädigt sind oder deren Datum weiter zurück oder
+  voraus liegt, als du erlaubst.
 
 Der Filter ist **aus**, bis du ihn einschaltest. Du stellst ihn mit Befehlen ein.
 Die tippst du über USB in die [serielle Konsole](/firmware/console/) auf dieser Seite.
-Oder du schickst sie aus der MeshCore-App, wie in der
-[Repeater-Anleitung](/repeater-guide/#config) beschrieben.
+Oder du schickst sie aus der MeshCore-App, wie im
+[Repeater-Leitfaden](/repeater-guide/#config) beschrieben.
 
 ## Firmware besorgen {#firmware}
 
@@ -61,8 +64,8 @@ aus [MQTT auf deinem Observer](/guides/mqtt/) hat denselben Filter.
 
 ## Zuerst ausprobieren {#dryrun}
 
-Im Dry-Run zählt der Filter jedes Paket, das er verwerfen würde, gibt es aber
-trotzdem weiter. So stimmst du eine Einstellung ab, bevor sie etwas verwirft:
+Im Dry-Run zählt der Filter jedes Paket, das er verwerfen würde, gibt es aber trotzdem weiter.
+So testest du eine Einstellung, bevor sie etwas verwirft:
 
 ```text
 filter on
@@ -125,9 +128,14 @@ weg (warum, steht unter [Alle Einstellungen](#settings)).
 filter channel add #bot
 ```
 
-Dein Repeater hört den Kanal weiterhin. Er gibt ihn aber nicht mehr an andere
-Repeater und Companions weiter (die Knoten, von denen aus Leute Nachrichten
-schreiben). Bis zu 16 Kanäle.
+Dein Repeater hört den Kanal weiterhin. Er gibt ihn nicht mehr an andere
+Repeater und Companions (die Knoten, von denen aus Leute Nachrichten schreiben) weiter. Bis zu 16 Kanäle.
+Ein Kanalname beginnt mit `#` oder lautet `Public`.
+
+Ein Kanal-Hash ist nur 1 Byte lang, daher hat etwa 1 von 256 Kanälen denselben
+Hash wie `#bot`. Der Filter prüft auch den Kanalschlüssel, daher kommen diese anderen
+Kanäle weiterhin durch. `filter channel add hash #bot` sperrt allein anhand des Hashes
+und verwirft so auch die anderen Kanäle.
 
 ### Einen Absender bremsen {#sender}
 
@@ -138,15 +146,22 @@ filter watch add #test
 filter sender add Bob 60
 ```
 
-Bobs Nachrichten im Public-Kanal und in `#test` kommen jetzt einmal pro Minute
-durch. Den Rest verwirft der Filter. Er vergleicht den Namen in der Nachricht.
-Ein Absender, der sich umbenennt, kommt also an ihm vorbei.
+Bobs Nachrichten im Kanal Public und in `#test` kommen jetzt einmal pro Minute durch. Den Rest verwirft der Filter. Er prüft den Namen in der Nachricht. Ein Absender, der seinen Namen ändert, kommt also an ihm vorbei.
+
+Eine Regel, die zu viel erfasst, etwa `filter sender add *` für alle,
+kann einen einzelnen Absender ausnehmen:
+
+```text
+filter allow add PA1XYZ Public
+```
+
+PA1XYZ ist jetzt auf Public von jeder Absender- und Textregel ausgenommen. Bis zu 8 Ausnahmen.
+Lässt du den Kanal weg, gilt die Ausnahme für jeden Kanal, den die Regeln prüfen.
 
 ### Einen vorgelagerten Repeater sperren {#path}
 
-Kommt der Müll über einen bestimmten Repeater herein, sperrst du dessen Präfix:
-den ersten Teil seiner ID in Hexadezimal (Hex). Dafür brauchst du den 1.18-Dev-Build.
-1.17.1 hat keinen Pfadfilter.
+Kommt der Müll über einen bestimmten Repeater herein, sperrst du dessen Präfix: den ersten
+Teil seiner ID, in Hexadezimalschreibweise (Hex).
 
 ```text
 filter path add a1b2
@@ -173,21 +188,23 @@ mit den Namen aus der Firmware, etwa `TXT_MSG` und `GRP_TXT`:
 | `04` | Advert | `10` | mehrteilig |
 | `05` | Gruppennachricht | `11` | Steuerung |
 
-| Befehl | Was er tut | Startwert |
+| Befehl | Was er macht | Startwert |
 | --- | --- | --- |
 | `filter on` / `filter off` | Schaltet den Filter ein oder aus. | aus |
-| `filter dryrun on` / `off` | Zählt Verwerfungen, gibt aber alles weiter. | aus |
-| `filter hops <type> <max>` | Verwirft einen Typ, der schon so viele Repeater durchlaufen hat, 0 bis 64. | 32 für Gruppennachrichten, 8 für den Rest |
-| `filter rate <type> <limit> <secs> [soft]` | Lässt höchstens `limit` Pakete eines Typs pro `secs` durch. Mit `soft` nimmt der Durchlass von `soft` bis `limit` allmählich ab. `0` schaltet das Limit aus. | 20 pro 60 s für Direkt- und Gruppennachrichten, 10 für Adverts, 5 für den Rest |
-| `filter advert <hours>` | Lässt das Advert jedes Knotens einmal pro so vielen Stunden durch, bis 720. | 0 (aus) |
-| `filter channel add <#name>` | Gibt einen Kanal nicht mehr weiter. | keine |
+| `filter dryrun on` / `off` | Zählt, was verworfen würde, gibt aber trotzdem alles weiter. | aus |
+| `filter hops <type> <max>` | Verwirft einen Typ, der schon so viele Repeater passiert hat, 0 bis 64. | 32 für Gruppennachrichten, 8 für den Rest |
+| `filter rate <type> <limit> <secs> [soft]` | Gibt höchstens `limit` Pakete eines Typs pro `secs` weiter. Mit `soft` lässt das Weitergeben ab `soft` bis `limit` allmählich nach. `0` schaltet das Limit aus. | 20 pro 60 s für Direkt- und Gruppennachrichten, 10 für Adverts, 5 für den Rest |
+| `filter advert <hours>` | Gibt das Advert jedes Knotens einmal innerhalb so vieler Stunden weiter, bis 720. `filter advert clear` vergisst, welche Knoten schon durchgekommen sind. | 0 (aus) |
+| `filter snr <dB>` / `off` | Gibt keinen Flood weiter, der unter diesem Signal-Rausch-Abstand empfangen wurde, -30 bis 20. | aus |
+| `filter channel add <#name>` | Gibt einen Kanal nicht mehr weiter. `filter channel add hash <#name>` sperrt jeden Kanal mit demselben Hash. | keine |
 | `filter path add <hex>` | Verwirft alles, was über einen Repeater mit diesem Präfix kam, 2 bis 8 Hex-Ziffern. | keine |
-| `filter sender add <name> [secs] [prob]` | Verwirft Gruppennachrichten eines Absenders auf Public und beobachteten Kanälen. `Bot*` passt auf jeden Namen, der mit Bot beginnt. | keine |
-| `filter text add <word> [secs] [prob]` | Verwirft Gruppennachrichten mit einem bestimmten Wort auf Public und beobachteten Kanälen. `^word` passt nur am Anfang. | keine |
-| `filter watch add <#name>` | Lässt die Absender- und Textregeln auch diesen Kanal lesen, bis zu 4. Public lesen sie immer. | Public |
+| `filter sender add <name> [secs] [prob]` | Verwirft Gruppennachrichten eines Absenders, auf Public und beobachteten Kanälen. `Bot*` erfasst jeden Namen, der mit Bot beginnt. | keine |
+| `filter text add <word> [secs] [prob]` | Verwirft Gruppennachrichten, die ein bestimmtes Wort enthalten, auf Public und beobachteten Kanälen. `^word` trifft nur am Anfang zu, `word$` nur am Ende. | keine |
+| `filter allow add <sender> [channel]` | Nimmt einen Absender von jeder Absender- und Textregel aus, bis zu 8. | keine |
+| `filter watch add <#name>` | Lässt die Absender- und Textregeln auch diesen Kanal lesen, bis zu 4. Public lesen sie immer. `filter watch add <name> <key>` fügt einen privaten Kanal über seinen Schlüssel in Hex hinzu. | Public |
 | `filter malformed on` / `off` | Verwirft Public-Nachrichten, die leer oder defekt sind oder deren Datum mehr als eine Woche abweicht (die Datumsprüfung wartet, bis die Uhr gestellt ist). | aus |
-| `filter age <minutes>` / `off` | Verwirft Gruppennachrichten, die älter als dieser Wert sind, auf Public und beobachteten Kanälen, 1 bis 10080. | aus |
-| `filter hash <bytes>` | Verwirft Pakete mit einer kürzeren Pfad-ID als diesem Wert, 1 bis 3. | 1 |
+| `filter age <minutes>` / `off` | Verwirft Gruppennachrichten, deren Datum weiter als dieser Wert zurück- oder vorausliegt, auf Public und beobachteten Kanälen, 1 bis 10080. | aus |
+| `filter hash <bytes>` | Verwirft Pakete, deren Pfad-ID kürzer als dieser Wert ist, 1 bis 3. | 1 |
 | `filter reset` | Setzt jede Einstellung auf ihren Standardwert zurück. | |
 
 Zu jedem `add` gibt es ein `remove` und ein `list`, etwa `filter channel remove #bot`.
@@ -196,12 +213,18 @@ In Absender- und Textregeln lässt `secs` eine Nachricht pro so vielen Sekunden 
 bis zu 8 Absender- und 8 Textregeln. Namen und Wörter unterscheiden Groß- und
 Kleinschreibung. Ein Name hat bis zu 15 Zeichen, ein Wort bis zu 23.
 
-Zwei Einstellungen verwerfen mehr, als du vielleicht erwartest:
+Ein Name oder Wort kann ein Muster sein. `[0-9]` steht für eine Ziffer, `{2,4}` wiederholt
+das Zeichen davor 2- bis 4-mal, und `a|b` steht für a oder b. `.{0,6}` steht für
+bis zu 6 beliebige Zeichen. So erfasst `Bot[0-9]{2,4}` Bot12, Bot123 und Bot1234.
+Ein Muster kann kein Leerzeichen enthalten: Der Repeater teilt einen Befehl an jedem Leerzeichen auf.
+Nimm `.{1}` für ein Leerzeichen, wie in `buy.{1}now`.
 
-- `filter hash 2` verwirft fast den gesamten Verkehr. Knoten senden standardmäßig
-  Pfad-IDs mit 1 Byte.
-- `filter age` verlässt sich auf die Uhr deines Repeaters. Stell sie mit `clock sync`
-  aus der App, prüf sie mit `clock` und fang großzügig an: `filter age 60`.
+Diese Einstellungen verwerfen mehr, als du vielleicht erwartest:
+
+- `filter hash 2` verwirft fast den gesamten Verkehr. Knoten senden standardmäßig Pfad-IDs mit 1 Byte.
+- `filter age` verlässt sich auf die Uhr deines Repeaters. Stell sie mit `clock sync` aus der
+  App, prüf sie mit `clock` und fang großzügig an: `filter age 60`. Ein Repeater, den du nicht
+  erreichen kannst, kann mit `clock mesh on` seine Zeit aus den Adverts übernehmen, die er hört.
 
 Jede Einstellung bleibt nach einem Neustart erhalten.
 
@@ -213,10 +236,10 @@ Jede Einstellung bleibt nach einem Neustart erhalten.
 > Filter on: Blocked [ Hops: 3 | Rate: 12 | Channel: 1 | Hash: 0 | Malformed: 2 ]
 ```
 
-`filter stats <topic>` zeigt die Details zu einer Einstellung. Die Themen sind
-`hops`, `rate`, `channel`, `hash`, `malformed`, `advert`, `path`, `sender`,
-`text` und `age`. `filter stats top` zeigt das erste Byte der Knoten-IDs hinter den
-meisten Verwerfungen. Viele Knoten teilen sich dieses Byte.
+`filter stats <topic>` zeigt die Details zu einer Einstellung. Mögliche Themen sind
+`hops`, `rate`, `channel`, `hash`, `malformed`, `advert`, `snr`, `path`,
+`sender`, `text`, `allow` und `age`. `filter stats top` zeigt das erste Byte der Knoten-IDs,
+von denen die meisten verworfenen Pakete stammen. Viele Knoten teilen sich dieses Byte.
 `filter stats air` zeigt die Sendezeit, die dein Repeater gespart hat, weil er diese
 Pakete nicht weitergegeben hat.
 

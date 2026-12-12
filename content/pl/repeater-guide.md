@@ -6,17 +6,14 @@ eyebrow: 868 MHz · do 500 mW · bez licencji
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd42ee2ac'
-  seeded: '2026-11-21'
+  source_hash: '3c01776d'
+  seeded: '2026-12-12'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['05ee477a', '938c518c', '824ab38e', '662ea23c', '70faf508', 'b9991666', '69d7162f', 'bf712994', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['20ac0371', 'ed2b1adf', '432543ee', '7af42c89', 'd0f7543a', '9ef3580f', '3476aef7', '1bab7bec', 'bbea9a0c', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '957ae975', '98874949', '96d1ebad', 'dbd9fa1f', 'aa06d32b', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', 'e7f16724', 'd2e34ff0', 'bb195cfc', '90338c64', '2b1d995b', '992bed82', '62eb1543', '210f1b66', 'e817b1f7', '63f961dc', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', 'f5cfb426', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', '8aac2b33', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '684c9f4f', 'ede40fa5', 'b295580f', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
-Przekaźniki są podstawą siatki. Companiony, czyli radia, z których wysyłasz
-wiadomości, nie przekazują ich dalej. Bez przekaźników docierasz więc tylko
-do osób w bezpośrednim zasięgu. Przekaźnik w dobrym miejscu rozszerza siatkę
-dla wszystkich w okolicy. Ten przewodnik opisuje firmware MeshCore v1.18.0.
+Siatka opiera się na przekaźnikach. Companiony, czyli radia, z których wysyłasz wiadomości, nie przekazują ich dalej. Bez przekaźników docierasz więc tylko do osób w bezpośrednim zasięgu. Przekaźnik w dobrym miejscu poszerza siatkę dla wszystkich w okolicy. Ten poradnik dotyczy firmware MeshCore 1.19.0.
 
 Zanim zaczniesz, porozmawiaj ze swoją [lokalną grupą](/community/). Jej
 członkowie wiedzą, gdzie brakuje zasięgu, [jakiego presetu używa się w twojej okolicy](/guides/settings/)
@@ -26,10 +23,7 @@ działają w pobliżu, i przywitaj się na publicznych lub lokalnych
 
 ## Czy potrzebujesz przekaźnika? {#need}
 
-Przekaźnik nadaje dalej każdą wiadomość flood, którą usłyszy. Wszystkie
-przekaźniki w zasięgu dzielą ten sam czas antenowy. Tam, gdzie siatka już do
-ciebie dociera, kolejny przekaźnik dokłada ruchu, a zasięgu nie poprawia.
-Companion ustawiony wysoko, w oknie na strychu lub na balkonie, może w zupełności wystarczyć.
+Przekaźnik retransmituje każdą wiadomość flood, którą odbierze. Wszystkie przekaźniki w zasięgu dzielą ten sam czas nadawania. Jeśli siatka już do ciebie dociera, kolejny przekaźnik zwiększa ruch, a nie zasięg. Czasem wystarczy companion ustawiony wysoko, przy oknie na strychu lub na balkonie.
 
 Postaw przekaźnik tam, gdzie brakuje zasięgu:
 
@@ -37,24 +31,45 @@ Postaw przekaźnik tam, gdzie brakuje zasięgu:
   takie, których twój companion nie słyszy;
 - twoja lokalna grupa mówi, że okolica go potrzebuje.
 
+Mapa pokazuje, gdzie stoją przekaźniki, ale nie to, czy twój companion do nich dociera.
+Sprawdź to, zanim podejmiesz decyzję:
+
+- **Wykryj pobliskie węzły.** To narzędzie w aplikacji MeshCore prosi
+  przekaźniki w bezpośrednim zasięgu o odpowiedź i pokazuje, jak dobrze każdy
+  z nich cię słyszy. Twój companion potrzebuje firmware'u 1.10.0 lub nowszego.
+- **Przejdź się po okolicy.** Weź ze sobą companiona, pinguj
+  przekaźniki i wysyłaj wiadomości testowe. Tam, gdzie przestają docierać,
+  brakuje zasięgu.
+- **Prześledź wiadomość testową.** Wyślij wiadomość na kanał i znajdź ją w
+  [analizatorze](/map/). Zobaczysz tam, które przekaźniki przekazały ją dalej.
+
+W ruchliwej okolicy twój przekaźnik słyszy wiele innych. Wtedy może wystarczyć niższa
+[moc nadawania](#erp). Dzięki niej twój przekaźnik nie dokłada ruchu
+w odległych miejscach.
+
 ## Wybierz miejsce {#site}
 
 Wysokość wygrywa z mocą. LoRa na 868 MHz najlepiej rozchodzi się w linii
 wzroku bez przeszkód. Wzgórza, budynki i gęste drzewa zabierają dużo więcej
 zasięgu, niż odzyskasz kilkoma dodatkowymi miliwatami.
 
-- **Wybierz wysokie miejsce.** Dach, maszt, wysoki budynek lub wzgórze daje dużo większy zasięg
+- **Montuj wysoko.** Dach, maszt, wysoki budynek lub wzgórze dają dużo większy zasięg
   niż parapet. Pomaga nawet kilka metrów ponad okolicznymi dachami.
-- **Zostaw antenie wolną przestrzeń.** Zamontuj ją ponad krawędzią dachu, z dala
+  Przykłady znajdziesz wśród [lokalizacji, z których korzysta DTIS](https://www.dtis.io/locaties)
+  w Holandii: 30 przekaźników na wysokości od 10 do 208 m. W Drenthe przekaźnik
+  stoi na [wieży telewizyjnej w Hoogersmilde](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/).
+- **Nie zasłaniaj anteny.** Zamontuj ją ponad krawędzią dachu, z dala
   od metalu, rynien i innych anten.
 - **Sprawdź widoczność.** Narzędzia takie jak [HeyWhatsThat](https://www.heywhatsthat.com/)
   pokazują, co widać z danego miejsca. Aplikacja MeshCore
-  [oblicza, dokąd sięgnie stamtąd przekaźnik](#check-site).
-- **Zostaw zapas wokół linii.** Ścieżka radiowa potrzebuje wolnej przestrzeni
-  wokół linii prostej, nie tylko samej linii. Przy 868 MHz ta przestrzeń ma około
-  20 m wokół środka ścieżki o długości 5 km. Przy 20 km ma około 40 m.
-- **Zapytaj o zgodę.** Uzyskaj zgodę właściciela dachu lub masztu. Ustal z nim,
-  jak dostaniesz się do przekaźnika na potrzeby konserwacji.
+  [oblicza, dokąd sięgnie stojący tam przekaźnik](#check-site).
+- **Zostaw wolny pas.** Ścieżka radiowa potrzebuje wolnej przestrzeni wokół
+  bezpośredniej linii, nie tylko samej linii. Przy 868 MHz ta przestrzeń wynosi około 20 m wokół
+  środka 5-kilometrowej ścieżki. Przy 20 km to około 40 m.
+- **Zapytaj o zgodę.** Uzyskaj zgodę właściciela dachu lub masztu i ustal z nim,
+  jak dostaniesz się do przekaźnika w razie konserwacji. Wyślij mu poradnik
+  [Przekaźnik na twoim budynku](/guides/host-a-repeater/). Odpowiada on na jego
+  pytania i zawiera krótką umowę do podpisania.
 
 ### Sprawdź miejsce w aplikacji {#check-site}
 
@@ -73,7 +88,9 @@ w ustawieniach narzędzia wpisz planowaną wysokość. Antenna Coverage domyśln
 przyjmuje antenę odbiorczą na wysokości 1 m. Bez podłączonego radia Line of Sight
 domyślnie używa 915 MHz: w jego ustawieniach wpisz częstotliwość swojego [presetu](/guides/settings/).
 
-Narzędzia liczą na podstawie danych o wysokości terenu i nie testują twojego radia. Drzewa i nowe budynki sprawdź sam, potem zabierz companion na miejsce i zobacz, które przekaźniki słyszy.
+Narzędzia liczą na podstawie danych o wysokości terenu i nie testują twojego radia. Drzewa i
+nowe budynki sprawdź sam, a potem weź companiona na miejsce i zobacz, które
+przekaźniki słyszy.
 
 ![Line of Sight w aplikacji MeshCore: teren między 2 punktami i przestrzeń nad nim potrzebna sygnałowi](/media/guides/line-of-sight.webp)
 
@@ -81,23 +98,28 @@ Narzędzia liczą na podstawie danych o wysokości terenu i nie testują twojego
 
 ## Sprzęt {#hardware}
 
-- **Płytka.** Wybierz energooszczędną płytkę nRF52, taką jak
+- **Płytka.** Wybierz energooszczędną płytkę nRF52, na przykład
   [Heltec T114](/devices/), RAK WisBlock lub SenseCAP Solar Node. Płytki ESP32
-  pobierają więcej prądu (na stronie urządzeń mają oznaczenie High). Przez to
-  trudno je zasilać energią słoneczną.
-- **Antena.** Użyj anteny przeznaczonej na 868 MHz, zamontowanej pionowo.
-  [Przewodnik po antenach](/guides/antenna/) omawia typy, złącza, kable
-  i montaż. Zysk anteny wlicza się do prawnego limitu mocy, więcej w sekcji
+  pobierają więcej prądu (strona urządzeń oznacza je jako High). Przez to trudno
+  zasilać je energią słoneczną.
+- **Antena.** Używaj anteny przeznaczonej na 868 MHz, zamontowanej pionowo.
+  [Poradnik o antenach](/guides/antenna/) omawia rodzaje, złącza, kable i
+  montaż. Zysk anteny wlicza się do prawnego limitu mocy. Zobacz
   [Limity prawne](#legal).
-- **Kabel.** Używaj krótkiego kabla koncentrycznego albo kabla o niskich
-  stratach. Na 868 MHz kilka metrów cienkiego kabla może zabrać połowę mocy.
-- **Obudowa.** Wodoszczelna skrzynka (IP65 lub lepsza) z dławnicą kablową,
-  otworem wentylacyjnym lub odpływowym przeciw kondensacji oraz w jasnym kolorze
-  lub z osłoną przed słońcem. Akumulatory źle znoszą upał i nie można ich
-  ładować poniżej zera.
-- **Pioruny.** Antena na dachu jest celem dla piorunów. Uziem ją
-  zgodnie z lokalnymi przepisami albo zamontuj tak, by uderzenie nie dotarło do
-  instalacji elektrycznej budynku.
+- **Kabel.** Używaj krótkiego kabla koncentrycznego albo kabla o niskich stratach. Przy 868 MHz
+  kilka metrów cienkiego kabla może pochłonąć połowę mocy.
+- **Obudowa.** Wybierz wodoszczelną skrzynkę (IP65 lub lepszą) z dławnicą kablową
+  i otworem wentylacyjnym lub odpływowym przeciw kondensacji. Skrzynka powinna mieć jasny kolor lub osłonę przed słońcem.
+  Akumulatory źle znoszą upał i nie da się ich ładować poniżej zera.
+- **Pioruny.** Antena na dachu jest narażona na uderzenie pioruna. Przestrzegaj lokalnych przepisów
+  o uziemieniu albo zamontuj ją tam, gdzie wyładowanie nie dosięgnie instalacji
+  elektrycznej budynku.
+
+**Zobacz gotowe konstrukcje.** Czeska społeczność opisuje
+[konstrukcje przekaźników](https://meshcore.cz/en:hardware:stavby) wraz z częściami,
+cenami i oceną ryzyka pożaru. To przykłady, a wiki ich nie sprawdziła.
+Akumulatory mogą się zapalić: buduj sam tylko wtedy, gdy znasz się
+na elektronice.
 
 ## Zasilanie i dobór paneli słonecznych {#power}
 
@@ -121,6 +143,42 @@ pojemności użytkowej przy 3.7 V. Jeśli według PVGIS panel 1 W daje w twoim
 miejscu 0.5 Wh na dobę w grudniu, potrzebujesz panelu co najmniej 2 W. Panel
 3 do 5 W zostawia zapas na chmury, śnieg i starzenie się.
 
+### Pochyl panel {#panel}
+
+Zimowe słońce stoi nisko, więc panel leżący płasko łapie mało światła. Skieruj go
+na południe i pochyl o 60 do 70°. Śnieg też szybciej się zsuwa.
+
+Tak wygląda dzienny uzysk z każdego wata panelu w przeciętny dzień grudnia:
+
+| Miejsce | Poziomo | Nachylenie 60° |
+| --- | --- | --- |
+| Rzym | 1,34 Wh | 3,13 Wh |
+| Monachium | 0,71 Wh | 1,85 Wh |
+| Amsterdam | 0,37 Wh | 1,08 Wh |
+| Sztokholm | 0,08 Wh | 0,54 Wh |
+| Trondheim | 0,01 Wh | 0,08 Wh |
+| Tromsø | 0 Wh | 0 Wh |
+
+Obliczono w PVGIS 5.2 dla panelu skierowanego na południe, przy stratach 14%. Drzewa,
+budynki i śnieg obniżają te wartości. Ostatnio sprawdzono: 3 grudnia 2026.
+
+**Na dalekiej północy** słońce nie utrzyma przekaźnika przez zimę. W okolicach
+Tromsø w grudniu i styczniu nie daje nic, przy żadnym nachyleniu. Wybierz miejsce
+z zasilaniem sieciowym albo licz się z tym, że przekaźnik przestanie działać do powrotu słońca.
+
+### Dopasuj panel do płytki {#panel-voltage}
+
+Za wysokie napięcie może uszkodzić wejście solarne płytki. Zanim kupisz panel, sprawdź limit swojej płytki:
+
+- Płytka bazowa RAK19007 przyjmuje
+  [najwyżej 5,5 V](https://docs.rakwireless.com/product-categories/wisblock/rak19007/datasheet/).
+- Do Heltec T114 firma Heltec zaleca
+  [panel o napięciu około 5 V](https://heltec.org/project/mesh-node-t114/).
+- Heltec MeshSolar potrzebuje panelu
+  [od 18 do 24 V](https://resource.heltec.cn/download/MeshSolar/datasheet/MeshSolar_V1.0.0.pdf).
+
+Panel 12 V wymaga przeznaczonej do niego ładowarki, podłączonej między panelem a akumulatorem.
+
 ## Konfiguracja {#config}
 
 **Wgraj firmware.** Użyj [web flashera](https://flasher.meshcore.io) i wybierz
@@ -135,14 +193,15 @@ Najważniejsze polecenia:
 | Co | Polecenie |
 |---|---|
 | Zmień hasło administratora | `password <new password>` |
-| Hasło dla gości, którzy mogą odczytać jego status | `set guest.password <password>` |
+| Hasło dla gości, którzy mogą odczytać jego stan | `set guest.password <password>` |
+| Hasło, które pozwala odczytać też czujniki, od wersji 1.19 | `set ro.password <password>` |
 | Nadaj mu nazwę | `set name <name>` |
-| Preset radia: częstotliwość, szerokość pasma, SF, CR (zmiana działa po restarcie) | `set radio 869.618,62.5,8,8` |
-| Limit cyklu pracy, w procentach | `set dutycycle 10` |
+| Preset radia: częstotliwość, szerokość pasma, SF, CR (zmiana zadziała po restarcie) | `set radio 869.618,62.5,8,8` |
+| Limit współczynnika wypełnienia (duty cycle), w procentach | `set dutycycle 10` |
 | Moc nadawania układu radiowego, w dBm | `set tx <dBm>` |
-| Pozycja, żeby był widoczny na mapach | `set lat <degrees>` i `set lon <degrees>` |
+| Pozycja, żeby pojawił się na mapach | `set lat <degrees>` i `set lon <degrees>` |
 | Dane kontaktowe dla innych operatorów | `set owner.info <text>` |
-| Odstęp w godzinach między ogłoszeniami flood, czyli tymi, które słyszy cała siatka | `set flood.advert.interval <hours>` |
+| Liczba godzin między ogłoszeniami flood, które słyszy cała siatka | `set flood.advert.interval <hours>` |
 | Ogłoś go teraz | `advert` |
 | Restart | `reboot` |
 
@@ -154,6 +213,18 @@ bez hasła i odczytać status przekaźnika oraz jego sąsiadów. Każde takie
 zapytanie to ruch w siatce. Ustaw hasło dla gości i przekaż je osobom, które go
 potrzebują.
 
+Od wersji 1.19 przekaźnik może mieć też hasło tylko do odczytu. Kto się nim zaloguje, odczyta też czujniki przekaźnika, ale niczego nie zmieni. Domyślnie to hasło jest puste i wtedy nikt nie może go użyć. Wszystkie 3 hasła muszą się od siebie różnić.
+
+**Ogranicz liczbę ogłoszeń.** Przekaźnik kieruje ruch także bez ogłoszeń. Jego ogłoszenia
+dodają go tylko do list kontaktów innych osób. Ogłoszenie flood rozchodzi się jak pierwsza
+wiadomość: każdy przekaźnik, który je usłyszy, wysyła je ponownie, domyślnie do 8 skoków.
+Przekaźnik domyślnie wysyła je co 47 godzin. Wyłącz je poleceniem
+`set flood.advert.interval 0`, chyba że twoja [lokalna grupa](/community/) prosi
+o nie. Jeśli je zostawisz, najdłuższy odstęp to 168 godzin. Ogłoszenie bez skoków
+dociera tylko do węzłów w bezpośrednim zasięgu i kosztuje jedną transmisję. Nowy przekaźnik
+wysyła je co 2 minuty, dopóki nie zapiszesz jakiegoś ustawienia. Jeśli chcesz je zachować,
+ustaw `advert.interval` na wartość od 60 do 240 minut.
+
 **Wybierz nazwę.** Nazwij go tak, jak twoja lokalna grupa nazywa swoje przekaźniki.
 Jeśli nie należysz do grupy, wpisz w nazwę kraj, miejscowość i krótką nazwę, np.
 `DE-63477-MUF1`. Inni operatorzy widzą wtedy, gdzie stoi przekaźnik. Nazwa
@@ -163,19 +234,14 @@ Przykład `set radio` powyżej dotyczy presetu EU/UK (Narrow). Zamiast nich uży
 wartości presetu twojej okolicy: [Zalecane ustawienia](/guides/settings/)
 podają je dla każdego kraju.
 
-**Ustaw zegar.** Bez modułu zegara (RTC) przekaźnik traci czas przy każdej
-przerwie w zasilaniu i startuje z datą z maja 2024. Podczas pracy jego zegar też
-się rozjeżdża: spieszy się albo spóźnia. Dlatego od czasu do czasu ustaw zegar:
-zaloguj się zdalnie z aplikacji i użyj `clock sync` albo ustaw czas przez USB.
-Z modułem RTC rzadko musisz to robić: moduł utrzymuje czas mimo przerw
-w zasilaniu i rozjeżdża się dużo mniej. Firmware sam wykrywa moduł DS3231,
-RV3028, PCF8563 lub RX8130.
+**Ustaw zegar.** Bez modułu zegara (RTC) przekaźnik traci czas przy każdej przerwie
+w zasilaniu i znowu zaczyna liczyć od maja 2024. W trakcie pracy jego zegar też dryfuje:
+coraz bardziej się spieszy albo spóźnia. Dlatego co jakiś czas ustaw zegar: zaloguj
+się zdalnie z aplikacji i użyj `clock sync` albo ustaw czas przez USB. Z modułem RTC
+rzadko musisz to robić: moduł utrzymuje czas podczas przerw w zasilaniu i dryfuje dużo
+mniej. Firmware sam wykrywa moduł DS3231, RV3028, PCF8563 lub RX8130.
 
-**Płytka z GPS** ustawia jedno i drugie za ciebie. Po `gps on` przekaźnik
-co 30 minut pobiera czas z GPS, a `gps setloc` kopiuje jego pozycję do
-`lat` i `lon`. GPS zużywa prąd przez cały czas, gdy jest włączony. Przy zasilaniu
-z paneli słonecznych uruchom `gps setloc` raz na miejscu i wyłącz GPS poleceniem `gps off`.
-Potem zegar znowu wymaga `clock sync`.
+**Płytka z GPS** ustawia jedno i drugie za ciebie. Po poleceniu `gps on` przekaźnik co 30 minut pobiera czas z GPS, a `gps setloc` kopiuje jego pozycję do `lat` i `lon`. GPS zużywa prąd przez cały czas, gdy jest włączony. Przy zasilaniu z panelu słonecznego wykonaj `gps setloc` raz na miejscu instalacji i wyłącz GPS poleceniem `gps off`. Potem zegar znów trzeba ustawić poleceniem `clock sync`. Od wersji 1.19 `gps period 1h` budzi GPS raz na godzinę, zamiast trzymać go włączonym.
 
 **Zarządzaj zdalnie.** Gdy przekaźnik jest już w siatce, zaloguj się do niego
 z aplikacji MeshCore hasłem administratora. Tam odczytasz jego stan i użyjesz
@@ -192,10 +258,10 @@ Pełna lista poleceń jest w
 
 ## Aktualizacja bezprzewodowa {#update}
 
-Gdy przekaźnik wisi już wysoko, aktualizujesz go z ziemi. Zaloguj się do niego
-z aplikacji MeshCore hasłem administratora, otwórz wiersz poleceń i wpisz
-`start ota`. Dalsze kroki zależą od płytki. Płytki inne niż opisane niżej
-odpowiadają `Error`, a te aktualizujesz przez USB.
+Gdy przekaźnik jest już zamontowany wysoko, aktualizujesz go z ziemi. Zaloguj się w
+aplikacji MeshCore hasłem administratora, otwórz jego wiersz poleceń i wpisz
+`start ota`. Poniżej znajdziesz kroki dla płytek nRF52 i ESP32. Każda inna płytka odpowie `Error`:
+zaktualizuj ją przez USB.
 
 **Płytki nRF52**, takie jak RAK, Heltec T114, Seeed XIAO i SenseCAP Solar:
 
@@ -216,12 +282,12 @@ Po aktualizacji `ver` pokazuje wersję firmware, która teraz działa.
 
 **Płytki ESP32**, takie jak Heltec V3 i V4:
 
-1. Pobierz z web flashera plik `.bin` dla swojej płytki w wersji **non-merged**:
-   plik bez słowa „merged” w nazwie.
-2. Wpisz `start ota`. Przekaźnik tworzy sieć WiFi o nazwie `MeshCore-OTA`
-   i odpowiada adresem swojej strony do wgrywania.
-3. W zasięgu WiFi połącz telefon lub laptop z tą siecią, otwórz adres i wyślij
-   plik.
+1. Pobierz z web flashera plik `.bin` **bez scalenia** (non-merged) dla swojej płytki:
+   ten, który nie ma w nazwie słowa „merged”.
+2. Wpisz `start ota`. Przekaźnik uruchamia sieć Wi-Fi o nazwie `MeshCore-OTA`
+   i odsyła adres swojej strony do wgrywania plików.
+3. Gdy jesteś w zasięgu Wi-Fi, połącz telefon lub laptop z tą siecią, otwórz ten
+   adres i wgraj plik.
 
 ## Limity prawne {#legal}
 

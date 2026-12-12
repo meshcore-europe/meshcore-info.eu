@@ -2,7 +2,7 @@
 title: Changelog
 layout: changelog
 lead: Sieh nach, was sich in jeder MeshCore-Version geändert hat und ob dein Knoten das Update braucht.
-description: Was jede Firmware-Version von MeshCore für Companions, Repeater und Room-Server ändert, in einfachen Worten, mit Link zu den offiziellen Release Notes.
+description: Was jede Firmware-Version von MeshCore für Companions, Repeater und Room Server ändert, in einfachen Worten, mit Link zu den offiziellen Release Notes.
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
@@ -13,4 +13,4 @@ translation:
   blocks: ['c4b311b7']
 ---
 
-Die neueste Version steht oben. Zu jeder Version erklären wir in einfachen Worten, was sich für deinen Knoten ändert. Das kann ein Companion sein (der Knoten, von dem aus du Nachrichten schreibst), ein Repeater (er leitet Nachrichten weiter) oder ein Room-Server (er speichert Nachrichten für eine Gruppe). Alle Details findest du in den offiziellen Release Notes. Diese Website bezieht sich auf das Standard-MeshCore.
+Die neueste Version steht oben. Zu jeder Version erklären wir in einfachen Worten, was sich für deinen Knoten ändert. Das kann ein Companion sein (der Knoten, von dem aus du Nachrichten schreibst), ein Repeater (er gibt Nachrichten weiter) oder ein Room Server (er speichert Nachrichten für eine Gruppe). Alle Details findest du in den offiziellen Release Notes. Diese Website bezieht sich auf das Standard-MeshCore.

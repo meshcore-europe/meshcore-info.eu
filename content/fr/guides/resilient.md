@@ -5,11 +5,11 @@ description: 'Diffusions massives et spam sur un maillage MeshCore : comment rec
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '500188ff'
-  seeded: '2026-10-31'
+  source_hash: 'f3424fe8'
+  seeded: '2026-12-12'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', '133c764a', 'a3bb5172', 'f4cc9cad', 'ace7b1ee', '89651002', 'f4dfdf59', '764c832c', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', 'e862fb9b', '0046b51f', '25f34d1d', 'c3c3ea52', '853a0f1d', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'fb79c493', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', '537d0930', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', 'ace7b1ee', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
 ---
 
 Tes messages arrivent en retard, ou pas du tout ? Public se remplit de
@@ -32,25 +32,24 @@ Les réglages des tableaux découlent du fonctionnement du micrologiciel. Ils
 n'ont pas encore tous arrêté une diffusion massive sur un vrai maillage.
 
 {{< callout type="warning" >}}
-Certains réglages de cette page demandent le micrologiciel DMC. **MeshCore**
-1.18.0 standard propose les régions, les limites de sauts `flood.max.*`, la
-détection de boucles et le cycle de service. Le filtre de paquets, c'est-à-dire
-les règles qui permettent à ton répéteur d'écarter les indésirables, fait partie
-du **micrologiciel DMC** de
-[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). C'est aussi le
-cas du blocage selon le cycle de service et du filtre du compagnon. Cette page
-suit la version de développement DMC 1.18.0 `ecfb2d4` du 19 octobre 2026 ;
-la page [filtre de paquets](/guides/filter/#firmware) explique où la trouver.
+Certains réglages de cette page nécessitent le micrologiciel DMC. **MeshCore** 1.19.0
+standard gère les régions, les limites de sauts `flood.max.*`, la détection de boucles et le
+rapport cyclique. Le filtre de paquets, c'est-à-dire les règles qui permettent à ton répéteur
+d'écarter les paquets indésirables, fait partie du **micrologiciel DMC** de
+[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). C'est aussi le cas du
+blocage selon le rapport cyclique et du filtre companion. Cette page suit la version
+de développement DMC 1.19.0.1 du 5 décembre 2026 (`99e4f96`). La page
+[filtre de paquets](/guides/filter/#firmware) indique où la trouver.
 {{< /callout >}}
 
 | Ce que tu observes | Ce que c'est | Ce qui aide |
 | --- | --- | --- |
-| Des requêtes vers les répéteurs depuis un seul nœud, jour et nuit, et un maillage qui reste lent pendant des jours | Un système domotique ou un bot qui demande trop souvent leur état aux répéteurs | `filter on`. Le filtre de paquets laisse alors passer 5 requêtes par minute. Préviens le propriétaire. |
-| Le même genre de message sur un canal, chaque minute | Un bot qui publie trop souvent | [Bloque le canal](/guides/filter/#channel) ou [ralentis l'expéditeur](/guides/filter/#sender). Préviens le propriétaire. |
+| Des requêtes vers les répéteurs depuis un seul nœud, jour et nuit, et un maillage qui reste lent pendant des jours | Une installation domotique ou un bot qui demande trop souvent leur état aux répéteurs | `filter on`. Le filtre de paquets laisse alors passer 5 requêtes par minute. Préviens le propriétaire. |
+| Le même genre de message sur un canal, toutes les minutes | Un bot qui publie trop souvent | [Bloque le canal](/guides/filter/#channel) ou [ralentis l'expéditeur](/guides/filter/#sender). Préviens le propriétaire. |
 | Des messages illisibles sur Public et d'autres canaux | Un nœud avec un micrologiciel défectueux ou de mauvais réglages radio | `filter malformed on` les écarte sur Public. Préviens le propriétaire. |
-| L'annonce d'un même nœud toutes les quelques minutes | Un nœud réglé pour s'annoncer trop souvent | `filter advert 24` laisse passer l'annonce de chaque nœud une fois par jour. `set flood.max.advert 3` limite les annonces à 3 sauts. |
-| Des messages venus de loin, avec des régions qui n'ont rien à faire ici | Un pont qui relie des maillages par internet | `set flood.max.unscoped 1`, et place ton répéteur uniquement dans les [régions qu'il dessert](/guides/settings/#traffic). |
-| Le même message repasse sans cesse, avec l'ID de ton répéteur plusieurs fois dans son chemin | Un répéteur qui modifie les paquets avant de les relayer, si bien qu'ils tournent en boucle | La détection de boucles est à `minimal` par défaut. `set loop.detect moderate` écarte une boucle plus tôt. |
+| L'annonce d'un même nœud, à quelques minutes d'intervalle | Un nœud réglé pour envoyer des annonces trop souvent | `filter advert 24` laisse passer l'annonce de chaque nœud une fois par jour. `set flood.max.advert 3` limite les annonces à 3 sauts. |
+| Des messages venus de loin, avec des régions qui ne sont pas d'ici | Un pont qui relie des maillages par Internet | `set flood.max.unscoped 1`, et place ton répéteur seulement dans les [régions qu'il dessert](/guides/settings/#traffic). |
+| Le même message repasse sans cesse, avec l'ID de ton répéteur plus d'une fois dans son chemin | Un répéteur qui modifie les paquets et les relaie, si bien qu'ils tournent en boucle | La détection de boucles est réglée sur `minimal` par défaut. `set loop.detect moderate` écarte une boucle plus tôt. |
 
 ## Diffusions massives volontaires {#purpose}
 
@@ -61,12 +60,12 @@ aucune règle seule ne l'arrête.
 | Ce que tu observes | Ce que c'est | Ce qui aide |
 | --- | --- | --- |
 | Beaucoup de nouveaux nœuds aux noms aléatoires, chacun avec une nouvelle clé | De fausses annonces | `filter rate 04 5 60` laisse passer 5 annonces par minute. `filter advert` n'aide pas : chaque annonce vient d'une [nouvelle clé](#forged). |
-| Des messages au texte illisible venant d'expéditeurs inventés, souvent datés de plus d'un an | Du spam de canal | `filter malformed on` les écarte sur Public. `filter age 60` écarte ceux à date ancienne sur Public et sur les [canaux surveillés](/guides/filter/#settings). |
-| Jusqu'à 200 messages directs par minute vers des nœuds qui n'existent pas, sans aucun accusé de réception | Une diffusion massive de messages directs | `filter rate 02 5 60`. Ton appli n'affiche pas ces messages ; un observateur, si. |
-| Des rafales de requêtes d'un nœud vers des dizaines d'autres | Du spam de requêtes | Avec `filter on`, le filtre de paquets laisse passer 5 requêtes par minute. |
-| Un message revient 10 à 20 minutes plus tard, avec presque le même chemin | Un rejeu : une copie renvoyée | Un répéteur retient les 160 derniers paquets qu'il a vus. Sur un maillage chargé, une copie tardive repasse donc. `filter age` écarte un message de groupe plus vieux que ce que tu autorises. |
-| Des messages de Public renvoyés sous un expéditeur inventé, parfois avec une date ancienne | Du spam d'écho | `filter age 60`. `filter malformed on` écarte aussi une date décalée de plus d'une semaine. |
-| Un message toutes les quelques secondes sur plusieurs canaux, chacun sous un nouveau nom, avec des questions banales | Une vague de bots | `filter rate 05 10 60`, et [bloque les canaux](/guides/filter/#channel) que ta zone n'utilise pas. Chaque nom est nouveau, donc les [règles sur l'expéditeur](#forged) ne l'attrapent pas. |
+| Des messages au texte illisible venant d'expéditeurs inventés, souvent datés de plus d'un an | Du spam sur les canaux | `filter malformed on` les écarte sur Public. `filter age 60` écarte ceux qui portent une date ancienne sur Public et sur les [canaux surveillés](/guides/filter/#settings), ainsi que ceux datés dans le futur. |
+| Jusqu'à 200 messages directs par minute vers des nœuds qui n'existent pas, sans aucun accusé de réception en retour | Une avalanche de messages directs | `filter rate 02 5 60`. Ton appli n'affiche pas ces messages, un observateur si. |
+| Des rafales de requêtes d'un seul nœud vers des dizaines d'autres | Du spam de requêtes | Avec `filter on`, le filtre de paquets laisse passer 5 requêtes par minute. |
+| Un message revient 10 à 20 minutes plus tard, avec presque le même chemin | Un rejeu : une copie renvoyée | Un répéteur retient les 160 derniers paquets qu'il a vus, donc sur un maillage chargé, une copie tardive repasse. `filter age` écarte un message de groupe plus ancien que ce que tu autorises. |
+| Des messages de Public réémis sous un expéditeur inventé, parfois avec une date ancienne | Du spam en écho | `filter age 60`. `filter malformed on` écarte aussi une date décalée de plus d'une semaine. |
+| Un message à quelques secondes d'intervalle sur plusieurs canaux, chaque fois sous un nouveau nom, qui pose des questions banales | Une vague de bots | `filter rate 05 10 60`, et [bloque les canaux](/guides/filter/#channel) que ta zone n'utilise pas. Chaque nom est nouveau, donc les [règles par expéditeur](#forged) ne l'attrapent pas. |
 
 ## Ce qui a marché {#worked}
 
@@ -107,7 +106,7 @@ de canaux, les régions et le cycle de service restent efficaces.
 
 ## Réglages pour toutes les diffusions massives {#always}
 
-Ces réglages tiennent, quelle que soit la diffusion massive :
+Ces réglages aident tout ce qui envoie en diffusion dans le maillage :
 
 - **Cycle de service à 10%.** Ton répéteur n'émet alors jamais plus que ce
   que la loi autorise, quoi qu'il reçoive. Le
@@ -143,9 +142,7 @@ get dc.gate.status
 
 {{< dc-gate >}}
 
-Ce qu'il écarte n'apparaît pas dans `filter stats`. Quand le répéteur
-redevient calme, les régions reviennent, de la plus intérieure à la plus
-large.
+Ce qu'il écarte n'apparaît pas dans `filter stats`. Quand le répéteur redevient calme, les régions reviennent, en commençant par la plus intérieure. Ce retour commence sous 25 % : le seuil de 35 % moins une marge de 10. Modifie ces valeurs avec `set dc.gate.thresh` et `set dc.gate.hyst`. Garde la marge sous le seuil, sinon les régions ne reviennent jamais. Sur une sous-bande à 1 %, un seuil de 10 à 15 convient mieux.
 
 ## Voir une diffusion massive {#see}
 
@@ -164,6 +161,9 @@ au chemin le plus court a traversé le moins de vrais répéteurs : elle a donc
 été captée au plus près de l'expéditeur.
 
 {{< copies >}}
+
+Aux Pays-Bas, [MC Spam Detector](https://mc-spamdetector.nl/) indique
+si une diffusion est en cours, et liste les précédentes.
 
 Sur ton propre répéteur, `filter stats` montre ce que le filtre de paquets
 a écarté. `filter stats top` montre le premier octet des ID de nœuds à

@@ -5,14 +5,20 @@ description: Uruchom meshcoretomqtt na Raspberry Pi lub innym komputerze i wysy�
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e0f7daa0'
-  seeded: '2026-10-31'
+  source_hash: '6ea21cd5'
+  seeded: '2026-12-12'
   fields: {title: 'fd2dd667', lead: 'fa0c29ce', description: 'ed719ece'}
-  sections: ['af5761f3', 'dca6b13e', '06316a22', '61b943e5', '55d5754a']
-  blocks: ['af5761f3', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', 'b3d5ca4d', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
+  sections: ['b9f2aee4', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
+  blocks: ['b9f2aee4', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
 ---
 
-Przekaźnik to węzeł, który przekazuje wiadomości dalej. Chcesz mieć jego ruch na brokerze MQTT: własnym, na potrzeby dashboardu lub bazy danych, albo na brokerze [MeshCore Analyzera](https://meshcore-analyzer.eu/). Może też twój przekaźnik nie ma własnego Wi-Fi, ale obok niego stoi Raspberry Pi lub serwer. [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), narzędzie społeczności, to mostek: wysyła ruch z tego komputera. Twój przekaźnik dalej przekazuje wiadomości, bo mostek tylko odczytuje to, co przekaźnik loguje przez USB.
+Przekaźnik to węzeł, który przekazuje wiadomości dalej. Chcesz, żeby jego ruch trafiał do brokera MQTT:
+własnego, dla dashboardu albo bazy danych, albo do brokera
+[MeshCore Analyzer](https://meshcore-analyzer.eu/). Albo twój przekaźnik nie ma własnego
+WiFi, ale obok stoi Raspberry Pi lub serwer.
+[meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), narzędzie społeczności,
+jest mostem: wysyła ruch z tego komputera. Twój przekaźnik dalej przekazuje wiadomości,
+bo most tylko odczytuje to, co przekaźnik zapisuje w logu przez USB.
 
 ## Czego potrzebujesz {#need}
 
@@ -28,7 +34,7 @@ Standardowy firmware przekaźnika z flashera nie loguje pakietów. Zbuduj firmwa
 
 ## Instalacja {#install}
 
-Podłącz przekaźnik do komputera. Potem uruchom na tym komputerze skrypt instalacyjny meshcoretomqtt:
+Podłącz przekaźnik do komputera, a potem uruchom na nim skrypt instalacyjny meshcoretomqtt:
 
 ```text
 curl -fsSL https://raw.githubusercontent.com/Cisien/meshcoretomqtt/main/install.sh | sudo bash

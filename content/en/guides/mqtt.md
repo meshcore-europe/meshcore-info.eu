@@ -23,14 +23,14 @@ the firmware source at build `32dd8ad` of 19 October 2026.
 - An ESP32 board with Wi-Fi, such as a Heltec V3 or V4, a LilyGo T3S3 or a
   Xiao S3. The [release](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
   lists every board. nRF52 boards such as the RAK4631 have no Wi-Fi.
-- A 2.4 GHz Wi-Fi network where the board stands.
+- A 2.4 GHz Wi-Fi network where the board is.
 - A USB data cable, and Chrome, Edge or Opera on your computer.
 - The airport code nearest to your node, 3 letters such as `AMS` or `BRU`.
   It tells the brokers (the servers that receive your reports) which area
   your observer is in. The code does not change which messages your node
   passes on. [Regions](/guides/settings/#traffic) do that.
 
-No Wi-Fi where your repeater stands, but a computer next to it?
+No Wi-Fi where your repeater is, but a computer next to it?
 [Build a bridge config](/guides/mctomqtt/) instead.
 
 ## Flash the firmware {#flash}
@@ -125,7 +125,7 @@ Type `get mqtt.status`. Each slot shows its state:
 ```
 
 - `ok`: connected.
-- `wait`: the slot misses a setting, such as the airport code.
+- `wait`: the slot is missing a setting, such as the airport code.
 - `disc`: not connected yet. Check your Wi-Fi with `get wifi.status`.
 - `fail`: the slot failed 7 times in a row, over about 20 minutes, and now
   tries once every 30 minutes. Check the broker's address and login.

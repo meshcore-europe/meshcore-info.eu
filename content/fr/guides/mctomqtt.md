@@ -5,20 +5,19 @@ description: Fais tourner meshcoretomqtt sur un Raspberry Pi ou un autre ordinat
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e0f7daa0'
-  seeded: '2026-10-31'
+  source_hash: '6ea21cd5'
+  seeded: '2026-12-12'
   fields: {title: 'fd2dd667', lead: 'fa0c29ce', description: 'ed719ece'}
-  sections: ['af5761f3', 'dca6b13e', '06316a22', '61b943e5', '55d5754a']
-  blocks: ['af5761f3', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', 'b3d5ca4d', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
+  sections: ['b9f2aee4', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
+  blocks: ['b9f2aee4', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
 ---
 
-Un répéteur est un nœud qui relaie les messages. Tu veux retrouver son trafic sur un
-broker MQTT : le tien, pour un tableau de bord ou une base de données, ou celui
-du [MeshCore Analyzer](https://meshcore-analyzer.eu/). Ou bien ton répéteur n’a
-pas de WiFi à lui, mais un Raspberry Pi ou un serveur se trouve à côté.
-[meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), un outil de la
-communauté, est la passerelle : il envoie le trafic depuis cet ordinateur. Ton
-répéteur continue de relayer, car la passerelle lit seulement ce qu’il journalise via USB.
+Un répéteur est un nœud qui relaie les messages. Tu veux envoyer son trafic vers un broker MQTT : le tien, pour un tableau de bord ou une base de données, ou celui du
+[MeshCore Analyzer](https://meshcore-analyzer.eu/). Ou bien ton répéteur n'a pas de
+WiFi intégré, mais un Raspberry Pi ou un serveur est installé juste à côté.
+[meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), un outil de la communauté,
+sert de passerelle : il envoie le trafic depuis cet ordinateur. Ton répéteur continue
+de relayer, car la passerelle se contente de lire le journal qu'il transmet par USB.
 
 ## Ce qu’il te faut {#need}
 
@@ -38,7 +37,7 @@ cette option à la compilation de ta carte :
 
 ## Installation {#install}
 
-Branche le répéteur sur l’ordinateur. Lance ensuite le script d’installation de
+Branche le répéteur sur l’ordinateur, puis lance le script d’installation de
 meshcoretomqtt sur cet ordinateur :
 
 ```text

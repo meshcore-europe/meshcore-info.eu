@@ -6,42 +6,63 @@ eyebrow: 868 MHz · do 500 mW · brez licence
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd42ee2ac'
-  seeded: '2026-11-21'
+  source_hash: '3c01776d'
+  seeded: '2026-12-12'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['05ee477a', '938c518c', '824ab38e', '662ea23c', '70faf508', 'b9991666', '69d7162f', 'bf712994', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['20ac0371', 'ed2b1adf', '432543ee', '7af42c89', 'd0f7543a', '9ef3580f', '3476aef7', '1bab7bec', 'bbea9a0c', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '957ae975', '98874949', '96d1ebad', 'dbd9fa1f', 'aa06d32b', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', 'e7f16724', 'd2e34ff0', 'bb195cfc', '90338c64', '2b1d995b', '992bed82', '62eb1543', '210f1b66', 'e817b1f7', '63f961dc', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', 'f5cfb426', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', '8aac2b33', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '684c9f4f', 'ede40fa5', 'b295580f', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
-Mrežo nosijo repetitorji. Spremljevalne naprave (companion), torej radii, s katerih pošiljaš sporočila, sporočil ne posredujejo. Brez repetitorjev zato dosežeš samo ljudi v neposrednem dosegu. Repetitor na pravem mestu razširi mrežo za vse okoli sebe. Ta vodnik velja za vdelano programsko opremo MeshCore v1.18.0.
+Mrežo nosijo repetitorji. Companioni, radii, s katerimi pošiljaš sporočila, sporočil ne posredujejo naprej. Brez repetitorjev zato dosežeš le ljudi v neposrednem dosegu. Repetitor na pravem mestu razširi mrežo za vse v svoji okolici. Vodnik velja za vdelano programsko opremo MeshCore 1.19.0.
 
 Preden začneš, se pogovori s svojo [lokalno skupino](/community/). Člani vedo, kje manjka pokritost, [katero prednastavitev uporabljajo na tvojem območju](/guides/settings/) in kako poimenovati repetitorje. Na [zemljevidih pokritosti](/map/) preveri, kateri repetitorji so blizu tebe, in se oglasi na javnih ali lokalnih [kanalih](/guides/channels/).
 
 ## Ali ga potrebuješ? {#need}
 
-Repetitor naprej pošlje vsako poplavno sporočilo (flood), ki ga sliši, vsi repetitorji v dosegu pa si delijo isti oddajni čas. Kjer te mreža že doseže, dodaten repetitor poveča promet, pokritosti pa ne izboljša. Morda zadošča že visoko postavljena spremljevalna naprava, na primer ob strešnem oknu ali na balkonu.
+Repetitor posreduje vsako sporočilo s poplavljanjem, ki ga sliši, in vsi repetitorji v dosegu si delijo isti čas oddajanja. Kjer te mreža že doseže, en repetitor več doda promet, ne pa pokritosti. Companion, ki ga postaviš visoko, ob podstrešno okno ali na balkon, je lahko vse, kar potrebuješ.
 
 Repetitor postavi tam, kjer manjka pokritost:
 
 - na [zemljevidih pokritosti](/map/) blizu tebe ni nobenega repetitorja ali pa so tam samo takšni, ki jih tvoja spremljevalna naprava ne sliši;
 - tvoja lokalna skupina pravi, da območje repetitor potrebuje.
 
+Zemljevid pokaže, kje so repetitorji, ne pa, ali jih tvoj companion doseže.
+To preveri, preden se odločiš:
+
+- **Poišči bližnja vozlišča.** To orodje v aplikaciji MeshCore prosi
+  repetitorje v neposrednem dosegu za odgovor. Pokaže, kako dobro te
+  sliši vsak od njih. Tvoj companion potrebuje vdelano programsko opremo
+  1.10.0 ali novejšo.
+- **Sprehodi se naokoli.** S svojim companionom obhodi območje, pinguj
+  repetitorje in pošiljaj testna sporočila. Kjer sporočila ne pridejo več
+  skozi, manjka pokritost.
+- **Sledi testnemu sporočilu.** Pošlji sporočilo v kanal in ga poišči v
+  [analizatorju](/map/). Ta pokaže, kateri repetitorji so ga posredovali.
+
+Na prometnem območju tvoj repetitor sliši veliko drugih. Takrat je lahko dovolj nižja
+[oddajna moč](#erp), tvoj repetitor pa tako ne ustvarja dodatnega prometa daleč stran.
+
 ## Izberi lokacijo {#site}
 
 Višina šteje več kot moč. LoRa pri 868 MHz najbolje potuje po neovirani vidni črti. Hribi, stavbe in gosto drevje vzamejo veliko več dosega, kot ga povrne nekaj dodatnih milivatov.
 
-- **Pojdi visoko.** Streha, drog, visoka stavba ali hrib pokrijejo veliko več
+- **Postavi ga visoko.** Streha, drog, visoka stavba ali hrib pokrijejo veliko več
   kot okenska polica. Pomaga že nekaj metrov nad okoliškimi strehami.
-- **Anteno postavi na prosto.** Namesti jo nad robove streh, stran od kovine,
-  žlebov in drugih anten.
-- **Preveri razgled.** Orodja, kot je [HeyWhatsThat](https://www.heywhatsthat.com/),
+  Za primere poglej [lokacije, ki jih uporablja DTIS](https://www.dtis.io/locaties)
+  na Nizozemskem: 30 repetitorjev, od 10 do 208 m visoko. V Drenthu je repetitor
+  na [TV-stolpu v Hoogersmildu](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/).
+- **Anteno postavi na prosto.** Namesti jo nad robove streh, stran od
+  kovine, žlebov in drugih anten.
+- **Preveri vidljivost.** Orodja, kot je [HeyWhatsThat](https://www.heywhatsthat.com/),
   pokažejo, kaj se vidi z neke lokacije. Aplikacija MeshCore
   [izračuna, kaj tam doseže repetitor](#check-site).
-- **Pusti prosti prostor.** Radijska pot potrebuje prostor okoli neposredne črte,
-  ne samo črto samo. Pri 868 MHz je ta prostor okoli 20 m na sredini
-  5 km dolge poti. Pri 20 km je okoli 40 m.
-- **Vprašaj za dovoljenje.** Pridobi lastnikovo soglasje za streho ali drog in
-  se dogovori, kako boš prišel do repetitorja za vzdrževanje.
+- **Pusti prostor okoli poti.** Radijska pot potrebuje prost prostor okoli
+  neposredne črte, ne le prosto črto. Pri 868 MHz je ta prostor približno 20 m
+  v okolici sredine 5 km dolge poti. Na 20 km dolgi poti je približno 40 m.
+- **Prosi za dovoljenje.** Pridobi soglasje lastnika strehe ali droga. Z njim se
+  dogovori, kako boš dostopal do repetitorja za vzdrževanje. Lastniku pošlji
+  [Repetitor na tvoji stavbi](/guides/host-a-repeater/). Vodnik odgovori na njegova
+  vprašanja in vsebuje kratek dogovor za podpis.
 
 ### Preveri lokacijo v aplikaciji {#check-site}
 
@@ -57,8 +78,8 @@ Na računalniku v meniju orodja izberi **Add Point** in vpiši koordinate.
 
 Obe orodji privzeto postavita anteno na tvoji lokaciji na višino 5 m, zato v nastavitvah orodja vnesi višino, ki jo načrtuješ. Antenna Coverage privzeto računa s sprejemno anteno na višini 1 m. Če radio ni priključen, Line of Sight privzeto uporablja 915 MHz: v njegovih nastavitvah nastavi frekvenco svoje [prednastavitve](/guides/settings/).
 
-Orodja računajo na podlagi podatkov o višini in tvojega radia ne preizkusijo. Drevesa in
-nove stavbe preveri sam, nato vzemi companion na to mesto in poglej, katere
+Orodja računajo na podlagi podatkov o višini in ne preizkušajo tvojega radia. Drevesa in
+nove stavbe preveri sam, nato odnesi companion na to mesto in poglej, katere
 repetitorje sliši.
 
 ![Line of Sight v aplikaciji MeshCore: teren med 2 točkama in prostor, ki ga signal potrebuje nad njim](/media/guides/line-of-sight.webp)
@@ -67,11 +88,28 @@ repetitorje sliši.
 
 ## Strojna oprema {#hardware}
 
-- **Plošča.** Izberi varčno ploščo nRF52, na primer [Heltec T114](/devices/), RAK WisBlock ali SenseCAP Solar Node. Plošče ESP32 porabijo več energije (na strani z napravami imajo oznako High), zato jih je težko napajati s sončno energijo.
-- **Antena.** Uporabi anteno za 868 MHz in jo namesti navpično. [Vodnik za antene](/guides/antenna/) opisuje vrste, priključke, kable in montažo. Dobitek antene se šteje v zakonsko omejitev moči; glej [Zakonske omejitve](#legal).
-- **Kabel.** Koaksialni kabel naj bo kratek ali pa uporabi kabel z nizkimi izgubami. Pri 868 MHz lahko v nekaj metrih tankega kabla izgubiš polovico moči.
-- **Ohišje.** Vremensko odporna omarica (IP65 ali boljša) s kabelsko uvodnico, z odprtino za zračenje ali odtok proti kondenzaciji ter svetle barve ali s senčilom. Baterijam vročina škodi, pod lediščem pa jih ni mogoče polniti.
-- **Strela.** Antena na strehi je tarča. Upoštevaj lokalna pravila za ozemljitev ali anteno namesti tako, da udar ne bi dosegel napeljave v stavbi.
+- **Plošča.** Izberi varčno ploščo nRF52, na primer
+  [Heltec T114](/devices/), RAK WisBlock ali SenseCAP Solar Node. Plošče ESP32
+  porabijo več energije (stran z napravami jih označuje s High). Zato jih
+  s sončno energijo težko poganjaš.
+- **Antena.** Uporabi anteno za 868 MHz in jo namesti navpično.
+  [Vodnik o antenah](/guides/antenna/) opisuje vrste, priključke, kable in
+  montažo. Dobitek antene se všteje v zakonsko omejitev moči. Glej
+  [Zakonske omejitve](#legal).
+- **Kabel.** Uporabi kratek koaksialni kabel ali kabel z nizkimi izgubami.
+  Pri 868 MHz lahko v nekaj metrih tankega kabla izgubiš polovico moči.
+- **Ohišje.** Uporabi vodotesno škatlo (IP65 ali boljšo) s kabelsko uvodnico.
+  Škatla naj ima zračnik ali odtočno luknjo proti kondenzaciji ter svetlo barvo ali senčilo.
+  Baterijam vročina škodi, pod lediščem pa jih ne moreš polniti.
+- **Strela.** Antena na strehi je tarča. Upoštevaj lokalna pravila za
+  ozemljitev. Ali pa jo namesti tja, kjer udar ne bi dosegel
+  električne napeljave stavbe.
+
+**Oglej si celotne sestave.** Češka skupnost objavlja
+[sestave repetitorjev](https://meshcore.cz/en:hardware:stavby) z deli,
+cenami in oceno požarne nevarnosti. To so primeri in wiki jih ni preveril.
+Baterije se lahko vžgejo: repetitor sestavi sam le, če se spoznaš na
+elektroniko.
 
 ## Napajanje in izračun sončne napeljave {#power}
 
@@ -84,6 +122,42 @@ Repetitor na sončno energijo mora zdržati najtemnejše zimske tedne. Najprej v
 
 Računski primer s predpostavljenimi številkami: repetitor, ki porabi 1 Wh na dan, potrebuje za teden dni rezerve baterijo z vsaj 7 Wh. To je približno 2 Ah uporabne kapacitete pri 3.7 V. Če PVGIS pokaže, da panel z močjo 1 W na tvoji lokaciji decembra da 0.5 Wh na dan, potrebuješ panel z vsaj 2 W. S 3 do 5 W imaš rezervo za oblake, sneg in staranje.
 
+### Nagni panel {#panel}
+
+Zimsko sonce je nizko, zato panel, ki leži ravno, ujame malo svetlobe. Obrni ga
+proti jugu in ga nagni za 60 do 70°. Tudi sneg prej zdrsne z njega.
+
+To je energija, ki jo vsak vat panela v povprečnem decembrskem dnevu proizvede:
+
+| Kraj | Vodoravno | Nagnjeno za 60° |
+| --- | --- | --- |
+| Rim | 1,34 Wh | 3,13 Wh |
+| München | 0,71 Wh | 1,85 Wh |
+| Amsterdam | 0,37 Wh | 1,08 Wh |
+| Stockholm | 0,08 Wh | 0,54 Wh |
+| Trondheim | 0,01 Wh | 0,08 Wh |
+| Tromsø | 0 Wh | 0 Wh |
+
+Izračunano z orodjem PVGIS 5.2 za panel, obrnjen proti jugu, s 14 % izgub. Drevesa,
+stavbe in sneg te številke znižajo. Nazadnje preverjeno: 3. decembra 2026.
+
+**Na skrajnem severu** sonce repetitorja čez zimo ne more napajati. Blizu
+Tromsøja decembra in januarja ne da ničesar, ne glede na kot. Izberi mesto
+z omrežnim napajanjem ali računaj, da repetitor ne bo deloval, dokler se sonce ne vrne.
+
+### Uskladi panel s ploščo {#panel-voltage}
+
+Previsoka napetost lahko uniči sončni vhod plošče. Preden kupiš panel, preveri omejitev svoje plošče:
+
+- Osnovna plošča RAK19007 prenese
+  [največ 5,5 V](https://docs.rakwireless.com/product-categories/wisblock/rak19007/datasheet/).
+- Za Heltec T114 Heltec svetuje
+  [panel z napetostjo približno 5 V](https://heltec.org/project/mesh-node-t114/).
+- Heltec MeshSolar potrebuje panel z napetostjo
+  [od 18 do 24 V](https://resource.heltec.cn/download/MeshSolar/datasheet/MeshSolar_V1.0.0.pdf).
+
+Panel z 12 V potrebuje polnilnik, narejen zanj, ki je med panelom in baterijo.
+
 ## Nastavitev {#config}
 
 **Naloži vdelano programsko opremo.** Uporabi [spletni flasher](https://flasher.meshcore.io) in za svojo ploščo izberi vdelano programsko opremo **Repeater**. Postopek nalaganja je opisan v razdelku [Prvi koraki](/get-started/#flash).
@@ -94,14 +168,15 @@ Računski primer s predpostavljenimi številkami: repetitor, ki porabi 1 Wh na d
 |---|---|
 | Spremeni skrbniško geslo | `password <new password>` |
 | Geslo za goste, ki lahko berejo njegovo stanje | `set guest.password <password>` |
+| Geslo, s katerim bereš tudi njegove senzorje, od različice 1.19 | `set ro.password <password>` |
 | Poimenuj ga | `set name <name>` |
-| Prednastavitev radia: frekvenca, pasovna širina, SF, CR (velja po ponovnem zagonu) | `set radio 869.618,62.5,8,8` |
-| Omejitev obratovalnega cikla (duty cycle) v odstotkih | `set dutycycle 10` |
+| Radijska prednastavitev: frekvenca, pasovna širina, SF, CR (velja po ponovnem zagonu) | `set radio 869.618,62.5,8,8` |
+| Omejitev obratovalnega cikla v odstotkih | `set dutycycle 10` |
 | Oddajna moč radijskega čipa v dBm | `set tx <dBm>` |
 | Položaj, da se prikaže na zemljevidih | `set lat <degrees>` in `set lon <degrees>` |
 | Kontaktni podatki za druge upravljavce | `set owner.info <text>` |
 | Število ur med najavami s poplavljanjem, ki jih sliši vsa mreža | `set flood.advert.interval <hours>` |
-| Najavi ga takoj | `advert` |
+| Najavi ga zdaj | `advert` |
 | Ponovni zagon | `reboot` |
 
 Privzeto skrbniško geslo je `password` in kdor se prijavi z njim, postane skrbnik. Spremeni ga, preden repetitor začne oddajati.
@@ -109,6 +184,10 @@ Privzeto skrbniško geslo je `password` in kdor se prijavi z njim, postane skrbn
 Geslo za goste je na začetku prazno. Tako se lahko kdor koli prijavi kot gost brez
 gesla in prebere stanje repetitorja ter njegove sosede. Vsaka zahteva ustvari promet v
 mreži. Nastavi geslo za goste in ga daj ljudem, ki ga potrebujejo.
+
+Od različice 1.19 ima lahko repetitor tudi geslo samo za branje. Kdor se prijavi z njim, bere tudi senzorje repetitorja in ne spremeni ničesar. Sprva je prazno in takrat ga nihče ne more uporabiti. Vsa 3 gesla se morajo med seboj razlikovati.
+
+**Omeji najave.** Repetitor usmerja sporočila tudi brez najav. Njegove najave ga le dodajo na sezname stikov drugih ljudi. Najava s poplavljanjem se širi kot prvo sporočilo: vsak repetitor, ki jo sliši, jo pošlje naprej, privzeto do 8 skokov. Repetitor jo privzeto pošlje vsakih 47 ur. Izklopi jo z ukazom `set flood.advert.interval 0`, razen če tvoja [lokalna skupina](/community/) prosi zanjo. Če jo obdržiš, je najdaljši interval 168 ur. Najava brez skokov doseže le vozlišča v neposrednem dosegu in porabi eno oddajo. Nov repetitor jo pošlje vsaki 2 minuti, dokler ne shraniš kakšne nastavitve. Če jih želiš obdržati, nastavi `advert.interval` na vrednost med 60 in 240 minutami.
 
 **Izberi ime.** Poimenuj ga tako, kot tvoja lokalna skupina poimenuje svoje repetitorje.
 Če nisi v skupini, vanj vpiši državo, kraj in kratko ime, na primer
@@ -118,17 +197,16 @@ lahko obsega največ 31 bajtov, v najavo, ki vsebuje tudi položaj, pa jih gre 2
 Zgornji primer `set radio` velja za EU/UK (Narrow). Namesto njega uporabi vrednosti prednastavitve za svoje območje: [Priporočene nastavitve](/guides/settings/) jih navajajo po državah.
 
 **Nastavi uro.** Brez modula ure (RTC) repetitor ob vsakem izpadu napajanja izgubi čas
-in se znova zažene z datumom maj 2024. Med delovanjem njegova ura tudi odstopa: prehiteva
-ali zaostaja. Zato uro občasno nastavi: prijavi se na daljavo iz aplikacije in uporabi
-`clock sync` ali pa čas nastavi prek USB. Z modulom RTC moraš to storiti redko: modul
-ohrani čas ob izpadih napajanja in odstopa veliko manj. Vdelana programska oprema
-sama prepozna modul DS3231, RV3028, PCF8563 ali RX8130.
+in začne znova pri maju 2024. Med delovanjem njegova ura tudi odstopa: vse bolj prehiteva
+ali zaostaja. Zato uro občasno nastavi: v aplikaciji se oddaljeno prijavi in uporabi
+`clock sync` ali pa čas nastavi prek USB. Z modulom RTC moraš to storiti le redko: ohrani
+čas tudi ob izpadih napajanja in odstopa veliko manj. Vdelana programska oprema sama
+zazna modul DS3231, RV3028, PCF8563 ali RX8130.
 
-**Ploščica z GPS** ti nastavi oboje. Po ukazu `gps on` repetitor vsakih 30 minut
-prevzame čas iz GPS, ukaz `gps setloc` pa položaj iz GPS prepiše v
-`lat` in `lon`. GPS ves čas, ko je vklopljen, porablja energijo. Pri sončnem napajanju
-na lokaciji enkrat zaženi `gps setloc` in nato GPS izklopi z `gps off`. Uro
-moraš potem znova nastaviti z `clock sync`.
+**Plošča z GPS** nastavi oboje namesto tebe. Po ukazu `gps on` repetitor vsakih 30 minut prevzame čas iz GPS, ukaz `gps setloc` pa položaj iz GPS kopira v
+`lat` in `lon`. GPS ves čas, ko je vklopljen, porablja energijo. Pri sončnem napajanju na lokaciji enkrat zaženi
+`gps setloc` in GPS izklopi z `gps off`. Uro moraš nato znova nastaviti z `clock sync`. Od različice 1.19 ukaz `gps period 1h` zbudi GPS enkrat
+na uro, namesto da bi bil ves čas vklopljen.
 
 **Upravljaj na daljavo.** Ko je repetitor v mreži, se nanj prijavi iz aplikacije MeshCore s skrbniškim geslom. Tam odčitaš njegovo stanje in iste ukaze uporabljaš prek radia. Nekateri ukazi delujejo samo prek USB, na primer `set freq` in ponastavitev na tovarniške nastavitve `erase`.
 
@@ -138,7 +216,10 @@ Celoten seznam ukazov je v [referenci MeshCore CLI](https://github.com/meshcore-
 
 ## Posodobitev po zraku {#update}
 
-Ko je repetitor že visoko, ga posodobiš s tal. Prijavi se iz aplikacije MeshCore s skrbniškim geslom, odpri njegovo ukazno vrstico in vpiši `start ota`. Nadaljevanje je odvisno od plošče: druge plošče odgovorijo `Error`, zato jih posodobi prek USB.
+Ko je repetitor visoko, ga posodobiš s tal. Prijavi se iz aplikacije
+MeshCore s skrbniškim geslom, odpri njegovo ukazno vrstico in vnesi
+`start ota`. Sledijo koraki za plošče nRF52 in ESP32. Vsaka druga plošča odgovori z `Error`:
+posodobi jo prek USB.
 
 **Plošče nRF52**, na primer RAK, Heltec T114, Seeed XIAO in SenseCAP Solar:
 
@@ -156,9 +237,12 @@ Po posodobitvi ukaz `ver` pokaže različico vdelane programske opreme, ki zdaj 
 
 **Plošče ESP32**, na primer Heltec V3 in V4:
 
-1. S spletnega flasherja za svojo ploščo prenesi **nezdruženo** datoteko `.bin`: tisto, ki v imenu nima besede „merged“.
-2. Vpiši `start ota`. Repetitor odpre omrežje WiFi z imenom `MeshCore-OTA` in odgovori z naslovom svoje strani za nalaganje.
-3. V dosegu omrežja WiFi poveži telefon ali prenosnik s tem omrežjem, odpri naslov in naloži datoteko.
+1. S spletnega flasherja prenesi **nezdruženo** datoteko `.bin` za svojo ploščico:
+   tisto, ki v imenu nima besede "merged".
+2. Vpiši `start ota`. Repetitor odpre omrežje Wi-Fi z imenom `MeshCore-OTA`
+   in ti odgovori z naslovom svoje strani za nalaganje.
+3. Ko si v dosegu omrežja Wi-Fi, s tem omrežjem poveži telefon ali prenosnik,
+   odpri naslov in naloži datoteko.
 
 ## Zakonske omejitve {#legal}
 

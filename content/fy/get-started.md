@@ -2,19 +2,19 @@
 title: Begjinne
 lead: Fan in nij board oant dyn earste berjocht op it mesh. Do hast in LoRa-board nedich, in kompjûter mei Chrome of Edge, en in tillefoan of laptop foar de app.
 description: Set MeshCore fia dyn browser op dyn board, keppelje de app, kies de radio-preset fan dyn gebiet, stjoer dyn earste berjocht en doch mei oan dyn pleatslike kanaal.
-eyebrow: 6 stappen · MeshCore v1.18.0
+eyebrow: 6 stappen · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '0490a311'
-  seeded: '2026-11-04'
-  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '4fa6fe1e'}
-  sections: ['16c3728c', '5b6d136a', 'df7a1665', '6da9fd7a', 'cb5fb72e', 'a1cf8b26', '1741ed35', '66d00206']
-  blocks: ['16c3728c', '2a70a7ed', '6f8e6f5f', '16c11d47', 'e90b7859', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', 'ae20cb8e', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '53276869', 'f25b16fa', '7c893ae2', '7f5927b4', '26e13713', '39a142cf', 'a786620c', '216897fa', '2d222782', 'a9755900', 'f081b357']
+  source_hash: '13b8196a'
+  seeded: '2026-12-12'
+  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '5e491269'}
+  sections: ['184d22f8', 'c5d171d2', 'df7a1665', '9031b58d', 'cb5fb72e', 'a1cf8b26', 'b5081d3f', '1890977a']
+  blocks: ['184d22f8', '2a70a7ed', '6f8e6f5f', '16c11d47', '4b1b3466', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', '83302cd7', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '2d51322a', 'f25b16fa', '7c893ae2', '7f5927b4', '237d5276', '39a142cf', 'a786620c', '216897fa', 'c28003fc', 'a9755900', 'f081b357']
 ---
 
-Dizze stappen geane út fan MeshCore-firmware v1.18.0 en de offisjele ark fan
-oktober 2026. De nammen fan menu's yn de app kinne tusken ferzjes wat ferskille.
+Dizze stappen geane út fan MeshCore firmware 1.19.0 en de offisjele ark, sa't dy
+yn oktober 2026 wiene. Menunammen yn de app kinne tusken ferzjes in bytsje ferskille.
 
 ## 1. Kies in apparaat {#device}
 
@@ -26,7 +26,8 @@ kieze mei in eigen skerm en toetseboerd, dy't op himsels wurket.
 Nim de ferzje foar 868 MHz. De antenne dy't derby sit, is goed genôch. Yn de
 [antennegids](/guides/antenna/) lêst hoe'tst in antenne kontrolearrest.
 
-Rint dyn board no op Meshtastic? As do MeshCore flashest, ferfangt it Meshtastic, en de twa prate net mei elkoar.
+Draait der no Meshtastic op dyn board? As do MeshCore flashst, ferfangst do Meshtastic, en
+de twa kinne net mei elkoar prate.
 
 {{< callout type="warning" >}}
 Set de antenne derop foardatst de radio oansetst. In LoRa-radio dy't sûnder
@@ -51,10 +52,11 @@ wer.
 
 ## 3. Ynstallearje de app {#app}
 
-De offisjele MeshCore-app is der foar Android, iOS, Windows en macOS. Op
-[meshcore.io](https://meshcore.io) fynst keppelings nei alle ferzjes. Der is ek
-in webapp op [app.meshcore.nz](https://app.meshcore.nz), dy't yn Chrome of
-Edge op in kompjûter draait.
+De offisjele MeshCore-app is der foar Android, iOS, Windows en macOS.
+[meshcore.io](https://meshcore.io) ferwiist nei elke ferzje. Der is ek in
+webapp op [app.meshcore.nz](https://app.meshcore.nz) dy't yn Chrome of Edge
+op in kompjûter draait. Op [MeshCore-apps](/apps/) stiet elke ferzje, en wat
+dy kostet.
 
 ## 4. Keppelje dyn node {#pair}
 
@@ -91,18 +93,18 @@ preset hoechst de app dus net te aktualisearjen.
 1. **Meld dysels oan.** Stjoer in *advert* út de app. In "flood"-advert
    giet troch de repeaters (nodes dy't berjochten trochjouwe), sadat elkenien
    op it mesh dy tafoegje kin.
-   Companions melde harsels nea fan sels oan.
-2. **Fyn oaren.** Minsken ferskine yn dyn kontakten as harren adverts dy
-   berikke. Repeaters stjoere standert elke 47 oeren in flood-advert. Dyn list
-   kin dus 2 dagen nedich hawwe om fol te reitsjen.
+   Companions melde harsels nea fanself oan.
+2. **Fyn oaren.** Minsken ferskine yn dyn kontakten sa gau't harren adverts dy
+   berikke. Repeaters stjoere standert elke 47 oeren in flood-advert. It kin
+   dus 2 dagen duorje foardat dyn list fol is.
 3. **Stjoer in berjocht.** Iepenje in kontakt en skriuw. It earste berjocht
-   giet as flood troch it netwurk. De ûntfanger stjoert werom hokker paad it
-   naam, en lettere berjochten folgje dat paad.
-4. **Doch mei oan kanalen.** It kanaal **Public** stiet al klear. Alles watst
-   dêr skriuwst, berikt elkenien op it mesh. Foegje it *hashtagkanaal* fan dyn
-   regio ta (in namme dy't begjint mei `#`) troch de namme yn te typen. Dyn
+   giet as flood troch it mesh. De ûntfanger meldt werom hokker paad it naam.
+   Lettere berjochten folgje dat paad.
+4. **Gean by kanalen.** It **Public**-kanaal is al ynsteld. Alles watst
+   dêr skriuwst, berikt elkenien op it mesh. Foegje it *hashtag-kanaal* fan
+   dyn regio ta (in namme dy't mei `#` begjint) troch de namme yn te typen. Dyn
    [pleatslike groep](/community/) fertelt dy hokker kanalen aktyf binne.
-   Wolsto se yn it echt treffe? Sjoch de [byeenkomsten](/meetings/) by dy yn
+   Wolsto se persoanlik moetsje? Sjoch de [gearkomsten](/meetings/) by dy yn
    de buert.
 
 ## As eat net wurket {#troubleshooting}
@@ -116,10 +118,10 @@ in koart berik; hâld de tillefoan tichtby.
 Helje it apparaat út de Bluetooth-ynstellings fan dyn tillefoan, start Bluetooth
 opnij en keppelje wer mei de PIN op it skerm of `123456`.
 
-**Der komt gjinien yn myn kontakten.**
+**Der ferskynt gjinien yn myn kontakten.**
 Kontrolearje oft dyn preset by dyn gebiet past. Stjoer in flood-advert. As der
-gjin repeater binnen berik is, hearsto allinnich radio's tichtby. Op de
-[kaartside](/map/) sjochst wêr't repeaters steane.
+gjin repeater binnen berik is, hearsto allinnich radio's yn 'e buert. Op de
+[kaartside](/map/) sjochsto wêr't repeaters steane.
 
 **By in kontakt stiet "lêst sjoen" dagen lyn, wylst er aktyf is.**
 Ien fan de twa nodes hat de ferkearde tiid. In companion nimt de tiid oer fan
@@ -141,11 +143,11 @@ rûte, en dêr hâldt gjin regiokontrôle se tsjin. Freegje dyn
 kontrolearje [de ynstellings foar dyn gebiet](/guides/settings/#traffic).
 
 **De app makket gjin ferbining mear mei dyn companion.**
-Guon boards hawwe in brûkersknop, lykas guon RAK-boards en de Heltec T114. Hâld
-dy yn de earste 8 sekonden nei it opstarten fan it board yndrukt. De companion
-iepenet dan in rescue-konsole fia USB. Yn de konsole op
-[flasher.meshcore.io](https://flasher.meshcore.io) setsto mei `set pin <pin>`
-in nije Bluetooth-PIN yn, en mei `erase` wisksto it apparaat.
+Guon boards hawwe in brûkersknop, lykas guon RAK-boards en de Heltec T114.
+Hâld de knop yndrukt yn de earste 8 sekonden nei't it board opstart. De companion iepenet
+dan in rescue-konsole fia USB. Yn de konsole op
+[flasher.meshcore.io](https://flasher.meshcore.io) stelsto mei `set pin <pin>` in
+nije Bluetooth-PIN yn, en mei `erase` wisksto it apparaat.
 
 **De flasher kin de seriële poarte op Linux net iepenje.**
 Dyn brûker hat tagong ta de poarte nedich, bygelyks mei

@@ -11,6 +11,6 @@ its prefix. When a repeater near you has the same prefix, a path does not show
 which of the two passed a message on. MeshCore picks the key at random. Here
 you make one with the prefix you want.
 
-Take 2 bytes. On 13 October 2026 the [MeshCore Analyzer](https://meshcore-analyzer.eu/)
-saw every 1-byte prefix shared in Europe. The path hash size, a setting of
+Choose a 2-byte prefix. On 13 October 2026 the [MeshCore Analyzer](https://meshcore-analyzer.eu/)
+found every 1-byte prefix shared in Europe. The path hash size, a setting of
 the sender, decides how many bytes of each prefix go into a path; see [CLI commands](/guides/cli/).

@@ -61,17 +61,17 @@ Print er zoveel als je wilt.
 
 ## Afbeeldingen {#images}
 
-- [![Het stadje van de homepage met de labels: telefoon of laptop, companion, repeater en andere repeaters, in lichte kleuren](/media/press-kit/meshcore-info-town-light-labels-thumb.webp) Het stadje met labels, licht, PNG](/media/press-kit/meshcore-info-town-light-labels.png)
-- [![Het stadje van de homepage met de labels: telefoon of laptop, companion, repeater en andere repeaters, bij nacht](/media/press-kit/meshcore-info-town-dark-labels-thumb.webp) Het stadje met labels, donker, PNG](/media/press-kit/meshcore-info-town-dark-labels.png)
-- [![Het stadje van de homepage, in lichte kleuren](/media/press-kit/meshcore-info-town-light-thumb.webp) Het stadje zonder labels, licht, PNG](/media/press-kit/meshcore-info-town-light.png)
-- [![Het stadje van de homepage, bij nacht](/media/press-kit/meshcore-info-town-dark-thumb.webp) Het stadje zonder labels, donker, PNG](/media/press-kit/meshcore-info-town-dark.png)
+- [![Het stadje van de startpagina met de labels: telefoon of laptop, companion, repeater en andere repeaters, in lichte kleuren](/media/press-kit/meshcore-info-town-light-labels-thumb.webp) Het stadje met labels, licht, PNG](/media/press-kit/meshcore-info-town-light-labels.png)
+- [![Het stadje van de startpagina met de labels: telefoon of laptop, companion, repeater en andere repeaters, bij nacht](/media/press-kit/meshcore-info-town-dark-labels-thumb.webp) Het stadje met labels, donker, PNG](/media/press-kit/meshcore-info-town-dark-labels.png)
+- [![Het stadje van de startpagina, in lichte kleuren](/media/press-kit/meshcore-info-town-light-thumb.webp) Het stadje zonder labels, licht, PNG](/media/press-kit/meshcore-info-town-light.png)
+- [![Het stadje van de startpagina, bij nacht](/media/press-kit/meshcore-info-town-dark-thumb.webp) Het stadje zonder labels, donker, PNG](/media/press-kit/meshcore-info-town-dark.png)
 - [![Een node op een dak, in lichte kleuren](/media/press-kit/meshcore-info-rooftop-light-thumb.webp) Het dak, licht, JPEG](/media/press-kit/meshcore-info-rooftop-light.jpg)
 - [![Een node op een dak, bij nacht](/media/press-kit/meshcore-info-rooftop-dark-thumb.webp) Het dak, donker, JPEG](/media/press-kit/meshcore-info-rooftop-dark.jpg)
 
 ## Video {#video}
 
-- [De homepagefilm, ochtend, als MP4](/media/hero-morning.mp4)
-- [De homepagefilm, avond, als MP4](/media/hero-evening.mp4)
+- [De film van de startpagina, ochtend, als MP4](/media/hero-morning.mp4)
+- [De film van de startpagina, avond, als MP4](/media/hero-evening.mp4)
 - [De lanceringsvideo voor sociale media, licht, als MP4](/media/press-kit/meshcore-info-launch-light.mp4)
 - [De lanceringsvideo voor sociale media, donker, als MP4](/media/press-kit/meshcore-info-launch-dark.mp4)
 

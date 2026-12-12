@@ -7,13 +7,13 @@ description: "You found a small box with an antenna on a roof, a pole or in a tr
 ## What the box does {#what}
 
 [MeshCore](/about/) sends text messages by radio, without the internet or a
-subscription. A repeater receives those short messages and sends them on. It
+subscription. A repeater receives those short messages and passes them on. It
 reaches further from a high place, so you find these boxes on roofs, on poles
 and in trees. Volunteers put them up and look after them.
 
 Passing messages on is all the box does. It does not film or record, and it
 works without Wi-Fi or internet. Outdoors it can run on its own battery and a
-small solar panel. A cable is possible too. If one runs from the box into your
+small solar panel. It can also run on a cable. If one runs from the box into your
 building, ask the person who looks after the box what it is for.
 
 The law limits how strong its radio signal may be, and how much of the time it
@@ -26,7 +26,7 @@ international limit for people who stand near an antenna.
 A box that does no harm can stay where it is. People nearby use it to send
 their messages.
 
-Tell someone when the box is damaged, fell down or is in the way. Do not open
+Tell someone when the box is damaged, has fallen down or is in the way. Do not open
 it, and do not take it down or take it away yourself. The box belongs to
 someone, who can then collect it.
 
@@ -43,9 +43,9 @@ name, but only when its owner set a position for it. With a name, the group can
 help you find the owner. Nobody guarantees that a group answers, or that it
 finds them.
 
-## When it hangs on your building {#yours}
+## When it is on your building {#yours}
 
-You decide what hangs on your building. If nobody asked you, tell the person on
+You decide what goes on your building. If nobody asked you, tell the person on
 the label or the local group that you want it removed.
 
 You can also let it stay, now that you know what it is. The page for the owner

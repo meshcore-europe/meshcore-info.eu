@@ -5,20 +5,23 @@ description: Šta meshcore-info.eu čuva o tebi, šta traži od drugih servera i
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6c14cbde'
-  seeded: '2026-11-02'
+  source_hash: '418650f5'
+  seeded: '2026-12-12'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', 'd95a599e', '5577774a', '0162b1a7', 'd487d7f9', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '5c266ab2', '7bc756ee', '06869261', '187a6edc', '98a5b59f', 'cc58079c', '118f5506', '19a82552', 'fd1a0c4d', '9ec51846', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Šta ovaj sajt ne radi {#not}
 
-- Sajt ne pokreće analitiku, statistiku ni skripte za praćenje, ni naše ni tuđe.
-- Sajt učitava fontove, stilove i skripte samo sa ovog sajta. Nema ugrađenih video
-  snimaka sa drugih sajtova, dugmadi društvenih mreža ni oglasa.
-- Sajt nema naloge ni komentare. Dva formulara na sajtu, generator ključeva
-  i birač kanala, nama ne šalju ništa.
+- Ne pokreće analitiku, statistiku niti skripte za praćenje, ni naše ni tuđe.
+- Fontove, stilove i skripte učitava samo sa ovog sajta. Nema ugrađenih
+  video snimaka sa drugih sajtova, nema dugmadi društvenih mreža i nema reklama.
+- Nema naloga ni komentara. Generator ključeva, serijska konzola i
+  pretraga po poštanskom broju na stranici Lokalne grupe rade u tvom pregledaču:
+  ono što tamo ukucaš ostaje na tvom uređaju.
+- Formular na stranici Sastanci nam ništa ne šalje. Otvara GitHub issue u koji su
+  već upisani tvoji odgovori, a GitHub ih dobija tek kada pošalješ taj issue.
 
 ## Šta ostaje u tvom pregledaču {#browser}
 
@@ -28,14 +31,14 @@ njegove poddomene, pa se svaka stranica otvara onako kako si izabrao.
 Kolačić sadrži samo tu reč. Ako nikad ne izabereš temu, sajt ne postavlja kolačić.
 Da ga ukloniš, obriši podatke sajta u pregledaču.
 
-Početna stranica u ovoj kartici takođe pamti da si video njen uvodni film, pa se
-pri drugoj poseti u istoj kartici otvara sadržaj. Taj podatak nestaje kada zatvoriš
-karticu.
+Početna stranica takođe pamti, samo za ovu karticu, da si video njen uvodni film, pa te
+druga poseta u istoj kartici vodi pravo na sadržaj. Ta beleška nestaje kada
+zatvoriš karticu.
 
-Na stranici sa kontrolnom listom, kao što je
-[kontrolna lista za postavljanje](/repeater-guide/#checklist), tvoj pregledač čuva
-koje si stavke označio, pa su i dalje označene kada se vratiš. Ostaju na tvom
-uređaju dok im ne ukloniš oznaku.
+Na stranici sa listom za proveru, kao što je
+[lista za proveru repetitora](/guides/repeater-checklist/), tvoj pregledač pamti
+koje stavke si označio, pa su i dalje označene kad se vratiš. Ostaju na
+tvom uređaju dok ih ne odznačiš.
 
 Naslovna stranica čita željene jezike tvog pregledača i otvara odgovarajuću jezičku
 verziju sajta. Ta provera se odvija u tvom pregledaču i ništa ne šalje. Kada ona
@@ -47,10 +50,10 @@ o jeziku. Da ga ukloniš, obriši podatke sajta u pregledaču.
 
 Početna stranica i stranica Mreža prikazuju brojke uživo sa
 [meshcore-analyzer.eu](https://meshcore-analyzer.eu), koji vodi ista grupa
-volontera. Stranica Pronađi kanale traži od tog servera kanale zemlje koju izabereš.
-Svaki zahtev sadrži tvoju IP adresu, naziv i verziju tvog pregledača (user agent) i,
-na stranici Pronađi kanale, zemlju koju si izabrao. Nijedna druga stranica ne
-kontaktira drugi server.
+volontera. Stranica Pronađi kanale traži od tog servera kanale za
+zemlju koju izabereš. Svaki zahtev sadrži tvoju IP adresu i ime i verziju tvog pregledača
+(user agent). Na stranici Pronađi kanale sadrži i zemlju koju si izabrao. Nijedna
+druga stranica se ne povezuje sa drugim serverom.
 
 ## Šta vidi naš hosting {#host}
 
@@ -60,6 +63,15 @@ adresu stranice i user agent tvog pregledača, kao kod svakog veb servera.
 [Politika privatnosti](https://www.cloudflare.com/privacypolicy/) kompanije Cloudflare
 opisuje kako ona postupa sa tim podacima. Cloudflare takođe traži od tvog pregledača
 da mu prijavi neuspelu vezu, kako bi video prekide u radu.
+
+Neke stranice postoje i na regionalnom jeziku. Na tim stranicama
+sajt pita našeg hosting provajdera iz koje zemlje i regiona dolazi tvoj zahtev, da bi
+ti ponudio taj jezik. Provajder to utvrđuje na osnovu tvoje IP adrese.
+Ništa se ne čuva niti beleži. Kada izabereš jezik, sajt više
+ne pita.
+
+Alat za flešovanje preuzima fajl firmvera za tvoju ploču preko ovog sajta, iz
+MeshCore izdanja na GitHub-u. GitHub vidi naš server, a ne tebe.
 
 Volonteri koji vode ovaj sajt ne uključuju veb analitiku kompanije Cloudflare i nemaju
 pristup logovima pojedinačnih posetilaca.

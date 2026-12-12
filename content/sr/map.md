@@ -2,15 +2,15 @@
 title: Mape pokrivenosti
 layout: map
 lead: Pogledaj dokle mreža dopire, gde se nalaze čvorovi i kojim putem putuju poruke. Ove mape vode zajednice širom Evrope.
-description: MeshCore mape uživo, mape pokrivenosti i analizatori paketa za Evropu i pojedine zemlje.
+description: 'MeshCore mape uživo, mape pokrivenosti i analizatori paketa za Evropu i po zemljama: vidi čvorove u svojoj blizini i dokle mesh doseže.'
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '24bfdf6b'
-  seeded: '2026-11-04'
-  fields: {title: '4b9f20a0', lead: 'fedb89bb', description: 'b5719f82'}
-  sections: ['24bfdf6b']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '70c417f2', '9fef7e16']
+  source_hash: '6063c41f'
+  seeded: '2026-12-12'
+  fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
+  sections: ['6063c41f']
+  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
 Čvor se pojavljuje na ovim mapama kada ga vlasnik objavi ili kada ga čuje
@@ -26,7 +26,7 @@ mapi je putanja kopije koja je stigla prva. Ostale putanje niko ne beleži.
 Deluje li ti neka ruta na mapi malo verovatno? Proveri 2 njena čvora alatom Line of Sight
 u MeshCore aplikaciji. [Vodič za repetitore](/repeater-guide/#check-site) pokazuje kako.
 
-Ovim mapama treba internet, a mreži ne treba. [Zašto](/network/)
+Ovim mapama je potreban internet, a mesh-u nije. [Mreža](/network/) objašnjava zašto.
 
 Imaš repeater, čvor koji prenosi poruke dalje? Podesi njegovu poziciju komandama
 `set lat` i `set lon`, pa mape mogu da ga ucrtaju. U

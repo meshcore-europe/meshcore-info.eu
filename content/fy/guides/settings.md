@@ -2,35 +2,33 @@
 title: Oanrikkemandearre ynstellingen
 layout: settings
 lead: It radiopreset dat dyn gebiet brûkt, en de ynstellingen dy't dyn buorlju feroare hawwe. Kies dyn lân, stel it preset yn en kopiearje de kommando's.
-description: It MeshCore-radiopreset per gebiet yn Europa, en de repeater- en companionynstellingen dy't pleatslike groepen oanpast hawwe, mei de kommando's.
+description: De MeshCore radio-preset per gebiet yn Europa, de regio's dêrfan, en de repeater- en companion-ynstellings dy't pleatslike groepen feroare hawwe, mei de kommando's.
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '984cea33'
-  seeded: '2026-11-21'
-  fields: {title: 'cfb32983', lead: 'f3f16725', description: 'cb15acd3'}
-  sections: ['39848942', 'a90932af']
-  blocks: ['8c9e88ea', '50ac6063', '85c2203d', '15f91217', 'bdf5fa4e', '7d5318e9', '69d8e70b', '28f83120', 'fe27027b']
+  source_hash: '2c23f83a'
+  seeded: '2026-12-12'
+  fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
+  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
-Elk gebiet hjirûnder hat in eigen radiopreset, of feroaret in pear standertynstellingen fan MeshCore.
-Alles wat hjir net stiet, bliuwt op de standertwearde. Do feroarest dus allinnich wat
-dyn gebiet feroare hat. In repeater stjoert berjochten troch foar elkenien. In companion is
-de node dêr'tst dyn berjochten mei ferstjoerst. Do keppelest him oer Bluetooth of USB oan dyn tillefoan of laptop,
-of hy hat in eigen skerm.
+Elk gebiet hjirûnder brûkt in eigen radiopreset, of feroaret in pear
+standertynstellingen fan MeshCore. Alles wat net neamd wurdt, bliuwt standert,
+dus do feroarest allinnich wat dyn gebiet feroare hat. In repeater stjoert
+berjochten foar elkenien troch. In companion is de node dêr't do mei berjochten
+stjoerst: keppele oan dyn telefoan of laptop fia Bluetooth of USB, of mei in
+eigen skerm.
 
-Yn de [repeaterhantlieding](/repeater-guide/#config) lêst do hoe'tst by de kommandorigel fan dyn
-repeater komst. Yn de [seriële konsole](/firmware/console/) op dizze side typest do sels kommando's.
-Under elk gebiet kinst do de ynstellingen ek oer USB ferstjoere. De hantlieding neamt ek de [wetlike grinzen](/repeater-guide/#legal)
-foar 868 MHz.
+De [repeater-hantlieding](/repeater-guide/#config) lit sjen hoe'tst by de
+kommandorigel fan dyn repeater komst. Op de [seriële konsole](/firmware/console/)
+op dizze side typest do sels kommando's. Under elk gebiet kinst do ek de
+ynstellingen dêrfan fia USB stjoere, en de [wetlike grinzen](/repeater-guide/#legal)
+op 868 MHz besjen.
 
 ## Hâld it ferkear leech {#traffic}
 
-Dizze ynstellingen jilde foar elk gebiet. Elke repeater stjoert elk floodberjocht troch dat er heart.
-Ien berjocht fan dy kostet ien útstjoering, plus ien foar
-elke repeater dy't it heart. Mei de 10% duty cycle kin in repeater
-sa'n 680 pakketten yn it oere stjoere. Elkenien om him hinne dielt dat oantal.
-In berjocht dat fierder giet as nedich, brûkt dêr in part fan op.
+Dizze ynstellingen jilde foar elk gebiet. Elke repeater stjoert elk flood-berjocht dat er heart troch. Ien berjocht fan dy kostet ien útstjoering, plus ien foar elke repeater dy't it heart. Under de 10% duty cycle kin in repeater sawat 680 pakketten yn 'e oere stjoere, en elkenien om him hinne dielt dat oantal. In berjocht dat fierder giet as nedich, brûkt dêr in diel fan op.
 
 **Stjoer nei de lytste regio dy't de minsken berikt dêr'tst nei skriuwst.**
 Regio's sitte yn inoar: in lân, in provinsje, in pleatslike groep, elk mei in eigen koade,
@@ -44,8 +42,7 @@ in oar lân kin ek de regio fan dat lân hawwe, lykas `fr` oan de
 Dútske kant fan de Ryn. Hy stjoert dan berjochten foar dy regio oer de
 grins troch. Meitsje der earst ôfspraken oer mei de groep oan de oare kant.
 
-**Beheine wat dyn repeater trochstjoert.** Mei twa ynstellingen hâldst do ferkear dat net fier hoecht
-tichtby hûs:
+**Beheine wat dyn repeater trochstjoert.** Dizze ynstellingen hâlde ferkear dat net fier hoecht, tichtby hûs:
 
 ```text
 set flood.max.advert 3
@@ -56,3 +53,51 @@ set flood.max.unscoped 1
   maksimaal 3 hops.
 - `flood.max.unscoped 1`: in berjocht sûnder regio komt by maksimaal ien
   repeater lâns.
+
+**Sjoch wat adverts kostje.** Yn it mesh fan Montreal wie mear as 1 op de 6 pakketten
+in advert: 188.927 fan 1.051.112 yn 30 dagen, teld op 20 septimber 2026.
+De behearders dêrfan riede no
+[minder adverts en in legere hop-limyt](https://lora.reseaulibre.ca/news/2026/09/25/please-limit-adverts-loops-and-floods/) oan.
+Dy wearden binne foar Montreal. Hat dyn gebiet dizze ynstellingen feroare, dan
+stean de wearden fan dyn gebiet yn de list hjirûnder.
+
+## In fluggere preset of minder ferkear? {#faster}
+
+Op in drok mesh botse pakketten en berjochten reitsje kwyt. Guon groepen
+stappe dan oer op in fluggere preset. In legere spreading factor (SF) stjoert elk
+pakket yn minder tiid, mar komt net hielendal sa fier.
+
+De Nederlânske mienskip hat dit fan 6 oant 8 maart 2026 mjitten, mei 138 node-pearen
+fan 24 operators. Harren
+[SF-testrapport](https://assets.woodwar.com/meshcore_sf_test_report.pdf)
+(PDF) liet dit sjen:
+
+- Op deselde pearen kaam op SF8 33,5% fan de traces by de oare kant oan, op
+  SF7 59,6% en op SF6 51,5%.
+- Neffens de skatting fan it rapport heart SF7 3 dB minder as SF8.
+- Drokte wie de wichtichste oarsaak fan mislearre traces. De spreading
+  factor kaam op it twadde plak.
+
+Yn dat mesh wogen de koartere pakketten op tsjin de 3 dB. Nederlân brûkt no
+SF7, en [Dutch MeshCore](https://settings.dutchmeshcore.nl/en/) lit de
+ynstellingen dêrfan stap foar stap sjen.
+
+Portugal keas yn oktober 2025 foar SF7 op 868 MHz. De
+[stúdzje](https://www.meshcore.pt/en/docs/articles/estudo868) berekkenet de
+tiid dy't elk pakket nedich hat. It
+[ferfolch](https://www.meshcore.pt/en/docs/articles/lora-mesh-fundamentals)
+lit sjen wêrom't in smel kanaal op 869.618 MHz LoRaWAN net yn 'e wei sit.
+Dat is in netwurk dat in protte sensors brûke.
+
+Groepen yn Hamburg en Kiel testen op 14 novimber 2026 SF7, en de MeshCore
+Analyzer mjitte it. Observers dy't op SF7 oerstapten, wiene minder lang
+dwaande mei ûntfangen. It oandiel ferbiningen dat oerein bleau, bleau binnen
+de skommeling fan gewoane dagen. De [resultaten](https://meshcore-analyzer.eu/#sf7-hamburg-results)
+binne yn it Dútsk. De repeaterbehearders fan HanseMesh stimden dêrnei mei 16 tsjin 2
+foar SF7. Hamburg en omkriten
+[brûke it sûnt 6 desimber 2026](https://hansemesh.de/neues/sf7-umstellung-hamburg-6-dezember/).
+
+**Besykje earst mei minder ferkear.** De ynstellingen ûnder
+[hâld it ferkear leech](#traffic) kostje dy gjin berik. Gean mei alle nodes yn it
+gebiet tagelyk oer op in nije preset: in node heart allinnich nodes op syn eigen preset.
+Sprek dat ôf yn dyn [pleatslike groep](/community/).

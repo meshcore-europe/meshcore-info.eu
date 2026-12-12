@@ -48,8 +48,8 @@ region it passes, unless the repeater blocks those.
 
 ## Your message does not get out {#reach}
 
-You read what others write, and nobody answers you. Your preset is right then:
-with a wrong one you would hear nothing either.
+You read what others write, and nobody answers you. So your preset is right:
+with the wrong one you would hear nothing at all.
 
 **See whether a repeater heard you.** The app can count how often your node
 heard a repeater pass your message on. When it did, a repeater near you has
@@ -59,7 +59,7 @@ confirmation from the receiver; a channel message never does.
 **A repeater reaches you, and you do not reach it.** A repeater up high with a
 good antenna reaches a small node, while that node's signal is too weak to be
 heard over the noise there. A repeater in your contact list is not always in
-reach: repeaters pass adverts on, up to 8 hops by default. The [maps](/map/)
+range: repeaters pass adverts on, up to 8 hops by default. The [maps](/map/)
 show where repeaters are. Take the node outside or to a high window, and check
 the antenna is screwed on. Builders report antennas sold for 868 MHz that are
 made for 915 MHz; see the [antenna guide](/guides/antenna/).

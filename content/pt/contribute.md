@@ -1,15 +1,15 @@
 ---
 title: Contribuir
-lead: Este guia é escrito, verificado e traduzido por voluntários. Vê como podes ajudar, com ou sem conta no GitHub.
+lead: Voluntários escrevem, verificam e traduzem este site. Vê aqui como podes ajudar, com ou sem conta no GitHub.
 description: Adiciona a tua comunidade, um dispositivo ou um projeto, revê uma tradução ou melhora um guia no meshcore-info.eu.
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '1ae1bf12'
-  seeded: '2026-11-21'
-  fields: {title: '97b0c61b', lead: 'e9b40d4d', description: '3bd97cd2'}
-  sections: ['6e9d4b61', 'aca796d7', 'd4848d5b', '09da3428', '4b12bb2c', '645c82d3', 'c755b654']
-  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f2c726cd', '2e9d1fdd', 'b2a902ba', 'b15ce10b', '2be86888', '3db6cb63', '27956f26', 'a252a0ee', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
+  source_hash: '023909c7'
+  seeded: '2026-12-12'
+  fields: {title: '97b0c61b', lead: '676d9d91', description: '3bd97cd2'}
+  sections: ['6e9d4b61', '7b37f7d6', 'd4848d5b', '09da3428', '4b12bb2c', '645c82d3', 'c755b654']
+  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', '2be86888', '3db6cb63', '27956f26', 'a252a0ee', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
 ---
 
 Todo o conteúdo deste site está num
@@ -26,8 +26,8 @@ trata do resto.
 
 Geres um grupo local de MeshCore aberto a qualquer pessoa? Preenche o
 [formulário de comunidade](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=add-community.yml)
-com o nome, a zona e as ligações públicas. Depois de o adicionarmos, o teu grupo aparece
-na página [Grupos locais](/community/) em todas as línguas.
+com o nome, a zona e os links públicos. Depois de adicionado, o teu grupo
+aparece na página [Grupos locais](/community/) em todas as línguas.
 
 ## Sugere um dispositivo ou um projeto {#device-project}
 

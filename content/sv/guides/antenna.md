@@ -1,16 +1,16 @@
 ---
 title: Antennguide
 lead: Rätt antenn, väl monterad, når längre än mer effekt. Kontrollera antennen på din companion, och välj, anslut och montera sedan en antenn till en repeater.
-description: 'Välj och montera en MeshCore-antenn för 868 MHz: kontrollera en companions spröt, antenntyper och förstärkning, kontakter, kabelförlust per meter, filter, montering och hur förstärkningen räknas mot den lagliga gränsen.'
+description: 'Välj och montera en MeshCore-antenn för 868 MHz: kontrollera en companion-spröt, antenntyper och förstärkning, kontakter, kabelförlust per meter, filter, montering och hur förstärkningen räknas mot den lagliga gränsen.'
 eyebrow: Companion och repeater · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-12'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 Höjd, en avstämd antenn och en kort kabel ger mer räckvidd än några extra
@@ -25,9 +25,7 @@ Sätt fast antennen innan du slår på radion. En LoRa-radio som
 sänder utan antenn kan skada sitt eget chip.
 {{< /callout >}}
 
-Antennen som följde med ditt kort räcker. Sätt fast den, håll
-noden upprätt och börja skicka meddelanden. En bättre
-antenn på en companion ger lite; en repeater inom räckhåll ger mycket.
+Antennen som följde med ditt kort duger. Sätt fast den, håll noden upprätt och börja skicka meddelanden. En bättre antenn på en companion ger liten vinst. En repeater inom räckhåll ger stor vinst.
 
 Köp en separat spröantenn bara om den medföljande är trasig eller saknas. Inte
 alla spröantenner som säljs för 868 MHz är avstämda för den frekvensen. [Kontrollera den med en
@@ -66,9 +64,9 @@ monterar den.
 
 ## Förstärkning och stråle {#gain}
 
-Förstärkning tillför ingen effekt. Den tar signalen som skulle gå uppåt och nedåt
-och skickar den längs horisonten. Som en ficklampa du fokuserar: samma batteri,
-en längre och smalare stråle. En dipol och en kollinear från samma tillverkare
+Förstärkning ger ingen extra effekt. Den tar signalen som annars skulle gå uppåt och nedåt
+och skickar den längs horisonten. Som när du fokuserar en ficklampa: samma batteri,
+en längre och smalare stråle. En dipol och en kollinjär antenn från samma tillverkare
 visar det:
 
 | Antenn | Förstärkning | Vertikal strålbredd |
@@ -90,14 +88,14 @@ går ännu längre: 16.6 dBi i en stråle som är 23 grader hög
 och 25 grader bred (Amphenol Procom
 7176870), och ingenting åt sidorna.
 
-Förstärkning räknas mot en referens. dBi jämför med en ideal antenn som
+Förstärkning mäts mot en referens. dBi jämför med en ideal antenn som
 sänder lika mycket åt alla håll. dBd jämför med en halvvågsdipol,
-som själv har 2.15 dBi: även den enklaste antennen sänder ingenting rakt
-upp eller ner. En längre dipol, 1.25 våglängder, når 5.2 dBi. En kollinear
-staplar i stället halvvågselement ovanpå varandra: ju fler den staplar, desto
+som själv har 2.15 dBi: inte ens den enklaste antennen sänder något rakt
+uppåt eller nedåt. En längre dipol, 1.25 våglängder, når 5.2 dBi. En kollinear
+staplar i stället halvvågselement ovanpå varandra: ju fler element, desto
 högre förstärkning. Pressa ihop samma signal till halva utrymmet så är den
 dubbelt så stark där: 3 dB. Till en fjärdedel, 4 gånger så stark: 6 dB.
-Tillverkare anger förstärkning i dBi. Den lagliga gränsen räknas i dBd, se
+Tillverkarna anger förstärkning i dBi. Den lagliga gränsen räknas i dBd, se
 [Inom den lagliga gränsen](#legal).
 
 ### Vilken förstärkning passar din plats {#choose-gain}
@@ -127,11 +125,11 @@ bäst.
 
 ## Varför vertikalt {#vertical}
 
-Antenner hör varandra bäst när de pekar åt samma håll. Förlusten ökar med
-vinkeln mellan dem: 45 grader kostar 3 dB, halva din signal. Vid 90 grader,
-en liggande antenn mot en upprätt, kommer i teorin ingenting fram. Meshen
-står upprätt, så din antenn ska också göra det. Det gäller även en
-companion på ett skrivbord: lägger du den platt hör alla noder runt dig
+Antenner hör varandra bäst när de pekar åt samma håll. Förlusten växer
+med vinkeln mellan dem: 45 grader kostar 3 dB, halva signalen. Vid
+90 grader, en liggande antenn mot en stående, når i teorin ingenting
+fram. Meshen står upprätt, så din antenn ska också göra det. Detsamma gäller
+en companion på ett skrivbord: lägger du den platt hör alla noder runt dig
 sämre.
 
 ## Kontakter {#connectors}
@@ -197,23 +195,12 @@ frekvensen för din preset.
 
 ## Montering {#mounting}
 
-- **Ovanför takkanten.** Antennen behöver fri sikt åt alla håll den ska
-  täcka. Redan några meter över de omgivande taken hjälper. [Välj en
-  plats](/repeater-guide/#site) i repeaterguiden visar hur du kontrollerar
-  sikten.
-- **På avstånd från metall.** Hängrännor, master, andra antenner och plåttak
-  intill antennen ändrar dess strålningsdiagram och avstämning. Montera den
-  överst på masten, inte bredvid.
-- **Upprätt.** Använd ett vattenpass, se [Varför vertikalt](#vertical).
-- **Droppslinga.** Låt kabeln hänga under kontakten innan den går upp eller
-  in. Då droppar vattnet av i stället för att rinna in i skarven.
-- **Täta varje kontakt utomhus.** Vatten i en kontakt ökar förlusten och
-  får stiftet att korrodera. Täta den mot regn och kontrollera tätningen
-  varje år.
-- **Blixtnedslag.** En antenn på ett tak är ett mål. En gasurladdningsavledare
-  i kabeln löser ut vid en spänningstopp och leder den till jord. Följ
-  [Hårdvara](/repeater-guide/#hardware) i repeaterguiden och dina lokala
-  regler för jordning.
+- **Ovanför takkanten.** Antennen behöver fri sikt åt alla håll den ska täcka. Redan några meter över de omgivande taken hjälper. [Välj en plats](/repeater-guide/#site) i repeaterguiden visar hur du kontrollerar sikten.
+- **Fritt från metall.** Hängrännor, master, andra antenner och plåttak intill antennen ändrar dess strålningsmönster och avstämning. Montera den överst på masten, inte bredvid den.
+- **Lodrätt.** Använd ett vattenpass; se [Varför vertikalt](#vertical).
+- **Droppslinga.** Låt kabeln hänga under kontakten innan den går uppåt eller in. Då droppar vattnet av i stället för att rinna in i skarven.
+- **Täta varje kontakt utomhus.** Vatten i en kontakt ökar förlusten och får stiftet att korrodera. Täta den mot regn och kontrollera tätningen varje år.
+- **Åska.** En antenn på ett tak är ett mål. En gasurladdningsavledare i kabeln löser ut vid en överspänning och leder den till jord. Följ [Hårdvara](/repeater-guide/#hardware) i repeaterguiden och de lokala reglerna för jordning.
 
 ## Inom den lagliga gränsen {#legal}
 

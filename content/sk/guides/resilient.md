@@ -5,11 +5,11 @@ description: 'Záplavy a spam v sieti MeshCore: ako rozpoznáš jednotlivé druh
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '500188ff'
-  seeded: '2026-11-02'
+  source_hash: 'f3424fe8'
+  seeded: '2026-12-12'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', '133c764a', 'a3bb5172', 'f4cc9cad', 'ace7b1ee', '89651002', 'f4dfdf59', '764c832c', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', 'e862fb9b', '0046b51f', '25f34d1d', 'c3c3ea52', '853a0f1d', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'fb79c493', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', '537d0930', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', 'ace7b1ee', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
 ---
 
 Prichádzajú správy neskoro alebo vôbec nie? Plní sa Public smeťami? To je
@@ -30,23 +30,23 @@ Nastavenia v tabuľkách vychádzajú z toho, čo robí firmvér. Nie každé z 
 už zastavilo záplavu v skutočnej sieti.
 
 {{< callout type="warning" >}}
-Niektoré nastavenia na tejto stránke vyžadujú firmvér DMC. Štandardný
-**MeshCore** 1.18.0 má regióny, limity skokov `flood.max.*`, detekciu slučiek
-a duty cycle. Paketový filter, teda pravidlá, ktorými tvoj repeater zahadzuje
-smeti, prináša **firmvér DMC** od
+Niektoré nastavenia na tejto stránke potrebujú firmvér DMC. Štandardný **MeshCore** 1.19.0
+má regióny, limity hopov `flood.max.*`, detekciu slučiek a pracovný
+cyklus. Filter paketov, teda pravidlá, ktorými tvoj repeater zahadzuje smeti, je súčasťou
+**firmvéru DMC** od
 [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). To isté platí
-pre duty-cycle gating a filter companionu. Táto stránka vychádza z DMC
-1.18.0 dev buildu `ecfb2d4` z 19. októbra 2026. Na stránke
-[paketový filter](/guides/filter/#firmware) zistíš, kde ho získaš.
+pre obmedzovanie podľa pracovného cyklu a filter companionu. Táto stránka vychádza z vývojovej
+zostavy DMC 1.19.0.1 z 5. decembra 2026 (`99e4f96`). Stránka
+[filter paketov](/guides/filter/#firmware) uvádza, kde ju získaš.
 {{< /callout >}}
 
-| Čo vidíš | Čo to je | Čo pomáha |
+| Čo vidíš | Čo to je | Čo pomôže |
 | --- | --- | --- |
-| Požiadavky na repeatery z jedného uzla, vo dne v noci, a sieť, ktorá zostáva pomalá celé dni | Domáca automatizácia alebo bot, ktorý sa repeaterov pýta na stav príliš často | `filter on`. Paketový filter potom prepustí 5 požiadaviek za minútu. Povedz to majiteľovi. |
-| Každú minútu rovnaký druh správy na kanáli | Bot, ktorý posiela správy príliš často | [Zablokuj kanál](/guides/filter/#channel) alebo [spomaľ odosielateľa](/guides/filter/#sender). Povedz to majiteľovi. |
-| Nečitateľné správy na Public a ďalších kanáloch | Uzol s pokazeným firmvérom alebo nesprávnymi nastaveniami rádia | `filter malformed on` ich na Public zahodí. Povedz to majiteľovi. |
-| Advert jedného uzla každých pár minút | Uzol nastavený tak, že posiela adverty príliš často | `filter advert 24` prepustí advert každého uzla raz za deň. `set flood.max.advert 3` udrží adverty v rámci 3 skokov. |
-| Správy zďaleka, s regiónmi, ktoré sem nepatria | Most, ktorý spája siete cez internet | `set flood.max.unscoped 1` a zaraď svoj repeater len do [regiónov, ktoré obsluhuje](/guides/settings/#traffic). |
+| Požiadavky na repeatery od jedného uzla, vo dne v noci, a mesh, ktorý zostáva pomalý celé dni | Systém domácej automatizácie alebo bot, ktorý sa repeaterov pýta na stav príliš často | `filter on`. Filter paketov potom prepustí 5 požiadaviek za minútu. Povedz to majiteľovi. |
+| Rovnaký druh správy na kanáli, každú minútu | Bot, ktorý posiela správy príliš často | [Zablokuj kanál](/guides/filter/#channel) alebo [spomaľ odosielateľa](/guides/filter/#sender). Povedz to majiteľovi. |
+| Nečitateľné správy na Public a iných kanáloch | Uzol s pokazeným firmvérom alebo nesprávnymi nastaveniami rádia | `filter malformed on` ich na Public zahodí. Povedz to majiteľovi. |
+| Advert jedného uzla každých pár minút | Uzol nastavený tak, aby posielal adverty príliš často | `filter advert 24` prepustí advert každého uzla raz za deň. `set flood.max.advert 3` udrží adverty v rámci 3 hopov. |
+| Správy zďaleka, s regiónmi, ktoré sem nepatria | Most, ktorý spája mesh siete cez internet | `set flood.max.unscoped 1` a zaraď svoj repeater len do [regiónov, ktoré obsluhuje](/guides/settings/#traffic). |
 | Tá istá správa prechádza znova a znova a ID tvojho repeatera je v jej ceste viackrát | Repeater, ktorý mení pakety a posúva ich ďalej, takže krúžia v slučke | Detekcia slučiek beží predvolene na `minimal`. `set loop.detect moderate` zahodí slučku skôr. |
 
 ## Zámerné záplavy {#purpose}
@@ -55,15 +55,15 @@ Niektoré záplavy sú spam: smeti, ktoré niekto posiela zámerne, aby upchal
 sieť. Odosielateľ mení mená, kľúče a cesty, preto záplavu žiadne pravidlo
 samo osebe nezastaví.
 
-| Čo vidíš | Čo to je | Čo pomáha |
+| Čo vidíš | Čo to je | Čo pomôže |
 | --- | --- | --- |
-| Veľa nových uzlov s náhodnými menami, každý s novým kľúčom | Falošné adverty | `filter rate 04 5 60` prepustí 5 advertov za minútu. `filter advert` nepomáha: každý advert prichádza z [nového kľúča](#forged). |
-| Správy s nečitateľným textom od vymyslených odosielateľov, často s dátumom spred viac ako roka | Spam na kanáloch | `filter malformed on` ich na Public zahodí. `filter age 60` zahodí správy so starým dátumom na Public a na [sledovaných kanáloch](/guides/filter/#settings). |
-| Až 200 priamych správ za minútu pre uzly, ktoré neexistujú, a žiadne potvrdenia späť | Záplava priamych správ | `filter rate 02 5 60`. Tvoja aplikácia tieto správy nezobrazí, observer áno. |
-| Nárazy požiadaviek z jedného uzla na desiatky ďalších | Spam požiadaviek | S `filter on` paketový filter prepustí 5 požiadaviek za minútu. |
-| Správa sa vráti o 10 až 20 minút, s takmer rovnakou cestou | Replay: kópia odoslaná znova | Repeater si pamätá posledných 160 paketov, ktoré videl, takže v rušnej sieti neskoršia kópia znova prejde. `filter age` zahodí skupinovú správu staršiu, než povolíš. |
-| Správy z Public odoslané znova pod vymysleným odosielateľom, niekedy so starým dátumom | Echo spam | `filter age 60`. `filter malformed on` zahodí aj správu s dátumom, ktorý sa líši o viac ako týždeň. |
-| Správa každých pár sekúnd na viacerých kanáloch, vždy pod novým menom, s bežnými otázkami | Vlna botov | `filter rate 05 10 60` a [zablokuj kanály](/guides/filter/#channel), ktoré sa vo tvojej oblasti nepoužívajú. Každé meno je nové, preto ho [pravidlá pre odosielateľov](#forged) nezachytia. |
+| Veľa nových uzlov s náhodnými menami, každý s novým kľúčom | Falošné adverty | `filter rate 04 5 60` prepustí 5 advertov za minútu. `filter advert` nepomôže: každý advert prichádza z [nového kľúča](#forged). |
+| Správy s nečitateľným textom od vymyslených odosielateľov, často s dátumom spred viac ako roka | Spam na kanáli | `filter malformed on` ich na Public zahodí. `filter age 60` zahodí tie so starým dátumom na Public a na [sledovaných kanáloch](/guides/filter/#settings), a aj tie s dátumom v budúcnosti. |
+| Až 200 priamych správ za minútu uzlom, ktoré neexistujú, a žiadne potvrdenia späť | Záplava priamych správ | `filter rate 02 5 60`. Tvoja aplikácia tieto správy neukáže, observer áno. |
+| Nárazy požiadaviek od jedného uzla na desiatky iných | Spam požiadaviek | S `filter on` prepustí filter paketov 5 požiadaviek za minútu. |
+| Správa sa vráti o 10 až 20 minút neskôr, s takmer rovnakou cestou | Replay: kópia poslaná znova | Repeater si pamätá posledných 160 paketov, ktoré videl, preto na vyťaženom meshi neskoršia kópia znova prejde. `filter age` zahodí skupinovú správu staršiu, než povolíš. |
+| Správy z Public znova poslané od vymysleného odosielateľa, niekedy so starým dátumom | Echo spam | `filter age 60`. `filter malformed on` zahodí aj správy s dátumom posunutým o viac ako týždeň. |
+| Správa každých pár sekúnd na viacerých kanáloch, zakaždým od nového mena, s bežnými otázkami | Vlna botov | `filter rate 05 10 60` a [zablokuj kanály](/guides/filter/#channel), ktoré tvoja oblasť nepoužíva. Každé meno je nové, preto ich [pravidlá pre odosielateľov](#forged) nezachytia. |
 
 ## Čo zafungovalo {#worked}
 
@@ -104,7 +104,7 @@ a duty cycle fungujú ďalej.
 
 ## Nastavenia pre každú záplavu {#always}
 
-Tieto nastavenia platia, nech sieť zaplavuje čokoľvek:
+Tieto nastavenia pomáhajú všetkému, čo sa šíri cez mesh ako flood:
 
 - **Duty cycle na 10%.** Tvoj repeater potom nikdy nevysiela viac, než dovoľuje
   zákon, nech prichádza čokoľvek. Viac nájdeš v
@@ -138,8 +138,11 @@ get dc.gate.status
 
 {{< dc-gate >}}
 
-To, čo takto zahodí, sa v `filter stats` nezobrazí. Keď sa repeater opäť
-upokojí, regióny sa vrátia, najprv tie najvnútornejšie.
+To, čo zahodí, sa v `filter stats` neukáže. Keď je repeater znova tichý,
+regióny sa vrátia, najprv tie najvnútornejšie. Začne to pod 25 %: prah
+35 % mínus rezerva 10. Prah a rezervu zmeníš pomocou `set dc.gate.thresh`
+a `set dc.gate.hyst`. Rezervu drž pod prahom, inak sa regióny
+nikdy nevrátia. Na podpásme s 1 % sa lepšie hodí prah 10 až 15.
 
 ## Ako uvidíš záplavu {#see}
 
@@ -156,6 +159,9 @@ začiatok. Kópia s najkratšou cestou prešla cez najmenej skutočných repeate
 takže ju niekto počul najbližšie k odosielateľovi.
 
 {{< copies >}}
+
+V Holandsku [MC Spam Detector](https://mc-spamdetector.nl/) ukazuje,
+či práve prebieha flood, a vypisuje aj tie predchádzajúce.
 
 Na svojom repeateri uvidíš cez `filter stats`, čo paketový filter zahodil.
 `filter stats top` ukáže prvý bajt ID uzlov, ktoré stoja za väčšinou
