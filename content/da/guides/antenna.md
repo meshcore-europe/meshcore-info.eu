@@ -1,16 +1,16 @@
 ---
 title: Antenneguide
 lead: Den rigtige antenne, godt monteret, når længere end mere effekt. Tjek antennen på din companion, og vælg, tilslut og montér så en til en repeater.
-description: 'Vælg og montér en MeshCore-antenne til 868 MHz: tjek en companion-pisk, antennetyper og forstærkning, stik, kabeltab pr. meter, filtre, montering og hvordan forstærkning tæller med i den lovlige grænse.'
+description: 'Vælg og monter en MeshCore-antenne til 868 MHz: tjek en companion-pisk, antennetyper og forstærkning, stik, kabeltab pr. meter, filtre, montering og hvordan forstærkningen tæller med i den lovlige grænse.'
 eyebrow: Companion og repeater · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-12'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 Højde, en afstemt antenne og et kort kabel giver mere rækkevidde end
@@ -26,8 +26,8 @@ antenne, kan skade sin egen chip.
 {{< /callout >}}
 
 Antennen, der fulgte med dit board, klarer opgaven. Sæt den på, hold
-noden lodret, og begynd at skrive beskeder. En bedre antenne på en
-companion giver ikke meget. En repeater inden for rækkevidde giver meget.
+noden lodret, og begynd at sende beskeder. En bedre antenne på en
+companion giver ikke meget; en repeater inden for rækkevidde giver meget.
 
 Køb kun en separat whip-antenne, hvis den medfølgende er i stykker eller
 mangler. Ikke alle whip-antenner, der sælges til 868 MHz, er afstemt til
@@ -67,10 +67,7 @@ før du monterer den.
 
 ## Forstærkning og strålen {#gain}
 
-Forstærkning tilføjer ikke effekt. Antennen tager det signal, der ville
-gå op og ned, og sender det ud langs horisonten. Det er som en
-lommelygte, du fokuserer: det samme batteri, en længere og smallere
-stråle. En dipol og en collinear fra samme producent viser det:
+Forstærkning giver ikke mere effekt. Den tager signalet, der ellers ville gå op og ned, og sender det ud langs horisonten. Som når du fokuserer en lommelygte: samme batteri, en længere og smallere stråle. En dipol og en collinear fra samme producent viser det:
 
 | Antenne | Forstærkning | Lodret strålebredde |
 |---|---|---|
@@ -90,16 +87,15 @@ en stråle på 23 grader hen over hovedet på dem. En dipol dækker dem. En
 Yagi tager det et skridt videre: 16.6 dBi i en stråle, der er 23 grader
 høj og 25 grader bred (Amphenol Procom 7176870), og intet til siderne.
 
-Forstærkning måles mod en reference. dBi sammenligner med en ideel
-antenne, der sender lige meget i alle retninger. dBd sammenligner med en
-halvbølgedipol, som selv har 2.15 dBi: selv den enkleste antenne sender
-intet lige op eller ned. En længere dipol på 1.25 bølgelængder når
-5.2 dBi. En collinear stabler i stedet halvbølgeelementer oven på
-hinanden: jo flere den stabler, jo højere forstærkning. Pres det samme
-signal ind i halvdelen af rummet, så er det dobbelt så stærkt der: 3 dB.
-Ind i en fjerdedel, 4 gange så stærkt: 6 dB. Producenter angiver
-forstærkning i dBi. Den lovlige grænse regner i dBd, se
-[Inden for den lovlige grænse](#legal).
+Forstærkning måles i forhold til en reference. dBi sammenligner med en ideel antenne,
+der sender lige meget i alle retninger. dBd sammenligner med en halvbølgedipol,
+som allerede har 2.15 dBi: selv den enkleste antenne sender intet lige op
+eller ned. En længere dipol på 1.25 bølgelængder når 5.2 dBi. En kollineær antenne
+stabler i stedet halvbølgeelementer oven over hinanden: jo flere, desto
+højere forstærkning. Pres det samme signal ind i halvdelen af rummet, så
+er det dobbelt så stærkt der: 3 dB. Ind i en fjerdedel, 4 gange så stærkt:
+6 dB. Producenter angiver forstærkning i dBi. Den lovlige grænse regnes i
+dBd, se [Inden for den lovlige grænse](#legal).
 
 ### Hvilken forstærkning til dit sted {#choose-gain}
 
@@ -127,12 +123,12 @@ forstærkning, den kom med, bedst til den.
 
 ## Hvorfor lodret {#vertical}
 
-Antenner hører hinanden bedst, når de peger samme vej. Tabet vokser med
-vinklen mellem dem: 45 grader koster 3 dB, halvdelen af dit signal. Ved
-90 grader, en vandret antenne mod en lodret, når der i teorien intet
-frem. Meshet står lodret, så det skal din antenne også. Det gælder også
-for en companion på et skrivebord: lægger du den ned, hører alle noder
-omkring dig mindre.
+Antenner hører hinanden bedst, når de peger samme vej. Tabet vokser
+med vinklen mellem dem: 45 grader koster 3 dB, halvdelen af dit signal. Ved
+90 grader (en vandret antenne mod en lodret) kommer der i teorien intet frem.
+Meshet står lodret, så det skal din antenne også. Det samme gælder
+for en companion på et skrivebord: lægger du den fladt, hører alle noder omkring dig
+mindre.
 
 ## Stik {#connectors}
 
@@ -199,20 +195,19 @@ pasbånd skal omfatte frekvensen for dit preset.
 
 ## Montering {#mounting}
 
-- **Over tagkanten.** Antennen skal have frit udsyn i alle de retninger,
-  den dækker. Selv få meter over de omkringliggende tage hjælper.
-  [Vælg et sted](/repeater-guide/#site) i repeater-guiden viser, hvordan du
-  tjekker udsynet.
+- **Over tagkanten.** Antennen skal have frit udsyn i alle retninger, den
+  dækker. Selv få meter over de omkringliggende tage hjælper. [Vælg et sted](/repeater-guide/#site)
+  i repeater-guiden viser, hvordan du tjekker udsynet.
 - **Væk fra metal.** Tagrender, master, andre antenner og metaltage tæt på
-  antennen ændrer dens strålingsmønster og afstemning. Montér den oven på
-  masten, ikke ved siden af.
-- **Lodret.** Brug et vaterpas, se [Hvorfor lodret](#vertical).
-- **Dryppesløjfe.** Lad kablet hænge ned under stikket, før det går op
-  eller ind. Så drypper vandet af i stedet for at løbe ind i samlingen.
-- **Tætn alle udendørs stik.** Vand i et stik øger tabet og tærer på
-  stiften. Tætn stikket mod regn, og tjek tætningen hvert år.
-- **Lyn.** En antenne på et tag er et mål. En gasudladningsafleder i
-  kablet slår til ved en overspænding og leder den til jord. Følg
+  antennen ændrer dens strålingsmønster og afstemning. Montér den på toppen af
+  masten, ikke ved siden af den.
+- **Lodret.** Brug et vaterpas; se [Hvorfor lodret](#vertical).
+- **Drypsløjfe.** Lad kablet hænge under stikket, før det går op eller
+  ind. Så drypper vandet af i stedet for at løbe ind i samlingen.
+- **Tæt alle udendørs stik.** Vand i et stik øger tabet og tærer på
+  stiften. Tæt stikket mod regn, og tjek tætningen hvert år.
+- **Lyn.** En antenne på et tag er et mål. En gasafleder i kablet udløses
+  ved en overspænding og leder den til jord. Følg
   [Hardware](/repeater-guide/#hardware) i repeater-guiden og dine lokale
   regler for jording.
 

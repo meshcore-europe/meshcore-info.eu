@@ -1,16 +1,16 @@
 ---
 title: Guia d'antenes
 lead: Una antena adequada i ben muntada arriba més lluny que més potència. Comprova l'antena del teu companion i després tria, connecta i munta'n una per a un repetidor.
-description: 'Tria i munta una antena MeshCore per a 868 MHz: comprovar l''antena de fuet d''un companion, tipus d''antena i guany, connectors, pèrdua del cable per metre, filtres, muntatge i com compta el guany per al límit legal.'
+description: 'Tria i munta una antena MeshCore per a 868 MHz: revisa l''antena de fuet d''un companion, els tipus d''antena i el guany, els connectors, la pèrdua del cable per metre, els filtres, el muntatge i com compta el guany per al límit legal.'
 eyebrow: Companion i repetidor · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-12'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 L'altura, una antena ben sintonitzada i un cable curt et donen més abast que
@@ -25,9 +25,9 @@ Connecta l'antena abans d'engegar la ràdio. Una ràdio LoRa que transmet sense
 antena pot fer malbé el seu propi xip.
 {{< /callout >}}
 
-L'antena que venia amb la placa ja et serveix. Connecta-la, aguanta el node
-dret i comença a enviar missatges. Una antena millor en un companion aporta
-poc; tenir un repetidor a l'abast aporta molt.
+L'antena que venia amb la teva placa fa la feina. Connecta-la, mantén el
+node vertical i comença a enviar missatges. Una antena millor en un
+companion aporta poc. Un repetidor a l'abast aporta molt.
 
 Compra una antena de fuet a part només si la que venia amb la placa està
 trencada o et falta. No totes les antenes de fuet que es venen per a 868 MHz hi
@@ -68,10 +68,10 @@ muntar-la.
 
 ## El guany i el feix {#gain}
 
-El guany no afegeix potència. Agafa el senyal que aniria amunt i avall i
-l'envia al llarg de l'horitzó. És com una llanterna que enfoques: la mateixa
-pila, un feix més llarg i més estret. Un dipol i una col·lineal del mateix
-fabricant ho mostren:
+El guany no afegeix potència. Agafa el senyal que aniria cap amunt i cap
+avall i l'envia al llarg de l'horitzó. És com una llanterna que enfoques: la
+mateixa pila, un feix més llarg i més estret. Un dipol i una col·lineal del
+mateix fabricant ho mostren:
 
 | Antena | Guany | Amplada vertical del feix |
 |---|---|---|
@@ -91,15 +91,15 @@ feix de 23 graus els passa per sobre del cap; un dipol els cobreix. Una Yagi
 va més enllà: 16.6 dBi en un feix de 23 graus d'alçada i 25 graus d'amplada
 (Amphenol Procom 7176870), i res als costats.
 
-El guany es compta respecte a una referència. Els dBi el comparen amb una antena
-ideal que emet igual en totes les direccions. Els dBd el comparen amb un dipol de
-mitja ona, que ja té 2.15 dBi: fins i tot l'antena més senzilla no emet res
-recte amunt ni avall. Un dipol més llarg, d'1.25 longituds d'ona, arriba a
-5.2 dBi. Una col·lineal, en canvi, apila elements de mitja ona un sobre l'altre:
-com més n'apila, més guany té. Si concentres el mateix senyal en la meitat de
-l'espai, allà és el doble de fort: 3 dB. En una quarta part, és 4 vegades més
-fort: 6 dB. Els fabricants indiquen el guany en dBi; el límit legal compta en
-dBd: mira [Dins del límit legal](#legal).
+El guany es mesura respecte d'una referència. El dBi compara amb una antena
+ideal que emet igual en totes les direccions. El dBd compara amb un dipol de
+mitja ona, que té 2.15 dBi per si mateix: fins i tot l'antena més senzilla no
+emet res cap amunt ni cap avall. Un dipol més llarg, de 1.25 longituds d'ona,
+arriba a 5.2 dBi. Una col·lineal, en canvi, apila elements de mitja ona l'un
+sobre l'altre: com més n'apila, més guany té. Si concentres el mateix senyal en
+la meitat de l'espai, allà és el doble de fort: 3 dB. En una quarta part, 4
+vegades més fort: 6 dB. Els fabricants donen el guany en dBi. El límit legal
+compta en dBd, mira [Dins del límit legal](#legal).
 
 ### Quin guany et cal segons el lloc {#choose-gain}
 
@@ -129,12 +129,12 @@ venia és el que li va millor.
 
 ## Per què en vertical {#vertical}
 
-Les antenes se senten millor entre elles quan apunten en la mateixa direcció. La
-pèrdua creix amb l'angle entre elles: 45 graus costen 3 dB, la meitat del senyal.
-A 90 graus, una antena horitzontal davant d'una de vertical, en teoria no arriba
-res. La xarxa mesh està en vertical, així que la teva antena també. Això també val
-per a un companion sobre una taula: si l'ajeus, tots els nodes del teu voltant
-et senten menys.
+Les antenes es senten millor quan apunten en la mateixa direcció. La pèrdua
+creix amb l'angle entre elles: 45 graus costen 3 dB, la meitat del teu senyal.
+A 90 graus, amb una antena plana davant d'una de vertical, en teoria no arriba
+res. La malla està en vertical, i per tant la teva antena també. Amb un
+companion sobre una taula passa el mateix: si el poses pla, tots els nodes del
+teu voltant et senten menys.
 
 ## Connectors {#connectors}
 
@@ -199,24 +199,25 @@ i la banda de pas ha d'incloure la freqüència del teu preset.
 
 ## Muntatge {#mounting}
 
-- **Per sobre de la vora del terrat.** L'antena necessita vista lliure en cada
-  direcció que cobreix. Fins i tot uns quants metres per sobre dels terrats del
-  voltant ajuden. A [Tria un lloc](/repeater-guide/#site), a la guia del
-  repetidor, veuràs com comprovar la vista.
-- **Lluny del metall.** Els canalons, els pals, altres antenes i les teulades
-  metàl·liques al costat de l'antena en canvien el patró i la sintonia. Munta-la
-  a dalt de tot del pal, no al costat.
-- **En vertical.** Fes servir un nivell de bombolla; mira [Per què en
-  vertical](#vertical).
-- **Bucle de degoteig.** Deixa que el cable pengi per sota del connector abans
-  que pugi o entri. Així l'aigua degota i no s'escola dins la unió.
-- **Segella tots els connectors exteriors.** L'aigua dins d'un connector augmenta
+- **Per sobre de la vora del terrat.** L'antena necessita vista lliure en
+  totes les direccions que cobreix. Fins i tot uns quants metres per sobre
+  de les teulades del voltant ja hi ajuden. A [Tria un lloc](/repeater-guide/#site)
+  de la guia del repetidor veuràs com comprovar la vista.
+- **Lluny del metall.** Els canalons, els pals, altres antenes i les
+  teulades metàl·liques al costat de l'antena en canvien el diagrama i la
+  sintonització. Munta-la al capdamunt del pal, no al costat.
+- **En vertical.** Fes servir un nivell de bombolla; consulta
+  [Per què en vertical](#vertical).
+- **Bucle de degoteig.** Deixa que el cable pengi per sota del connector
+  abans que pugi o entri. Així l'aigua degota en lloc de regalimar cap a
+  la unió.
+- **Segella cada connector exterior.** L'aigua dins d'un connector augmenta
   la pèrdua i corroeix el pin. Segella'l contra la pluja i revisa el segellat
   cada any.
-- **Llamps.** Una antena en un terrat és un blanc. Un descarregador de gas al
-  cable salta amb una sobretensió i l'envia a terra. Segueix
-  [Maquinari](/repeater-guide/#hardware), a la guia del repetidor, i les normes
-  locals per a la connexió a terra.
+- **Llamps.** Una antena en un terrat és un blanc. Un descarregador de gas
+  al cable s'activa amb una sobretensió i la desvia a terra. Segueix
+  [Maquinari](/repeater-guide/#hardware) a la guia del repetidor i les normes
+  locals de presa de terra.
 
 ## Dins del límit legal {#legal}
 

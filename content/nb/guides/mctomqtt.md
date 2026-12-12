@@ -5,14 +5,20 @@ description: Kjør meshcoretomqtt på en Raspberry Pi eller en annen datamaskin.
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e0f7daa0'
-  seeded: '2026-10-31'
+  source_hash: '6ea21cd5'
+  seeded: '2026-12-12'
   fields: {title: 'fd2dd667', lead: 'fa0c29ce', description: 'ed719ece'}
-  sections: ['af5761f3', 'dca6b13e', '06316a22', '61b943e5', '55d5754a']
-  blocks: ['af5761f3', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', 'b3d5ca4d', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
+  sections: ['b9f2aee4', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
+  blocks: ['b9f2aee4', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
 ---
 
-En repeater er en node som sender meldinger videre. Du vil ha trafikken fra den på en MQTT-broker. Det kan være din egen, for et dashbord eller en database, eller brokeren til [MeshCore Analyzer](https://meshcore-analyzer.eu/). Eller repeateren din har ikke egen Wi-Fi, men det står en Raspberry Pi eller en server ved siden av den. [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt) er et verktøy fra fellesskapet, og det er broen: Det sender trafikken fra den maskinen. Repeateren din fortsetter å videresende, for broen leser bare det repeateren logger over USB.
+En repeater er en node som sender meldinger videre. Du vil ha trafikken fra den på en MQTT-broker:
+din egen til et dashboard eller en database, eller brokeren til
+[MeshCore Analyzer](https://meshcore-analyzer.eu/). Eller repeateren din har ikke
+egen Wi-Fi, men en Raspberry Pi eller en server står ved siden av den.
+[meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), et verktøy fra miljøet,
+er broen: Det sender trafikken fra den datamaskinen. Repeateren din fortsetter å
+videresende, for broen leser bare det repeateren logger over USB.
 
 ## Dette trenger du {#need}
 
@@ -28,7 +34,7 @@ Standardfirmwaren for repeatere fra flasheren logger ikke pakker. Du må bygge r
 
 ## Installasjon {#install}
 
-Koble repeateren til datamaskinen. Kjør så installasjonsskriptet til meshcoretomqtt på den maskinen:
+Koble repeateren til datamaskinen, og kjør deretter installasjonsskriptet til meshcoretomqtt på den samme maskinen:
 
 ```text
 curl -fsSL https://raw.githubusercontent.com/Cisien/meshcoretomqtt/main/install.sh | sudo bash

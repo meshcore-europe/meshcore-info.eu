@@ -2,19 +2,19 @@
 title: Kom i gang
 lead: Fra et nytt kort til din første melding på meshen. Du trenger et LoRa-kort, en datamaskin med Chrome eller Edge og en telefon eller bærbar PC til appen.
 description: Flash MeshCore fra nettleseren, par appen, velg radioforhåndsvalget området ditt bruker, send din første melding og bli med i den lokale kanalen.
-eyebrow: 6 steg · MeshCore v1.18.0
+eyebrow: 6 trinn · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '0490a311'
-  seeded: '2026-11-04'
-  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '4fa6fe1e'}
-  sections: ['16c3728c', '5b6d136a', 'df7a1665', '6da9fd7a', 'cb5fb72e', 'a1cf8b26', '1741ed35', '66d00206']
-  blocks: ['16c3728c', '2a70a7ed', '6f8e6f5f', '16c11d47', 'e90b7859', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', 'ae20cb8e', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '53276869', 'f25b16fa', '7c893ae2', '7f5927b4', '26e13713', '39a142cf', 'a786620c', '216897fa', '2d222782', 'a9755900', 'f081b357']
+  source_hash: '13b8196a'
+  seeded: '2026-12-12'
+  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '5e491269'}
+  sections: ['184d22f8', 'c5d171d2', 'df7a1665', '9031b58d', 'cb5fb72e', 'a1cf8b26', 'b5081d3f', '1890977a']
+  blocks: ['184d22f8', '2a70a7ed', '6f8e6f5f', '16c11d47', '4b1b3466', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', '83302cd7', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '2d51322a', 'f25b16fa', '7c893ae2', '7f5927b4', '237d5276', '39a142cf', 'a786620c', '216897fa', 'c28003fc', 'a9755900', 'f081b357']
 ---
 
-Disse stegene følger MeshCore-firmware v1.18.0 og de offisielle verktøyene fra
-oktober 2026. Menynavnene i appen kan variere litt mellom versjonene.
+Disse stegene gjelder MeshCore firmware 1.19.0 og de offisielle verktøyene slik de
+var i oktober 2026. Menynavnene i appen kan variere litt fra versjon til versjon.
 
 ## 1. Velg en enhet {#device}
 
@@ -26,7 +26,8 @@ Du kan også velge en med egen skjerm og eget tastatur, som fungerer alene.
 Velg 868 MHz-versjonen. Antennen som følger med, holder fint.
 [Antenneguiden](/guides/antenna/) viser hvordan du sjekker en antenne.
 
-Kjører kortet ditt Meshtastic nå? Når du flasher MeshCore, erstatter det Meshtastic, og de to snakker ikke sammen.
+Kjører kortet ditt Meshtastic nå? MeshCore erstatter Meshtastic når du flasher det,
+og de to kan ikke snakke sammen.
 
 {{< callout type="warning" >}}
 Fest antennen før du slår på radioen. En LoRa-radio som sender uten
@@ -51,9 +52,10 @@ og importerer den etterpå.
 ## 3. Installer appen {#app}
 
 Den offisielle MeshCore-appen finnes for Android, iOS, Windows og macOS.
-På [meshcore.io](https://meshcore.io) finner du lenker til alle versjonene. Det finnes også en
+[meshcore.io](https://meshcore.io) lenker til alle versjonene. Det finnes også en
 nettapp på [app.meshcore.nz](https://app.meshcore.nz) som kjører i Chrome eller
-Edge på en datamaskin.
+Edge på en datamaskin. [MeshCore-apper](/apps/) viser alle versjonene og hva de
+koster.
 
 ## 4. Par noden din {#pair}
 
@@ -87,18 +89,18 @@ derfor ingen oppdatering av appen.
 
 ## 6. Si hei {#hello}
 
-1. **Presenter deg.** Send en *advert* fra appen. En «flood»-advert
+1. **Kunngjør deg selv.** Send en *advert* fra appen. En «flood»-advert
    går gjennom repeaterne (noder som sender meldinger videre), så alle
-   i meshen kan legge deg til.
-   Companions presenterer seg aldri automatisk.
-2. **Finn andre.** Folk dukker opp i kontaktene dine når advertene deres når
-   deg. Repeatere sender som standard en flood-advert hver 47. time, så det
-   kan ta 2 dager før listen din er fylt opp.
-3. **Send en melding.** Åpne en kontakt og skriv. Den første meldingen floodes
-   gjennom nettverket. Mottakeren melder tilbake ruten meldingen tok, og senere
-   meldinger følger denne ruten.
-4. **Bli med i kanaler.** **Public**-kanalen er allerede satt opp. Alt du
-   skriver der, når alle i meshen. Legg til *hashtag-kanalen* for regionen din
+   på meshen kan legge deg til.
+   Companions kunngjør seg aldri automatisk.
+2. **Finn andre.** Folk dukker opp i kontaktene dine når advertene deres kommer
+   fram til deg. Repeatere sender som standard en flood-advert hver 47. time. Derfor kan det
+   ta 2 dager før listen din fylles opp.
+3. **Send en melding.** Åpne en kontakt og skriv. Den første meldingen går som flood
+   gjennom meshen. Mottakeren sender tilbake ruten meldingen tok, og senere
+   meldinger følger den ruten.
+4. **Bli med i kanaler.** Kanalen **Public** er allerede satt opp. Alt du
+   skriver der, når alle på meshen. Legg til *hashtag-kanalen* for regionen din
    (et navn som starter med `#`) ved å skrive inn navnet. Den
    [lokale gruppen din](/community/) forteller deg hvilke kanaler som er aktive.
    Vil du møte dem ansikt til ansikt? Se [møtene](/meetings/) i nærheten av deg.
@@ -115,7 +117,7 @@ Fjern enheten fra Bluetooth-innstillingene på telefonen, start Bluetooth på ny
 og par igjen med PIN-koden på skjermen eller `123456`.
 
 **Ingen dukker opp i kontaktene mine.**
-Sjekk at forhåndsvalget ditt stemmer med området ditt. Send en flood-advert. Er det ingen
+Sjekk at forhåndsinnstillingen din passer til området ditt. Send en flood-advert. Er det ingen
 repeater innen rekkevidde, hører du bare radioer i nærheten.
 [Kartsiden](/map/) viser hvor repeaterne står.
 
@@ -136,10 +138,10 @@ meldingens region. Senere meldinger følger en innlært rute, som ingen regionsj
 stopper. Spør den [lokale gruppen din](/community/) hvilke regioner repeaterne
 rundt deg har, og sjekk [innstillingene for området ditt](/guides/settings/#traffic).
 
-**Appen får ikke lenger kontakt med companionen din.**
+**Appen kobler seg ikke lenger til companionen din.**
 Noen kort har en brukerknapp, for eksempel noen RAK-kort og Heltec T114.
 Hold den inne de første 8 sekundene etter at kortet starter. Companionen åpner
-da en redningskonsoll over USB. I konsollen på
+da en redningskonsoll via USB. I konsollen på
 [flasher.meshcore.io](https://flasher.meshcore.io) setter `set pin <pin>` en
 ny Bluetooth-PIN, og `erase` sletter enheten.
 

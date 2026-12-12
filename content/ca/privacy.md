@@ -5,18 +5,23 @@ description: Què desa meshcore-info.eu sobre tu, què demana a altres servidors
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6c14cbde'
-  seeded: '2026-11-02'
+  source_hash: '418650f5'
+  seeded: '2026-12-12'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', 'd95a599e', '5577774a', '0162b1a7', 'd487d7f9', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '5c266ab2', '7bc756ee', '06869261', '187a6edc', '98a5b59f', 'cc58079c', '118f5506', '19a82552', 'fd1a0c4d', '9ec51846', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## El que aquest web no fa {#not}
 
-- No executa cap script d'analítica, d'estadístiques ni de seguiment, ni nostre ni de ningú altre.
-- Carrega les fonts, els estils i els scripts només des d'aquest web. No hi ha vídeos incrustats d'altres webs, ni botons de xarxes socials ni anuncis.
-- No té comptes ni comentaris. Els dos formularis del web, el generador de claus i el selector de canals, no ens envien res.
+- No executa cap script d'analítica, d'estadístiques ni de seguiment, ni nostres ni de ningú més.
+- Carrega les fonts, els estils i els scripts només des d'aquest web. No hi ha
+  vídeos incrustats d'altres webs, ni botons de xarxes socials, ni anuncis.
+- No té comptes ni comentaris. El generador de claus, la consola sèrie i
+  la cerca per codi postal a Grups locals funcionen al teu navegador: el que
+  hi escrius es queda al teu dispositiu.
+- El formulari de Trobades no ens envia res. Obre una issue de GitHub amb les
+  teves respostes ja emplenades, i GitHub les rep només quan envies aquesta issue.
 
 ## El que queda al teu navegador {#browser}
 
@@ -26,14 +31,14 @@ val per a meshcore-info.eu i els seus subdominis, i així cada pàgina s'obre co
 La galeta només conté aquesta paraula. Si no tries mai cap opció, el web no crea cap galeta.
 Per eliminar-la, esborra les dades de llocs del navegador.
 
-La pàgina d'inici també recorda, en aquesta pestanya, que ja has vist la pel·lícula d'obertura.
-Per això, si hi tornes a la mateixa pestanya, s'obre directament al contingut. Aquesta nota
-desapareix quan tanques la pestanya.
+La pàgina d'inici també recorda, només per a aquesta pestanya, que ja n'has vist la pel·lícula d'obertura. Així, si
+hi tornes en la mateixa pestanya, vas directament al contingut. Aquesta nota s'esborra quan
+tanques la pestanya.
 
 En una pàgina amb una llista de comprovació, com la
-[llista de comprovació del desplegament](/repeater-guide/#checklist), el navegador guarda
+[llista de comprovació del repetidor](/guides/repeater-checklist/), el navegador desa
 quins elements has marcat, i així continuen marcats quan hi tornes. Es queden al
-dispositiu fins que els desmarques.
+teu dispositiu fins que els desmarques.
 
 La pàgina d'inici llegeix els idiomes preferits del navegador i obre la
 versió del web en l'idioma corresponent. Aquesta comprovació s'executa al navegador i
@@ -44,12 +49,12 @@ Per eliminar-lo, esborra les dades de llocs del navegador.
 
 ## El que el web demana a altres servidors {#requests}
 
-La pàgina d'inici i la pàgina Network mostren xifres en directe de
+La pàgina d'inici i la pàgina Xarxa mostren xifres en directe de
 [meshcore-analyzer.eu](https://meshcore-analyzer.eu), que gestiona el mateix grup de
-voluntaris. La pàgina Find channels demana a aquest servidor els canals del
-país que tries. Cada petició inclou la teva adreça IP, el nom i la versió del navegador
-(l'agent d'usuari) i, a Find channels, el país que has triat. Cap
-altra pàgina contacta amb un altre servidor.
+voluntaris. La pàgina Troba canals demana a aquest servidor els canals del
+país que tries. Cada petició inclou la teva adreça IP, el nom i la versió
+del teu navegador (l'user agent) i, a Troba canals, el país que has triat. Cap
+altra pàgina es connecta a un altre servidor.
 
 ## El que veu el nostre allotjament {#host}
 
@@ -59,6 +64,14 @@ l'adreça de la pàgina i l'agent d'usuari del navegador, com amb qualsevol
 servidor web. La [política de privadesa](https://www.cloudflare.com/privacypolicy/) de Cloudflare
 descriu com gestiona aquestes dades. Cloudflare també demana al navegador que
 li notifiqui si falla una connexió, per poder detectar interrupcions.
+
+Algunes pàgines també existeixen en una llengua regional. En aquestes pàgines,
+el web pregunta al nostre allotjament de quin país i de quina regió ve la teva petició.
+Així et pot oferir aquesta llengua. L'allotjament ho dedueix de la teva adreça IP.
+No es desa ni es registra res. Un cop has triat una llengua, el web deixa
+de preguntar-ho.
+
+El programa de flaix obté el fitxer de firmware de la teva placa a través d'aquest web, a partir de les versions publicades de MeshCore a GitHub. GitHub veu el nostre servidor, no pas a tu.
 
 Els voluntaris que gestionen aquest web no activen l'analítica web de Cloudflare
 i no tenen accés a registres de visitants individuals.

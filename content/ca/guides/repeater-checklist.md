@@ -5,64 +5,60 @@ description: 'Una llista de comprovació per a un repetidor MeshCore abans de pu
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '5bbc2cbe'
-  seeded: '2026-11-21'
+  source_hash: '75e42dba'
+  seeded: '2026-12-12'
   fields: {title: 'e982ea2f', lead: '664a2839', description: '01f56863'}
-  sections: ['d512dacf', '4d357087', '75706984', '8a484df5', '33fd8c68']
-  blocks: ['d512dacf', 'a7ba4c46', '6a427551', '2f0a8827', '2bda1638', '589c7b4f', '5fedefb7', 'e12f330e', 'd6d0b21c']
+  sections: ['916da04d', 'fa59a622', '4a833bd1', '21c7dea3', 'b0bca495']
+  blocks: ['916da04d', 'a7ba4c46', '138f2416', '2f0a8827', '88fd1f4a', '589c7b4f', '24e580b9', 'e12f330e', 'f9d29fc2']
 ---
 
-Costa arribar a un repetidor en un terrat, així que revisa'l mentre encara
-el tens a la taula. La [guia del repetidor](/repeater-guide/) explica cada pas.
-Els valors, com el preset i els límits de salts, surten de la
-[configuració de la teva zona](/guides/settings/). Escriu les ordres per USB,
-per exemple a la [consola sèrie](/firmware/console/). Aquesta llista es basa en
-el firmware MeshCore v1.18.0.
+Un repetidor dalt d'una teulada és de difícil accés, així que comprova'l mentre encara el tens a la taula. La [guia del repetidor](/repeater-guide/) explica cada pas. Els valors, com el preset i els límits de salts, surten de la [configuració per a la teva zona](/guides/settings/). Escriu les ordres per USB, per exemple a la [consola sèrie](/firmware/console/). Aquesta llista es basa en el firmware 1.19.0 de MeshCore.
 
 ## Abans de començar {#start}
 
-- [ ] Els [mapes de cobertura](/map/) o el teu [grup local](/community/) diuen
-      que la zona necessita un repetidor. Consulta [Te'n cal un?](/repeater-guide/#need)
-- [ ] El propietari de l'emplaçament hi està d'acord, i pots accedir al
-      repetidor per fer-ne el manteniment.
-- [ ] Has dimensionat la bateria i el panell per al pitjor mes d'hivern.
-      Consulta [Dimensionament de l'energia i el solar](/repeater-guide/#power).
+- [ ] Els [mapes de cobertura](/map/) o el teu [grup local](/community/) diuen que
+      la zona necessita un repetidor. Mira [Et cal un repetidor?](/repeater-guide/#need)
+- [ ] El propietari del lloc hi està d'acord, i pots accedir al repetidor per
+      fer-ne el manteniment. Mira [Un repetidor al teu edifici](/guides/host-a-repeater/).
+- [ ] La bateria i el panell estan dimensionats per al pitjor mes d'hivern. Mira
+      [Dimensionament de l'energia i el panell solar](/repeater-guide/#power).
 
 ## A la taula, per USB {#usb}
 
-- [ ] La placa porta el firmware **Repeater**: `ver` en mostra la versió.
-      Consulta [Configura'l](/repeater-guide/#config).
+- [ ] La placa executa el firmware **Repeater**: `ver` en mostra la versió. Mira
+      [Configura'l](/repeater-guide/#config).
 - [ ] En una placa nRF52, la resposta a `get bootloader.ver` conté `OTAFIX`.
-      Consulta [Actualitza'l per ràdio](/repeater-guide/#update).
+      Mira [Actualitza'l per ràdio](/repeater-guide/#update).
 - [ ] `get radio` mostra el preset de la teva zona.
-- [ ] `get dutycycle` mostra 10. Consulta [Cicle de treball](/repeater-guide/#duty-cycle).
-- [ ] El valor de `get tx` més el guany de l'antena no supera 500 mW e.r.p.
-      Consulta [Potència: e.r.p. i la teva antena](/repeater-guide/#erp).
+- [ ] `get dutycycle` mostra 10. Mira [Cicle de treball](/repeater-guide/#duty-cycle).
+- [ ] El valor de `get tx` més el guany de l'antena no supera 500 mW e.r.p. Mira
+      [Potència: e.r.p. i la teva antena](/repeater-guide/#erp).
 - [ ] La contrasenya d'administrador ja no és `password`.
 - [ ] `get guest.password` mostra una contrasenya.
-- [ ] `get name` mostra el nom que el teu grup local fa servir per als seus
-      repetidors.
+- [ ] `get name` mostra el nom que el teu grup local fa servir per als repetidors.
 - [ ] `get lat` i `get lon` mostren la posició de l'emplaçament.
 - [ ] `get owner.info` mostra com et poden contactar altres operadors.
 - [ ] `region` mostra les regions de la teva zona. `get flood.max.advert` i
-      `get flood.max.unscoped` en mostren els límits de salts. Consulta
+      `get flood.max.unscoped` en mostren els límits de salts. Mira
       [Redueix el trànsit](/guides/settings/#traffic).
-- [ ] Has guardat en un lloc segur la clau privada que mostra `get prv.key`.
+- [ ] Has desat la clau privada de `get prv.key` en un lloc segur.
 - [ ] `clock` mostra l'hora actual, en UTC.
 - [ ] Amb energia solar, `powersaving` mostra `on`.
 
 ## Al terrat {#roof}
 
-- [ ] Has connectat l'antena abans de donar corrent al repetidor.
-- [ ] L'antena queda dreta a dalt del pal, lluny del metall. Consulta
+- [ ] L'antena està connectada abans que el repetidor rebi corrent.
+- [ ] L'antena està dreta a dalt de tot del pal, lluny del metall. Consulta
       [Muntatge](/guides/antenna/#mounting).
-- [ ] Has segellat cada connector exterior, i el cable fa un bucle de goteig.
+- [ ] Tots els connectors exteriors estan segellats, i el cable fa un bucle de goteig.
 - [ ] La caixa està tancada, amb un forat de ventilació o de drenatge. Consulta
       [Maquinari](/repeater-guide/#hardware).
+- [ ] Una etiqueta a la caixa diu com contactar amb tu, amb l'enllaç
+      `meshcore-info.eu/found`. Explica a qui la trobi
+      [què és la caixa](/found-a-repeater/).
 
 ## Abans de marxar {#leave}
 
-- [ ] Des de lluny, arribes al repetidor amb el teu companion, a l'app.
-- [ ] Has enviat `advert`, perquè els nodes de tota la malla coneguin el
-      repetidor.
+- [ ] Des de lluny, el teu companion arriba al repetidor a l'app.
+- [ ] Has enviat `advert`, perquè els nodes de tota la malla descobreixin el repetidor.
 - [ ] El teu [grup local](/community/) sap que ja funciona.

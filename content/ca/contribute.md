@@ -1,15 +1,15 @@
 ---
 title: Col·labora
-lead: Aquesta guia l'escriuen, la comproven i la tradueixen persones voluntàries. T'expliquem com pots ajudar, amb un compte de GitHub o sense.
+lead: Voluntaris escriuen, revisen i tradueixen aquest lloc. Així és com pots ajudar, amb compte de GitHub o sense.
 description: Afegeix la teva comunitat, un dispositiu o un projecte, revisa una traducció o millora una guia de meshcore-info.eu.
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '1ae1bf12'
-  seeded: '2026-11-21'
-  fields: {title: '97b0c61b', lead: 'e9b40d4d', description: '3bd97cd2'}
-  sections: ['6e9d4b61', 'aca796d7', 'd4848d5b', '09da3428', '4b12bb2c', '645c82d3', 'c755b654']
-  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f2c726cd', '2e9d1fdd', 'b2a902ba', 'b15ce10b', '2be86888', '3db6cb63', '27956f26', 'a252a0ee', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
+  source_hash: '023909c7'
+  seeded: '2026-12-12'
+  fields: {title: '97b0c61b', lead: '676d9d91', description: '3bd97cd2'}
+  sections: ['6e9d4b61', '7b37f7d6', 'd4848d5b', '09da3428', '4b12bb2c', '645c82d3', 'c755b654']
+  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', '2be86888', '3db6cb63', '27956f26', 'a252a0ee', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
 ---
 
 Tot el contingut d'aquest lloc és en un
@@ -24,9 +24,9 @@ se n'encarregarà.
 
 ## Afegeix la teva comunitat {#community}
 
-Portes un grup local de MeshCore obert a tothom? Omple el
+Portes un grup local de MeshCore on pot entrar qualsevol persona? Omple el
 [formulari de comunitat](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=add-community.yml)
-amb el nom, la zona i els enllaços públics. Un cop afegit, el teu grup apareixerà
+amb el nom, la zona i els enllaços públics. Un cop afegit, el teu grup apareix
 a la pàgina [Grups locals](/community/) en tots els idiomes.
 
 ## Proposa un dispositiu o un projecte {#device-project}

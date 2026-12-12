@@ -5,20 +5,20 @@ description: Executa meshcoretomqtt en una Raspberry Pi o en un altre ordinador 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e0f7daa0'
-  seeded: '2026-11-02'
+  source_hash: '6ea21cd5'
+  seeded: '2026-12-12'
   fields: {title: 'fd2dd667', lead: 'fa0c29ce', description: 'ed719ece'}
-  sections: ['af5761f3', 'dca6b13e', '06316a22', '61b943e5', '55d5754a']
-  blocks: ['af5761f3', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', 'b3d5ca4d', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
+  sections: ['b9f2aee4', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
+  blocks: ['b9f2aee4', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
 ---
 
-Un repetidor és un node que retransmet missatges. Vols tenir-ne el trànsit en un
-broker MQTT: el teu, per a un tauler o una base de dades, o el del
+Un repetidor és un node que reenvia missatges. Vols portar el seu trànsit a un broker MQTT:
+el teu, per a un tauler de control o una base de dades, o el del
 [MeshCore Analyzer](https://meshcore-analyzer.eu/). O bé el teu repetidor no té
-Wi-Fi propi, però al costat hi tens una Raspberry Pi o un servidor.
-[meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), una eina de la
-comunitat, fa de pont: envia el trànsit des d'aquell ordinador. El teu repetidor
-continua repetint, perquè el pont només llegeix el que el repetidor registra per USB.
+WiFi pròpia, però al costat hi tens una Raspberry Pi o un servidor.
+[meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), una eina de la comunitat,
+és el pont: envia el trànsit des d'aquell ordinador. El teu repetidor continua
+repetint, perquè el pont només llegeix el que el repetidor registra per USB.
 
 ## Què necessites {#need}
 
@@ -38,8 +38,8 @@ aquest indicador a la compilació de la teva placa:
 
 ## Instal·lació {#install}
 
-Connecta el repetidor a l'ordinador i executa-hi l'script d'instal·lació de
-meshcoretomqtt:
+Connecta el repetidor a l'ordinador i després executa-hi
+l'script d'instal·lació de meshcoretomqtt:
 
 ```text
 curl -fsSL https://raw.githubusercontent.com/Cisien/meshcoretomqtt/main/install.sh | sudo bash

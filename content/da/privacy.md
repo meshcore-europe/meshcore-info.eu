@@ -5,20 +5,23 @@ description: Hvad meshcore-info.eu gemmer om dig, hvad sitet spørger andre serv
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6c14cbde'
-  seeded: '2026-10-31'
+  source_hash: '418650f5'
+  seeded: '2026-12-12'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', 'd95a599e', '5577774a', '0162b1a7', 'd487d7f9', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '5c266ab2', '7bc756ee', '06869261', '187a6edc', '98a5b59f', 'cc58079c', '118f5506', '19a82552', 'fd1a0c4d', '9ec51846', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Det gør siden ikke {#not}
 
 - Siden kører ingen scripts til analyse, statistik eller sporing, hverken vores egne eller andres.
-- Siden henter kun sine skrifttyper, styles og scripts fra dette websted. Der er ingen
+- Siden henter kun skrifttyper, stylesheets og scripts fra denne side. Der er ingen
   indlejrede videoer fra andre sider, ingen knapper til sociale medier og ingen reklamer.
-- Siden har ingen konti eller kommentarer. De to formularer på siden, nøglegeneratoren
-  og kanalvælgeren, sender intet til os.
+- Siden har ingen konti eller kommentarer. Nøglegeneratoren, den serielle konsol og
+  postnummersøgningen på Lokale grupper kører i din browser: det, du skriver
+  der, bliver på din enhed.
+- Formularen på Møder sender ikke noget til os. Den åbner et GitHub-issue, hvor dine
+  svar allerede er udfyldt, og GitHub får dem først, når du opretter issuet.
 
 ## Det bliver i din browser {#browser}
 
@@ -28,14 +31,14 @@ meshcore-info.eu og dens underdomæner, så hver side åbner, som du valgte.
 Cookien indeholder kun det ord. Vælger du aldrig, sætter siden ingen cookie.
 Ryd din browsers webstedsdata for at fjerne den.
 
-Forsiden husker også for denne fane, at du har set dens introfilm. Et
-andet besøg i samme fane åbner derfor ved indholdet. Den note forsvinder, når
-du lukker fanen.
+Forsiden husker også, kun for denne fane, at du har set dens introfilm. Når du
+besøger siden igen i samme fane, kommer du derfor direkte til indholdet. Den oplysning
+forsvinder, når du lukker fanen.
 
-På en side med en tjekliste, som
-[tjeklisten til opsætning](/repeater-guide/#checklist), gemmer din browser,
-hvilke punkter du har krydset af. De er stadig krydset af, når du kommer
-tilbage. De bliver på din enhed, indtil du fjerner krydset.
+På en side med en tjekliste, for eksempel
+[repeater-tjeklisten](/guides/repeater-checklist/), husker din browser, hvilke
+punkter du har krydset af. Så er de stadig krydset af, når du kommer tilbage. De forbliver på
+din enhed, indtil du fjerner krydset.
 
 Forsiden læser din browsers foretrukne sprog og åbner den tilsvarende
 sprogversion af siden. Det tjek kører i din browser og sender intet. Når den har
@@ -45,11 +48,11 @@ sproget. Ryd din browsers webstedsdata for at fjerne det.
 
 ## Det spørger siden andre servere om {#requests}
 
-Forsiden og siden Netværk viser live-tal fra
+Forsiden og siden Netværk viser tal i realtid fra
 [meshcore-analyzer.eu](https://meshcore-analyzer.eu), som den samme gruppe
 frivillige driver. Siden Find kanaler spørger den server om kanalerne i det
-land, du vælger. Hver forespørgsel indeholder din IP-adresse, din browsers navn
-og version (user agent) og, på Find kanaler, det land, du valgte. Ingen
+land, du vælger. Hver forespørgsel indeholder din IP-adresse og din browsers navn
+og version (user agent). På Find kanaler indeholder den også det land, du valgte. Ingen
 anden side kontakter en anden server.
 
 ## Det ser vores host {#host}
@@ -60,6 +63,15 @@ sidens adresse og din browsers user agent, som ved enhver webserver.
 Cloudflares [privatlivspolitik](https://www.cloudflare.com/privacypolicy/)
 beskriver, hvordan firmaet behandler de data. Cloudflare beder også din browser om at
 melde en mislykket forbindelse tilbage til firmaet, så det kan se nedbrud.
+
+Nogle sider findes også på et regionalt sprog. På de sider
+spørger hjemmesiden vores host, hvilket land og hvilken region din forespørgsel kommer fra, så
+den kan tilbyde det sprog. Hosten udleder det af din IP-adresse.
+Intet bliver gemt eller logget. Når du har valgt et sprog, holder hjemmesiden op med
+at spørge.
+
+Flasheren henter firmwarefilen til dit board via denne side, fra
+MeshCores udgivelser på GitHub. GitHub ser vores server, ikke dig.
 
 De frivillige, der driver denne side, slår ikke Cloudflares webanalyse til.
 De har heller ingen adgang til logs over enkelte besøgende.

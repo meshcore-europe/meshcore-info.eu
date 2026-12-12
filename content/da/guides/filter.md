@@ -5,30 +5,30 @@ description: 'Pakkefilteret i DMC-repeaterfirmwaren: hvad det smider væk, færd
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b07d39a8'
-  seeded: '2026-10-31'
+  source_hash: '55824168'
+  seeded: '2026-12-12'
   fields: {title: '20a3ef1f', lead: 'd948682d', description: 'a8c57a9f'}
-  sections: ['d06c9ddd', 'b1d9a8d1', '2dd3448d', 'ee64176e', 'a3cb880e', '09b568f0', 'a1a4fb68', '95fe64ae', 'dbac19c3', '05123b18', '3fa1bb28', 'e98b2285']
-  blocks: ['b6231504', 'c66e4d9a', 'c0502fb4', 'fa699506', 'f7008037', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '119fc5b9', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', 'f553d783', '1a83fda3', 'b6f87585', '64e2bbfa', 'dc79ca3a', '6ed9acff', 'd3701ccc', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', 'c7b214c1', 'e8da9f3e', '0742c6c4', '7f2f59ae', '2789fc6d', 'ae920329', '7dd6f173', 'e1ca9ac7', 'ac11c47b', 'ec7913ae']
+  sections: ['fe2409ef', '70a2e770', '2dd3448d', '05a62d20', 'a3cb880e', '09b568f0', 'a1a4fb68', '2895401e', 'e4a21f52', '0e401ce5', '7a1ae9b4', '7808ed96']
+  blocks: ['1731966e', 'e01bba5d', 'c0502fb4', 'fa699506', 'efb8021c', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '9556c44f', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', '6684b55e', 'b0047a6f', '1a83fda3', 'b6f87585', '64e2bbfa', '27ce4437', '18957994', '90b74594', '61f2e253', '6ed9acff', '8a076465', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', '0ac58cac', 'e8da9f3e', '902534f1', '55086c8e', 'affc1090', 'b082701f', 'ae920329', '7dd6f173', 'e1ca9ac7', 'a625650b', 'ec7913ae']
 ---
 
-En repeater (en node, der sender beskeder videre) gentager alt, hvad den hører.
+En repeater (en node, der sender beskeder videre) gentager alt, den hører.
 På et travlt mesh er der også skrald imellem. En bot poster hvert minut. En node
-sender sin advert, den hilsen, der lader andre finde den, igen med få minutters
-mellemrum. Der kommer beskeder, som har rejst gennem halvdelen af landet. Hver
+sender sit advert, den hilsen, der lader andre finde den, igen med få minutters
+mellemrum. Der kommer beskeder, som har rejst over halvdelen af landet. Hver
 gentagelse tager sendetid fra alle omkring dig. Med pakkefilteret kan din
-repeater smide den trafik væk i stedet for at sende den videre. Vil du først
+repeater smide den trafik væk i stedet for at sende den videre. Hvis du først vil
 finde ud af, hvad der oversvømmer dit mesh, og hvad der hjælper ud over
-filteret, så læs [Gør meshet robust](/guides/resilient/).
+filteret, så læs [Gør mesh'et robust](/guides/resilient/).
 
 {{< callout type="warning" >}}
-Pakkefilteret er en del af **DMC-repeaterfirmwaren**, repeaterudgaven af
+Pakkefilteret er en del af **DMC repeater-firmwaren**, repeater-buildet af
 [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Standard-MeshCore
 har intet pakkefilter. Den har `region denyf *` og `set flood.max.unscoped`,
-som du finder på siden [CLI-kommandoer](/guides/cli/). Denne guide følger
-1.18.0-dev-buildet `ecfb2d4` fra 19. oktober 2026. Det stabile 1.17.1-build har
-kun filtrene for hop, rate, kanal, hash og ødelagte pakker. Det har heller
-ingen dry-run.
+som står på siden [CLI-kommandoer](/guides/cli/). Denne guide følger
+dev-buildet 1.19.0.1 fra 5. december 2026 (`99e4f96`). Det stabile build 1.19.0
+har ingen `filter snr`, ingen `filter allow` og ingen private kanaler på
+overvågningslisten.
 {{< /callout >}}
 
 ## Hvad filteret gør {#what}
@@ -40,14 +40,16 @@ forespørgsler til og fra dine egne kontakter slipper også igennem. Filteret ka
 smide følgende væk:
 
 - pakker, der allerede er gået gennem så mange repeatere (hop), som du tillader,
-  pr. pakketype;
+  for hver pakketype;
 - flere pakker af én type pr. minut, end du tillader;
-- en advert fra en node, der allerede har sendt en advert inden for de seneste
-  timer;
+- et advert fra en node, der allerede har sendt et inden for de seneste timer;
+- floods, som den hørte for svagt til at have betydning;
 - beskeder på en kanal, du blokerer;
-- alt, der er kommet gennem én repeater, du blokerer;
-- gruppebeskeder fra én afsender eller med ét ord, eller kun nogle af dem;
-- gruppebeskeder, der er ødelagte eller ældre, end du tillader.
+- alt, der kom gennem én repeater, du blokerer;
+- gruppebeskeder fra én afsender eller med ét ord eller mønster, eller kun
+  nogle af dem;
+- gruppebeskeder, der er ødelagte, eller som er dateret længere tilbage eller
+  frem, end du tillader.
 
 Filteret er **slået fra**, indtil du slår det til. Du indstiller det med
 kommandoer. Skriv dem over USB i [den serielle konsol](/firmware/console/) her
@@ -62,8 +64,7 @@ fra [MQTT på din observer](/guides/mqtt/) har det samme filter.
 
 ## Prøv det først {#dryrun}
 
-I dry-run tæller filteret hver pakke, det ville smide væk, men sender den
-stadig videre. Sådan finder du den rette indstilling, før den smider noget væk:
+I tørkørsel tæller filteret hver pakke, det ville smide væk, men sender den stadig videre. Test en indstilling på den måde, før den smider noget væk:
 
 ```text
 filter on
@@ -125,9 +126,14 @@ dokumentation sætter også `filter hash 2` her. Denne side udelader den (se
 filter channel add #bot
 ```
 
-Din repeater hører stadig kanalen. Den sender den ikke længere videre til
-andre repeatere og companions (de noder, folk skriver beskeder fra). Op til 16
-kanaler.
+Din repeater hører stadig kanalen. Den sender den ikke længere videre til andre
+repeatere og companions (de noder, folk sender beskeder fra). Op til 16 kanaler.
+Et kanalnavn begynder med `#` eller er `Public`.
+
+Kanaler deler en hash på 1 byte, så cirka 1 kanal ud af 256 har den samme som
+`#bot`. Filteret tjekker også kanalens nøgle, så de andre kanaler slipper
+stadig igennem. `filter channel add hash #bot` blokerer kun på hashen og smider
+derfor også de andre kanaler væk.
 
 ### Sæt farten ned for én afsender {#sender}
 
@@ -138,15 +144,23 @@ filter watch add #test
 filter sender add Bob 60
 ```
 
-Nu slipper Bobs beskeder på Public-kanalen og `#test` igennem én gang i
-minuttet. Resten bliver smidt væk. Filteret sammenligner med navnet i beskeden,
-så en afsender, der skifter navn, slipper udenom.
+Bobs beskeder på kanalen Public og `#test` slipper nu igennem én gang i minuttet.
+Resten bliver smidt væk. Filteret går efter navnet i beskeden. En afsender, der
+skifter navn, slipper derfor forbi.
+
+En regel, der fanger for meget, for eksempel `filter sender add *` for alle, kan undtage én afsender:
+
+```text
+filter allow add PA1XYZ Public
+```
+
+PA1XYZ slipper nu igennem alle afsender- og tekstregler på Public. Op til 8 undtagelser.
+Udelad kanalen for at dække alle kanaler, som reglerne læser.
 
 ### Bloker én repeater længere oppe {#path}
 
-Kommer skraldet ind gennem én repeater, så bloker dens præfiks: den første del
-af dens ID i hexadecimal (hex). Det kræver 1.18-dev-buildet. 1.17.1 har intet
-sti-filter.
+Kommer skraldet ind gennem én repeater, så bloker dens præfiks: den første
+del af dens ID, skrevet hexadecimalt (hex).
 
 ```text
 filter path add a1b2
@@ -174,22 +188,24 @@ firmwarens navne, fx `TXT_MSG` og `GRP_TXT`:
 | `04` | advert | `10` | flerdelt |
 | `05` | gruppebesked | `11` | kontrol |
 
-| Kommando | Hvad den gør | Standard |
+| Kommando | Hvad den gør | Starter på |
 | --- | --- | --- |
-| `filter on` / `filter off` | Slår filteret til eller fra. | fra |
-| `filter dryrun on` / `off` | Tæller frasorteringer, men sender stadig alt videre. | fra |
-| `filter hops <type> <max>` | Smider en type væk, der allerede er gået gennem så mange repeatere, 0 til 64. | 32 for gruppebeskeder, 8 for resten |
-| `filter rate <type> <limit> <secs> [soft]` | Sender højst `limit` af en type videre pr. `secs`. Med `soft` aftager videresendingen gradvist fra `soft` til `limit`. `0` slår grænsen fra. | 20 pr. 60 s for direkte beskeder og gruppebeskeder, 10 for adverts, 5 for resten |
-| `filter advert <hours>` | Sender hver nodes advert videre én gang pr. det antal timer, op til 720. | 0 (fra) |
-| `filter channel add <#name>` | Stopper videresending af en kanal. | ingen |
-| `filter path add <hex>` | Smider alt væk, der er kommet gennem en repeater med dette præfiks, 2 til 8 hex-cifre. | ingen |
-| `filter sender add <name> [secs] [prob]` | Smider gruppebeskeder fra en afsender væk på Public og overvågede kanaler. `Bot*` passer på alle navne, der starter med Bot. | ingen |
-| `filter text add <word> [secs] [prob]` | Smider gruppebeskeder med et bestemt ord væk på Public og overvågede kanaler. `^word` passer kun i starten. | ingen |
-| `filter watch add <#name>` | Lader afsender- og tekstreglerne også læse denne kanal, op til 4. Public bliver altid læst. | Public |
-| `filter malformed on` / `off` | Smider Public-beskeder væk, der er tomme, ødelagte eller dateret mere end en uge forkert (datotjekket venter, til uret er stillet). | fra |
-| `filter age <minutes>` / `off` | Smider gruppebeskeder ældre end dette væk på Public og overvågede kanaler, 1 til 10080. | fra |
-| `filter hash <bytes>` | Smider pakker med et kortere sti-ID end dette væk, 1 til 3. | 1 |
-| `filter reset` | Sætter alle indstillinger tilbage til standard. | |
+| `filter on` / `filter off` | Slå filteret til eller fra. | fra |
+| `filter dryrun on` / `off` | Tæl, hvad der ville blive smidt væk, men send stadig alt videre. | fra |
+| `filter hops <type> <max>` | Smid en type væk, når den allerede er gået gennem så mange repeatere, 0 til 64. | 32 for gruppebeskeder, 8 for resten |
+| `filter rate <type> <limit> <secs> [soft]` | Send højst `limit` af en type videre pr. `secs`. Med `soft` aftager videresendelsen gradvist fra `soft` til `limit`. `0` slår grænsen fra. | 20 pr. 60 s for direkte beskeder og gruppebeskeder, 10 for adverts, 5 for resten |
+| `filter advert <hours>` | Send hver nodes advert videre én gang pr. så mange timer, op til 720. `filter advert clear` glemmer, hvilke noder der allerede er sluppet igennem. | 0 (fra) |
+| `filter snr <dB>` / `off` | Send ikke en flood videre, hvis den blev hørt under dette signal-støj-forhold, -30 til 20. | fra |
+| `filter channel add <#name>` | Stop med at sende en kanal videre. `filter channel add hash <#name>` blokerer alle kanaler med samme hash. | ingen |
+| `filter path add <hex>` | Smid alt væk, der kom gennem en repeater med dette præfiks, 2 til 8 hex-cifre. | ingen |
+| `filter sender add <name> [secs] [prob]` | Smid gruppebeskeder fra en afsender væk på Public og overvågede kanaler. `Bot*` matcher alle navne, der starter med Bot. | ingen |
+| `filter text add <word> [secs] [prob]` | Smid gruppebeskeder, der indeholder et ord, væk på Public og overvågede kanaler. `^word` matcher kun i starten, `word$` kun i slutningen. | ingen |
+| `filter allow add <sender> [channel]` | Lad en afsender slippe forbi alle afsender- og tekstregler, op til 8. | ingen |
+| `filter watch add <#name>` | Lad afsender- og tekstreglerne også læse denne kanal, op til 4. Public bliver altid læst. `filter watch add <name> <key>` tilføjer en privat kanal ud fra dens nøgle i hex. | Public |
+| `filter malformed on` / `off` | Smid Public-beskeder væk, hvis de er tomme, ødelagte eller dateret mere end en uge forkert (datotjekket venter, til uret er indstillet). | fra |
+| `filter age <minutes>` / `off` | Smid gruppebeskeder væk, hvis de er dateret længere tilbage eller frem end dette, på Public og overvågede kanaler, 1 til 10080. | fra |
+| `filter hash <bytes>` | Smid pakker med et kortere sti-ID end dette væk, 1 til 3. | 1 |
+| `filter reset` | Sæt alle indstillinger tilbage til standard. | |
 
 Hver `add` har en `remove` og en `list`, fx `filter channel remove #bot`.
 I afsender- og tekstregler lader `secs` én besked pr. det antal sekunder slippe
@@ -197,14 +213,22 @@ igennem. `prob` anvender kun reglen på den andel af træfferne, 1 til 100. Op t
 8 afsenderregler og 8 tekstregler. Navne og ord skelner mellem store og små
 bogstaver. Et navn er højst 15 tegn, et ord højst 23.
 
-To indstillinger smider mere væk, end du måske regner med:
+Et navn eller ord kan være et mønster. `[0-9]` matcher ét ciffer, `{2,4}`
+gentager det, der står foran, 2 til 4 gange, og `a|b` matcher det ene eller det
+andet. `.{0,6}` matcher op til 6 vilkårlige tegn. Så `Bot[0-9]{2,4}` fanger
+Bot12, Bot123 og Bot1234. Et mønster kan ikke indeholde et mellemrum: repeateren
+deler en kommando ved hvert mellemrum. Brug `.{1}` for et mellemrum, som i `buy.{1}now`.
+
+Disse indstillinger smider mere væk, end du måske forventer:
 
 - `filter hash 2` smider næsten al trafik væk. Noder sender som standard sti-ID'er
   på 1 byte.
-- `filter age` stoler på din repeaters ur. Stil det med `clock sync` fra appen,
-  tjek det med `clock`, og start med en rummelig værdi: `filter age 60`.
+- `filter age` stoler på din repeaters ur. Indstil det med `clock sync` fra
+  appen, tjek det med `clock`, og start med en rummelig grænse: `filter age 60`.
+  En repeater, du ikke kan nå, kan hente tiden fra de adverts, den hører, med
+  `clock mesh on`.
 
-Alle indstillinger bevares efter en genstart.
+Alle indstillinger overlever en genstart.
 
 ## Hvad det smed væk {#stats}
 
@@ -214,11 +238,11 @@ Alle indstillinger bevares efter en genstart.
 > Filter on: Blocked [ Hops: 3 | Rate: 12 | Channel: 1 | Hash: 0 | Malformed: 2 ]
 ```
 
-`filter stats <topic>` viser detaljerne for én indstilling. Emnerne er `hops`,
-`rate`, `channel`, `hash`, `malformed`, `advert`, `path`, `sender`, `text` og
-`age`. `filter stats top` viser den første byte af node-ID'erne bag flest
-frasorteringer. Mange noder deler den byte.
-`filter stats air` viser den sendetid, din repeater har sparet ved ikke at
-sende disse pakker videre.
+`filter stats <topic>` viser detaljerne for én indstilling. Emnerne er
+`hops`, `rate`, `channel`, `hash`, `malformed`, `advert`, `snr`, `path`,
+`sender`, `text`, `allow` og `age`. `filter stats top` viser den første byte af de node-ID'er,
+der står bag flest frasorterede pakker. Mange noder deler den byte.
+`filter stats air` viser den sendetid, din repeater sparede ved ikke at sende
+disse pakker videre.
 
 Tællerne starter forfra ved 0 efter en genstart og efter `clear stats`.

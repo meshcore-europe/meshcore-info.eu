@@ -1,23 +1,19 @@
 ---
 title: Hvad er MeshCore?
 lead: MeshCore sender tekstbeskeder via radio, fra node til node. Det virker uden internet og uden abonnement.
-description: 'Hvad MeshCore er og ikke er: nodetyper, routing, kryptering og 868 MHz-båndet.'
-eyebrow: MeshCore v1.18.0
+description: MeshCore sender tekstbeskeder via LoRa-radio fra node til node, uden internet eller abonnement. Nodetyper, routing, kryptering og 868 MHz-båndet.
+eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '70b86ac3'
-  seeded: '2026-11-11'
-  fields: {title: '06eda66b', lead: 'c0174569', description: 'c2255f49', eyebrow: '8610c822'}
-  sections: ['aa768ac3', '9e1e2d85', '0a55792c', 'c3de803d', '493b444f', '429f699c', 'f8008f48', 'd516c212', '0894fe81']
-  blocks: ['c3c9c568', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', 'd1df283f', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', 'd5a92bbf', 'b44d4637', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', '5d796ffb', '1a490368', 'f0dd237f', '053d85bc', '02f1fe2f', 'e6b5b258']
+  source_hash: 'd21293b4'
+  seeded: '2026-12-12'
+  fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
-MeshCore er gratis software til små LoRa-radioer. LoRa er en radioteknik,
-der sender små mængder data langt med meget lidt strøm. En radio med MeshCore
-kaldes en *node*. Du parrer den med appen på din telefon eller bærbare, eller
-bruger dens egen skærm og tastatur. Så kan du sende tekst til folk, der er
-kilometer væk. Der er ingen mast, router eller udbyder imellem.
+MeshCore er gratis software til små LoRa-radioer. LoRa er en radioteknik, der sender små mængder data over lange afstande med meget lidt strøm. En radio med MeshCore kaldes en *node*. Når du parrer den med appen på din telefon eller bærbare, eller bruger dens egen skærm og tastatur, sender den tekst til folk kilometer væk. Der er ingen mast, router eller udbyder imellem.
 
 Softwaren er open source. Den udvikles på
 [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore) under
@@ -67,7 +63,7 @@ fællesskabet. Mesh-nettet rækker så langt, som deres repeatere gør.
 
 ## De 3 slags noder {#roles}
 
-Du vælger nodens type, når du flasher den. Din første node er en companion.
+Du vælger, hvilken slags node det er, når du flasher den. Din første node er en companion.
 
 **Companion.** Din egen radio. Du parrer den med MeshCore-appen på din telefon
 eller bærbare via Bluetooth eller USB. Nogle har deres egen skærm og tastatur.
@@ -94,16 +90,24 @@ pakke med dens navn og, hvis du vil, dens position. En person dukker op i dine
 kontakter, når en af deres adverts har nået dig, eller når du scanner deres
 QR-kode. I appen er der en knap, så du kan sende din egen.
 
-Din første besked til en kontakt sendes som et *flood*. Hver repeater, der hører
-den, sender den videre én gang og tilføjer sit eget korte ID undervejs. Svaret
-bringer listen med ID'er tilbage. Herefter følger dine beskeder til den kontakt
-den registrerede sti, og kun repeaterne på den sender. Hvis stien bryder
-sammen, sender appen et flood igen.
+Din første besked til en kontakt sendes ud som en *flood*. Hver repeater, der
+hører den, sender den videre én gang og tilføjer sit eget korte ID undervejs.
+Svaret tager listen med ID'er med tilbage. Fra da af følger dine beskeder til den
+kontakt den registrerede rute, og kun repeaterne på ruten sender. Når ruten
+bryder sammen, sender appen en flood igen. Hver retning har sin egen rute, så
+dine beskeder og svarene kan gå via forskellige repeatere.
 
-Beskeder til en kanal har ikke én bestemt adresse, så de sendes altid som flood.
-Repeatere husker, hvad de for nylig har sendt videre, og smider kopier væk, der
-kommer igen ad en anden sti. En besked kan krydse op til 64 repeatere, eller 32,
-hvor presettet bruger ID'er på 2 bytes.
+Modtageren bekræfter hver direkte besked. Ved en første besked følger bekræftelsen med ruten og sendes tilbage som flood. Derefter følger den ruten tilbage. Din app markerer først en besked som kommet frem, når bekræftelsen når frem til dig. Den anden person kan altså have læst den, mens din app stadig venter. I så fald gik bekræftelsen tabt, eller signalet tilbage var for svagt.
+
+Adverts spiller ingen rolle i routingen. Repeatere sender floods videre og følger ruter
+uden at have hørt en eneste advert. En advert, eller en QR-kode, tilføjer dig kun
+til en andens kontakter. Den anden skal bruge din offentlige nøgle for at sende dig en direkte besked.
+
+Beskeder til en kanal har ingen enkelt adresse, så de går altid ud som flood. Ingen bekræfter dem: du kan ikke se, hvem der har modtaget en, og en node uden for rækkevidde går glip af den for altid. Kun en [room server](#roles) gemmer indlæg til senere.
+
+Repeatere husker, hvad de for nylig har sendt videre, og kasserer kopier,
+der kommer igen ad en anden rute. En besked kan passere op til 64 repeatere,
+eller 32, hvor forudindstillingen bruger ID'er på 2 bytes.
 
 ## Kryptering og privatliv {#encryption}
 
@@ -119,6 +123,10 @@ af, hvem der har nøglen:
   kender navnet, kan deltage, så betragt dem også som offentlige.
 - **Private kanaler** bruger en tilfældig nøgle, som du selv deler, for
   eksempel som en QR-kode.
+
+Afsenderens navn i en kanalbesked er almindelig tekst. Intet kontrollerer det, så
+alle med nøglen kan skrive under et hvilket som helst navn. En direkte besked er
+signeret med afsenderens nøgle, så der ved du, hvem der skrev den.
 
 Adverts er signerede, men ikke krypterede. Alle inden for rækkevidde kan se din
 nodes navn og dens position, hvis du deler den. Vælg et navn, der ikke siger
@@ -140,21 +148,28 @@ hinanden. Nogle lande og regioner bruger en variant. Din
 ## Hvad folk bruger det til {#uses}
 
 - At holde kontakten på vandreture, til søs og på festivaler, hvor mobilnettet
-  er overbelastet eller mangler.
+  er overbelastet eller mangler. Det virker også
+  [uden en repeater](/guides/without-a-repeater/).
 - En reservekanal for familie eller naboer, når strømmen eller mobilnettet
-  svigter.
-- En reserve for lokale myndigheder, når deres sædvanlige net svigter.
+  svigter. Den 28. april 2025 mistede Spanien og Portugal strømmen, nogle steder
+  i op til 20 timer.
+- En reserve for lokale myndigheder, når deres sædvanlige net svigter. I
+  Amsterdam testede [Waag og kommunen](https://waag.org/en/project/nodenet/)
+  det fra december 2025 til maj 2026 med 30 MeshCore-noder, som
+  beboerne havde derhjemme.
+  I Drenthe satte [sikkerhedsregionen og 2 virksomheder](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) en
+  repeater op på tv-tårnet ved Hoogersmilde for at teste det.
 - Lokal chat på radioer, som folk selv ejer.
-- At holde et eftersøgnings- og redningshold i kontakt, hvor der ikke er
-  mobilnet. MeshCore SAR, en app fra fællesskabet på [Projekter](/projects/),
-  tilføjer kort og delte positioner.
+- At holde et eftersøgnings- og redningshold i kontakt, hvor der ikke er mobilnet.
+  MeshCore SAR, en app fra fællesskabet under [Projekter](/projects/), tilføjer kort og
+  delte positioner.
 - At tjekke et fjerntliggende sted hjemmefra. Repeatere og sensornoder melder
   deres batterispænding og andre målinger, når du spørger.
 - At holde øje med en sensor. En sensornode kører MeshCores firmware til
   målinger. Den gemmer en historik over sin batterispænding. Log ind som admin,
-  så advarer den dig, når batteriet er ved at løbe tørt. Advarsler for andre
+  så giver den dig besked, når batteriet er ved at være fladt. Advarsler for andre
   målinger tilføjer du med din egen kode.
-- At tænde og slukke noget langt væk, for eksempel en pumpe. Det tilføjer du
+- At tænde eller slukke noget langt væk, for eksempel en pumpe. Det tilføjer du
   til sensorfirmwaren med din egen kode.
 - At eksperimentere med radio, antenner, solenergi og open source-software.
 
@@ -162,34 +177,33 @@ Nogle myndigheder bygger eller tester en backup på MeshCore. Vi tjekkede
 disse eksempler i november 2026.
 
 - Cyklonen Gabrielle afbrød al kommunikation i Tairāwhiti, New Zealand. I
-  september 2025 udpegede regionens beredskab MeshCore som
-  [en af mindst 6 reserveløsninger til kommunikation](https://www.scoop.co.nz/stories/AK2509/S00669.htm).
-  Beredskabet var også i gang med at bygge repeatere på solenergi som rygraden.
-- Den tyske landkreds Bad Kissingen
+  september 2025 nævnte regionens beredskab MeshCore som
+  [en af mindst 6 reserveformer for kommunikation](https://www.scoop.co.nz/stories/AK2509/S00669.htm).
+  Beredskabet byggede også soldrevne repeatere som rygrad.
+- Den tyske kreds Bad Kissingen
   [bygger et tekstnet på MeshCore](https://www.landkreis-badkissingen.de/wirtschaft/digitalisierung/kommunikationsnetze/index.html)
-  til myndigheder, beredskab og kritiske steder. Brandstationerne kobles på
-  først.
-- Byrådet i Hilversum i Nederlandene
+  til myndigheder, redningstjenester og kritiske steder. Brandstationerne
+  kommer på først.
+- Byrådet i Hilversum i Holland
   [stemte 34 mod 1 for et forsøg](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien)
   med en repeater i rådhustårnet. Kommunen
-  [evaluerer det i efteråret 2027](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/).
-- To nederlandske sikkerhedsregioner, som organiserer indsatsen ved en krise,
+  [evaluerer forsøget i efteråret 2027](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/).
+- 2 hollandske sikkerhedsregioner, som organiserer indsatsen ved en krise,
   eksperimenterer med MeshCore:
-  [Syd-Limburg](https://nos.nl/nieuwsuur/artikel/2607176-communicatie-hulpdiensten-valt-uit-bij-lange-stroomstoring-oplossing-niet-in-zicht)
+  [Sydlimburg](https://nos.nl/nieuwsuur/artikel/2607176-communicatie-hulpdiensten-valt-uit-bij-lange-stroomstoring-oplossing-niet-in-zicht)
   og [Drenthe](https://www.rtvdrenthe.nl/nieuws/18438486/hackerspace-drenthe-werkt-aan-een-noodnetwerk-voor-de-provincie).
-  Drenthe mener, at det er for tidligt at sige, hvordan eller hvornår regionen
-  kan bruge det.
-- I Dalfsen, også i Nederlandene,
-  [driver frivillige et pilotprojekt sammen med kommunerne](https://noodnetoverijssel.nl/).
-  De bruger først taleradio og MeshCore som andet lag til tekst.
+  Ifølge Drenthe er det for tidligt at sige, hvordan eller hvornår regionen kan bruge det.
+- I Dalfsen, også i Holland, kører frivillige
+  [et pilotprojekt sammen med kommunerne](https://noodnetoverijssel.nl/).
+  De bruger taleradio som første lag og MeshCore som et andet lag til tekst.
 
 Om meshet omkring dig virker i en nødsituation, ved ingen.
 
 ## Hvor dataene kommer fra {#data}
 
-Søgningen på siden med [lokale grupper](/community/) finder et sted ud fra en
-kopi af de gratis lister over steder og postnumre fra
-[GeoNames](https://www.geonames.org/), under licensen
+Søgningen på siden [lokale grupper](/community/) slår steder op i en kopi af
+de gratis lister over stednavne og postnumre fra [GeoNames](https://www.geonames.org/),
+under licensen
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Kopien ligger på
-denne hjemmeside. Din søgning forlader aldrig din enhed, og der går ingen
-forespørgsel til GeoNames.
+dette websted. Din søgning forlader aldrig din enhed, og der går ingen forespørgsel til
+GeoNames.

@@ -2,19 +2,18 @@
 title: Comença
 lead: D'una placa nova al teu primer missatge a la mesh. Necessites una placa LoRa, un ordinador amb Chrome o Edge, i un telèfon o un portàtil per a l'app.
 description: Flasheja MeshCore des del navegador, vincula l'app, tria el preset de ràdio de la teva zona, envia el primer missatge i entra al canal local.
-eyebrow: 6 passos · MeshCore v1.18.0
+eyebrow: 6 passos · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '0490a311'
-  seeded: '2026-11-04'
-  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '4fa6fe1e'}
-  sections: ['16c3728c', '5b6d136a', 'df7a1665', '6da9fd7a', 'cb5fb72e', 'a1cf8b26', '1741ed35', '66d00206']
-  blocks: ['16c3728c', '2a70a7ed', '6f8e6f5f', '16c11d47', 'e90b7859', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', 'ae20cb8e', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '53276869', 'f25b16fa', '7c893ae2', '7f5927b4', '26e13713', '39a142cf', 'a786620c', '216897fa', '2d222782', 'a9755900', 'f081b357']
+  source_hash: '13b8196a'
+  seeded: '2026-12-12'
+  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '5e491269'}
+  sections: ['184d22f8', 'c5d171d2', 'df7a1665', '9031b58d', 'cb5fb72e', 'a1cf8b26', 'b5081d3f', '1890977a']
+  blocks: ['184d22f8', '2a70a7ed', '6f8e6f5f', '16c11d47', '4b1b3466', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', '83302cd7', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '2d51322a', 'f25b16fa', '7c893ae2', '7f5927b4', '237d5276', '39a142cf', 'a786620c', '216897fa', 'c28003fc', 'a9755900', 'f081b357']
 ---
 
-Aquests passos corresponen al firmware MeshCore v1.18.0 i a les eines oficials
-d'octubre de 2026. Els noms dels menús de l'app poden variar una mica segons la versió.
+Aquests passos es basen en el firmware 1.19.0 de MeshCore i en les eines oficials tal com estaven l'octubre de 2026. Els noms dels menús de l'app poden canviar una mica d'una versió a una altra.
 
 ## 1. Tria un dispositiu {#device}
 
@@ -26,7 +25,7 @@ També en pots triar un amb pantalla i teclat propis, que funciona tot sol.
 Agafa la versió de 868 MHz. L'antena inclosa ja fa el fet; a la
 [guia d'antenes](/guides/antenna/) veuràs com comprovar-ne una.
 
-La teva placa ara funciona amb Meshtastic? Si hi instal·les MeshCore, el substitueix, i l'un no es comunica amb l'altre.
+La teva placa funciona ara amb Meshtastic? Si hi carregues MeshCore, el substitueix, i els dos no es poden comunicar entre si.
 
 {{< callout type="warning" >}}
 Connecta l'antena abans d'encendre la ràdio. Si una ràdio LoRa transmet sense
@@ -51,9 +50,10 @@ la clau privada del companion des de l'app i importa-la després.
 ## 3. Instal·la l'app {#app}
 
 L'app oficial de MeshCore està disponible per a Android, iOS, Windows i macOS;
-a [meshcore.io](https://meshcore.io) trobaràs l'enllaç a cada versió. També hi ha
-una app web a [app.meshcore.nz](https://app.meshcore.nz), que funciona amb Chrome
-o Edge en un ordinador.
+[meshcore.io](https://meshcore.io) enllaça totes les versions. També hi ha una
+app web a [app.meshcore.nz](https://app.meshcore.nz) que funciona amb Chrome o
+Edge en un ordinador. A [Apps de MeshCore](/apps/) trobaràs totes les versions i
+quant costa cadascuna.
 
 ## 4. Vincula el node {#pair}
 
@@ -86,16 +86,16 @@ preset nou no necessita cap actualització de l'app.
 
 ## 6. Saluda {#hello}
 
-1. **Anuncia't.** Envia un *anunci* des de l'app. Un anunci d'«inundació»
-   passa pels repetidors (nodes que retransmeten els missatges), i així tothom
-   de la malla et pot afegir.
+1. **Anuncia't.** Envia un *anunci* des de l'app. Un anunci per "inundació"
+   passa pels repetidors (nodes que retransmeten els missatges), i
+   així tothom de la malla et pot afegir.
    Els companions no s'anuncien mai automàticament.
-2. **Troba altra gent.** Les persones apareixen als teus contactes quan
-   t'arriben els seus anuncis. Per defecte, els repetidors envien un anunci
-   d'inundació cada 47 hores, així que la teva llista pot trigar 2 dies a omplir-se.
+2. **Troba altres persones.** La gent apareix als teus contactes quan els seus
+   anuncis t'arriben. Per defecte, els repetidors envien un anunci per inundació
+   cada 47 hores, així que la teva llista pot trigar 2 dies a omplir-se.
 3. **Envia un missatge.** Obre un contacte i escriu. El primer missatge inunda
-   la xarxa. El destinatari et retorna la ruta que ha seguit, i els missatges
-   següents segueixen aquesta ruta.
+   la malla. El receptor et retorna la ruta que ha fet, i els missatges
+   següents van per aquesta ruta.
 4. **Uneix-te a canals.** El canal **Public** ja està configurat. Tot el que hi
    escriguis arriba a tothom de la malla. Afegeix el *canal hashtag* de la teva
    regió (un nom que comença per `#`) escrivint-ne el nom. El teu
@@ -114,9 +114,9 @@ Elimina el dispositiu de la configuració de Bluetooth del telèfon, reinicia el
 Bluetooth i torna a vincular-lo amb el PIN de la pantalla o amb `123456`.
 
 **No apareix ningú als meus contactes.**
-Comprova que el preset coincideixi amb el de la teva zona. Envia un advert flood. Si
-no tens cap repetidor a l'abast, només sentiràs les ràdios properes; a la
-[pàgina del mapa](/map/) pots veure on són els repetidors.
+Comprova que el teu preset coincideix amb el de la teva zona. Envia un anunci per
+inundació. Si no tens cap repetidor a l'abast, només sentiràs les ràdios properes;
+la [pàgina del mapa](/map/) mostra on són els repetidors.
 
 **Un contacte mostra "last seen" de fa dies tot i que està actiu.**
 Un dels dos nodes té l'hora malament. Un companion agafa l'hora del telèfon; als
@@ -137,11 +137,11 @@ regions tenen els repetidors del teu voltant, i comprova
 [la configuració de la teva zona](/guides/settings/#traffic).
 
 **L'app ja no es connecta al teu companion.**
-Algunes plaques tenen un botó d'usuari, com ara algunes plaques RAK i el Heltec T114.
-Mantén-lo premut en els primers 8 segons després que la placa arrenqui. El
+Algunes plaques tenen un botó d'usuari, com ara algunes plaques RAK i la Heltec T114.
+Mantén-lo premut dins dels primers 8 segons després que arrenqui la placa. El
 companion obre una consola de rescat per USB. A la consola de
-[flasher.meshcore.io](https://flasher.meshcore.io), `set pin <pin>` defineix un PIN
-de Bluetooth nou i `erase` esborra el dispositiu.
+[flasher.meshcore.io](https://flasher.meshcore.io), `set pin <pin>` defineix un
+PIN de Bluetooth nou i `erase` esborra el dispositiu.
 
 **El flasher no pot obrir el port sèrie a Linux.**
 El teu usuari necessita accés al port, per exemple amb

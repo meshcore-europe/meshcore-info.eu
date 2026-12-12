@@ -6,11 +6,11 @@ eyebrow: Companion og repeater · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-12'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 Høyde, en avstemt antenne og en kort kabel gir mer rekkevidde enn noen
@@ -25,9 +25,9 @@ Skru fast antennen før du slår på radioen. En LoRa-radio som sender uten
 antenne, kan skade sin egen brikke.
 {{< /callout >}}
 
-Antennen som fulgte med kortet ditt, gjør jobben. Skru den fast, hold noden
-loddrett og begynn å sende meldinger. En bedre antenne på en companion-enhet
-gir lite. En repeater innen rekkevidde gir mye.
+Antennen som fulgte med kortet ditt, gjør jobben. Fest den, hold
+noden loddrett og begynn å sende meldinger. En bedre antenne på en
+companion gir lite; en repeater innen rekkevidde gir mye.
 
 Kjøp en egen piskantenne bare når den medfølgende er ødelagt eller mangler.
 Ikke alle piskantenner som selges for 868 MHz, er avstemt for den
@@ -68,10 +68,10 @@ monterer den.
 
 ## Forsterkning og strålen {#gain}
 
-Forsterkning gir ikke mer effekt. Antennen tar signalet som ville gått opp
-og ned, og sender det langs horisonten. Det er som en lommelykt du
-fokuserer: samme batteri, men en lengre og smalere stråle. En dipol og en
-kollineær antenne fra samme produsent viser dette:
+Forsterkning gir ikke mer effekt. Den tar signalet som ville gått opp og
+ned, og sender det langs horisonten. Det er som en lommelykt du fokuserer:
+samme batteri, en lengre og smalere stråle. En dipol og en kollineær antenne
+fra samme produsent viser det:
 
 | Antenne | Forsterkning | Vertikal strålebredde |
 |---|---|---|
@@ -95,11 +95,11 @@ Forsterkning måles mot en referanse. dBi sammenligner med en ideell antenne
 som sender likt i alle retninger. dBd sammenligner med en halvbølgedipol,
 som selv har 2.15 dBi: selv den enkleste antennen sender ingenting rett opp
 eller ned. En lengre dipol, på 1.25 bølgelengder, når 5.2 dBi. En kollineær
-antenne stabler i stedet halvbølgeelementer oppå hverandre: jo flere den
-stabler, desto høyere forsterkning. Klemmer du det samme signalet inn i
-halve rommet, blir det dobbelt så sterkt der: 3 dB. Inn i en fjerdedel blir
-det 4 ganger så sterkt: 6 dB. Produsentene oppgir forsterkning i dBi. Den
-lovlige grensen regnes i dBd, se [Innenfor den lovlige grensen](#legal).
+antenne stabler i stedet halvbølgeelementer over hverandre: jo flere den
+stabler, desto høyere forsterkning. Klem det samme signalet sammen i halve
+rommet, så blir det dobbelt så sterkt der: 3 dB. I en fjerdedel blir det 4 ganger
+så sterkt: 6 dB. Produsentene oppgir forsterkning i dBi; den lovlige grensen
+regnes i dBd, se [Innenfor den lovlige grensen](#legal).
 
 ### Hvilken forsterkning passer for stedet ditt {#choose-gain}
 
@@ -129,11 +129,11 @@ forsterkningen den kom med, best.
 ## Hvorfor loddrett {#vertical}
 
 Antenner hører hverandre best når de peker samme vei. Tapet øker med
-vinkelen mellom dem: 45 grader koster 3 dB, halve signalet ditt. Ved 90
-grader, en liggende antenne mot en stående, kommer det i teorien ingenting
-fram. Meshet står loddrett, så det gjør antennen din også. Dette gjelder
-også en companion-enhet på et skrivebord: Legger du den flat, hører alle
-nodene rundt deg mindre.
+vinkelen mellom dem: 45 grader koster 3 dB, halve signalet ditt. Ved
+90 grader, en liggende antenne mot en stående, kommer det i teorien ingenting
+fram. Meshet står loddrett, og det skal antennen din også. Det samme gjelder
+en companion-enhet på skrivebordet: legger du den flatt, hører alle noder
+rundt deg mindre.
 
 ## Kontakter {#connectors}
 
@@ -199,20 +199,19 @@ omfatte frekvensen til forhåndsinnstillingen din.
 ## Montering {#mounting}
 
 - **Over takkanten.** Antennen trenger fri sikt i alle retninger den skal
-  dekke. Selv noen få meter over takene rundt hjelper. [Velg et
-  sted](/repeater-guide/#site) i repeaterguiden viser hvordan du sjekker
-  sikten.
+  dekke. Selv noen få meter over takene rundt hjelper. [Velg et sted](/repeater-guide/#site)
+  i repeater-guiden viser hvordan du sjekker sikten.
 - **Unna metall.** Takrenner, master, andre antenner og metalltak ved siden
-  av antennen endrer strålingsmønsteret og avstemmingen. Monter den på
-  toppen av masten, ikke ved siden av.
-- **Loddrett.** Bruk et vater, se [Hvorfor loddrett](#vertical).
-- **Dryppsløyfe.** La kabelen henge ned under kontakten før den går opp
-  eller inn. Da drypper vannet av i stedet for å renne inn i skjøten.
-- **Tett alle utendørs kontakter.** Vann i en kontakt øker tapet og får
+  av antennen endrer strålingsdiagrammet og avstemmingen. Monter den på toppen av
+  masten, ikke ved siden av den.
+- **Loddrett.** Bruk et vater; se [Hvorfor loddrett](#vertical).
+- **Dryppsløyfe.** La kabelen henge under kontakten før den går opp eller
+  inn. Da drypper vannet av og renner ikke inn i skjøten.
+- **Tett hver utendørs kontakt.** Vann i en kontakt øker tapet og får
   pinnen til å korrodere. Tett den mot regn og sjekk tetningen hvert år.
-- **Lyn.** En antenne på et tak er et mål. En gassutladningsavleder i
-  kabelen løser ut ved et spenningsstøt og leder det til jord. Følg
-  [Maskinvare](/repeater-guide/#hardware) i repeaterguiden og de lokale
+- **Lyn.** En antenne på taket er et mål for lynet. En gassutladningsavleder i
+  kabelen utløses ved en overspenning og leder den til jord. Følg
+  [Maskinvare](/repeater-guide/#hardware) i repeater-guiden og de lokale
   reglene for jording.
 
 ## Innenfor den lovlige grensen {#legal}

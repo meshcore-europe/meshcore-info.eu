@@ -5,11 +5,11 @@ description: Gjør en ESP32-repeater om til en MeshCore-observer med DMC-observe
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7b9a9320'
-  seeded: '2026-10-31'
+  source_hash: '81677637'
+  seeded: '2026-12-12'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '0ccd4a85', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '602a1021']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', '49ad02ce', '19b33688', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', 'f6131e02', '99dc83fb']
+  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 En observer er en node som også rapporterer det den hører, over MQTT via
@@ -28,17 +28,18 @@ hentet fra kildekoden til firmwaren, bygg `32dd8ad` fra 19. oktober 2026.
 
 ## Dette trenger du {#need}
 
-- Et ESP32-kort med Wi-Fi, for eksempel en Heltec V3 eller V4, en LilyGo T3S3
-  eller en Xiao S3. I [releasen](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
-  finner du alle kortene. nRF52-kort som RAK4631 har ikke Wi-Fi.
-- Et Wi-Fi-nett på 2.4 GHz der kortet står.
-- En USB-kabel for data, og Chrome, Edge eller Opera på datamaskinen din.
-- Flyplasskoden nærmest noden din, 3 bokstaver som `AMS` eller `BRU`.
-  Med den vet brokerne (serverne som tar imot rapportene dine) hvilket område
-  observeren din er i.
+- Et ESP32-kort med Wi-Fi, for eksempel en Heltec V3 eller V4, en LilyGo T3S3 eller en
+  Xiao S3. [Utgivelsen](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
+  lister opp alle kortene. nRF52-kort, som RAK4631, har ikke Wi-Fi.
+- Et 2.4 GHz Wi-Fi-nettverk der kortet står.
+- En USB-datakabel, og Chrome, Edge eller Opera på datamaskinen din.
+- Flyplasskoden nærmest noden din, 3 bokstaver, for eksempel `AMS` eller `BRU`.
+  Den forteller meglerne (serverne som tar imot rapportene dine) hvilket område
+  observatøren din er i. Koden endrer ikke hvilke meldinger noden din sender videre.
+  Det gjør [regioner](/guides/settings/#traffic).
 
-Har du ikke Wi-Fi der repeateren står, men en datamaskin ved siden av?
-[Lag en bridge-konfigurasjon](/guides/mctomqtt/) i stedet.
+Har du ikke Wi-Fi der repeateren din står, men en datamaskin ved siden av?
+[Lag en brokonfigurasjon](/guides/mctomqtt/) i stedet.
 
 ## Flash firmwaren {#flash}
 
@@ -136,10 +137,9 @@ Skriv `get mqtt.status`. Du ser statusen for hver plass:
 
 - `ok`: tilkoblet.
 - `wait`: plassen mangler en innstilling, for eksempel flyplasskoden.
-- `disc`: ikke tilkoblet ennå. Sjekk Wi-Fi med `get wifi.status`.
-- `fail`: plassen har feilet 7 ganger på rad, over omtrent 20 minutter, og
-  prøver nå én gang hvert 30. minutt. Sjekk adressen og innloggingen til
-  brokeren.
+- `disc`: ikke tilkoblet ennå. Sjekk Wi-Fi-nettet ditt med `get wifi.status`.
+- `fail`: plassen feilet 7 ganger på rad i løpet av omtrent 20 minutter, og
+  prøver nå én gang hvert 30. minutt. Sjekk adressen og innloggingen til brokeren.
 - `inactive`: kortet har ikke rom for denne plassen. Se
   [Broker-plasser](#brokers).
 
