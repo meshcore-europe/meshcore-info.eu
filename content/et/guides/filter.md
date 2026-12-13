@@ -5,29 +5,30 @@ description: 'DMC kordaja püsivara pakettfilter: mida see ära viskab, valmis s
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b07d39a8'
-  seeded: '2026-11-02'
+  source_hash: '55824168'
+  seeded: '2026-12-13'
   fields: {title: '20a3ef1f', lead: 'd948682d', description: 'a8c57a9f'}
-  sections: ['d06c9ddd', 'b1d9a8d1', '2dd3448d', 'ee64176e', 'a3cb880e', '09b568f0', 'a1a4fb68', '95fe64ae', 'dbac19c3', '05123b18', '3fa1bb28', 'e98b2285']
-  blocks: ['b6231504', 'c66e4d9a', 'c0502fb4', 'fa699506', 'f7008037', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '119fc5b9', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', 'f553d783', '1a83fda3', 'b6f87585', '64e2bbfa', 'dc79ca3a', '6ed9acff', 'd3701ccc', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', 'c7b214c1', 'e8da9f3e', '0742c6c4', '7f2f59ae', '2789fc6d', 'ae920329', '7dd6f173', 'e1ca9ac7', 'ac11c47b', 'ec7913ae']
+  sections: ['fe2409ef', '70a2e770', '2dd3448d', '05a62d20', 'a3cb880e', '09b568f0', 'a1a4fb68', '2895401e', 'e4a21f52', '0e401ce5', '7a1ae9b4', '7808ed96']
+  blocks: ['1731966e', 'e01bba5d', 'c0502fb4', 'fa699506', 'efb8021c', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '9556c44f', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', '6684b55e', 'b0047a6f', '1a83fda3', 'b6f87585', '64e2bbfa', '27ce4437', '18957994', '90b74594', '61f2e253', '6ed9acff', '8a076465', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', '0ac58cac', 'e8da9f3e', '902534f1', '55086c8e', 'affc1090', 'b082701f', 'ae920329', '7dd6f173', 'e1ca9ac7', 'a625650b', 'ec7913ae']
 ---
 
-Kordaja (sõlm, mis saadab sõnumeid edasi) kordab kõike, mida kuuleb.
-Koormatud mesh-võrgus on selle hulgas ka rämpsu. Mõni bott postitab iga minut. Mõni sõlm saadab
-iga paari minuti tagant uuesti oma kuulutuse, tervituse, mille järgi teised selle üles leiavad.
-Kohale jõuab sõnumeid, mis on läbinud pool riiki. Iga kordus võtab eetriaega
-kõigilt sinu ümber. Pakettfiltriga viskab sinu kordaja sellise liikluse ära
-ega saada seda edasi. Et kõigepealt teada saada, mis sinu mesh-võrku üle ujutab ja mis peale filtri veel aitab,
-loe lehte [Tee mesh-võrk vastupidavaks](/guides/resilient/).
+Repiiter (sõlm, mis sõnumeid edasi saadab) kordab kõike, mida ta kuuleb.
+Koormatud võrgus on selle hulgas ka rämpsu. Üks bot postitab iga minut. Üks sõlm saadab
+iga paari minuti järel uuesti oma kuulutuse, tervituse, mille abil teised ta leiavad.
+Kohale jõuavad sõnumid, mis on läbinud pool riiki. Iga kordamine võtab
+eetriaega kõigilt su ümbruses. Paketifilter laseb su repiitril selle liikluse
+maha visata, selle asemel et seda edasi saata. Kui tahad kõigepealt teada, mis su võrku
+üle ujutab ja mis peale filtri veel aitab, vaata juhendit
+[Tee võrk vastupidavaks](/guides/resilient/).
 
 {{< callout type="warning" >}}
-Pakettfilter kuulub **DMC kordaja püsivara** juurde, see on
-[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore) kordajaversioon. Tavalises
-MeshCore'is pakettfiltrit ei ole. Seal on `region denyf *` ja
-`set flood.max.unscoped`, need leiad lehelt [CLI-käsud](/guides/cli/). See
-juhend põhineb 19. oktoobri 2026 arendusversioonil 1.18.0 `ecfb2d4`. Stabiilses
-versioonis 1.17.1 on ainult hüpete, kiiruse, kanali, räsi ja vigaste pakettide filtrid.
-Dry-run-režiimi selles samuti ei ole.
+Paketifilter on osa **DMC repiitri püsivarast**, mis on
+[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore) repiitri versioon.
+Tavalisel MeshCore'il paketifiltrit pole. Seal on käsud `region denyf *` ja
+`set flood.max.unscoped`, need leiad lehelt [CLI käsud](/guides/cli/). See
+juhend põhineb 5. detsembri 2026 arendusversioonil 1.19.0.1 (`99e4f96`).
+Stabiilses versioonis 1.19.0 pole käske `filter snr` ja `filter allow`. Seal ei saa
+ka privaatseid kanaleid jälgimisnimekirja panna.
 {{< /callout >}}
 
 ## Mida filter teeb {#what}
@@ -37,14 +38,17 @@ need igale levialas olevale sõlmele). See ei puuduta kunagi seda, mida sinu kor
 ega pakette, mis liiguvad tuntud teed pidi ühele sõlmele. Otsesõnumid ja
 päringud sinu enda kontaktidele ja kontaktidelt pääsevad samuti läbi. Filter saab ära visata:
 
-- paketid, mis on juba läbinud nii palju kordajaid (hüppeid), kui sa lubad, iga
-  paketitüübi kohta eraldi;
-- ühe tüübi paketid, mida on minutis rohkem, kui sa lubad;
-- kuulutuse sõlmelt, mis on viimastel tundidel juba kuulutuse saatnud;
-- sõnumid kanalil, mille sa blokeerid;
-- kõik, mis on tulnud läbi ühe sinu blokeeritud kordaja;
-- grupisõnumid ühelt saatjalt või ühe kindla sõnaga, kas kõik või ainult osa neist;
-- grupisõnumid, mis on katki või vanemad, kui sa lubad.
+- pakette, mis on juba läbinud nii palju repiitreid (hüppeid), kui sa lubad,
+  iga paketitüübi jaoks eraldi;
+- ühte tüüpi pakette rohkem, kui sa minutis lubad;
+- kuulutust sõlmelt, mis on viimastel tundidel juba ühe saatnud;
+- üleujutusi, mida su repiiter kuulis liiga nõrgalt, et neil oleks tähtsust;
+- sõnumeid kanalil, mille sa blokeerid;
+- kõike, mis tuli ühe repiitri kaudu, mille sa blokeerid;
+- grupisõnumeid ühelt saatjalt või ühe sõna või mustriga, kas kõiki või
+  ainult osa neist;
+- grupisõnumeid, mis on vigased või mille kuupäev on minevikus või tulevikus
+  kaugemal, kui sa lubad.
 
 Filter on **väljas**, kuni sa selle sisse lülitad. Seadistad seda käskudega. Sisesta
 need USB kaudu selle saidi [jadakonsoolis](/firmware/console/). Või
@@ -59,8 +63,7 @@ kirjeldatud vaatleja püsivaras on sama filter.
 
 ## Proovi kõigepealt {#dryrun}
 
-Dry-run-režiimis loeb filter kokku iga paketi, mille ta ära viskaks, kuid saadab selle
-siiski edasi. Nii saad seadistuse paika panna, enne kui filter midagi ära viskab:
+Dry-run-režiimis loendab filter iga paketi, mille ta ära viskaks, kuid saadab selle siiski edasi. Proovi seadistus nii järele, enne kui see midagi ära viskab:
 
 ```text
 filter on
@@ -122,8 +125,14 @@ taaskäivitust pääseb iga sõlme üks kuulutus läbi. Püsivara enda dokumenta
 filter channel add #bot
 ```
 
-Sinu kordaja kuuleb kanalit endiselt. Teistele kordajatele ja kaasseadmetele (sõlmedele,
-millelt inimesed sõnumeid saadavad) ta seda enam edasi ei saada. Kuni 16 kanalit.
+Su repiiter kuuleb kanalit endiselt. See ei edasta seda enam teistele
+repiitritele ja companion'idele (sõlmedele, millelt inimesed sõnumeid saadavad). Kuni 16 kanalit.
+Kanali nimi algab märgiga `#` või on `Public`.
+
+Kanalitel on 1-baidine räsi, seega on umbes 1 kanalil 256-st sama räsi kui
+`#bot`. Filter kontrollib ka kanali võtit, seega pääsevad need teised kanalid
+ikkagi läbi. `filter channel add hash #bot` blokeerib ainult räsi põhjal
+ja viskab seetõttu ära ka need teised kanalid.
 
 ### Aeglusta ühte saatjat {#sender}
 
@@ -134,15 +143,24 @@ filter watch add #test
 filter sender add Bob 60
 ```
 
-Bobi sõnumid Public-kanalil ja kanalil `#test` lähevad nüüd läbi kord minutis, ülejäänud
-visatakse ära. Filter võrdleb sõnumis olevat nime, nii et saatja pääseb
-sellest nime vahetades mööda.
+Bobi sõnumid kanalil Public ja `#test` pääsevad nüüd läbi kord minutis, ülejäänud
+visatakse ära. Filter võrdleb sõnumis olevat nime, nii et saatja, kes oma nime
+muudab, pääseb sellest mööda.
+
+Liiga palju tabavast reeglist, näiteks `filter sender add *` kõigi jaoks,
+saab ühe saatja välja arvata:
+
+```text
+filter allow add PA1XYZ Public
+```
+
+PA1XYZ pääseb nüüd kanalil Public läbi kõigist saatja- ja tekstireeglitest. Kuni 8 erandit.
+Jäta kanal välja, et erand kehtiks igal kanalil, mida reeglid loevad.
 
 ### Blokeeri üks kordaja ülesvoolus {#path}
 
-Kui rämps tuleb läbi ühe kordaja, blokeeri selle prefiks: ID esimene
-osa kuueteistkümnendsüsteemis (hex). Selleks on vaja arendusversiooni 1.18, versioonis 1.17.1
-teefiltrit ei ole.
+Kui rämps saabub ühe repiitri kaudu, blokeeri selle prefiks: selle ID esimene
+osa kuueteistkümnendsüsteemis (hex).
 
 ```text
 filter path add a1b2
@@ -172,18 +190,20 @@ numbreid koos püsivara nimedega, näiteks `TXT_MSG` ja `GRP_TXT`:
 | Käsk | Mida see teeb | Algväärtus |
 | --- | --- | --- |
 | `filter on` / `filter off` | Lülitab filtri sisse või välja. | väljas |
-| `filter dryrun on` / `off` | Loeb äravisatavad paketid kokku, kuid saadab kõik siiski edasi. | väljas |
-| `filter hops <type> <max>` | Viskab ära selle tüübi paketid, mis on juba läbinud nii palju kordajaid, 0 kuni 64. | grupisõnumitel 32, ülejäänutel 8 |
-| `filter rate <type> <limit> <secs> [soft]` | Laseb tüübist läbi kõige rohkem `limit` paketti `secs` sekundi kohta. Valikuga `soft` väheneb läbilaskmine sujuvalt väärtuselt `soft` väärtuseni `limit`. `0` lülitab piirangu välja. | otse- ja grupisõnumitel 20 paketti 60 s kohta, kuulutustel 10, ülejäänutel 5 |
-| `filter advert <hours>` | Laseb iga sõlme kuulutuse läbi kord nii mitme tunni jooksul, kuni 720. | 0 (väljas) |
-| `filter channel add <#name>` | Lõpetab kanali edasisaatmise. | puudub |
-| `filter path add <hex>` | Viskab ära kõik, mis on tulnud läbi selle prefiksiga kordaja, 2 kuni 8 hex-numbrit. | puudub |
-| `filter sender add <name> [secs] [prob]` | Viskab ära saatja grupisõnumid Public-kanalil ja jälgitavatel kanalitel. `Bot*` sobib iga nimega, mis algab sõnaga Bot. | puudub |
-| `filter text add <word> [secs] [prob]` | Viskab ära grupisõnumid, milles on see sõna, Public-kanalil ja jälgitavatel kanalitel. `^word` sobib ainult sõnumi alguses. | puudub |
-| `filter watch add <#name>` | Laseb saatja- ja tekstireeglitel lugeda ka seda kanalit, kuni 4. Public-kanalit loetakse alati. | Public |
-| `filter malformed on` / `off` | Viskab ära Public-sõnumid, mis on tühjad, katki või mille kuupäev erineb üle nädala (kuupäeva kontroll ootab, kuni kell on seatud). | väljas |
-| `filter age <minutes>` / `off` | Viskab ära sellest vanemad grupisõnumid Public-kanalil ja jälgitavatel kanalitel, 1 kuni 10080. | väljas |
-| `filter hash <bytes>` | Viskab ära paketid, mille tee-ID on sellest lühem, 1 kuni 3. | 1 |
+| `filter dryrun on` / `off` | Loendab äraviskamised, kuid saadab kõik edasi. | väljas |
+| `filter hops <type> <max>` | Viskab ära seda tüüpi paketi, mis on juba läbinud nii mitu repiitrit, 0 kuni 64. | 32 grupisõnumitele, 8 ülejäänutele |
+| `filter rate <type> <limit> <secs> [soft]` | Laseb ühest tüübist läbi kõige rohkem `limit` paketti `secs` sekundi kohta. Kui lisad `soft`, väheneb läbilaskmine järk-järgult `soft` väärtuselt `limit` väärtuseni. `0` lülitab piirangu välja. | 20 / 60 s otse- ja grupisõnumitele, 10 kuulutustele, 5 ülejäänutele |
+| `filter advert <hours>` | Laseb iga sõlme kuulutuse läbi kord nii mitme tunni jooksul, kuni 720. `filter advert clear` unustab, millised sõlmed on juba läbi pääsenud. | 0 (väljas) |
+| `filter snr <dB>` / `off` | Ei saada edasi üleujutust, mille signaali-müra suhe oli sellest madalam, -30 kuni 20. | väljas |
+| `filter channel add <#name>` | Lõpetab kanali edasisaatmise. `filter channel add hash <#name>` blokeerib kõik sama räsiga kanalid. | puudub |
+| `filter path add <hex>` | Viskab ära kõik, mis tuli läbi selle prefiksiga repiitri, 2 kuni 8 kuueteistkümnendnumbrit. | puudub |
+| `filter sender add <name> [secs] [prob]` | Viskab ära ühe saatja grupisõnumid kanalil Public ja jälgitavatel kanalitel. `Bot*` vastab igale nimele, mis algab tähtedega Bot. | puudub |
+| `filter text add <word> [secs] [prob]` | Viskab ära grupisõnumid, mis sisaldavad sõna, kanalil Public ja jälgitavatel kanalitel. `^word` leiab sõna ainult alguses, `word$` ainult lõpus. | puudub |
+| `filter allow add <sender> [channel]` | Laseb saatja mööda kõigist saatja- ja tekstireeglitest, kuni 8. | puudub |
+| `filter watch add <#name>` | Laseb saatja- ja tekstireeglitel lugeda ka seda kanalit, kuni 4. Kanalit Public loetakse alati. `filter watch add <name> <key>` lisab privaatse kanali tema võtme järgi, kuueteistkümnendkujul. | Public |
+| `filter malformed on` / `off` | Viskab ära kanali Public sõnumid, mis on tühjad, katkised või mille kuupäev erineb rohkem kui nädala võrra (kuupäeva kontroll ootab, kuni kell on seatud). | väljas |
+| `filter age <minutes>` / `off` | Viskab ära grupisõnumid, mille kuupäev on sellest kaugemal minevikus või tulevikus, kanalil Public ja jälgitavatel kanalitel, 1 kuni 10080. | väljas |
+| `filter hash <bytes>` | Viskab ära paketid, mille teekonna ID on sellest lühem, 1 kuni 3. | 1 |
 | `filter reset` | Taastab kõigi seadistuste vaikeväärtused. | |
 
 Igal käsul `add` on ka `remove` ja `list`, näiteks `filter channel remove #bot`.
@@ -192,14 +212,22 @@ Saatja- ja tekstireeglites laseb `secs` läbi ühe sõnumi nii mitme sekundi koh
 saatjareeglit ja 8 tekstireeglit. Nimedes ja sõnades eristatakse suur- ja väiketähti. Nimi on kuni
 15 märki, sõna kuni 23 märki.
 
-Need seadistused viskavad ära rohkem, kui võid arvata:
+Nimi või sõna võib olla muster. `[0-9]` vastab ühele numbrile, `{2,4}` kordab
+sellele eelnevat 2 kuni 4 korda ja `a|b` vastab kummalegi. `.{0,6}` vastab
+kuni 6 suvalisele märgile. Seega püüab `Bot[0-9]{2,4}` kinni Bot12, Bot123 ja Bot1234.
+Muster ei saa sisaldada tühikut: repiiter jagab käsu iga tühiku kohalt osadeks.
+Tühiku asemel kasuta `.{1}`, näiteks `buy.{1}now`.
 
-- `filter hash 2` viskab ära peaaegu kogu liikluse. Sõlmed saadavad vaikimisi 1-baidiseid
-  tee-ID-sid.
-- `filter age` usaldab sinu kordaja kella. Sea kell rakenduses käsuga `clock sync`,
-  kontrolli seda käsuga `clock` ja alusta suure varuga: `filter age 60`.
+Need seaded viskavad ära rohkem, kui võiksid arvata:
 
-Kõik seadistused säilivad pärast taaskäivitust.
+- `filter hash 2` viskab ära peaaegu kogu liikluse. Sõlmed saadavad vaikimisi
+  1-baidiseid teekonna ID-sid.
+- `filter age` usaldab su repiiteri kella. Sea see rakendusest käsuga
+  `clock sync`, kontrolli käsuga `clock` ja alusta rohke varuga:
+  `filter age 60`. Repiiter, millele sa ligi ei pääse, võib aja võtta kuuldud
+  kuulutustest käsuga `clock mesh on`.
+
+Iga seadistus jääb alles ka pärast taaskäivitust.
 
 ## Mida filter ära viskas {#stats}
 
@@ -210,10 +238,10 @@ Kõik seadistused säilivad pärast taaskäivitust.
 ```
 
 `filter stats <topic>` näitab ühe seadistuse üksikasju. Teemad on
-`hops`, `rate`, `channel`, `hash`, `malformed`, `advert`, `path`, `sender`,
-`text` ja `age`. `filter stats top` näitab nende sõlme-ID-de esimest baiti, mille taga on
-kõige rohkem äraviskamisi. Sama baiti jagavad paljud sõlmed.
-`filter stats air` näitab eetriaega, mille sinu kordaja säästis, kui ei saatnud neid
-pakette edasi.
+`hops`, `rate`, `channel`, `hash`, `malformed`, `advert`, `snr`, `path`,
+`sender`, `text`, `allow` ja `age`. `filter stats top` näitab nende sõlmede ID esimest baiti,
+mille pakette visati kõige rohkem ära. Seda baiti jagavad paljud sõlmed.
+`filter stats air` näitab eetriaega, mille su repiiter säästis, kui jättis need
+paketid edasi saatmata.
 
 Loendurid alustavad uuesti 0-st pärast taaskäivitust ja pärast käsku `clear stats`.

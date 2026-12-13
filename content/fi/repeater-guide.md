@@ -6,18 +6,14 @@ eyebrow: 868 MHz · enintään 500 mW · ilman lupaa
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd42ee2ac'
-  seeded: '2026-11-21'
+  source_hash: '3c01776d'
+  seeded: '2026-12-13'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['05ee477a', '938c518c', '824ab38e', '662ea23c', '70faf508', 'b9991666', '69d7162f', 'bf712994', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['20ac0371', 'ed2b1adf', '432543ee', '7af42c89', 'd0f7543a', '9ef3580f', '3476aef7', '1bab7bec', 'bbea9a0c', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '957ae975', '98874949', '96d1ebad', 'dbd9fa1f', 'aa06d32b', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', 'e7f16724', 'd2e34ff0', 'bb195cfc', '90338c64', '2b1d995b', '992bed82', '62eb1543', '210f1b66', 'e817b1f7', '63f961dc', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', 'f5cfb426', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', '8aac2b33', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '684c9f4f', 'ede40fa5', 'b295580f', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
-Mesh toimii toistimien varassa. Companionit eli radiot, joilla lähetät viestejä, eivät
-välitä viestejä eteenpäin. Ilman
-toistimia tavoitat siis vain suoralla kantamalla olevat ihmiset. Oikeaan
-paikkaan sijoitettu toistin laajentaa meshiä kaikille lähistöllä oleville. Tämä opas perustuu MeshCore-laiteohjelmiston
-versioon v1.18.0.
+Toistimet kantavat meshiä. Companionit eli radiot, joilta lähetät viestisi, eivät välitä viestejä eteenpäin. Ilman toistimia tavoitat siis vain suoran kantaman päässä olevat ihmiset. Oikeaan paikkaan sijoitettu toistin laajentaa meshiä kaikille lähistöllä oleville. Tämä opas perustuu MeshCore-laiteohjelmiston versioon 1.19.0.
 
 Ennen kuin aloitat, ota yhteyttä [paikalliseen ryhmääsi](/community/). Ryhmä tietää, missä
 kuuluvuus puuttuu, [mitä esiasetusta alueellasi käytetään](/guides/settings/) ja miten toistimet nimetään. Katso
@@ -26,16 +22,30 @@ tai paikallisilla [kanavilla](/guides/channels/).
 
 ## Tarvitsetko toistimen? {#need}
 
-Toistin lähettää eteenpäin jokaisen kuulemansa flood-viestin. Kaikki kantaman sisällä olevat
-toistimet jakavat saman lähetysajan. Jos mesh jo tavoittaa sinut, uusi
-toistin lisää liikennettä eikä kuuluvuutta. Korkealle sijoitettu companion, esimerkiksi ullakon
-ikkunassa tai parvekkeella, voi riittää sinulle.
+Toistin välittää eteenpäin jokaisen kuulemansa flood-viestin, ja kaikki kantaman
+sisällä olevat toistimet jakavat saman lähetysajan. Jos mesh jo tavoittaa sinut,
+yksi toistin lisää tuo liikennettä, ei kuuluvuutta. Korkealle sijoitettu companion,
+ullakon ikkunassa tai parvekkeella, voi olla kaikki mitä tarvitset.
 
 Pystytä toistin sinne, missä kuuluvuus puuttuu:
 
 - [kuuluvuuskartoilla](/map/) ei näy toistinta lähelläsi, tai näkyy vain sellaisia, joita
   companionisi ei kuule;
 - paikallinen ryhmäsi sanoo, että alue tarvitsee toistimen.
+
+Kartta näyttää, missä toistimet ovat. Se ei näytä, tavoittaako companionisi ne.
+Tarkista se ennen kuin päätät:
+
+- **Etsi lähellä olevat solmut.** Tämä MeshCore-sovelluksen työkalu pyytää
+  suoran kantaman päässä olevia toistimia vastaamaan ja näyttää, kuinka hyvin kukin
+  niistä kuulee sinut. Companionissasi pitää olla laiteohjelmiston versio 1.10.0 tai uudempi.
+- **Kävele alueella.** Kierrä alue companion mukanasi, pingaa toistimia ja lähetä
+  testiviestejä. Siellä, missä viestit eivät enää mene perille, kuuluvuutta ei ole.
+- **Seuraa testiviestiä.** Lähetä viesti kanavalle ja etsi se
+  [analysaattorista](/map/). Analysaattori näyttää, mitkä toistimet välittivät viestin eteenpäin.
+
+Vilkkaalla alueella toistimesi kuulee monta muuta toistinta. Silloin pienempi
+[lähetysteho](#erp) voi riittää. Se myös estää toistintasi lisäämästä liikennettä kaukana.
 
 ## Valitse paikka {#site}
 
@@ -44,17 +54,22 @@ näköyhteydellä. Mäet, rakennukset ja tiheä metsä syövät kantamaa paljon 
 kuin muutama lisämilliwatti voittaa takaisin.
 
 - **Mene korkealle.** Katto, masto, korkea rakennus tai mäki kattaa paljon laajemman alueen
-  kuin ikkunalauta. Jo muutama metri ympäröivien kattojen yläpuolella auttaa.
-- **Sijoita antenni avoimeen paikkaan.** Asenna se kattoreunojen yläpuolelle, kauas
+  kuin ikkunalauta. Jo muutama metri ympäröiviä kattoja korkeammalla auttaa.
+  Esimerkkejä löydät [DTIS:n käyttämistä paikoista](https://www.dtis.io/locaties)
+  Alankomaissa: 30 toistinta, 10–208 m korkeudella. Drenthessä toistin
+  on [Hoogersmilden TV-mastossa](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/).
+- **Pidä antennin ympäristö avoimena.** Asenna antenni kattojen reunojen yläpuolelle, etäälle
   metallista, räystäskouruista ja muista antenneista.
-- **Tarkista näkyvyys.** Esimerkiksi [HeyWhatsThat](https://www.heywhatsthat.com/)
-  ja vastaavat työkalut näyttävät, mitä paikasta näkyy. MeshCore-sovellus
-  [laskee, mihin siellä oleva toistin yltää](#check-site).
-- **Jätä vapaata tilaa.** Radioreitti tarvitsee vapaata tilaa myös suoran linjan ympärillä,
-  ei vain itse linjalla. 868 MHz:n taajuudella tilaa tarvitaan noin 20 m 5 km:n reitin
-  keskikohdan ympärillä. 20 km:n reitillä sitä tarvitaan noin 40 m.
-- **Pyydä lupa.** Hanki katon tai maston omistajan suostumus ja sovi, miten
-  pääset toistimelle huoltoa varten.
+- **Tarkista näkymä.** [HeyWhatsThatin](https://www.heywhatsthat.com/) kaltaiset työkalut
+  näyttävät, mitä paikasta näkyy. MeshCore-sovellus
+  [laskee, mihin asti siellä oleva toistin yltää](#check-site).
+- **Jätä tilaa.** Radioreitti tarvitsee vapaata tilaa suoran linjan ympärillä,
+  ei pelkästään itse linjalla. 868 MHz:n taajuudella tilaa tarvitaan noin 20 m 5 km:n reitin
+  keskikohdan ympärillä. 20 km:n matkalla sitä tarvitaan noin 40 m.
+- **Pyydä lupa.** Hanki katon tai maston omistajan suostumus ja sovi,
+  miten pääset toistimen luo huoltoa varten. Lähetä omistajalle
+  [Toistin rakennuksessasi](/guides/host-a-repeater/). Se vastaa omistajan
+  kysymyksiin, ja siinä on lyhyt allekirjoitettava sopimus.
 
 ### Tarkista paikka sovelluksessa {#check-site}
 
@@ -73,8 +88,8 @@ aseta suunnittelemasi korkeus työkalun asetuksissa. Antenna Coverage asettaa ol
 vastaanottavan antennin 1 m:n korkeuteen. Jos radiota ei ole yhdistetty, Line of Sight
 käyttää oletuksena taajuutta 915 MHz: aseta [esiasetuksesi](/guides/settings/) taajuus sen asetuksissa.
 
-Työkalut laskevat tuloksensa korkeustiedoista eivätkä testaa radiotasi. Tarkista puut ja
-uudet rakennukset itse. Vie sitten companion paikalle ja katso, mitkä
+Työkalut laskevat korkeustietojen perusteella eivätkä testaa radiotasi. Tarkista puut ja
+uudet rakennukset itse, vie sitten companion paikan päälle ja katso, mitkä
 toistimet se kuulee.
 
 ![MeshCore-sovelluksen Line of Sight: maanpinta 2 pisteen välillä ja tila, jonka signaali tarvitsee sen yläpuolella](/media/guides/line-of-sight.webp)
@@ -83,22 +98,28 @@ toistimet se kuulee.
 
 ## Laitteisto {#hardware}
 
-- **Piirilevy.** Valitse vähävirtainen nRF52-levy, kuten
-  [Heltec T114](/devices/), RAK WisBlock tai SenseCAP Solar Node. ESP32-levyt
-  kuluttavat enemmän virtaa (laitesivulla niissä on merkintä High). Siksi niitä
-  on vaikea käyttää aurinkovirralla.
-- **Antenni.** Käytä 868 MHz:lle tehtyä antennia pystyasennossa.
-  [Antenniopas](/guides/antenna/) kertoo tyypeistä, liittimistä, kaapelista ja
-  asennuksesta. Antennin vahvistus lasketaan mukaan sallittuun tehorajaan, katso
+- **Piirilevy.** Valitse vähävirtainen nRF52-piirilevy, kuten
+  [Heltec T114](/devices/), RAK WisBlock tai SenseCAP Solar Node. ESP32-piirilevyt
+  kuluttavat enemmän virtaa (laitesivulla ne on merkitty High). Siksi niitä on
+  vaikea käyttää aurinkovoimalla.
+- **Antenni.** Käytä 868 MHz:lle tehtyä antennia ja asenna se pystyyn.
+  [Antenniopas](/guides/antenna/) käsittelee tyypit, liittimet, kaapelin ja
+  asennuksen. Antennin vahvistus lasketaan mukaan sallittuun tehorajaan, katso
   [Lailliset rajat](#legal).
-- **Kaapeli.** Pidä koaksiaalikaapeli lyhyenä tai käytä pienihäviöistä kaapelia. 868 MHz:llä
-  muutama metri ohutta kaapelia voi hukata puolet tehostasi.
-- **Kotelo.** Sääsuojattu kotelo (IP65 tai parempi), jossa on kaapeliläpivienti,
-  tuuletus- tai vedenpoistoreikä kosteuden tiivistymistä vastaan sekä vaalea väri tai aurinkosuoja.
+- **Kaapeli.** Pidä koaksiaalikaapeli lyhyenä tai käytä pienihäviöistä kaapelia. 868 MHz:n
+  taajuudella muutama metri ohutta kaapelia voi hukata puolet tehostasi.
+- **Kotelo.** Valitse sääsuojattu kotelo (IP65 tai parempi), jossa on kaapeliläpivienti
+  ja tuuletus- tai valutusreikä tiivistyvää kosteutta vastaan. Kotelon pitää olla vaalea tai auringolta suojattu.
   Akut kärsivät kuumuudesta, eikä niitä voi ladata pakkasella.
-- **Salama.** Katolla oleva antenni on salaman kohde. Noudata paikallisia
-  maadoitusmääräyksiä tai asenna antenni paikkaan, josta isku ei ulotu rakennuksen
+- **Salama.** Katolla oleva antenni on salaman kohde. Noudata paikallisia maadoitusmääräyksiä
+  tai asenna antenni paikkaan, josta salamanisku ei ulotu rakennuksen
   sähköjohtoihin.
+
+**Katso kokonaisia rakennelmia.** Tšekkiläinen yhteisö listaa
+[toistinrakennelmia](https://meshcore.cz/en:hardware:stavby) osineen,
+hintoineen ja paloriskin arvioineen. Ne ovat esimerkkejä, eikä wiki ole tarkistanut
+niitä. Akut voivat syttyä palamaan: rakenna toistin itse vain, jos osaat
+elektroniikkaa.
 
 ## Virta ja aurinkovirran mitoitus {#power}
 
@@ -125,6 +146,42 @@ käytettävää kapasiteettia 3,7 V:n jännitteellä. Jos PVGIS kertoo, että 1 
 0,5 Wh päivässä joulukuussa, tarvitset vähintään 2 W:n paneelin. 3–5 W:n paneeli
 jättää varaa pilville, lumelle ja vanhenemiselle.
 
+### Kallista paneeli {#panel}
+
+Talven aurinko paistaa matalalta, joten vaakatasossa oleva paneeli kerää vähän valoa. Suuntaa se etelään ja kallista se 60–70°:n kulmaan. Myös lumi liukuu silloin pois nopeammin.
+
+Tämän verran kukin paneelin watti tuottaa keskimääräisenä joulukuun päivänä:
+
+| Paikka | Vaakatasossa | 60° kallistettuna |
+| --- | --- | --- |
+| Rooma | 1,34 Wh | 3,13 Wh |
+| München | 0,71 Wh | 1,85 Wh |
+| Amsterdam | 0,37 Wh | 1,08 Wh |
+| Tukholma | 0,08 Wh | 0,54 Wh |
+| Trondheim | 0,01 Wh | 0,08 Wh |
+| Tromssa | 0 Wh | 0 Wh |
+
+Laskettu PVGIS 5.2:lla etelään suunnatulle paneelille, häviöt 14 %. Puut,
+rakennukset ja lumi pienentävät näitä lukuja. Tarkistettu viimeksi 3. joulukuuta 2026.
+
+**Kaukana pohjoisessa** aurinko ei pidä toistinta käynnissä talven yli. Tromssan
+lähellä se ei tuota mitään joulu- ja tammikuussa, oli kulma mikä tahansa. Valitse paikka,
+jossa on verkkovirta, tai varaudu siihen, että toistin pysähtyy, kunnes aurinko palaa.
+
+### Valitse piirilevylle sopiva paneeli {#panel-voltage}
+
+Liian suuri jännite voi rikkoa piirilevyn aurinkopaneelitulon. Tarkista piirilevysi jänniteraja
+ennen kuin ostat paneelin:
+
+- RAK19007-pohjalevy kestää
+  [enintään 5,5 V](https://docs.rakwireless.com/product-categories/wisblock/rak19007/datasheet/).
+- Heltec suosittelee Heltec T114:lle
+  [noin 5 V:n paneelia](https://heltec.org/project/mesh-node-t114/).
+- Heltec MeshSolar tarvitsee
+  [18–24 V:n](https://resource.heltec.cn/download/MeshSolar/datasheet/MeshSolar_V1.0.0.pdf) paneelin.
+
+12 V:n paneeli tarvitsee paneelin ja akun väliin sille tarkoitetun laturin.
+
 ## Asetukset {#config}
 
 **Asenna laiteohjelmisto.** Käytä [verkkoflasheria](https://flasher.meshcore.io) ja valitse
@@ -136,18 +193,19 @@ avaa [config.meshcore.io](https://config.meshcore.io) tai flasherin
 konsoli. Voit käyttää myös mitä tahansa sarjapääteohjelmaa nopeudella 115200 baudia. Tärkeimmät
 komennot:
 
-| Mitä | Komento |
+| Toiminto | Komento |
 |---|---|
 | Vaihda ylläpitäjän salasana | `password <new password>` |
 | Salasana vieraille, jotka voivat lukea toistimen tilan | `set guest.password <password>` |
+| Salasana, jolla voi lukea myös anturitiedot (versiosta 1.19 alkaen) | `set ro.password <password>` |
 | Anna toistimelle nimi | `set name <name>` |
-| Radion esiasetus: taajuus, kaistanleveys, SF, CR (käynnistä toistin uudelleen, jotta muutos tulee voimaan) | `set radio 869.618,62.5,8,8` |
-| Lähetysaikaraja (duty cycle) prosentteina | `set dutycycle 10` |
-| Radiopiirin lähetysteho dBm-yksikköinä | `set tx <dBm>` |
+| Radion esiasetus: taajuus, kaistanleveys, SF, CR (ota käyttöön käynnistämällä uudelleen) | `set radio 869.618,62.5,8,8` |
+| Lähetysaikaraja prosentteina | `set dutycycle 10` |
+| Radiopiirin lähetysteho (dBm) | `set tx <dBm>` |
 | Sijainti, jotta toistin näkyy kartoilla | `set lat <degrees>` ja `set lon <degrees>` |
 | Yhteystiedot muille ylläpitäjille | `set owner.info <text>` |
 | Flood-ilmoitusten väli tunteina (koko mesh kuulee nämä ilmoitukset) | `set flood.advert.interval <hours>` |
-| Lähetä toistimen ilmoitus heti | `advert` |
+| Lähetä ilmoitus heti | `advert` |
 | Käynnistä uudelleen | `reboot` |
 
 Ylläpitäjän oletussalasana on `password`, ja jokainen sillä kirjautuva
@@ -158,6 +216,21 @@ salasanaa ja nähdä toistimen tilan ja sen naapurit. Jokainen pyyntö tuottaa
 liikennettä meshiin. Aseta vierassalasana ja anna se niille, jotka sitä
 tarvitsevat.
 
+Versiosta 1.19 alkaen toistimella voi olla myös vain luku -salasana. Sillä kirjautuva
+näkee myös toistimen anturitiedot eikä muuta mitään. Salasana on aluksi tyhjä, eikä
+silloin kukaan voi käyttää sitä. Kaikkien 3 salasanan on oltava keskenään
+erilaiset.
+
+**Pidä ilmoitukset vähissä.** Toistin reitittää ilman ilmoituksia. Sen ilmoitukset vain lisäävät sen
+muiden yhteystietoluetteloihin. Flood-ilmoitus leviää samoin kuin ensimmäinen
+viesti: jokainen sen kuuleva toistin lähettää sen uudelleen, oletuksena enintään 8 hypyn päähän.
+Toistin lähettää oletuksena sellaisen 47 tunnin välein. Poista se käytöstä komennolla
+`set flood.advert.interval 0`, ellei [paikallinen ryhmäsi](/community/) pyydä
+sitä. Jos pidät sen käytössä, pisin väli on 168 tuntia. Nollan hypyn ilmoitus
+tavoittaa vain suoraan kantamassa olevat solmut ja vie yhden lähetyksen. Uusi toistin
+lähettää sellaisen 2 minuutin välein, kunnes tallennat jonkin asetuksen. Jos haluat pitää ne käytössä,
+aseta `advert.interval` välille 60–240 minuuttia.
+
 **Valitse nimi.** Nimeä toistin samalla tavalla kuin paikallinen ryhmäsi nimeää toistimensa.
 Jos ryhmää ei ole, laita nimeen maa, paikka ja lyhyt nimi, esimerkiksi
 `DE-63477-MUF1`. Silloin muut ylläpitäjät näkevät, missä toistin on. Nimeen mahtuu enintään 31 tavua, ja ilmoitukseen, jossa on myös sijainti, mahtuu 23.
@@ -166,13 +239,15 @@ Yllä oleva `set radio` -esimerkki on EU/UK (Narrow). Käytä sen sijaan alueesi
 esiasetuksen arvoja: [Suositellut asetukset](/guides/settings/) listaa ne
 maittain.
 
-**Aseta kello.** Ilman kellomoduulia (RTC) toistin menettää ajan jokaisessa sähkökatkossa, ja sen kello alkaa taas toukokuusta 2024. Käydessään sen kello myös ajelehtii: se edistää tai jätättää yhä enemmän. Aseta siis kello aika ajoin: kirjaudu toistimeen etänä sovelluksesta ja käytä komentoa `clock sync` tai aseta aika USB:n kautta. RTC-moduulin kanssa sinun tarvitsee tehdä tätä harvoin: moduuli säilyttää ajan sähkökatkojen yli ja ajelehtii paljon vähemmän. Laiteohjelmisto tunnistaa DS3231-, RV3028-, PCF8563- tai RX8130-moduulin itse.
+**Aseta kello.** Ilman kellomoduulia (RTC) toistin menettää ajan
+jokaisessa sähkökatkossa ja aloittaa taas toukokuusta 2024. Käynnissä ollessaan sen kello myös
+ajautuu: se edistää tai jätättää yhä enemmän. Aseta siis kello aina välillä: kirjaudu
+etänä sovelluksesta ja käytä komentoa `clock sync`, tai aseta aika USB:n kautta. RTC-moduulin
+kanssa sinun tarvitsee tehdä tätä harvoin: moduuli säilyttää ajan sähkökatkojen yli ja ajautuu
+paljon vähemmän. Laiteohjelmisto tunnistaa DS3231-, RV3028-, PCF8563- tai RX8130-moduulin
+itse.
 
-**GPS:llä varustettu kortti** asettaa molemmat puolestasi. Komennon `gps on` jälkeen toistin hakee
-ajan GPS:stä 30 minuutin välein, ja `gps setloc` kopioi GPS:n sijainnin arvoihin
-`lat` ja `lon`. GPS kuluttaa virtaa koko ajan, kun se on päällä. Jos laite toimii aurinkovirralla, suorita
-`gps setloc` kerran paikan päällä ja sammuta GPS komennolla `gps off`. Sen jälkeen kello
-pitää taas asettaa komennolla `clock sync`.
+**GPS:llä varustettu kortti** asettaa molemmat puolestasi. Komennon `gps on` jälkeen toistin hakee ajan GPS:stä 30 minuutin välein, ja `gps setloc` kopioi GPS:n sijainnin asetuksiin `lat` ja `lon`. GPS kuluttaa virtaa koko sen ajan, kun se on päällä. Aurinkosähköllä suorita `gps setloc` kerran paikan päällä ja kytke GPS pois komennolla `gps off`. Sen jälkeen kello tarvitsee taas komennon `clock sync`. Versiosta 1.19 alkaen `gps period 1h` herättää GPS:n kerran tunnissa eikä pidä sitä koko ajan päällä.
 
 **Hallitse etänä.** Kun toistin on meshissä, kirjaudu sille MeshCore-sovelluksesta
 ylläpitäjän salasanalla. Sovelluksessa näet sen tilan ja voit antaa samat komennot
@@ -189,10 +264,10 @@ Koko komentoluettelo on
 
 ## Päivitä langattomasti {#update}
 
-Kun toistin on paikallaan korkealla, päivität sen maasta käsin. Kirjaudu
-MeshCore-sovelluksesta ylläpitäjän salasanalla, avaa toistimen komentorivi ja kirjoita
-`start ota`. Jatko riippuu levystä. Muut levyt vastaavat `Error`,
-ja ne päivität USB:n kautta.
+Kun toistin on korkealla, päivität sen maasta käsin. Kirjaudu MeshCore-sovelluksessa
+ylläpitäjän salasanalla, avaa toistimen komentorivi ja kirjoita
+`start ota`. nRF52- ja ESP32-levyjen vaiheet ovat alla. Kaikki muut levyt vastaavat `Error`:
+päivitä ne USB:n kautta.
 
 **nRF52-levyt**, kuten RAK, Heltec T114, Seeed XIAO ja SenseCAP Solar:
 
@@ -213,12 +288,12 @@ Päivityksen jälkeen `ver` näyttää nyt käytössä olevan laiteohjelmiston v
 
 **ESP32-levyt**, kuten Heltec V3 ja V4:
 
-1. Lataa verkkoflasherista levysi **non-merged** `.bin` -tiedosto:
+1. Lataa laitteellesi **yhdistämätön** `.bin`-tiedosto web flasherista:
    se tiedosto, jonka nimessä ei ole sanaa "merged".
-2. Kirjoita `start ota`. Toistin avaa WiFi-verkon nimeltä `MeshCore-OTA`
-   ja vastaa lataussivunsa osoitteella.
-3. Yhdistä WiFi-kantaman sisällä puhelimesi tai kannettavasi tähän verkkoon, avaa
-   osoite ja lähetä tiedosto.
+2. Kirjoita `start ota`. Toistin avaa Wi-Fi-verkon nimeltä `MeshCore-OTA`
+   ja vastaa lähettämällä lataussivunsa osoitteen.
+3. Mene Wi-Fi-kantaman sisälle ja yhdistä puhelimesi tai kannettavasi tähän verkkoon. Avaa
+   osoite ja lataa tiedosto sivulle.
 
 ## Lailliset rajat {#legal}
 

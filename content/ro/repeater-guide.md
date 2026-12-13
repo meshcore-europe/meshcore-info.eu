@@ -6,18 +6,14 @@ eyebrow: 868 MHz · până la 500 mW · fără licență
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd42ee2ac'
-  seeded: '2026-11-21'
+  source_hash: '3c01776d'
+  seeded: '2026-12-13'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['05ee477a', '938c518c', '824ab38e', '662ea23c', '70faf508', 'b9991666', '69d7162f', 'bf712994', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['20ac0371', 'ed2b1adf', '432543ee', '7af42c89', 'd0f7543a', '9ef3580f', '3476aef7', '1bab7bec', 'bbea9a0c', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '957ae975', '98874949', '96d1ebad', 'dbd9fa1f', 'aa06d32b', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', 'e7f16724', 'd2e34ff0', 'bb195cfc', '90338c64', '2b1d995b', '992bed82', '62eb1543', '210f1b66', 'e817b1f7', '63f961dc', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', 'f5cfb426', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', '8aac2b33', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '684c9f4f', 'ede40fa5', 'b295580f', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
-Mesh-ul se sprijină pe repetoare. Dispozitivele companion, adică radiourile de pe care trimiți mesaje, nu
-transmit mesajele mai departe. Fără
-repetoare ajungi doar la oamenii aflați în raza ta directă. Un repetor pus în locul
-potrivit extinde mesh-ul pentru toți cei din jur. Ghidul urmează firmware-ul MeshCore
-v1.18.0.
+Mesh-ul se sprijină pe repetoare. Companion-urile, stațiile radio de pe care trimiți mesaje, nu transmit mesajele mai departe. Fără repetoare ajungi doar la cei aflați în raza ta directă. Un repetor pus în locul potrivit extinde mesh-ul pentru toți cei din jurul lui. Ghidul se bazează pe firmware-ul MeshCore 1.19.0.
 
 Înainte să începi, vorbește cu [grupul local](/community/). Membrii lui știu unde
 lipsește acoperirea, ce [preset folosește zona ta](/guides/settings/) și cum să denumești repetoarele. Caută pe
@@ -26,16 +22,31 @@ lipsește acoperirea, ce [preset folosește zona ta](/guides/settings/) și cum 
 
 ## Ai nevoie de unul? {#need}
 
-Un repetor retransmite fiecare mesaj flood pe care îl aude. Toate repetoarele din
-rază împart același timp de emisie. Acolo unde mesh-ul ajunge deja la tine, încă un
-repetor adaugă trafic, nu acoperire. Un companion pus la înălțime, la o fereastră
-de mansardă sau pe un balcon, poate fi tot ce îți trebuie.
+Un repetor retransmite fiecare mesaj flood pe care îl aude, iar toate repetoarele din rază
+împart același timp de emisie. Dacă mesh-ul ajunge deja până la tine, încă un
+repetor adaugă trafic, nu acoperire. Un companion pus sus, la fereastra mansardei
+sau pe un balcon, poate fi tot ce îți trebuie.
 
 Instalează un repetor acolo unde lipsește acoperirea:
 
 - pe [hărțile de acoperire](/map/) nu vezi niciun repetor lângă tine, sau doar unele pe care
   companionul tău nu le aude;
 - grupul tău local spune că zona are nevoie de unul.
+
+O hartă arată unde sunt repetoarele, nu dacă le poate atinge companionul tău.
+Verifică asta înainte să te hotărăști:
+
+- **Descoperă nodurile din apropiere.** Instrumentul acesta din aplicația MeshCore le cere
+  repetoarelor aflate în raza directă să răspundă și îți arată cât de bine te aude fiecare.
+  Companionul tău trebuie să aibă firmware 1.10.0 sau mai nou.
+- **Plimbă-te.** Mergi cu companionul prin zonă, dă ping repetoarelor
+  și trimite mesaje de test. Acolo unde mesajele nu mai ajung,
+  lipsește acoperirea.
+- **Urmărește un mesaj de test.** Trimite un mesaj pe un canal și caută-l pe un
+  [analizor](/map/). Analizorul îți arată ce repetoare l-au retransmis.
+
+În zonele aglomerate, repetorul tău aude multe alte repetoare. Atunci poate fi suficientă o
+[putere de emisie](#erp) mai mică. Așa, repetorul tău nu adaugă trafic departe de tine.
 
 ## Alege locul {#site}
 
@@ -44,17 +55,22 @@ de vedere liberă. Dealurile, clădirile și copacii denși îți iau mult mai m
 recuperează câțiva miliwați în plus.
 
 - **Alege un loc înalt.** Un acoperiș, un catarg, o clădire înaltă sau un deal acoperă mult mai mult
-  decât un pervaz. Ajută chiar și câțiva metri deasupra acoperișurilor din jur.
-- **Lasă antena liberă.** Montează-o deasupra marginilor acoperișului, departe de
+  decât un pervaz. Chiar și câțiva metri deasupra acoperișurilor din jur ajută.
+  Pentru exemple, vezi [locurile folosite de DTIS](https://www.dtis.io/locaties) în
+  Țările de Jos: 30 de repetoare, la 10 până la 208 m înălțime. În Drenthe, un repetor
+  se află pe [turnul TV de la Hoogersmilde](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/).
+- **Ferește antena de obstacole.** Montează-o deasupra marginilor acoperișului, departe de
   metal, jgheaburi și alte antene.
-- **Verifică vizibilitatea.** Instrumente precum [HeyWhatsThat](https://www.heywhatsthat.com/)
+- **Verifică vizibilitatea.** Instrumente ca [HeyWhatsThat](https://www.heywhatsthat.com/)
   arată ce se vede dintr-un loc. Aplicația MeshCore
-  [calculează unde poate ajunge un repetor pus acolo](#check-site).
+  [calculează până unde ajunge un repetor pus acolo](#check-site).
 - **Lasă spațiu liber.** O rută radio are nevoie de spațiu liber în jurul liniei directe,
-  nu doar de linia în sine. La 868 MHz, acest spațiu are aproximativ 20 m în jurul
-  mijlocului unei rute de 5 km. Pe 20 km are aproximativ 40 m.
-- **Cere permisiunea.** Obține acordul proprietarului pentru acoperiș sau catarg și stabilește
-  cum vei ajunge la repetor pentru întreținere.
+  nu doar de linia în sine. La 868 MHz, spațiul acesta are circa 20 m în jurul
+  mijlocului unei rute de 5 km. Pe 20 km are circa 40 m.
+- **Cere permisiunea.** Obține acordul proprietarului pentru acoperiș sau catarg și stabilește cu el
+  cum ajungi la repetor pentru întreținere. Trimite-i
+  [Un repetor pe clădirea ta](/guides/host-a-repeater/). Ghidul îi răspunde la întrebări
+  și conține un acord scurt de semnat.
 
 ### Verifică un amplasament în aplicație {#check-site}
 
@@ -73,9 +89,7 @@ Ambele instrumente pun inițial antena din locul tău la 5 m, așa că setează
 inițial antena de recepție la 1 m. Fără un radio conectat, Line of Sight folosește
 inițial 915 MHz: setează în setările lui frecvența [presetării](/guides/settings/) tale.
 
-Instrumentele calculează pe baza datelor de altitudine și nu îți testează radioul. Verifică
-tu copacii și clădirile noi, apoi du un companion la fața locului și vezi ce
-repetoare aude.
+Instrumentele calculează pe baza datelor de altitudine și nu îți testează radioul. Verifică singur copacii și clădirile noi, apoi du un companion la fața locului și vezi ce repetoare aude.
 
 ![Line of Sight în aplicația MeshCore: terenul dintre 2 puncte și spațiul de care semnalul are nevoie deasupra lui](/media/guides/line-of-sight.webp)
 
@@ -83,22 +97,28 @@ repetoare aude.
 
 ## Hardware {#hardware}
 
-- **Placa.** Alege o placă nRF52 cu consum redus, cum ar fi
+- **Placa.** Alege o placă nRF52 cu consum mic, de exemplu
   [Heltec T114](/devices/), RAK WisBlock sau SenseCAP Solar Node. Plăcile ESP32
-  consumă mai mult (pe pagina de dispozitive au marcajul High), iar asta îngreunează
-  funcționarea pe energie solară.
-- **Antena.** Folosește o antenă făcută pentru 868 MHz, montată vertical. În
-  [ghidul despre antene](/guides/antenna/) găsești tipuri, conectori, cabluri și
-  montare. Câștigul antenei intră în limita legală de putere; vezi
+  consumă mai mult (pagina de dispozitive le marchează cu High). Cu ele, alimentarea
+  solară devine dificilă.
+- **Antena.** Folosește o antenă făcută pentru 868 MHz, montată vertical.
+  [Ghidul despre antene](/guides/antenna/) descrie tipurile, conectorii, cablul și
+  montajul. Câștigul antenei se adaugă la limita legală de putere. Vezi
   [Limite legale](#legal).
-- **Cablul.** Folosește cablu coaxial scurt sau cablu cu pierderi mici. La 868 MHz, câțiva
-  metri de cablu subțire pot pierde jumătate din putere.
-- **Carcasa.** Ia o cutie etanșă (IP65 sau mai bine) cu presetupă de cablu, un
-  orificiu de aerisire sau de scurgere contra condensului și o culoare deschisă sau o protecție contra soarelui.
+- **Cablul.** Folosește cablu coaxial scurt sau cablu cu pierderi mici. La 868 MHz,
+  câțiva metri de cablu subțire pot pierde jumătate din putere.
+- **Carcasa.** O cutie rezistentă la intemperii (IP65 sau mai bună) cu presetupă,
+  cu un orificiu de aerisire sau de scurgere contra condensului, de culoare deschisă sau cu parasolar.
   Bateriile suferă la căldură și nu se pot încărca sub punctul de îngheț.
-- **Trăsnetul.** O antenă pe acoperiș este o țintă. Respectă regulile locale de
-  împământare sau monteaz-o acolo unde un trăsnet nu ar ajunge la instalația electrică
-  a clădirii.
+- **Trăsnetul.** O antenă pe acoperiș e o țintă pentru trăsnet. Respectă regulile locale de
+  împământare sau montează antena acolo unde un trăsnet nu ar ajunge la instalația
+  electrică a clădirii.
+
+**Vezi montaje complete.** Comunitatea cehă prezintă
+[montaje de repetoare](https://meshcore.cz/en:hardware:stavby) cu piesele lor,
+prețurile și o evaluare a riscului de incendiu. Sunt exemple, iar wiki-ul nu le-a
+verificat. Bateriile pot lua foc: construiește-ți unul doar dacă te pricepi la
+electronică.
 
 ## Alimentare și dimensionarea sistemului solar {#power}
 
@@ -125,6 +145,42 @@ de capacitate utilizabilă la 3.7 V. Dacă PVGIS arată că un panou de 1 W din 
 0.5 Wh pe zi în decembrie, îți trebuie un panou de cel puțin 2 W. Cu 3 până la 5 W
 ai rezervă pentru nori, zăpadă și îmbătrânire.
 
+### Înclină panoul {#panel}
+
+Iarna soarele e jos pe cer, așa că un panou așezat orizontal prinde puțină lumină. Orientează-l spre sud și înclină-l la 60 până la 70°. Așa și zăpada alunecă mai repede de pe el.
+
+Iată cât produce fiecare watt de panou într-o zi medie din decembrie:
+
+| Loc | Orizontal | Înclinat la 60° |
+| --- | --- | --- |
+| Roma | 1,34 Wh | 3,13 Wh |
+| München | 0,71 Wh | 1,85 Wh |
+| Amsterdam | 0,37 Wh | 1,08 Wh |
+| Stockholm | 0,08 Wh | 0,54 Wh |
+| Trondheim | 0,01 Wh | 0,08 Wh |
+| Tromsø | 0 Wh | 0 Wh |
+
+Valori calculate cu PVGIS 5.2 pentru un panou orientat spre sud, cu pierderi de 14%. Copacii,
+clădirile și zăpada reduc aceste valori. Ultima verificare: 3 decembrie 2026.
+
+**În nordul îndepărtat**, soarele nu ține un repetor în funcțiune peste iarnă. Lângă
+Tromsø nu dă nimic în decembrie și ianuarie, indiferent de unghi. Alege un loc
+cu alimentare de la rețea sau așteaptă-te ca repetorul să se oprească până revine soarele.
+
+### Alege panoul potrivit pentru placă {#panel-voltage}
+
+O tensiune prea mare poate strica intrarea solară a unei plăci. Verifică limita plăcii tale
+înainte să cumperi un panou:
+
+- Placa de bază RAK19007 suportă
+  [cel mult 5,5 V](https://docs.rakwireless.com/product-categories/wisblock/rak19007/datasheet/).
+- Pentru Heltec T114, Heltec recomandă
+  [un panou de circa 5 V](https://heltec.org/project/mesh-node-t114/).
+- Heltec MeshSolar are nevoie de un panou de
+  [18–24 V](https://resource.heltec.cn/download/MeshSolar/datasheet/MeshSolar_V1.0.0.pdf).
+
+Un panou de 12 V are nevoie de un încărcător potrivit pentru el, montat între panou și baterie.
+
 ## Configurarea {#config}
 
 **Flash.** Deschide [web flasher-ul](https://flasher.meshcore.io) și alege
@@ -139,16 +195,17 @@ importante comenzi:
 | Ce | Comandă |
 |---|---|
 | Schimbă parola de administrator | `password <new password>` |
-| Parola pentru vizitatori, care îi pot citi starea | `set guest.password <password>` |
+| Parola pentru oaspeți, care pot citi starea repetorului | `set guest.password <password>` |
+| Parola cu care poți citi și senzorii, din versiunea 1.19 | `set ro.password <password>` |
 | Dă-i un nume | `set name <name>` |
 | Presetarea radio: frecvență, lățime de bandă, SF, CR (repornește ca să se aplice) | `set radio 869.618,62.5,8,8` |
-| Limita ciclului de lucru, în procente | `set dutycycle 10` |
+| Limita de duty cycle, în procente | `set dutycycle 10` |
 | Puterea de emisie a cipului radio, în dBm | `set tx <dBm>` |
 | Poziția, ca să apară pe hărți | `set lat <degrees>` și `set lon <degrees>` |
 | Date de contact pentru alți operatori | `set owner.info <text>` |
 | Numărul de ore dintre anunțurile flood, cele pe care le aude tot mesh-ul | `set flood.advert.interval <hours>` |
 | Anunță-l acum | `advert` |
-| Repornire | `reboot` |
+| Repornește | `reboot` |
 
 Parola implicită de admin este `password`. Oricine se autentifică cu ea
 devine admin. Schimb-o înainte ca repetorul să intre în emisie.
@@ -157,6 +214,21 @@ La început, parola pentru vizitatori este goală. Atunci oricine se poate conec
 parolă și poate citi starea repetorului și vecinii lui. Fiecare cerere înseamnă
 trafic în mesh. Pune o parolă pentru vizitatori și dă-o celor care au nevoie
 de ea.
+
+Din versiunea 1.19, un repetor poate avea și o parolă doar pentru citire. Cine se autentifică
+cu ea citește și senzorii repetorului, dar nu schimbă nimic. Inițial este
+goală, iar în acest caz nimeni nu o poate folosi. Cele 3 parole trebuie să difere
+între ele.
+
+**Trimite puține anunțuri.** Un repetor rutează și fără anunțuri. Anunțurile lui doar îl pun
+în listele de contacte ale altora. Un anunț flood se răspândește ca un prim
+mesaj: fiecare repetor care îl aude îl retransmite, implicit până la 8 salturi.
+Implicit, un repetor trimite unul la fiecare 47 de ore. Oprește-l cu
+`set flood.advert.interval 0`, dacă [grupul tău local](/community/) nu ți-l
+cere. Dacă îl păstrezi, intervalul maxim este de 168 de ore. Un anunț zero-hop
+ajunge doar la nodurile din raza directă și costă o singură emisie. Un repetor nou
+trimite unul la fiecare 2 minute până când salvezi o setare. Ca să le păstrezi,
+setează `advert.interval` între 60 și 240 de minute.
 
 **Alege un nume.** Denumește-l așa cum își denumește grupul tău local repetoarele.
 Dacă nu ai un grup, pune în nume țara, localitatea și un nume scurt, de exemplu
@@ -167,19 +239,18 @@ Exemplul `set radio` de mai sus este EU/UK (Narrow). Folosește în schimb valor
 din zona ta: în [Setări recomandate](/guides/settings/) le găsești
 pe țări.
 
-**Setează ceasul.** Fără un modul de ceas (RTC), un repetor pierde ora la
-fiecare pană de curent și repornește cu data din mai 2024. Cât timp funcționează, ceasul lui
-se și decalează: o ia înainte sau rămâne în urmă. Așa că setează ceasul din când în când:
-conectează-te de la distanță din aplicație și folosește `clock sync` sau setează ora prin USB. Cu
-un modul RTC ai rar nevoie de asta: el păstrează ora și în timpul penelor de curent și
-se decalează mult mai puțin. Firmware-ul găsește singur un modul DS3231, RV3028, PCF8563
-sau RX8130.
+**Potrivește ceasul.** Fără un modul de ceas (RTC), un repetor pierde ora la
+fiecare pană de curent și o ia de la capăt din mai 2024. Cât timp funcționează, ceasul lui
+se și decalează: o ia înainte sau rămâne în urmă. Așa că potrivește ceasul din când în când:
+autentifică-te de la distanță din aplicație și folosește `clock sync`, sau setează ora prin USB.
+Cu un modul RTC rareori trebuie să faci asta: modulul păstrează ora în timpul penelor de curent
+și se decalează mult mai puțin. Firmware-ul găsește singur un modul DS3231, RV3028, PCF8563 sau RX8130.
 
-**O placă cu GPS** le setează pe amândouă în locul tău. După `gps on`, repetorul preia
-ora de la GPS la fiecare 30 de minute, iar `gps setloc` îi copiază poziția în
-`lat` și `lon`. GPS-ul consumă energie tot timpul cât e pornit. La o instalare solară, rulează
+**O placă cu GPS** le setează pe amândouă în locul tău. După `gps on`, repetorul preia ora de la GPS la fiecare 30 de minute, iar `gps setloc` copiază poziția în
+`lat` și `lon`. GPS-ul consumă curent tot timpul cât e pornit. La alimentare solară, rulează
 `gps setloc` o dată la fața locului și oprește-l cu `gps off`. După aceea, ceasul
-are iar nevoie de `clock sync`.
+are iar nevoie de `clock sync`. Din versiunea 1.19, `gps period 1h` trezește GPS-ul o dată
+pe oră, în loc să-l țină pornit.
 
 **Administrează-l de la distanță.** După ce repetorul e în mesh, autentifică-te din aplicația MeshCore
 cu parola de admin. Acolo îi citești starea și folosești aceleași comenzi
@@ -196,10 +267,7 @@ Lista completă de comenzi este în
 
 ## Actualizează-l prin aer {#update}
 
-După ce repetorul e sus, îl actualizezi de la sol. Autentifică-te din
-aplicația MeshCore cu parola de admin, deschide-i linia de comandă și tastează
-`start ota`. Ce urmează depinde de placă. Alte plăci răspund `Error`,
-iar pe acestea le actualizezi prin USB.
+După ce repetorul e montat sus, îl actualizezi de la sol. Autentifică-te din aplicația MeshCore cu parola de admin, deschide-i linia de comandă și tastează `start ota`. Urmează pașii pentru plăcile nRF52 și ESP32. Orice altă placă răspunde `Error`: actualizeaz-o prin USB.
 
 **Plăcile nRF52**, cum ar fi RAK, Heltec T114, Seeed XIAO și SenseCAP Solar:
 
@@ -221,10 +289,10 @@ După o actualizare, `ver` arată versiunea de firmware care rulează acum.
 **Plăcile ESP32**, cum ar fi Heltec V3 și V4:
 
 1. Descarcă din web flasher fișierul `.bin` **non-merged** pentru placa ta:
-   cel fără „merged” în nume.
-2. Tastează `start ota`. Repetorul deschide o rețea WiFi numită `MeshCore-OTA`
-   și răspunde cu adresa paginii de încărcare.
-3. În raza WiFi, conectează telefonul sau laptopul la acea rețea, deschide
+   fișierul care nu are „merged” în nume.
+2. Tastează `start ota`. Repetorul deschide o rețea Wi-Fi numită `MeshCore-OTA`
+   și îți răspunde cu adresa paginii sale de încărcare.
+3. Când ești în raza rețelei Wi-Fi, conectează telefonul sau laptopul la ea, deschide
    adresa și încarcă fișierul.
 
 ## Limite legale {#legal}

@@ -1,19 +1,22 @@
 ---
 title: Cad é MeshCore?
 lead: Seolann MeshCore teachtaireachtaí téacs thar raidió, ó nód go nód. Oibríonn sé gan an t-idirlíon agus gan síntiús.
-description: 'Cad is MeshCore ann agus cad nach ea: cineálacha nód, ródú, criptiú agus an banda 868 MHz.'
-eyebrow: MeshCore v1.18.0
+description: Seolann MeshCore teachtaireachtaí téacs trí raidió LoRa, ó nód go nód, gan an t-idirlíon ná síntiús. Cineálacha nód, ródú, criptiú agus an banda 868 MHz.
+eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '70b86ac3'
-  seeded: '2026-11-11'
-  fields: {title: '06eda66b', lead: 'c0174569', description: 'c2255f49', eyebrow: '8610c822'}
-  sections: ['aa768ac3', '9e1e2d85', '0a55792c', 'c3de803d', '493b444f', '429f699c', 'f8008f48', 'd516c212', '0894fe81']
-  blocks: ['c3c9c568', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', 'd1df283f', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', 'd5a92bbf', 'b44d4637', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', '5d796ffb', '1a490368', 'f0dd237f', '053d85bc', '02f1fe2f', 'e6b5b258']
+  source_hash: 'd21293b4'
+  seeded: '2026-12-13'
+  fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
-Bogearraí saora do raidiónna beaga LoRa is ea MeshCore. Teicníc raidió is ea LoRa a sheolann beagán sonraí i bhfad, ar fhíorbheagán cumhachta. Tugtar *nód* ar raidió a bhfuil MeshCore air. Nuair a nascann tú é leis an aip ar do ghuthán nó ar do ríomhaire glúine, nó nuair a úsáideann tú a scáileán agus a mhéarchlár féin, seolann tú téacs chuig daoine atá ciliméadair uait. Níl aon túr, ródaire ná soláthraí sa lár.
+Is bogearraí saor in aisce é MeshCore do raidiónna beaga LoRa. Is teicníc raidió é LoRa
+a sheolann beagán sonraí thar achair fhada, ar fhíorbheagán cumhachta. *Nód* a thugtar ar raidió
+a bhfuil MeshCore air. Péireálann tú é leis an aip ar do ghuthán nó ar do ríomhaire glúine, nó úsáideann tú
+a scáileán agus a mhéarchlár féin. Ansin seolann sé téacs chuig daoine atá ciliméadair uait. Níl aon túr, ródaire ná soláthraí sa lár.
 
 Bogearraí foinse oscailte atá iontu. Forbraítear iad ag [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore) faoin gceadúnas MIT.
 
@@ -37,7 +40,7 @@ Ní le haon duine an mogalra. Is le duine éigin sa phobal gach nód agus gach a
 
 ## Na 3 chineál nóid {#roles}
 
-Roghnaíonn tú cineál an nóid nuair a splancann tú é. Compánach a bheidh i do chéad nód.
+Roghnaíonn tú cén cineál nóid atá ann nuair a chuireann tú na dochtearraí air. Is compánach é do chéad nód.
 
 **Compánach.** Do raidió féin. Nascann tú é leis an aip MeshCore ar do ghuthán nó ar do ríomhaire glúine trí Bluetooth nó USB; tá a scáileán agus a mhéarchlár féin ag cuid acu. San aip a léann agus a chlóscríobhann tú. Coinníonn an compánach do theagmhálaithe agus do chainéil, agus na teachtaireachtaí a tháinig nuair nach raibh an aip nasctha. Ní chuireann compánach teachtaireachtaí daoine eile ar aghaidh.
 
@@ -49,9 +52,17 @@ Roghnaíonn tú cineál an nóid nuair a splancann tú é. Compánach a bheidh i
 
 Tá eochair rúnda agus eochair phoiblí ag gach nód. Is í an eochair phoiblí a aitheantas. Fógraíonn nód é féin le *fógra*: paicéad sínithe lena ainm agus, más mian leat, a shuíomh. Nochtann duine i measc do theagmhálaithe tar éis d'fhógra uaidh thú a shroicheadh, nó nuair a scanálann tú a chód QR. Tá cnaipe san aip chun do cheann féin a sheoladh.
 
-Imíonn do chéad teachtaireacht chuig teagmhálaí mar *thuile*. Cuireann gach athsheoltóir a chloiseann í ar aghaidh í uair amháin, agus cuireann sé a aitheantas gearr féin léi ar an mbealach. Tugann an freagra an liosta aitheantas sin ar ais. Uaidh sin amach, leanann do theachtaireachtaí chuig an teagmhálaí sin an bealach taifeadta, agus ní sheolann ach na hathsheoltóirí atá air. Nuair a bhriseann an bealach, seolann an aip tuile arís.
+Téann do chéad teachtaireacht chuig teagmhálaí amach mar *thuile*. Gach athsheoltóir a chloiseann í, cuireann sé ar aghaidh í uair amháin. Cuireann sé a ID gearr féin léi ar an mbealach. Tugann an freagra an liosta sin d'IDanna ar ais. Ón am sin ar aghaidh, leanann do theachtaireachtaí chuig an teagmhálaí sin an chonair a taifeadadh. Ní sheolann ach na hathsheoltóirí atá uirthi. Nuair a bhristear an chonair, seolann an aip tuile arís. Tá a chonair féin ag gach treo. Mar sin is féidir le do theachtaireachtaí agus leis na freagraí dul trí athsheoltóirí éagsúla.
 
-Níl aon seoladh amháin ag teachtaireachtaí chuig cainéal, mar sin is tuile i gcónaí iad. Is cuimhin le hathsheoltóirí a bhfuil curtha ar aghaidh acu le déanaí, agus caitheann siad amach cóipeanna a thagann arís ar bhealach eile. Is féidir le teachtaireacht suas le 64 athsheoltóir a thrasnú, nó 32 san áit a n-úsáideann an réamhshocrú aitheantais 2 bheart.
+Deimhníonn an glacadóir gach teachtaireacht dhíreach. Le chéad teachtaireacht, taistealaíonn an deimhniú leis an gconair agus téann sé ar ais mar thuile. Ina dhiaidh sin, leanann sé an chonair ar ais. Ní mharcálann d'aip go bhfuil teachtaireacht tagtha ach nuair a shroicheann an deimhniú thú. Mar sin, b'fhéidir go bhfuil sí léite ag an duine eile agus d'aip fós ag fanacht. Sa chás sin, cailleadh an deimhniú, nó bhí an comhartha ar an mbealach ar ais rólag.
+
+Níl baint ag fógraí leis an ródú. Cuireann athsheoltóirí tuilte ar aghaidh agus leanann siad conairí
+gan fiú fógra amháin a chloisteáil. Ní dhéanann fógra, nó cód QR, ach thú a chur
+le teagmhálaithe duine éigin. Teastaíonn d'eochair phoiblí uathu chun teachtaireacht dhíreach a sheoladh chugat.
+
+Níl seoladh aonair ag teachtaireachtaí chuig cainéal, mar sin téann siad amach mar thuile i gcónaí. Ní dheimhníonn aon duine iad: ní fheiceann tú cé a fuair teachtaireacht, agus cailleann nód atá as raon í go deo. Ní choinníonn ach [freastalaí seomra](#roles) postálacha le haghaidh ar ball.
+
+Cuimhníonn athsheoltóirí ar an méid a chuir siad ar aghaidh le déanaí. Caitheann siad uathu cóipeanna a thagann arís ar bhealach eile. Is féidir le teachtaireacht dul trí suas le 64 athsheoltóir, nó 32 nuair a úsáideann an réamhshocrú IDanna 2 bheart.
 
 ## Criptiú agus príobháideacht {#encryption}
 
@@ -63,6 +74,10 @@ Tá cainéil criptithe le heochair roinnte, mar sin is iad na daoine a bhfuil an
 - **Cainéil haischlibe**, ar nós `#utrecht`: faigheann siad a n-eochair óna n-ainm. Is féidir le duine ar bith a bhfuil an t-ainm ar eolas aige dul isteach iontu, mar sin caith leo mar chainéil phoiblí freisin.
 - **Cainéil phríobháideacha**: úsáideann siad eochair randamach a roinneann tú féin, mar shampla mar chód QR.
 
+Is gnáththéacs é ainm an tseoltóra i dteachtaireacht chainéil. Ní sheiceálann aon ní é, mar sin
+is féidir le duine ar bith ag a bhfuil an eochair scríobh faoi ainm ar bith. Síníonn an seoltóir teachtaireacht dhíreach
+lena eochair féin, mar sin tá a fhios agat ansin cé a scríobh í.
+
 Tá fógraí sínithe ach níl siad criptithe. Feiceann gach duine laistigh de raon ainm do nóid, agus a shuíomh má roinneann tú é. Roghnaigh ainm nach ndeir níos mó ná mar is mian leat.
 
 ## An banda 868 MHz san Eoraip {#band}
@@ -73,51 +88,63 @@ San Eoraip, úsáideann MeshCore cuid bheag den bhanda 868 MHz atá ar fáil do 
 
 ## Cad chuige a n-úsáideann daoine é {#uses}
 
-- Teagmháil a choinneáil ar shiúlóidí, ar muir agus ag féilte, áit a bhfuil an líonra soghluaiste
-  faoi bhrú nó as láthair.
-- Cainéal cúltaca do theaghlach nó do chomharsana nuair a theipeann ar an gcumhacht nó ar na
-  líonraí soghluaiste.
-- Cúltaca d'údaráis áitiúla nuair a theipeann ar a ngnáthlíonraí.
-- Comhrá áitiúil ar raidiónna ar le daoine féin iad.
+- Fanacht i dteagmháil ar shiúlóidí, ar muir agus ag féilte, áit a mbíonn an líonra
+  soghluaiste plódaithe nó ar iarraidh. Oibríonn sé seo freisin
+  [gan athsheoltóir](/guides/without-a-repeater/).
+- Cainéal cúltaca don teaghlach nó do na comharsana nuair a chliseann an leictreachas
+  nó na líonraí soghluaiste. Ar 28 Aibreán 2025 chaill an Spáinn agus an Phortaingéil an leictreachas, in áiteanna
+  ar feadh suas le 20 uair an chloig.
+- Cúltaca d'údaráis áitiúla nuair a chliseann a ngnáthlíonraí. In
+  Amstardam, thástáil [Waag agus an chathair](https://waag.org/en/project/nodenet/)
+  é seo ó Nollaig 2025 go Bealtaine 2026, le 30 nód MeshCore
+  a bhí ag cónaitheoirí ina dtithe féin.
+  In Drenthe, chuir an [réigiún sábháilteachta agus 2 chomhlacht](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/)
+  athsheoltóir ar an túr teilifíse ag Hoogersmilde chun é a thástáil.
+- Comhrá áitiúil ar raidiónna is leis na daoine féin.
 - Foireann chuardaigh agus tarrthála a choinneáil i dteagmháil áit nach bhfuil líonra soghluaiste.
-  Cuireann MeshCore SAR, aip phobail ar [Thionscadail](/projects/), léarscáileanna agus
-  suíomhanna roinnte leis.
-- Suíomh iargúlta a sheiceáil ón mbaile. Tuairiscíonn athsheoltóirí agus nóid bhraiteora
-  voltas a gceallraí agus léamha eile nuair a iarrann tú orthu.
-- Faire ar bhraiteoir. Ritheann nód braiteora dochtearraí MeshCore le haghaidh tomhais.
-  Coinníonn sé stair voltas a cheallraí. Logáil isteach mar riarthóir agus tugann sé
-  rabhadh duit nuair a bhíonn an ceallra ag éirí íseal. Cuireann tú rabhaidh do léamha eile
-  leis le do chód féin.
-- Rud éigin i bhfad uait a chasadh air nó as, caidéal mar shampla. Cuireann tú é sin le
-  dochtearraí an bhraiteora le do chód féin.
-- Turgnamh a dhéanamh le raidió, aeróga, cumhacht na gréine agus bogearraí foinse oscailte.
+  Cuireann MeshCore SAR, aip phobail atá ar [Tionscadail](/projects/), léarscáileanna agus
+  suíomhanna comhroinnte leis.
+- Súil a choinneáil ar láthair iargúlta ón mbaile. Tuairiscíonn athsheoltóirí agus nóid bhraiteora
+  voltas a gcadhnra agus léamha eile nuair a iarrann tú orthu é.
+- Súil a choinneáil ar bhraiteoir. Ritheann nód braiteora dochtearraí MeshCore atá déanta chun
+  rudaí a thomhas. Coinníonn sé stair de voltas a chadhnra. Logáil isteach mar riarthóir agus
+  tugann sé rabhadh duit nuair a bhíonn an cadhnra ag éirí lag. Cuireann tú rabhaidh
+  do léamha eile leis le do chód féin.
+- Rud éigin i bhfad uait a chasadh air nó as, ar nós caidéil. Cuireann tú é sin
+  le dochtearraí an bhraiteora le do chód féin.
+- Triail a bhaint as raidió, aeróga, cumhacht na gréine agus bogearraí foinse oscailte.
 
 Tá roinnt údarás ag tógáil nó ag tástáil cúltaca bunaithe ar MeshCore. Sheiceálamar
 na samplaí seo i mí na Samhna 2026.
 
-- Ghearr Cioclón Gabrielle gach cumarsáid in Tairāwhiti, sa Nua-Shéalainn. I
+- Ghearr Cioclón Gabrielle gach cumarsáid i dTairāwhiti, sa Nua-Shéalainn. I
   Meán Fómhair 2025, d'ainmnigh bainistíocht éigeandála an réigiúin MeshCore mar
-  [cheann de 6 bhealach cúltaca ar a laghad le cumarsáid a dhéanamh](https://www.scoop.co.nz/stories/AK2509/S00669.htm).
-  Bhí sí ag tógáil athsheoltóirí gréine mar chnámh droma freisin.
+  [cheann de 6 bhealach cúltaca ar a laghad chun cumarsáid a dhéanamh](https://www.scoop.co.nz/stories/AK2509/S00669.htm).
+  Bhí sí ag tógáil athsheoltóirí gréine freisin mar chnámh droma.
 - Tá ceantar Bad Kissingen sa Ghearmáin
   [ag tógáil líonra téacs ar MeshCore](https://www.landkreis-badkissingen.de/wirtschaft/digitalisierung/kommunikationsnetze/index.html)
-  d'údaráis, do sheirbhísí éigeandála agus do láithreacha criticiúla. Is iad na
-  stáisiúin dóiteáin a nascann ar dtús.
+  d'údaráis, do sheirbhísí éigeandála agus do láithreacha ríthábhachtacha. Nascann na stáisiúin
+  dóiteáin ar dtús.
 - Vótáil comhairle Hilversum, san Ísiltír,
   [34 in aghaidh 1 ar son trialach](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien)
   le hathsheoltóir ar thúr halla an bhaile. Déanfaidh an bardas
   [measúnú air i bhfómhar 2027](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/).
-- Tá dhá réigiún sábháilteachta san Ísiltír, a eagraíonn an fhreagairt ar ghéarchéim,
-  ag déanamh turgnaimh le MeshCore:
+- Tá 2 réigiún sábháilteachta san Ísiltír, a eagraíonn an fhreagairt ar ghéarchéim,
+  ag triail MeshCore:
   [Limburg Theas](https://nos.nl/nieuwsuur/artikel/2607176-communicatie-hulpdiensten-valt-uit-bij-lange-stroomstoring-oplossing-niet-in-zicht)
   agus [Drenthe](https://www.rtvdrenthe.nl/nieuws/18438486/hackerspace-drenthe-werkt-aan-een-noodnetwerk-voor-de-provincie).
-  Deir Drenthe go bhfuil sé ró-luath le rá conas nó cathain a d'fhéadfadh an réigiún é a úsáid.
-- In Dalfsen, san Ísiltír freisin, tá oibrithe deonacha
-  [ag reáchtáil píolóta in éineacht leis na bardais](https://noodnetoverijssel.nl/).
-  Úsáideann siad raidió gutha ar dtús, agus MeshCore mar dhara sraith le haghaidh téacs.
+  Deir Drenthe go bhfuil sé róluath a rá conas nó cathain a d'fhéadfadh sé é a úsáid.
+- In Dalfsen, san Ísiltír freisin, reáchtálann oibrithe deonacha
+  [tionscadal píolótach in éineacht leis na bardais](https://noodnetoverijssel.nl/).
+  Úsáideann siad raidió gutha ar dtús agus MeshCore mar dhara ciseal don téacs.
 
 Níl a fhios ag aon duine an oibreoidh an mogalra in aice leat in éigeandáil.
 
 ## Cá as a dtagann na sonraí {#data}
 
-Aimsíonn an cuardach ar leathanach [na ngrúpaí áitiúla](/community/) áit le cóip de liostaí saora áiteanna agus cód poist [GeoNames](https://www.geonames.org/), faoi cheadúnas [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Tá an chóip ar an suíomh seo. Ní fhágann do chuardach do ghléas riamh, agus ní théann aon iarratas chuig GeoNames.
+Lorgaíonn an cuardach ar an leathanach [grúpaí áitiúla](/community/) áiteanna i gcóip de
+na liostaí saor in aisce d'áiteanna agus de chóid phoist ó [GeoNames](https://www.geonames.org/),
+faoin gceadúnas
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Tá an chóip ar
+an suíomh seo. Ní fhágann do chuardach do ghléas riamh, agus ní théann aon iarratas chuig
+GeoNames.

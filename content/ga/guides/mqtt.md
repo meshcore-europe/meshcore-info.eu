@@ -5,11 +5,11 @@ description: Déan breathnóir MeshCore d'athsheoltóir ESP32 le dochtearraí br
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7b9a9320'
-  seeded: '2026-11-02'
+  source_hash: '81677637'
+  seeded: '2026-12-13'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '0ccd4a85', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '602a1021']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', '49ad02ce', '19b33688', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', 'f6131e02', '99dc83fb']
+  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Nód is ea breathnóir a thuairiscíonn freisin an méid a chloiseann sé thar MQTT, trí Wi-Fi. Taispeánann gach breathnóir beagán níos mó den mhogalra ar an
@@ -24,13 +24,15 @@ MeshCore 1.18.0. Níl MQTT i MeshCore caighdeánach. Tagann gach ordú thíos ó
 
 ## An méid a theastaíonn uait {#need}
 
-- Clár ESP32 le Wi-Fi, mar shampla Heltec V3 nó V4, LilyGo T3S3 nó Xiao S3. Tá liosta de gach clár san
-  [eisiúint](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev).
-  Níl Wi-Fi ar chláir nRF52 ar nós an RAK4631.
-- Líonra Wi-Fi 2.4 GHz san áit a bhfuil an clár.
+- Bord ESP32 le Wi-Fi, mar shampla Heltec V3 nó V4, LilyGo T3S3 nó
+  Xiao S3. Tá liosta de gach bord san [eisiúint](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev).
+  Níl Wi-Fi ag boird nRF52 ar nós an RAK4631.
+- Líonra Wi-Fi 2.4 GHz san áit a bhfuil an bord.
 - Cábla sonraí USB, agus Chrome, Edge nó Opera ar do ríomhaire.
-- Cód an aerfoirt is gaire do do nód, 3 litir ar nós `AMS` nó `BRU`.
-  Insíonn sé do na bróicéirí (na freastalaithe a fhaigheann do thuairiscí) cén ceantar ina bhfuil do bhreathnóir.
+- An cód aerfoirt is gaire do do nód, 3 litir ar nós `AMS` nó `BRU`.
+  Insíonn sé do na bróicéirí (na freastalaithe a fhaigheann do thuairiscí) cén ceantar
+  ina bhfuil do bhreathnóir. Ní athraíonn an cód cé na teachtaireachtaí a chuireann do nód
+  ar aghaidh. Is iad na [réigiúin](/guides/settings/#traffic) a dhéanann é sin.
 
 Níl Wi-Fi san áit a bhfuil d'athsheoltóir, ach tá ríomhaire in aice leis?
 [Cruthaigh cumraíocht droichid](/guides/mctomqtt/) ina ionad sin.
@@ -113,9 +115,10 @@ Clóscríobh `get mqtt.status`. Taispeánann gach sliotán a staid:
 
 - `ok`: ceangailte.
 - `wait`: tá socrú in easnamh ar an sliotán, ar nós an chóid aerfoirt.
-- `disc`: gan cheangal fós. Seiceáil do Wi-Fi le `get wifi.status`.
-- `fail`: theip ar an sliotán 7 n-uaire as a chéile, thar thart ar 20 nóiméad, agus anois déanann sé iarracht uair amháin gach 30 nóiméad. Seiceáil seoladh an bhróicéara agus na sonraí logála isteach.
-- `inactive`: níl spás ar an gclár don sliotán seo. Féach
+- `disc`: níl sé ceangailte fós. Seiceáil do Wi-Fi le `get wifi.status`.
+- `fail`: theip ar an sliotán 7 n-uaire as a chéile, i rith timpeall 20 nóiméad, agus
+  déanann sé iarracht anois uair amháin gach 30 nóiméad. Seiceáil seoladh an bhróicéara agus na sonraí logála isteach.
+- `inactive`: níl spás ag an gclár don sliotán seo. Féach
   [Sliotáin bróicéara](#brokers).
 
 Ansin, lorg ainm d'athsheoltóra ar

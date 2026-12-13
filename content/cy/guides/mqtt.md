@@ -5,11 +5,11 @@ description: Tro ailadroddydd ESP32 yn arsyllwr MeshCore gyda chadarnwedd arsyll
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7b9a9320'
-  seeded: '2026-11-02'
+  source_hash: '81677637'
+  seeded: '2026-12-13'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '0ccd4a85', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '602a1021']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', '49ad02ce', '19b33688', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', 'f6131e02', '99dc83fb']
+  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Nod sydd hefyd yn adrodd yr hyn mae'n ei glywed dros MQTT, drwy Wi-Fi, yw arsyllwr. Mae pob arsyllwr yn dangos ychydig mwy o'r rhwyll ar y
@@ -24,15 +24,18 @@ MeshCore 1.18.0. Does gan MeshCore safonol ddim MQTT. Daw pob gorchymyn isod o g
 
 ## Beth sydd ei angen arnat ti {#need}
 
-- Bwrdd ESP32 gyda Wi-Fi, fel Heltec V3 neu V4, LilyGo T3S3 neu Xiao S3. Mae'r [rhyddhad](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
+- Bwrdd ESP32 gyda Wi-Fi, fel Heltec V3 neu V4, LilyGo T3S3 neu
+  Xiao S3. Mae'r [rhyddhad](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
   yn rhestru pob bwrdd. Does gan fyrddau nRF52 fel y RAK4631 ddim Wi-Fi.
-- Rhwydwaith Wi-Fi 2.4 GHz lle mae'r bwrdd.
+- Rhwydwaith Wi-Fi 2.4 GHz yn y man lle mae'r bwrdd.
 - Cebl data USB, a Chrome, Edge neu Opera ar dy gyfrifiadur.
 - Cod y maes awyr agosaf at dy nod, 3 llythyren fel `AMS` neu `BRU`.
-  Mae'n dweud wrth y broceriaid (y gweinyddion sy'n derbyn dy adroddiadau) ym mha ardal mae dy arsyllwr.
+  Mae'n dweud wrth y brocerion (y gweinyddion sy'n derbyn dy adroddiadau) ym mha
+  ardal mae dy arsylwr. Dydy'r cod ddim yn newid pa negeseuon mae dy nod
+  yn eu trosglwyddo. Mae [rhanbarthau](/guides/settings/#traffic) yn gwneud hynny.
 
 Dim Wi-Fi lle mae dy ailadroddydd, ond cyfrifiadur wrth ei ymyl?
-[Crea ffurfweddiad pont](/guides/mctomqtt/) yn lle hynny.
+[Adeilada ffurfweddiad pont](/guides/mctomqtt/) yn lle hynny.
 
 ## Fflachia'r gadarnwedd {#flash}
 
@@ -108,10 +111,11 @@ Teipia `get mqtt.status`. Mae pob slot yn dangos ei gyflwr:
 ```
 
 - `ok`: wedi cysylltu.
-- `wait`: mae gosodiad ar goll o'r slot, fel y cod maes awyr.
+- `wait`: mae gosodiad ar goll yn y slot, fel cod y maes awyr.
 - `disc`: heb gysylltu eto. Gwiria dy Wi-Fi gyda `get wifi.status`.
-- `fail`: methodd y slot 7 gwaith yn olynol, dros tua 20 munud, ac mae bellach yn ceisio unwaith bob 30 munud. Gwiria gyfeiriad a manylion mewngofnodi'r brocer.
-- `inactive`: does gan y bwrdd ddim lle i'r slot hwn. Edrycha ar
+- `fail`: methodd y slot 7 gwaith yn olynol, dros tua 20 munud, a nawr
+  mae'n ceisio unwaith bob 30 munud. Gwiria gyfeiriad a manylion mewngofnodi'r brocer.
+- `inactive`: does dim lle ar y bwrdd i'r slot hwn. Gwela
   [Slotiau broceriaid](#brokers).
 
 Yna chwilia am enw dy ailadroddydd ar

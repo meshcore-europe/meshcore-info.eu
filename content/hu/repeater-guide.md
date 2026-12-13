@@ -6,18 +6,14 @@ eyebrow: 868 MHz · legfeljebb 500 mW · engedély nélkül
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd42ee2ac'
-  seeded: '2026-11-21'
+  source_hash: '3c01776d'
+  seeded: '2026-12-13'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['05ee477a', '938c518c', '824ab38e', '662ea23c', '70faf508', 'b9991666', '69d7162f', 'bf712994', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['20ac0371', 'ed2b1adf', '432543ee', '7af42c89', 'd0f7543a', '9ef3580f', '3476aef7', '1bab7bec', 'bbea9a0c', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '957ae975', '98874949', '96d1ebad', 'dbd9fa1f', 'aa06d32b', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', 'e7f16724', 'd2e34ff0', 'bb195cfc', '90338c64', '2b1d995b', '992bed82', '62eb1543', '210f1b66', 'e817b1f7', '63f961dc', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', 'f5cfb426', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', '8aac2b33', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '684c9f4f', 'ede40fa5', 'b295580f', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
-Az átjátszók tartják össze a mesh-t. A companionök (a rádiók, amelyekről üzenetet küldesz) nem
-továbbítanak üzeneteket, ezért
-átjátszók nélkül csak a közvetlen hatótávolságban lévőket éred el. Egy jó helyen álló
-átjátszó a környéken mindenkinek kiterjeszti a mesh-t. Ez az útmutató a MeshCore
-firmware v1.18.0 verzióját követi.
+A mesh-t az átjátszók tartják össze. A companionök, vagyis a rádiók, amelyekről üzenetet küldesz, nem adják tovább az üzeneteket. Ezért átjátszók nélkül csak azokat éred el, akik közvetlen hatótávon belül vannak. Egy jó helyre telepített átjátszó a környéken mindenki számára kibővíti a mesh-t. Ez az útmutató a MeshCore firmware 1.19.0-s verzióján alapul.
 
 Mielőtt belekezdesz, beszélj a [helyi csoportoddal](/community/). Ők tudják, hol
 hiányzik a lefedettség, [melyik presetet használja a környéked](/guides/settings/), és hogyan nevezik el az átjátszókat. Nézd meg a
@@ -26,10 +22,7 @@ vagy helyi [csatornákon](/guides/channels/).
 
 ## Kell egyáltalán? {#need}
 
-Az átjátszó minden hallott flood üzenetet továbbküld, és a hatótávolságban lévő
-összes átjátszó ugyanazon az adási időn osztozik. Ahol a mesh már elér, ott egy újabb
-átjátszó forgalmat ad hozzá, lefedettséget nem. Egy magasra tett companion, például padlásablakban
-vagy erkélyen, már elég lehet.
+Az átjátszó minden hallott flood üzenetet továbbad. A hatótávon belüli összes átjátszó ugyanazon az adásidőn osztozik. Ahol a mesh már elér, egy újabb átjátszó a forgalmat növeli, a lefedettséget nem. Egy magasra, padlásablakba vagy erkélyre tett companion is elég lehet.
 
 Ott állíts fel átjátszót, ahol hiányzik a lefedettség:
 
@@ -37,25 +30,45 @@ Ott állíts fel átjátszót, ahol hiányzik a lefedettség:
   companionöd nem hall;
 - a helyi csoportod szerint a környéknek szüksége van egyre.
 
+A térkép azt mutatja, hol vannak átjátszók, de azt nem, hogy a companionöd eléri-e őket.
+Ezt ellenőrizd, mielőtt döntesz:
+
+- **Közeli csomópontok felderítése.** Ezzel az eszközzel a MeshCore appban
+  válaszra kéred a közvetlen hatótávodban lévő átjátszókat. Az app megmutatja,
+  mennyire jól hall téged mindegyik. Ehhez a companionödön 1.10.0-s vagy újabb firmware kell.
+- **Járd be a környéket.** Vidd végig a companionödet a környéken, pingeld az
+  átjátszókat, és küldj tesztüzeneteket. Ahol már nem jutnak át, ott
+  hiányzik a lefedettség.
+- **Kövess egy tesztüzenetet.** Küldj üzenetet egy csatornán, és keresd meg
+  egy [elemzőn](/map/). Az elemző megmutatja, mely átjátszók adták tovább.
+
+Forgalmas környéken az átjátszód sok másikat hall. Ilyenkor kisebb
+[adóteljesítmény](#erp) is elég lehet. Így az átjátszód nem növeli a
+forgalmat távoli helyeken.
+
 ## Válassz helyet {#site}
 
 A magasság többet ér a teljesítménynél. A LoRa 868 MHz-en szabad rálátás mellett
 jut a legmesszebbre. A dombok, épületek és sűrű fák sokkal több hatótávot vesznek el,
 mint amennyit néhány extra milliwatt visszahoz.
 
-- **Menj magasra.** Egy tető, egy árboc, egy magas épület vagy egy domb
-  sokkal nagyobb területet lefed, mint egy ablakpárkány. Már az is segít, ha
-  néhány méterrel a környező tetők fölé kerülsz.
-- **Tartsd szabadon az antennát.** Szereld a tetőperem fölé, távol a fémtől,
+- **Menj magasra.** Egy háztető, egy árboc, egy magas épület vagy egy domb sokkal
+  nagyobb területet fed le, mint egy ablakpárkány. Már néhány méterrel a környező tetők fölött is jobb.
+  Példának nézd meg a [DTIS által használt helyeket](https://www.dtis.io/locaties)
+  Hollandiában: 30 átjátszó, 10 és 208 m közötti magasságban. Drenthében egy átjátszó
+  a [hoogersmildei TV-tornyon](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) működik.
+- **Tartsd szabadon az antennát.** A tetőperem fölé szereld, távol a fémtől,
   az ereszcsatornáktól és más antennáktól.
-- **Nézd meg a kilátást.** A [HeyWhatsThat](https://www.heywhatsthat.com/)
-  és a hasonló eszközök megmutatják, mi látszik egy adott helyről. A MeshCore alkalmazás
-  [kiszámolja, mit ér el onnan egy átjátszó](#check-site).
-- **Hagyj szabad teret.** A rádiós útvonalhoz a közvetlen vonal körül is szabad
-  tér kell, nem csak magán a vonalon. 868 MHz-en ez a tér egy 5 km-es útvonal
-  közepén körben nagyjából 20 m. 20 km-es útvonalnál nagyjából 40 m.
-- **Kérj engedélyt.** Szerezd meg a tulajdonos hozzájárulását a tető vagy az
-  árboc használatához. Egyezz meg vele, hogyan jutsz el az átjátszóhoz karbantartáskor.
+- **Nézd meg, mi látszik a helyről.** A [HeyWhatsThat](https://www.heywhatsthat.com/)
+  és hasonló eszközök megmutatják, mit lehet látni egy adott pontról. A MeshCore app
+  [kiszámolja, mit ér el egy ott álló átjátszó](#check-site).
+- **Hagyj szabad teret.** A rádiós útvonalnak a közvetlen vonal körül is szabad tér kell,
+  nem csak magának a vonalnak. 868 MHz-en ez a tér egy 5 km-es útvonal közepén
+  kb. 20 m. Egy 20 km-es útvonalon kb. 40 m.
+- **Kérj engedélyt.** Szerezd meg a tulajdonos hozzájárulását a tetőhöz vagy az árbochoz.
+  Egyezzetek meg abban, hogyan férsz hozzá az átjátszóhoz karbantartáskor. Küldd el neki
+  az [Átjátszó az épületeden](/guides/host-a-repeater/) útmutatót. Ez megválaszolja
+  a kérdéseit, és egy rövid, aláírható megállapodás is van benne.
 
 ### Helyszín ellenőrzése az alkalmazásban {#check-site}
 
@@ -74,9 +87,9 @@ az eszköz beállításaiban add meg a tervezett magasságot. Az Antenna Coverag
 magasan lévő vevőantennával indul. Ha nincs rádió csatlakoztatva, a Line of Sight
 915 MHz-en indul: a beállításaiban add meg az [előbeállításod](/guides/settings/) frekvenciáját.
 
-Az eszközök magassági adatokból számolnak, a rádiódat nem próbálják ki. A fákat és
-az új épületeket magad ellenőrizd, aztán vigyél ki egy companiont a helyszínre, és nézd meg, mely
-átjátszókat hallja.
+Az eszközök magassági adatokból számolnak, és nem tesztelik a rádiódat. A fákat és
+az új épületeket magad ellenőrizd, aztán vigyél ki egy companiont a helyszínre, és nézd meg,
+mely átjátszókat hallja.
 
 ![A Line of Sight a MeshCore alkalmazásban: a terep 2 pont között és a fölötte lévő tér, amelyre a jelnek szüksége van](/media/guides/line-of-sight.webp)
 
@@ -84,22 +97,27 @@ az új épületeket magad ellenőrizd, aztán vigyél ki egy companiont a helysz
 
 ## Hardver {#hardware}
 
-- **Panel.** Válassz alacsony fogyasztású nRF52 panelt, például a
+- **Panel.** Válassz egy kis fogyasztású nRF52 panelt, például a
   [Heltec T114](/devices/), a RAK WisBlock vagy a SenseCAP Solar Node típust. Az ESP32
-  panelek többet fogyasztanak (az eszközoldal High jelöléssel látja el őket), így
-  nehéz őket napelemről üzemeltetni.
-- **Antenna.** 868 MHz-re készült antennát használj, függőlegesen felszerelve; az
-  [antenna-útmutató](/guides/antenna/) bemutatja a típusokat, csatlakozókat, kábeleket és
-  a rögzítést. Az antenna nyeresége beleszámít a törvényes teljesítménykorlátba; lásd:
-  [Törvényes korlátok](#legal).
-- **Kábel.** A koaxkábel legyen rövid, vagy használj kis veszteségű kábelt. 868 MHz-en néhány
-  méter vékony kábel a teljesítményed felét is elnyelheti.
-- **Doboz.** Időjárásálló doboz (IP65 vagy jobb) kábeltömszelencével, a páralecsapódás ellen
-  szellőző- vagy vízelvezető nyílással, világos színben vagy napellenzővel.
-  Az akkumulátorok rosszul bírják a hőséget, fagypont alatt pedig nem tölthetők.
-- **Villám.** A tetőn lévő antenna célpont. Kövesd a földelésre vonatkozó helyi szabályokat,
-  vagy szereld oda, ahol egy becsapódás nem érné el az épület
-  vezetékeit.
+  panelek több áramot vesznek fel (az eszközoldalon High jelzést kapnak), ezért
+  napelemről nehéz őket üzemeltetni.
+- **Antenna.** Használj 868 MHz-re készült antennát, és szereld fel függőlegesen. Az
+  [antennaútmutató](/guides/antenna/) leírja a típusokat, a csatlakozókat, a kábelt és
+  a szerelést. Az antenna nyeresége beleszámít a megengedett teljesítményhatárba. Lásd a
+  [Törvényes korlátok](#legal) részt.
+- **Kábel.** A koaxkábel legyen rövid, vagy használj kis veszteségű kábelt. 868 MHz-en
+  néhány méter vékony kábel a teljesítményed felét is elviheti.
+- **Doboz.** Időjárásálló doboz (IP65 vagy jobb) kábeltömszelencével, a pára ellen
+  szellőző- vagy vízelvezető nyílással, és világos színnel vagy napellenzővel.
+  Az akkumulátorok rosszul viselik a hőséget, és fagypont alatt nem tölthetők.
+- **Villám.** A tetőn lévő antenna célpont. Tartsd be a helyi földelési előírásokat,
+  vagy olyan helyre szereld, ahol egy becsapódás nem érné el az épület vezetékeit.
+
+- **Nézz meg teljes összeállításokat.** A cseh közösség összegyűjtötte az
+  [átjátszó-összeállításokat](https://meshcore.cz/en:hardware:stavby) az alkatrészekkel,
+  az árakkal és tűzveszélyességi besorolással. Ezek példák, a wiki nem ellenőrizte
+  őket. Az akkumulátorok kigyulladhatnak: csak akkor építs ilyet magad, ha értesz
+  az elektronikához.
 
 ## Táplálás és a napelem méretezése {#power}
 
@@ -122,6 +140,39 @@ hasznos kapacitás 3.7 V-on. Ha a PVGIS szerint a helyszíneden egy 1 W-os napel
 napi 0.5 Wh-t ad, legalább 2 W-os napelem kell, 3-5 W-tal pedig
 marad tartalék a felhőkre, a hóra és az öregedésre.
 
+### Döntsd meg a panelt {#panel}
+
+A téli nap alacsonyan jár, ezért a vízszintesen fekvő panel kevés fényt fog fel. Fordítsd dél felé, és döntsd meg 60–70°-ban. A hó is hamarabb lecsúszik róla.
+
+Ennyit ad a panel minden wattja egy átlagos decemberi napon:
+
+| Hely | Vízszintes | 60°-os dőléssel |
+| --- | --- | --- |
+| Róma | 1,34 Wh | 3,13 Wh |
+| München | 0,71 Wh | 1,85 Wh |
+| Amszterdam | 0,37 Wh | 1,08 Wh |
+| Stockholm | 0,08 Wh | 0,54 Wh |
+| Trondheim | 0,01 Wh | 0,08 Wh |
+| Tromsø | 0 Wh | 0 Wh |
+
+A számítás a PVGIS 5.2-vel készült, dél felé néző panelre, 14%-os veszteséggel. A fák,
+az épületek és a hó csökkentik ezeket az értékeket. Utoljára ellenőrizve: 2026. december 3.
+
+**Messze északon** a nap nem tartja üzemben az átjátszót egész télen. Tromsø közelében decemberben és januárban semmi energiát nem ad, bármilyen dőlésszögnél. Válassz hálózati áramellátású helyet, vagy számíts arra, hogy az átjátszó leáll, amíg vissza nem tér a nap.
+
+### Illeszd a panelt a kártyához {#panel-voltage}
+
+A túl nagy feszültség tönkreteheti a kártya napelemes bemenetét. Mielőtt napelemet veszel, nézd meg a kártyád határértékét:
+
+- A RAK19007 alaplap
+  [legfeljebb 5,5 V-ot](https://docs.rakwireless.com/product-categories/wisblock/rak19007/datasheet/) bír el.
+- A Heltec T114-hez a Heltec
+  [körülbelül 5 V-os panelt](https://heltec.org/project/mesh-node-t114/) ajánl.
+- A Heltec MeshSolarhoz
+  [18 és 24 V közötti](https://resource.heltec.cn/download/MeshSolar/datasheet/MeshSolar_V1.0.0.pdf) panel kell.
+
+A 12 V-os panelhez egy hozzá való töltő kell, a panel és az akkumulátor közé.
+
 ## Beállítás {#config}
 
 **Flashelés.** Nyisd meg a [webes flashert](https://flasher.meshcore.io), és válaszd a paneledhez a
@@ -133,17 +184,18 @@ nyisd meg a [config.meshcore.io](https://config.meshcore.io) oldalt vagy a flash
 konzolját. Bármilyen soros terminált is használhatsz 115200 baudon. A legfontosabb
 parancsok:
 
-| Teendő | Parancs |
+| Mit | Parancs |
 |---|---|
-| Az admin jelszó módosítása | `password <new password>` |
-| Jelszó a vendégeknek, akik lekérdezhetik az állapotát | `set guest.password <password>` |
-| Elnevezés | `set name <name>` |
+| Az admin jelszó megváltoztatása | `password <new password>` |
+| Jelszó a vendégeknek, akik olvashatják az állapotát | `set guest.password <password>` |
+| Jelszó, amellyel a szenzorait is olvashatod (1.19 óta) | `set ro.password <password>` |
+| Név megadása | `set name <name>` |
 | Rádiós előbeállítás: frekvencia, sávszélesség, SF, CR (újraindítás után lép életbe) | `set radio 869.618,62.5,8,8` |
-| Kitöltési tényező korlátja, százalékban | `set dutycycle 10` |
-| A rádiócsip adási teljesítménye, dBm-ben | `set tx <dBm>` |
+| A kitöltési tényező korlátja, százalékban | `set dutycycle 10` |
+| A rádiós chip adóteljesítménye, dBm-ben | `set tx <dBm>` |
 | Pozíció, hogy megjelenjen a térképeken | `set lat <degrees>` és `set lon <degrees>` |
-| Elérhetőség a többi üzemeltetőnek | `set owner.info <text>` |
-| A flood advertek közötti órák száma (ezeket az egész mesh hallja) | `set flood.advert.interval <hours>` |
+| Elérhetőség más üzemeltetők számára | `set owner.info <text>` |
+| A flood advertek közötti idő órában (ezeket az egész mesh hallja) | `set flood.advert.interval <hours>` |
 | Azonnali bejelentés | `advert` |
 | Újraindítás | `reboot` |
 
@@ -155,6 +207,20 @@ megnézheti az átjátszó állapotát és a szomszédait. Minden lekérdezés f
 jelent a mesh-en. Állíts be vendégjelszót, és add meg azoknak, akiknek szükségük
 van rá.
 
+Az 1.19-es verzió óta az átjátszónak csak olvasási jelszava is lehet. Aki ezzel lép be,
+az átjátszó szenzorait is leolvassa, de semmin nem változtat. Alapból üres, és
+ilyenkor senki nem használhatja. A 3 jelszónak egymástól eltérőnek kell lennie.
+
+**Küldj kevés advertet.** Az átjátszó advertek nélkül is továbbít. Az advertjei
+csak arra jók, hogy bekerüljön mások kapcsolatlistájába. A flood advert úgy terjed, mint egy első
+üzenet: minden átjátszó, amely hallja, újra elküldi, alapból legfeljebb 8 ugrásig.
+Az átjátszó alapból 47 óránként küld egyet. Kapcsold ki a
+`set flood.advert.interval 0` paranccsal, hacsak a [helyi csoportod](/community/) nem kéri.
+Ha megtartod, a leghosszabb időköz 168 óra. A nulla ugrásos advert
+csak a közvetlen hatótávon belüli csomópontokhoz jut el, és egyetlen adásba kerül. Egy új átjátszó
+2 percenként küld egyet, amíg el nem mentesz egy beállítást. Ha meg akarod tartani őket,
+állítsd az `advert.interval` értékét 60 és 240 perc közé.
+
 **Válassz nevet.** Úgy nevezd el, ahogy a helyi csoportod is elnevezi az átjátszóit.
 Ha nincs csoportod, írd bele az országot, a helyet és egy rövid nevet, például
 `DE-63477-MUF1`. Így a többi üzemeltető látja, hol van az átjátszó. A név
@@ -163,13 +229,9 @@ legfeljebb 31 bájt lehet, és ebből 23 fér el egy olyan advertben, amely poz�
 A fenti `set radio` példa az EU/UK (Narrow) presetre vonatkozik. Helyette a környéked presetjének értékeit használd:
 a [Javasolt beállítások](/guides/settings/) oldal országonként felsorolja őket.
 
-**Állítsd be az órát.** Óramodul (RTC) nélkül az átjátszó minden áramszünetnél elveszíti az időt, és 2024 májusára áll vissza. Működés közben az órája el is csúszik: egyre jobban siet vagy késik. Ezért időnként állítsd be az órát: lépj be távolról az alkalmazásból, és használd a `clock sync` parancsot, vagy állítsd be az időt USB-n. RTC modullal erre ritkán van szükség: áramszünet alatt is megőrzi az időt, és sokkal kevésbé csúszik el. A firmware magától felismeri a DS3231, RV3028, PCF8563 vagy RX8130 modult.
+**Állítsd be az órát.** Óramodul (RTC) nélkül az átjátszó minden áramszünetnél elveszíti az időt, és 2024 májusától indul újra. Működés közben az órája el is csúszik: egyre jobban siet vagy késik. Ezért időnként állítsd be az órát. Lépj be távolról az appból, és használd a `clock sync` parancsot, vagy állítsd be az időt USB-n. RTC modullal ritkán kell ezt megtenned: a modul áramszünet alatt is megtartja az időt, és sokkal kevésbé csúszik el. A firmware magától felismeri a DS3231, RV3028, PCF8563 vagy RX8130 modult.
 
-**GPS-es panellel** mindkettő beáll magától. A `gps on` után az átjátszó 30 percenként
-a GPS-ből veszi át az időt, a `gps setloc` pedig beírja a pozícióját a
-`lat` és `lon` értékekbe. A GPS bekapcsolva folyamatosan fogyaszt. Napelemes táplálásnál
-a helyszínen egyszer futtasd le a `gps setloc` parancsot, aztán kapcsold ki a `gps off` paranccsal.
-Ezután az órát megint a `clock sync` paranccsal kell beállítanod.
+**A GPS-es kártya** mindkettőt beállítja helyetted. A `gps on` után az átjátszó 30 percenként a GPS-ről veszi az időt. A `gps setloc` a pozícióját a `lat` és `lon` értékekbe másolja. A GPS folyamatosan fogyaszt, amíg be van kapcsolva. Napelemes átjátszón futtasd le egyszer a `gps setloc` parancsot a helyszínen, aztán kapcsold ki a `gps off` paranccsal. Ezután az órát újra szinkronizálnod kell a `clock sync` paranccsal. Az 1.19-es verzió óta a `gps period 1h` óránként egyszer ébreszti fel a GPS-t, ahelyett hogy folyamatosan bekapcsolva tartaná.
 
 **Kezeld távolról.** Amikor már a mesh-en van, lépj be a MeshCore appból
 az admin jelszóval. Itt látod az állapotát, és ugyanazokat a parancsokat rádión keresztül is
@@ -186,10 +248,10 @@ A teljes parancslistát a
 
 ## Frissítés vezeték nélkül {#update}
 
-Ha az átjátszó már fent van a magasban, a földről frissíted. Lépj be a
-MeshCore appból az admin jelszóval, nyisd meg a parancssorát, és írd be:
-`start ota`. A folytatás a paneltől függ; más panelek `Error` választ adnak,
-ezeket USB-n frissíted.
+Ha az átjátszó már fent van a magasban, a földről frissíted. Jelentkezz be a
+MeshCore appban az admin jelszóval, nyisd meg a parancssorát, és írd be:
+`start ota`. Az nRF52 és ESP32 kártyák lépései alább jönnek. Minden más kártya `Error` üzenettel válaszol:
+ezeket USB-n frissítsd.
 
 **nRF52 panelek**, például RAK, Heltec T114, Seeed XIAO és SenseCAP Solar:
 
@@ -210,12 +272,12 @@ Frissítés után a `ver` parancs megmutatja, melyik firmware-verzió fut most.
 
 **ESP32 panelek**, például a Heltec V3 és V4:
 
-1. Töltsd le a webes flasherből a paneledhez a **non-merged** `.bin` fájlt:
-   azt, amelynek a nevében nem szerepel a "merged" szó.
-2. Írd be: `start ota`. Az átjátszó megnyit egy `MeshCore-OTA` nevű WiFi hálózatot,
-   és válaszul megadja a feltöltőoldala címét.
-3. A WiFi hatótávolságán belül csatlakoztasd a telefonodat vagy laptopodat ehhez a hálózathoz, nyisd meg
-   a címet, és töltsd fel a fájlt.
+1. Töltsd le a webes flasherből a paneledhez tartozó **nem egyesített** `.bin` fájlt:
+   azt, amelynek a nevében nem szerepel a „merged” szó.
+2. Írd be: `start ota`. Az átjátszó `MeshCore-OTA` nevű Wi-Fi hálózatot hoz létre,
+   és válaszként elküldi a feltöltőoldala címét.
+3. A Wi-Fi hatótávolságán belül csatlakoztasd a telefonodat vagy a laptopodat ehhez a hálózathoz,
+   nyisd meg a címet, és töltsd fel a fájlt.
 
 ## Törvényes korlátok {#legal}
 

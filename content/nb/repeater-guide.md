@@ -6,18 +6,14 @@ eyebrow: 868 MHz · opptil 500 mW · lisensfritt
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd42ee2ac'
-  seeded: '2026-11-21'
+  source_hash: '3c01776d'
+  seeded: '2026-12-13'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['05ee477a', '938c518c', '824ab38e', '662ea23c', '70faf508', 'b9991666', '69d7162f', 'bf712994', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['20ac0371', 'ed2b1adf', '432543ee', '7af42c89', 'd0f7543a', '9ef3580f', '3476aef7', '1bab7bec', 'bbea9a0c', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '957ae975', '98874949', '96d1ebad', 'dbd9fa1f', 'aa06d32b', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', 'e7f16724', 'd2e34ff0', 'bb195cfc', '90338c64', '2b1d995b', '992bed82', '62eb1543', '210f1b66', 'e817b1f7', '63f961dc', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', 'f5cfb426', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', '8aac2b33', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '684c9f4f', 'ede40fa5', 'b295580f', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
-Repeaterne bærer meshet. Companions, radioene du sender meldinger fra, sender ikke
-meldinger videre. Uten
-repeatere når du derfor bare folk innenfor direkte rekkevidde. En repeater på riktig
-sted utvider meshet for alle rundt den. Denne guiden følger MeshCore
-firmware v1.18.0.
+Repeatere bærer meshen. Companions, radioene du sender meldinger fra, videresender ikke meldinger, så uten repeatere når du bare folk innenfor direkte rekkevidde. En repeater på riktig sted utvider meshen for alle rundt seg. Denne guiden følger MeshCore-firmware 1.19.0.
 
 Før du begynner, bør du snakke med den [lokale gruppen din](/community/). De vet hvor
 dekningen mangler, hvilket [preset området ditt bruker](/guides/settings/) og hvordan repeatere skal navngis. Sjekk
@@ -26,10 +22,10 @@ eller lokale [kanalene](/guides/channels/).
 
 ## Trenger du en? {#need}
 
-En repeater sender videre hver flood-melding den hører. Alle repeatere innenfor
-rekkevidde deler den samme sendetiden. Der meshet allerede når deg, gir én repeater til
-mer trafikk og ingen ekstra dekning. En companion som står høyt, i et loftsvindu
-eller på en balkong, kan være alt du trenger.
+En repeater videresender hver flood-melding den hører, og alle repeatere innenfor
+rekkevidde deler på den samme sendetiden. Der meshen allerede når deg, gir én repeater
+til mer trafikk, ikke mer dekning. En companion plassert høyt, i et loftsvindu eller på
+en balkong, kan være alt du trenger.
 
 Sett opp en repeater der dekningen mangler:
 
@@ -37,24 +33,45 @@ Sett opp en repeater der dekningen mangler:
   companionen din ikke hører;
 - den lokale gruppen din sier at området trenger en.
 
+Et kart viser hvor repeaterne står, ikke om companionen din når dem.
+Sjekk det før du bestemmer deg:
+
+- **Finn noder i nærheten.** Dette verktøyet i MeshCore-appen ber
+  repeaterne innenfor direkte rekkevidde om å svare, og viser hvor godt hver av dem hører
+  deg. Companionen din trenger firmware 1.10.0 eller nyere.
+- **Gå en runde.** Ta med deg companionen din rundt i området, ping
+  repeaterne og send testmeldinger. Der meldingene ikke lenger kommer fram,
+  mangler det dekning.
+- **Følg en testmelding.** Send en melding i en kanal og slå den opp i
+  en [analysator](/map/). Den viser hvilke repeatere som sendte den videre.
+
+I et travelt område hører repeateren din mange andre. Da kan en lavere
+[sendeeffekt](#erp) være nok, og den hindrer repeateren din i
+å øke trafikken langt unna.
+
 ## Velg et sted {#site}
 
 Høyde slår effekt. LoRa på 868 MHz går best med fri sikt.
 Åser, bygninger og tett skog koster langt mer rekkevidde enn noen få ekstra
 milliwatt vinner tilbake.
 
-- **Sett den høyt.** Et tak, en mast, en høy bygning eller en ås dekker langt mer
+- **Plasser den høyt.** Et tak, en mast, en høy bygning eller en ås dekker langt mer
   enn en vinduskarm. Selv noen få meter over takene rundt hjelper.
+  Se [stedene DTIS bruker](https://www.dtis.io/locaties) i Nederland for
+  eksempler: 30 repeatere, 10 til 208 m over bakken. I Drenthe står en repeater
+  på [TV-tårnet i Hoogersmilde](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/).
 - **Hold antennen fri.** Monter den over takkantene, unna metall, takrenner og
   andre antenner.
-- **Sjekk sikten.** Verktøy som [HeyWhatsThat](https://www.heywhatsthat.com/)
+- **Sjekk utsikten.** Verktøy som [HeyWhatsThat](https://www.heywhatsthat.com/)
   viser hva du kan se fra et sted. MeshCore-appen
   [beregner hva en repeater der kan nå](#check-site).
-- **Sørg for klaring.** En radiosti trenger fri plass rundt den direkte linjen,
+- **Sørg for klaring.** En radiosti trenger fri plass rundt den rette linjen,
   ikke bare selve linjen. På 868 MHz er denne plassen omtrent 20 m rundt
-  midten av en sti på 5 km. På 20 km er den omtrent 40 m.
-- **Be om lov.** Få samtykke fra eieren av taket eller masten, og avtal
-  hvordan du får tilgang til repeateren ved vedlikehold.
+  midten av en sti på 5 km. På en sti på 20 km er den omtrent 40 m.
+- **Spør om lov.** Få samtykke fra eieren av taket eller masten, og avtal
+  hvordan du kommer til repeateren for vedlikehold. Send eieren
+  [En repeater på bygningen din](/guides/host-a-repeater/). Den svarer på
+  spørsmålene eieren har, og har en kort avtale å signere.
 
 ### Sjekk et sted i appen {#check-site}
 
@@ -75,7 +92,7 @@ i 1 m høyde. Uten tilkoblet radio starter Line of Sight på 915 MHz: legg inn
 frekvensen for [forhåndsinnstillingen](/guides/settings/) din i innstillingene.
 
 Verktøyene beregner ut fra høydedata og tester ikke radioen din. Sjekk trær og
-nye bygninger selv, og ta så med en companion til stedet og se hvilke
+nye bygninger selv, ta så med en companion til stedet og se hvilke
 repeatere den hører.
 
 ![Line of Sight i MeshCore-appen: terrenget mellom 2 punkter og rommet signalet trenger over det](/media/guides/line-of-sight.webp)
@@ -84,22 +101,28 @@ repeatere den hører.
 
 ## Maskinvare {#hardware}
 
-- **Kort.** Velg et nRF52-kort med lavt strømforbruk, som
+- **Kort.** Velg et nRF52-kort med lavt strømforbruk, for eksempel
   [Heltec T114](/devices/), RAK WisBlock eller SenseCAP Solar Node. ESP32-kort
-  bruker mer strøm (enhetssiden merker dem med High), og det gjør
-  solcelledrift vanskelig.
+  bruker mer strøm (enhetssiden merker dem High), og det gjør solcelledrift
+  vanskelig.
 - **Antenne.** Bruk en antenne laget for 868 MHz, montert loddrett.
   [Antenneguiden](/guides/antenna/) tar for seg typer, kontakter, kabel og
   montering. Antenneforsterkningen teller med i den lovlige effektgrensen. Se
   [Lovlige grenser](#legal).
-- **Kabel.** Hold koaksialkabelen kort, eller bruk lavtapskabel. På 868 MHz kan noen
-  få meter tynn kabel koste deg halve effekten.
-- **Kapsling.** Bruk en værbestandig boks (IP65 eller bedre) med kabelnippel, et
-  luftehull eller dreneringshull mot kondens, og en lys farge eller solskjerm.
+- **Kabel.** Hold koaksialkabelen kort, eller bruk kabel med lavt tap. På 868 MHz
+  kan noen få meter tynn kabel koste deg halvparten av effekten.
+- **Kabinett.** En værbestandig boks (IP65 eller bedre) med kabelgjennomføring,
+  et lufte- eller dreneringshull mot kondens, og lys farge eller solskjerm.
   Batterier tåler varme dårlig og kan ikke lades under frysepunktet.
 - **Lyn.** En antenne på et tak er et mål. Følg lokale regler for
-  jording, eller monter den der et nedslag ikke når det elektriske anlegget
-  i bygningen.
+  jording, eller monter den der et nedslag ikke når bygningens
+  elektriske anlegg.
+
+**Se ferdige bygg.** Det tsjekkiske miljøet lister opp
+[repeaterbygg](https://meshcore.cz/en:hardware:stavby) med deler,
+priser og en vurdering av brannrisikoen. Byggene er eksempler, og wikien har ikke kontrollert
+dem. Batterier kan ta fyr: bygg en selv bare hvis du kan
+elektronikk.
 
 ## Strøm og dimensjonering av solcelleanlegg {#power}
 
@@ -126,6 +149,42 @@ brukbar kapasitet ved 3,7 V. Hvis PVGIS sier at et 1 W-panel på stedet ditt gir
 0,5 Wh per dag i desember, trenger du minst et 2 W-panel. Med 3 til 5 W
 har du margin for skyer, snø og aldring.
 
+### Vinkle panelet {#panel}
+
+Vintersola står lavt, så et panel som ligger flatt fanger lite. Vend det mot
+sør og vinkle det 60 til 70°. Snø glir også raskere av.
+
+Dette gir hver watt solpanel på en gjennomsnittlig dag i desember:
+
+| Sted | Flatt | Vinklet 60° |
+| --- | --- | --- |
+| Roma | 1,34 Wh | 3,13 Wh |
+| München | 0,71 Wh | 1,85 Wh |
+| Amsterdam | 0,37 Wh | 1,08 Wh |
+| Stockholm | 0,08 Wh | 0,54 Wh |
+| Trondheim | 0,01 Wh | 0,08 Wh |
+| Tromsø | 0 Wh | 0 Wh |
+
+Beregnet med PVGIS 5.2 for et panel som vender mot sør, med 14 % tap. Trær,
+bygninger og snø gir lavere tall. Sist sjekket: 3. desember 2026.
+
+**Langt nord** klarer ikke sola å drive en repeater gjennom vinteren. Nær
+Tromsø gir den ingenting i desember og januar, uansett vinkel. Velg et sted
+med tilgang til strømnettet, eller regn med at repeateren stopper til sola er tilbake.
+
+### Velg et panel som passer til kortet {#panel-voltage}
+
+For høy spenning kan ødelegge solcelleinngangen på et kort. Sjekk hvilken grense kortet ditt har før du kjøper et panel:
+
+- Basiskortet RAK19007 tåler
+  [høyst 5,5 V](https://docs.rakwireless.com/product-categories/wisblock/rak19007/datasheet/).
+- For Heltec T114 anbefaler Heltec
+  [et panel på omtrent 5 V](https://heltec.org/project/mesh-node-t114/).
+- Heltec MeshSolar trenger et panel på
+  [18 til 24 V](https://resource.heltec.cn/download/MeshSolar/datasheet/MeshSolar_V1.0.0.pdf).
+
+Et 12 V-panel trenger en egen lader for solcellepaneler, plassert mellom panelet og batteriet.
+
 ## Sett den opp {#config}
 
 **Flash.** Bruk [nettflasheren](https://flasher.meshcore.io) og velg
@@ -141,14 +200,15 @@ kommandoene:
 |---|---|
 | Endre administratorpassordet | `password <new password>` |
 | Passord for gjester, som kan lese statusen | `set guest.password <password>` |
+| Passord som også gir tilgang til sensorene, fra 1.19 | `set ro.password <password>` |
 | Gi den et navn | `set name <name>` |
-| Radioforhåndsinnstilling: frekvens, båndbredde, SF, CR (start på nytt for at endringen skal gjelde) | `set radio 869.618,62.5,8,8` |
+| Forhåndsinnstilling for radioen: frekvens, båndbredde, SF, CR (start på nytt for å bruke den) | `set radio 869.618,62.5,8,8` |
 | Grense for driftssyklus, i prosent | `set dutycycle 10` |
 | Sendeeffekten til radiobrikken, i dBm | `set tx <dBm>` |
-| Posisjon, så den vises på kart | `set lat <degrees>` og `set lon <degrees>` |
+| Posisjon, slik at den vises på kart | `set lat <degrees>` og `set lon <degrees>` |
 | Kontaktinformasjon for andre operatører | `set owner.info <text>` |
-| Timer mellom flood-adverts, de som hele meshet hører | `set flood.advert.interval <hours>` |
-| Kunngjør den nå | `advert` |
+| Timer mellom flood-adverts, de som hele meshen hører | `set flood.advert.interval <hours>` |
+| Send en advert nå | `advert` |
 | Start på nytt | `reboot` |
 
 Standard admin-passord er `password`, og alle som logger inn med det,
@@ -159,6 +219,13 @@ passord og lese statusen til repeateren og naboene dens. Hver forespørsel blir
 trafikk på meshet. Sett et gjestepassord og gi det til dem som trenger
 det.
 
+Fra og med 1.19 kan en repeater også ha et passord med bare lesetilgang. Den som logger inn
+med det, leser i tillegg sensorene til repeateren og endrer ingenting. Det er tomt
+fra start, og da kan ingen bruke det. De 3 passordene må være forskjellige fra
+hverandre.
+
+**Send få adverts.** En repeater ruter uten adverts. Advertene dens gjør bare at den havner i andres kontaktlister. En flood-advert sprer seg som en første melding: hver repeater som hører den, sender den videre, opptil 8 hopp som standard. En repeater sender en hver 47. time som standard. Slå den av med `set flood.advert.interval 0`, med mindre den [lokale gruppen din](/community/) ber om den. Hvis du beholder den, er 168 timer det lengste intervallet. En zero-hop-advert når bare noder innenfor direkte rekkevidde og koster én sending. En ny repeater sender en hvert 2. minutt til du lagrer en innstilling. Vil du beholde dem, setter du `advert.interval` til mellom 60 og 240 minutter.
+
 **Velg et navn.** Gi den navn slik den lokale gruppen din navngir repeaterne sine.
 Har du ingen gruppe, setter du inn land, sted og et kort navn, for eksempel
 `DE-63477-MUF1`. Da ser andre operatører hvor repeateren står. Et navn
@@ -168,13 +235,15 @@ kan være på opptil 31 byte, og i en advert som også har med en posisjon, er d
 området ditt i stedet: [Anbefalte innstillinger](/guides/settings/) viser dem
 per land.
 
-**Still klokka.** Uten en klokkemodul (RTC) mister en repeater tiden ved hvert strømbrudd, og klokka starter på nytt i mai 2024. Mens repeateren kjører, driver også klokka: den går stadig mer for fort eller for sakte. Still derfor klokka av og til: logg inn eksternt fra appen og bruk `clock sync`, eller still tiden over USB. Med en RTC-modul trenger du sjelden det: den holder tiden gjennom strømbrudd og driver langt mindre. Firmwaren finner en DS3231-, RV3028-, PCF8563- eller RX8130-modul av seg selv.
+**Still klokka.** Uten klokkemodul (RTC) mister en repeater tiden ved
+hvert strømbrudd og starter igjen fra mai 2024. Mens den går, driver også
+klokka: den går stadig mer foran eller bak. Still derfor klokka av og til: logg
+inn eksternt fra appen og bruk `clock sync`, eller still tiden over USB. Med
+en RTC-modul trenger du sjelden å gjøre det: den holder tiden gjennom strømbrudd og
+driver langt mindre. Firmwaren finner selv en DS3231-, RV3028-, PCF8563- eller
+RX8130-modul.
 
-**Et kort med GPS** stiller inn begge for deg. Etter `gps on` henter repeateren
-tiden fra GPS hvert 30. minutt, og `gps setloc` kopierer posisjonen dens inn i
-`lat` og `lon`. GPS-en bruker strøm hele tiden den er på. På solcelledrift kjører du
-`gps setloc` én gang på stedet og slår den av med `gps off`. Etter det trenger klokka
-en ny `clock sync`.
+**Et kort med GPS** stiller inn begge deler for deg. Etter `gps on` henter repeateren tiden fra GPS hvert 30. minutt, og `gps setloc` kopierer posisjonen dens til `lat` og `lon`. GPS-en bruker strøm så lenge den er på. Med solcelledrift kjører du `gps setloc` én gang på stedet og slår GPS-en av med `gps off`. Da trenger klokka `clock sync` igjen. Fra og med 1.19 vekker `gps period 1h` GPS-en én gang i timen i stedet for å la den stå på.
 
 **Administrer den eksternt.** Når den er på meshet, logger du inn fra MeshCore-appen
 med admin-passordet. Der leser du statusen og bruker de samme kommandoene
@@ -191,10 +260,10 @@ Den fullstendige kommandolisten finner du i
 
 ## Oppdater den trådløst {#update}
 
-Når repeateren står høyt oppe, oppdaterer du den fra bakken. Logg inn fra
+Når repeateren står høyt oppe, oppdaterer du den fra bakken. Logg inn på den fra
 MeshCore-appen med admin-passordet, åpne kommandolinjen og skriv
-`start ota`. Hva som skjer videre, avhenger av kortet. Andre kort svarer `Error`,
-og dem oppdaterer du over USB.
+`start ota`. Stegene for nRF52- og ESP32-kort kommer nedenfor. Alle andre kort svarer `Error`:
+oppdater dem via USB.
 
 **nRF52-kort**, som RAK, Heltec T114, Seeed XIAO og SenseCAP Solar:
 
@@ -215,11 +284,11 @@ Etter en oppdatering viser `ver` hvilken firmwareversjon som kjører nå.
 
 **ESP32-kort**, som Heltec V3 og V4:
 
-1. Last ned **ikke-sammenslått** `.bin` for kortet ditt fra nettflasheren:
-   filen uten «merged» i navnet.
-2. Skriv `start ota`. Repeateren åpner et WiFi-nettverk som heter `MeshCore-OTA`,
+1. Last ned `.bin`-filen **uten merged** for kortet ditt fra nettflasheren:
+   filen som ikke har «merged» i navnet.
+2. Skriv `start ota`. Repeateren åpner et Wi-Fi-nettverk som heter `MeshCore-OTA`,
    og svarer med adressen til opplastingssiden sin.
-3. Innenfor WiFi-rekkevidde kobler du telefonen eller den bærbare til det nettverket, åpner
+3. Innenfor Wi-Fi-rekkevidde kobler du telefonen eller den bærbare PC-en til nettverket, åpner
    adressen og laster opp filen.
 
 ## Lovlige grenser {#legal}

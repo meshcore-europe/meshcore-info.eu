@@ -3,7 +3,7 @@
     "language": "mt",
     "name": "Malti",
     "managed_by": "community",
-    "updated": "2026-11-30"
+    "updated": "2026-12-13"
   },
   "site_tagline": {
     "value": "Messaġġi off-grid madwar l-Ewropa",
@@ -22,6 +22,12 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "f31fb882"
+  },
+  "meta_title.apps": {
+    "value": "App ta' MeshCore għal Android, iOS, PC u web",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "609c8eb6"
   },
   "meta_title.community": {
     "value": "Gruppi lokali ta' MeshCore fl-Ewropa",
@@ -88,6 +94,30 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "feefe939"
+  },
+  "meta_title.guides-room-server": {
+    "value": "Kif tissettja room server ta' MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "61ddbf4f"
+  },
+  "meta_title.guides-without-a-repeater": {
+    "value": "MeshCore mingħajr repeater, għal gruppi",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "2ff4463d"
+  },
+  "meta_title.guides-host-a-repeater": {
+    "value": "Repeater ta' MeshCore fuq il-bini tiegħek",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "9780bb5c"
+  },
+  "meta_title.found-a-repeater": {
+    "value": "Sibt repeater ta' MeshCore? X'inhi l-kaxxa",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "2831d2f8"
   },
   "meta_title.guides-filter": {
     "value": "Filtru tal-pakketti għar-repeaters ta' MeshCore",
@@ -162,10 +192,10 @@
     "_source": "c9b8cb68"
   },
   "meta_title.support": {
-    "value": "Irranġa problemi ta' MeshCore",
+    "value": "Għajnuna għal MeshCore: solvi problema, sir af kif",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "2c54394c"
+    "_seeded": "2026-12-13",
+    "_source": "647a0ffc"
   },
   "meta_title.support-no-nodes": {
     "value": "MeshCore ma jara l-ebda node",
@@ -202,6 +232,36 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "c9f8e18b"
+  },
+  "meta_title.support-add-contact": {
+    "value": "Kif iżżid kuntatt f'MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "f7c11a64"
+  },
+  "meta_title.support-private-message": {
+    "value": "Kif tibgħat messaġġ privat f'MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "b4e9f0cd"
+  },
+  "meta_title.support-reach-repeater": {
+    "value": "Kif tikkonnettja ma' repeater ta' MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "c2efe6be"
+  },
+  "meta_title.support-manage-repeater": {
+    "value": "Kif tikkonfigura repeater ta' MeshCore mill-bogħod",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "fc729a49"
+  },
+  "meta_title.support-change-key": {
+    "value": "Kif tibdel iċ-ċavetta pubblika tiegħek f'MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "920c9aa7"
   },
   "site_description": {
     "value": "Il-gwida tal-komunità għal MeshCore fl-Ewropa: kif tibda, hardware, gruppi lokali, mapep tal-kopertura u repeaters. Mhux kummerċjali u open source.",
@@ -1505,6 +1565,12 @@
     "_seeded": "2026-11-02",
     "_source": "c205924d"
   },
+  "project_cat_network": {
+    "value": "Netwerk",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1744b964"
+  },
   "project_archived": {
     "value": "Arkivjat",
     "_ai": true,
@@ -2291,6 +2357,18 @@
     "_seeded": "2026-11-02",
     "_source": "0eab0a7c"
   },
+  "device.heltec-meshpocket-v2.notes": {
+    "value": "Power bank b'node ġewwa li jiċċarġja t-telefon tiegħek mingħajr wajer. Għandu GPS, u jaħdem ukoll bħala repeater jew room server.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "03434691"
+  },
+  "device.heltec-rc52.notes": {
+    "value": "Bord żgħir mingħajr skrin u mingħajr konnettur tal-batterija. L-iskrin u l-GPS jiġu bħala bordijiet ta' estensjoni.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "215ba513"
+  },
   "device.heltec-meshsolar.notes": {
     "value": "Bord għal repeater solari: jieħu minn ċellola waħda sa erba' ċelloli u pannell ta' 18 sa 24 V. Il-GPS u skrin huma żidiet fakultattivi.",
     "_ai": true,
@@ -2465,6 +2543,18 @@
     "_seeded": "2026-11-21",
     "_source": "5f56d266"
   },
+  "community.nl-nodenet-amsterdam.desc": {
+    "value": "Waag Futurelab u l-Belt ta' Amsterdam ittestjaw netwerk mesh għall-emerġenzi, b'30 node li nies f'Amsterdam żammew għandhom. Il-proġett pilota dam minn Diċembru 2025 sa Mejju 2026.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "f79fa147"
+  },
+  "community.nl-nodenet-rotterdam.desc": {
+    "value": "Waag Futurelab u l-Belt ta' Rotterdam qed jaraw min fir-reġjun ta' Rotterdam diġà jaħdem b'netwerks mesh, u kif il-belt tista' tgħin b'netwerk mesh għall-emerġenzi. Idum sal-aħħar tal-2026. Tista' tilħaq lit-tim permezz tal-paġna tal-proġett.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "a967038e"
+  },
   "community.be-radio-actief.desc": {
     "value": "Wiki u Discord Belġjani, mibdija minn radju amaturi li ġabu MeshCore fil-Belġju lejn tmiem l-2025. Parti minn komunità usa' tal-hobby tar-radju.",
     "_ai": true,
@@ -2562,10 +2652,10 @@
     "_source": "d0895f3b"
   },
   "community.dk-meshcom-sonderjylland.desc": {
-    "value": "Gwidi bid-Daniż dwar kif tibda, is-settings tar-radju u l-hardware. Hemm ukoll log tal-bini ta' repeater bix-xemx u analyzer live.",
+    "value": "Gwidi bid-Daniż dwar kif tibda, is-settings tar-radju u l-hardware, b'log tal-bini ta' repeater solari u analizzatur live.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "77f2c22e"
+    "_seeded": "2026-12-13",
+    "_source": "ac280630"
   },
   "community.se-meshat.desc": {
     "value": "Post ta' laqgħa Żvediż għan-netwerking mesh, b'forum, Discord u kamra Matrix. Imexxi servizzi MQTT u mapep ta' MeshCore u jkopri wkoll proġetti mesh oħra.",
@@ -2718,10 +2808,10 @@
     "_source": "2a7d4602"
   },
   "community.de-ffnw.desc": {
-    "value": "Assoċjazzjoni Freifunk li tħaddem mesh WiFi komunitarju fir-reġjun ta' Weser-Ems mill-2013 u issa tħaddem ukoll repeaters ta' MeshCore.",
+    "value": "Assoċjazzjoni Freifunk li sa mill-2013 tmexxi mesh Wi-Fi komunitarju fir-reġjun ta' Weser-Ems u issa tmexxi wkoll repeaters ta' MeshCore.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "6fd9acc0"
+    "_seeded": "2026-12-13",
+    "_source": "2063a98b"
   },
   "community.de-meshcore-dresden.desc": {
     "value": "Grupp li qed jibni network MeshCore f'Dresden u fl-inħawi, bir-reġjuni u l-kanali elenkati.",
@@ -2819,6 +2909,18 @@
     "_seeded": "2026-11-30",
     "_source": "ef379b20"
   },
+  "community.de-the-maesh.desc": {
+    "value": "Komunità MeshCore għar-reġjun ta' Stuttgart, appoġġata minn Freifunk Stuttgart, b'gwida għall-bidu, settings tar-repeater, il-kanal #stuttgart u r-reġjun de-bw-str.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "c22f5e0f"
+  },
+  "community.de-hessenmesh.desc": {
+    "value": "Netwerk MeshCore għall-istat ta' Hesse, għar-residenti, is-servizzi tal-emerġenza u l-muniċipji, bil-kanal #hessen.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "53406626"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Grupp ta' utenti tar-radju mesh għal County Mayo.",
     "_ai": true,
@@ -2884,6 +2986,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "5357e7fd"
+  },
+  "community.es-madmesh.desc": {
+    "value": "Komunità MeshCore għal Madrid u ċ-ċentru ta' Spanja, b'gwidi tas-setup, settings tar-repeater u r-reġjun es-centro. Il-grupp tagħha fuq Telegram huwa għal Spanja kollha.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "6e9fca4b"
   },
   "community.es-nomadmesh.desc": {
     "value": "Network komunitarju MeshCore fl-Alpujarras.",
@@ -2952,16 +3060,16 @@
     "_source": "ade9ad40"
   },
   "map.cz-analyzer-backup.desc": {
-    "value": "It-tieni istanza ta' CoreScope għan-netwerk Ċek, b'madwar daqs l-observers tal-analizzatur ewlieni. Użaha meta l-ewlieni ma jkunx jaħdem.",
+    "value": "It-tieni istanza ta' CoreScope għan-netwerk Ċek, b'madwar daqs observers daqs l-analizzatur ewlieni. Użaha meta dak ewlieni ma jkunx qed jaħdem.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "f789aae5"
+    "_seeded": "2026-12-13",
+    "_source": "9e4cf33d"
   },
   "map.cz-rfa-corescope.desc": {
-    "value": "Istanza żgħira ta' CoreScope b'ftit observers f'parti waħda tar-Repubblika Ċeka. Il-komunità Ċeka telenkaha bħala analizzatur ta' riżerva.",
+    "value": "Istanza żgħira ta' CoreScope bi ftit observers f'parti waħda tar-Repubblika Ċeka. Il-komunità Ċeka telenkaha bħala analizzatur ta' riżerva.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "246c8232"
+    "_seeded": "2026-12-13",
+    "_source": "3e7e375c"
   },
   "map.cz-live-map.desc": {
     "value": "Mappa live tan-netwerk Ċek li tpinġi r-rotta ta' kull pakkett hekk kif jasal, bl-attività tan-nodes, statistika u line of sight.",
@@ -3210,10 +3318,10 @@
     "_source": "f3bb8a9a"
   },
   "project.meshcore-regions.desc": {
-    "value": "Katalgu JSON li l-komunità tista' teditja, tal-kodiċijiet tar-reġjuni MeshCore użati madwar id-dinja.",
+    "value": "Katalgu JSON tal-kodiċijiet tar-reġjuni ta' MeshCore użati madwar id-dinja, li l-komunità tista' teditja.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "ea403726"
+    "_seeded": "2026-12-13",
+    "_source": "3e57d205"
   },
   "project.zephcore.desc": {
     "value": "Port ta' MeshCore minn Arduino għas-sistema operattiva f'ħin reali Zephyr.",
@@ -3456,10 +3564,10 @@
     "_source": "e955c5f7"
   },
   "project.local-meshcore-analyzer.desc": {
-    "value": "Għodda għal Windows li tikkonnettja mar-radju companion tiegħek. Turik liema repeaters qrib tiegħek iġorru kemm traffiku, skont ir-reġjun, it-tip ta' messaġġ u l-kanal. Issib ukoll pakketti li jduru f'ċirku u tpinġi r-rotot fuq mappa. Id-data tal-pakketti tibqa' fuq il-kompjuter tiegħek. B'xejn għal użu privat u mhux kummerċjali.",
+    "value": "Għodda għal Windows u Linux li tikkonnettja mar-radju companion tiegħek u turik liema repeaters qrib tiegħek iġorru kemm traffiku, skont ir-reġjun, it-tip ta' messaġġ u l-kanal. Issib ukoll pakketti li jduru f'ċirku u tpinġi r-rotot fuq mappa. Id-data tal-pakketti tibqa' fuq il-kompjuter tiegħek. B'xejn għal użu privat u mhux kummerċjali.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "22799ea6"
+    "_seeded": "2026-12-13",
+    "_source": "3136dddf"
   },
   "project.lusofw.desc": {
     "value": "Firmware ta' MeshCore mill-komunità fil-Portugall, użat ukoll fil-Brażil u fil-Galizja. Jibni fuq MeshCore standard u jibqa' kompatibbli miegħu. Għandu defaults Portugiżi, bħal reġjuni stabbiliti mill-pożizzjoni tan-node.",
@@ -3473,11 +3581,23 @@
     "_seeded": "2026-11-30",
     "_source": "e451f2ca"
   },
-  "project.meshcore-ninja.desc": {
-    "value": "Katalgu tal-ekosistema ta' MeshCore: netwerks reġjonali bis-settings tar-radju tagħhom, apparat, builds tal-firmware u software. Fih ukoll kaxxi li tista' tipprintja bil-3D u lista ta' kmandi tar-repeater.",
+  "project.dtis.desc": {
+    "value": "Netwerk ta' 30 repeater ta' MeshCore madwar l-Olanda, imqiegħda minn 10 sa 208 m 'il fuq f'universitajiet, kulleġġi u msieħba oħra. SkyLab tinstallahom, bl-appoġġ ta' SURF.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "7b521ff1"
+    "_seeded": "2026-12-13",
+    "_source": "18c5b4fe"
+  },
+  "project.meshcore-ninja.desc": {
+    "value": "Katalgu tal-ekosistema ta' MeshCore: netwerks reġjonali bis-settings tar-radju tagħhom, apparati, builds tal-firmware u software. Fih ukoll kaxxi li tista' tipprintja bl-3D u lista ta' kmandi tar-repeater.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "7eca93b2"
+  },
+  "project.meshcore-fuota.desc": {
+    "value": "Jaġġorna l-firmware tar-repeaters ta' MeshCore fuq LoRa, permezz tal-mesh innifsu. L-aġġornament jivvjaġġa bħala patch b'manifest iffirmat, u repeater jerġa' lura għall-firmware l-qadim meta l-ġdid jfalli t-test boot 3 darbiet. Ibbażat fuq MeshCore 1.18.0.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "3d638ad5"
   },
   "guides_group_start": {
     "value": "L-ewwel node tiegħek",
@@ -3576,10 +3696,10 @@
     "_source": "33ec7ac8"
   },
   "guides_card_resilient_desc": {
-    "value": "Xi ħaġa qed tfixkel il-mesh qrib tiegħek? Sib x'inhi, u ixgħel is-setting fuq ir-repeater tiegħek li jwaqqafha.",
+    "value": "Xi ħaġa qed tfixkel il-mesh qrib tiegħek? Sir af x'inhi, u ixgħel is-setting fuq ir-repeater tiegħek li jwaqqafha.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "a0476ea5"
+    "_seeded": "2026-12-13",
+    "_source": "8a371928"
   },
   "guides_card_filter_title": {
     "value": "Filtru tal-packets",
@@ -3626,8 +3746,8 @@
   "guides_card_cli_desc": {
     "value": "Il-kmandi ta' repeater, kull wieħed b'dak li jagħmel.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "977f43d6"
+    "_seeded": "2026-12-13",
+    "_source": "a58dd107"
   },
   "firmware_card_flasher_title": {
     "value": "Flash",
@@ -3713,6 +3833,18 @@
     "_seeded": "2026-11-02",
     "_source": "8877399e"
   },
+  "area_change_de_hh_regions": {
+    "value": "Żid ir-reġjuni li jservi r-repeater tiegħek: HanseMesh, Hamburg u t-tramuntana tal-Ġermanja. Tiżdidx de, għax ir-repeaters f'Hamburg jimblukkawh.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "0b747464"
+  },
+  "area_change_de_mv_mse_regions": {
+    "value": "Żid ir-reġjuni li jservi r-repeater tiegħek: il-Ġermanja, Mecklenburg-Vorpommern ġewwaha, u kemm il-Mecklenburgische Seenplatte kif ukoll il-belt tiegħek ġewwa dak.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "8d1a3ff5"
+  },
   "area_change_de_mv_regions": {
     "value": "Żid ir-reġjuni li jservi r-repeater tiegħek, kull wieħed ġewwa dak ta' fuqu: Europe, Germany, Mecklenburg-Vorpommern u l-belt tiegħek.",
     "_ai": true,
@@ -3761,11 +3893,95 @@
     "_seeded": "2026-11-02",
     "_source": "4e3414d1"
   },
+  "area_change_es_centro_regions": {
+    "value": "Żid Spanja u, ġewwaha, iċ-ċentru ta' Spanja (es-centro). Iċ-ċentru ta' Spanja jsir ir-reġjun default.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "55ad5014"
+  },
+  "area_change_path_hash_3": {
+    "value": "Uża path hash ta' 3 bytes: jagħraf 16.7 miljun repeater minflok 256.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "bfbf7981"
+  },
+  "area_change_es_centro_max": {
+    "value": "Tibqax tirrepeti pakketti flood wara 10 hops. Id-default tal-firmware huwa 64.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1c86cfed"
+  },
+  "area_change_es_centro_max_advert": {
+    "value": "Ħalli l-adverts jivvjaġġaw l-aktar 8 hops, id-default tal-firmware. MadMesh tippermetti aktar mit-3 hops li din il-paġna tirrakkomanda għal kull repeater.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "65313e39"
+  },
+  "area_change_es_centro_max_unscoped": {
+    "value": "Tibqax tirrepeti pakketti mingħajr reġjun wara 10 hops. MadMesh tippermetti aktar minn 1 hop li din il-paġna tirrakkomanda għal kull repeater.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "43fe4b9f"
+  },
+  "area_change_zero_hop_off": {
+    "value": "Itfi l-advert li jisimgħuh biss il-ġirien diretti tiegħek.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "50df9ac7"
+  },
+  "area_change_flood_advert_24": {
+    "value": "Ibgħat l-advert flood tiegħek kull 24 siegħa.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "6b7bd03e"
+  },
+  "area_change_es_centro_companion_region": {
+    "value": "Issettja r-reġjun default (Default Region Scope) għal es-centro. Agħti lill-kanal pubbliku r-reġjun es.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "10e07232"
+  },
+  "area_change_companion_path_hash_3": {
+    "value": "Issettja d-daqs default tal-path hash għal 3 bytes.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "523d4b4b"
+  },
   "area_preset": {
     "value": "Preset tar-radju",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "6fd605ec"
+  },
+  "area_note_es_centro": {
+    "value": "Għall-Comunidad de Madrid u l-partijiet ta' Castilla-La Mancha u Castilla y León bejn is-Sierra de Guadarrama u l-Montes de Toledo. Il-grupp lokali għażel es-centro bħala r-reġjun default mill-1 ta' Diċembru 2026.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "97deda71"
+  },
+  "area_note_de_hh": {
+    "value": "Hamburg u l-inħawi tagħha jużaw SF7 mis-6 ta' Diċembru 2026. L-app m'għandhiex preset għal Hamburg, allura agħżel Netherlands: għandu l-istess valuri. Fuq link dgħajjef tista' tuża CR8 minflok CR5.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1bf184a8"
+  },
+  "area_note_de_mv_mse": {
+    "value": "MSEmesh fid-distrett tal-Mecklenburgische Seenplatte juża EU/UK (Narrow) mingħajr bidliet, jiġifieri SF8. Il-bqija ta' Mecklenburg-Vorpommern juża SF9.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "9627680c"
+  },
+  "area_note_de_mv": {
+    "value": "Mecklenburg-Vorpommern juża SF9 mill-1 ta' Diċembru 2026, għax ir-repeaters tiegħu huma ftit u 'l bogħod minn xulxin. L-app m'għandhiex preset għalih, allura agħżel EU/UK (Narrow) u issettja l-ispreading factor għal 9 bl-idejn.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "4e5d9cea"
+  },
+  "area_radio_preset_value": {
+    "value": "preset: {value}",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1095bf6d"
   },
   "area_note_pt_bridges": {
     "value": "Il-Portugall jaħdem fuq iż-żewġ presets, u bridges iġorru t-traffiku kollu ta' MeshCore bejniethom. Portugal 433 jeħtieġ board b'radju ta' 433 MHz.",
@@ -4283,6 +4499,12 @@
     "_seeded": "2026-11-02",
     "_source": "3f05bbfc"
   },
+  "regions_body_flat": {
+    "value": "Reġjun huwa kodiċi għal żona. Agħti lir-repeater tiegħek ir-reġjuni fejn jinsab. Jgħaddi messaġġi għal kwalunkwe wieħed minnhom.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "70e3951a"
+  },
   "regions_map_body": {
     "value": "Il-kodiċijiet li jintużaw ivarjaw minn żona għal oħra. Il-mappa turi r-reġjuni li jużaw ir-repeaters madwarek: uża dawk li jużaw il-ġirien tiegħek, inkella r-repeater tiegħek iwaqqa' l-messaġġi tagħhom.",
     "_ai": true,
@@ -4626,10 +4848,22 @@
     "_source": "681e1209"
   },
   "cli_build_wifi": {
-    "value": "WiFi",
+    "value": "Wi-Fi",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-13",
+    "_source": "337253f2"
+  },
+  "cli_build_screen": {
+    "value": "skrin",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "bdbecfbb"
+  },
+  "cli_build_buzzer": {
+    "value": "buzzer",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "d17d5784"
   },
   "cli_group_operational": {
     "value": "Restart, reset u aġġornament",
@@ -4722,10 +4956,16 @@
     "_source": "681e1209"
   },
   "cli_group_wifi": {
-    "value": "WiFi",
+    "value": "Wi-Fi",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-13",
+    "_source": "337253f2"
+  },
+  "cli_group_screen": {
+    "value": "Skrin u buzzer",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "ca1e26ba"
   },
   "cmd_reboot_desc": {
     "value": "Jagħmel restart lin-node minnufih, u n-node ma jibgħatlekx tweġiba. Użah biex tapplika settings li jidħlu fis-seħħ biss wara reboot.",
@@ -4758,10 +4998,10 @@
     "_source": "39198623"
   },
   "cmd_start_ota_desc": {
-    "value": "Jibda aġġornament tal-firmware bl-arja fuq boards ESP32 u nRF52 li jappoġġjawh. ESP32 jiftaħ access point tal-WiFi, nRF52 jibda aġġornament bil-Bluetooth.",
+    "value": "Jibda aġġornament tal-firmware mill-arja fuq bordijiet ESP32 u nRF52 li jappoġġawh. L-ESP32 jiftaħ access point Wi-Fi, l-nRF52 jibda aġġornament bil-Bluetooth.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "69bd5985"
+    "_seeded": "2026-12-13",
+    "_source": "fc015cac"
   },
   "cmd_erase_desc": {
     "value": "Iħassar is-sistema tal-fajls tan-node, inklużi s-settings u l-identità tiegħu, mis-serjali biss. Użah għal factory reset, għax ma tistax treġġgħu lura.",
@@ -4780,6 +5020,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "21526c3a"
+  },
+  "cmd_advert_loc_desc": {
+    "value": "Jagħżel il-pożizzjoni fl-adverts: xejn, il-pożizzjoni GPS live (share) jew il-lat u lon issejvjati (prefs). Huwa l-istess setting bħal gps advert, u jaħdem ukoll fuq node mingħajr GPS.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "927622d2"
   },
   "cmd_advert_zerohop_desc": {
     "value": "Jibgħat advert lill-ġirien diretti biss, u l-ebda repeater ma jgħaddih. Użah biex tħabbar in-node fil-qrib mingħajr ma tgħabbi l-mesh kollu.",
@@ -5093,6 +5339,12 @@
     "_seeded": "2026-11-02",
     "_source": "67348593"
   },
+  "cmd_ro_password_desc": {
+    "value": "Jissettja password li biha n-nies jidħlu b'aċċess read-only biss. Ħalli barra l-password biex titfi l-logins read-only.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "807e8fe1"
+  },
   "cmd_owner_info_desc": {
     "value": "Jissettja test ta' kuntatt li oħrajn jistgħu jitolbu min-node, bħal ismek. Ikteb karattru | fejn trid li tibda linja ġdida.",
     "_ai": true,
@@ -5196,10 +5448,10 @@
     "_source": "b8156296"
   },
   "cmd_gps_desc": {
-    "value": "Juri jekk il-GPS huwiex mixgħul, għandux fix u kemm satelliti jara. Il-forom on u off jixegħlu jew jitfu l-GPS u jsejvjaw l-għażla.",
+    "value": "Juri jekk il-GPS hux mixgħul, kemm għandu żmien l-aħħar fix tiegħu u kemm kellu satelliti dak il-fix. Il-forom on u off jixegħlu jew jitfu l-GPS u jissejvjaw l-għażla.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6b7484f4"
+    "_seeded": "2026-12-13",
+    "_source": "455da595"
   },
   "cmd_gps_diag_desc": {
     "value": "Juri jekk il-GPS huwiex mixgħul, kemm satelliti jara u jekk għandux fix. Użah meta n-node ma jiksibx pożizzjoni.",
@@ -5224,6 +5476,36 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "e7bb3d85"
+  },
+  "cmd_gps_fix_desc": {
+    "value": "Juri l-pożizzjoni tal-aħħar fix tal-GPS, is-satelliti tiegħu u kemm għandu żmien. Mingħajr fix, juri kemm ilu l-GPS ifittex.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "5d53a5ec"
+  },
+  "cmd_gps_once_desc": {
+    "value": "Jieħu fix wieħed issa. GPS li kien mitfi jixgħel għalih u jerġa' jintefa wara. Żid -s biex tissettja l-arloġġ ukoll mill-ħin tal-GPS.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "ddcd693c"
+  },
+  "cmd_gps_period_desc": {
+    "value": "Jissettja kemm jorqod il-GPS bejn fix u ieħor, biex jiffranka l-enerġija; b'0 jibqa' mixgħul. Meta tissettja perjodu, il-GPS jixgħel ukoll.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1ee5e4b4"
+  },
+  "cmd_gps_firstfix_desc": {
+    "value": "Jissettja kemm jista' jfittex il-GPS għall-ewwel fix tiegħu qabel ma jorqod sal-perjodu li jmiss. B'0 ifittex sakemm isib wieħed.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "388ce6f2"
+  },
+  "cmd_gps_fix_stats_desc": {
+    "value": "Juri kemm dam il-GPS għall-aħħar fix tiegħu wara li beda, u l-itwal sa issa. Jgħodd ukoll il-bidu wara xulxin b'fix u mingħajru.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "6010c825"
   },
   "cmd_sensor_list_desc": {
     "value": "Jelenka s-settings personalizzati tas-sensor manager bil-valuri tagħhom. Lista twila tispiċċa bl-indiċi li minnu tkompli.",
@@ -5274,10 +5556,10 @@
     "_source": "7322814d"
   },
   "cmd_bridge_channel_desc": {
-    "value": "Jissettja l-kanal tal-WiFi li bridge ESP-NOW juża għal-link tiegħu. Kull bridge li jitkellem ma' dan jeħtieġ l-istess kanal.",
+    "value": "Jissettja l-kanal Wi-Fi li juża bridge ESP-NOW għall-link tiegħu. Kull bridge li jitkellem ma' dan għandu bżonn l-istess kanal.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "924d978f"
+    "_seeded": "2026-12-13",
+    "_source": "fa096806"
   },
   "cmd_bridge_secret_desc": {
     "value": "Jissettja s-sigriet komuni li jħawwad il-packets fuq bridge ESP-NOW. Uża l-istess sigriet fuq kull bridge li jitkellem ma' dan.",
@@ -5297,41 +5579,113 @@
     "_seeded": "2026-11-02",
     "_source": "82dc0ee0"
   },
-  "cmd_tz_offset_desc": {
-    "value": "Jissettja ż-żona tal-ħin tiegħek f'sigħat sħaħ minn UTC. Il-companion jużaha għall-arloġġ fuq l-iskrin tiegħu.",
+  "cmd_ble_name_desc": {
+    "value": "Jissettja l-isem Bluetooth li jara t-telefon tiegħek waqt it-tqabbil, wara reboot. Ħalli barra l-isem biex terġa' lura għal MeshCore- segwit mill-isem tan-node.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "d2a9942a"
+    "_seeded": "2026-12-13",
+    "_source": "a82d4f85"
+  },
+  "cmd_tz_offset_desc": {
+    "value": "Jissettja ż-żona tal-ħin tiegħek f'sigħat minn UTC, bħal 1 jew 5.5. Il-companion jużaha għall-arloġġ fuq l-iskrin tiegħu.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "ba9e5a1e"
   },
   "cmd_wifi_ssid_desc": {
-    "value": "Juri jew jissettja l-isem tan-netwerk tal-WiFi li jingħaqad miegħu l-companion. Issettja wkoll wifi.pwd, imbagħad agħmel reboot biex tikkonnettja.",
+    "value": "Juri jew jissettja l-isem tan-netwerk Wi-Fi li jingħaqad miegħu l-companion. Issettja wkoll wifi.pwd, imbagħad agħmel reboot biex tikkonnettja.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6e53eb6a"
+    "_seeded": "2026-12-13",
+    "_source": "0191acaf"
   },
   "cmd_wifi_pwd_desc": {
-    "value": "Juri jew jissettja l-password tan-netwerk tal-WiFi, u agħmel reboot biex tapplikaha. Kuntatt li tħallih jibgħat kmandi jista' jaqraha wkoll.",
+    "value": "Juri jew jissettja l-password tan-netwerk Wi-Fi, u agħmel reboot biex tapplikaha. Kuntatt li tħallih jibgħat kmandi jista' jaqraha wkoll.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "15b5453a"
+    "_seeded": "2026-12-13",
+    "_source": "7f2ba41d"
   },
   "cmd_wifi_enabled_desc": {
-    "value": "Jixgħel il-WiFi b'1 jew jitfih b'0, wara reboot. Mingħajr isem tan-netwerk, il-companion ma jibdiex il-WiFi.",
+    "value": "Jixgħel il-Wi-Fi b'1 jew jitfih b'0, wara reboot. Mingħajr isem tan-netwerk, il-companion ma jibdiex il-Wi-Fi.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "7dbbf8f1"
+    "_seeded": "2026-12-13",
+    "_source": "119b49e7"
   },
   "cmd_wifi_clear_desc": {
-    "value": "Ineħħi l-isem u l-password tan-netwerk tal-WiFi mill-companion. Agħmel reboot biex tapplika l-bidla.",
+    "value": "Ineħħi l-isem u l-password tan-netwerk Wi-Fi mill-companion. Agħmel reboot biex tapplika l-bidla.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "29938727"
+    "_seeded": "2026-12-13",
+    "_source": "1b68ba6d"
   },
   "cmd_wifi_status_desc": {
-    "value": "Juri jekk il-companion huwiex imqabbad mal-WiFi, u l-indirizz IP tiegħu fin-netwerk tiegħek. Il-companion jieħu konnessjonijiet mill-app fuq dak l-indirizz, port 5000.",
+    "value": "Juri jekk il-companion huwiex konness mal-Wi-Fi, u l-indirizz IP tiegħu fin-netwerk tiegħek. Il-companion jaċċetta konnessjonijiet mill-app fuq dak l-indirizz, port 5000.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "38894245"
+    "_seeded": "2026-12-13",
+    "_source": "96529ac0"
+  },
+  "cmd_buzzer_desc": {
+    "value": "Jixgħel jew jitfi l-buzzer tal-companion. Huwa l-istess setting bħas-swiċċ tal-buzzer fuq l-iskrin tal-bord.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "14db9bb6"
+  },
+  "cmd_ui_show_clock_desc": {
+    "value": "Juri arloġġ fuq l-iskrin tal-companion. L-ewwel issettja ż-żona tal-ħin tiegħek b'tz.offset.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "323d607b"
+  },
+  "cmd_ui_auto_off_delay_desc": {
+    "value": "Jissettja wara kemm-il sekonda jintefa l-iskrin. B'0 l-iskrin jibqa' mixgħul.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "343053d7"
+  },
+  "cmd_ui_auto_off_blank_desc": {
+    "value": "Inaddaf skrin e-ink meta jintefa u jorqod il-kontrollur tiegħu. B'0 tibqa' l-aħħar stampa, b'ikona tal-irqad fuq il-batterija.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "c64b5004"
+  },
+  "cmd_ui_auto_off_keep_msgs_desc": {
+    "value": "Iħalli preview ta' messaġġ fuq skrin e-ink meta jintefa. Għandu effett biss meta ui.auto_off_blank ikun 1.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "be6e778c"
+  },
+  "cmd_ui_max_partial_desc": {
+    "value": "Jissettja wara kemm refresh parzjali skrin e-ink jerġa' jpinġi kollox. Użah meta l-istampa tinqasam spiss; japplika meta l-iskrin jerġa' jqum.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1db89446"
+  },
+  "cmd_ui_backlight_delay_desc": {
+    "value": "Jissettja kemm-il sekonda jibqa' mixgħul il-backlight wara li jixgħel. Uża -1 biex iżommu mixgħul u -2 biex iżommu mitfi.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "69a4723a"
+  },
+  "cmd_ui_backlight_on_keys_desc": {
+    "value": "Jixgħel il-backlight meta tagħfas buttuna. Bord b'buttuna tal-backlight jibda fuq 0.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "45d6198c"
+  },
+  "cmd_ui_backlight_on_msgs_desc": {
+    "value": "Jixgħel il-backlight meta jasal messaġġ.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "936b5c91"
+  },
+  "cmd_ui_nd_name_desc": {
+    "value": "Juri l-ismijiet fuq l-iskrin tan-node discovery; b'0 juri l-bidu ta' kull ċavetta pubblika. Bl-ismijiet, l-iskrin mhux dejjem ilaħħaq iż-żewġ valuri tas-sinjal.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "67f2cc00"
+  },
+  "cmd_ui_gps_action_desc": {
+    "value": "Jagħżel x'tagħmel il-buttuna tal-GPS fuq l-iskrin: toggle jixgħel u jitfi l-GPS, once jieħu fix wieħed. Bord bi swiċċ tal-GPS jibda fuq once.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "d4c1db5f"
   },
   "keygen_find_title": {
     "value": "1. Sib prefiss ħieles",
@@ -5556,16 +5910,40 @@
     "_source": "2b7ffced"
   },
   "guides_card_support_title": {
-    "value": "Irranġa problema",
+    "value": "Għajnuna",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-13",
+    "_source": "b79cac92"
   },
   "guides_card_support_desc": {
-    "value": "L-ebda node, messaġġi mitlufa, Bluetooth, il-mappa jew il-flasher: il-kawża u s-soluzzjoni.",
+    "value": "Solvi problema, bħal ebda node jew messaġġi mitlufa, jew sir af kif iżżid kuntatt jew tilħaq repeater.",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "23c9d6dc"
+    "_seeded": "2026-12-13",
+    "_source": "cb5d84b0"
+  },
+  "guides_card_room_server_title": {
+    "value": "Issettja room server",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "f009824a"
+  },
+  "guides_card_room_server_desc": {
+    "value": "Bord tal-messaġġi għaż-żona tiegħek: nies li kienu barra l-firxa jirċievu l-posts li tilfu.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "e572565b"
+  },
+  "guides_card_without_a_repeater_title": {
+    "value": "Messaġġi mingħajr repeater",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "89263373"
+  },
+  "guides_card_without_a_repeater_desc": {
+    "value": "Għal grupp fuq mixja, dgħajsa jew għalqa ta' festival: x'jaħdem fil-firxa diretta, u kif tasal aktar 'il bogħod.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "59e5bc68"
   },
   "ch_count_one": {
     "value": "Kanal 1 instema' f'{country}.",
@@ -6005,6 +6383,48 @@
     "_seeded": "2026-11-02",
     "_source": "8bc96136"
   },
+  "release.v1-19-0.1": {
+    "value": "Repeater jew sensor jista' jkollu password read-only b'set ro.password. Il-passwords admin, guest u read-only issa jridu jkunu differenti minn xulxin.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "843357ec"
+  },
+  "release.v1-19-0.2": {
+    "value": "Il-GPS jista' jiffranka l-enerġija: gps period iqajmu f'intervall, u gps once jieħu fix wieħed. Companion jaċċetta wkoll il-kmandi tal-GPS.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "576d9177"
+  },
+  "release.v1-19-0.3": {
+    "value": "Companion għandu kmandi għall-isem Bluetooth, il-buzzer, il-qari tal-batterija u s-settings tal-iskrin tiegħu.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "5a460e45"
+  },
+  "release.v1-19-0.4": {
+    "value": "Repeater jibgħat il-qari tas-sensors tiegħu lil kull min jissottoskrivi għalihom, kif diġà kien jagħmel sensor. Sensor jista' wkoll jirrapporta li ċċaqlaq.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "51695515"
+  },
+  "release.v1-19-0.5": {
+    "value": "Companion bi skrin għandu arloġġ li jidħol fi skrins żgħar, u lock tal-joystick b'għafsa doppja fuq il-menu. Ma juri l-ebda koordinati qabel ma l-GPS ikollu fix.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "27d5a496"
+  },
+  "release.v1-19-0.6": {
+    "value": "Bordijiet ġodda: Heltec MeshPocket V2 u RC52, DFRobot LoRaWAN ESP32-S3 u Raspberry Pi Pico 2 W.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "0254b8d1"
+  },
+  "release.v1-19-0.7": {
+    "value": "Issewwew: l-USB serial fuq ix-Xiao ESP32-S3 Wio u ċ-ċippa tal-arloġġ fuq it-Thinknode M6. Admin ma jibqax jitlef l-aċċess meta node ikollu n-numru massimu ta' admins.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "585dde22"
+  },
   "release.v1-18-0.1": {
     "value": "Il-companion tiegħek ikollu linja tal-kmand: iftaħ Command Line fl-app, verżjoni 1.50 jew aktar ġdida. Kuntatt li tagħtih il-permess Remote CLI jista' jibagħtlu kmandi fuq il-mesh.",
     "_ai": true,
@@ -6036,10 +6456,10 @@
     "_source": "1355f413"
   },
   "release.v1-18-0.6": {
-    "value": "Il-firmware companion Bluetooth jagħmel ukoll WiFi fuq diversi bords, fosthom Heltec, Wireless Paper, RAK u Xiao S3; waqqfu fl-app.",
+    "value": "Il-firmware companion Bluetooth jagħmel ukoll Wi-Fi fuq diversi bordijiet, fosthom Heltec, Wireless Paper, RAK u Xiao S3; issettjah fl-app.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "0d070c73"
+    "_seeded": "2026-12-13",
+    "_source": "b8c6f1bf"
   },
   "release.v1-17-1.1": {
     "value": "Fuq bords b'amplifikatur estern, l-issettjar tar-receive gain issa jibqa' maħżun. Iċċekkja radio.fem.rxgain u radio.rxgain fuq ir-repeater tiegħek wara l-aġġornament.",
@@ -6756,16 +7176,28 @@
     "_source": "e6dbc0b0"
   },
   "menu_support": {
-    "value": "Irranġa problema",
+    "value": "Għajnuna",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-13",
+    "_source": "b79cac92"
   },
   "menu_support_sub": {
-    "value": "Il-kawża u s-soluzzjoni, għal kull problema",
+    "value": "Solvi problema jew sir af kif",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "a2b02b6f"
+    "_seeded": "2026-12-13",
+    "_source": "453411a2"
+  },
+  "menu_apps": {
+    "value": "Apps ta' MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1fea7973"
+  },
+  "menu_apps_sub": {
+    "value": "Għat-telefon, il-kompjuter jew il-browser tiegħek",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "b553bccc"
   },
   "menu_fw_console": {
     "value": "Console serjali",
@@ -6910,6 +7342,30 @@
     "_ai": true,
     "_seeded": "2026-11-21",
     "_source": "29c34a2e"
+  },
+  "menu_guide_room_server": {
+    "value": "Room server",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "68b91cc5"
+  },
+  "menu_guide_room_server_sub": {
+    "value": "Bord tal-messaġġi għaż-żona tiegħek",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "bf7976fe"
+  },
+  "menu_guide_without_repeater": {
+    "value": "Mingħajr repeater",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "e35bef65"
+  },
+  "menu_guide_without_repeater_sub": {
+    "value": "Ma' grupp fuq mixja jew dgħajsa",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "fbb03002"
   },
   "menu_guide_resilient": {
     "value": "Agħmel il-mesh reżiljenti",

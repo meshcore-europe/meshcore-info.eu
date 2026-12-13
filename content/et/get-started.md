@@ -2,18 +2,18 @@
 title: Alustamine
 lead: Uuest plaadist esimese sõnumini võrgus. Sul on vaja LoRa plaati, Chrome'i või Edge'iga arvutit ning rakenduse jaoks telefoni või sülearvutit.
 description: Laadi MeshCore brauseris seadmesse, seo rakendus seadmega, vali oma piirkonna raadio eelseadistus, saada esimene sõnum ja liitu kohaliku kanaliga.
-eyebrow: 6 sammu · MeshCore v1.18.0
+eyebrow: 6 sammu · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '0490a311'
-  seeded: '2026-11-04'
-  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '4fa6fe1e'}
-  sections: ['16c3728c', '5b6d136a', 'df7a1665', '6da9fd7a', 'cb5fb72e', 'a1cf8b26', '1741ed35', '66d00206']
-  blocks: ['16c3728c', '2a70a7ed', '6f8e6f5f', '16c11d47', 'e90b7859', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', 'ae20cb8e', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '53276869', 'f25b16fa', '7c893ae2', '7f5927b4', '26e13713', '39a142cf', 'a786620c', '216897fa', '2d222782', 'a9755900', 'f081b357']
+  source_hash: '13b8196a'
+  seeded: '2026-12-13'
+  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '5e491269'}
+  sections: ['184d22f8', 'c5d171d2', 'df7a1665', '9031b58d', 'cb5fb72e', 'a1cf8b26', 'b5081d3f', '1890977a']
+  blocks: ['184d22f8', '2a70a7ed', '6f8e6f5f', '16c11d47', '4b1b3466', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', '83302cd7', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '2d51322a', 'f25b16fa', '7c893ae2', '7f5927b4', '237d5276', '39a142cf', 'a786620c', '216897fa', 'c28003fc', 'a9755900', 'f081b357']
 ---
 
-Need sammud põhinevad MeshCore'i püsivara versioonil v1.18.0 ja 2026. aasta oktoobri ametlikel tööriistadel. Rakenduse menüüde nimed võivad versiooniti veidi erineda.
+Need sammud järgivad MeshCore püsivara 1.19.0 ja ametlikke tööriistu 2026. aasta oktoobri seisuga. Menüünimed rakenduses võivad versioonide vahel veidi erineda.
 
 ## 1. Vali seade {#device}
 
@@ -21,7 +21,7 @@ Sobib iga plaat, mille juures [seadmete lehel](/devices/) on märgitud companion
 
 Võta 868 MHz versioon. Kaasasolev antenn sobib. [Antennijuhendist](/guides/antenna/) näed, kuidas antenni kontrollida.
 
-Kas sinu plaadil töötab praegu Meshtastic? Kui kirjutad plaadile MeshCore'i, asendab see Meshtasticu ja need kaks ei suhtle omavahel.
+Kas sinu plaadil töötab praegu Meshtastic? Kui laed plaadile MeshCore'i, asendab see Meshtasticu ja need kaks ei saa omavahel suhelda.
 
 {{< callout type="warning" >}}
 Ühenda antenn enne raadio sisselülitamist. LoRa-raadio võib ilma antennita saates oma kiipi kahjustada.
@@ -38,7 +38,10 @@ Kasuta valikut *erase* ainult siis, kui tahad alustada puhtalt lehelt: kustutami
 
 ## 3. Paigalda rakendus {#app}
 
-Ametlik MeshCore'i rakendus on saadaval Androidile, iOS-ile, Windowsile ja macOS-ile. Lingid kõigile versioonidele leiad lehelt [meshcore.io](https://meshcore.io). Lisaks on olemas veebirakendus [app.meshcore.nz](https://app.meshcore.nz), mis töötab arvutis Chrome'is või Edge'is.
+Ametlik MeshCore'i rakendus on saadaval Androidile, iOS-ile, Windowsile ja macOS-ile.
+Lehelt [meshcore.io](https://meshcore.io) leiad lingid kõigile versioonidele. Olemas on ka
+veebirakendus [app.meshcore.nz](https://app.meshcore.nz), mis töötab arvutis Chrome'is
+või Edge'is. Lehel [MeshCore'i rakendused](/apps/) on kirjas kõik versioonid ja nende hinnad.
 
 ## 4. Seo sõlm rakendusega {#pair}
 
@@ -61,11 +64,20 @@ Sa pole kindel? Sinu [kohalik grupp](/community/) teab, millist eelseadistust si
 
 ## 6. Ütle tere {#hello}
 
-1. **Anna endast teada.** Saada rakendusest *kuulutus*. "Üleujutus"-kuulutus liigub läbi repiitrite (sõlmed, mis sõnumeid edasi saadavad), nii et kõik võrgus saavad sind lisada.
+1. **Anna endast teada.** Saada rakendusest *kuulutus*. Üleujutusega ("flood") kuulutus
+   liigub läbi repiitrite (sõlmed, mis sõnumeid edasi saadavad), nii et kõik
+   võrgus olijad saavad sind lisada.
    Companionid ei anna endast kunagi ise teada.
-2. **Leia teisi.** Inimesed ilmuvad sinu kontaktidesse, kui nende kuulutused sinuni jõuavad. Repiitrid saadavad üleujutuskuulutuse vaikimisi iga 47 tunni järel, seega võib loendi täitumiseks kuluda 2 päeva.
-3. **Saada sõnum.** Ava kontakt ja kirjuta. Esimene sõnum levib võrgus üleujutusena. Saaja saadab tagasi teekonna, mida sõnum läbis, ja järgmised sõnumid liiguvad mööda seda teekonda.
-4. **Liitu kanalitega.** Kanal **Public** on juba seadistatud. Kõik, mida sinna kirjutad, jõuab kõigi võrgus olijateni. Oma piirkonna *teemaviitega kanali* (nimi algab märgiga `#`) lisamiseks sisesta selle nimi. Sinu [kohalik grupp](/community/) ütleb, millised kanalid on aktiivsed.
+2. **Leia teisi.** Inimesed ilmuvad sinu kontaktidesse, kui nende kuulutused
+   sinuni jõuavad. Repiitrid saadavad vaikimisi üleujutusega kuulutuse iga 47 tunni järel, seega
+   võib loendi täitumiseks kuluda 2 päeva.
+3. **Saada sõnum.** Ava kontakt ja kirjuta. Esimene sõnum levib üleujutusena
+   üle võrgu. Saaja saadab tagasi teekonna, mida mööda sõnum liikus. Järgmised
+   sõnumid liiguvad sama teekonda mööda.
+4. **Liitu kanalitega.** Kanal **Public** on juba seadistatud. Kõik, mida sinna
+   kirjutad, jõuab kõigini, kes on võrgus. Oma piirkonna *hashtag-kanali* (nimi algab
+   märgiga `#`) lisamiseks sisesta selle nimi. Sinu
+   [kohalik grupp](/community/) ütleb sulle, millised kanalid on aktiivsed.
    Tahad nendega silmast silma kohtuda? Vaata oma lähedal toimuvaid [kohtumisi](/meetings/).
 
 ## Kui miski ei tööta {#troubleshooting}
@@ -76,8 +88,10 @@ Tõenäoliselt laadisid seadmesse USB-companioni. Laadi püsivara uuesti ja vali
 **Sidumine ebaõnnestub korduvalt.**
 Eemalda seade telefoni Bluetoothi seadetest, taaskäivita Bluetooth ja seo uuesti ekraanil oleva PIN-koodiga või koodiga `123456`.
 
-**Minu kontaktidesse ei ilmu kedagi.**
-Kontrolli, et eelseadistus vastaks sinu piirkonnale. Saada flood-advert. Kui ühtegi repeaterit pole levialas, kuuled ainult lähedal olevaid raadioid. [Kaardilehelt](/map/) näed, kus repeaterid asuvad.
+**Minu kontaktides pole kedagi.**
+Kontrolli, et su eelseadistus sobiks su piirkonda. Saada üleujutusega kuulutus. Kui levialas pole ühtegi
+repiitrit, kuuled ainult lähedal olevaid raadioid.
+[Kaardileht](/map/) näitab, kus repiitrid asuvad.
 
 **Kontakti juures on „last seen“ mitme päeva tagune, kuigi ta on aktiivne.**
 Ühel kahest sõlmest on vale kellaaeg. Companion võtab kellaaja sinu telefonist. Repeateritel ja room serveritel (sõlmedel, mis hoiavad sõnumeid grupi jaoks) peab kellaaja seadistama nende omanik.
@@ -88,8 +102,12 @@ Mõlemal peab teine olema kontaktina lisatud. Sõlm viskab tundmatult saatjalt t
 **Vanad kontaktid töötavad, uued ei ühendu kunagi.**
 Esimene sõnum levib üle võrgu ja repeater edastab selle ainult siis, kui tal on sõnumi piirkond olemas. Hilisemad sõnumid liiguvad mööda õpitud teekonda ja seda ei peata ükski piirkonnakontroll. Küsi oma [kohalikust grupist](/community/), milliseid piirkondi sinu ümbruse repeaterid hoiavad, ja kontrolli [oma piirkonna seadeid](/guides/settings/#traffic).
 
-**Rakendus ei ühendu enam sinu companioniga.**
-Mõnel plaadil on kasutajanupp, näiteks mõnel RAK-plaadil ja Heltec T114-l. Hoia seda all esimese 8 sekundi jooksul pärast plaadi käivitumist. Companion avab USB kaudu päästekonsooli. Lehel [flasher.meshcore.io](https://flasher.meshcore.io) olevas konsoolis määrab `set pin <pin>` uue Bluetoothi PIN-koodi ja `erase` tühjendab seadme.
+**Rakendus ei loo enam ühendust sinu companioniga.**
+Mõnel plaadil on kasutajanupp, näiteks mõnel RAK-plaadil ja Heltec T114-l.
+Hoia seda all esimese 8 sekundi jooksul pärast plaadi käivitumist. Companion avab
+USB kaudu päästekonsooli. Lehe
+[flasher.meshcore.io](https://flasher.meshcore.io) konsoolis määrab `set pin <pin>`
+uue Bluetoothi PIN-koodi ja `erase` tühjendab seadme.
 
 **Laadija ei saa Linuxis jadaporti avada.**
 Sinu kasutaja vajab pordile juurdepääsu, näiteks `sudo setfacl -m u:$USER:rw /dev/ttyUSB0`, või peab kuuluma gruppi `dialout`.

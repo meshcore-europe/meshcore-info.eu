@@ -1,19 +1,22 @@
 ---
 title: X'inhu MeshCore?
 lead: MeshCore jibgħat messaġġi ta' test bir-radju, minn node għal node. Jaħdem mingħajr internet u mingħajr abbonament.
-description: 'X''inhu MeshCore u x''mhuwiex: tipi ta'' node, routing, encryption u l-banda ta'' 868 MHz.'
-eyebrow: MeshCore v1.18.0
+description: MeshCore jibgħat messaġġi ta' test bir-radju LoRa, minn node għal node, mingħajr internet u mingħajr abbonament. Tipi ta' nodes, routing, encryption u l-medda ta' 868 MHz.
+eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '70b86ac3'
-  seeded: '2026-11-11'
-  fields: {title: '06eda66b', lead: 'c0174569', description: 'c2255f49', eyebrow: '8610c822'}
-  sections: ['aa768ac3', '9e1e2d85', '0a55792c', 'c3de803d', '493b444f', '429f699c', 'f8008f48', 'd516c212', '0894fe81']
-  blocks: ['c3c9c568', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', 'd1df283f', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', 'd5a92bbf', 'b44d4637', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', '5d796ffb', '1a490368', 'f0dd237f', '053d85bc', '02f1fe2f', 'e6b5b258']
+  source_hash: 'd21293b4'
+  seeded: '2026-12-13'
+  fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
-MeshCore huwa softwer b'xejn għal radjijiet LoRa żgħar. LoRa hija teknika tar-radju li tibgħat ftit data 'l bogħod, b'ftit li xejn enerġija. Radju bi MeshCore jissejjaħ *node*. Tqabbdu mal-app fuq il-mowbajl jew il-laptop tiegħek, jew tuża l-iskrin u t-tastiera tiegħu stess, u tibgħat test lil nies li jinsabu kilometri 'l bogħod. Bejnek u bejnhom ma hemm l-ebda torri, router jew provider.
+MeshCore huwa software b'xejn għal radjijiet LoRa żgħar. LoRa hija teknika tar-radju
+li tibgħat ftit data fuq distanzi twal, b'ftit ħafna enerġija. Radju bil-MeshCore
+jissejjaħ *node*. Mqabbad mal-app fuq il-mowbajl jew il-laptop tiegħek, jew bl-iskrin
+u t-tastiera tiegħu stess, jibgħat test lil nies li jinsabu kilometri 'l bogħod. Ma hemm l-ebda torri, router jew provider fin-nofs.
 
 Is-softwer huwa open source, u l-iżvilupp tiegħu jsir f'[meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore) taħt il-liċenzja MIT.
 
@@ -55,7 +58,7 @@ Il-mesh mhu ta' ħadd. Kull node u kull repeater huma ta' xi ħadd fil-komunità
 
 ## It-3 tipi ta' node {#roles}
 
-Tagħżel it-tip ta' node meta tagħmillu flash. L-ewwel node tiegħek huwa companion.
+Tagħżel x'tip ta' node se jkun meta tagħmillu flash. L-ewwel node tiegħek huwa companion.
 
 **Companion.** Ir-radju tiegħek stess. Tqabbdu mal-app MeshCore fuq il-mowbajl jew il-laptop tiegħek b'Bluetooth jew USB; xi wħud għandhom l-iskrin u t-tastiera tagħhom. Fl-app taqra u tikteb. Il-companion iżomm il-kuntatti u l-kanali tiegħek, u l-messaġġi li waslu meta l-app ma kinitx imqabbda. Companion ma jgħaddix messaġġi għal ħaddieħor.
 
@@ -67,9 +70,31 @@ Tagħżel it-tip ta' node meta tagħmillu flash. L-ewwel node tiegħek huwa comp
 
 Kull node għandu ċavetta sigrieta u ċavetta pubblika. Iċ-ċavetta pubblika hija l-identità tiegħu. Node iħabbar lilu nnifsu b'*advert*: pakkett iffirmat bl-isem tiegħu u, jekk tagħżel, bil-pożizzjoni tiegħu. Xi ħadd jidher fil-kuntatti tiegħek wara li wieħed mill-adverts tiegħu jkun wasal għandek, jew meta tiskennja l-kodiċi QR tiegħu. L-app għandha buttuna biex tibgħat tiegħek.
 
-L-ewwel messaġġ tiegħek lil kuntatt jitlaq bħala *flood*. Kull repeater li jismgħu jgħaddih darba, u fit-triq iżid l-ID qasir tiegħu. It-tweġiba ġġib lura dik il-lista ta' IDs. Minn hemm 'il quddiem, il-messaġġi tiegħek lil dak il-kuntatt isegwu r-rotta rreġistrata, u jibagħtu biss ir-repeaters li jinsabu fuqha. Meta r-rotta tinqata', l-app terġa' tagħmel flood.
+L-ewwel messaġġ tiegħek lil kuntatt joħroġ bħala *flood*. Kull repeater li
+jismgħu jgħaddih darba, u matul it-triq iżid l-ID qasir tiegħu. It-tweġiba
+ġġib lura dik il-lista ta' IDs. Minn hemm 'il quddiem, il-messaġġi tiegħek
+lil dak il-kuntatt isegwu r-rotta rreġistrata, u jibagħtu biss ir-repeaters
+li jinsabu fuqha. Meta r-rotta tinqata', l-app terġa' tagħmel flood. Kull
+direzzjoni għandha r-rotta tagħha, għalhekk il-messaġġi tiegħek u t-tweġibiet
+jistgħu jgħaddu minn repeaters differenti.
 
-Il-messaġġi lil kanal ma għandhomx indirizz wieħed, għalhekk dejjem imorru bħala flood. Ir-repeaters jiftakru dak li għaddew dan l-aħħar u jarmu l-kopji li jerġgħu jaslu minn rotta oħra. Messaġġ jista' jaqsam sa 64 repeater, jew 32 fejn il-preset juża IDs ta' 2 bytes.
+Min jirċievi jikkonferma kull messaġġ dirett. Fl-ewwel messaġġ, il-konferma
+ġġorr ir-rotta magħha u tiġi lura bi flood. Wara dan, issegwi r-rotta lura.
+L-app tiegħek turi li messaġġ wasal biss meta l-konferma tilħqek.
+Għalhekk il-persuna l-oħra setgħet qrat il-messaġġ waqt li l-app tiegħek għadha tistenna.
+F'dak il-każ, il-konferma ntilfet, jew is-sinjal lura kien dgħajjef wisq.
+
+L-adverts ma għandhom l-ebda rwol fir-routing. Ir-repeaters jgħaddu l-floods
+u jsegwu r-rotot mingħajr ma jkunu semgħu advert wieħed. Advert, jew kodiċi
+QR, iżidek biss mal-kuntatti ta' xi ħadd. Dak għandu bżonn iċ-ċavetta pubblika
+tiegħek biex jibgħatlek messaġġ dirett.
+
+Il-messaġġi f'kanal m'għandhomx indirizz wieħed, għalhekk dejjem jagħmlu flood. Ħadd
+ma jikkonfermahom: ma tarax min irċevih, u node li jkun barra l-medda jitilfu
+għal dejjem. [Room server](#roles) biss iżomm il-messaġġi għal aktar tard.
+
+Ir-repeaters jiftakru x'għaddew dan l-aħħar u jarmu l-kopji li jerġgħu jaslu minn rotta oħra.
+Messaġġ jista' jgħaddi minn sa 64 repeater, jew 32 fejn il-preset juża IDs ta' 2 bytes.
 
 ## Kriptaġġ u privatezza {#encryption}
 
@@ -81,6 +106,10 @@ Il-kanali huma kriptati b'ċavetta komuni, għalhekk min jista' jaqrahom jiddepe
 - **Il-kanali bil-hashtag**, bħal `#utrecht`, jieħdu ċ-ċavetta tagħhom mill-isem. Kull min jaf l-isem jista' jingħaqad, għalhekk ittrattahom ukoll bħala pubbliċi.
 - **Il-kanali privati** jużaw ċavetta każwali li taqsamha int stess, pereżempju bħala kodiċi QR.
 
+L-isem ta' min jibgħat messaġġ f'kanal huwa test sempliċi. Xejn ma jiċċekkjah, għalhekk
+kull min għandu ċ-ċavetta jista' jikteb b'liema isem irid. Messaġġ dirett huwa ffirmat
+biċ-ċavetta ta' min jibagħtu, għalhekk hemmhekk taf min kitbu.
+
 L-adverts huma ffirmati imma mhux kriptati. L-isem tan-node tiegħek, u l-pożizzjoni tiegħu jekk taqsamha, jidhru lil kulħadd fil-medda. Agħżel isem li ma jgħidx aktar milli trid.
 
 ## Il-banda ta' 868 MHz fl-Ewropa {#band}
@@ -91,51 +120,63 @@ Kulħadd f'żona juża l-istess preset, inkella r-radjijiet tagħhom ma jisimgħ
 
 ## Għal xiex jużawh in-nies {#uses}
 
-- Biex tibqa' f'kuntatt waqt il-mixi, fuq il-baħar u fil-festivals fejn in-netwerk
-  tal-mowbajl ikun mgħobbi żżejjed jew ma jkunx hemm.
-- Kanal ta' riżerva għall-familja jew il-ġirien meta jaqa' d-dawl jew in-netwerks
-  tal-mowbajl.
-- Riżerva għall-awtoritajiet lokali meta jaqgħu n-netwerks tas-soltu tagħhom.
-- Chat lokali fuq radjijiet li huma tan-nies infushom.
+- Biex tibqa' f'kuntatt waqt mixjiet, fuq il-baħar u f'festivals fejn in-netwerk
+  tal-mowbajl ikun mgħobbi żżejjed jew ma jkunx hemm. Dan jaħdem ukoll
+  [mingħajr repeater](/guides/without-a-repeater/).
+- Kanal ta' riżerva għall-familja jew il-ġirien meta jaqa' d-dawl jew jaqgħu n-netwerks
+  tal-mowbajl. Fit-28 ta' April 2025 Spanja u l-Portugall spiċċaw mingħajr dawl, f'xi postijiet
+  sa 20 siegħa.
+- Riżerva għall-awtoritajiet lokali meta jaqgħu n-netwerks li jużaw normalment. F'Amsterdam,
+  [Waag u l-belt](https://waag.org/en/project/nodenet/)
+  ittestjaw dan minn Diċembru 2025 sa Mejju 2026, b'30 node MeshCore li
+  r-residenti żammew id-dar.
+  F'Drenthe, ir-[reġjun tas-sigurtà u 2 kumpaniji](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) poġġew
+  repeater fuq it-torri tat-TV f'Hoogersmilde biex jittestjawh.
+- Chat lokali fuq radjijiet li huma tan-nies stess.
 - Biex tim tat-tiftix u s-salvataġġ jibqa' f'kuntatt fejn ma hemmx netwerk tal-mowbajl.
   MeshCore SAR, app tal-komunità fuq [Proġetti](/projects/), iżżid mapep u
   pożizzjonijiet kondiviżi.
-- Biex mid-dar tiċċekkja sit imbiegħed. Ir-repeaters u s-sensor nodes jirrappurtaw
-  il-vultaġġ tal-batterija tagħhom u qari ieħor meta titlobhom.
-- Biex tissorvelja sensor. Sensor node iħaddem il-firmware ta' MeshCore biex ikejjel
-  l-affarijiet. Iżomm storja tal-vultaġġ tal-batterija tiegħu. Idħol bħala admin u
-  jwissik meta l-batterija tkun baxxa. Int iżżid twissijiet għal qari ieħor
-  bil-kodiċi tiegħek.
-- Biex tixgħel jew titfi xi ħaġa 'l bogħod, bħal pompa. Int iżżid dan fil-firmware
-  tas-sensor bil-kodiċi tiegħek.
+- Biex tiċċekkja sit imbiegħed minn darek. Ir-repeaters u n-nodes tas-sensuri jibagħtulek
+  il-vultaġġ tal-batterija tagħhom u kejl ieħor meta titlobhom.
+- Biex tissorvelja sensur. Node tas-sensur iħaddem il-firmware ta' MeshCore
+  għall-kejl. Iżomm rekord tal-vultaġġ tal-batterija tiegħu. Jekk tidħol bħala admin,
+  iwissik meta l-batterija tkun baxxa. Twissijiet għal kejl ieħor iżżidhom int
+  bil-kodiċi tiegħek stess.
+- Biex tixgħel jew titfi xi ħaġa 'l bogħod, bħal pompa. Dan iżżidu int mal-firmware
+  tas-sensur bil-kodiċi tiegħek stess.
 - Biex tesperimenta bir-radju, l-antenni, l-enerġija solari u s-softwer open source.
 
 Xi awtoritajiet qed jibnu jew jittestjaw sistema ta' riżerva fuq MeshCore. Iċċekkjajna
 dawn l-eżempji f'Novembru 2026.
 
-- Iċ-Ċiklun Gabrielle qata' l-komunikazzjonijiet kollha f'Tairāwhiti, New Zealand. F'Settembru
+- Iċ-ċiklun Gabrielle qata' l-komunikazzjoni kollha f'Tairāwhiti, fi New Zealand. F'Settembru
   2025, il-ġestjoni tal-emerġenzi tar-reġjun semmiet lil MeshCore bħala
-  [wieħed minn mill-inqas 6 modi ta' riżerva biex tikkomunika](https://www.scoop.co.nz/stories/AK2509/S00669.htm).
-  Kienet qed tibni wkoll repeaters bl-enerġija solari bħala s-sinsla tan-netwerk.
+  [wieħed minn mill-inqas 6 mezzi ta' riżerva għall-komunikazzjoni](https://www.scoop.co.nz/stories/AK2509/S00669.htm).
+  Kienet qed tibni wkoll repeaters solari bħala s-sinsla tan-netwerk.
 - Id-distrett Ġermaniż ta' Bad Kissingen
-  [qed jibni netwerk tat-test fuq MeshCore](https://www.landkreis-badkissingen.de/wirtschaft/digitalisierung/kommunikationsnetze/index.html)
-  għall-awtoritajiet, is-servizzi tal-emerġenza u siti kritiċi. L-istazzjonijiet
-  tat-tifi tan-nar jitqabbdu l-ewwel.
-- Il-kunsill ta' Hilversum, fl-Olanda,
+  [qed jibni netwerk ta' messaġġi tat-test fuq MeshCore](https://www.landkreis-badkissingen.de/wirtschaft/digitalisierung/kommunikationsnetze/index.html)
+  għall-awtoritajiet, is-servizzi ta' emerġenza u s-siti kritiċi. L-ewwel jitqabbdu
+  l-istazzjonijiet tat-tifi tan-nar.
+- Il-kunsill lokali ta' Hilversum, fl-Olanda,
   [ivvota 34 kontra 1 favur prova](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien)
   b'repeater fuq it-torri tal-muniċipju. Il-muniċipalità
-  [tevalwaha fil-ħarifa tal-2027](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/).
-- Żewġ reġjuni tas-sigurtà Olandiżi, li jorganizzaw ir-rispons għal kriżi, qed
+  [se tevalwaha fil-ħarifa tal-2027](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/).
+- 2 reġjuni tas-sigurtà Olandiżi, li jorganizzaw ir-rispons għal kriżi, qed
   jesperimentaw b'MeshCore:
   [South Limburg](https://nos.nl/nieuwsuur/artikel/2607176-communicatie-hulpdiensten-valt-uit-bij-lange-stroomstoring-oplossing-niet-in-zicht)
   u [Drenthe](https://www.rtvdrenthe.nl/nieuws/18438486/hackerspace-drenthe-werkt-aan-een-noodnetwerk-voor-de-provincie).
   Drenthe tqis li għadu kmieni wisq biex tgħid kif jew meta tista' tużah.
-- F'Dalfsen, ukoll fl-Olanda, voluntiera
+- F'Dalfsen, ukoll fl-Olanda, xi voluntiera
   [imexxu proġett pilota flimkien mal-muniċipalitajiet](https://noodnetoverijssel.nl/).
-  L-ewwel jużaw ir-radju tal-vuċi, u MeshCore bħala t-tieni saff għat-test.
+  L-ewwel jużaw ir-radju tal-vuċi, imbagħad MeshCore bħala t-tieni saff għat-test.
 
 Jekk il-mesh ta' madwarek jaħdimx f'emerġenza, ħadd ma jaf.
 
 ## Minn fejn tiġi d-data {#data}
 
-It-tfittxija fuq il-paġna tal-[gruppi lokali](/community/) ssib post permezz ta' kopja tal-listi b'xejn ta' postijiet u kodiċijiet postali ta' [GeoNames](https://www.geonames.org/), taħt il-liċenzja [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Il-kopja tinsab fuq dan is-sit. It-tfittxija tiegħek qatt ma titlaq mill-apparat tiegħek, u l-ebda talba ma tmur għand GeoNames.
+It-tfittxija fil-paġna tal-[gruppi lokali](/community/) tfittex il-postijiet f'kopja
+tal-listi b'xejn tal-postijiet u tal-kodiċijiet postali ta' [GeoNames](https://www.geonames.org/),
+taħt il-liċenzja
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Il-kopja tinsab fuq
+dan is-sit. It-tfittxija tiegħek qatt ma toħroġ mill-apparat tiegħek, u l-ebda talba ma tasal għand
+GeoNames.

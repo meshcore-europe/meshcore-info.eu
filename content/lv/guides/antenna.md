@@ -1,16 +1,16 @@
 ---
 title: Antenu ceļvedis
 lead: Pareizā antena, labi uzstādīta, sniedzas tālāk nekā lielāka jauda. Pārbaudi sava kompanjona antenu, pēc tam izvēlies, pievieno un uzstādi antenu retranslatoram.
-description: 'Izvēlies un uzstādi MeshCore antenu 868 MHz joslai: kompanjona stieņa antenas pārbaude, antenu veidi un pastiprinājums, savienotāji, kabeļa zudumi uz metru, filtri, uzstādīšana un pastiprinājuma ietekme uz likumīgo robežu.'
+description: 'Izvēlies un uzstādi MeshCore antenu 868 MHz frekvencei: pārbaudi companion stieņa antenu, antenu tipus un pastiprinājumu, savienotājus, kabeļa zudumus uz metru, filtrus, stiprinājumu un to, kā pastiprinājums tiek ieskaitīts likumīgajā limitā.'
 eyebrow: Kompanjons un retranslators · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-13'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 Augstums, noskaņota antena un īss kabelis palielina sniedzamību vairāk nekā jebkurš papildu
@@ -25,9 +25,9 @@ Pievieno antenu, pirms ieslēdz radio. LoRa radio, kas raida bez antenas,
 var sabojāt pats savu mikroshēmu.
 {{< /callout >}}
 
-Ar antenu, kas nāca komplektā ar tavu plati, pietiek. Pievieno to, turi mezglu
-vertikāli un sāc sūtīt ziņas. Labāka antena kompanjonam dod maz, bet retranslators
-sasniedzamā attālumā dod daudz.
+Antena, kas bija komplektā ar tavu plati, ar savu darbu tiek galā. Pievieno to, turi
+mezglu vertikāli un sāc sūtīt ziņas. Labāka antena companion mezglam dod maz;
+retranslators sasniedzamības zonā dod daudz.
 
 Atsevišķu stieņa antenu pērc tikai tad, ja komplektā iekļautā ir bojāta vai tās nav. Ne
 katra stieņa antena, ko pārdod 868 MHz joslai, ir tai noskaņota. Pirms tai uzticies,
@@ -62,9 +62,9 @@ uzstādi.
 
 ## Pastiprinājums un stars {#gain}
 
-Pastiprinājums nepievieno jaudu. Antena paņem signālu, kas ietu uz augšu un uz leju, un
-sūta to gar apvārsni. Tas ir kā kabatas lukturis, kuru fokusē: tā pati baterija, garāks un
-šaurāks stars. To parāda viena ražotāja dipols un kolineārā antena:
+Pastiprinājums nepievieno jaudu. Tas paņem signālu, kas aizietu uz augšu un uz leju,
+un novirza to gar horizontu. Kā lukturis, kuru tu fokusē: tā pati baterija,
+garāks un šaurāks stars. To labi parāda viena ražotāja dipols un kolineārā antena:
 
 | Antena | Pastiprinājums | Vertikālais stara platums |
 |---|---|---|
@@ -82,14 +82,15 @@ Uz jumta tev vajag plakanu staru. Kalnā augstu virs mezgliem 23 grādu stars ai
 galvām, bet dipols tos aptver. Yagi antenai tas ir vēl izteiktāk: 16.6 dBi starā, kas ir
 23 grādus augsts un 25 grādus plats (Amphenol Procom 7176870), un uz sāniem nekā.
 
-Pastiprinājumu mēra attiecībā pret atskaites antenu. dBi salīdzina ar ideālu antenu, kas
-raida vienādi visos virzienos. dBd salīdzina ar pusviļņa dipolu, kuram pašam ir 2.15 dBi:
-pat vienkāršākā antena neko neraida taisni uz augšu vai uz leju. Garāks dipols, 1.25 viļņa
-garumā, sasniedz 5.2 dBi. Kolineārajai antenai turpretī pusviļņa elementi ir cits virs
-cita: jo vairāk elementu, jo lielāks pastiprinājums. Saspied to pašu signālu uz pusi mazākā
-telpā, un tur tas ir divreiz stiprāks: 3 dB. Ceturtdaļā telpas tas ir 4 reizes stiprāks:
-6 dB. Ražotāji pastiprinājumu norāda dBi, bet likumīgo robežu rēķina dBd, skat.
-[Likumīgās robežās](#legal).
+Pastiprinājumu mēra attiecībā pret atskaites lielumu. dBi salīdzina ar ideālu antenu, kas
+raida vienādi visos virzienos. dBd salīdzina ar pusviļņa dipolu,
+kuram pašam ir 2.15 dBi: pat visvienkāršākā antena neraida neko tieši
+uz augšu vai uz leju. Garāks dipols (1.25 viļņa garuma) sasniedz 5.2 dBi. Kolineārā antena
+turpretī izvieto pusviļņa elementus vienu virs otra: jo vairāk elementu, jo
+lielāks pastiprinājums. Saspied to pašu signālu uz pusi mazākā telpā, un tur tas būs
+divreiz stiprāks: 3 dB. Ceturtdaļā telpas tas būs 4 reizes stiprāks: 6 dB.
+Ražotāji norāda pastiprinājumu dBi, bet likumā noteikto robežu rēķina dBd, skat.
+[Likumīgā ierobežojuma robežās](#legal).
 
 ### Kāds pastiprinājums der tavai vietai {#choose-gain}
 
@@ -115,11 +116,7 @@ ir vērsts uz visām pusēm, tāpēc tam vislabāk der mazais pastiprinājums, a
 
 ## Kāpēc vertikāli {#vertical}
 
-Antenas cita citu dzird vislabāk, kad tās ir vērstas vienā virzienā. Zudumi aug līdz ar leņķi
-starp tām: pie 45 grādiem tu zaudē 3 dB, pusi sava signāla. Pie 90 grādiem (guļus antena pret
-vertikālu) teorētiski nekas nepienāk. Tīklā antenas stāv vertikāli, tāpēc arī tavai jāstāv
-vertikāli. Tas attiecas arī uz kompanjonu uz galda: noguldi to, un visi mezgli ap tevi dzirdēs
-sliktāk.
+Antenas viena otru dzird vislabāk, ja tās ir vērstas vienā virzienā. Zudumi pieaug līdz ar leņķi starp tām: 45 grādi maksā 3 dB, pusi tava signāla. Pie 90 grādiem (guļus antena pret stāvu antenu) teorētiski nepienāk nekas. Mesh tīklā antenas stāv vertikāli, tāpēc arī tavējai jāstāv vertikāli. Tas pats attiecas uz companion ierīci uz galda: ja noliec to guļus, katrs mezgls ap tevi dzird vājāk.
 
 ## Savienotāji {#connectors}
 
@@ -180,18 +177,18 @@ priekšiestatījuma frekvencei.
 
 ## Uzstādīšana {#mounting}
 
-- **Virs jumta malas.** Antenai vajag brīvu redzamību visos virzienos, kurus tā apkalpo. Palīdz
-  pat daži metri virs apkārtējiem jumtiem. Retranslatoru ceļveža sadaļa
-  [Izvēlies vietu](/repeater-guide/#site) rāda, kā pārbaudīt redzamību.
-- **Tālāk no metāla.** Notekas, masti, citas antenas un metāla jumti antenas tuvumā maina tās
-  starojuma diagrammu un noskaņojumu. Uzstādi to masta galā, nevis tam blakus.
+- **Virs jumta malas.** Antenai vajag brīvu redzamību visos virzienos, ko tā apkalpo.
+  Palīdz pat daži metri virs apkārtējiem jumtiem. Retranslatora ceļveža sadaļa
+  [Izvēlies vietu](/repeater-guide/#site) parāda, kā pārbaudīt redzamību.
+- **Tālāk no metāla.** Notekas, masti, citas antenas un metāla jumti blakus antenai maina tās
+  starojuma diagrammu un skaņojumu. Uzstādi to masta galā, nevis tam blakus.
 - **Vertikāli.** Izmanto līmeņrādi, skat. [Kāpēc vertikāli](#vertical).
-- **Pilienu cilpa.** Ļauj kabelim nokarāties zem savienotāja, pirms tas iet uz augšu vai iekšā.
-  Tad ūdens nopil, nevis ietek savienojumā.
+- **Notecēšanas cilpa.** Ļauj kabelim nokarāties zem savienotāja, pirms tas iet uz augšu vai
+  iekšā. Tad ūdens nopil un neietek savienojumā.
 - **Hermetizē katru āra savienotāju.** Ūdens savienotājā palielina zudumus un izraisa tapas
-  koroziju. Hermetizē to pret lietu un katru gadu pārbaudi blīvējumu.
-- **Zibens.** Antena uz jumta ir mērķis. Gāzizlādes novadītājs kabelī pārsprieguma brīdī
-  nostrādā un novada to uz zemi. Zemēšanā ievēro retranslatoru ceļveža sadaļu
+  koroziju. Hermetizē to pret lietu un katru gadu pārbaudi hermetizāciju.
+- **Zibens.** Antena uz jumta ir mērķis. Gāzizlādes zibensnovedējs kabelī nostrādā pie
+  pārsprieguma un novada to zemē. Sazemēšanai ievēro retranslatora ceļveža sadaļu
   [Aparatūra](/repeater-guide/#hardware) un vietējos noteikumus.
 
 ## Likumīgās robežās {#legal}

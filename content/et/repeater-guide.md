@@ -6,42 +6,57 @@ eyebrow: 868 MHz · kuni 500 mW · litsentsivaba
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd42ee2ac'
-  seeded: '2026-11-21'
+  source_hash: '3c01776d'
+  seeded: '2026-12-12'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['05ee477a', '938c518c', '824ab38e', '662ea23c', '70faf508', 'b9991666', '69d7162f', 'bf712994', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['20ac0371', 'ed2b1adf', '432543ee', '7af42c89', 'd0f7543a', '9ef3580f', '3476aef7', '1bab7bec', 'bbea9a0c', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '957ae975', '98874949', '96d1ebad', 'dbd9fa1f', 'aa06d32b', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', 'e7f16724', 'd2e34ff0', 'bb195cfc', '90338c64', '2b1d995b', '992bed82', '62eb1543', '210f1b66', 'e817b1f7', '63f961dc', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', 'f5cfb426', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', '8aac2b33', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '684c9f4f', 'ede40fa5', 'b295580f', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
-Võrk püsib repiitrite peal. Kaasseadmed ehk raadiod, millega sõnumeid saadad, sõnumeid edasi ei anna. Ilma repiitriteta jõuad seega ainult nendeni, kes on otseses levis. Õiges kohas asuv repiiter laiendab võrku kõigile ümberkaudsetele. See juhend põhineb MeshCore'i püsivaral v1.18.0.
+Võrk toetub repiitritele. Companion-seadmed ehk raadiod, millega sa sõnumeid saadad, ei anna neid edasi. Ilma repiitriteta jõuad sa ainult nendeni, kes on otseses levialas. Õiges kohas asuv repiiter laiendab võrku kõigile, kes on tema ümber. See juhend põhineb MeshCore püsivara versioonil 1.19.0.
 
 Enne alustamist räägi oma [kohaliku grupiga](/community/). Grupi liikmed teavad, kus levi puudub, [millist eelseadistust sinu piirkonnas kasutatakse](/guides/settings/) ja kuidas repiitreid nimetada. Vaata [levikaartidelt](/map/), millised repiitrid on sinu lähedal, ja tervita teisi avalikes või kohalikes [kanalites](/guides/channels/).
 
 ## Kas sul on repiitrit vaja? {#need}
 
-Repiiter saadab edasi iga üleujutussõnumi, mida ta kuuleb, ja kõik levialas olevad repiitrid jagavad sama eetriaega. Kui võrk ulatub sinuni juba praegu, lisab veel üks repiiter liiklust, aga mitte levi. Sulle võib piisata kõrgele paigutatud kaasseadmest, näiteks pööninguaknal või rõdul.
+Repiiter edastab iga üleujutussõnumi, mida see kuuleb. Kõik levialas olevad repiitrid jagavad sama eetriaega. Kui võrk sinuni juba ulatub, lisab veel üks repiiter liiklust, aga mitte levi. Sulle võib piisata companion'ist, mille paigutad kõrgele, pööninguaknale või rõdule.
 
 Pane repiiter üles sinna, kus levi puudub:
 
 - [levikaartidel](/map/) pole sinu lähedal ühtegi repiitrit või on ainult sellised, mida sinu kaasseade ei kuule;
 - sinu kohalik grupp ütleb, et piirkonnas on repiitrit vaja.
 
+Kaart näitab, kus repiitrid asuvad, aga mitte seda, kas sinu companion nendeni jõuab.
+Kontrolli seda enne, kui otsustad:
+
+- **Avasta lähedal olevad sõlmed.** See MeshCore rakenduse tööriist palub otseses levialas olevatel repiitritel vastata. See näitab, kui hästi iga repiiter sind kuuleb. Sinu companion vajab püsivara versiooni 1.10.0 või uuemat.
+- **Käi ringi.** Võta companion kaasa ja liigu ümbruskonnas ringi. Pingi repiitreid ja saada testsõnumeid. Kus need enam läbi ei jõua, seal levi puudub.
+- **Jälgi testsõnumit.** Saada sõnum kanalisse ja otsi see üles [analüsaatorist](/map/). See näitab, millised repiitrid sõnumi edasi andsid.
+
+Tiheda võrguga kohas kuuleb sinu repiiter paljusid teisi. Siis võib piisata väiksemast
+[saatevõimsusest](#erp). Nii ei lisa sinu repiiter liiklust kaugetes kohtades.
+
 ## Vali asukoht {#site}
 
 Kõrgus on tähtsam kui võimsus. LoRa levib 868 MHz sagedusel kõige paremini vaba otsenähtavuse korral. Künkad, hooned ja tihe mets võtavad levi palju rohkem, kui mõni lisamillivatt tagasi annab.
 
-- **Mine kõrgele.** Katus, mast, kõrge hoone või küngas katab palju rohkem
-  kui aknalaud. Juba mõni meeter üle ümbritsevate katuste aitab.
-- **Hoia antenn vabas kohas.** Paigalda see katuseservadest kõrgemale, eemale
-  metallist, vihmaveerennidest ja teistest antennidest.
+- **Mine kõrgele.** Katus, mast, kõrge hoone või küngas katab palju suurema ala
+  kui aknalaud. Juba mõni meeter ümbritsevatest katustest kõrgemal aitab.
+  Näiteid leiad [DTIS-i kasutatavatest kohtadest](https://www.dtis.io/locaties)
+  Hollandis: 30 repiitrit 10 kuni 208 m kõrgusel. Drenthes asub üks repiiter
+  [Hoogersmilde teletornis](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/).
+- **Hoia antenn vabas kohas.** Paigalda see katuseservadest kõrgemale.
+  Hoia see eemal metallist, vihmaveerennidest ja teistest antennidest.
 - **Kontrolli nähtavust.** Sellised tööriistad nagu [HeyWhatsThat](https://www.heywhatsthat.com/)
-  näitavad, mida mingist kohast näha on. MeshCore'i rakendus
-  [arvutab, kuhu sinna paigutatud repiiter ulatub](#check-site).
-- **Jäta vaba ruumi.** Raadioteekonnal peab vaba olema ka ruum otsejoone ümber,
-  mitte ainult joon ise. 868 MHz sagedusel on see ruum 5 km teekonna
-  keskel umbes 20 m. 20 km teekonnal on see umbes 40 m.
-- **Küsi luba.** Hangi katuse või masti omaniku nõusolek ja lepi kokku,
-  kuidas sa hoolduseks repiitrini pääsed.
+  näitavad, mis on mingist kohast näha. MeshCore'i rakendus
+  [arvutab, kuhu sinna pandud repiiter ulatub](#check-site).
+- **Jäta vaba ruumi.** Raadioteekond vajab vaba ruumi otsejoone ümber,
+  mitte ainult joont ennast. 868 MHz juures on see ruum 5 km pikkuse
+  teekonna keskel umbes 20 m. 20 km puhul on see umbes 40 m.
+- **Küsi luba.** Küsi katuse või masti omanikult nõusolekut. Lepi kokku,
+  kuidas sa repiitrini hoolduseks pääsed. Saada omanikule juhend
+  [Repiiter sinu hoonel](/guides/host-a-repeater/). See vastab tema
+  küsimustele ja sisaldab lühikest allkirjastatavat kokkulepet.
 
 ### Kontrolli asukohta rakenduses {#check-site}
 
@@ -61,7 +76,7 @@ antenn algul 1 m kõrgusel. Kui raadio pole ühendatud, kasutab Line of Sight al
 sagedust 915 MHz: määra selle seadetes oma [eelseadistuse](/guides/settings/) sagedus.
 
 Tööriistad arvutavad kõrgusandmete põhjal ega testi sinu raadiot. Kontrolli puid ja
-uusi hooneid ise, seejärel vii companion kohale ja vaata, milliseid
+uusi hooneid ise, seejärel vii companion kohapeale ja vaata, milliseid
 repiitreid see kuuleb.
 
 ![Line of Sight MeshCore'i rakenduses: maapind 2 punkti vahel ja ruum, mida signaal selle kohal vajab](/media/guides/line-of-sight.webp)
@@ -70,11 +85,28 @@ repiitreid see kuuleb.
 
 ## Riistvara {#hardware}
 
-- **Plaat.** Vali väikese voolutarbega nRF52-plaat, näiteks [Heltec T114](/devices/), RAK WisBlock või SenseCAP Solar Node. ESP32-plaadid tarbivad rohkem voolu (seadmete lehel on neil märge High), seega on neid päikeseenergiaga raske toita.
-- **Antenn.** Kasuta 868 MHz jaoks tehtud antenni ja paigalda see vertikaalselt. [Antennijuhend](/guides/antenna/) käsitleb antennitüüpe, liitmikke, kaableid ja paigaldamist. Antenni võimendus läheb seadusliku võimsuspiirangu arvestusse: vaata jaotist [Seaduslikud piirangud](#legal).
-- **Kaabel.** Hoia koaksiaalkaabel lühike või kasuta väikese kaoga kaablit. 868 MHz juures võib mõni meeter peenikest kaablit neelata poole sinu võimsusest.
-- **Korpus.** Sobib ilmastikukindel karp (IP65 või parem), millel on kaabliläbiviik, kondensaadi vastu õhutus- või äravooluava ning hele värv või päikesevari. Akud kannatavad kuumuse käes ja miinuskraadidega ei saa neid laadida.
-- **Pikne.** Katusel olev antenn on pikse sihtmärk. Järgi kohalikke maandusnõudeid või paigalda antenn nii, et pikselöök ei jõuaks hoone juhtmestikuni.
+- **Plaat.** Vali vähese voolutarbega nRF52 plaat, näiteks
+  [Heltec T114](/devices/), RAK WisBlock või SenseCAP Solar Node. ESP32
+  plaadid tarbivad rohkem voolu (seadmete lehel on neil märge High).
+  Seetõttu on neid päikeseenergiaga raske toita.
+- **Antenn.** Kasuta 868 MHz jaoks tehtud antenni ja paigalda see vertikaalselt.
+  [Antennijuhend](/guides/antenna/) käsitleb tüüpe, liitmikke, kaablit ja
+  paigaldust. Antenni võimendus loetakse seadusliku võimsuspiirangu
+  hulka. Vaata [seaduslikke piiranguid](#legal).
+- **Kaabel.** Hoia koaksiaalkaabel lühike või kasuta väikese kaoga kaablit.
+  868 MHz juures võib paari meetri õhukeses kaablis kaduda pool sinu võimsusest.
+- **Korpus.** Kasuta ilmastikukindlat karpi (IP65 või parem) kaabliläbiviiguga.
+  Sellel peab olema õhuava või äravooluava kondensaadi vastu ning hele värv
+  või päikesevari. Akud kannatavad kuumuses ja neid ei saa laadida alla
+  külmumispunkti.
+- **Välk.** Katusel olev antenn on välgu sihtmärk. Järgi maandamisel kohalikke
+  eeskirju või paigalda antenn sinna, kus välgulöök ei jõua hoone
+  juhtmestikuni.
+
+**Vaata valmis ehitusi.** Tšehhi kogukond tutvustab
+[repiitrite ehitusi](https://meshcore.cz/en:hardware:stavby) koos osade,
+hindade ja tuleohu hinnanguga. Need on näited ja viki pole neid kontrollinud.
+Akud võivad süttida: ehita ise ainult siis, kui sa elektroonikat tunned.
 
 ## Toide ja päikesesüsteemi arvutamine {#power}
 
@@ -87,6 +119,43 @@ Päikeseenergial töötav repiiter peab vastu pidama talve kõige pimedamatele n
 
 Arvutusnäide eeldatud arvudega: kui repiiter kasutab 1 Wh päevas, vajab ta nädalase varu jaoks vähemalt 7 Wh akut. See on 3.7 V juures umbes 2 Ah kasutatavat mahtu. Kui PVGIS näitab, et 1 W paneel annab sinu asukohas detsembris 0.5 Wh päevas, vajad vähemalt 2 W paneeli. 3 kuni 5 W paneel jätab varu pilvede, lume ja vananemise jaoks.
 
+### Kalluta paneeli {#panel}
+
+Talvine päike püsib madalal, seega lapiti asetatud paneel püüab vähe valgust. Suuna see
+lõunasse ja kalluta 60 kuni 70°. Ka lumi libiseb siis varem maha.
+
+Nii palju annab paneeli iga vatt detsembri keskmisel päeval:
+
+| Koht | Rõhtsalt | 60° kaldega |
+| --- | --- | --- |
+| Rooma | 1,34 Wh | 3,13 Wh |
+| München | 0,71 Wh | 1,85 Wh |
+| Amsterdam | 0,37 Wh | 1,08 Wh |
+| Stockholm | 0,08 Wh | 0,54 Wh |
+| Trondheim | 0,01 Wh | 0,08 Wh |
+| Tromsø | 0 Wh | 0 Wh |
+
+Arvutatud PVGIS 5.2 abil lõuna poole suunatud paneelile, 14% kadudega. Puud,
+hooned ja lumi vähendavad neid väärtusi. Viimati kontrollitud: 3. detsember 2026.
+
+**Kaugel põhjas** ei hoia päike repiitrit talve läbi töös. Tromsø
+lähedal ei anna see detsembris ja jaanuaris midagi, ükskõik millise kaldega.
+Vali koht, kus on võrgutoide, või arvesta, et repiiter seiskub, kuni päike tagasi tuleb.
+
+### Vali plaadile sobiv paneel {#panel-voltage}
+
+Liiga kõrge pinge võib plaadi päikesesisendi rikkuda. Enne paneeli ostmist
+kontrolli oma plaadi pingepiiri:
+
+- RAK19007 alusplaat talub
+  [kõige rohkem 5,5 V](https://docs.rakwireless.com/product-categories/wisblock/rak19007/datasheet/).
+- Heltec T114 jaoks soovitab Heltec
+  [umbes 5 V paneeli](https://heltec.org/project/mesh-node-t114/).
+- Heltec MeshSolar vajab paneeli, mille pinge on
+  [18 kuni 24 V](https://resource.heltec.cn/download/MeshSolar/datasheet/MeshSolar_V1.0.0.pdf).
+
+12 V paneel vajab sellele mõeldud laadijat, mis tuleb paneeli ja aku vahele.
+
 ## Seadista repiiter {#config}
 
 **Püsivara paigaldamine.** Kasuta [veebipõhist paigaldajat](https://flasher.meshcore.io) ja vali oma plaadile **Repeater**-püsivara. Paigaldamise sammud leiad lehelt [Alustamine](/get-started/#flash).
@@ -96,20 +165,36 @@ Arvutusnäide eeldatud arvudega: kui repiiter kasutab 1 Wh päevas, vajab ta nä
 | Mis | Käsk |
 |---|---|
 | Muuda administraatori parooli | `password <new password>` |
-| Parool külalistele, kes saavad repiitri olekut lugeda | `set guest.password <password>` |
+| Parool külalistele, kes saavad lugeda repiitri olekut | `set guest.password <password>` |
+| Parool, millega saab lugeda ka andurite näite, alates versioonist 1.19 | `set ro.password <password>` |
 | Anna repiitrile nimi | `set name <name>` |
 | Raadio eelseadistus: sagedus, ribalaius, SF, CR (rakendub pärast taaskäivitust) | `set radio 869.618,62.5,8,8` |
 | Töötsükli piirang protsentides | `set dutycycle 10` |
-| Raadiokiibi saatevõimsus dBm-des | `set tx <dBm>` |
-| Asukoht, et repiiter oleks kaartidel näha | `set lat <degrees>` ja `set lon <degrees>` |
-| Kontaktandmed teistele operaatoritele | `set owner.info <text>` |
-| Üleujutuskuulutuste vaheline aeg tundides (neid kuuleb kogu võrk) | `set flood.advert.interval <hours>` |
-| Saada repiitri kuulutus kohe välja | `advert` |
+| Raadiokiibi saatevõimsus dBm-ides | `set tx <dBm>` |
+| Asukoht, et repiiter kaartidel näha oleks | `set lat <degrees>` ja `set lon <degrees>` |
+| Kontaktandmed teistele haldajatele | `set owner.info <text>` |
+| Tunnid üleujutuskuulutuste vahel (neid kuuleb kogu võrk) | `set flood.advert.interval <hours>` |
+| Saada kuulutus kohe | `advert` |
 | Taaskäivita | `reboot` |
 
 Administraatori vaikeparool on `password` ja igaüks, kes sellega sisse logib, saab administraatoriks. Muuda parool enne, kui repiiter eetrisse läheb.
 
 Külalisparool on algul tühi. Siis saab igaüks ilma paroolita külalisena sisse logida ning vaadata repiitri olekut ja selle naabreid. Iga päring tekitab võrgus liiklust. Määra külalisparool ja anna see neile, kes seda vajavad.
+
+Alates versioonist 1.19 võib repiitril olla ka ainult lugemiseks mõeldud parool.
+Kes sellega sisse logib, loeb ka repiitri andureid ega muuda midagi. Algul on
+see tühi ja siis ei saa keegi seda kasutada. Kõik 3 parooli peavad üksteisest
+erinema.
+
+**Hoia kuulutusi vähe.** Repiiter suunab sõnumeid ka ilma kuulutusteta. Selle kuulutused ainult
+lisavad selle teiste inimeste kontaktiloendisse. Üleujutuskuulutus levib nagu esimene
+sõnum: iga repiiter, mis seda kuuleb, saadab selle edasi, vaikimisi kuni 8 hüppe kaugusele.
+Repiiter saadab vaikimisi ühe kuulutuse iga 47 tunni järel. Lülita see välja käsuga
+`set flood.advert.interval 0`, kui sinu [kohalik grupp](/community/) seda ei
+palu. Kui jätad selle sisse, on pikim intervall 168 tundi. Nullhüppega kuulutus
+jõuab ainult otseses levialas olevate sõlmedeni ja kulutab ühe saate. Uus repiiter
+saadab neid iga 2 minuti järel, kuni salvestad mõne seadistuse. Kui tahad neid alles
+hoida, määra `advert.interval` vahemikku 60 kuni 240 minutit.
 
 **Vali nimi.** Nimeta repiiter nii, nagu sinu kohalik grupp oma repiitreid nimetab.
 Kui sul gruppi pole, pane nimesse riik, koht ja lühike nimi, näiteks
@@ -118,18 +203,14 @@ mahutab kuni 31 baiti. Kuulutusse, mis sisaldab ka asukohta, mahub neist 23.
 
 Ülal olev `set radio` näide on eelseadistuse EU/UK (Narrow) jaoks. Kasuta selle asemel oma piirkonna eelseadistuse väärtusi: lehel [Soovitatud seaded](/guides/settings/) on need riikide kaupa kirjas.
 
-**Sea kell õigeks.** Ilma kellamoodulita (RTC) kaotab repiiter igal voolukatkestusel aja
-ja selle kell alustab uuesti 2024. aasta maist. Töö ajal kell ka triivib: see läheb
-üha rohkem ette või jääb maha. Seepärast sea kell aeg-ajalt õigeks: logi rakendusest
-kaugühendusega sisse ja kasuta käsku `clock sync` või sea aeg USB kaudu. RTC-mooduliga on
-seda harva vaja: moodul hoiab aega ka voolukatkestuste ajal ja triivib palju
-vähem. Püsivara leiab DS3231, RV3028, PCF8563 või RX8130 mooduli ise üles.
+**Sea kell õigeks.** Kui repiitril pole kellamoodulit (RTC), kaotab see iga voolukatkestusega kellaaja ja alustab uuesti 2024. aasta maist. Töö ajal triivib ka selle kell: see läheb ette või jääb maha. Seepärast sea kell aeg-ajalt õigeks: logi rakendusest kaugelt sisse ja kasuta käsku `clock sync` või sea aeg USB kaudu. RTC-mooduliga pead seda harva tegema: see hoiab kellaaega ka voolukatkestuste ajal ja triivib palju vähem. Püsivara leiab DS3231, RV3028, PCF8563 või RX8130 mooduli ise üles.
 
 **GPS-iga plaat** määrab mõlemad ise. Pärast käsku `gps on` võtab repiiter
-aja GPS-ist iga 30 minuti järel ja `gps setloc` kopeerib GPS-i asukoha väljadesse
-`lat` ja `lon`. GPS tarbib voolu kogu aja, mil see on sisse lülitatud. Päikesetoite korral
-käivita `gps setloc` kohapeal üks kord ja lülita GPS käsuga `gps off` välja. Seejärel
-vajab kell uuesti käsku `clock sync`.
+kellaaja GPS-ist iga 30 minuti järel ja `gps setloc` kopeerib GPS-i asukoha
+väärtustesse `lat` ja `lon`. GPS tarbib voolu kogu aeg, kui see on sees. Päikesetoite
+korral käivita `gps setloc` kohapeal üks kord ja lülita GPS välja käsuga `gps off`.
+Pärast seda vajab kell uuesti käsku `clock sync`. Alates versioonist 1.19 äratab `gps period 1h`
+GPS-i kord tunnis, selle asemel, et seda pidevalt sees hoida.
 
 **Kaughaldus.** Kui repiiter on võrgus, logi MeshCore'i rakendusest administraatori parooliga sisse. Seal näed selle olekut ja saad samu käske raadio kaudu kasutada. Mõni käsk töötab ainult USB kaudu, näiteks `set freq` ja tehaseseadete taastamise käsk `erase`.
 
@@ -139,7 +220,10 @@ Käskude täieliku loendi leiad [MeshCore'i CLI juhendist](https://github.com/me
 
 ## Uuenda repiitrit üle õhu {#update}
 
-Kui repiiter on kõrgel, uuendad seda maa pealt. Logi MeshCore'i rakendusest administraatori parooliga sisse, ava repiitri käsurida ja sisesta `start ota`. Edasine sõltub plaadist. Teised plaadid vastavad `Error` ja neid uuendad USB kaudu.
+Kui repiiter on juba kõrgel, uuendad seda maast. Logi MeshCore'i rakenduses
+administraatori parooliga sisse, ava repiitri käsurida ja sisesta
+`start ota`. Allpool on sammud nRF52 ja ESP32 plaatide jaoks. Iga muu plaat vastab `Error`:
+uuenda seda USB kaudu.
 
 **nRF52-plaadid**, näiteks RAK, Heltec T114, Seeed XIAO ja SenseCAP Solar:
 
@@ -156,9 +240,12 @@ Pärast uuendamist näitab `ver`, milline püsivara versioon praegu töötab.
 
 **ESP32-plaadid**, näiteks Heltec V3 ja V4:
 
-1. Laadi veebipõhisest paigaldajast alla oma plaadi **non-merged** `.bin`: fail, mille nimes pole sõna "merged".
-2. Sisesta `start ota`. Repiiter avab WiFi-võrgu nimega `MeshCore-OTA` ja saadab vastuseks oma üleslaadimislehe aadressi.
-3. Ühenda WiFi levialas telefon või sülearvuti selle võrguga, ava aadress ja laadi fail üles.
+1. Laadi veebipõhisest paigaldajast alla oma plaadi **non-merged** `.bin`-fail:
+   fail, mille nimes pole sõna "merged".
+2. Sisesta `start ota`. Repiiter avab WiFi-võrgu nimega `MeshCore-OTA`
+   ja saadab vastuseks oma üleslaadimislehe aadressi.
+3. WiFi leviala piires ühenda oma telefon või sülearvuti selle võrguga, ava
+   aadress ja laadi fail üles.
 
 ## Seaduslikud piirangud {#legal}
 

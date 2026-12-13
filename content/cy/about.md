@@ -1,19 +1,22 @@
 ---
 title: Beth yw MeshCore?
 lead: Mae MeshCore yn anfon negeseuon testun dros y radio, o nod i nod. Mae'n gweithio heb y rhyngrwyd a heb danysgrifiad.
-description: 'Beth yw MeshCore a beth nad yw: mathau o nod, llwybro, amgryptio a''r band 868 MHz.'
-eyebrow: MeshCore v1.18.0
+description: Mae MeshCore yn anfon negeseuon testun drwy radio LoRa, o nod i nod, heb y rhyngrwyd na thanysgrifiad. Mathau o nodau, llwybro, amgryptio a'r band 868 MHz.
+eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '70b86ac3'
-  seeded: '2026-11-11'
-  fields: {title: '06eda66b', lead: 'c0174569', description: 'c2255f49', eyebrow: '8610c822'}
-  sections: ['aa768ac3', '9e1e2d85', '0a55792c', 'c3de803d', '493b444f', '429f699c', 'f8008f48', 'd516c212', '0894fe81']
-  blocks: ['c3c9c568', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', 'd1df283f', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', 'd5a92bbf', 'b44d4637', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', '5d796ffb', '1a490368', 'f0dd237f', '053d85bc', '02f1fe2f', 'e6b5b258']
+  source_hash: 'd21293b4'
+  seeded: '2026-12-13'
+  fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
-Meddalwedd rydd ar gyfer radios LoRa bach yw MeshCore. Techneg radio yw LoRa sy'n anfon ychydig o ddata yn bell, ar ychydig iawn o bŵer. *Nod* yw'r enw ar radio sydd â MeshCore arno. Wedi'i baru â'r ap ar dy ffôn neu dy liniadur, neu gyda'i sgrin a'i fysellfwrdd ei hun, mae'n anfon testun at bobl sydd gilometrau i ffwrdd. Does dim mast, llwybrydd na darparwr yn y canol.
+Meddalwedd am ddim ar gyfer radios LoRa bach yw MeshCore. Mae LoRa yn dechneg radio
+sy'n anfon symiau bach o ddata dros bellteroedd hir, ar ychydig iawn o bŵer. *Nod* yw'r enw
+ar radio gyda MeshCore. Wedi'i baru â'r ap ar dy ffôn neu dy liniadur, neu â'i
+sgrin a'i fysellfwrdd ei hun, mae'n anfon testun at bobl gilometrau i ffwrdd. Does dim mast, llwybrydd na darparwr yn y canol.
 
 Cod agored yw'r feddalwedd. Mae'r datblygwyr yn gweithio arni yn
 [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore) dan drwydded MIT.
@@ -56,7 +59,7 @@ Does neb yn berchen ar y rhwyll. Mae pob nod a phob ailadroddydd yn perthyn i ry
 
 ## Y 3 math o nod {#roles}
 
-Rwyt ti'n dewis math y nod wrth fflachio'r feddalwedd arno. Cydymaith yw dy nod cyntaf.
+Ti sy'n dewis pa fath o nod yw e pan fyddi di'n ei fflachio. Cydymaith yw dy nod cyntaf.
 
 **Cydymaith.** Dy radio dy hun. Mae'n paru â'r ap MeshCore ar dy ffôn neu dy liniadur dros Bluetooth neu USB. Mae gan rai eu sgrin a'u bysellfwrdd eu hunain. Yn yr ap rwyt ti'n darllen ac yn teipio. Mae'r cydymaith yn cadw dy gysylltiadau a'th sianeli, a'r negeseuon a gyrhaeddodd tra nad oedd yr ap wedi'i gysylltu. Dydy cydymaith ddim yn trosglwyddo negeseuon dros bobl eraill.
 
@@ -68,9 +71,28 @@ Rwyt ti'n dewis math y nod wrth fflachio'r feddalwedd arno. Cydymaith yw dy nod 
 
 Mae gan bob nod allwedd gyfrinachol ac allwedd gyhoeddus. Yr allwedd gyhoeddus yw ei hunaniaeth. Mae nod yn ei gyhoeddi ei hun gyda *hysbyseb*: pecyn wedi'i lofnodi sy'n cynnwys ei enw ac, os wyt ti'n dewis, ei leoliad. Mae rhywun yn ymddangos yn dy gysylltiadau ar ôl i un o'u hysbysebion dy gyrraedd, neu pan fyddi di'n sganio eu cod QR. Mae gan yr ap fotwm i anfon dy hysbyseb dy hun.
 
-Mae dy neges gyntaf at gyswllt yn mynd allan fel *llif*. Mae pob ailadroddydd sy'n ei chlywed yn ei throsglwyddo unwaith, ac yn ychwanegu ei ID byr ei hun ar y ffordd. Mae'r ateb yn cludo'r rhestr honno o IDs yn ôl. O hynny ymlaen, mae dy negeseuon at y cyswllt hwnnw'n dilyn y llwybr a gofnodwyd, a dim ond yr ailadroddyddion arno sy'n anfon. Pan fydd y llwybr yn torri, mae'r ap yn anfon llif eto.
+Mae dy neges gyntaf at gyswllt yn mynd allan fel *gorlif*. Mae pob ailadroddydd
+sy'n ei chlywed yn ei hanfon ymlaen unwaith, ac yn ychwanegu ei ID byr ei hun wrth fynd. Mae'r ateb
+yn dod â'r rhestr honno o IDs yn ôl. O hynny ymlaen, mae dy negeseuon at y cyswllt hwnnw
+yn dilyn y llwybr a gofnodwyd, a dim ond yr ailadroddyddion arno sy'n anfon. Pan fydd y llwybr
+yn torri, mae'r ap yn anfon gorlif eto. Mae gan bob cyfeiriad ei lwybr ei hun, felly
+gall dy negeseuon a'r atebion fynd drwy ailadroddyddion gwahanol.
 
-Does gan negeseuon at sianel ddim un cyfeiriad penodol, felly maen nhw bob amser yn mynd fel llif. Mae ailadroddyddion yn cofio'r hyn maen nhw wedi'i drosglwyddo'n ddiweddar, ac yn gollwng copïau sy'n cyrraedd eto ar hyd llwybr arall. Gall neges groesi hyd at 64 ailadroddydd, neu 32 lle mae'r rhagosodiad yn defnyddio IDs 2 beit.
+Mae'r derbynnydd yn cadarnhau pob neges uniongyrchol. Ar y neges gyntaf, mae'r
+cadarnhad yn teithio gyda'r llwybr ac yn mynd yn ôl fel gorlif. Wedi hynny, mae'n dilyn
+y llwybr yn ôl. Dim ond pan fydd y cadarnhad yn dy gyrraedd di y mae dy ap yn nodi
+bod neges wedi cyrraedd. Felly gall y person arall fod wedi'i darllen tra bod dy ap yn dal
+i aros. Yn yr achos hwnnw, aeth y cadarnhad ar goll, neu roedd y signal yn ôl yn rhy wan.
+
+Does gan adverts ddim rhan yn y llwybro. Mae ailadroddyddion yn trosglwyddo gorlifoedd ac yn dilyn llwybrau
+heb glywed yr un advert. Yr unig beth mae advert, neu god QR, yn ei wneud yw dy ychwanegu
+at gysylltiadau rhywun. Mae angen dy allwedd gyhoeddus arnyn nhw i anfon neges uniongyrchol atat ti.
+
+Does gan negeseuon at sianel ddim un cyfeiriad, felly maen nhw bob amser yn gorlifo. Does neb
+yn eu cadarnhau: dwyt ti ddim yn gweld pwy gafodd un, ac mae nod y tu hwnt i gyrraedd yn ei
+cholli am byth. Dim ond [gweinydd ystafell](#roles) sy'n cadw negeseuon tan wedyn.
+
+Mae ailadroddyddion yn cofio beth maen nhw wedi'i anfon ymlaen yn ddiweddar. Maen nhw'n gollwng copïau sy'n cyrraedd eto ar hyd llwybr arall. Gall neges groesi hyd at 64 ailadroddydd, neu 32 pan fo'r rhagosodiad yn defnyddio IDs 2 beit.
 
 ## Amgryptio a phreifatrwydd {#encryption}
 
@@ -82,6 +104,10 @@ Mae sianeli wedi'u hamgryptio ag allwedd a rennir, felly mae pwy sy'n gallu eu d
 - **Sianeli hashnod**, fel `#utrecht`: mae eu hallwedd yn dod o'u henw. Gall unrhyw un sy'n gwybod yr enw ymuno, felly ystyria nhw'n gyhoeddus hefyd.
 - **Sianeli preifat**: maen nhw'n defnyddio allwedd ar hap rwyt ti'n ei rhannu dy hun, er enghraifft fel cod QR.
 
+Testun plaen yw enw'r anfonwr mewn neges sianel. Does dim byd yn ei wirio, felly
+gall unrhyw un sydd â'r allwedd ysgrifennu dan unrhyw enw. Mae neges uniongyrchol wedi'i llofnodi ag
+allwedd yr anfonwr, felly gyda honno rwyt ti'n gwybod pwy a'i hysgrifennodd.
+
 Mae hysbysebion wedi'u llofnodi ond heb eu hamgryptio. Gall pawb o fewn cyrraedd weld enw dy nod, a'i leoliad os wyt ti'n ei rannu. Dewisa enw nad yw'n dweud mwy nag rwyt ti eisiau.
 
 ## Y band 868 MHz yn Ewrop {#band}
@@ -92,51 +118,62 @@ Mae pawb mewn ardal yn defnyddio'r un rhagosodiad, neu ni all eu radios glywed e
 
 ## I beth mae pobl yn ei ddefnyddio {#uses}
 
-- Cadw mewn cysylltiad ar deithiau cerdded, ar y môr ac mewn gwyliau lle mae'r rhwydwaith
-  symudol dan ormod o bwysau neu'n absennol.
-- Sianel wrth gefn i deulu neu gymdogion pan fydd y cyflenwad pŵer neu'r rhwydweithiau
-  symudol yn methu.
-- Dull wrth gefn i awdurdodau lleol pan fydd eu rhwydweithiau arferol yn methu.
-- Sgwrsio lleol ar radios sy'n eiddo i bobl eu hunain.
+- Cadw mewn cysylltiad ar deithiau cerdded, ar y môr ac mewn gwyliau lle mae'r rhwydwaith symudol
+  dan ormod o bwysau neu ddim ar gael. Mae hyn hefyd yn gweithio
+  [heb ailadroddydd](/guides/without-a-repeater/).
+- Sianel wrth gefn i deulu neu gymdogion pan fydd y pŵer neu'r rhwydweithiau symudol
+  yn methu. Ar 28 Ebrill 2025 collodd Sbaen a Phortiwgal eu pŵer, mewn rhai mannau am
+  hyd at 20 awr.
+- Dull wrth gefn i awdurdodau lleol pan fydd eu rhwydweithiau arferol yn methu. Yn
+  Amsterdam, profodd [Waag a'r ddinas](https://waag.org/en/project/nodenet/)
+  hyn o fis Rhagfyr 2025 i fis Mai 2026, gyda 30 nod MeshCore roedd
+  trigolion yn eu cadw gartref.
+  Yn Drenthe, gosododd y [rhanbarth diogelwch a 2 gwmni](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/)
+  ailadroddydd ar y tŵr teledu yn Hoogersmilde i'w brofi.
+- Sgwrs leol ar radios sy'n eiddo i'r bobl eu hunain.
 - Cadw tîm chwilio ac achub mewn cysylltiad lle nad oes rhwydwaith symudol.
-  Mae MeshCore SAR, ap cymunedol ar [Prosiectau](/projects/), yn ychwanegu mapiau a
-  lleoliadau wedi'u rhannu.
-- Gwirio safle anghysbell o gartref. Mae ailadroddyddion a nodau synhwyrydd yn rhoi gwybod
-  am foltedd eu batri a darlleniadau eraill pan fyddi di'n gofyn.
-- Cadw llygad ar synhwyrydd. Mae nod synhwyrydd yn rhedeg cadarnwedd MeshCore ar gyfer
-  mesur pethau. Mae'n cadw hanes o foltedd ei fatri. Mewngofnoda fel gweinyddwr ac
-  mae'n dy rybuddio pan fydd y batri'n mynd yn isel. Rwyt ti'n ychwanegu rhybuddion ar gyfer
+  Mae MeshCore SAR, ap cymunedol ar y dudalen [Prosiectau](/projects/), yn ychwanegu mapiau a
+  lleoliadau a rennir.
+- Gwirio safle anghysbell o adref. Mae ailadroddyddion a nodau synhwyrydd yn adrodd
+  foltedd eu batri a darlleniadau eraill pan fyddi di'n gofyn.
+- Gwylio synhwyrydd. Mae nod synhwyrydd yn rhedeg cadarnwedd MeshCore ar gyfer mesur
+  pethau. Mae'n cadw hanes o foltedd ei fatri. Mewngofnoda fel gweinyddwr ac mae'n
+  dy rybuddio pan fydd y batri'n mynd yn isel. Rwyt ti'n ychwanegu rhybuddion ar gyfer
   darlleniadau eraill gyda dy god dy hun.
-- Troi rhywbeth ymlaen neu i ffwrdd o bell, fel pwmp. Rwyt ti'n ychwanegu hynny at
-  gadarnwedd y synhwyrydd gyda dy god dy hun.
+- Cynnau a diffodd rhywbeth o bell, fel pwmp. Rwyt ti'n ychwanegu hynny
+  at gadarnwedd y synhwyrydd gyda dy god dy hun.
 - Arbrofi gyda radio, antenâu, pŵer solar a meddalwedd cod agored.
 
 Mae rhai awdurdodau'n adeiladu neu'n profi system wrth gefn ar MeshCore. Fe wnaethon ni wirio'r enghreifftiau hyn ym mis Tachwedd 2026.
 
 - Torrodd Seiclon Gabrielle bob cyfathrebu yn Tairāwhiti, Seland Newydd. Ym mis
-  Medi 2025, enwodd rheolwyr argyfwng y rhanbarth MeshCore yn
-  [un o o leiaf 6 ffordd wrth gefn i gyfathrebu](https://www.scoop.co.nz/stories/AK2509/S00669.htm).
-  Roedden nhw hefyd yn adeiladu ailadroddyddion solar yn asgwrn cefn.
+  Medi 2025, enwodd gwasanaeth rheoli argyfwng y rhanbarth MeshCore yn
+  [un o o leiaf 6 ffordd wrth gefn o gyfathrebu](https://www.scoop.co.nz/stories/AK2509/S00669.htm).
+  Roedd y gwasanaeth hefyd yn adeiladu ailadroddyddion solar yn asgwrn cefn.
 - Mae ardal Bad Kissingen yn yr Almaen
   [yn adeiladu rhwydwaith testun ar MeshCore](https://www.landkreis-badkissingen.de/wirtschaft/digitalisierung/kommunikationsnetze/index.html)
-  ar gyfer awdurdodau, gwasanaethau brys a safleoedd hanfodol. Gorsafoedd tân
+  ar gyfer awdurdodau, y gwasanaethau brys a safleoedd hanfodol. Gorsafoedd tân
   sy'n cysylltu gyntaf.
-- Yn yr Iseldiroedd, fe wnaeth cyngor Hilversum
-  [bleidleisio 34 i 1 dros dreial](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien)
-  gydag ailadroddydd ar dŵr neuadd y dref. Mae'r fwrdeistref
+- Yn yr Iseldiroedd,
+  [pleidleisiodd cyngor Hilversum 34 i 1 dros dreial](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien)
+  gydag ailadroddydd ar dŵr neuadd y dref. Bydd y fwrdeistref
   [yn ei werthuso yn hydref 2027](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/).
-- Mae dau ranbarth diogelwch yn yr Iseldiroedd, sy'n trefnu'r ymateb i argyfwng,
+- Mae 2 ranbarth diogelwch yn yr Iseldiroedd, sy'n trefnu'r ymateb i argyfwng,
   yn arbrofi gyda MeshCore:
   [De Limburg](https://nos.nl/nieuwsuur/artikel/2607176-communicatie-hulpdiensten-valt-uit-bij-lange-stroomstoring-oplossing-niet-in-zicht)
   a [Drenthe](https://www.rtvdrenthe.nl/nieuws/18438486/hackerspace-drenthe-werkt-aan-een-noodnetwerk-voor-de-provincie).
-  Yn ôl Drenthe, mae'n rhy gynnar i ddweud sut na phryd y gallai ei ddefnyddio.
+  Yn ôl Drenthe, mae'n rhy gynnar i ddweud sut neu bryd y gallai ei ddefnyddio.
 - Yn Dalfsen, hefyd yn yr Iseldiroedd, mae gwirfoddolwyr
   [yn rhedeg cynllun peilot ochr yn ochr â'r bwrdeistrefi](https://noodnetoverijssel.nl/).
-  Maen nhw'n defnyddio radio llais yn gyntaf, a MeshCore fel ail haen ar gyfer testun.
+  Maen nhw'n defnyddio radio llais yn gyntaf a MeshCore fel ail haen ar gyfer testun.
 
 Does neb yn gwybod a yw'r rhwyll o dy gwmpas di'n gweithio mewn argyfwng.
 
 ## O ble mae'r data'n dod {#data}
 
-Mae'r chwiliad ar y dudalen [grwpiau lleol](/community/) yn dod o hyd i le gyda chopi o restrau rhydd lleoedd a chodau post [GeoNames](https://www.geonames.org/), dan drwydded
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Mae'r copi ar y wefan hon. Dydy dy chwiliad byth yn gadael dy ddyfais, a does dim cais yn mynd i GeoNames.
+Mae'r chwiliad ar y dudalen [grwpiau lleol](/community/) yn edrych am leoedd mewn copi o'r
+rhestrau lleoedd a chodau post am ddim gan [GeoNames](https://www.geonames.org/),
+dan drwydded
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Mae'r copi ar
+y wefan hon. Dyw dy chwiliad byth yn gadael dy ddyfais, a does dim cais yn mynd at
+GeoNames.

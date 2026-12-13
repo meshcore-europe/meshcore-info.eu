@@ -5,17 +5,20 @@ description: Pokreni meshcoretomqtt na Raspberry Piju ili drugom računalu i ša
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e0f7daa0'
-  seeded: '2026-11-02'
+  source_hash: '6ea21cd5'
+  seeded: '2026-12-12'
   fields: {title: 'fd2dd667', lead: 'fa0c29ce', description: 'ed719ece'}
-  sections: ['af5761f3', 'dca6b13e', '06316a22', '61b943e5', '55d5754a']
-  blocks: ['af5761f3', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', 'b3d5ca4d', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
+  sections: ['b9f2aee4', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
+  blocks: ['b9f2aee4', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
 ---
 
-Repeater je čvor koji prosljeđuje poruke. Želiš da njegov promet stiže na MQTT broker: na svoj, za nadzornu ploču ili bazu podataka, ili na broker
-[MeshCore Analyzera](https://meshcore-analyzer.eu/). Ili tvoj repeater nema vlastiti Wi-Fi, ali pokraj njega stoji Raspberry Pi ili poslužitelj.
-Most je [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), alat iz zajednice: šalje promet s tog računala.
-Tvoj repeater i dalje prosljeđuje poruke, jer most samo čita ono što repeater bilježi preko USB-a.
+Repetitor je čvor koji prosljeđuje poruke. Želiš da njegov promet stiže na MQTT
+broker: na tvoj vlastiti, za dashboard ili bazu podataka, ili na broker
+[MeshCore Analyzera](https://meshcore-analyzer.eu/). Ili tvoj repetitor nema
+vlastiti Wi-Fi, ali pokraj njega stoji Raspberry Pi ili poslužitelj.
+Most je [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), alat zajednice:
+on šalje promet s tog računala. Tvoj repetitor i dalje prosljeđuje
+poruke, jer most samo čita ono što repetitor bilježi preko USB-a.
 
 ## Što ti treba {#need}
 
@@ -32,7 +35,8 @@ Standardni firmware za repeater iz flashera ne bilježi pakete. Sam izgradi firm
 
 ## Instalacija {#install}
 
-Priključi repeater na računalo, a zatim na tom računalu pokreni instalacijsku skriptu meshcoretomqtta:
+Spoji repetitor na računalo, a zatim na tom računalu pokreni
+instalacijsku skriptu alata meshcoretomqtt:
 
 ```text
 curl -fsSL https://raw.githubusercontent.com/Cisien/meshcoretomqtt/main/install.sh | sudo bash

@@ -5,30 +5,23 @@ description: 'DMC retranslatora programmaparatūras pakešu filtrs: ko tas atmet
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b07d39a8'
-  seeded: '2026-11-02'
+  source_hash: '55824168'
+  seeded: '2026-12-13'
   fields: {title: '20a3ef1f', lead: 'd948682d', description: 'a8c57a9f'}
-  sections: ['d06c9ddd', 'b1d9a8d1', '2dd3448d', 'ee64176e', 'a3cb880e', '09b568f0', 'a1a4fb68', '95fe64ae', 'dbac19c3', '05123b18', '3fa1bb28', 'e98b2285']
-  blocks: ['b6231504', 'c66e4d9a', 'c0502fb4', 'fa699506', 'f7008037', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '119fc5b9', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', 'f553d783', '1a83fda3', 'b6f87585', '64e2bbfa', 'dc79ca3a', '6ed9acff', 'd3701ccc', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', 'c7b214c1', 'e8da9f3e', '0742c6c4', '7f2f59ae', '2789fc6d', 'ae920329', '7dd6f173', 'e1ca9ac7', 'ac11c47b', 'ec7913ae']
+  sections: ['fe2409ef', '70a2e770', '2dd3448d', '05a62d20', 'a3cb880e', '09b568f0', 'a1a4fb68', '2895401e', 'e4a21f52', '0e401ce5', '7a1ae9b4', '7808ed96']
+  blocks: ['1731966e', 'e01bba5d', 'c0502fb4', 'fa699506', 'efb8021c', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '9556c44f', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', '6684b55e', 'b0047a6f', '1a83fda3', 'b6f87585', '64e2bbfa', '27ce4437', '18957994', '90b74594', '61f2e253', '6ed9acff', '8a076465', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', '0ac58cac', 'e8da9f3e', '902534f1', '55086c8e', 'affc1090', 'b082701f', 'ae920329', '7dd6f173', 'e1ca9ac7', 'a625650b', 'ec7913ae']
 ---
 
-Retranslators (mezgls, kas pārsūta ziņas tālāk) atkārto visu, ko dzird.
-Noslogotā tīklā tas ietver arī nevajadzīgu trafiku. Kāds bots publicē ziņu katru minūti. Kāds mezgls
-ik pēc dažām minūtēm atkal sūta savu paziņojumu (advert), sveicienu, pēc kura citi to atrod.
-Pienāk ziņas, kas ceļojušas pāri pusei valsts. Katrs atkārtojums atņem ētera laiku
-visiem tev apkārt. Ar pakešu filtru tavs retranslators šo trafiku atmet
-un nepārsūta tālāk. Lapā
-[Padari tīklu noturīgu](/guides/resilient/) vari vispirms noskaidrot, kas pārpludina tavu tīklu
-un kas vēl palīdz bez filtra.
+Retranslators (mezgls, kas pārsūta ziņas tālāk) atkārto visu, ko dzird. Noslogotā mesh tīklā daļa no tā ir lieka. Kāds bots publicē ziņu katru minūti. Kāds mezgls ik pēc dažām minūtēm atkārtoti sūta savu advert, sveicienu, pēc kura citi to var atrast. Pienāk ziņas, kas šķērsojušas pusi valsts. Katrs atkārtojums atņem ētera laiku visiem tavā apkārtnē. Ar pakešu filtru tavs retranslators šo datplūsmu izmet, nevis pārsūta tālāk. Lai uzzinātu, kas tavu mesh tīklu pārpludina visvairāk un kas palīdz papildus filtram, skati [Padari mesh tīklu noturīgu](/guides/resilient/).
 
 {{< callout type="warning" >}}
-Pakešu filtrs ir daļa no **DMC retranslatora programmaparatūras**, kas ir
-[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore) retranslatora būvējums. Standarta
-MeshCore nav pakešu filtra. Tajā ir `region denyf *` un
-`set flood.max.unscoped`, kas aprakstīti lapā [CLI komandas](/guides/cli/). Šī
-rokasgrāmata atbilst 2026. gada 19. oktobra izstrādes būvējumam 1.18.0 `ecfb2d4`. Stabilajā
-būvējumā 1.17.1 ir tikai lēcienu, ātruma, kanālu, jaucējvērtības un bojāto pakešu filtri.
-Tajā nav arī dry-run režīma.
+Pakešu filtrs ir **DMC retranslatora programmaparatūras** daļa, proti,
+[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore) retranslatora
+versija. Standarta MeshCore pakešu filtra nav. Tajā ir `region denyf *` un
+`set flood.max.unscoped`, tās atradīsi lapā [CLI komandas](/guides/cli/). Šajā
+rokasgrāmatā aprakstīta 1.19.0.1 dev versija no 2026. gada 5. decembra
+(`99e4f96`). Stabilajā 1.19.0 versijā nav `filter snr`, nav `filter allow` un
+novērošanas sarakstā nav privāto kanālu.
 {{< /callout >}}
 
 ## Ko filtrs dara {#what}
@@ -38,14 +31,17 @@ visiem mezgliem darbības zonā). Tas nekad neaiztiek to, ko tavs retranslators 
 pats, vai paketes, kas pa zināmu maršrutu iet uz vienu mezglu. Tiešās ziņas un
 pieprasījumi no taviem kontaktiem un uz tiem arī iet cauri. Filtrs var atmest:
 
-- paketes, kas jau izgājušas caur tik daudziem retranslatoriem (lēcieniem, hops), cik tu atļauj,
-  katram pakešu tipam atsevišķi;
+- paketes, kas jau izgājušas caur tik daudz retranslatoriem (lēcieniem), cik tu
+  atļauj katram pakešu tipam;
 - vairāk viena tipa pakešu minūtē, nekā tu atļauj;
-- paziņojumu no mezgla, kas jau sūtījis paziņojumu pēdējās stundās;
+- advert no mezgla, kas pēdējās stundās vienu jau nosūtījis;
+- flood paketes, ko tas uztvēris pārāk vāji, lai tām būtu nozīme;
 - ziņas kanālā, ko tu bloķē;
-- visu, kas nācis caur vienu tevis bloķētu retranslatoru;
-- grupas ziņas no viena sūtītāja vai ar vienu vārdu, vai tikai daļu no tām;
-- grupas ziņas, kas ir bojātas vai vecākas, nekā tu atļauj.
+- visu, kas atnācis caur vienu retranslatoru, ko tu bloķē;
+- grupas ziņas no viena sūtītāja vai ar vienu vārdu vai paraugu, vai tikai
+  daļu no tām;
+- grupas ziņas, kas ir bojātas vai datētas tālāk pagātnē vai nākotnē, nekā
+  tu atļauj.
 
 Filtrs ir **izslēgts**, līdz tu to ieslēdz. Tu to iestati ar komandām. Ievadi
 tās pa USB šīs vietnes [seriālajā konsolē](/firmware/console/). Vari arī
@@ -60,8 +56,8 @@ Ieraksti ierīcē **DutchMeshCore Repeater** ar programmaparatūras ierakstīša
 
 ## Vispirms izmēģini {#dryrun}
 
-Dry-run režīmā filtrs saskaita katru paketi, ko tas atmestu, bet tomēr pārsūta
-to tālāk. Tā vari piemeklēt iestatījumu, pirms filtrs kaut ko atmet:
+Dry-run režīmā filtrs saskaita katru paketi, ko tas atmestu, taču tik un tā
+pārsūta to tālāk. Šādi pārbaudi iestatījumu, pirms tas sāk kaut ko atmest:
 
 ```text
 filter on
@@ -123,8 +119,12 @@ ir arī `filter hash 2`. Šajā lapā tā nav (iemeslu skaties sadaļā
 filter channel add #bot
 ```
 
-Tavs retranslators joprojām dzird šo kanālu. Tas vairs nepārsūta to citiem
-retranslatoriem un companion ierīcēm (mezgliem, no kuriem cilvēki sūta ziņas). Vari bloķēt līdz 16 kanāliem.
+Tavs retranslators kanālu joprojām dzird. Tas vairs nepārsūta to citiem retranslatoriem un companion ierīcēm (mezgliem, no kuriem cilvēki sūta ziņas). Līdz 16 kanāliem. Kanāla nosaukums sākas ar `#` vai ir `Public`.
+
+Kanāliem ir 1 baita hash, tāpēc aptuveni 1 kanālam no 256 tas ir tāds pats kā
+`#bot`. Filtrs pārbauda arī kanāla atslēgu, tāpēc šie citi kanāli tik un tā
+tiek cauri. `filter channel add hash #bot` bloķē tikai pēc hash, tāpēc atmet
+arī šos citus kanālus.
 
 ### Palēnini vienu sūtītāju {#sender}
 
@@ -135,14 +135,21 @@ filter watch add #test
 filter sender add Bob 60
 ```
 
-Bob ziņas kanālos Public un `#test` tagad iet cauri reizi minūtē, pārējās
-filtrs atmet. Filtrs pārbauda ziņā norādīto vārdu, tāpēc sūtītājs, kurš nomaina vārdu, tiek tam garām.
+Boba ziņas kanālos Public un `#test` tagad tiek cauri reizi minūtē; pārējās tiek atmestas. Filtrs atpazīst ziņu pēc tajā norādītā vārda, tāpēc sūtītājs, kurš nomaina vārdu, paslīd tam garām.
+
+No noteikuma, kas aptver pārāk daudz, piemēram, `filter sender add *` visiem,
+var izņemt vienu sūtītāju:
+
+```text
+filter allow add PA1XYZ Public
+```
+
+PA1XYZ tagad iziet cauri visiem sūtītāju un teksta noteikumiem kanālā Public. Līdz 8 izņēmumiem.
+Ja kanālu nenorādi, izņēmums attiecas uz katru kanālu, ko noteikumi pārbauda.
 
 ### Bloķē vienu retranslatoru ceļā uz tevi {#path}
 
-Ja nevajadzīgais trafiks nāk caur vienu retranslatoru, bloķē tā prefiksu: tā ID
-pirmo daļu heksadecimālā pierakstā (hex). Tam vajag izstrādes būvējumu 1.18, jo būvējumā 1.17.1
-nav ceļa filtra.
+Kad nevajadzīgā datplūsma ienāk caur vienu retranslatoru, bloķē tā prefiksu: tā ID pirmo daļu heksadecimālā pierakstā (hex).
 
 ```text
 filter path add a1b2
@@ -169,22 +176,24 @@ numurus ar programmaparatūras nosaukumiem, piemēram, `TXT_MSG` un `GRP_TXT`:
 | `04` | paziņojums | `10` | vairākdaļu pakete |
 | `05` | grupas ziņa | `11` | vadība |
 
-| Komanda | Ko tā dara | Sākumvērtība |
+| Komanda | Ko tā dara | Sākotnēji |
 | --- | --- | --- |
 | `filter on` / `filter off` | Ieslēdz vai izslēdz filtru. | izslēgts |
-| `filter dryrun on` / `off` | Skaita atmestās paketes, bet tomēr visu pārsūta tālāk. | izslēgts |
-| `filter hops <type> <max>` | Atmet šī tipa paketes, kas jau izgājušas caur tik daudziem retranslatoriem, no 0 līdz 64. | 32 grupas ziņām, 8 pārējām |
-| `filter rate <type> <limit> <secs> [soft]` | Izlaiž ne vairāk kā `limit` viena tipa pakešu `secs` sekundēs. Ar `soft` izlaišana pakāpeniski samazinās no `soft` līdz `limit`. `0` izslēdz ierobežojumu. | 20 katrās 60 s tiešajām un grupas ziņām, 10 paziņojumiem, 5 pārējām |
-| `filter advert <hours>` | Izlaiž katra mezgla paziņojumu reizi norādītajā stundu skaitā, līdz 720. | 0 (izslēgts) |
-| `filter channel add <#name>` | Pārtrauc kanāla pārsūtīšanu. | nav |
-| `filter path add <hex>` | Atmet visu, kas nācis caur retranslatoru ar šo prefiksu, no 2 līdz 8 hex cipariem. | nav |
-| `filter sender add <name> [secs] [prob]` | Atmet sūtītāja grupas ziņas kanālā Public un novērotajos kanālos. `Bot*` atbilst katram vārdam, kas sākas ar Bot. | nav |
-| `filter text add <word> [secs] [prob]` | Atmet grupas ziņas, kurās ir noteikts vārds, kanālā Public un novērotajos kanālos. `^word` atbilst tikai sākumā. | nav |
-| `filter watch add <#name>` | Ļauj sūtītāju un teksta noteikumiem lasīt arī šo kanālu, līdz 4 kanāliem. Public tie lasa vienmēr. | Public |
+| `filter dryrun on` / `off` | Saskaita atmetamās paketes, taču tik un tā visu pārsūta tālāk. | izslēgts |
+| `filter hops <type> <max>` | Atmet tipu, kas jau izgājis caur tik daudziem retranslatoriem, no 0 līdz 64. | 32 grupas ziņām, 8 pārējiem |
+| `filter rate <type> <limit> <secs> [soft]` | Izlaiž ne vairāk kā `limit` viena tipa paketes `secs` sekundēs. Ar `soft` izlaišana pakāpeniski samazinās no `soft` līdz `limit`. `0` izslēdz ierobežojumu. | 20 uz 60 s tiešajām un grupas ziņām, 10 advertiem, 5 pārējiem |
+| `filter advert <hours>` | Izlaiž katra mezgla advert reizi norādītajā stundu skaitā, līdz 720. `filter advert clear` aizmirst, kuri mezgli jau izlaisti. | 0 (izslēgts) |
+| `filter snr <dB>` / `off` | Nepārsūta flood, kas uztverts ar zemāku signāla un trokšņa attiecību par šo, no -30 līdz 20. | izslēgts |
+| `filter channel add <#name>` | Pārtrauc kanāla pārsūtīšanu. `filter channel add hash <#name>` bloķē katru kanālu ar tādu pašu hash. | nav |
+| `filter path add <hex>` | Atmet visu, kas atnācis caur retranslatoru ar šo prefiksu, no 2 līdz 8 hex cipariem. | nav |
+| `filter sender add <name> [secs] [prob]` | Atmet sūtītāja grupas ziņas kanālā Public un uzraudzītajos kanālos. `Bot*` atbilst katram vārdam, kas sākas ar Bot. | nav |
+| `filter text add <word> [secs] [prob]` | Atmet grupas ziņas ar noteiktu vārdu kanālā Public un uzraudzītajos kanālos. `^word` atbilst tikai sākumā, `word$` tikai beigās. | nav |
+| `filter allow add <sender> [channel]` | Ļauj sūtītājam apiet visus sūtītāju un teksta noteikumus, līdz 8. | nav |
+| `filter watch add <#name>` | Ļauj sūtītāju un teksta noteikumiem lasīt arī šo kanālu, līdz 4. Public tie lasa vienmēr. `filter watch add <name> <key>` pievieno privātu kanālu pēc tā atslēgas hex pierakstā. | Public |
 | `filter malformed on` / `off` | Atmet Public ziņas, kas ir tukšas, bojātas vai kuru datums atšķiras vairāk nekā par nedēļu (datuma pārbaude gaida, līdz pulkstenis ir iestatīts). | izslēgts |
-| `filter age <minutes>` / `off` | Atmet grupas ziņas, kas vecākas par šo vērtību, kanālā Public un novērotajos kanālos, no 1 līdz 10080. | izslēgts |
-| `filter hash <bytes>` | Atmet paketes, kuru ceļa ID ir īsāks par šo vērtību, no 1 līdz 3. | 1 |
-| `filter reset` | Atjauno visu iestatījumu noklusējuma vērtības. | |
+| `filter age <minutes>` / `off` | Atmet grupas ziņas, kuru datums ir tālāk pagātnē vai nākotnē par šo vērtību, kanālā Public un uzraudzītajos kanālos, no 1 līdz 10080. | izslēgts |
+| `filter hash <bytes>` | Atmet paketes, kuru ceļa ID ir īsāks par šo, no 1 līdz 3. | 1 |
+| `filter reset` | Atjauno katram iestatījumam noklusējuma vērtību. | |
 
 Katrai `add` komandai ir `remove` un `list`, piemēram, `filter channel remove #bot`.
 Sūtītāju un teksta noteikumos `secs` izlaiž vienu ziņu norādītajā sekunžu skaitā.
@@ -192,14 +201,21 @@ Sūtītāju un teksta noteikumos `secs` izlaiž vienu ziņu norādītajā sekun�
 sūtītāju un 8 teksta noteikumiem. Sūtītāju vārdos un teksta vārdos atšķiras lielie un mazie burti. Sūtītāja vārdā var būt līdz
 15 rakstzīmēm, teksta vārdā līdz 23.
 
-Divi iestatījumi atmet vairāk, nekā tu varētu gaidīt:
+Nosaukums vai vārds var būt paraugs. `[0-9]` atbilst vienam ciparam, `{2,4}` atkārto
+iepriekšējo daļu 2 līdz 4 reizes, un `a|b` atbilst vienam vai otram. `.{0,6}` atbilst
+līdz 6 jebkurām rakstzīmēm. Tātad `Bot[0-9]{2,4}` noķer Bot12, Bot123 un Bot1234.
+Paraugā nevar būt atstarpes: retranslators sadala komandu pie katras atstarpes.
+Vienas atstarpes vietā izmanto `.{1}`, piemēram, `buy.{1}now`.
 
-- `filter hash 2` atmet gandrīz visu trafiku. Mezgli pēc noklusējuma sūta 1 baita ceļa
-  ID.
-- `filter age` paļaujas uz tava retranslatora pulksteni. Iestati to ar `clock sync` no
-  lietotnes, pārbaudi ar `clock` un sāc ar lielu rezervi: `filter age 60`.
+Šie iestatījumi atmet vairāk, nekā tu varētu gaidīt:
 
-Visi iestatījumi saglabājas pēc pārstartēšanas.
+- `filter hash 2` atmet gandrīz visu datplūsmu. Mezgli pēc noklusējuma sūta 1 baita ceļa ID.
+- `filter age` paļaujas uz tava retranslatora pulksteni. Iestati to lietotnē ar `clock sync`,
+  pārbaudi ar `clock` un sāc ar lielu rezervi: `filter age 60`. Retranslators,
+  kuram tu nevari piekļūt, ar `clock mesh on` var ņemt laiku no advert, ko tas
+  dzird.
+
+Katrs iestatījums saglabājas arī pēc pārstartēšanas.
 
 ## Ko filtrs atmeta {#stats}
 
@@ -210,10 +226,10 @@ Visi iestatījumi saglabājas pēc pārstartēšanas.
 ```
 
 `filter stats <topic>` rāda sīkāku informāciju par vienu iestatījumu. Tēmas ir
-`hops`, `rate`, `channel`, `hash`, `malformed`, `advert`, `path`, `sender`,
-`text` un `age`. `filter stats top` rāda to mezglu ID pirmo baitu, kuru dēļ atmests
-visvairāk. Šis baits ir vienāds daudziem mezgliem.
-`filter stats air` rāda ētera laiku, ko tavs retranslators ietaupījis, nepārsūtot šīs
-paketes.
+`hops`, `rate`, `channel`, `hash`, `malformed`, `advert`, `snr`, `path`,
+`sender`, `text`, `allow` un `age`. `filter stats top` rāda pirmo baitu to mezglu ID,
+kuru dēļ atmests visvairāk pakešu. Šis baits ir kopīgs daudziem mezgliem.
+`filter stats air` rāda ētera laiku, ko tavs retranslators ietaupīja, nepārsūtot
+šīs paketes tālāk.
 
 Skaitītāji atkal sākas no 0 pēc pārstartēšanas un pēc `clear stats`.

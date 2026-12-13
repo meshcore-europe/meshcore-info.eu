@@ -1,16 +1,16 @@
 ---
 title: Antennen-Guide
 lead: Déi richteg Antenn, gutt montéiert, kënnt méi wäit wéi méi Leeschtung. Kontrolléier d'Antenn op dengem Companion. Wiel dann eng fir e Repeater, schléiss se un a montéier se.
-description: 'Wiel a montéier eng MeshCore-Antenn fir 868 MHz: Stabantenn vun engem Companion kontrolléieren, Antennentypen a Gain, Stecker, Kabelverloscht pro Meter, Filteren, Montage a wéi de Gain bei der gesetzlecher Limitt zielt.'
+description: 'Wiel eng MeshCore-Antenn fir 868 MHz aus a monteier se: kuck d''Stabantenn vun engem Companion, Antennentypen a Gewënn, Stecker, Kabelverloscht pro Meter, Filteren, d''Montage a wéi de Gewënn zur gesetzlecher Limit zielt.'
 eyebrow: Companion a Repeater · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-13'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 Mat Héicht, enger ofgestëmmter Antenn an engem kuerze Kabel gewënns du méi
@@ -26,9 +26,9 @@ Schléiss d'Antenn un, ier s du de Radio uschalts. E LoRa-Radio, deen ouni
 Antenn sent, kann säin eegene Chip beschiedegen.
 {{< /callout >}}
 
-D'Antenn, déi mat dengem Board komm ass, geet duer. Schléiss se un, hal de
-Knuet oprecht a fänk un, Noriichten ze schécken. Eng besser Antenn op engem
-Companion bréngt wéineg, e Repeater a Reechwäit bréngt vill.
+D'Antenn, déi bei dengem Board dobäi war, geet duer. Schléiss se un, hal
+den Node riicht a fänk u, Noriichten ze schécken. Eng besser Antenn op
+engem Companion bréngt wéineg; e Repeater a Reechwäit bréngt vill.
 
 Keef eng separat Stabantenn nëmmen, wann déi matgeliwwert futti ass oder feelt.
 Net all Stabantenn, déi fir 868 MHz verkaf gëtt, ass och dorop ofgestëmmt.
@@ -68,11 +68,10 @@ NanoVNA](#nanovna), ier s de se montéiers.
 
 ## Gain an de Stral {#gain}
 
-Gain bréngt keng zousätzlech Leeschtung. En hëlt d'Signal, dat no uewen an no
-ënne géif goen, a schéckt et laanscht den Horizont. Dat ass wéi bei enger
-Täschelamp, déi s du fokusséiers: déi selwecht Batterie, e méi laangen a méi
-schmuele Stral. En Dipol an eng Kollinearantenn vum selwechte Fabrikant
-weisen dat:
+Gain bréngt keng zousätzlech Leeschtung. En hëlt d'Signal, dat no uewen an no ënne géif goen,
+a schéckt et laanscht den Horizont. Wéi bei enger Täschelut, déi s du fokusséiers: déiselwecht Batterie,
+e méi laangen a méi schmuele Stral. En Dipol an eng Kollinear-Antenn vum selwechte Fabrikant
+weisen et:
 
 | Antenn | Gain | Vertikal Stralbreet |
 |---|---|---|
@@ -92,15 +91,15 @@ geet e Stral vun 23 Grad iwwer hir Käpp ewech, en Dipol deckt se of. Eng Yagi
 dreift dat nach méi wäit: 16.6 dBi an engem Stral, deen 23 Grad héich an 25
 Grad breet ass (Amphenol Procom 7176870), an op d'Säiten näischt.
 
-Gain bezitt sech op eng Referenz. dBi vergläicht mat enger idealer Antenn, déi
-an all Richtung d'selwecht sent. dBd vergläicht mat engem Hallefwellen-Dipol,
-deen selwer 2.15 dBi huet: och déi einfachst Antenn sent näischt riicht no uewen
-oder no ënnen. E méi laangen Dipol vun 1.25 Wellelängten erreecht 5.2 dBi. Eng
-Kollinearantenn stapelt amplaz Hallefwellen-Elementer iwwerteneen: wat se méi
-stapelt, wat de Gain méi héich gëtt. Dréck dat selwecht Signal an déi hallef
-Plaz, an et ass do duebel esou staark: 3 dB. An e Véierel, 4 Mol esou staark:
-6 dB. D'Fabrikanten ginn de Gain an dBi un, d'gesetzlech Limitt zielt an dBd,
-kuck [Bannent der gesetzlecher Limitt](#legal).
+Gain gëtt géint eng Referenz gemooss. dBi vergläicht mat enger idealer Antenn,
+déi an all Richtung d'selwecht sent. dBd vergläicht mat engem Hallefwellen-Dipol,
+dee selwer 2.15 dBi huet: och déi einfachst Antenn sent näischt riicht no uewen
+oder no ënnen. E méi laangen Dipol, 1.25 Wellelängten, kënnt op 5.2 dBi. Eng
+Kollinearantenn stapelt amplaz Hallefwellen-Elementer iwwerenee: wat se méi
+stapelt, wat de Gain méi héich ass. Dréck datselwecht Signal an den halwe
+Raum an et ass do duebel esou staark: 3 dB. An e Véierel, 4 Mol esou staark: 6 dB.
+D'Fabrikante ginn de Gain an dBi un; d'gesetzlech Limit rechent an dBd, kuck
+[Bannent der gesetzlecher Limit](#legal).
 
 ### Wéi ee Gain fir däi Standuert {#choose-gain}
 
@@ -130,12 +129,12 @@ nidderege Gain, mat deem e komm ass, am beschten.
 
 ## Firwat vertikal {#vertical}
 
-Antennen héiere sech am beschten, wa se an déi selwecht Richtung weisen. De
-Verloscht wiisst mam Wénkel tëscht hinnen: 45 Grad kaschten 3 dB, d'Halschent
-vun dengem Signal. Bei 90 Grad, also enger flaacher Antenn géint eng oprecht,
-kënnt theoretesch näischt un. D'Mesh steet oprecht, also steet deng Antenn och
-oprecht. Dat gëllt och fir e Companion um Bureau: wann s du e flaach lees, héiert
-all Knuet ronderëm dech manner.
+Antennen héieren sech am beschten, wa se an déiselwecht Richtung weisen. De Verloscht
+wiisst mam Wénkel tëscht hinnen: 45 Grad kaschten 3 dB, d'Halschent vun dengem
+Signal. Bei 90 Grad, eng flaach Antenn géint eng oprecht, kënnt an der Theorie
+näischt un. De Mesh steet oprecht, dofir steet deng Antenn och oprecht. Datselwecht
+gëllt fir e Companion op engem Schreifdësch: Lee en flaach hin, an all Node ronderëm
+dech héiert manner.
 
 ## Stecker {#connectors}
 
@@ -200,23 +199,23 @@ d'Duerchlassband muss d'Frequenz vun dengem Preset enthalen.
 
 ## Montage {#mounting}
 
-- **Iwwer dem Daachrand.** D'Antenn brauch eng fräi Siicht an all Richtung, déi si
-  ofdeckt. Schonn e puer Meter iwwer den Diech ronderëm hëllefen. [Wiel eng
-  Plaz](/repeater-guide/#site) am Repeater-Guide weist, wéi s du d'Siicht
+- **Iwwer der Daachkant.** D'Antenn brauch eng fräi Siicht an all Richtung, déi
+  si ofdeckt. Och e puer Meter iwwer den Diech ronderëm hëllefen. [Wiel e
+  Standuert](/repeater-guide/#site) am Repeater-Guide weist, wéi s du d'Siicht
   kontrolléiers.
-- **Ewech vu Metall.** Daachkéiler, Masten, aner Antennen a Metalldiech niewent der
-  Antenn veränneren hir Charakteristik an hir Ofstëmmung. Montéier se uewen um Mast,
+- **Ewech vu Metall.** Daachrënnen, Masten, aner Antennen a Metalldiech niewent
+  der Antenn änneren hir Ofstralung an hir Ofstëmmung. Montéier se uewen um Mast an
   net dernieft.
-- **Oprecht.** Huel eng Waasserwo, kuck [Firwat vertikal](#vertical).
-- **Drëpsschleef.** Looss de Kabel ënner dem Stecker hänken, ier en no uewen oder
-  eran geet. Dann dreeft d'Waasser of, amplaz an d'Verbindung ze lafen.
-- **Dicht all Stecker dobaussen of.** Waasser an engem Stecker erhéicht de Verloscht
-  a léisst de Pin korrodéieren. Dicht e géint de Reen of a kontrolléier d'Dichtung
-  all Joer.
-- **Blëtz.** Eng Antenn op engem Daach ass en Zil. E Gasentladungsableeder am Kabel
-  léist bei enger Iwwerspannung aus a leet se an de Buedem. Folleg
-  [Hardware](/repeater-guide/#hardware) am Repeater-Guide an de lokale Reegele fir
-  d'Äerdung.
+- **Oprecht.** Benotz eng Waasserwo; kuck [Firwat vertikal](#vertical).
+- **Drëps-Schleef.** Looss de Kabel ënner dem Stecker hänken, ier en erop oder
+  eran geet. Dann drëpst d'Waasser of a leeft net an d'Verbindung.
+- **Dicht all Stecker dobaussen of.** Waasser an engem Stecker erhéicht de
+  Verloscht a léisst de Pin rouschten. Dicht e géint de Reen of a kontrolléier
+  d'Dichtung all Joer.
+- **Blëtz.** Eng Antenn op engem Daach ass en Zil. E Gasentlader am Kabel
+  spréngt bei enger Iwwerspannung un a leet se an d'Äerd of. Folleg
+  [Hardware](/repeater-guide/#hardware) am Repeater-Guide an de lokale Reegele
+  fir d'Äerdung.
 
 ## Bannent der gesetzlecher Limitt {#legal}
 

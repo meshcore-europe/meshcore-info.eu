@@ -2,19 +2,19 @@
 title: Primii pași
 lead: De la o placă nouă la primul tău mesaj în mesh. Ai nevoie de o placă LoRa, de un calculator cu Chrome sau Edge și de un telefon sau laptop pentru aplicație.
 description: Instalează MeshCore din browser, asociază aplicația, alege presetarea radio din zona ta, trimite primul mesaj și intră pe canalul local.
-eyebrow: 6 pași · MeshCore v1.18.0
+eyebrow: 6 pași · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '0490a311'
-  seeded: '2026-11-04'
-  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '4fa6fe1e'}
-  sections: ['16c3728c', '5b6d136a', 'df7a1665', '6da9fd7a', 'cb5fb72e', 'a1cf8b26', '1741ed35', '66d00206']
-  blocks: ['16c3728c', '2a70a7ed', '6f8e6f5f', '16c11d47', 'e90b7859', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', 'ae20cb8e', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '53276869', 'f25b16fa', '7c893ae2', '7f5927b4', '26e13713', '39a142cf', 'a786620c', '216897fa', '2d222782', 'a9755900', 'f081b357']
+  source_hash: '13b8196a'
+  seeded: '2026-12-13'
+  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '5e491269'}
+  sections: ['184d22f8', 'c5d171d2', 'df7a1665', '9031b58d', 'cb5fb72e', 'a1cf8b26', 'b5081d3f', '1890977a']
+  blocks: ['184d22f8', '2a70a7ed', '6f8e6f5f', '16c11d47', '4b1b3466', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', '83302cd7', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '2d51322a', 'f25b16fa', '7c893ae2', '7f5927b4', '237d5276', '39a142cf', 'a786620c', '216897fa', 'c28003fc', 'a9755900', 'f081b357']
 ---
 
-Pașii de mai jos se bazează pe firmware-ul MeshCore v1.18.0 și pe instrumentele oficiale
-din octombrie 2026. Numele meniurilor din aplicație pot diferi puțin de la o versiune la alta.
+Acești pași se bazează pe firmware-ul MeshCore 1.19.0 și pe instrumentele oficiale,
+așa cum arătau în octombrie 2026. Numele meniurilor din aplicație pot diferi puțin de la o versiune la alta.
 
 ## 1. Alege un dispozitiv {#device}
 
@@ -26,8 +26,8 @@ cu ecran și tastatură proprii, care funcționează singur.
 Ia versiunea de 868 MHz. Antena din pachet își face treaba. În
 [ghidul despre antene](/guides/antenna/) afli cum verifici o antenă.
 
-Placa ta rulează acum Meshtastic? Când instalezi MeshCore, înlocuiești Meshtastic, iar cele două
-nu comunică între ele.
+Pe placa ta rulează acum Meshtastic? Dacă instalezi MeshCore, acesta înlocuiește Meshtastic, iar cele două
+nu pot comunica între ele.
 
 {{< callout type="warning" >}}
 Montează antena înainte să pornești radioul. Un radio LoRa care
@@ -52,9 +52,10 @@ cheia privată a companion-ului. După ștergere, o imporți înapoi.
 ## 3. Instalează aplicația {#app}
 
 Aplicația oficială MeshCore există pentru Android, iOS, Windows și macOS.
-Pe [meshcore.io](https://meshcore.io) găsești linkuri către toate versiunile. Există și o
+Pe [meshcore.io](https://meshcore.io) găsești linkuri către fiecare versiune. Există și o
 aplicație web la [app.meshcore.nz](https://app.meshcore.nz), care rulează în Chrome sau
-Edge pe calculator.
+Edge pe calculator. Pe pagina [Aplicații MeshCore](/apps/) găsești fiecare versiune și cât
+costă.
 
 ## 4. Asociază nodul {#pair}
 
@@ -89,20 +90,20 @@ nu ai nevoie de o actualizare a aplicației.
 ## 6. Salută {#hello}
 
 1. **Anunță-te.** Trimite un *anunț* din aplicație. Un anunț „flood” trece prin
-   repetoare (noduri care transmit mesajele mai departe). Astfel, oricine
+   repetoare (noduri care transmit mesajele mai departe), așa că oricine
    din mesh te poate adăuga.
-   Companion-urile nu se anunță niciodată singure.
+   Companion-urile nu se anunță niciodată automat.
 2. **Găsește-i pe ceilalți.** Oamenii apar în contactele tale când anunțurile lor
-   ajung la tine. Implicit, repetoarele trimit un anunț flood la fiecare 47 de ore.
-   De aceea, lista ta se poate umple abia în 2 zile.
-3. **Trimite un mesaj.** Deschide un contact și scrie. Primul mesaj se răspândește
-   în flood prin toată rețeaua. Destinatarul îți trimite înapoi ruta pe care a mers mesajul.
-   Mesajele următoare urmează acea rută.
-4. **Intră în canale.** Canalul **Public** este deja configurat. Ce scrii acolo
-   ajunge la toți cei din mesh. Adaugă *canalul hashtag* al regiunii tale (un nume
-   care începe cu `#`) tastându-i numele. [Grupul tău local](/community/) îți spune
-   ce canale sunt active.
-   Vrei să-i cunoști personal? Vezi [întâlnirile](/meetings/) din apropierea ta.
+   ajung la tine. Implicit, repetoarele trimit un anunț flood la fiecare 47 de ore. De aceea, poate dura
+   2 zile până ți se umple lista.
+3. **Trimite un mesaj.** Deschide un contact și scrie. Primul mesaj se răspândește prin flood
+   în tot mesh-ul. Destinatarul îți trimite înapoi ruta pe care a parcurs-o mesajul, iar
+   mesajele următoare urmează acea rută.
+4. **Intră în canale.** Canalul **Public** este deja configurat. Tot ce scrii
+   acolo ajunge la toată lumea din mesh. Adaugă *canalul hashtag* al regiunii tale
+   (un nume care începe cu `#`) scriindu-i numele.
+   [Grupul tău local](/community/) îți spune ce canale sunt active.
+   Vrei să-i cunoști în persoană? Vezi [întâlnirile](/meetings/) din apropierea ta.
 
 ## Când ceva nu merge {#troubleshooting}
 
@@ -116,8 +117,8 @@ o rază scurtă. Ține telefonul aproape.
 și asociază din nou cu PIN-ul de pe ecran sau cu `123456`.
 
 **Nu apare nimeni în contactele mele.**
-Verifică dacă presetarea ta corespunde zonei tale. Trimite un anunț flood. Dacă nu ai
-niciun repetor în rază, auzi doar radiourile din apropiere. Pe
+Verifică dacă presetarea corespunde zonei tale. Trimite un anunț flood. Dacă nu ai
+niciun repetor în raza de acțiune, vei auzi doar radiourile din apropiere. Pe
 [pagina cu harta](/map/) vezi unde sunt repetoarele.
 
 **Un contact apare „văzut ultima dată” acum câteva zile, deși e activ.**
@@ -137,12 +138,12 @@ regiunea mesajului. Mesajele următoare urmează o rută învățată, pe care n
 de regiune nu o oprește. Întreabă [grupul tău local](/community/) ce regiuni au repetoarele
 din jurul tău și verifică [setările pentru zona ta](/guides/settings/#traffic).
 
-**Aplicația nu se mai conectează la companion.**
-Unele plăci au un buton de utilizator, de exemplu unele plăci RAK și Heltec T114.
-Ține-l apăsat în primele 8 secunde după ce pornește placa. Companion-ul deschide
-atunci o consolă de recuperare prin USB. În consola de pe
+**Aplicația nu se mai conectează la companion-ul tău.**
+Unele plăci au un buton de utilizator, cum ar fi unele plăci RAK și Heltec T114.
+Ține-l apăsat în primele 8 secunde după pornirea plăcii. Companion-ul deschide
+o consolă de recuperare prin USB. În consola de pe
 [flasher.meshcore.io](https://flasher.meshcore.io), `set pin <pin>` setează un
-PIN Bluetooth nou, iar `erase` șterge tot de pe dispozitiv.
+PIN Bluetooth nou, iar `erase` șterge dispozitivul.
 
 **Flasher-ul nu poate deschide portul serial pe Linux.**
 Utilizatorul tău are nevoie de acces la port, de exemplu prin

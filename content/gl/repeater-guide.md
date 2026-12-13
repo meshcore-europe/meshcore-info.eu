@@ -6,43 +6,63 @@ eyebrow: 868 MHz · ata 500 mW · sen licenza
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd42ee2ac'
-  seeded: '2026-11-21'
+  source_hash: '3c01776d'
+  seeded: '2026-12-13'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['05ee477a', '938c518c', '824ab38e', '662ea23c', '70faf508', 'b9991666', '69d7162f', 'bf712994', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['20ac0371', 'ed2b1adf', '432543ee', '7af42c89', 'd0f7543a', '9ef3580f', '3476aef7', '1bab7bec', 'bbea9a0c', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '957ae975', '98874949', '96d1ebad', 'dbd9fa1f', 'aa06d32b', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', 'e7f16724', 'd2e34ff0', 'bb195cfc', '90338c64', '2b1d995b', '992bed82', '62eb1543', '210f1b66', 'e817b1f7', '63f961dc', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', 'f5cfb426', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', '8aac2b33', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '684c9f4f', 'ede40fa5', 'b295580f', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
-Os repetidores sosteñen a malla. Os companion, as radios coas que envías mensaxes, non reenvían as mensaxes. Por iso, sen repetidores só chegas ás persoas que tes en alcance directo. Un repetidor ben situado amplía a malla para todos os que ten arredor. Esta guía segue o firmware MeshCore v1.18.0.
+Os repetidores sosteñen a malla. Os companion, as radios desde as que envías mensaxes, non reenvían mensaxes. Por iso, sen repetidores só chegas á xente que está ao teu alcance directo. Un repetidor no lugar axeitado amplía a malla para todos os que están arredor del. Esta guía segue o firmware 1.19.0 de MeshCore.
 
 Antes de empezar, fala co teu [grupo local](/community/). Saben onde falta cobertura, [que preset se usa na túa zona](/guides/settings/) e como se lles pon nome aos repetidores. Mira nos [mapas de cobertura](/map/) os repetidores que tes preto e saúda nas [canles](/guides/channels/) públicas ou locais.
 
 ## Precisas un? {#need}
 
-Un repetidor reenvía cada mensaxe flood que escoita, e todos os repetidores en alcance comparten o mesmo tempo de emisión. Onde a malla xa che chega, un repetidor máis engade tráfico, non cobertura. Pode bastarche un companion colocado no alto, nunha fiestra do faiado ou nun balcón.
+Un repetidor reenvía cada mensaxe de inundación que escoita. Todos os repetidores ao alcance comparten o mesmo tempo de emisión. Onde a malla xa che chega, un repetidor máis engade tráfico, non cobertura. Pode bastarche un companion colocado en alto, nunha fiestra do faiado ou nun balcón.
 
 Instala un repetidor onde falte cobertura:
 
 - os [mapas de cobertura](/map/) non mostran ningún repetidor preto de ti, ou só algúns que o teu companion non escoita;
 - o teu grupo local di que a zona precisa un.
 
+Un mapa mostra onde están os repetidores, non se o teu companion chega a eles.
+Compróbao antes de decidir:
+
+- **Descubrir nodos próximos.** Esta ferramenta da app de MeshCore pídelles aos
+  repetidores ao teu alcance directo que respondan e mostra que ben te escoita cada un.
+  O teu companion necesita o firmware 1.10.0 ou unha versión posterior.
+- **Dá unha volta.** Leva o teu companion pola zona, fai ping aos
+  repetidores e envía mensaxes de proba. Onde deixan de chegar,
+  falta cobertura.
+- **Segue unha mensaxe de proba.** Envía unha mensaxe nunha canle e búscaa nun
+  [analizador](/map/). Mostra que repetidores a reenviaron.
+
+Nunha zona concorrida, o teu repetidor escoita moitos outros. Daquela pode bastar unha
+[potencia de emisión](#erp) máis baixa, e así o teu repetidor non engade
+tráfico lonxe.
+
 ## Escolle un lugar {#site}
 
 A altura vale máis ca a potencia. LoRa en 868 MHz viaxa mellor cunha liña de visión despexada. Os outeiros, os edificios e as árbores mestas quitan moito máis alcance do que recuperan uns poucos milivatios de máis.
 
 - **Sobe alto.** Un tellado, un mastro, un edificio alto ou un outeiro cobren
-  moito máis ca o peitoril dunha fiestra. Mesmo uns poucos metros por riba dos
-  tellados de arredor axudan.
-- **Deixa a antena despexada.** Móntaa por riba dos bordos do tellado, lonxe
-  de metal, canlóns e outras antenas.
+  moito máis ca o peitoril dunha fiestra. Mesmo uns poucos metros por riba dos tellados de arredor axudan.
+  Tes exemplos nos [lugares que usa DTIS](https://www.dtis.io/locaties) nos
+  Países Baixos: 30 repetidores, entre 10 e 208 m de altura. En Drenthe, hai un repetidor
+  na [torre de televisión de Hoogersmilde](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/).
+- **Deixa a antena despexada.** Móntaa por riba dos bordos do tellado, lonxe do
+  metal, dos canalóns e doutras antenas.
 - **Comproba a visibilidade.** Ferramentas como [HeyWhatsThat](https://www.heywhatsthat.com/)
   mostran o que se ve desde un lugar. A app de MeshCore
-  [calcula ata onde chega un repetidor nese lugar](#check-site).
-- **Deixa espazo libre.** Unha ruta de radio precisa espazo libre arredor da
-  liña directa, non só a propia liña. En 868 MHz ese espazo é duns 20 m
-  arredor do medio dunha ruta de 5 km. Nunha de 20 km é duns 40 m.
-- **Pide permiso.** Pídelle consentimento ao dono do tellado ou do mastro, e
-  acorda con el como chegarás ao repetidor para o mantemento.
+  [calcula ata onde chega un repetidor alí](#check-site).
+- **Deixa espazo libre.** Unha ruta de radio precisa espazo libre arredor da liña directa,
+  non só a propia liña. A 868 MHz, ese espazo é duns 20 m arredor do
+  punto medio dunha ruta de 5 km. Nunha de 20 km é duns 40 m.
+- **Pide permiso.** Consegue a autorización do dono para o tellado ou o mastro e acordade
+  como accederás ao repetidor para o mantemento. Envíalle
+  [Un repetidor no teu edificio](/guides/host-a-repeater/). A guía responde ás súas
+  dúbidas e inclúe un acordo breve para asinar.
 
 ### Comproba un lugar na app {#check-site}
 
@@ -61,7 +81,7 @@ da ferramenta a altura que prevés. Antenna Coverage empeza cunha antena recepto
 a 1 m. Sen radio conectada, Line of Sight empeza en 915 MHz: indica nos seus
 axustes a frecuencia do teu [preset](/guides/settings/).
 
-As ferramentas calculan a partir de datos de altitude e non proban a túa radio. Comproba ti mesmo as árbores e os edificios novos, e despois leva un companion ao lugar e mira que repetidores escoita.
+As ferramentas calculan a partir de datos de altitude e non proban a túa radio. Revisa ti mesmo as árbores e os edificios novos. Despois leva un companion ao lugar e mira que repetidores escoita.
 
 ![Line of Sight na app de MeshCore: o terreo entre 2 puntos e o espazo que o sinal precisa por riba del](/media/guides/line-of-sight.webp)
 
@@ -69,11 +89,28 @@ As ferramentas calculan a partir de datos de altitude e non proban a túa radio.
 
 ## Hardware {#hardware}
 
-- **Placa.** Escolle unha placa nRF52 de baixo consumo, como a [Heltec T114](/devices/), a RAK WisBlock ou o SenseCAP Solar Node. As placas ESP32 consomen máis (a páxina de dispositivos márcaas como High), e iso dificulta o funcionamento con enerxía solar.
-- **Antena.** Usa unha antena feita para 868 MHz e móntaa en vertical. A [guía de antenas](/guides/antenna/) trata os tipos, os conectores, o cable e a montaxe. A ganancia da antena conta para o límite legal de potencia: consulta [Límites legais](#legal).
-- **Cable.** Usa un cable coaxial curto ou un cable de baixa perda. En 868 MHz, uns poucos metros de cable fino poden facerche perder a metade da potencia.
-- **Caixa.** Unha caixa estanca (IP65 ou mellor) cun prensaestopas, un orificio de ventilación ou drenaxe contra a condensación, e unha cor clara ou unha protección contra o sol. As baterías sofren coa calor e non se poden cargar por debaixo de cero graos.
-- **Raios.** Unha antena nun tellado é un branco. Segue as normas locais de toma de terra, ou móntaa onde un raio non chegue á instalación eléctrica do edificio.
+- **Placa.** Escolle unha placa nRF52 de baixo consumo, como a
+  [Heltec T114](/devices/), a RAK WisBlock ou o SenseCAP Solar Node. As placas ESP32
+  consomen máis (a páxina de dispositivos márcaas como High), e por iso custa
+  alimentalas con enerxía solar.
+- **Antena.** Usa unha antena pensada para 868 MHz, montada en vertical. A
+  [guía de antenas](/guides/antenna/) explica os tipos, os conectores, o cable e
+  a montaxe. A ganancia da antena computa no límite legal de potencia: consulta
+  [Límites legais](#legal).
+- **Cable.** Mantén curto o cable coaxial, ou usa cable de baixas perdas. A 868 MHz, uns poucos
+  metros de cable fino poden facerche perder a metade da potencia.
+- **Caixa.** Unha caixa estanca (IP65 ou superior) cun pasacables, un
+  respiradoiro ou un burato de drenaxe contra a condensación, e unha cor clara ou un parasol.
+  As baterías sofren coa calor e non se poden cargar baixo cero.
+- **Raios.** Unha antena nun tellado é un branco. Segue as normas locais de
+  toma de terra, ou móntaa onde un raio non poida alcanzar a instalación eléctrica
+  do edificio.
+
+**Mira montaxes completas.** A comunidade checa recolle
+[montaxes de repetidores](https://meshcore.cz/en:hardware:stavby) coas súas pezas,
+os prezos e unha valoración do risco de incendio. Son exemplos, e a wiki non os
+revisou. As baterías poden arder: monta unha ti mesmo só se sabes de
+electrónica.
 
 ## Enerxía e dimensionamento solar {#power}
 
@@ -86,6 +123,42 @@ Un repetidor solar ten que aguantar as semanas máis escuras do inverno. Activa 
 
 Un exemplo práctico, con cifras supostas: un repetidor que consome 1 Wh ao día precisa unha batería de polo menos 7 Wh para unha semana de reserva, uns 2 Ah de capacidade útil a 3.7 V. Se PVGIS indica que un panel de 1 W dá no teu lugar 0.5 Wh ao día en decembro, precisas polo menos un panel de 2 W, e con 3 a 5 W quédache marxe para nubes, neve e envellecemento.
 
+### Inclina o panel {#panel}
+
+O sol de inverno vai baixo, así que un panel en horizontal capta pouco. Oriéntao ao sur e inclínao entre 60 e 70°. Así a neve tamén esvara antes.
+
+Isto é o que dá cada vatio de panel nun día medio de decembro:
+
+| Lugar | En horizontal | Inclinado 60° |
+| --- | --- | --- |
+| Roma | 1.34 Wh | 3.13 Wh |
+| Múnic | 0.71 Wh | 1.85 Wh |
+| Ámsterdam | 0.37 Wh | 1.08 Wh |
+| Estocolmo | 0.08 Wh | 0.54 Wh |
+| Trondheim | 0.01 Wh | 0.08 Wh |
+| Tromsø | 0 Wh | 0 Wh |
+
+Calculado con PVGIS 5.2 para un panel orientado ao sur, con perdas do 14 %. As árbores,
+os edificios e a neve baixan estas cifras. Última comprobación: 3 de decembro de 2026.
+
+**No extremo norte**, o sol non chega para manter un repetidor no inverno. Preto de
+Tromsø non dá nada en decembro nin en xaneiro, sexa cal sexa a inclinación. Escolle un lugar
+con corrente da rede, ou conta con que o repetidor pare ata que volva o sol.
+
+### Escolle o panel segundo a placa {#panel-voltage}
+
+Demasiados voltios poden estragar a entrada solar dunha placa. Comproba o límite da túa placa
+antes de mercar un panel:
+
+- A placa base RAK19007 admite
+  [como máximo 5,5 V](https://docs.rakwireless.com/product-categories/wisblock/rak19007/datasheet/).
+- Para a Heltec T114, Heltec recomenda
+  [un panel de arredor de 5 V](https://heltec.org/project/mesh-node-t114/).
+- A Heltec MeshSolar precisa un panel de
+  [18 a 24 V](https://resource.heltec.cn/download/MeshSolar/datasheet/MeshSolar_V1.0.0.pdf).
+
+Un panel de 12 V precisa un cargador feito para el, entre o panel e a batería.
+
 ## Configúrao {#config}
 
 **Instala o firmware.** Usa o [instalador web](https://flasher.meshcore.io) e escolle o firmware **Repeater** para a túa placa. Tes os pasos da instalación en [Primeiros pasos](/get-started/#flash).
@@ -96,19 +169,35 @@ Un exemplo práctico, con cifras supostas: un repetidor que consome 1 Wh ao día
 |---|---|
 | Cambia o contrasinal de administración | `password <new password>` |
 | Contrasinal para convidados, que poden ler o seu estado | `set guest.password <password>` |
+| Contrasinal para ler tamén os seus sensores, desde a 1.19 | `set ro.password <password>` |
 | Ponlle nome | `set name <name>` |
-| Preset de radio: frecuencia, largura de banda, SF, CR (reinicia para aplicalo) | `set radio 869.618,62.5,8,8` |
-| Límite de ciclo de traballo, en porcentaxe | `set dutycycle 10` |
+| Preset de radio: frecuencia, ancho de banda, SF, CR (reinicia para aplicalo) | `set radio 869.618,62.5,8,8` |
+| Límite do ciclo de traballo, en porcentaxe | `set dutycycle 10` |
 | Potencia de emisión do chip de radio, en dBm | `set tx <dBm>` |
 | Posición, para que apareza nos mapas | `set lat <degrees>` e `set lon <degrees>` |
 | Datos de contacto para outros operadores | `set owner.info <text>` |
-| Horas entre anuncios por inundación, os que escoita toda a malla | `set flood.advert.interval <hours>` |
+| Horas entre anuncios de inundación, os que escoita toda a malla | `set flood.advert.interval <hours>` |
 | Anúncialo agora | `advert` |
 | Reinicia | `reboot` |
 
 O contrasinal de administración predeterminado é `password`, e quen entre con el pasa a ser administrador. Cámbiao antes de poñer o repetidor a emitir.
 
 O contrasinal de convidado vén baleiro de inicio. Así, calquera pode entrar como convidado sen contrasinal e ler o estado do repetidor e os seus veciños. Cada petición supón tráfico na malla. Pon un contrasinal de convidado e dállo ás persoas que o precisen.
+
+Desde a 1.19, un repetidor tamén pode ter un contrasinal de só lectura. Quen entra
+con el tamén le os sensores do repetidor, e non cambia nada. Ao principio está
+baleiro, e entón ninguén o pode usar. Os 3 contrasinais teñen que ser distintos entre
+si.
+
+**Envía poucos anuncios.** Un repetidor encamiña sen anuncios. Os seus anuncios só
+o poñen nas listas de contactos doutras persoas. Un anuncio de inundación propágase coma unha primeira
+mensaxe: cada repetidor que o escoita reenvíao, ata 8 saltos por defecto.
+Un repetidor envía un cada 47 horas por defecto. Desactívao con
+`set flood.advert.interval 0`, agás que o teu [grupo local](/community/) cho pida.
+Se o mantés, 168 horas é o intervalo máis longo. Un anuncio de cero saltos
+chega só aos nodos ao alcance directo e custa unha emisión. Un repetidor novo
+envía un cada 2 minutos ata que gardes un axuste. Para mantelos,
+pon `advert.interval` entre 60 e 240 minutos.
 
 **Escolle un nome.** Ponlle nome igual que fai o teu grupo local cos seus repetidores.
 Se non tes grupo, pon nel o país, o lugar e un nome curto, como
@@ -117,19 +206,20 @@ admite ata 31 bytes, e nun anuncio que tamén leva unha posición caben 23.
 
 O exemplo de `set radio` de arriba corresponde a EU/UK (Narrow). Usa no seu lugar os valores do preset da túa zona: en [Axustes recomendados](/guides/settings/) tes a lista por países.
 
-**Axusta o reloxo.** Sen un módulo de reloxo (RTC), un repetidor perde a hora
-en cada corte de luz e reiníciase en maio de 2024. Mentres funciona, o seu
-reloxo tamén se desvía: vai adiantándose ou atrasándose. Así que axusta o
-reloxo de cando en vez: inicia sesión en remoto desde a app e usa `clock sync`,
-ou axusta a hora por USB. Cun módulo RTC poucas veces cómpre facelo: conserva a
-hora durante os cortes de luz e desvíase moito menos. O firmware detecta por si
-só un módulo DS3231, RV3028, PCF8563 ou RX8130.
+**Axusta o reloxo.** Sen módulo de reloxo (RTC), un repetidor perde a hora en
+cada corte de luz e volve comezar desde maio de 2024. Mentres funciona, o seu reloxo
+tamén se desvía: adiántase ou atrásase cada vez máis. Por iso, axusta o reloxo de cando
+en vez: inicia sesión en remoto desde a app e usa `clock sync`, ou pon a hora por USB. Cun
+módulo RTC case nunca fai falta: mantén a hora durante os cortes de luz e desvíase
+moito menos. O firmware detecta por si só un módulo DS3231, RV3028, PCF8563 ou
+RX8130.
 
-**Unha placa con GPS** axusta as dúas cousas por ti. Despois de `gps on`, o repetidor
-colle a hora do GPS cada 30 minutos, e `gps setloc` copia a súa posición en
-`lat` e `lon`. O GPS consome enerxía todo o tempo que está acendido. Con enerxía
-solar, executa `gps setloc` unha vez no lugar e apágao con `gps off`. Despois, o
-reloxo volve precisar `clock sync`.
+**Unha placa con GPS** axusta as dúas cousas por ti. Despois de `gps on`, o repetidor colle a
+hora do GPS cada 30 minutos, e `gps setloc` copia a súa posición en
+`lat` e `lon`. O GPS consome enerxía mentres está acendido. Con enerxía solar, executa
+`gps setloc` unha vez no sitio e apágao con `gps off`. Despois o reloxo
+volve precisar `clock sync`. Desde a 1.19, `gps period 1h` esperta o GPS unha vez
+por hora en lugar de mantelo acendido.
 
 **Xestiónao en remoto.** Cando estea na malla, entra desde a aplicación MeshCore co contrasinal de administración. Alí les o seu estado e usas os mesmos comandos pola radio. Algúns comandos só funcionan por USB, como `set freq` e o restablecemento de fábrica `erase`.
 
@@ -139,7 +229,10 @@ Tes a lista completa de comandos na [referencia da CLI de MeshCore](https://gith
 
 ## Actualízao polo aire {#update}
 
-Cando o repetidor xa estea no alto, actualízalo desde o chan. Entra desde a aplicación MeshCore co contrasinal de administración, abre a súa liña de comandos e escribe `start ota`. O que vén despois depende da placa: outras placas responden `Error`, e esas actualízalas por USB.
+Cando o repetidor xa está no alto, actualízalo desde o chan. Inicia sesión desde a
+app de MeshCore co contrasinal de administración, abre a liña de comandos do repetidor e escribe
+`start ota`. A continuación tes os pasos para as placas nRF52 e ESP32. Calquera outra placa responde `Error`:
+actualízaa por USB.
 
 **Placas nRF52**, como RAK, Heltec T114, Seeed XIAO e SenseCAP Solar:
 
@@ -157,9 +250,12 @@ Despois dunha actualización, `ver` mostra a versión do firmware que se executa
 
 **Placas ESP32**, como as Heltec V3 e V4:
 
-1. Descarga desde o instalador web o `.bin` **non combinado** para a túa placa: o ficheiro sen "merged" no nome.
-2. Escribe `start ota`. O repetidor abre unha rede WiFi chamada `MeshCore-OTA` e responde co enderezo da súa páxina de subida.
-3. Dentro do alcance da WiFi, conecta o teléfono ou o portátil a esa rede, abre o enderezo e sube o ficheiro.
+1. Descarga do instalador web o `.bin` **non combinado** para a túa placa:
+   o ficheiro que non leva "merged" no nome.
+2. Escribe `start ota`. O repetidor abre unha rede Wi-Fi chamada `MeshCore-OTA`
+   e responde co enderezo da súa páxina de subida.
+3. Dentro do alcance da Wi-Fi, conecta o teléfono ou o portátil a esa rede, abre o
+   enderezo e sube o ficheiro.
 
 ## Límites legais {#legal}
 

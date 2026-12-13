@@ -1,16 +1,16 @@
 ---
 title: Treoir ar aeróga
 lead: Sroicheann an aeróg cheart, agus í gléasta go maith, níos faide ná cumhacht bhreise. Seiceáil an aeróg ar do chompánach, ansin roghnaigh, ceangail agus gléas ceann d'athsheoltóir.
-description: 'Roghnaigh agus gléas aeróg MeshCore do 868 MHz: seiceáil aeróg fuipe ar chompánach, cineálacha aeróige agus gnóthachan, nascóirí, caillteanas cábla in aghaidh an mhéadair, scagairí, gléasadh agus an chaoi a n-áirítear gnóthachan i dtreo na teorann dlíthiúla.'
+description: 'Roghnaigh agus feistigh aeróg MeshCore do 868 MHz: seiceáil aeróg fuipe compánaigh, cineálacha aeróige agus gnóthachan, nascóirí, caillteanas cábla in aghaidh an mhéadair, scagairí, feistiú agus conas a áirítear gnóthachan i dtreo na teorann dlíthiúla.'
 eyebrow: Compánach agus athsheoltóir · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-13'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 Tugann airde, aeróg thiúnta agus cábla gearr níos mó raoin duit ná aon mhilleavata breise. Tosaíonn an treoir seo leis an gcompánach, an raidió óna seolann tú teachtaireachtaí. Ansin pléann sí an aeróg ar athsheoltóir, nód a chuireann teachtaireachtaí ar aghaidh ó dhíon nó ó chrann.
@@ -21,7 +21,7 @@ Tugann airde, aeróg thiúnta agus cábla gearr níos mó raoin duit ná aon mhi
 Ceangail an aeróg sula gcuireann tú an raidió ar siúl. Má tharchuireann raidió LoRa gan aeróg, féadann sé damáiste a dhéanamh dá shlis féin.
 {{< /callout >}}
 
-Déanann an aeróg a tháinig le do chlár an gnó. Ceangail í, coinnigh an nód ina sheasamh, agus tosaigh ag seoladh teachtaireachtaí. Is beag a ghnóthaíonn tú le haeróg níos fearr ar chompánach; is mór a ghnóthaíonn tú le hathsheoltóir atá laistigh de raon.
+Is leor an aeróg a tháinig le do chlár. Ceangail í, coinnigh an nód ina sheasamh, agus tosaigh ag seoladh teachtaireachtaí. Is beag an difríocht a dhéanann aeróg níos fearr ar chompánach. Déanann athsheoltóir laistigh de raon difríocht mhór.
 
 Ná ceannaigh aeróg fuipe ar leith ach amháin má tá an ceann a tháinig leis an gclár briste nó ar iarraidh. Níl gach aeróg fuipe a dhíoltar do 868 MHz tiúnta don mhinicíocht sin. [Seiceáil í le NanoVNA](#nanovna), anailíseoir aeróige póca, sula gcuireann tú muinín inti, nó faigh ceann ar iasacht ó chlár a oibríonn.
 
@@ -44,7 +44,10 @@ déanta do 915 MHz. [Seiceáil aeróg le NanoVNA](#nanovna) sula bhfeistíonn t�
 
 ## Gnóthachan agus an bíoma {#gain}
 
-Ní thugann gnóthachan cumhacht bhreise. Tógann sé an comhartha a rachadh suas agus síos agus seolann sé feadh na léaslíne é. Is cosúil é le tóirse a dhíríonn tú: an ceallra céanna, bíoma níos faide agus níos cúinge. Léiríonn dépholl agus aeróg chomhlíneach ón déantóir céanna é seo:
+Ní mhéadaíonn gnóthachan an chumhacht. Tógann sé an comhartha a rachadh suas agus síos
+agus seolann sé feadh na léaslíne é. Cosúil le tóirse a dhíríonn tú: an ceallra céanna,
+bíoma níos faide agus níos cúinge. Léiríonn dépholl agus aeróg chomhlíneach ón
+déantóir céanna é seo:
 
 | Aeróg | Gnóthachan | Leithead ingearach an bhíoma |
 |---|---|---|
@@ -57,7 +60,15 @@ Gearrann an léaráid tríd an gcrann, agus é le feiceáil ón taobh. Cas í ti
 
 Ar dhíon, is bíoma cothrom atá uait. Ar chnoc i bhfad os cionn na nód, téann bíoma 23 céim thar a gcinn; clúdaíonn dépholl iad. Téann Yagi níos faide leis seo: 16.6 dBi i mbíoma atá 23 céim ar airde agus 25 céim ar leithead (Amphenol Procom 7176870), agus dada ar na taobhanna.
 
-Tomhaistear gnóthachan i gcomparáid le tagairt. Déanann dBi comparáid le haeróg idéalach a sheolann go cothrom i ngach treo. Déanann dBd comparáid le dépholl leathtoinne, a bhfuil 2.15 dBi aige féin: ní sheolann fiú an aeróg is simplí dada díreach suas ná síos. Sroicheann dépholl níos faide, 1.25 tonnfhad, 5.2 dBi. Ina ionad sin, cruachann aeróg chomhlíneach eilimintí leathtoinne os cionn a chéile: dá mhéad a chruachann sí, is ea is airde an gnóthachan. Brúigh an comhartha céanna isteach i leath an spáis agus tá sé dhá oiread chomh láidir ansin: 3 dB. Isteach i gceathrú den spás, 4 huaire chomh láidir: 6 dB. Luann déantóirí gnóthachan in dBi; tomhaistear an teorainn dhlíthiúil in dBd, féach [Laistigh den teorainn dhlíthiúil](#legal).
+Tomhaistear gnóthachan i gcomparáid le tagairt. Déanann dBi comparáid le haeróg
+idéalach a sheolann go cothrom i ngach treo. Déanann dBd comparáid le dépholl leathtonnach,
+a bhfuil 2.15 dBi aige féin: ní sheolann fiú an aeróg is simplí faic díreach
+suas ná síos. Sroicheann dépholl níos faide, 1.25 tonnfhad, 5.2 dBi. Ina ionad sin, cuireann aeróg
+chomhlíneach eilimintí leathtonnacha os cionn a chéile: dá mhéad acu a chruachann sí, is ea is
+airde an gnóthachan. Brúigh an comhartha céanna isteach i leath an spáis agus beidh sé
+dhá oiread chomh láidir ansin: 3 dB. Isteach i gceathrú de, 4 oiread chomh láidir: 6 dB.
+Luann déantóirí an gnóthachan in dBi; cuirtear an teorainn dlí in iúl in dBd, féach
+[Laistigh den teorainn dlí](#legal).
 
 ### An gnóthachan a oireann do do shuíomh {#choose-gain}
 
@@ -73,7 +84,7 @@ Ní chabhraíonn gnóthachan ard ach nuair is eol duit cá bhfuil na nóid: fead
 
 ## Cén fáth ingearach {#vertical}
 
-Is fearr a chloiseann aeróga a chéile nuair a dhíríonn siad sa treo céanna. Méadaíonn an caillteanas leis an uillinn eatarthu: cailleann tú 3 dB ag 45 céim, leath do chomhartha. Ag 90 céim, aeróg chothrom i gcoinne aeróige ina seasamh, go teoiriciúil ní thagann dada tríd. Tá an mesh ina seasamh, mar sin bíodh d'aeróg ina seasamh freisin. Baineann sé seo le compánach ar dheasc freisin: leag ar a chothrom é agus is lú a chloiseann gach nód timpeall ort.
+Is fearr a chloiseann aeróga a chéile nuair a dhíríonn siad sa treo céanna. Dá mhéad an uillinn eatarthu, is mó an caillteanas: ag 45 céim cailleann tú 3 dB, leath do chomhartha. Ag 90 céim (aeróg chothrom agus aeróg ina seasamh), ní thagann aon rud tríd, i dteoiric. Seasann an mogalra díreach, mar sin bíonn d'aeróg ina seasamh freisin. Is amhlaidh atá do chompánach ar dheasc: má leagann tú ar a chothrom é, is lú a chloiseann gach nód timpeall ort.
 
 ## Nascóirí {#connectors}
 
@@ -116,12 +127,12 @@ Tá difríochtaí móra idir scagairí, mar sin seiceáil an bhileog sonraí sul
 
 ## Feistiú {#mounting}
 
-- **Os cionn imeall an dín.** Teastaíonn radharc glan ón aeróg i ngach treo a bhfreastalaíonn sí air. Cabhraíonn fiú cúpla méadar os cionn na ndíonta máguaird. Taispeánann [Roghnaigh suíomh](/repeater-guide/#site) i dtreoir an athsheoltóra conas an radharc a sheiceáil.
-- **Amach ó mhiotal.** Athraíonn gáitéir, crainn, aeróga eile agus díonta miotail in aice na haeróige a patrún agus a tiúnadh. Feistigh í ar bharr an chrainn, seachas lena thaobh.
-- **Ina seasamh.** Úsáid leibhéal uisce; féach [Cén fáth ingearach](#vertical).
-- **Lúb sileála.** Lig don chábla crochadh faoin nascóir sula dtéann sé suas nó isteach. Ansin sileann uisce de in ionad rith isteach sa chumasc.
-- **Séalaigh gach nascóir atá lasmuigh.** Ardaíonn uisce i nascóir an caillteanas agus creimeann sé an biorán. Séalaigh é i gcoinne na báistí agus seiceáil an séala gach bliain.
-- **Tintreach.** Is sprioc í aeróg ar dhíon. Lasann gabhálaí sceite gáis sa chábla le linn borrtha agus seolann sé an borradh chun talún. Lean [Crua-earraí](/repeater-guide/#hardware) i dtreoir an athsheoltóra agus do rialacha áitiúla maidir le talmhú.
+- **Os cionn imeall an dín.** Teastaíonn radharc glan ón aeróg i ngach treo a bhfreastalaíonn sí air. Cabhraíonn fiú cúpla méadar os cionn na ndíonta máguaird. Taispeánann [Roghnaigh suíomh](/repeater-guide/#site) sa treoir athsheoltóra conas an radharc a sheiceáil.
+- **I bhfad ó mhiotal.** Athraíonn gáitéir, crainn, aeróga eile agus díonta miotail in aice na haeróige a patrún agus a tiúnadh. Feistigh í ar bharr an chrainn, ní lena thaobh.
+- **Ina seasamh.** Úsáid leibhéal spride; féach [Cén fáth ingearach](#vertical).
+- **Lúb sileáin.** Lig don chábla crochadh faoin nascóir sula dtéann sé suas nó isteach. Ansin sileann an t-uisce anuas in ionad rith isteach sa chumasc.
+- **Séalaigh gach nascóir lasmuigh.** Méadaíonn uisce i nascóir an caillteanas agus creimeann sé an biorán. Séalaigh é in aghaidh na báistí agus seiceáil an séalú gach bliain.
+- **Tintreach.** Is sprioc í aeróg ar dhíon. Oibríonn gabhálaí tintrí scaoilte gáis sa chábla nuair a thagann borradh, agus seolann sé an borradh chun talún. Lean [Crua-earraí](/repeater-guide/#hardware) sa treoir athsheoltóra agus do rialacha áitiúla maidir le talmhú.
 
 ## Laistigh den teorainn dhlíthiúil {#legal}
 

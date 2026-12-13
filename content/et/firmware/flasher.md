@@ -2,15 +2,15 @@
 title: Püsivara paigaldamine
 layout: flasher
 lead: Paigalda MeshCore oma plaadile otse brauserist.
-description: Paigalda MeshCore'i püsivara ESP32-plaadile USB kaudu Chrome'i, Edge'i või Opera abil või laadi nRF52-plaadi jaoks alla UF2-fail. Uusimas väljalaskes on olemas iga plaat ja iga roll.
+description: Laadi MeshCore'i püsivara USB kaudu ESP32 plaadile Chrome'ist, Edge'ist või Operast või hangi nRF52 plaadi jaoks UF2-fail. Uusima väljalaske kõik plaadid, iga rolli jaoks.
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7ede8ce2'
-  seeded: '2026-11-02'
-  fields: {title: 'f3577cb5', lead: 'eca3ea2b', description: '7304571d'}
-  sections: ['7ede8ce2']
-  blocks: ['7ede8ce2']
+  source_hash: '0f8e6a56'
+  seeded: '2026-12-12'
+  fields: {title: 'f3577cb5', lead: 'eca3ea2b', description: 'b238e65d'}
+  sections: ['0f8e6a56']
+  blocks: ['0f8e6a56']
 ---
 
-Vali oma plaat ja selle roll. Companion on sõlm, millega saadad sõnumeid Bluetoothi või USB kaudu. Repeater edastab sõnumeid. Room server hoiab sõnumeid grupi jaoks. MeshCore'i uusim väljalase on sulle juba valitud. Püsivara pärineb MeshCore'i enda väljalasetest GitHubis. See sait annab faili edasi ega muuda selles midagi.
+Vali oma plaat ja selle roll. Companion on sõlm, millelt sa sõnumeid saadad, Bluetoothi või USB kaudu. Repiiter edastab sõnumeid. Room server hoiab sõnumeid grupi jaoks. Leht valib sulle uusima MeshCore'i väljalaske. Püsivara pärineb MeshCore'i enda väljalasetest GitHubis. See sait annab faili edasi ega muuda selles midagi.

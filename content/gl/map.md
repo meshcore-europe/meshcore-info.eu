@@ -2,15 +2,15 @@
 title: Mapas de cobertura
 layout: map
 lead: Mira ata onde chega a rede mesh, onde están os nodos e como viaxan as mensaxes. Comunidades de toda Europa manteñen estes mapas.
-description: Mapas de MeshCore en directo, mapas de cobertura e analizadores de paquetes para Europa e para países concretos.
+description: 'Mapas de MeshCore en directo, mapas de cobertura e analizadores de paquetes para Europa e por país: mira os nodos preto de ti e ata onde chega a malla.'
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '24bfdf6b'
-  seeded: '2026-11-04'
-  fields: {title: '4b9f20a0', lead: 'fedb89bb', description: 'b5719f82'}
-  sections: ['24bfdf6b']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '70c417f2', '9fef7e16']
+  source_hash: '6063c41f'
+  seeded: '2026-12-13'
+  fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
+  sections: ['6063c41f']
+  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
 Un nodo aparece nestes mapas cando o seu dono o publica ou cando o escoita un
@@ -26,7 +26,7 @@ nun mapa é o camiño da copia que chegou primeiro; os outros non quedan rexistr
 Unha ruta nun mapa parece pouco probable? Comproba 2 dos seus nodos con Line of Sight
 na app de MeshCore. A [guía de repetidores](/repeater-guide/#check-site) explica como facelo.
 
-Estes mapas precisan internet; a rede mesh non. [Por que](/network/)
+Estes mapas precisan internet; a malla non. [A rede](/network/) explica por que.
 
 Tes un repetidor, un nodo que retransmite as mensaxes? Indica a súa posición con `set lat` e `set lon`, e os mapas
 poderán situalo. A [guía do repetidor](/repeater-guide/#config) explica como facelo.

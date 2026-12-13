@@ -5,11 +5,11 @@ description: 'Floodok és spam egy MeshCore meshen: hogyan ismered fel az egyes 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '500188ff'
-  seeded: '2026-10-31'
+  source_hash: 'f3424fe8'
+  seeded: '2026-12-13'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', '133c764a', 'a3bb5172', 'f4cc9cad', 'ace7b1ee', '89651002', 'f4dfdf59', '764c832c', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', 'e862fb9b', '0046b51f', '25f34d1d', 'c3c3ea52', '853a0f1d', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'fb79c493', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', '537d0930', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', 'ace7b1ee', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
 ---
 
 Késve érkeznek az üzenetek, vagy meg sem érkeznek? Megtelik a Public szeméttel?
@@ -31,24 +31,24 @@ A táblázatok beállításai abból következnek, amit a firmware csinál. Nem
 mindegyik állított már meg floodot valódi meshen.
 
 {{< callout type="warning" >}}
-Az oldal néhány beállításához a DMC firmware kell. A gyári **MeshCore** 1.18.0
-tudja a régiókat, a `flood.max.*` ugráskorlátokat, a hurokfelismerést és a
-kitöltési tényezőt. A csomagszűrő olyan szabályok sora, amelyekkel az
-átjátszód eldobja a szemetet. Ezt a [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore)
-**DMC firmware**-e adja. A kitöltésitényező-alapú kapuzást és a companion
-szűrőt is ez adja. Ez az oldal a DMC 1.18.0 `ecfb2d4` fejlesztői buildjét követi,
-2026. október 19-ről. A [csomagszűrő](/guides/filter/#firmware) oldalán
-megtalálod, honnan töltheted le.
+Az oldal néhány beállításához a DMC firmware kell. A gyári **MeshCore** 1.19.0
+kezeli a régiókat, a `flood.max.*` ugráskorlátokat, a hurokészlelést és a
+kitöltési tényezőt (duty cycle). A csomagszűrő szabályaival az átjátszód eldobja
+a szemetet. Ezt a **DMC firmware** hozza, amely a
+[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore) oldalán érhető el. A duty cycle
+szerinti kapuzás és a companion szűrő szintén ebben van. Ez az oldal a DMC
+1.19.0.1 2026. december 5-i fejlesztői buildjét követi (`99e4f96`). A
+[csomagszűrő](/guides/filter/#firmware) oldalán megtalálod, honnan töltheted le.
 {{< /callout >}}
 
 | Amit látsz | Mi ez | Mi segít |
 | --- | --- | --- |
-| Egy csomópont éjjel-nappal kéréseket küld az átjátszóknak, és a mesh napokig lassú marad | Egy okosotthon-rendszer vagy bot, amely túl gyakran kéri le az átjátszók állapotát | `filter on`. A csomagszűrő ezután percenként 5 kérést enged át. Szólj a gazdának. |
-| Ugyanolyan üzenet egy csatornán, percenként | Egy bot, amely túl gyakran posztol | [Tiltsd le a csatornát](/guides/filter/#channel), vagy [lassítsd le a küldőt](/guides/filter/#sender). Szólj a gazdának. |
-| Olvashatatlan üzenetek a Public és más csatornákon | Egy csomópont hibás firmware-rel vagy rossz rádióbeállításokkal | A `filter malformed on` eldobja ezeket a Public csatornán. Szólj a gazdának. |
-| Egy csomópont advertje néhány percenként | Egy csomópont, amelyet túl gyakori advertre állítottak | A `filter advert 24` minden csomópont advertjét naponta egyszer engedi át. A `set flood.max.advert 3` 3 ugráson belül tartja az advertöket. |
-| Messziről jövő üzenetek, ide nem tartozó régiókkal | Egy híd, amely az interneten keresztül köt össze mesheket | `set flood.max.unscoped 1`, és az átjátszódat csak azokba a [régiókba tedd, amelyeket kiszolgál](/guides/settings/#traffic). |
-| Ugyanaz az üzenet újra és újra átmegy, az útvonalában többször is szerepel az átjátszód azonosítója | Egy átjátszó, amely módosítja és továbbadja a csomagokat, így azok hurokba kerülnek | A hurokfelismerés alapból `minimal` szinten fut. A `set loop.detect moderate` hamarabb eldobja a hurkot. |
+| Egy csomópont éjjel-nappal kéréseket küld az átjátszóknak, és a mesh napokig lassú marad | Egy okosotthon-rendszer vagy egy bot, amely túl gyakran kérdezi le az átjátszók állapotát | `filter on`. A csomagszűrő ekkor percenként 5 kérést enged át. Szólj a gazdájának. |
+| Ugyanolyan jellegű üzenet egy csatornán, percenként | Egy bot, amely túl gyakran posztol | [Tiltsd le a csatornát](/guides/filter/#channel), vagy [lassítsd le a küldőt](/guides/filter/#sender). Szólj a gazdájának. |
+| Olvashatatlan üzenetek a Publicon és más csatornákon | Egy csomópont hibás firmware-rel vagy rossz rádióbeállításokkal | A `filter malformed on` eldobja ezeket a Publicon. Szólj a gazdájának. |
+| Egy csomópont advertje néhány percenként | Egy csomópont, amely úgy van beállítva, hogy túl gyakran küldjön advertet | A `filter advert 24` minden csomópont advertjét naponta egyszer engedi át. A `set flood.max.advert 3` 3 ugráson belül tartja az advertet. |
+| Messziről jövő üzenetek, ide nem tartozó régiókkal | Egy híd, amely az interneten át köt össze mesheket | `set flood.max.unscoped 1`, és az átjátszódat csak azokba a [régiókba tedd, amelyeket kiszolgál](/guides/settings/#traffic). |
+| Ugyanaz az üzenet újra és újra áthalad, és az útvonalában többször szerepel az átjátszód azonosítója | Egy átjátszó, amely megváltoztatja a csomagokat és továbbadja őket, így hurokba kerülnek | A hurokészlelés alapértelmezésben `minimal` szinten fut. A `set loop.detect moderate` hamarabb eldobja a hurkot. |
 
 ## Szándékos floodok {#purpose}
 
@@ -59,12 +59,12 @@ sem állítja meg a floodot.
 | Amit látsz | Mi ez | Mi segít |
 | --- | --- | --- |
 | Sok új csomópont véletlenszerű névvel, mindegyik új kulccsal | Hamis advertek | A `filter rate 04 5 60` percenként 5 advertet enged át. A `filter advert` nem segít: minden advert [új kulcstól](#forged) jön. |
-| Olvashatatlan szövegű üzenetek kitalált küldőktől, gyakran több mint egy évvel korábbi dátummal | Csatornaspam | A `filter malformed on` eldobja ezeket a Public csatornán. A `filter age 60` eldobja a régi dátumúakat a Public és a [figyelt csatornákon](/guides/filter/#settings). |
-| Percenként akár 200 közvetlen üzenet nem létező csomópontoknak, és nem jön vissza nyugta | Közvetlen üzenetek floodja | `filter rate 02 5 60`. Az appod nem mutatja ezeket az üzeneteket, egy observer igen. |
-| Kéréssorozatok egy csomóponttól több tucat másiknak | Kérésspam | `filter on` mellett a csomagszűrő percenként 5 kérést enged át. |
-| Egy üzenet 10–20 perccel később visszatér, majdnem ugyanazzal az útvonallal | Replay: újra elküldött másolat | Az átjátszó az utolsó 160 látott csomagot jegyzi meg, így forgalmas meshen egy későbbi másolat újra átmegy. A `filter age` eldobja a megengedettnél régebbi csoportüzenetet. |
-| A Public üzenetei újra kiküldve, kitalált küldő nevében, néha régi dátummal | Visszhangspam | `filter age 60`. A `filter malformed on` a több mint egy héttel eltérő dátumot is eldobja. |
-| Néhány másodpercenként egy üzenet több csatornán, mindig új névvel, hétköznapi kérdésekkel | Bothullám | `filter rate 05 10 60`, és [tiltsd le azokat a csatornákat](/guides/filter/#channel), amelyeket a környéked nem használ. Minden név új, ezért a [küldőszabályok](#forged) nem fogják meg. |
+| Olvashatatlan szövegű üzenetek kitalált küldőktől, gyakran egy évnél régebbi dátummal | Csatornaspam | A `filter malformed on` eldobja ezeket a Publicon. A `filter age 60` eldobja a régi dátumúakat a Publicon és a [figyelt csatornákon](/guides/filter/#settings), és a jövőbeli dátumúakat is. |
+| Percenként akár 200 közvetlen üzenet nem létező csomópontoknak, és nem jön vissza nyugta | Közvetlen üzenetek floodja | `filter rate 02 5 60`. Az alkalmazásod nem mutatja ezeket az üzeneteket, egy megfigyelő igen. |
+| Kéréssorozatok egy csomóponttól több tucat másiknak | Kérésspam | A `filter on` beállítással a csomagszűrő percenként 5 kérést enged át. |
+| Egy üzenet 10–20 perccel később visszatér, majdnem ugyanazzal az útvonallal | Visszajátszás: egy újra elküldött másolat | Az átjátszó az utolsó 160 látott csomagot jegyzi meg, így forgalmas meshen egy későbbi másolat újra áthalad. A `filter age` eldobja azt a csoportüzenetet, amely régebbi, mint amit megengedsz. |
+| A Publicról újraküldött üzenetek kitalált küldővel, néha régi dátummal | Visszhangspam | `filter age 60`. A `filter malformed on` a több mint egy héttel eltérő dátumot is eldobja. |
+| Néhány másodpercenként egy üzenet több csatornán, mindig új névtől, hétköznapi kérdésekkel | Botroham | `filter rate 05 10 60`, és [tiltsd le azokat a csatornákat](/guides/filter/#channel), amelyeket a környéked nem használ. Minden név új, ezért a [küldőszabályok](#forged) nem fogják meg. |
 
 ## Ami bevált {#worked}
 
@@ -106,7 +106,7 @@ régiók és a kitöltési tényező továbbra is működnek.
 
 ## Beállítások minden floodra {#always}
 
-Ezek érvényesek, bármi árasztja is el a mesht:
+Ezek segítenek, bármi árasztja is el a mesh-t:
 
 - **10% kitöltési tényező.** Így az átjátszód sosem ad többet, mint amennyit
   a törvény enged, bármi jön is be. Az
@@ -140,8 +140,12 @@ get dc.gate.status
 
 {{< dc-gate >}}
 
-Amit ez eldob, az nem jelenik meg a `filter stats` kimenetében. Ha az
-átjátszó újra csendes, a régiók visszatérnek, a legbelsővel kezdve.
+Amit eldob, az nem jelenik meg a `filter stats` kimenetében. Amikor az átjátszó
+újra elcsendesedik, a régiók visszatérnek, a legbelsővel kezdve. Ez 25% alatt
+kezdődik: a 35%-os küszöb mínusz egy 10-es ráhagyás. A `set dc.gate.thresh` és
+a `set dc.gate.hyst` paranccsal módosíthatod őket. A ráhagyás maradjon a
+küszöb alatt, különben a régiók sosem térnek vissza. Egy 1%-os alsávon a 10
+és 15 közötti küszöb jobban megfelel.
 
 ## A flood megtekintése {#see}
 
@@ -159,6 +163,9 @@ minden másolat ugyanazzal a kitalált kezdettel érkezik. A legrövidebb
 a küldőhöz legközelebb.
 
 {{< copies >}}
+
+Hollandiában az [MC Spam Detector](https://mc-spamdetector.nl/) megmutatja,
+hogy zajlik-e éppen flood, és felsorolja a korábbiakat.
 
 A saját átjátszódon a `filter stats` mutatja, mit dobott el a csomagszűrő.
 A `filter stats top` a legtöbb eldobás mögötti csomópont-azonosítók első

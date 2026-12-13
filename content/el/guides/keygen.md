@@ -6,11 +6,11 @@ description: Φτιάξε στον browser σου ένα κλειδί MeshCore �
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '009b5708'
-  seeded: '2026-10-31'
+  source_hash: '6377a717'
+  seeded: '2026-12-13'
   fields: {title: 'e798fa1b', lead: 'a855fdb1', description: 'e2c1d5de'}
-  sections: ['009b5708']
-  blocks: ['843e44ff', '2586eaae']
+  sections: ['6377a717']
+  blocks: ['843e44ff', '3fd0fb04']
 ---
 
 Ένας αναμεταδότης προωθεί μηνύματα για όλους γύρω του. Σε μια διαδρομή, το MeshCore
@@ -19,6 +19,6 @@ translation:
 ποιος από τους δύο προώθησε ένα μήνυμα. Το MeshCore διαλέγει το κλειδί τυχαία. Εδώ
 φτιάχνεις εσύ ένα με το πρόθεμα που θέλεις.
 
-Διάλεξε 2 bytes. Στις 13 Οκτωβρίου 2026 το [MeshCore Analyzer](https://meshcore-analyzer.eu/)
-είδε ότι στην Ευρώπη κάθε πρόθεμα 1 byte το μοιράζονταν περισσότεροι από ένας κόμβοι. Το path hash size, μια ρύθμιση
+Διάλεξε ένα πρόθεμα 2 bytes. Στις 13 Οκτωβρίου 2026 ο [MeshCore Analyzer](https://meshcore-analyzer.eu/)
+διαπίστωσε ότι κάθε πρόθεμα 1 byte είναι κοινό στην Ευρώπη. Το μέγεθος του hash διαδρομής, μια ρύθμιση
 του αποστολέα, καθορίζει πόσα bytes από κάθε πρόθεμα μπαίνουν σε μια διαδρομή· δες τις [εντολές CLI](/guides/cli/).

@@ -3,7 +3,7 @@
     "language": "cy",
     "name": "Cymraeg",
     "managed_by": "community",
-    "updated": "2026-11-30"
+    "updated": "2026-12-13"
   },
   "site_tagline": {
     "value": "Negeseuon oddi ar y grid ledled Ewrop",
@@ -22,6 +22,12 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "f31fb882"
+  },
+  "meta_title.apps": {
+    "value": "Ap MeshCore ar gyfer Android, iOS, PC a'r we",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "609c8eb6"
   },
   "meta_title.community": {
     "value": "Grwpiau lleol MeshCore yn Ewrop",
@@ -88,6 +94,30 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "feefe939"
+  },
+  "meta_title.guides-room-server": {
+    "value": "Gosod gweinydd ystafell MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "61ddbf4f"
+  },
+  "meta_title.guides-without-a-repeater": {
+    "value": "MeshCore heb ailadroddydd, i grwpiau",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "2ff4463d"
+  },
+  "meta_title.guides-host-a-repeater": {
+    "value": "Ailadroddydd MeshCore ar dy adeilad",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "9780bb5c"
+  },
+  "meta_title.found-a-repeater": {
+    "value": "Wedi dod o hyd i ailadroddydd MeshCore? Beth yw'r bocs",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "2831d2f8"
   },
   "meta_title.guides-filter": {
     "value": "Hidlydd pecynnau ar gyfer ailadroddyddion MeshCore",
@@ -162,10 +192,10 @@
     "_source": "c9b8cb68"
   },
   "meta_title.support": {
-    "value": "Datrys problemau MeshCore",
+    "value": "Help MeshCore: datrys problem, dysgu sut",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "2c54394c"
+    "_seeded": "2026-12-13",
+    "_source": "647a0ffc"
   },
   "meta_title.support-no-nodes": {
     "value": "MeshCore ddim yn gweld unrhyw nodau",
@@ -202,6 +232,36 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "c9f8e18b"
+  },
+  "meta_title.support-add-contact": {
+    "value": "Sut i ychwanegu cyswllt yn MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "f7c11a64"
+  },
+  "meta_title.support-private-message": {
+    "value": "Sut i anfon neges breifat yn MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "b4e9f0cd"
+  },
+  "meta_title.support-reach-repeater": {
+    "value": "Sut i gysylltu ag ailadroddydd MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "c2efe6be"
+  },
+  "meta_title.support-manage-repeater": {
+    "value": "Sut i ffurfweddu ailadroddydd MeshCore o bell",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "fc729a49"
+  },
+  "meta_title.support-change-key": {
+    "value": "Sut i newid dy allwedd gyhoeddus MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "920c9aa7"
   },
   "site_description": {
     "value": "Y canllaw cymunedol i MeshCore yn Ewrop: dechrau arni, caledwedd, grwpiau lleol, mapiau darpariaeth ac ailadroddyddion. Anfasnachol a chod agored.",
@@ -1505,6 +1565,12 @@
     "_seeded": "2026-11-02",
     "_source": "c205924d"
   },
+  "project_cat_network": {
+    "value": "Rhwydwaith",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1744b964"
+  },
   "project_archived": {
     "value": "Wedi'i archifo",
     "_ai": true,
@@ -2291,6 +2357,18 @@
     "_seeded": "2026-11-02",
     "_source": "0eab0a7c"
   },
+  "device.heltec-meshpocket-v2.notes": {
+    "value": "Banc pŵer gyda nod y tu mewn sy'n gwefru dy ffôn yn ddiwifr. Mae ganddo GPS, ac mae hefyd yn rhedeg fel ailadroddydd neu weinydd ystafell.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "03434691"
+  },
+  "device.heltec-rc52.notes": {
+    "value": "Bwrdd bach heb sgrin na chysylltydd batri. Daw'r sgrin a'r GPS fel byrddau estyn.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "215ba513"
+  },
   "device.heltec-meshsolar.notes": {
     "value": "Bwrdd i ailadroddydd solar: mae'n cymryd un i bedair cell a phanel 18 i 24 V. Mae GPS a sgrin yn ychwanegiadau.",
     "_ai": true,
@@ -2465,6 +2543,18 @@
     "_seeded": "2026-11-21",
     "_source": "5f56d266"
   },
+  "community.nl-nodenet-amsterdam.desc": {
+    "value": "Profodd Waag Futurelab a Dinas Amsterdam rwydwaith rhwyll ar gyfer argyfyngau, gyda 30 nod gan bobl yn Amsterdam. Rhedodd y peilot o fis Rhagfyr 2025 i fis Mai 2026.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "f79fa147"
+  },
+  "community.nl-nodenet-rotterdam.desc": {
+    "value": "Mae Waag Futurelab a Dinas Rotterdam yn edrych pwy yn rhanbarth Rotterdam sydd eisoes yn gweithio gyda rhwydweithiau rhwyll, a sut gall y ddinas helpu gyda rhwydwaith rhwyll ar gyfer argyfyngau. Mae'n rhedeg tan ddiwedd 2026. Gelli di gyrraedd y tîm drwy dudalen y prosiect.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "a967038e"
+  },
   "community.be-radio-actief.desc": {
     "value": "Wici a Discord o Wlad Belg, a ddechreuwyd gan radio amaturiaid a ddaeth â MeshCore i Wlad Belg ddiwedd 2025. Mae'n rhan o gymuned hobi radio ehangach.",
     "_ai": true,
@@ -2562,10 +2652,10 @@
     "_source": "d0895f3b"
   },
   "community.dk-meshcom-sonderjylland.desc": {
-    "value": "Canllawiau yn Daneg ar ddechrau arni, gosodiadau radio a chaledwedd, gyda log adeiladu ailadroddydd solar a dadansoddwr byw.",
+    "value": "Canllawiau Daneg ar ddechrau arni, gosodiadau radio a chaledwedd, gyda log adeiladu ailadroddydd solar a dadansoddwr byw.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "77f2c22e"
+    "_seeded": "2026-12-13",
+    "_source": "ac280630"
   },
   "community.se-meshat.desc": {
     "value": "Man cyfarfod Swedaidd ar gyfer rhwydweithio mesh, gyda fforwm, Discord ac ystafell Matrix. Mae'n rhedeg gwasanaethau MQTT a mapiau MeshCore ac yn trafod prosiectau mesh eraill hefyd.",
@@ -2718,10 +2808,10 @@
     "_source": "2a7d4602"
   },
   "community.de-ffnw.desc": {
-    "value": "Cymdeithas Freifunk sydd wedi rhedeg rhwyll WiFi gymunedol yn rhanbarth Weser-Ems ers 2013. Mae hi bellach hefyd yn rhedeg ailadroddyddion MeshCore.",
+    "value": "Cymdeithas Freifunk sydd wedi rhedeg rhwyll Wi-Fi gymunedol yn rhanbarth Weser-Ems ers 2013, ac sydd nawr hefyd yn rhedeg ailadroddyddion MeshCore.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "6fd9acc0"
+    "_seeded": "2026-12-13",
+    "_source": "2063a98b"
   },
   "community.de-meshcore-dresden.desc": {
     "value": "Grŵp sy'n adeiladu rhwydwaith MeshCore yn Dresden a'r cyffiniau, gyda rhestr o'i ranbarthau a'i sianeli.",
@@ -2819,6 +2909,18 @@
     "_seeded": "2026-11-30",
     "_source": "ef379b20"
   },
+  "community.de-the-maesh.desc": {
+    "value": "Cymuned MeshCore ar gyfer rhanbarth Stuttgart, gyda chefnogaeth Freifunk Stuttgart, gyda chanllaw cychwyn, gosodiadau ailadroddydd, y sianel #stuttgart a'r rhanbarth de-bw-str.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "c22f5e0f"
+  },
+  "community.de-hessenmesh.desc": {
+    "value": "Rhwydwaith MeshCore ar gyfer talaith Hessen, i drigolion, gwasanaethau brys a bwrdeistrefi, gyda'r sianel #hessen.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "53406626"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Grŵp defnyddwyr radio rhwyll i Swydd Mayo.",
     "_ai": true,
@@ -2884,6 +2986,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "5357e7fd"
+  },
+  "community.es-madmesh.desc": {
+    "value": "Cymuned MeshCore ar gyfer Madrid a chanol Sbaen, gyda chanllawiau gosod, gosodiadau ailadroddydd a'r rhanbarth es-centro. Mae ei grŵp Telegram ar gyfer Sbaen gyfan.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "6e9fca4b"
   },
   "community.es-nomadmesh.desc": {
     "value": "Rhwydwaith MeshCore cymunedol yn yr Alpujarras.",
@@ -2952,16 +3060,16 @@
     "_source": "ade9ad40"
   },
   "map.cz-analyzer-backup.desc": {
-    "value": "Ail enghraifft CoreScope ar gyfer rhwydwaith Tsiecia, gyda bron cymaint o arsylwyr â'r prif ddadansoddwr. Defnyddia hi pan fydd y prif un i lawr.",
+    "value": "Ail enghraifft CoreScope ar gyfer y rhwydwaith Tsiecaidd, gyda thua cymaint o arsylwyr â'r prif ddadansoddwr. Defnyddia hi pan fydd y prif un i lawr.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "f789aae5"
+    "_seeded": "2026-12-13",
+    "_source": "9e4cf33d"
   },
   "map.cz-rfa-corescope.desc": {
-    "value": "Enghraifft fach o CoreScope gydag ychydig o arsylwyr mewn un rhan o Tsiecia. Mae cymuned Tsiecia yn ei rhestru fel dadansoddwr wrth gefn.",
+    "value": "Enghraifft CoreScope fach gydag ychydig o arsylwyr mewn un rhan o'r Weriniaeth Tsiec. Mae'r gymuned Tsiecaidd yn ei rhestru fel dadansoddwr wrth gefn.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "246c8232"
+    "_seeded": "2026-12-13",
+    "_source": "3e7e375c"
   },
   "map.cz-live-map.desc": {
     "value": "Map byw o rwydwaith Tsiecia sy'n lluniadu llwybr pob pecyn wrth iddo gyrraedd, gyda gweithgarwch nodau, ystadegau a llinell olwg.",
@@ -3210,10 +3318,10 @@
     "_source": "f3bb8a9a"
   },
   "project.meshcore-regions.desc": {
-    "value": "Catalog JSON y gall y gymuned ei olygu o godau rhanbarth MeshCore a ddefnyddir ledled y byd.",
+    "value": "Catalog JSON y gall y gymuned ei olygu, o godau rhanbarth MeshCore a ddefnyddir ledled y byd.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "ea403726"
+    "_seeded": "2026-12-13",
+    "_source": "3e57d205"
   },
   "project.zephcore.desc": {
     "value": "Porth o MeshCore o Arduino i system weithredu amser real Zephyr.",
@@ -3456,10 +3564,10 @@
     "_source": "e955c5f7"
   },
   "project.local-meshcore-analyzer.desc": {
-    "value": "Teclyn Windows sy'n cysylltu â dy radio cydymaith ac yn dangos faint o draffig mae pob ailadroddydd gerllaw yn ei gario, fesul rhanbarth, math o neges a sianel. Mae hefyd yn dod o hyd i becynnau sy'n mynd mewn cylch ac yn tynnu'r llwybrau ar fap. Mae data'r pecynnau'n aros ar dy gyfrifiadur. Am ddim at ddefnydd preifat, anfasnachol.",
+    "value": "Teclyn ar gyfer Windows a Linux sy'n cysylltu â dy radio cydymaith ac yn dangos faint o draffig mae'r ailadroddyddion yn agos atat yn ei gario, fesul rhanbarth, math o neges a sianel. Mae hefyd yn dod o hyd i becynnau sy'n mynd mewn cylch ac yn llunio llwybrau ar fap. Mae data'r pecynnau yn aros ar dy gyfrifiadur. Am ddim at ddefnydd preifat, anfasnachol.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "22799ea6"
+    "_seeded": "2026-12-13",
+    "_source": "3136dddf"
   },
   "project.lusofw.desc": {
     "value": "Cadarnwedd MeshCore gan y gymuned ym Mhortiwgal, a ddefnyddir hefyd ym Mrasil a Galisia. Mae'n adeiladu ar MeshCore safonol ac yn aros yn gydnaws ag ef, gyda gosodiadau diofyn Portiwgalaidd fel rhanbarthau wedi'u gosod o safle'r nod.",
@@ -3473,11 +3581,23 @@
     "_seeded": "2026-11-30",
     "_source": "e451f2ca"
   },
-  "project.meshcore-ninja.desc": {
-    "value": "Catalog o ecosystem MeshCore: rhwydweithiau rhanbarthol gyda'u gosodiadau radio, dyfeisiau, adeiladau cadarnwedd a meddalwedd. Mae ganddo hefyd gasys i'w hargraffu'n 3D a rhestr o orchmynion ailadroddydd.",
+  "project.dtis.desc": {
+    "value": "Rhwydwaith o 30 ailadroddydd MeshCore ar draws yr Iseldiroedd, 10 i 208 m i fyny mewn prifysgolion, colegau a phartneriaid eraill. SkyLab sy'n eu gosod, gyda chefnogaeth SURF.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "7b521ff1"
+    "_seeded": "2026-12-13",
+    "_source": "18c5b4fe"
+  },
+  "project.meshcore-ninja.desc": {
+    "value": "Catalog o ecosystem MeshCore: rhwydweithiau rhanbarthol gyda'u gosodiadau radio, dyfeisiau, adeiladau cadarnwedd a meddalwedd. Mae ganddo hefyd gasys i'w hargraffu 3D a rhestr o orchmynion ailadroddydd.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "7eca93b2"
+  },
+  "project.meshcore-fuota.desc": {
+    "value": "Mae'n diweddaru cadarnwedd ailadroddyddion MeshCore dros LoRa, drwy'r rhwyll ei hun. Mae'r diweddariad yn teithio fel clwt gyda maniffest wedi'i lofnodi. Mae ailadroddydd yn mynd yn ôl at ei hen gadarnwedd pan fydd yr un newydd yn methu ei gychwyn prawf 3 gwaith. Yn seiliedig ar MeshCore 1.18.0.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "3d638ad5"
   },
   "guides_group_start": {
     "value": "Dy nod cyntaf",
@@ -3576,10 +3696,10 @@
     "_source": "33ec7ac8"
   },
   "guides_card_resilient_desc": {
-    "value": "Rhywbeth yn tarfu ar y rhwyll yn agos atat ti? Darganfydda beth ydyw, a throi ymlaen y gosodiad ar dy ailadroddydd sy'n ei atal.",
+    "value": "Ydy rhywbeth yn tarfu ar y rhwyll yn agos atat? Darganfydda beth ydyw, a throa ymlaen y gosodiad ar dy ailadroddydd sy'n ei atal.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "a0476ea5"
+    "_seeded": "2026-12-13",
+    "_source": "8a371928"
   },
   "guides_card_filter_title": {
     "value": "Hidlydd pecynnau",
@@ -3624,10 +3744,10 @@
     "_source": "a13cc6cb"
   },
   "guides_card_cli_desc": {
-    "value": "Gorchmynion ailadroddydd, pob un gyda'r hyn y mae'n ei wneud.",
+    "value": "Gorchmynion ailadroddydd, pob un gyda'r hyn mae'n ei wneud.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "977f43d6"
+    "_seeded": "2026-12-13",
+    "_source": "a58dd107"
   },
   "firmware_card_flasher_title": {
     "value": "Fflachio",
@@ -3713,6 +3833,18 @@
     "_seeded": "2026-11-02",
     "_source": "8877399e"
   },
+  "area_change_de_hh_regions": {
+    "value": "Ychwanega'r rhanbarthau mae dy ailadroddydd yn eu gwasanaethu: HanseMesh, Hamburg a gogledd yr Almaen. Gad de allan, oherwydd mae'r ailadroddyddion yn Hamburg yn ei rwystro.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "0b747464"
+  },
+  "area_change_de_mv_mse_regions": {
+    "value": "Ychwanega'r rhanbarthau mae dy ailadroddydd yn eu gwasanaethu: yr Almaen, Mecklenburg-Vorpommern y tu mewn iddi, a'r Mecklenburgische Seenplatte a dy dref y tu mewn i hwnnw.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "8d1a3ff5"
+  },
   "area_change_de_mv_regions": {
     "value": "Ychwanega'r rhanbarthau mae dy ailadroddydd yn eu gwasanaethu, pob un y tu mewn i'r un uwch ei ben: Ewrop, yr Almaen, Mecklenburg-Vorpommern a dy dref.",
     "_ai": true,
@@ -3761,11 +3893,95 @@
     "_seeded": "2026-11-02",
     "_source": "4e3414d1"
   },
+  "area_change_es_centro_regions": {
+    "value": "Ychwanega Sbaen ac, y tu mewn iddi, ganol Sbaen (es-centro). Canol Sbaen yw'r rhanbarth diofyn wedyn.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "55ad5014"
+  },
+  "area_change_path_hash_3": {
+    "value": "Defnyddia hash llwybr 3 beit: mae'n gwahaniaethu rhwng 16.7 miliwn o ailadroddyddion yn lle 256.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "bfbf7981"
+  },
+  "area_change_es_centro_max": {
+    "value": "Rho'r gorau i ailadrodd pecynnau gorlif ar ôl 10 naid. Diofyn y gadarnwedd yw 64.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1c86cfed"
+  },
+  "area_change_es_centro_max_advert": {
+    "value": "Gad i adverts deithio 8 naid ar y mwyaf, diofyn y gadarnwedd. Mae MadMesh yn caniatáu mwy na'r 3 naid mae'r dudalen hon yn eu cynghori i bob ailadroddydd.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "65313e39"
+  },
+  "area_change_es_centro_max_unscoped": {
+    "value": "Rho'r gorau i ailadrodd pecynnau heb ranbarth ar ôl 10 naid. Mae MadMesh yn caniatáu mwy na'r 1 naid mae'r dudalen hon yn ei chynghori i bob ailadroddydd.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "43fe4b9f"
+  },
+  "area_change_zero_hop_off": {
+    "value": "Diffodd yr advert y mae dy gymdogion uniongyrchol yn unig yn ei glywed.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "50df9ac7"
+  },
+  "area_change_flood_advert_24": {
+    "value": "Anfon dy advert gorlif dy hun bob 24 awr.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "6b7bd03e"
+  },
+  "area_change_es_centro_companion_region": {
+    "value": "Gosod y rhanbarth diofyn (Default Region Scope) i es-centro. Rho'r rhanbarth es i'r sianel gyhoeddus.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "10e07232"
+  },
+  "area_change_companion_path_hash_3": {
+    "value": "Gosod maint diofyn hash y llwybr i 3 beit.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "523d4b4b"
+  },
   "area_preset": {
     "value": "Rhagosodiad radio",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "6fd605ec"
+  },
+  "area_note_es_centro": {
+    "value": "Ar gyfer y Comunidad de Madrid a'r rhannau o Castilla-La Mancha a Castilla y León rhwng y Sierra de Guadarrama a'r Montes de Toledo. Dewisodd y grŵp lleol es-centro fel y rhanbarth diofyn o 1 Rhagfyr 2026.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "97deda71"
+  },
+  "area_note_de_hh": {
+    "value": "Mae Hamburg a'r cyffiniau wedi defnyddio SF7 ers 6 Rhagfyr 2026. Does gan yr ap ddim rhagosodiad ar gyfer Hamburg, felly dewisa Netherlands: mae ganddo'r un gwerthoedd. Ar gysylltiad gwan gelli di ddefnyddio CR8 yn lle CR5.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1bf184a8"
+  },
+  "area_note_de_mv_mse": {
+    "value": "Mae MSEmesh yn ardal Mecklenburgische Seenplatte yn defnyddio EU/UK (Narrow) heb newidiadau, felly SF8. Mae gweddill Mecklenburg-Vorpommern yn defnyddio SF9.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "9627680c"
+  },
+  "area_note_de_mv": {
+    "value": "Mae Mecklenburg-Vorpommern wedi defnyddio SF9 ers 1 Rhagfyr 2026, oherwydd mae ei ailadroddyddion yn brin ac yn bell oddi wrth ei gilydd. Does gan yr ap ddim rhagosodiad ar ei gyfer, felly dewisa EU/UK (Narrow) a gosod y ffactor lledaenu i 9 â llaw.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "4e5d9cea"
+  },
+  "area_radio_preset_value": {
+    "value": "rhagosodiad: {value}",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1095bf6d"
   },
   "area_note_pt_bridges": {
     "value": "Mae Portiwgal yn rhedeg ar y ddau ragosodiad, ac mae pontydd yn cario holl draffig MeshCore rhyngddyn nhw. Mae Portugal 433 angen bwrdd gyda radio 433 MHz.",
@@ -4283,6 +4499,12 @@
     "_seeded": "2026-11-02",
     "_source": "3f05bbfc"
   },
+  "regions_body_flat": {
+    "value": "Cod ar gyfer ardal yw rhanbarth. Rho i dy ailadroddydd y rhanbarthau mae'n eistedd ynddyn nhw. Mae'n trosglwyddo negeseuon ar gyfer unrhyw un ohonyn nhw.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "70e3951a"
+  },
   "regions_map_body": {
     "value": "Mae'r codau a ddefnyddir yn wahanol fesul ardal. Mae'r map yn dangos y rhanbarthau y mae'r ailadroddwyr o dy gwmpas yn eu defnyddio: defnyddia'r rhai y mae dy gymdogion yn eu defnyddio, neu bydd dy ailadroddydd yn gollwng eu negeseuon.",
     "_ai": true,
@@ -4626,10 +4848,22 @@
     "_source": "681e1209"
   },
   "cli_build_wifi": {
-    "value": "WiFi",
+    "value": "Wi-Fi",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-13",
+    "_source": "337253f2"
+  },
+  "cli_build_screen": {
+    "value": "sgrin",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "bdbecfbb"
+  },
+  "cli_build_buzzer": {
+    "value": "swnyn",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "d17d5784"
   },
   "cli_group_operational": {
     "value": "Ailgychwyn, ailosod a diweddaru",
@@ -4722,10 +4956,16 @@
     "_source": "681e1209"
   },
   "cli_group_wifi": {
-    "value": "WiFi",
+    "value": "Wi-Fi",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-13",
+    "_source": "337253f2"
+  },
+  "cli_group_screen": {
+    "value": "Sgrin a swnyn",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "ca1e26ba"
   },
   "cmd_reboot_desc": {
     "value": "Mae'n ailgychwyn y nod ar unwaith, ac nid yw'r nod yn anfon ateb atat ti. Defnyddia hwn i roi gosodiadau ar waith sydd angen ailgychwyn.",
@@ -4758,10 +4998,10 @@
     "_source": "39198623"
   },
   "cmd_start_ota_desc": {
-    "value": "Mae'n dechrau diweddariad cadarnwedd dros yr awyr ar fyrddau ESP32 ac nRF52 sy'n ei gefnogi. Mae ESP32 yn agor pwynt mynediad WiFi, ac mae nRF52 yn dechrau diweddariad Bluetooth.",
+    "value": "Mae'n dechrau diweddariad cadarnwedd dros yr awyr ar fyrddau ESP32 a nRF52 sy'n ei gefnogi. Mae ESP32 yn agor pwynt mynediad Wi-Fi, mae nRF52 yn dechrau diweddariad Bluetooth.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "69bd5985"
+    "_seeded": "2026-12-13",
+    "_source": "fc015cac"
   },
   "cmd_erase_desc": {
     "value": "Mae'n dileu system ffeiliau'r nod, gan gynnwys ei osodiadau a'i hunaniaeth, dros y cysylltiad cyfresol yn unig. Defnyddia hwn i ailosod i osodiadau'r ffatri, oherwydd ni elli di ei ddadwneud.",
@@ -4780,6 +5020,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "21526c3a"
+  },
+  "cmd_advert_loc_desc": {
+    "value": "Mae'n dewis y safle mewn adverts: dim, safle GPS byw (share) neu'r lat a'r lon a gadwyd (prefs). Yr un gosodiad yw e â gps advert, ac mae hefyd yn gweithio ar nod heb GPS.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "927622d2"
   },
   "cmd_advert_zerohop_desc": {
     "value": "Mae'n anfon hysbyseb at gymdogion uniongyrchol yn unig, ac nid oes ailadroddydd yn ei phasio ymlaen. Defnyddia hwn i gyhoeddi'r nod gerllaw heb lwytho'r rhwyll gyfan.",
@@ -5093,6 +5339,12 @@
     "_seeded": "2026-11-02",
     "_source": "67348593"
   },
+  "cmd_ro_password_desc": {
+    "value": "Mae'n gosod cyfrinair sy'n gadael i bobl fewngofnodi gyda mynediad darllen yn unig. Gad y cyfrinair allan i ddiffodd mewngofnodi darllen yn unig.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "807e8fe1"
+  },
   "cmd_owner_info_desc": {
     "value": "Mae'n gosod testun cyswllt y gall eraill ofyn amdano gan y nod, fel dy enw. Teipia nod | lle bynnag rwyt ti am i linell newydd ddechrau.",
     "_ai": true,
@@ -5196,10 +5448,10 @@
     "_source": "b8156296"
   },
   "cmd_gps_desc": {
-    "value": "Mae'n dangos a yw'r GPS ymlaen, a oes ganddo safle a faint o loerennau mae'n eu gweld. Mae'r ffurfiau on ac off yn newid y GPS ac yn cadw'r dewis.",
+    "value": "Mae'n dangos a yw'r GPS ymlaen, pa mor hen yw ei leoliad olaf a faint o loerennau oedd gan y lleoliad hwnnw. Mae'r ffurfiau on ac off yn troi'r GPS ymlaen ac i ffwrdd ac yn cadw'r dewis.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6b7484f4"
+    "_seeded": "2026-12-13",
+    "_source": "455da595"
   },
   "cmd_gps_diag_desc": {
     "value": "Mae'n dangos a yw'r GPS ymlaen, faint o loerennau mae'n eu gweld ac a oes ganddo safle. Defnyddia hwn pan na fydd y nod yn cael safle.",
@@ -5224,6 +5476,36 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "e7bb3d85"
+  },
+  "cmd_gps_fix_desc": {
+    "value": "Mae'n dangos safle'r lleoliad GPS olaf, ei loerennau a pha mor hen yw e. Heb leoliad, mae'n dangos pa mor hir mae'r GPS wedi bod yn chwilio.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "5d53a5ec"
+  },
+  "cmd_gps_once_desc": {
+    "value": "Mae'n cael un lleoliad nawr. Mae GPS a oedd i ffwrdd yn troi ymlaen ar ei gyfer ac i ffwrdd eto wedyn. Ychwanega -s i osod y cloc o amser GPS hefyd.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "ddcd693c"
+  },
+  "cmd_gps_period_desc": {
+    "value": "Mae'n gosod pa mor hir mae'r GPS yn cysgu rhwng lleoliadau, i arbed pŵer; gyda 0 mae'n aros ymlaen. Mae gosod cyfnod hefyd yn troi'r GPS ymlaen.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1ee5e4b4"
+  },
+  "cmd_gps_firstfix_desc": {
+    "value": "Mae'n gosod pa mor hir y caiff y GPS chwilio am ei leoliad cyntaf cyn cysgu tan y cyfnod nesaf. Gyda 0 mae'n chwilio nes bod ganddo un.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "388ce6f2"
+  },
+  "cmd_gps_fix_stats_desc": {
+    "value": "Mae'n dangos pa mor hir roedd y GPS ei angen am ei leoliad olaf ar ôl cychwyn, a'r hiraf hyd yma. Mae hefyd yn cyfrif y cychwyniadau yn olynol gyda lleoliad a hebddo.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "6010c825"
   },
   "cmd_sensor_list_desc": {
     "value": "Mae'n rhestru gosodiadau personol rheolwr y synwyryddion gyda'u gwerthoedd. Mae rhestr hir yn gorffen gyda'r mynegai rwyt ti'n parhau ohono.",
@@ -5274,10 +5556,10 @@
     "_source": "7322814d"
   },
   "cmd_bridge_channel_desc": {
-    "value": "Mae'n gosod y sianel WiFi mae pont ESP-NOW yn ei defnyddio ar gyfer ei chyswllt. Mae angen yr un sianel ar bob pont sy'n siarad â'r un hon.",
+    "value": "Mae'n gosod y sianel Wi-Fi mae pont ESP-NOW yn ei defnyddio ar gyfer ei chysylltiad. Mae angen yr un sianel ar bob pont sy'n siarad â hon.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "924d978f"
+    "_seeded": "2026-12-13",
+    "_source": "fa096806"
   },
   "cmd_bridge_secret_desc": {
     "value": "Mae'n gosod y gyfrinach a rennir sy'n sgramblo pecynnau ar bont ESP-NOW. Defnyddia'r un gyfrinach ar bob pont sy'n siarad â'r un hon.",
@@ -5297,41 +5579,113 @@
     "_seeded": "2026-11-02",
     "_source": "82dc0ee0"
   },
-  "cmd_tz_offset_desc": {
-    "value": "Mae'n gosod dy gylchfa amser mewn oriau cyfan o UTC. Mae'r cydymaith yn ei defnyddio ar gyfer y cloc ar ei sgrin.",
+  "cmd_ble_name_desc": {
+    "value": "Mae'n gosod yr enw Bluetooth mae dy ffôn yn ei weld wrth baru, ar ôl ailgychwyn. Gad yr enw allan i fynd yn ôl at MeshCore- ac yna enw'r nod.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "d2a9942a"
+    "_seeded": "2026-12-13",
+    "_source": "a82d4f85"
+  },
+  "cmd_tz_offset_desc": {
+    "value": "Mae'n gosod dy gylchfa amser mewn oriau o UTC, fel 1 neu 5.5. Mae'r cydymaith yn ei defnyddio ar gyfer y cloc ar ei sgrin.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "ba9e5a1e"
   },
   "cmd_wifi_ssid_desc": {
-    "value": "Mae'n dangos neu'n gosod enw'r rhwydwaith WiFi mae'r cydymaith yn ymuno ag ef. Gosoda wifi.pwd hefyd, yna ailgychwyna i gysylltu.",
+    "value": "Mae'n dangos neu'n gosod enw'r rhwydwaith Wi-Fi mae'r cydymaith yn ymuno ag e. Gosod wifi.pwd hefyd, yna ailgychwyn i gysylltu.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6e53eb6a"
+    "_seeded": "2026-12-13",
+    "_source": "0191acaf"
   },
   "cmd_wifi_pwd_desc": {
-    "value": "Mae'n dangos neu'n gosod cyfrinair y rhwydwaith WiFi, ac ailgychwyna i'w roi ar waith. Gall cyswllt rwyt ti'n caniatáu iddo anfon gorchmynion ei ddarllen hefyd.",
+    "value": "Mae'n dangos neu'n gosod cyfrinair y rhwydwaith Wi-Fi; ailgychwyn i'w roi ar waith. Gall cyswllt rwyt ti'n ei ganiatáu i anfon gorchmynion ei ddarllen hefyd.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "15b5453a"
+    "_seeded": "2026-12-13",
+    "_source": "7f2ba41d"
   },
   "cmd_wifi_enabled_desc": {
-    "value": "Mae'n troi WiFi ymlaen gydag 1 neu i ffwrdd gyda 0, ar ôl ailgychwyn. Heb enw rhwydwaith, nid yw'r cydymaith yn cychwyn WiFi.",
+    "value": "Mae'n troi Wi-Fi ymlaen gydag 1 neu i ffwrdd gyda 0, ar ôl ailgychwyn. Heb enw rhwydwaith, dydy'r cydymaith ddim yn dechrau Wi-Fi.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "7dbbf8f1"
+    "_seeded": "2026-12-13",
+    "_source": "119b49e7"
   },
   "cmd_wifi_clear_desc": {
-    "value": "Mae'n tynnu enw a chyfrinair y rhwydwaith WiFi o'r cydymaith. Ailgychwyna i roi'r newid ar waith.",
+    "value": "Mae'n tynnu enw a chyfrinair y rhwydwaith Wi-Fi o'r cydymaith. Ailgychwyn i roi'r newid ar waith.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "29938727"
+    "_seeded": "2026-12-13",
+    "_source": "1b68ba6d"
   },
   "cmd_wifi_status_desc": {
-    "value": "Mae'n dangos a yw'r cydymaith wedi'i gysylltu â WiFi, a'i gyfeiriad IP yn dy rwydwaith. Mae'r cydymaith yn derbyn cysylltiadau o'r ap ar y cyfeiriad hwnnw, porth 5000.",
+    "value": "Mae'n dangos a yw'r cydymaith wedi cysylltu â Wi-Fi, a'i gyfeiriad IP yn dy rwydwaith. Mae'r cydymaith yn derbyn cysylltiadau o'r ap ar y cyfeiriad hwnnw, porth 5000.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "38894245"
+    "_seeded": "2026-12-13",
+    "_source": "96529ac0"
+  },
+  "cmd_buzzer_desc": {
+    "value": "Mae'n troi swnyn y cydymaith ymlaen neu i ffwrdd. Yr un gosodiad yw e â switsh y swnyn ar sgrin y bwrdd.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "14db9bb6"
+  },
+  "cmd_ui_show_clock_desc": {
+    "value": "Mae'n dangos cloc ar sgrin y cydymaith. Gosod dy gylchfa amser gyda tz.offset yn gyntaf.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "323d607b"
+  },
+  "cmd_ui_auto_off_delay_desc": {
+    "value": "Mae'n gosod ar ôl faint o eiliadau mae'r sgrin yn diffodd. Gyda 0 mae'r sgrin yn aros ymlaen.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "343053d7"
+  },
+  "cmd_ui_auto_off_blank_desc": {
+    "value": "Mae'n clirio sgrin e-inc pan fydd yn diffodd ac yn rhoi ei rheolydd i gysgu. Gyda 0 mae'r llun olaf yn aros, gydag eicon cysgu dros y batri.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "c64b5004"
+  },
+  "cmd_ui_auto_off_keep_msgs_desc": {
+    "value": "Mae'n gadael rhagolwg neges ar sgrin e-inc pan fydd yn diffodd. Dim ond tra bo ui.auto_off_blank yn 1 mae'n cael effaith.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "be6e778c"
+  },
+  "cmd_ui_max_partial_desc": {
+    "value": "Mae'n gosod ar ôl faint o adnewyddiadau rhannol mae sgrin e-inc yn ail-lunio'n llawn. Defnyddia fe pan fydd y llun yn rhwygo'n aml; mae'n dod i rym pan fydd y sgrin yn deffro nesaf.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1db89446"
+  },
+  "cmd_ui_backlight_delay_desc": {
+    "value": "Mae'n gosod faint o eiliadau mae'r golau cefn yn aros ymlaen ar ôl iddo ddod ymlaen. Defnyddia -1 i'w gadw ymlaen a -2 i'w gadw i ffwrdd.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "69a4723a"
+  },
+  "cmd_ui_backlight_on_keys_desc": {
+    "value": "Mae'n troi'r golau cefn ymlaen pan fyddi di'n pwyso botwm. Mae bwrdd gyda botwm golau cefn yn dechrau ar 0.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "45d6198c"
+  },
+  "cmd_ui_backlight_on_msgs_desc": {
+    "value": "Mae'n troi'r golau cefn ymlaen pan fydd neges yn cyrraedd.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "936b5c91"
+  },
+  "cmd_ui_nd_name_desc": {
+    "value": "Mae'n dangos enwau ar y sgrin darganfod nodau; gyda 0 mae'n dangos dechrau pob allwedd gyhoeddus. Gydag enwau, dydy'r sgrin ddim bob amser yn gallu dangos y ddau werth signal.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "67f2cc00"
+  },
+  "cmd_ui_gps_action_desc": {
+    "value": "Mae'n dewis beth mae botwm GPS y sgrin yn ei wneud: mae toggle yn troi'r GPS ymlaen ac i ffwrdd, mae once yn cael un lleoliad. Mae bwrdd gyda switsh GPS yn dechrau ar once.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "d4c1db5f"
   },
   "keygen_find_title": {
     "value": "1. Dod o hyd i ragddodiad rhydd",
@@ -5556,16 +5910,40 @@
     "_source": "2b7ffced"
   },
   "guides_card_support_title": {
-    "value": "Datrys problem",
+    "value": "Help",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-13",
+    "_source": "b79cac92"
   },
   "guides_card_support_desc": {
-    "value": "Dim nodau, negeseuon coll, Bluetooth, y map neu'r fflachiwr: yr achos a'r ateb.",
+    "value": "Datrys problem, fel dim nodau neu negeseuon coll, neu ddysgu sut i ychwanegu cyswllt neu gyrraedd ailadroddydd.",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "23c9d6dc"
+    "_seeded": "2026-12-13",
+    "_source": "cb5d84b0"
+  },
+  "guides_card_room_server_title": {
+    "value": "Gosod gweinydd ystafell",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "f009824a"
+  },
+  "guides_card_room_server_desc": {
+    "value": "Bwrdd negeseuon ar gyfer dy ardal: mae pobl a oedd allan o gyrraedd yn cael y negeseuon a gollon nhw.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "e572565b"
+  },
+  "guides_card_without_a_repeater_title": {
+    "value": "Negeseua heb ailadroddydd",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "89263373"
+  },
+  "guides_card_without_a_repeater_desc": {
+    "value": "Ar gyfer grŵp ar daith gerdded, cwch neu gae gŵyl: beth sy'n gweithio o fewn cyrraedd uniongyrchol, a sut i gyrraedd ymhellach.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "59e5bc68"
   },
   "ch_count_one": {
     "value": "1 sianel a glywyd yn {country}.",
@@ -6005,6 +6383,48 @@
     "_seeded": "2026-11-02",
     "_source": "8bc96136"
   },
+  "release.v1-19-0.1": {
+    "value": "Gall ailadroddydd neu synhwyrydd gael cyfrinair darllen yn unig gyda set ro.password. Rhaid i'r cyfrineiriau gweinyddwr, gwestai a darllen yn unig fod yn wahanol i'w gilydd nawr.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "843357ec"
+  },
+  "release.v1-19-0.2": {
+    "value": "Gall y GPS arbed pŵer: mae gps period yn ei ddeffro ar gyfwng, ac mae gps once yn cael un lleoliad. Mae cydymaith yn derbyn y gorchmynion GPS hefyd.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "576d9177"
+  },
+  "release.v1-19-0.3": {
+    "value": "Mae cydymaith yn cael gorchmynion ar gyfer ei enw Bluetooth, ei swnyn, darlleniad ei fatri a gosodiadau ei sgrin.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "5a460e45"
+  },
+  "release.v1-19-0.4": {
+    "value": "Mae ailadroddydd yn anfon darlleniadau ei synwyryddion at unrhyw un sy'n tanysgrifio iddyn nhw, fel roedd synhwyrydd eisoes yn ei wneud. Gall synhwyrydd hefyd adrodd ei fod wedi symud.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "51695515"
+  },
+  "release.v1-19-0.5": {
+    "value": "Mae cydymaith gyda sgrin yn cael cloc sy'n ffitio sgriniau bach, a chlo ffon reoli gyda gwasgiad dwbl ar y ddewislen. Dydy e ddim yn dangos cyfesurynnau cyn i'r GPS gael lleoliad.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "27d5a496"
+  },
+  "release.v1-19-0.6": {
+    "value": "Byrddau newydd: Heltec MeshPocket V2 ac RC52, DFRobot LoRaWAN ESP32-S3 a Raspberry Pi Pico 2 W.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "0254b8d1"
+  },
+  "release.v1-19-0.7": {
+    "value": "Wedi'u trwsio: USB serial ar y Xiao ESP32-S3 Wio a'r sglodyn cloc ar y Thinknode M6. Dydy gweinyddwr ddim yn colli mynediad mwyach pan fydd gan nod ei nifer uchaf o weinyddwyr.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "585dde22"
+  },
   "release.v1-18-0.1": {
     "value": "Mae dy gydymaith yn cael llinell orchymyn: agor Command Line yn yr ap, fersiwn 1.50 neu'n hwyrach. Gall cyswllt rwyt ti'n rhoi caniatâd Remote CLI iddo anfon gorchmynion ato dros y rhwyll.",
     "_ai": true,
@@ -6036,10 +6456,10 @@
     "_source": "1355f413"
   },
   "release.v1-18-0.6": {
-    "value": "Mae cadarnwedd cydymaith Bluetooth hefyd yn gwneud WiFi ar sawl bwrdd, yn eu plith Heltec, Wireless Paper, RAK a Xiao S3; gosoda hyn yn yr ap.",
+    "value": "Mae'r gadarnwedd cydymaith Bluetooth hefyd yn gwneud Wi-Fi ar sawl bwrdd, yn eu plith Heltec, Wireless Paper, RAK a Xiao S3; gosod e yn yr ap.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "0d070c73"
+    "_seeded": "2026-12-13",
+    "_source": "b8c6f1bf"
   },
   "release.v1-17-1.1": {
     "value": "Ar fyrddau ag amplifydd allanol, mae'r gosodiad cynnydd derbyn bellach yn cael ei gadw. Gwiria radio.fem.rxgain a radio.rxgain ar dy ailadroddydd ar ôl diweddaru.",
@@ -6756,16 +7176,28 @@
     "_source": "e6dbc0b0"
   },
   "menu_support": {
-    "value": "Datrys problem",
+    "value": "Help",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-13",
+    "_source": "b79cac92"
   },
   "menu_support_sub": {
-    "value": "Yr achos a'r ateb, fesul problem",
+    "value": "Datrys problem neu ddysgu sut",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "a2b02b6f"
+    "_seeded": "2026-12-13",
+    "_source": "453411a2"
+  },
+  "menu_apps": {
+    "value": "Apiau MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1fea7973"
+  },
+  "menu_apps_sub": {
+    "value": "Ar gyfer dy ffôn, cyfrifiadur neu borwr",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "b553bccc"
   },
   "menu_fw_console": {
     "value": "Consol cyfresol",
@@ -6910,6 +7342,30 @@
     "_ai": true,
     "_seeded": "2026-11-21",
     "_source": "29c34a2e"
+  },
+  "menu_guide_room_server": {
+    "value": "Gweinydd ystafell",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "68b91cc5"
+  },
+  "menu_guide_room_server_sub": {
+    "value": "Bwrdd negeseuon ar gyfer dy ardal",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "bf7976fe"
+  },
+  "menu_guide_without_repeater": {
+    "value": "Heb ailadroddydd",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "e35bef65"
+  },
+  "menu_guide_without_repeater_sub": {
+    "value": "Gyda grŵp ar daith gerdded neu gwch",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "fbb03002"
   },
   "menu_guide_resilient": {
     "value": "Gwna'r rhwyll yn wydn",

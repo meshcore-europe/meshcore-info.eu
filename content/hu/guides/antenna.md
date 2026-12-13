@@ -1,16 +1,16 @@
 ---
 title: Antennaútmutató
 lead: A jó antenna, jól felszerelve, messzebbre ér, mint a nagyobb teljesítmény. Ellenőrizd a companion antennáját, aztán válassz, csatlakoztass és szerelj fel egyet egy átjátszóhoz.
-description: 'MeshCore-antenna kiválasztása és felszerelése 868 MHz-re: a companion botantennájának ellenőrzése, antennatípusok és nyereség, csatlakozók, kábelveszteség méterenként, szűrők, szerelés, és hogyan számít bele a nyereség a jogi határértékbe.'
+description: 'Válassz és szerelj fel MeshCore antennát 868 MHz-re: nézd meg a companion ostorantennáját, az antennatípusokat és a nyereséget, a csatlakozókat, a kábelveszteséget méterenként, a szűrőket, a rögzítést és azt, hogyan számít bele a nyereség a jogi határértékbe.'
 eyebrow: Companion és átjátszó · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-13'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 A magasság, a hangolt antenna és a rövid kábel több hatótávot ad,
@@ -26,9 +26,9 @@ Mielőtt bekapcsolod a rádiót, csatlakoztasd az antennát. Ha egy LoRa
 rádió antenna nélkül ad, tönkreteheti a saját chipjét.
 {{< /callout >}}
 
-A paneledhez kapott antenna megfelel. Csatlakoztasd, tartsd függőlegesen a
-csomópontot, és kezdj el üzenni. Egy jobb antenna a companionön keveset javít.
-Egy elérhető közelségben lévő átjátszó sokat javít.
+A panelhez kapott antenna megfelel. Csatlakoztasd, tartsd függőlegesen
+a csomópontot, és már küldheted is az üzeneteket. Egy jobb antenna
+a companionnél keveset számít; egy hatótávon belüli átjátszó sokat.
 
 Külön botantennát csak akkor vegyél, ha a gyári eltört vagy hiányzik. Nem
 minden 868 MHz-re árult botantenna van erre hangolva. Mielőtt megbízol
@@ -67,10 +67,10 @@ NanoVNA-val](#nanovna).
 
 ## Nyereség és nyaláb {#gain}
 
-A nyereség nem növeli a teljesítményt. A jelet, amely felfelé és lefelé
-menne, a horizont mentén küldi el. Olyan, mint egy fókuszált zseblámpa: ugyanaz
-az elem, hosszabb és keskenyebb fénycsóva. Ezt jól mutatja ugyanannak a
-gyártónak egy dipólja és egy kollineárisa:
+A nyereség nem ad több teljesítményt. Azt a jelet, amely felfelé és lefelé menne,
+a horizont mentén sugározza ki. Olyan, mint a zseblámpa, amelynek fókuszálod
+a fényét: ugyanaz az elem, hosszabb és keskenyebb fénysugár. Ezt mutatja
+ugyanannak a gyártónak egy dipólantennája és egy kollineáris antennája:
 
 | Antenna | Nyereség | Függőleges nyalábszélesség |
 |---|---|---|
@@ -90,16 +90,15 @@ nyaláb elhalad a fejük fölött. Egy dipól lefedi őket. A Yagi még tovább
 megy: 16.6 dBi egy 23 fok magas és 25 fok széles nyalábban (Amphenol
 Procom 7176870), oldalra pedig semmi.
 
-A nyereséget egy referenciához mérik. A dBi egy ideális antennához
-viszonyít, amely minden irányba egyformán sugároz. A dBd egy félhullámú
-dipólhoz viszonyít, amelynek magának 2.15 dBi a nyeresége. Még a
-legegyszerűbb antenna sem sugároz semmit egyenesen fel vagy le. Egy
-hosszabb, 1.25 hullámhosszú dipól 5.2 dBi-t ér el. A kollineáris antenna
-ehelyett félhullámú elemeket rak egymás fölé. Minél többet rak egymásra,
-annál nagyobb a nyereség. Ha ugyanazt a jelet fele akkora térbe sűríted,
-ott kétszer olyan erős: 3 dB. Negyedakkorába sűrítve 4-szer olyan erős:
-6 dB. A gyártók dBi-ben adják meg a nyereséget, a jogi határérték viszont
-dBd-ben számol, lásd [A jogi határértéken belül](#legal).
+A nyereséget egy viszonyítási alaphoz mérik. A dBi egy ideális antennához viszonyít,
+amely minden irányba egyformán sugároz. A dBd egy félhullámú dipólhoz viszonyít,
+amelynek saját nyeresége 2.15 dBi: még a legegyszerűbb antenna sem sugároz
+semmit egyenesen felfelé vagy lefelé. Egy hosszabb, 1.25 hullámhosszú dipól
+5.2 dBi-t ér el. A kollineáris antenna ehelyett félhullámú elemeket rak egymás
+fölé: minél többet rak egymásra, annál nagyobb a nyeresége. Ha ugyanazt a jelet
+fele akkora térbe sűríted, ott kétszer olyan erős: 3 dB. Negyed akkora térben
+4-szer olyan erős: 6 dB. A gyártók dBi-ben adják meg a nyereséget, a törvényes
+határ viszont dBd-ben értendő, lásd: [A törvényes határon belül](#legal).
 
 ### Milyen nyereség kell a helyszínedhez {#choose-gain}
 
@@ -129,11 +128,11 @@ nyereségű antenna illik hozzá a legjobban.
 ## Miért függőleges {#vertical}
 
 Az antennák akkor hallják egymást a legjobban, ha egy irányba állnak. A
-veszteség a köztük lévő szöggel nő: 45 fok 3 dB-be kerül, ez a jeled fele.
-90 foknál, vagyis egy fekvő antenna egy állóval szemben, elméletben semmi
-sem érkezik meg. A mesh függőlegesen áll, ezért a te antennád is. Ez az
-asztalon lévő companionre is igaz: ha lefekteted, minden körülötted lévő
-csomópont kevesebbet hall.
+veszteség a köztük lévő szöggel nő: 45 foknál 3 dB, ez a jeled fele.
+90 foknál (fekvő antenna álló antennával szemben) elméletben semmi
+sem érkezik meg. A mesh függőlegesen áll, ezért a te antennád is. Ugyanez
+igaz az asztalon lévő companionre: ha lefekteted, minden csomópont
+körülötted kevesebbet hall.
 
 ## Csatlakozók {#connectors}
 
@@ -199,24 +198,23 @@ az áteresztő sávjának pedig tartalmaznia kell a preseted frekvenciáját.
 
 ## Felszerelés {#mounting}
 
-- **A tetőperem fölé.** Az antennának szabad rálátás kell minden irányba,
-  amelyet kiszolgál. Már néhány méter a környező tetők fölött is segít. Az
-  átjátszó-útmutató [Helyszín kiválasztása](/repeater-guide/#site) része
+- **A tetőperem fölé.** Az antennának szabad rálátás kell minden irányba, amerre
+  ki kell szolgálnia. Már néhány méterrel a környező tetők fölött is jobb. Az
+  átjátszó-útmutató [Helyszín választása](/repeater-guide/#site) része
   megmutatja, hogyan ellenőrizd a rálátást.
-- **Fémtől távol.** Az antenna melletti ereszcsatornák, árbocok, más
-  antennák és fémtetők megváltoztatják a sugárzási képét és a hangolását.
-  Az árboc tetejére szereld, ne mellé.
-- **Függőlegesen.** Használj vízmértéket, lásd [Miért
-  függőleges](#vertical).
+- **Távol a fémtől.** Az antenna melletti ereszcsatornák, árbocok, más
+  antennák és fémtetők megváltoztatják az iránykarakterisztikáját és a
+  hangolását. Az árboc tetejére szereld, ne mellé.
+- **Függőlegesen.** Használj vízmértéket; lásd: [Miért függőleges](#vertical).
 - **Csepphurok.** Hagyd, hogy a kábel a csatlakozó alá lógjon, mielőtt
-  felfelé vagy befelé megy. Így a víz lecsöpög, és nem folyik az
+  felfelé vagy befelé indul. Így a víz lecsöpög, és nem folyik be az
   illesztésbe.
-- **Tömíts minden kültéri csatlakozót.** A csatlakozóba jutó víz növeli a
-  veszteséget, és korrodálja a tüskét. Tömítsd eső ellen, és évente
-  ellenőrizd a tömítést.
-- **Villám.** A tetőn álló antenna célpont. A kábelbe tett gázkisüléses
-  túlfeszültség-levezető túlfeszültségnél működésbe lép, és a földbe
-  vezeti. A földeléshez kövesd az átjátszó-útmutató
+- **Tömíts minden kültéri csatlakozót.** A csatlakozóba jutott víz növeli
+  a veszteséget, és korrodálja az érintkezőt. Tömítsd eső ellen, és a
+  tömítést évente ellenőrizd.
+- **Villám.** A tetőn álló antenna célpont. A kábelbe szerelt gázkisüléses
+  túlfeszültség-levezető túlfeszültségkor működésbe lép, és a földbe vezeti
+  el. A földeléshez kövesd az átjátszó-útmutató
   [Hardver](/repeater-guide/#hardware) részét és a helyi előírásokat.
 
 ## A jogi határértéken belül {#legal}

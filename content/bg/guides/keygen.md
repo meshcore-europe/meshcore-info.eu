@@ -6,11 +6,11 @@ description: Създай в браузъра си ключ за MeshCore с и�
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '009b5708'
-  seeded: '2026-11-02'
+  source_hash: '6377a717'
+  seeded: '2026-12-13'
   fields: {title: 'e798fa1b', lead: 'a855fdb1', description: 'e2c1d5de'}
-  sections: ['009b5708']
-  blocks: ['843e44ff', '2586eaae']
+  sections: ['6377a717']
+  blocks: ['843e44ff', '3fd0fb04']
 ---
 
 Репийтърът препраща съобщенията на всички около себе си. В маршрута MeshCore
@@ -19,6 +19,6 @@ translation:
 кой от двата е препратил съобщението. MeshCore избира ключа на случаен принцип. Тук
 създаваш ключ с префикса, който искаш.
 
-Избери 2 байта. На 13 октомври 2026 г. [MeshCore Analyzer](https://meshcore-analyzer.eu/)
-отчете, че всеки префикс от 1 байт в Европа е споделен. Размерът на хеша на маршрута е настройка на
-подателя и определя колко байта от всеки префикс влизат в маршрута; виж [CLI команди](/guides/cli/).
+Избери префикс от 2 байта. На 13 октомври 2026 г. [MeshCore Analyzer](https://meshcore-analyzer.eu/)
+откри, че в Европа всеки префикс от 1 байт е споделен. Размерът на хеша на пътя е настройка на
+подателя. Тя определя колко байта от всеки префикс влизат в пътя; виж [CLI команди](/guides/cli/).

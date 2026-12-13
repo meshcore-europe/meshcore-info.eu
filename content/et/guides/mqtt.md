@@ -5,11 +5,11 @@ description: Tee ESP32 kordajast DMC observer firmware abil MeshCore'i vaatleja.
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7b9a9320'
-  seeded: '2026-11-02'
+  source_hash: '81677637'
+  seeded: '2026-12-12'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '0ccd4a85', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '602a1021']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', '49ad02ce', '19b33688', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', 'f6131e02', '99dc83fb']
+  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Vaatleja on sõlm, mis annab MQTT kaudu teada ka sellest, mida ta kuuleb. Teated liiguvad Wi-Fi kaudu. Iga vaatlejaga on
@@ -28,17 +28,18 @@ toodud käsud on loetud püsivara lähtekoodist, 19. oktoobri 2026. aasta versio
 
 ## Mida vajad {#need}
 
-- ESP32-plaati, millel on Wi-Fi, näiteks Heltec V3 või V4, LilyGo T3S3 või
-  Xiao S3. Kõik plaadid leiad [väljalaskelehelt](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev).
-  nRF52-plaatidel, näiteks RAK4631-l, Wi-Fi puudub.
-- 2.4 GHz Wi-Fi-võrku kohas, kus plaat asub.
-- USB-andmekaablit ning arvutis Chrome'i, Edge'i või Operat.
-- Sõlmele lähima lennujaama koodi: 3 tähte, näiteks `AMS` või `BRU`.
-  Selle järgi teavad brokerid (serverid, mis sinu teated vastu võtavad),
-  millises piirkonnas sinu vaatleja asub.
+- ESP32 plaat koos Wi-Fi-ga, näiteks Heltec V3 või V4, LilyGo T3S3 või
+  Xiao S3. [Väljalase](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
+  loetleb kõik plaadid. nRF52 plaatidel, näiteks RAK4631-l, Wi-Fi-t ei ole.
+- 2.4 GHz Wi-Fi võrk seal, kus plaat asub.
+- USB andmekaabel ning arvutis Chrome, Edge või Opera.
+- Sinu sõlmele lähima lennujaama kood, 3 tähte, näiteks `AMS` või `BRU`.
+  Selle järgi teavad maaklerid (serverid, mis sinu teateid vastu võtavad),
+  millises piirkonnas sinu vaatleja asub. Kood ei muuda seda, milliseid sõnumeid
+  sinu sõlm edasi saadab. Seda teevad [piirkonnad](/guides/settings/#traffic).
 
-Kordaja juures pole Wi-Fi-t, aga selle kõrval on arvuti?
-[Koosta hoopis sillaseadistus](/guides/mctomqtt/).
+Kas repiitri juures pole Wi-Fi-t, aga selle kõrval on arvuti?
+[Koosta selle asemel sillaseadistus](/guides/mctomqtt/).
 
 ## Paigalda püsivara {#flash}
 
@@ -134,11 +135,12 @@ Sisesta `get mqtt.status`. Iga pesa juures on näha selle olek:
 ```
 
 - `ok`: ühendatud.
-- `wait`: pesal puudub mõni seade, näiteks lennujaama kood.
-- `disc`: veel ühendamata. Kontrolli Wi-Fi-t käsuga `get wifi.status`.
-- `fail`: pesa andis umbes 20 minuti jooksul 7 korda järjest tõrke ja proovib
-  nüüd kord 30 minuti tagant. Kontrolli brokeri aadressi ja sisselogimisandmeid.
-- `inactive`: plaadil pole selle pesa jaoks ruumi. Vaata jaotist
+- `wait`: pesal puudub mõni säte, näiteks lennujaama kood.
+- `disc`: ühendust veel ei ole. Kontrolli oma Wi-Fi-t käsuga `get wifi.status`.
+- `fail`: pesa ühendus ebaõnnestus 7 korda järjest, umbes 20 minuti jooksul.
+  Nüüd proovib see kord 30 minuti tagant. Kontrolli brokeri aadressi ja
+  sisselogimisandmeid.
+- `inactive`: plaadil pole selle pesa jaoks ruumi. Vaata
   [Brokeri pesad](#brokers).
 
 Seejärel otsi oma kordaja nime

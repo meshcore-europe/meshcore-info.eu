@@ -6,11 +6,11 @@ description: Izveido MeshCore atslēgu ar paša izvēlētu prefiksu savā pārl�
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '009b5708'
-  seeded: '2026-11-02'
+  source_hash: '6377a717'
+  seeded: '2026-12-13'
   fields: {title: 'e798fa1b', lead: 'a855fdb1', description: 'e2c1d5de'}
-  sections: ['009b5708']
-  blocks: ['843e44ff', '2586eaae']
+  sections: ['6377a717']
+  blocks: ['843e44ff', '3fd0fb04']
 ---
 
 Repeater pārsūta ziņas visiem, kas atrodas tā tuvumā. Ceļā MeshCore katru
@@ -19,6 +19,6 @@ Ja kādam repeater tev tuvumā ir tāds pats prefikss, ceļš neparāda, kurš n
 ziņu pārsūtīja. MeshCore atslēgu izvēlas nejauši. Šeit tu izveido atslēgu ar
 vajadzīgo prefiksu.
 
-Izvēlies 2 baitus. 2026. gada 13. oktobrī [MeshCore Analyzer](https://meshcore-analyzer.eu/)
-konstatēja, ka Eiropā katrs 1 baita prefikss ir kopīgs vairākiem repeater. Ceļa jaucējvērtības
-izmērs ir sūtītāja iestatījums: tas nosaka, cik baitu no katra prefiksa nonāk ceļā. Skati [CLI komandas](/guides/cli/).
+Izvēlies 2 baitu prefiksu. 2026. gada 13. oktobrī [MeshCore Analyzer](https://meshcore-analyzer.eu/)
+konstatēja, ka Eiropā katrs 1 baita prefikss atkārtojas. Ceļa jaucējkoda izmērs ir
+sūtītāja iestatījums. Tas nosaka, cik baitu no katra prefiksa nonāk ceļā; skat. [CLI komandas](/guides/cli/).

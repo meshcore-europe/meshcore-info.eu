@@ -5,29 +5,29 @@ description: 'De Paketfilter vun der DMC-Repeater-Firmware: wat e verwerft, fäe
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b07d39a8'
-  seeded: '2026-11-02'
+  source_hash: '55824168'
+  seeded: '2026-12-13'
   fields: {title: '20a3ef1f', lead: 'd948682d', description: 'a8c57a9f'}
-  sections: ['d06c9ddd', 'b1d9a8d1', '2dd3448d', 'ee64176e', 'a3cb880e', '09b568f0', 'a1a4fb68', '95fe64ae', 'dbac19c3', '05123b18', '3fa1bb28', 'e98b2285']
-  blocks: ['b6231504', 'c66e4d9a', 'c0502fb4', 'fa699506', 'f7008037', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '119fc5b9', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', 'f553d783', '1a83fda3', 'b6f87585', '64e2bbfa', 'dc79ca3a', '6ed9acff', 'd3701ccc', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', 'c7b214c1', 'e8da9f3e', '0742c6c4', '7f2f59ae', '2789fc6d', 'ae920329', '7dd6f173', 'e1ca9ac7', 'ac11c47b', 'ec7913ae']
+  sections: ['fe2409ef', '70a2e770', '2dd3448d', '05a62d20', 'a3cb880e', '09b568f0', 'a1a4fb68', '2895401e', 'e4a21f52', '0e401ce5', '7a1ae9b4', '7808ed96']
+  blocks: ['1731966e', 'e01bba5d', 'c0502fb4', 'fa699506', 'efb8021c', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '9556c44f', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', '6684b55e', 'b0047a6f', '1a83fda3', 'b6f87585', '64e2bbfa', '27ce4437', '18957994', '90b74594', '61f2e253', '6ed9acff', '8a076465', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', '0ac58cac', 'e8da9f3e', '902534f1', '55086c8e', 'affc1090', 'b082701f', 'ae920329', '7dd6f173', 'e1ca9ac7', 'a625650b', 'ec7913ae']
 ---
 
-E Repeater (en Node, deen Noriichte weiderschéckt) widderhëlt alles, wat en héiert.
-Op engem volle Mesh ass och Knascht dobäi. E Bot postt all Minutt. En Node
-schéckt all puer Minutten erëm säin Advert, de Gruss, duerch deen anerer e
-fannen. Et kommen Noriichten un, déi duerch d'halleft Land gereest sinn. All
-Widderhuelung hëlt jidderengem ronderëm dech Airtime ewech. Mam Paketfilter
-verwerft däi Repeater dësen Traffic, amplaz e weiderzeschécken. Fir als éischt
-erauszefannen, wat däi Mesh iwwerschwemmt, a wat nieft dem Filter hëlleft, kuck
-[De Mesh robust maachen](/guides/resilient/).
+En Repeater (en Node, dee Messagen weiderschéckt) widderhëlt alles, wat en héiert.
+Op engem Mesh mat vill Traffic ass do och Dreck derbäi. E Bot postt all Minutt. En Node
+schéckt säin Advert, d'Hallo, mat deem anerer e fannen, all puer Minutten nei.
+Et komme Messagen un, déi duerch d'halleft Land gereest sinn. All Widderhuelung
+hëlt jidderengem ronderëm dech Sendezäit. Mam Paketfilter léisst däi Repeater dësen
+Traffic falen, amplaz e weiderzeschécken. Fir als éischt erauszefannen, wat däi Mesh
+iwwerflut, a wat nieft dem Filter hëlleft, kuck
+[Maach de Mesh robust](/guides/resilient/).
 
 {{< callout type="warning" >}}
-De Paketfilter gehéiert zur **DMC-Repeater-Firmware**, dem Repeater-Build vun
-[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Standard-MeshCore
-huet kee Paketfilter. Et huet `region denyf *` an `set flood.max.unscoped`, op
-der Säit [CLI-Befeeler](/guides/cli/). Dëse Guide baséiert um 1.18.0-Dev-Build
-`ecfb2d4` vum 19. Oktober 2026. De stabille 1.17.1-Build huet nëmmen d'Filtere
-fir Hops, Rate, Kanal, Hash a futtis Paketen. En huet och keen Dry-run.
+De Paketfilter ass Deel vun der **DMC-Repeater-Firmware**, dem Repeater-Build
+vun [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Standard-MeshCore
+huet kee Paketfilter. Et huet `region denyf *` an `set flood.max.unscoped`,
+op der Säit [CLI-Befeeler](/guides/cli/). Dëse Guide baséiert op dem
+1.19.0.1-Dev-Build vum 5. Dezember 2026 (`99e4f96`). De stabile Build 1.19.0
+huet kee `filter snr`, kee `filter allow` a keng privat Kanäl op der Watchlëscht.
 {{< /callout >}}
 
 ## Wat de Filter mécht {#what}
@@ -38,16 +38,17 @@ an och Paketen, déi op enger bekannter Route bei een Node ginn. Direkt Noriicht
 an Ufroe vun an un deng eege Kontakter ginn och duerch. De Filter kann dës Saache
 verwerfen:
 
-- Paketen, déi schonn esou vill Repeater (Hops) passéiert hunn, wéi s du pro
-  Pakettyp erlaabs;
-- méi Pakete vun engem Typ pro Minutt, wéi s du erlaabs;
-- en Advert vun engem Node, deen an de leschte Stonne schonn en Advert
-  geschéckt huet;
-- Noriichten op engem Kanal, deen s du spärs;
-- alles, wat duerch ee Repeater komm ass, deen s du spärs;
-- Gruppennoriichte vun engem Sender oder mat engem Wuert, oder nëmmen een Deel
-  dovun;
-- Gruppennoriichten, déi futtis oder méi al sinn, wéi s du erlaabs.
+- Paketen, déi schonn duerch esou vill Repeateren (Hops) gaange sinn, wéi
+  du pro Pakettyp erlaabs;
+- méi Pakete vun engem Typ pro Minutt, wéi du erlaabs;
+- en Advert vun engem Node, deen an de leschte Stonnen schonn een geschéckt huet;
+- Floods, déi en esou schwaach héiert, datt se net zielen;
+- Messagen op engem Kanal, deen du blockéiers;
+- alles, wat duerch ee Repeater komm ass, deen du blockéiers;
+- Gruppemessage vun engem Sender oder mat engem Wuert oder Muster, oder nëmmen
+  en Deel dovun;
+- Gruppemessagen, déi futti sinn oder méi wäit zréck oder no vir datéiert
+  sinn, wéi du erlaabs.
 
 De Filter ass **aus**, bis s du en unschalts. Du stells e mat Befeeler an. Tipp
 se iwwer USB an der [serieller Konsol](/firmware/console/) op dësem Site. Oder
@@ -62,8 +63,8 @@ vun [MQTT op dengem Observer](/guides/mqtt/) huet dee selwechte Filter.
 
 ## Als éischt testen {#dryrun}
 
-Am Dry-run zielt de Filter all Paket, deen e géif verwerfen, mä e schéckt en
-trotzdeem weider. Sou kanns du eng Astellung ofstëmmen, ier se eppes verwerft:
+Am Dry-Run zielt de Filter all Paket, dat en ewechgeheie géif, mee e schéckt et trotzdem weider.
+Test eng Astellung esou, ier se eppes ewechgeheit:
 
 ```text
 filter on
@@ -126,9 +127,14 @@ Firmware setzt hei och `filter hash 2`. Dës Säit léisst dat ewech (firwat, st
 filter channel add #bot
 ```
 
-Däi Repeater héiert de Kanal weider. E schéckt en awer net méi un aner Repeater
-a Companions (d'Noden, vun deenen aus d'Leit Noriichte schécken) weider. Bis zu
-16 Kanäl.
+Däi Repeater héiert de Kanal nach ëmmer. E gëtt en net méi un aner
+Repeateren a Companions weider (d'Noden, vun deenen d'Leit Messagë schécken). Bis zu 16 Kanäl.
+E Kanalnumm fänkt mat `#` un, oder en heescht `Public`.
+
+Kanäl deele sech en Hash vun 1 Byte. Dofir huet ongeféier 1 Kanal vun 256 deeselwechten
+Hash wéi `#bot`. De Filter kontrolléiert och de Kanalschlëssel, dofir kommen déi aner
+Kanäl weider duerch. `filter channel add hash #bot` spärt nëmmen no dem Hash.
+Esou verwerft en och déi aner Kanäl.
 
 ### Ee Sender bremsen {#sender}
 
@@ -139,15 +145,24 @@ filter watch add #test
 filter sender add Bob 60
 ```
 
-Dem Bob seng Noriichten um Public-Kanal an op `#test` ginn elo eemol d'Minutt
-duerch. De Rescht verwerft de Filter. De Filter vergläicht den Numm an der
-Noriicht, dofir kënnt e Sender laanscht, deen en aneren Numm hëlt.
+Dem Bob seng Messagen um Public-Kanal an op `#test` ginn elo eemol d'Minutt duerch.
+De Rescht gëtt verworf. De Filter vergläicht den Numm an der Message. Wann
+e Sender säin Numm ännert, kënnt hien also laanscht de Filter.
+
+Eng Regel, déi ze vill erfaasst, wéi `filter sender add *` fir jiddereen,
+kann een eenzege Sender dovun ausnamen:
+
+```text
+filter allow add PA1XYZ Public
+```
+
+PA1XYZ kënnt elo um Public-Kanal laanscht all Sender- an Textregel. Bis zu 8 Ausnamen.
+Looss de Kanal ewech, da gëllt d'Ausnam fir all Kanal, deen d'Regele liesen.
 
 ### Ee Repeater virdrun op der Route spären {#path}
 
-Wann de Knascht iwwer ee Repeater erakënnt, spär säi Prefix: den éischten Deel
-vu senger ID, hexadezimal (Hex) geschriwwen. Dofir brauchs du den 1.18-Dev-Build.
-1.17.1 huet kee Path-Filter.
+Wann den Dreck iwwer ee Repeater erakënnt, spär säi Präfix: den éischten
+Deel vu senger ID, hexadezimal geschriwwen (Hex).
 
 ```text
 filter path add a1b2
@@ -174,37 +189,40 @@ mat den Nimm vun der Firmware, wéi `TXT_MSG` a `GRP_TXT`:
 | `04` | Advert | `10` | Multipart |
 | `05` | Gruppennoriicht | `11` | Kontroll |
 
-| Befehl | Wat e mécht | Ufankswäert |
+| Befeel | Wat e mécht | Ufanksastellung |
 | --- | --- | --- |
 | `filter on` / `filter off` | Schalt de Filter un oder aus. | aus |
-| `filter dryrun on` / `off` | Zielt, wat verworf gëtt, mä schéckt alles weider. | aus |
-| `filter hops <type> <max>` | Verwerft en Typ, deen schonn esou vill Repeater passéiert huet, 0 bis 64. | 32 fir Gruppennoriichten, 8 fir de Rescht |
-| `filter rate <type> <limit> <secs> [soft]` | Schéckt héchstens `limit` vun engem Typ pro `secs` weider. Mat `soft` geet d'Weiderschécken tëscht `soft` a `limit` lues zeréck. `0` schalt d'Limit aus. | 20 pro 60 s fir direkt a Gruppennoriichten, 10 fir Adverten, 5 fir de Rescht |
-| `filter advert <hours>` | Schéckt den Advert vun all Node eemol pro esou vill Stonne weider, bis zu 720. | 0 (aus) |
-| `filter channel add <#name>` | Schéckt e Kanal net méi weider. | keng |
-| `filter path add <hex>` | Verwerft alles, wat duerch e Repeater mat dësem Prefix komm ass, 2 bis 8 Hex-Zifferen. | keng |
-| `filter sender add <name> [secs] [prob]` | Verwerft Gruppennoriichte vun engem Sender, op Public an iwwerwaachte Kanäl. `Bot*` passt op all Numm, deen mat Bot ufänkt. | keng |
-| `filter text add <word> [secs] [prob]` | Verwerft Gruppennoriichten, an deenen e Wuert steet, op Public an iwwerwaachte Kanäl. `^word` passt nëmmen um Ufank. | keng |
-| `filter watch add <#name>` | Léisst d'Sender- an Textreegelen och dëse Kanal liesen, bis zu 4. Public liesen se ëmmer. | Public |
-| `filter malformed on` / `off` | Verwerft Public-Noriichten, déi eidel oder futtis sinn oder deenen hiren Datum méi wéi eng Woch dernieft läit (den Datumscheck waart, bis d'Auer gestallt ass). | aus |
-| `filter age <minutes>` / `off` | Verwerft Gruppennoriichten, déi méi al sinn wéi dëse Wäert, op Public an iwwerwaachte Kanäl, 1 bis 10080. | aus |
-| `filter hash <bytes>` | Verwerft Pakete mat enger Path-ID, déi méi kuerz ass wéi dëse Wäert, 1 bis 3. | 1 |
-| `filter reset` | Setzt all Astellung op hire Standardwäert zeréck. | |
+| `filter dryrun on` / `off` | Zielt, wat verworf géif ginn, mee schéckt alles weider. | aus |
+| `filter hops <type> <max>` | Verwerft en Typ, deen schonn duerch esou vill Repeateren gaangen ass, 0 bis 64. | 32 fir Gruppennoriichten, 8 fir de Rescht |
+| `filter rate <type> <limit> <secs> [soft]` | Léisst héchstens `limit` vun engem Typ pro `secs` duerch. Mat `soft` léisst en tëscht `soft` a `limit` lues ëmmer manner duerch. `0` schalt d'Limit aus. | 20 pro 60 s fir Direktmessagen a Gruppennoriichten, 10 fir Adverten, 5 fir de Rescht |
+| `filter advert <hours>` | Léisst den Advert vun all Node eemol pro esou vill Stonnen duerch, bis 720. `filter advert clear` vergësst, wéi eng Noden schonn duerchkomm sinn. | 0 (aus) |
+| `filter snr <dB>` / `off` | Schéckt kee Flood weider, deen ënner dësem Signal-Rausch-Verhältnis ukënnt, -30 bis 20. | aus |
+| `filter channel add <#name>` | Schéckt e Kanal net méi weider. `filter channel add hash <#name>` spärt all Kanal mat deemselwechten Hash. | keen |
+| `filter path add <hex>` | Verwerft alles, wat duerch e Repeater mat dësem Prefix komm ass, 2 bis 8 Hex-Zifferen. | keen |
+| `filter sender add <name> [secs] [prob]` | Verwerft Gruppennoriichte vun engem Sender, op Public an op de Kanäl op der Watchlëscht. `Bot*` erfaasst all Numm, deen mat Bot ufänkt. | keen |
+| `filter text add <word> [secs] [prob]` | Verwerft Gruppennoriichten, déi e Wuert enthalen, op Public an op de Kanäl op der Watchlëscht. `^word` erfaasst et nëmmen um Ufank, `word$` nëmmen um Enn. | keen |
+| `filter allow add <sender> [channel]` | Léisst e Sender laanscht all Sender- an Textregel, bis zu 8. | keen |
+| `filter watch add <#name>` | Léisst d'Sender- an Textregelen och dëse Kanal liesen, bis zu 4. Public liesen se ëmmer. `filter watch add <name> <key>` setzt e private Kanal iwwer säi Schlëssel an Hex derbäi. | Public |
+| `filter malformed on` / `off` | Verwerft Public-Messagen, déi eidel oder futti sinn, oder ëm méi wéi eng Woch falsch datéiert (d'Kontroll vum Datum waart, bis d'Auer gestallt ass). | aus |
+| `filter age <minutes>` / `off` | Verwerft Gruppennoriichten, déi méi wäit zréck oder no vir datéiert sinn, op Public an op de Kanäl op der Watchlëscht, 1 bis 10080. | aus |
+| `filter hash <bytes>` | Verwerft Paketen, deenen hir Wee-ID méi kuerz ass wéi dat, 1 bis 3. | 1 |
+| `filter reset` | Setzt all Astellung op hire Standardwäert zréck. | |
 
 All `add` huet e `remove` an e `list`, wéi `filter channel remove #bot`. A Sender- an Textreegele léisst `secs` eng Noriicht pro esou vill Sekonnen duerch. `prob`
 wennt d'Reegel nëmmen op dësen Undeel vun den Treffer un, 1 bis 100. Bis zu 8
 Sender- an 8 Textreegelen. Bei Nimm a Wierder zielt d'Grouss- a Klengschreiwung.
 En Numm huet bis zu 15 Zeechen, e Wuert bis zu 23.
 
-Zwou Astellunge verwerfe méi, wéi s du vläicht erwaars:
+En Numm oder e Wuert kann e Muster sinn. `[0-9]` erfaasst eng Zifer. `{2,4}` widderhëlt dat, wat virdru steet, 2 bis 4 Mol. `a|b` erfaasst dat eent oder dat anert. `.{0,6}` erfaasst bis zu 6 beléiweg Zeechen. Esou fänkt `Bot[0-9]{2,4}` Bot12, Bot123 a Bot1234. E Muster kann keen Espace enthalen: de Repeater deelt e Befeel bei all Espace op. Benotz `.{1}` fir een, wéi bei `buy.{1}now`.
 
-- `filter hash 2` verwerft bal den ganzen Traffic. Node schécken standardméisseg
-  Path-IDe vun 1 Byte.
-- `filter age` verléisst sech op d'Auer vun dengem Repeater. Stell se mat
-  `clock sync` aus der App, kontrolléier se mat `clock`, a fänk mat vill Spillraum
-  un: `filter age 60`.
+Dës Astellunge verwerfe méi, wéi s du vläicht erwaarts:
 
-All Astellung bleift no engem Reboot erhalen.
+- `filter hash 2` verwerft bal de ganzen Traffic. Noden schécken standardméisseg Wee-IDe vun 1 Byte.
+- `filter age` vertraut der Auer vun dengem Repeater. Stell se an der App mat `clock sync`,
+  kontrolléier se mat `clock` a fänk grosszügeg un: `filter age 60`. E Repeater, deen s du
+  net erreechs, kann mat `clock mesh on` seng Zäit aus den Adverten huelen, déi en héiert.
+
+All Astellung bleift no engem Neistart erhalen.
 
 ## Wat e verworf huet {#stats}
 
@@ -214,11 +232,11 @@ All Astellung bleift no engem Reboot erhalen.
 > Filter on: Blocked [ Hops: 3 | Rate: 12 | Channel: 1 | Hash: 0 | Malformed: 2 ]
 ```
 
-`filter stats <topic>` weist d'Detailer fir eng Astellung. D'Theme sinn `hops`,
-`rate`, `channel`, `hash`, `malformed`, `advert`, `path`, `sender`, `text` an
-`age`. `filter stats top` weist den éischte Byte vun den Node-IDen hannert de
-meeschte verworfene Paketen. Vill Noden deelen dëse Byte. `filter stats air`
-weist d'Airtime, déi däi Repeater gespuert huet, well en dës Paketen net
-weidergeschéckt huet.
+`filter stats <topic>` weist d'Detailer fir eng Astellung. D'Themen sinn
+`hops`, `rate`, `channel`, `hash`, `malformed`, `advert`, `snr`, `path`,
+`sender`, `text`, `allow` an `age`. `filter stats top` weist den éischte Byte vun den Node-IDen,
+op déi déi meeschte verworfe Pakete zréckginn. Vill Noden deelen dee Byte.
+`filter stats air` weist d'Sendezäit, déi däi Repeater gespuert huet, well en dës
+Paketen net weidergeschéckt huet.
 
 D'Zieler fänken no engem Reboot an no `clear stats` erëm bei 0 un.

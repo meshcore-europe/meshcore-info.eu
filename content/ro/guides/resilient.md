@@ -5,11 +5,11 @@ description: 'Flood și spam într-o rețea mesh MeshCore: cum recunoști fiecar
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '500188ff'
-  seeded: '2026-10-31'
+  source_hash: 'f3424fe8'
+  seeded: '2026-12-13'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', '133c764a', 'a3bb5172', 'f4cc9cad', 'ace7b1ee', '89651002', 'f4dfdf59', '764c832c', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', 'e862fb9b', '0046b51f', '25f34d1d', 'c3c3ea52', '853a0f1d', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'fb79c493', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', '537d0930', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', 'ace7b1ee', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
 ---
 
 Mesajele ajung târziu sau deloc? Public se umple de mesaje inutile? Acesta
@@ -31,24 +31,24 @@ deja un flood într-o rețea mesh reală.
 
 {{< callout type="warning" >}}
 Unele setări de pe această pagină au nevoie de firmware-ul DMC. **MeshCore**
-1.18.0 standard are regiuni, limitele de salturi `flood.max.*`, detectarea
-buclelor și ciclul de funcționare. Filtrul de pachete, regulile cu care
-repetorul tău elimină mesajele inutile, vine cu **firmware-ul DMC** de la
+1.19.0 standard are regiuni, limitele de salturi `flood.max.*`, detectarea
+buclelor și ciclul de funcționare. Filtrul de pachete, regulile prin care
+repetorul tău elimină pachetele inutile, vine cu **firmware-ul DMC** de la
 [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). La fel și
-limitarea după ciclul de funcționare și filtrul din companion. Această
-pagină urmează versiunea de dezvoltare DMC 1.18.0 `ecfb2d4` din 19 octombrie
-2026. Pagina despre [filtrul de pachete](/guides/filter/#firmware) îți spune
-de unde o iei.
+limitarea după ciclul de funcționare și filtrul pentru companion. Această
+pagină urmează versiunea de dezvoltare DMC 1.19.0.1 din 5 decembrie 2026
+(`99e4f96`). Pagina despre [filtrul de pachete](/guides/filter/#firmware) îți
+spune de unde îl descarci.
 {{< /callout >}}
 
 | Ce vezi | Ce este | Ce ajută |
 | --- | --- | --- |
-| Cereri către repetoare de la un singur nod, zi și noapte, și o rețea mesh lentă zile la rând | O automatizare de casă sau un bot care cere prea des starea repetoarelor | `filter on`. Filtrul de pachete lasă apoi să treacă 5 cereri pe minut. Anunță proprietarul. |
-| Același tip de mesaj pe un canal, în fiecare minut | Un bot care postează prea des | [Blochează canalul](/guides/filter/#channel) sau [încetinește expeditorul](/guides/filter/#sender). Anunță proprietarul. |
-| Mesaje ilizibile pe Public și pe alte canale | Un nod cu firmware defect sau cu setări radio greșite | `filter malformed on` le elimină pe Public. Anunță proprietarul. |
-| Anunțul aceluiași nod la câteva minute | Un nod setat să trimită anunțuri prea des | `filter advert 24` lasă să treacă anunțul fiecărui nod o dată pe zi. `set flood.max.advert 3` ține anunțurile în limita a 3 salturi. |
-| Mesaje de departe, cu regiuni care nu sunt de aici | O punte care leagă rețele mesh prin internet | `set flood.max.unscoped 1` și pune repetorul doar în [regiunile pe care le deservește](/guides/settings/#traffic). |
-| Același mesaj trece iar și iar, cu ID-ul repetorului tău de mai multe ori în rută | Un repetor care modifică pachetele și le transmite mai departe, așa că ele circulă în buclă | Detectarea buclelor rulează implicit pe `minimal`. `set loop.detect moderate` elimină mai repede o buclă. |
+| Cereri către repetoare de la un singur nod, zi și noapte, și o rețea mesh care rămâne lentă zile întregi | Un sistem de automatizare a casei sau un bot care cere prea des starea repetoarelor | `filter on`. Filtrul de pachete lasă apoi să treacă 5 cereri pe minut. Anunță-l pe proprietar. |
+| Același fel de mesaj pe un canal, în fiecare minut | Un bot care postează prea des | [Blochează canalul](/guides/filter/#channel) sau [încetinește expeditorul](/guides/filter/#sender). Anunță-l pe proprietar. |
+| Mesaje ilizibile pe Public și pe alte canale | Un nod cu firmware defect sau cu setări radio greșite | `filter malformed on` le elimină pe Public. Anunță-l pe proprietar. |
+| Anunțul unui nod la fiecare câteva minute | Un nod setat să trimită anunțuri prea des | `filter advert 24` lasă să treacă anunțul fiecărui nod o dată pe zi. `set flood.max.advert 3` ține anunțurile în limita a 3 salturi. |
+| Mesaje de departe, cu regiuni care nu sunt de aici | O punte care leagă rețele mesh prin internet | `set flood.max.unscoped 1` și pune repetorul tău doar în [regiunile pe care le deservește](/guides/settings/#traffic). |
+| Același mesaj trece iar și iar, cu ID-ul repetorului tău de mai multe ori în rută | Un repetor care modifică pachetele și le transmite mai departe, așa că ele circulă în buclă | Detectarea buclelor funcționează implicit la nivelul `minimal`. `set loop.detect moderate` elimină o buclă mai devreme. |
 
 ## Flood intenționat {#purpose}
 
@@ -59,12 +59,12 @@ regulă singură nu oprește floodul.
 | Ce vezi | Ce este | Ce ajută |
 | --- | --- | --- |
 | Multe noduri noi cu nume aleatorii, fiecare cu o cheie nouă | Anunțuri false | `filter rate 04 5 60` lasă să treacă 5 anunțuri pe minut. `filter advert` nu ajută: fiecare anunț vine de la o [cheie nouă](#forged). |
-| Mesaje cu text ilizibil de la expeditori inventați, adesea datate cu peste un an în urmă | Spam pe canal | `filter malformed on` le elimină pe Public. `filter age 60` le elimină pe cele cu dată veche pe Public și pe [canalele urmărite](/guides/filter/#settings). |
-| Până la 200 de mesaje directe pe minut către noduri care nu există, fără confirmări înapoi | Un flood de mesaje directe | `filter rate 02 5 60`. Aplicația ta nu arată aceste mesaje. Un observer le vede. |
-| Rafale de cereri de la un nod către zeci de alte noduri | Spam de cereri | Cu `filter on`, filtrul de pachete lasă să treacă 5 cereri pe minut. |
-| Un mesaj revine după 10 până la 20 de minute, cu aproape aceeași rută | Replay: o copie trimisă din nou | Un repetor ține minte ultimele 160 de pachete văzute, așa că într-o rețea mesh aglomerată o copie ulterioară trece din nou. `filter age` elimină un mesaj de grup mai vechi decât permiți. |
-| Mesaje de pe Public retrimise sub un expeditor inventat, uneori cu o dată veche | Spam de ecou | `filter age 60`. `filter malformed on` elimină și o dată decalată cu peste o săptămână. |
-| Un mesaj la câteva secunde pe mai multe canale, de fiecare dată de la un nume nou, cu întrebări obișnuite | Un val de boți | `filter rate 05 10 60` și [blochează canalele](/guides/filter/#channel) pe care zona ta nu le folosește. Fiecare nume e nou, așa că [regulile pentru expeditor](#forged) îl ratează. |
+| Mesaje cu text ilizibil de la expeditori inventați, adesea datate cu mai mult de un an în urmă | Spam pe canale | `filter malformed on` le elimină de pe Public. `filter age 60` elimină de pe Public și de pe [canalele urmărite](/guides/filter/#settings) mesajele cu dată veche, precum și pe cele datate în viitor. |
+| Până la 200 de mesaje directe pe minut către noduri care nu există, fără nicio confirmare de primire | Un flood de mesaje directe | `filter rate 02 5 60`. Aplicația ta nu arată aceste mesaje, dar un observator le arată. |
+| Rafale de cereri de la un singur nod către zeci de alte noduri | Spam de cereri | Cu `filter on`, filtrul de pachete lasă să treacă 5 cereri pe minut. |
+| Un mesaj revine după 10 până la 20 de minute, cu aproape aceeași rută | Replay: o copie trimisă din nou | Un repetor ține minte ultimele 160 de pachete văzute, așa că într-un mesh aglomerat o copie ulterioară trece din nou. `filter age` elimină un mesaj de grup mai vechi decât permiți tu. |
+| Mesaje de pe Public trimise din nou sub un expeditor inventat, uneori cu o dată veche | Spam ecou | `filter age 60`. `filter malformed on` elimină și mesajele cu data decalată cu mai mult de o săptămână. |
+| Un mesaj la câteva secunde pe mai multe canale, de fiecare dată de la un nume nou, cu întrebări obișnuite | Un val de boți | `filter rate 05 10 60` și [blochează canalele](/guides/filter/#channel) pe care zona ta nu le folosește. Fiecare nume e nou, așa că [regulile pentru expeditori](#forged) nu îl prind. |
 
 ## Ce a funcționat {#worked}
 
@@ -106,7 +106,7 @@ funcționeze.
 
 ## Setări pentru orice flood {#always}
 
-Acestea funcționează indiferent ce flood lovește rețeaua mesh:
+Acestea ajută, indiferent ce produce floodul în rețeaua mesh:
 
 - **Ciclul de funcționare la 10%.** Așa, repetorul tău nu emite niciodată
   mai mult decât permite legea, orice ar intra. [Ghidul
@@ -141,8 +141,11 @@ get dc.gate.status
 
 {{< dc-gate >}}
 
-Ce elimină nu apare în `filter stats`. Când repetorul e din nou liniștit,
-regiunile revin, începând cu cea mai interioară.
+Ce aruncă nu apare în `filter stats`. Când repetorul se liniștește din nou,
+regiunile revin, începând cu cea mai interioară. Revenirea începe sub 25%:
+pragul de 35% minus o marjă de 10. Le schimbi cu `set dc.gate.thresh` și
+`set dc.gate.hyst`. Ține marja sub prag, altfel regiunile nu mai revin
+niciodată. Pe o sub-bandă de 1%, un prag de 10 până la 15 e mai potrivit.
 
 ## Vezi un flood {#see}
 
@@ -160,6 +163,9 @@ a trecut prin cele mai puține repetoare reale, deci a fost auzită cel mai
 aproape de expeditor.
 
 {{< copies >}}
+
+În Țările de Jos, [MC Spam Detector](https://mc-spamdetector.nl/) arată
+dacă un flood are loc acum și le enumeră pe cele anterioare.
 
 Pe propriul repetor, `filter stats` arată ce a eliminat filtrul de pachete.
 `filter stats top` arată primul octet al ID-urilor de nod din spatele celor

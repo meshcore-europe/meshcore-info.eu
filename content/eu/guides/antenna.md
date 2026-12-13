@@ -1,16 +1,16 @@
 ---
 title: Antenen gida
 lead: Ondo muntatutako antena egokiarekin urrunago iristen zara potentzia gehiagorekin baino. Egiaztatu companion gailuaren antena, eta gero aukeratu, konektatu eta muntatu errepikagailu baterako antena.
-description: 'Aukeratu eta muntatu MeshCore antena bat 868 MHz-erako: companion gailuaren whip antena egiaztatzea, antena motak eta irabazia, konektoreak, kablearen galera metro bakoitzean, iragazkiak, muntaketa eta irabaziak legezko mugan duen eragina.'
+description: 'Aukeratu eta muntatu MeshCore antena bat 868 MHz-erako: egiaztatu companion baten antena zuzena, antena motak eta irabazia, konektoreak, kablearen galera metroko, iragazkiak, muntaketa eta irabaziak muga legalean nola zenbatzen duen.'
 eyebrow: Companion eta errepikagailua · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-13'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 Altuerak, ondo doitutako antenak eta kable laburrak irismen handiagoa ematen dute
@@ -25,9 +25,7 @@ Konektatu antena irratia piztu aurretik. Antenarik gabe transmititzen duen LoRa
 irrati batek bere txipa honda dezake.
 {{< /callout >}}
 
-Plakarekin batera etorri den antena nahikoa da. Konektatu, eutsi nodoari zutik eta
-hasi mezuak bidaltzen. Companion gailuan antena hobea jarrita gutxi irabazten duzu.
-Irismenean dagoen errepikagailu batekin asko irabazten duzu.
+Zure plakarekin datorren antenak balio du. Konektatu antena, jarri nodoa zutik eta hasi mezuak bidaltzen. Companion batean antena hobe batek gutxi hobetzen du; irismenean dagoen errepikagailu batek asko hobetzen du.
 
 Erosi aparteko whip antena bat soilik datorrena hautsita badago edo falta bada.
 868 MHz-erako saltzen diren whip antena batzuk ez daude maiztasun horretara doituta.
@@ -66,9 +64,9 @@ aurretik.
 ## Irabazia eta sorta {#gain}
 
 Irabaziak ez du potentziarik gehitzen. Gora eta behera joango litzatekeen seinalea
-horizontean zehar bidaltzen du. Linterna bat fokatzea bezala da: pila bera, sorta
-luzeagoa eta estuagoa. Fabrikatzaile bereko dipolo batek eta kolineal batek
-hori erakusten dute:
+hartu eta horizontean zehar bidaltzen du. Fokua estutzen diozun linterna bat bezala:
+bateria bera, izpi luzeagoa eta estuagoa. Fabrikatzaile bereko dipolo batek eta
+kolineal batek erakusten dute hori:
 
 | Antena | Irabazia | Sorta-zabalera bertikala |
 |---|---|---|
@@ -87,16 +85,15 @@ Teilatu batean sorta laua nahi duzu. Nodoetatik oso gora dagoen muino batean,
 Yagi batekin are nabarmenagoa da: 16.6 dBi, 23 gradu altu eta 25 gradu zabal den sorta
 batean (Amphenol Procom 7176870), eta ezer ere ez alboetara.
 
-Irabazia erreferentzia baten aldean neurtzen da. dBi unitateak norabide guztietan
-berdin igortzen duen antena ideal batekin alderatzen du. dBd unitateak uhin-erdiko
-dipolo batekin alderatzen du, eta dipolo horrek berak 2.15 dBi ditu: antenarik
-sinpleenak ere ez du ezer igortzen zuzen gora edo behera. Dipolo luzeago batek,
-1.25 uhin-luzerakoak, 5.2 dBi lortzen ditu. Kolineal batek, berriz, uhin-erdiko
-elementuak bata bestearen gainean pilatzen ditu: zenbat eta gehiago pilatu, orduan eta
-irabazi handiagoa. Estutu seinale bera espazioaren erdian, eta han bi aldiz indartsuagoa
-da: 3 dB. Laurden batean, 4 aldiz indartsuagoa: 6 dB. Fabrikatzaileek
-irabazia dBi-tan ematen dute. Legezko muga dBd-tan neurtzen da, ikus
-[Legezko mugaren barruan](#legal).
+Irabazia erreferentzia batekiko neurtzen da. dBi-k norabide guztietara berdin igortzen
+duen antena ideal batekin alderatzen du. dBd-k uhin-erdiko dipolo batekin alderatzen du,
+eta dipolo horrek berak 2.15 dBi ditu: antena sinpleenak ere ez du ezer igortzen zuzenean
+gora edo behera. Dipolo luzeago batek, 1.25 uhin-luzerakoak, 5.2 dBi lortzen ditu.
+Antena kolineal batek, aldiz, uhin-erdiko elementuak pilatzen ditu bata bestearen gainean:
+zenbat eta gehiago pilatu, orduan eta irabazi handiagoa. Seinale bera espazioaren
+erdi batean biltzen baduzu, han bi aldiz indartsuagoa da: 3 dB. Laurden batean, 4 aldiz
+indartsuagoa: 6 dB. Fabrikatzaileek dBi-tan ematen dute irabazia. Lege-mugak dBd-tan
+neurtzen du, ikusi [Lege-mugaren barruan](#legal).
 
 ### Zein irabazi zure kokapenerako {#choose-gain}
 
@@ -125,12 +122,11 @@ irabazi txikia da egokiena.
 
 ## Zergatik bertikalean {#vertical}
 
-Antenek elkar hobekien entzuten dute norabide berean jarrita daudenean. Galera haien
-arteko angeluarekin hazten da: 45 graduk 3 dB kentzen dituzte, zure seinalearen erdia.
-90 gradutan, antena etzan bat zutik dagoen baten aurrean, teorian ez da ezer iristen.
-Sarea zutik dago, beraz zure antenak ere zutik egon behar du. Hau mahai gaineko
-companion gailuari ere badagokio: etzanda jartzen baduzu, inguruko nodo guztiek
-gutxiago entzuten dute.
+Antenek hobekien elkarri entzuten diote norabide berean daudenean. Galera haien arteko angeluarekin batera handitzen
+da: 45 gradutan 3 dB galtzen dituzu, zure seinalearen erdia. 90 gradutan, antena etzan bat zutik dagoen
+baten aurrean, teorian ez da ezer iristen. Mesh sarea zutik dago, beraz zure antenak ere zutik egon behar du.
+Gauza bera gertatzen da mahai gaineko companion batekin: etzanda jartzen baduzu, inguruko nodo guztiek
+gutxiago entzuten zaituzte.
 
 ## Konektoreak {#connectors}
 
@@ -194,22 +190,22 @@ aurrezarpenaren maiztasuna barne hartu behar du.
 
 ## Muntaketa {#mounting}
 
-- **Teilatuaren ertzetik gora.** Antenak bista garbia behar du estaltzen duen
-  norabide bakoitzean. Inguruko teilatuak baino metro gutxi batzuk gorago jartzeak ere
-  laguntzen du. Errepikagailuen gidako [Aukeratu kokapena](/repeater-guide/#site)
-  atalak bista nola egiaztatu erakusten du.
-- **Metaletik urrun.** Antenaren ondoko kanalek, mastek, beste antenek eta metalezko
-  teilatuek haren irradiazio-eredua eta doikuntza aldatzen dituzte. Muntatu mastaren
-  goialdean, ez ondoan.
-- **Zutik.** Erabili burbuila-maila; ikus [Zergatik bertikalean](#vertical).
-- **Tanta-begizta.** Utzi kablea konektorearen azpitik zintzilik gora edo barrura joan
-  aurretik. Horrela ura tantaka erortzen da, junturara isuri beharrean.
-- **Zigilatu kanpoko konektore guztiak.** Konektoreko urak galera handitzen du eta
+- **Teilatuaren ertzaren gainetik.** Antenak ikuspegi garbia behar du estaltzen duen
+  norabide guztietara. Inguruko teilatuak baino metro gutxi batzuk gorago egoteak ere laguntzen du.
+  Errepikagailuaren gidako [Aukeratu kokapena](/repeater-guide/#site) atalak erakusten du
+  ikuspegia nola egiaztatu.
+- **Metaletik urrun.** Antenaren ondoko euri-zorrotek, mastek, beste antenek eta
+  metalezko teilatuek haren erradiazio-eredua eta doikuntza aldatzen dituzte. Muntatu mastaren
+  puntan, ez haren alboan.
+- **Zutik.** Erabili ur-maila bat; ikusi [Zergatik bertikalean](#vertical).
+- **Tanta-begizta.** Gora edo barrura joan aurretik, utzi kablea konektorearen azpitik
+  zintzilik. Horrela ura tantaka erortzen da, junturara isuri beharrean.
+- **Zigilatu kanpoko konektore guztiak.** Konektore bateko urak galera handitzen du eta
   pina herdoiltzen du. Zigilatu euriaren aurka eta egiaztatu zigilua urtero.
-- **Tximistak.** Teilatuko antena jomuga da. Kablean jarritako gas-deskargako
-  babesgailua gaintentsio batekin aktibatzen da eta lurrera bidaltzen du. Lurreratzeko,
-  jarraitu errepikagailuen gidako [Hardwarea](/repeater-guide/#hardware) atalari eta
-  zure tokiko arauei.
+- **Tximista.** Teilatuko antena bat jomuga da. Kablean dagoen gas-deskargako
+  babesgailua gainkarga batean aktibatzen da eta lurrera bideratzen du. Jarraitu
+  errepikagailuaren gidako [Hardwarea](/repeater-guide/#hardware) atalari eta lurreratzeari
+  buruzko zure tokiko arauei.
 
 ## Legezko mugaren barruan {#legal}
 

@@ -3,7 +3,7 @@
     "language": "lb",
     "name": "Lëtzebuergesch",
     "managed_by": "community",
-    "updated": "2026-11-30"
+    "updated": "2026-12-13"
   },
   "site_tagline": {
     "value": "Messagen ouni Netz, uechter Europa",
@@ -22,6 +22,12 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "f31fb882"
+  },
+  "meta_title.apps": {
+    "value": "MeshCore-App fir Android, iOS, PC a Web",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "609c8eb6"
   },
   "meta_title.community": {
     "value": "Lokal MeshCore-Gruppen an Europa",
@@ -88,6 +94,30 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "feefe939"
+  },
+  "meta_title.guides-room-server": {
+    "value": "MeshCore Room Server ariichten",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "61ddbf4f"
+  },
+  "meta_title.guides-without-a-repeater": {
+    "value": "MeshCore ouni Repeater, fir Gruppen",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "2ff4463d"
+  },
+  "meta_title.guides-host-a-repeater": {
+    "value": "E MeshCore-Repeater op dengem Gebai",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "9780bb5c"
+  },
+  "meta_title.found-a-repeater": {
+    "value": "E MeshCore-Repeater fonnt? Wat d'Këscht ass",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "2831d2f8"
   },
   "meta_title.guides-filter": {
     "value": "Paketfilter fir MeshCore-Repeater",
@@ -162,10 +192,10 @@
     "_source": "c9b8cb68"
   },
   "meta_title.support": {
-    "value": "MeshCore-Problemer léisen",
+    "value": "MeshCore-Hëllef: e Problem léisen, erausfannen wéi",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "2c54394c"
+    "_seeded": "2026-12-13",
+    "_source": "647a0ffc"
   },
   "meta_title.support-no-nodes": {
     "value": "MeshCore gesäit keng Nodes",
@@ -202,6 +232,36 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "c9f8e18b"
+  },
+  "meta_title.support-add-contact": {
+    "value": "Wéi du a MeshCore e Kontakt bäisetz",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "f7c11a64"
+  },
+  "meta_title.support-private-message": {
+    "value": "Wéi du a MeshCore eng privat Message schécks",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "b4e9f0cd"
+  },
+  "meta_title.support-reach-repeater": {
+    "value": "Wéi du dech mat engem MeshCore-Repeater verbënns",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "c2efe6be"
+  },
+  "meta_title.support-manage-repeater": {
+    "value": "Wéi du e MeshCore-Repeater vu wäitem konfiguréiers",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "fc729a49"
+  },
+  "meta_title.support-change-key": {
+    "value": "Wéi du däin ëffentleche Schlëssel a MeshCore änners",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "920c9aa7"
   },
   "site_description": {
     "value": "De Communautéits-Guide fir MeshCore an Europa: éischt Schrëtt, Hardware, lokal Gruppen, Ofdeckungskaarten a Repeateren. Net kommerziell an Open Source.",
@@ -1505,6 +1565,12 @@
     "_seeded": "2026-11-02",
     "_source": "c205924d"
   },
+  "project_cat_network": {
+    "value": "Netzwierk",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1744b964"
+  },
   "project_archived": {
     "value": "Archivéiert",
     "_ai": true,
@@ -2291,6 +2357,18 @@
     "_seeded": "2026-11-02",
     "_source": "0eab0a7c"
   },
+  "device.heltec-meshpocket-v2.notes": {
+    "value": "Eng Powerbank mat engem Node dran, déi däin Handy ouni Kabel oplued. Si huet GPS a leeft och als Repeater oder Room Server.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "03434691"
+  },
+  "device.heltec-rc52.notes": {
+    "value": "E klengt Board ouni Schierm an ouni Batterieuschloss. De Schierm an de GPS gëtt et als Erweiderungsboards.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "215ba513"
+  },
   "device.heltec-meshsolar.notes": {
     "value": "Platin fir e Solar-Repeater: hëlt eng bis véier Zellen an e Panneau vun 18 bis 24 V. GPS an e Schierm sinn Add-ons.",
     "_ai": true,
@@ -2465,6 +2543,18 @@
     "_seeded": "2026-11-21",
     "_source": "5f56d266"
   },
+  "community.nl-nodenet-amsterdam.desc": {
+    "value": "Waag Futurelab an d'Stad Amsterdam hunn e Mesh-Netzwierk fir Noutfäll getest, mat 30 Nodes, déi Awunner vun Amsterdam bei sech bedriwwen hunn. De Pilot ass vum Dezember 2025 bis Mee 2026 gelaf.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "f79fa147"
+  },
+  "community.nl-nodenet-rotterdam.desc": {
+    "value": "Waag Futurelab an d'Stad Rotterdam kucken, wien an der Regioun Rotterdam schonn mat Mesh-Netzwierker schafft, a wéi d'Stad bei engem Mesh-Netzwierk fir Noutfäll hëllefe kann. Leeft bis Enn 2026. D'Team erreechs du iwwer d'Projetssäit.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "a967038e"
+  },
   "community.be-radio-actief.desc": {
     "value": "Belsche Wiki an Discord, ugefaange vu Funkamateuren, déi MeshCore Enn 2025 an d'Belsch bruecht hunn. Deel vun enger méi grousser Radiohobby-Community.",
     "_ai": true,
@@ -2562,10 +2652,10 @@
     "_source": "d0895f3b"
   },
   "community.dk-meshcom-sonderjylland.desc": {
-    "value": "Dänesch Guiden iwwer den Ufank, Radio-Astellungen an Hardware, mat engem Baulog vun engem Solar-Repeater an engem Live-Analyzer.",
+    "value": "Dänesch Guiden zum Ufänken, zu Radio-Astellungen an Hardware, mat engem Baulog vun engem Solar-Repeater an engem Live-Analyser.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "77f2c22e"
+    "_seeded": "2026-12-13",
+    "_source": "ac280630"
   },
   "community.se-meshat.desc": {
     "value": "Schwedesche Treffpunkt fir Mesh-Netzwierker, mat engem Forum, Discord an engem Matrix-Raum. E bedreift MeshCore-MQTT- a Kaartendéngschter a behandelt och aner Mesh-Projeten.",
@@ -2718,10 +2808,10 @@
     "_source": "2a7d4602"
   },
   "community.de-ffnw.desc": {
-    "value": "Freifunk-Associatioun, déi zënter 2013 e Community-WiFi-Mesh an der Regioun Weser-Ems bedreift an elo och MeshCore-Repeater bedreift.",
+    "value": "Freifunk-Associatioun, déi zënter 2013 an der Weser-Ems-Regioun e Community-Wi-Fi-Mesh bedreift an elo och MeshCore-Repeater bedreift.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "6fd9acc0"
+    "_seeded": "2026-12-13",
+    "_source": "2063a98b"
   },
   "community.de-meshcore-dresden.desc": {
     "value": "Grupp, déi an ëm Dresden e MeshCore-Netz opbaut, mat enger Lëscht vun hire Regiounen a Kanäl.",
@@ -2819,6 +2909,18 @@
     "_seeded": "2026-11-30",
     "_source": "ef379b20"
   },
+  "community.de-the-maesh.desc": {
+    "value": "MeshCore-Community fir d'Regioun Stuttgart, ënnerstëtzt vu Freifunk Stuttgart, mat engem Starter-Guide, Repeater-Astellungen, dem Kanal #stuttgart an der Regioun de-bw-str.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "c22f5e0f"
+  },
+  "community.de-hessenmesh.desc": {
+    "value": "MeshCore-Netzwierk fir d'Land Hessen, fir Awunner, Rettungsdéngschter a Gemengen, mam Kanal #hessen.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "53406626"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Benotzergrupp fir Mesh-Radio am County Mayo.",
     "_ai": true,
@@ -2884,6 +2986,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "5357e7fd"
+  },
+  "community.es-madmesh.desc": {
+    "value": "MeshCore-Community fir Madrid an Zentralspuenien, mat Guiden fir d'Ariichten, Repeater-Astellungen an der Regioun es-centro. Hire Telegram-Grupp ass fir ganz Spuenien.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "6e9fca4b"
   },
   "community.es-nomadmesh.desc": {
     "value": "Communautéits-MeshCore-Netz an den Alpujarras.",
@@ -2952,16 +3060,16 @@
     "_source": "ade9ad40"
   },
   "map.cz-analyzer-backup.desc": {
-    "value": "Zweet CoreScope-Instanz fir dat tschechescht Netz, mat ongeféier esou ville Observeren wéi den Haaptanalyzer. Benotz se, wann den Haaptanalyzer net leeft.",
+    "value": "Zweet CoreScope-Instanz fir dat tschechescht Netzwierk, mat ongeféier sou vill Observeren wéi den Haaptanalyser. Benotz se, wann den Haaptanalyser net leeft.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "f789aae5"
+    "_seeded": "2026-12-13",
+    "_source": "9e4cf33d"
   },
   "map.cz-rfa-corescope.desc": {
-    "value": "Kleng CoreScope-Instanz mat e puer Observeren an engem Deel vun Tschechien. D'tschechesch Communautéit féiert se als Backup-Analyzer.",
+    "value": "Kleng CoreScope-Instanz mat e puer Observeren an engem Deel vun Tschechien. Déi tschechesch Community féiert se als Backup-Analyser.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "246c8232"
+    "_seeded": "2026-12-13",
+    "_source": "3e7e375c"
   },
   "map.cz-live-map.desc": {
     "value": "Live-Kaart vum tschechesche Netz, déi de Wee vun all Paket weist, soubal en ukënnt, mat Node-Aktivitéit, Statistiken a Siichtlinn.",
@@ -3210,10 +3318,10 @@
     "_source": "f3bb8a9a"
   },
   "project.meshcore-regions.desc": {
-    "value": "JSON-Katalog vu MeshCore-Regiounscoden aus der ganzer Welt, deen d'Communautéit ännere kann.",
+    "value": "JSON-Katalog vu MeshCore-Regiounscoden aus der ganzer Welt, deen d'Community beaarbechte kann.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "ea403726"
+    "_seeded": "2026-12-13",
+    "_source": "3e57d205"
   },
   "project.zephcore.desc": {
     "value": "Portage vu MeshCore vun Arduino op den Echtzäit-Betribssystem Zephyr.",
@@ -3456,10 +3564,10 @@
     "_source": "e955c5f7"
   },
   "project.local-meshcore-analyzer.desc": {
-    "value": "E Windows-Tool, dat sech mat dengem Companion-Radio verbënnt. Et weist, wéi eng Repeateren no bei dir wéi vill Traffic droen, no Regioun, Messagentyp a Kanal. Et fënnt och Paketen, déi an der Schleef lafen, a molt d'Routen op eng Kaart. D'Paketdate bleiwen op dengem Computer. Gratis fir privaten, net-kommerziellen Gebrauch.",
+    "value": "En Tool fir Windows a Linux, dat sech mat dengem Companion-Radio verbënnt a weist, wéi vill Traffic d'Repeater no bei dir droen, no Regioun, Messagentyp a Kanal. Et fënnt och Paketen, déi an der Schleef lafen, a weist Routen op enger Kaart. D'Paketdaten bleiwen op dengem Computer. Gratis fir privat, net-kommerziell Notzung.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "22799ea6"
+    "_seeded": "2026-12-13",
+    "_source": "3136dddf"
   },
   "project.lusofw.desc": {
     "value": "MeshCore-Firmware vun der Communautéit a Portugal, déi och a Brasilien a Galicien benotzt gëtt. Si baut op dem Standard-MeshCore op a bleift domat kompatibel. Si huet portugisesch Standardastellungen, zum Beispill Regiounen, déi no der Positioun vum Node gesat ginn.",
@@ -3473,11 +3581,23 @@
     "_seeded": "2026-11-30",
     "_source": "e451f2ca"
   },
-  "project.meshcore-ninja.desc": {
-    "value": "E Katalog vum MeshCore-Ökosystem: regional Netzer mat hire Funkastellungen, Geräter, Firmware-Builds a Software. Et huet och 3D-dréckbar Gehäuser an eng Lëscht vu Repeater-Befeeler.",
+  "project.dtis.desc": {
+    "value": "E Netzwierk vun 30 MeshCore-Repeater uechter Holland, 10 bis 208 m héich op Universitéiten, Héichschoulen a bei anere Partner. SkyLab installéiert se, mat Ënnerstëtzung vu SURF.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "7b521ff1"
+    "_seeded": "2026-12-13",
+    "_source": "18c5b4fe"
+  },
+  "project.meshcore-ninja.desc": {
+    "value": "E Katalog vum MeshCore-Ökosystem: regional Netzwierker mat hiren Radio-Astellungen, Apparater, Firmware-Builds a Software. Et gëtt och 3D-dréckbar Gehäuser an eng Lëscht vu Repeater-Commanden.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "7eca93b2"
+  },
+  "project.meshcore-fuota.desc": {
+    "value": "Aktualiséiert d'Firmware vu MeshCore-Repeater iwwer LoRa, duerch de Mesh selwer. D'Update reest als Patch mat engem ënnerschriwwene Manifest, an e Repeater geet zréck op seng al Firmware, wann déi nei 3 Mol beim Testboot feelt. Baséiert op MeshCore 1.18.0.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "3d638ad5"
   },
   "guides_group_start": {
     "value": "Däin éischten Node",
@@ -3576,10 +3696,10 @@
     "_source": "33ec7ac8"
   },
   "guides_card_resilient_desc": {
-    "value": "Eppes stéiert de Mesh bei dir? Fann eraus, wat et ass, a schalt op dengem Repeater d'Astellung an, déi et stoppt.",
+    "value": "Stéiert eppes de Mesh bei dir? Fann eraus, wat et ass, a schalt op dengem Repeater d'Astellung un, déi et stoppt.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "a0476ea5"
+    "_seeded": "2026-12-13",
+    "_source": "8a371928"
   },
   "guides_card_filter_title": {
     "value": "Paketfilter",
@@ -3624,10 +3744,10 @@
     "_source": "a13cc6cb"
   },
   "guides_card_cli_desc": {
-    "value": "D'Befeeler vun engem Repeater, jidderee mat deem, wat en mécht.",
+    "value": "D'Commanden vun engem Repeater, all mat deem, wat en mécht.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "977f43d6"
+    "_seeded": "2026-12-13",
+    "_source": "a58dd107"
   },
   "firmware_card_flasher_title": {
     "value": "Flashen",
@@ -3713,6 +3833,18 @@
     "_seeded": "2026-11-02",
     "_source": "8877399e"
   },
+  "area_change_de_hh_regions": {
+    "value": "Setz d'Regiounen derbäi, déi däi Repeater ofdeckt: HanseMesh, Hamburg an Norddäitschland. Looss de ewech, well d'Repeater zu Hamburg et blockéieren.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "0b747464"
+  },
+  "area_change_de_mv_mse_regions": {
+    "value": "Setz d'Regiounen derbäi, déi däi Repeater ofdeckt: Däitschland, dobannen Mecklenburg-Vorpommern, an do dran souwuel d'Mecklenburgische Seenplatte wéi och deng Uertschaft.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "8d1a3ff5"
+  },
   "area_change_de_mv_regions": {
     "value": "Setz d'Regiounen derbäi, déi däi Repeater bedéngt, all an där iwwer hir: Europa, Däitschland, Mecklenburg-Vorpommern an deng Uertschaft.",
     "_ai": true,
@@ -3761,11 +3893,95 @@
     "_seeded": "2026-11-02",
     "_source": "4e3414d1"
   },
+  "area_change_es_centro_regions": {
+    "value": "Setz Spuenien derbäi an, dobannen, Zentralspuenien (es-centro). Zentralspuenien gëtt d'Standardregioun.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "55ad5014"
+  },
+  "area_change_path_hash_3": {
+    "value": "Benotz en 3-Byte-Wee-Hash: en ënnerscheet 16,7 Millioune Repeater amplaz 256.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "bfbf7981"
+  },
+  "area_change_es_centro_max": {
+    "value": "Widderhuel Flood-Paketen no 10 Hops net méi. De Standard an der Firmware ass 64.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1c86cfed"
+  },
+  "area_change_es_centro_max_advert": {
+    "value": "Looss Adverts héchstens 8 Hops reesen, de Standard an der Firmware. MadMesh erlaabt méi wéi déi 3 Hops, déi dës Säit fir all Repeater recommandéiert.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "65313e39"
+  },
+  "area_change_es_centro_max_unscoped": {
+    "value": "Widderhuel Paketen ouni Regioun no 10 Hops net méi. MadMesh erlaabt méi wéi deen 1 Hop, deen dës Säit fir all Repeater recommandéiert.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "43fe4b9f"
+  },
+  "area_change_zero_hop_off": {
+    "value": "Schalt den Advert aus, deen nëmmen deng direkt Noperen héieren.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "50df9ac7"
+  },
+  "area_change_flood_advert_24": {
+    "value": "Schéck all 24 Stonnen däin eegene Flood-Advert.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "6b7bd03e"
+  },
+  "area_change_es_centro_companion_region": {
+    "value": "Setz d'Standardregioun (Default Region Scope) op es-centro. Gëff dem ëffentleche Kanal d'Regioun es.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "10e07232"
+  },
+  "area_change_companion_path_hash_3": {
+    "value": "Setz d'Standardgréisst vum Wee-Hash op 3 Bytes.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "523d4b4b"
+  },
   "area_preset": {
     "value": "Radio-Preset",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "6fd605ec"
+  },
+  "area_note_es_centro": {
+    "value": "Fir d'Comunidad de Madrid an d'Deeler vu Castilla-La Mancha a Castilla y León tëscht der Sierra de Guadarrama an de Montes de Toledo. De lokale Grupp huet es-centro ab dem 1. Dezember 2026 als Standardregioun gewielt.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "97deda71"
+  },
+  "area_note_de_hh": {
+    "value": "Hamburg a seng Ëmgéigend benotzen zënter dem 6. Dezember 2026 SF7. D'App huet kee Preset fir Hamburg, wiel also Netherlands: et huet déi selwecht Wäerter. Op enger schwaacher Verbindung kanns du CR8 amplaz CR5 benotzen.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1bf184a8"
+  },
+  "area_note_de_mv_mse": {
+    "value": "MSEmesh am Landkrees Mecklenburgische Seenplatte benotzt EU/UK (Narrow) ouni Ännerungen, also SF8. De Rescht vu Mecklenburg-Vorpommern benotzt SF9.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "9627680c"
+  },
+  "area_note_de_mv": {
+    "value": "Mecklenburg-Vorpommern benotzt zënter dem 1. Dezember 2026 SF9, well seng Repeater wéineg sinn a wäit ausenee leien. D'App huet kee Preset dofir, wiel also EU/UK (Narrow) a setz de Spreading Factor mat der Hand op 9.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "4e5d9cea"
+  },
+  "area_radio_preset_value": {
+    "value": "Preset: {value}",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1095bf6d"
   },
   "area_note_pt_bridges": {
     "value": "Portugal leeft op béide Presets, a Brécke droen de ganzen MeshCore-Traffic tëscht hinnen. Fir Portugal 433 brauchs du e Board mat engem 433 MHz-Radio.",
@@ -4283,6 +4499,12 @@
     "_seeded": "2026-11-02",
     "_source": "3f05bbfc"
   },
+  "regions_body_flat": {
+    "value": "Eng Regioun ass e Code fir e Gebitt. Gëff dengem Repeater d'Regiounen, an deenen e steet. E gëtt Messagen fir all eenzel vun hinne weider.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "70e3951a"
+  },
   "regions_map_body": {
     "value": "Wéi eng Coden am Asaz sinn, ass vun Gebitt zu Gebitt anescht. D'Kaart weist d'Regiounen, déi d'Repeateren ronderëm dech benotzen: benotz déi vun denge Noperen, soss verwerft däi Repeater hir Noriichten.",
     "_ai": true,
@@ -4626,10 +4848,22 @@
     "_source": "681e1209"
   },
   "cli_build_wifi": {
-    "value": "WiFi",
+    "value": "Wi-Fi",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-13",
+    "_source": "337253f2"
+  },
+  "cli_build_screen": {
+    "value": "e Schierm",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "bdbecfbb"
+  },
+  "cli_build_buzzer": {
+    "value": "e Buzzer",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "d17d5784"
   },
   "cli_group_operational": {
     "value": "Neistart, Reset an Update",
@@ -4722,10 +4956,16 @@
     "_source": "681e1209"
   },
   "cli_group_wifi": {
-    "value": "WiFi",
+    "value": "Wi-Fi",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-13",
+    "_source": "337253f2"
+  },
+  "cli_group_screen": {
+    "value": "Schierm a Buzzer",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "ca1e26ba"
   },
   "cmd_reboot_desc": {
     "value": "Start den Node direkt nei, an den Node schéckt dir keng Äntwert. Benotz et fir Astellungen, déi eréischt no engem Neistart gëllen.",
@@ -4758,10 +4998,10 @@
     "_source": "39198623"
   },
   "cmd_start_ota_desc": {
-    "value": "Start e Firmware-Update iwwer d'Loft op ESP32- an nRF52-Boards, déi dat ënnerstëtzen. ESP32 mécht e WiFi-Accesspoint op, nRF52 start e Bluetooth-Update.",
+    "value": "Start e Firmware-Update iwwer Funk op ESP32- an nRF52-Boards, déi et ënnerstëtzen. ESP32 mécht e Wi-Fi-Accesspoint op, nRF52 start en Bluetooth-Update.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "69bd5985"
+    "_seeded": "2026-12-13",
+    "_source": "fc015cac"
   },
   "cmd_erase_desc": {
     "value": "Läscht de Dateiesystem vum Node, mat Astellungen an Identitéit, nëmmen iwwer serial. Benotz et fir e Factory-Reset, well du et net réckgängeg maache kanns.",
@@ -4780,6 +5020,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "21526c3a"
+  },
+  "cmd_advert_loc_desc": {
+    "value": "Wielt d'Positioun an Adverts: keng, déi live GPS-Positioun (share) oder déi gespäichert lat a lon (prefs). Et ass déi selwecht Astellung wéi gps advert, an et funktionéiert och op engem Node ouni GPS.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "927622d2"
   },
   "cmd_advert_zerohop_desc": {
     "value": "Schéckt en Advert nëmmen un direkt Noperen, a kee Repeater gëtt en weider. Benotz et, fir den Node an der Géigend unzekënnegen, ouni de ganze Mesh ze belaaschten.",
@@ -5093,6 +5339,12 @@
     "_seeded": "2026-11-02",
     "_source": "67348593"
   },
+  "cmd_ro_password_desc": {
+    "value": "Setzt e Passwuert, mat deem Leit sech mat nëmmen Lieserechter umellen. Looss d'Passwuert ewech, fir Umeldungen mat nëmmen Lieserechter auszeschalten.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "807e8fe1"
+  },
   "cmd_owner_info_desc": {
     "value": "Setzt Kontakttext, deen anerer beim Node ufroe kënnen, zum Beispill däin Numm. Tipp e |-Zeechen do, wou eng nei Linn ufänke soll.",
     "_ai": true,
@@ -5196,10 +5448,10 @@
     "_source": "b8156296"
   },
   "cmd_gps_desc": {
-    "value": "Weist, ob de GPS un ass, e Fix huet a wéi vill Satellitte e gesäit. D'Formen on an off schalten de GPS a späicheren d'Wiel.",
+    "value": "Weist, ob de GPS un ass, wéi al säi leschte Fix ass a wéi vill Satellitte bei deem Fix waren. D'Formen on an off schalten de GPS a späicheren d'Wiel.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6b7484f4"
+    "_seeded": "2026-12-13",
+    "_source": "455da595"
   },
   "cmd_gps_diag_desc": {
     "value": "Weist, ob de GPS ugeschalt ass, wéi vill Satellitten e gesäit an ob en e Fix huet. Benotz et, wann den Node keng Positioun kritt.",
@@ -5224,6 +5476,36 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "e7bb3d85"
+  },
+  "cmd_gps_fix_desc": {
+    "value": "Weist d'Positioun vum leschte GPS-Fix, seng Satellitten a wéi al en ass. Ouni Fix weist et, wéi laang de GPS scho sicht.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "5d53a5ec"
+  },
+  "cmd_gps_once_desc": {
+    "value": "Hëlt elo ee Fix. E GPS, deen aus war, schalt sech dofir un an duerno erëm aus. Setz -s derbäi, fir d'Auer och no der GPS-Zäit ze stellen.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "ddcd693c"
+  },
+  "cmd_gps_period_desc": {
+    "value": "Setzt, wéi laang de GPS tëscht Fixe schléift, fir Stroum ze spueren; mat 0 bleift en un. Wann s du eng Period setz, schalt dat de GPS och un.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1ee5e4b4"
+  },
+  "cmd_gps_firstfix_desc": {
+    "value": "Setzt, wéi laang de GPS no sengem éischte Fix sichen däerf, ier e bis zur nächster Period schléift. Mat 0 sicht e, bis en een huet.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "388ce6f2"
+  },
+  "cmd_gps_fix_stats_desc": {
+    "value": "Weist, wéi laang de GPS no engem Start fir säi leschte Fix gebraucht huet, an déi längsten Zäit bis elo. Et zielt och d'Starten hannereneen mat Fix an ouni Fix.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "6010c825"
   },
   "cmd_sensor_list_desc": {
     "value": "Lëscht déi eegen Astellunge vum Sensor-Manager mat hire Wäerter op. Eng laang Lëscht hält mam Index op, vun deem s du weiderfiers.",
@@ -5274,10 +5556,10 @@
     "_source": "7322814d"
   },
   "cmd_bridge_channel_desc": {
-    "value": "Setzt de WiFi-Kanal, deen eng ESP-NOW-Bridge fir hir Verbindung benotzt. All Bridge, déi mat dëser schwätzt, brauch dee selwechte Kanal.",
+    "value": "Setzt de Wi-Fi-Kanal, deen eng ESP-NOW-Bréck fir hir Verbindung benotzt. All Bréck, déi mat dëser schwätzt, brauch dee selwechte Kanal.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "924d978f"
+    "_seeded": "2026-12-13",
+    "_source": "fa096806"
   },
   "cmd_bridge_secret_desc": {
     "value": "Setzt dat gemeinsaamt Geheimnis, dat Paketen op enger ESP-NOW-Bridge verschlësselt. Benotz dat selwecht Geheimnis op all Bridge, déi mat dëser schwätzt.",
@@ -5297,41 +5579,113 @@
     "_seeded": "2026-11-02",
     "_source": "82dc0ee0"
   },
-  "cmd_tz_offset_desc": {
-    "value": "Setzt deng Zäitzon a ganze Stonnen vun UTC. De Companion benotzt se fir d'Auer op sengem Schierm.",
+  "cmd_ble_name_desc": {
+    "value": "Setzt no engem Neistart de Bluetooth-Numm, deen däin Handy beim Koppele gesäit. Looss den Numm ewech, fir zréck op MeshCore- mam Numm vum Node dohannert ze goen.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "d2a9942a"
+    "_seeded": "2026-12-13",
+    "_source": "a82d4f85"
+  },
+  "cmd_tz_offset_desc": {
+    "value": "Setzt deng Zäitzon an Stonnen vun UTC aus, wéi 1 oder 5.5. De Companion benotzt se fir d'Auer op sengem Schierm.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "ba9e5a1e"
   },
   "cmd_wifi_ssid_desc": {
-    "value": "Weist oder setzt den Numm vum WiFi-Netz, mat deem de Companion sech verbënnt. Setz och wifi.pwd, a start dann nei, fir dech ze verbannen.",
+    "value": "Weist oder setzt den Numm vum Wi-Fi-Netz, mat deem de Companion sech verbënnt. Setz och wifi.pwd, a start dann nei, fir dech ze verbannen.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6e53eb6a"
+    "_seeded": "2026-12-13",
+    "_source": "0191acaf"
   },
   "cmd_wifi_pwd_desc": {
-    "value": "Weist oder setzt d'Passwuert vum WiFi-Netz, a start nei, fir et unzewenden. E Kontakt, deem s du Befeeler erlaabs, kann et och liesen.",
+    "value": "Weist oder setzt d'Passwuert vum Wi-Fi-Netz; start nei, fir et unzewenden. E Kontakt, deem s du Commanden erlaabs, kann et och liesen.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "15b5453a"
+    "_seeded": "2026-12-13",
+    "_source": "7f2ba41d"
   },
   "cmd_wifi_enabled_desc": {
-    "value": "Schalt WiFi no engem Neistart mat 1 un oder mat 0 aus. Ouni Netznumm start de Companion WiFi net.",
+    "value": "Schalt Wi-Fi no engem Neistart mat 1 un oder mat 0 aus. Ouni Netznumm start de Companion keen Wi-Fi.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "7dbbf8f1"
+    "_seeded": "2026-12-13",
+    "_source": "119b49e7"
   },
   "cmd_wifi_clear_desc": {
-    "value": "Läscht den WiFi-Netznumm an d'Passwuert vum Companion. Start nei, fir d'Ännerung unzewenden.",
+    "value": "Läscht den Numm an d'Passwuert vum Wi-Fi-Netz vum Companion. Start nei, fir d'Ännerung unzewenden.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "29938727"
+    "_seeded": "2026-12-13",
+    "_source": "1b68ba6d"
   },
   "cmd_wifi_status_desc": {
-    "value": "Weist, ob de Companion mat WiFi verbonnen ass, a seng IP-Adress an dengem Netz. De Companion hëlt op där Adress, Port 5000, Verbindunge vun der App un.",
+    "value": "Weist, ob de Companion mat Wi-Fi verbonnen ass, a seng IP-Adress an dengem Netz. De Companion hëlt op där Adress Verbindunge vun der App un, Port 5000.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "38894245"
+    "_seeded": "2026-12-13",
+    "_source": "96529ac0"
+  },
+  "cmd_buzzer_desc": {
+    "value": "Schalt de Buzzer vum Companion un oder aus. Et ass déi selwecht Astellung wéi de Buzzer-Schalter um Schierm vum Board.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "14db9bb6"
+  },
+  "cmd_ui_show_clock_desc": {
+    "value": "Weist eng Auer um Schierm vum Companion. Setz fir d'éischt deng Zäitzon mat tz.offset.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "323d607b"
+  },
+  "cmd_ui_auto_off_delay_desc": {
+    "value": "Setzt, no wéi vill Sekonnen de Schierm sech ausschalt. Mat 0 bleift de Schierm un.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "343053d7"
+  },
+  "cmd_ui_auto_off_blank_desc": {
+    "value": "Mécht en E-Ink-Schierm eidel, wann e sech ausschalt, a setzt säi Controller schlofen. Mat 0 bleift dat lescht Bild, mat engem Schlof-Ikon iwwer der Batterie.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "c64b5004"
+  },
+  "cmd_ui_auto_off_keep_msgs_desc": {
+    "value": "Léisst eng Message-Virschau op engem E-Ink-Schierm, wann e sech ausschalt. Et wierkt nëmmen, soulaang ui.auto_off_blank op 1 ass.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "be6e778c"
+  },
+  "cmd_ui_max_partial_desc": {
+    "value": "Setzt, no wéi vill deelweisen Opfrëschungen en E-Ink-Schierm komplett nei zeechent. Benotz et, wann d'Bild dacks räisst; et gëllt, wann de Schierm déi nächst Kéier erwächt.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1db89446"
+  },
+  "cmd_ui_backlight_delay_desc": {
+    "value": "Setzt, wéi vill Sekonnen d'Hannergrondbeliichtung un bleift, nodeems se ugaang ass. Benotz -1, fir se unzeloossen, an -2, fir se auszeloossen.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "69a4723a"
+  },
+  "cmd_ui_backlight_on_keys_desc": {
+    "value": "Schalt d'Hannergrondbeliichtung un, wann s du eng Tast drécks. E Board mat engem Beliichtungsknäppchen fänkt mat 0 un.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "45d6198c"
+  },
+  "cmd_ui_backlight_on_msgs_desc": {
+    "value": "Schalt d'Hannergrondbeliichtung un, wann eng Message ukënnt.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "936b5c91"
+  },
+  "cmd_ui_nd_name_desc": {
+    "value": "Weist Nimm um Schierm fir d'Node-Discovery; mat 0 weist en den Ufank vun all ëffentleche Schlëssel. Mat Nimm passen net ëmmer béid Signalwäerter op de Schierm.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "67f2cc00"
+  },
+  "cmd_ui_gps_action_desc": {
+    "value": "Wielt, wat d'GPS-Tast um Schierm mécht: toggle schalt de GPS un an aus, once hëlt ee Fix. E Board mat engem GPS-Schalter fänkt mat once un.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "d4c1db5f"
   },
   "keygen_find_title": {
     "value": "1. Fann e fräie Prefix",
@@ -5556,16 +5910,40 @@
     "_source": "2b7ffced"
   },
   "guides_card_support_title": {
-    "value": "E Problem léisen",
+    "value": "Hëllef",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-13",
+    "_source": "b79cac92"
   },
   "guides_card_support_desc": {
-    "value": "Keng Nodes, verluere Messagen, Bluetooth, d'Kaart oder de Flasher: d'Ursaach an d'Léisung.",
+    "value": "Léis e Problem, wéi keng Nodes oder verluere Messagen, oder fann eraus, wéi s du e Kontakt bäisetz oder e Repeater erreechs.",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "23c9d6dc"
+    "_seeded": "2026-12-13",
+    "_source": "cb5d84b0"
+  },
+  "guides_card_room_server_title": {
+    "value": "E Room Server ariichten",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "f009824a"
+  },
+  "guides_card_room_server_desc": {
+    "value": "E Message-Board fir deng Géigend: Leit, déi ausser Reechwäit waren, kréien d'Posts, déi se verpasst hunn.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "e572565b"
+  },
+  "guides_card_without_a_repeater_title": {
+    "value": "Messagen ouni Repeater",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "89263373"
+  },
+  "guides_card_without_a_repeater_desc": {
+    "value": "Fir e Grupp op enger Wanderung, engem Boot oder engem Festivalterrain: wat an direkter Reechwäit funktionéiert, a wéi s du méi wäit kënns.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "59e5bc68"
   },
   "ch_count_one": {
     "value": "1 Kanal héieren a(n) {country}.",
@@ -6005,6 +6383,48 @@
     "_seeded": "2026-11-02",
     "_source": "8bc96136"
   },
+  "release.v1-19-0.1": {
+    "value": "E Repeater oder Sensor kann mat set ro.password e Passwuert fir nëmmen Lieserechter kréien. D'Admin-, Gaascht- a Lies-Passwierder mussen elo verschidde sinn.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "843357ec"
+  },
+  "release.v1-19-0.2": {
+    "value": "De GPS kann Stroum spueren: gps period weckt en an engem Intervall, a gps once hëlt ee Fix. E Companion hëlt d'GPS-Commanden och un.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "576d9177"
+  },
+  "release.v1-19-0.3": {
+    "value": "E Companion kritt Commanden fir säi Bluetooth-Numm, säi Buzzer, d'Batteriemiessung an d'Schierm-Astellungen.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "5a460e45"
+  },
+  "release.v1-19-0.4": {
+    "value": "E Repeater schéckt seng Sensorwäerter un jiddereen, deen se abonnéiert, wéi e Sensor et scho gemaach huet. E Sensor kann och mellen, datt e sech beweegt huet.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "51695515"
+  },
+  "release.v1-19-0.5": {
+    "value": "E Companion mat Schierm kritt eng Auer, déi op kleng Schierm passt, an eng Joystick-Spär mat engem Duebeldrock um Menü. E weist keng Koordinaten, ier de GPS e Fix huet.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "27d5a496"
+  },
+  "release.v1-19-0.6": {
+    "value": "Nei Boards: Heltec MeshPocket V2 a RC52, DFRobot LoRaWAN ESP32-S3 a Raspberry Pi Pico 2 W.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "0254b8d1"
+  },
+  "release.v1-19-0.7": {
+    "value": "Behuewen: USB-Serial um Xiao ESP32-S3 Wio an den Auer-Chip um Thinknode M6. En Admin verléiert keen Zougang méi, wann en Node seng maximal Zuel un Admins huet.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "585dde22"
+  },
   "release.v1-18-0.1": {
     "value": "Däi Companion kritt eng Kommandozeil: maach Command Line an der App op, Versioun 1.50 oder méi nei. E Kontakt, deem s du d'Remote CLI-Erlaabnis gëss, kann him iwwer de Mesh Befeeler schécken.",
     "_ai": true,
@@ -6036,10 +6456,10 @@
     "_source": "1355f413"
   },
   "release.v1-18-0.6": {
-    "value": "D'Bluetooth-Companion-Firmware kann op e puer Boards och WiFi, dorënner Heltec, Wireless Paper, RAK a Xiao S3; riicht et an der App an.",
+    "value": "D'Bluetooth-Companion-Firmware mécht op e puer Boards och Wi-Fi, dorënner Heltec, Wireless Paper, RAK a Xiao S3; riicht et an der App an.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "0d070c73"
+    "_seeded": "2026-12-13",
+    "_source": "b8c6f1bf"
   },
   "release.v1-17-1.1": {
     "value": "Op Boards mat externem Verstäerker gëtt d'Astellung fir de Receive Gain elo gespäichert. Kontrolléier radio.fem.rxgain a radio.rxgain op dengem Repeater nom Update.",
@@ -6756,16 +7176,28 @@
     "_source": "e6dbc0b0"
   },
   "menu_support": {
-    "value": "E Problem léisen",
+    "value": "Hëllef",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-13",
+    "_source": "b79cac92"
   },
   "menu_support_sub": {
-    "value": "D'Ursaach an d'Léisung, pro Problem",
+    "value": "E Problem léisen oder erausfannen wéi",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "a2b02b6f"
+    "_seeded": "2026-12-13",
+    "_source": "453411a2"
+  },
+  "menu_apps": {
+    "value": "MeshCore-Apps",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1fea7973"
+  },
+  "menu_apps_sub": {
+    "value": "Fir däin Handy, Computer oder Browser",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "b553bccc"
   },
   "menu_fw_console": {
     "value": "Seriell Konsol",
@@ -6910,6 +7342,30 @@
     "_ai": true,
     "_seeded": "2026-11-21",
     "_source": "29c34a2e"
+  },
+  "menu_guide_room_server": {
+    "value": "Room Server",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "68b91cc5"
+  },
+  "menu_guide_room_server_sub": {
+    "value": "E Message-Board fir deng Géigend",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "bf7976fe"
+  },
+  "menu_guide_without_repeater": {
+    "value": "Ouni Repeater",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "e35bef65"
+  },
+  "menu_guide_without_repeater_sub": {
+    "value": "Mat engem Grupp op enger Wanderung oder engem Boot",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "fbb03002"
   },
   "menu_guide_resilient": {
     "value": "De Mesh robust maachen",

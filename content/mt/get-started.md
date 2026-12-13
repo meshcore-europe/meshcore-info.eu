@@ -2,18 +2,18 @@
 title: Ibda
 lead: Minn bord ġdid sal-ewwel messaġġ tiegħek fuq il-mesh. Għandek bżonn bord LoRa, kompjuter b'Chrome jew Edge, u mowbajl jew laptop għall-app.
 description: Agħmel flash ta' MeshCore mill-browser, qabbad l-app, agħżel il-preset tar-radju taż-żona tiegħek, ibgħat l-ewwel messaġġ u ingħaqad mal-kanal lokali.
-eyebrow: 6 passi · MeshCore v1.18.0
+eyebrow: 6 passi · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '0490a311'
-  seeded: '2026-11-04'
-  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '4fa6fe1e'}
-  sections: ['16c3728c', '5b6d136a', 'df7a1665', '6da9fd7a', 'cb5fb72e', 'a1cf8b26', '1741ed35', '66d00206']
-  blocks: ['16c3728c', '2a70a7ed', '6f8e6f5f', '16c11d47', 'e90b7859', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', 'ae20cb8e', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '53276869', 'f25b16fa', '7c893ae2', '7f5927b4', '26e13713', '39a142cf', 'a786620c', '216897fa', '2d222782', 'a9755900', 'f081b357']
+  source_hash: '13b8196a'
+  seeded: '2026-12-13'
+  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '5e491269'}
+  sections: ['184d22f8', 'c5d171d2', 'df7a1665', '9031b58d', 'cb5fb72e', 'a1cf8b26', 'b5081d3f', '1890977a']
+  blocks: ['184d22f8', '2a70a7ed', '6f8e6f5f', '16c11d47', '4b1b3466', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', '83302cd7', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '2d51322a', 'f25b16fa', '7c893ae2', '7f5927b4', '237d5276', '39a142cf', 'a786620c', '216897fa', 'c28003fc', 'a9755900', 'f081b357']
 ---
 
-Dawn il-passi huma bbażati fuq il-firmware MeshCore v1.18.0 u l-għodod uffiċjali ta' Ottubru 2026. L-ismijiet tal-menus fl-app jistgħu jvarjaw ftit minn verżjoni għal oħra.
+Dawn il-passi huma bbażati fuq il-firmware MeshCore 1.19.0 u l-għodod uffiċjali kif kienu f'Ottubru 2026. L-ismijiet tal-menus fl-app jistgħu jvarjaw ftit minn verżjoni għal oħra.
 
 ## 1. Agħżel apparat {#device}
 
@@ -21,7 +21,7 @@ Tista' tuża kull bord fil-[paġna tal-apparati](/devices/) li jkollu companion 
 
 Ħu l-verżjoni ta' 868 MHz. L-antenna li tiġi mal-apparat tajba biżżejjed. Fil-[gwida tal-antenni](/guides/antenna/) issib kif tiċċekkja waħda.
 
-Il-bord tiegħek bħalissa jħaddem Meshtastic? Meta tiflaxxja MeshCore, dan jieħu post Meshtastic, u t-tnejn ma jitkellmux ma' xulxin.
+Il-bord tiegħek qed iħaddem Meshtastic bħalissa? Meta tiflaxxja MeshCore, dan jieħu post Meshtastic, u t-tnejn ma jistgħux jitkellmu ma' xulxin.
 
 {{< callout type="warning" >}}
 Waħħal l-antenna qabel ma tixgħel ir-radju. Radju LoRa li jittrasmetti mingħajr antenna jista' jagħmel ħsara liċ-ċippa tiegħu stess.
@@ -38,7 +38,11 @@ Uża *erase* biss jekk trid tibda mill-ġdid: it-tħassir ineħħi l-identità t
 
 ## 3. Installa l-app {#app}
 
-L-app uffiċjali ta' MeshCore teżisti għal Android, iOS, Windows u macOS. Fuq [meshcore.io](https://meshcore.io) issib links għal kull verżjoni. Hemm ukoll web app fuq [app.meshcore.nz](https://app.meshcore.nz), li taħdem f'Chrome jew Edge fuq kompjuter.
+L-app uffiċjali ta' MeshCore hija disponibbli għal Android, iOS, Windows u macOS;
+[meshcore.io](https://meshcore.io) fih links għal kull verżjoni. Hemm ukoll
+web app fuq [app.meshcore.nz](https://app.meshcore.nz) li taħdem f'Chrome jew
+Edge fuq kompjuter. [L-apps ta' MeshCore](/apps/) telenka kull verżjoni u
+kemm tiswa.
 
 ## 4. Qabbad in-node tiegħek {#pair}
 
@@ -62,20 +66,20 @@ M'intix ċert? Il-[grupp lokali tiegħek](/community/) jaf liema preset tuża ż
 ## 6. Sellem {#hello}
 
 1. **Ħabbar lilek innifsek.** Ibgħat *advert* mill-app. Advert "flood"
-   jgħaddi mir-repeaters (nodes li jgħaddu l-messaġġi lil ħaddieħor), u
-   għalhekk kulħadd fuq il-mesh jista' jżidek.
+   jgħaddi mir-repeaters (nodes li jgħaddu l-messaġġi 'l quddiem), u
+   b'hekk kulħadd fuq il-mesh jista' jżidek.
    Il-companions qatt ma jħabbru lilhom infushom waħedhom.
 2. **Sib lil ħaddieħor.** In-nies jidhru fil-kuntatti tiegħek meta l-adverts
-   tagħhom jaslu għandek. Ir-repeaters jibagħtu advert flood kull 47 siegħa
-   awtomatikament, għalhekk il-lista tiegħek tista' tieħu 2 ijiem biex timtela.
+   tagħhom jaslu għandek. Bħala standard, ir-repeaters jibagħtu advert flood kull 47 siegħa,
+   għalhekk il-lista tiegħek tista' tieħu 2 ijiem biex timtela.
 3. **Ibgħat messaġġ.** Iftaħ kuntatt u ikteb. L-ewwel messaġġ jagħmel flood
-   fin-netwerk. Ir-riċevitur jibgħatlek lura r-rotta li ħa, u l-messaġġi ta'
-   wara jimxu fuq dik ir-rotta.
-4. **Ingħaqad ma' kanali.** Il-kanal **Public** diġà lest: kull ma tikteb
+   fuq il-mesh. Ir-riċevitur jibgħatlek lura r-rotta li ħa, u l-messaġġi ta'
+   wara jsegwu dik ir-rotta.
+4. **Ingħaqad mal-kanali.** Il-kanal **Public** huwa diġà mwaqqaf: kull ma tikteb
    hemm jasal għand kulħadd fuq il-mesh. Żid il-*kanal hashtag* tar-reġjun
    tiegħek (isem li jibda b'`#`) billi tikteb ismu. Il-[grupp lokali
    tiegħek](/community/) jgħidlek liema kanali huma attivi.
-   Trid tiltaqa' magħhom wiċċ imb wiċċ? Ara l-[laqgħat](/meetings/) qrib tiegħek.
+   Trid tiltaqa' magħhom personalment? Ara l-[laqgħat](/meetings/) qrib tiegħek.
 
 ## Meta xi ħaġa ma taħdimx {#troubleshooting}
 
@@ -86,7 +90,9 @@ Probabbilment għamilt flash tal-companion għal USB. Erġa' agħmel flash u ag�
 Neħħi l-apparat mis-settings tal-Bluetooth tal-mowbajl, itfi u erġa' ixgħel il-Bluetooth, u erġa' qabbad bil-PIN li jidher fuq l-iskrin jew b'`123456`.
 
 **Ħadd ma jidher fil-kuntatti tiegħi.**
-Iċċekkja li l-preset jaqbel maż-żona tiegħek. Ibgħat flood advert. Jekk m'hemmx repeater fil-firxa tiegħek, tisma' biss ir-radji fil-qrib. Il-[paġna tal-mappa](/map/) turi fejn jinsabu r-repeaters.
+Ara li l-preset tiegħek jaqbel maż-żona tiegħek. Ibgħat advert flood. Jekk ma jkunx hemm
+repeater fil-firxa, tisma' biss ir-radji li jkunu qrib tiegħek. Il-[paġna
+tal-mappa](/map/) turi fejn jinsabu r-repeaters.
 
 **Kuntatt juri "last seen" ta' ġranet ilu, għalkemm huwa attiv.**
 Wieħed miż-żewġ nodes għandu l-ħin ħażin. Companion jieħu l-ħin mill-mowbajl tiegħek. Fir-repeaters u r-room servers (nodes li jaħżnu l-messaġġi għal grupp), is-sid irid jissettja l-ħin.
@@ -98,7 +104,11 @@ Int trid ikollok lill-persuna l-oħra bħala kuntatt, u hi lilek. Node jwarrab m
 L-ewwel messaġġ jinxtered b'flood, u repeater jgħaddih biss jekk ikollu r-reġjun tal-messaġġ. Il-messaġġi ta' wara jsegwu rotta li n-node tgħallem, u l-ebda kontroll tar-reġjun ma jwaqqafhom. Staqsi lill-[grupp lokali tiegħek](/community/) liema reġjuni għandhom ir-repeaters ta' madwarek, u iċċekkja [s-settings għaż-żona tiegħek](/guides/settings/#traffic).
 
 **L-app ma tibqax tikkonnettja mal-companion tiegħek.**
-Xi bordijiet għandhom buttuna għall-utent, bħal xi bordijiet RAK u l-Heltec T114. Żommha magħfusa fl-ewwel 8 sekondi wara li jibda l-bord. Il-companion jiftaħ rescue console permezz ta' USB. Fil-console fuq [flasher.meshcore.io](https://flasher.meshcore.io), `set pin <pin>` jissettja PIN ġdid tal-Bluetooth u `erase` iħassar kollox mill-apparat.
+Xi bordijiet għandhom buttuna tal-utent, bħal xi bordijiet RAK u l-Heltec T114.
+Żommha magħfusa fl-ewwel 8 sekondi wara li jixgħel il-bord. Il-companion jiftaħ
+console ta' salvataġġ permezz tal-USB. Fil-console fuq
+[flasher.meshcore.io](https://flasher.meshcore.io), `set pin <pin>` jagħti
+PIN ġdid tal-Bluetooth u `erase` iħassar kollox mill-apparat.
 
 **Il-flasher ma jistax jiftaħ il-port serjali fuq Linux.**
 L-utent tiegħek għandu bżonn aċċess għall-port, pereżempju `sudo setfacl -m u:$USER:rw /dev/ttyUSB0`, jew sħubija fil-grupp `dialout`.

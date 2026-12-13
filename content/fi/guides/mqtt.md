@@ -5,11 +5,11 @@ description: Tee ESP32-toistimesta MeshCore-observer DMC observer -laiteohjelmis
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7b9a9320'
-  seeded: '2026-10-31'
+  source_hash: '81677637'
+  seeded: '2026-12-13'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '0ccd4a85', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '602a1021']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', '49ad02ce', '19b33688', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', 'f6131e02', '99dc83fb']
+  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Observer on solmu, joka myös raportoi kuulemansa MQTT:n kautta Wi-Fin yli.
@@ -30,16 +30,17 @@ Kaikki alla olevat komennot on luettu laiteohjelmiston lähdekoodista, versiosta
 ## Mitä tarvitset {#need}
 
 - ESP32-kortti, jossa on Wi-Fi, esimerkiksi Heltec V3 tai V4, LilyGo T3S3 tai
-  Xiao S3. Kaikki kortit löydät [julkaisusta](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev).
-  nRF52-korteissa, kuten RAK4631:ssä, ei ole Wi-Fiä.
-- 2.4 GHz:n Wi-Fi-verkko kortin sijaintipaikassa.
+  Xiao S3. [Julkaisusivulla](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
+  on lueteltu kaikki kortit. nRF52-korteissa, kuten RAK4631:ssä, ei ole Wi-Fiä.
+- 2.4 GHz:n Wi-Fi-verkko siellä, missä kortti on.
 - USB-datakaapeli sekä Chrome, Edge tai Opera tietokoneellasi.
 - Solmuasi lähimmän lentokentän koodi, 3 kirjainta, kuten `AMS` tai `BRU`.
-  Koodista brokerit (palvelimet, jotka vastaanottavat raporttisi) näkevät,
-  millä alueella observerisi on.
+  Koodi kertoo brokereille (palvelimille, jotka vastaanottavat raporttisi),
+  millä alueella tarkkailijasi on. Koodi ei vaikuta siihen, mitä viestejä solmusi
+  välittää eteenpäin. Siihen vaikuttavat [alueet](/guides/settings/#traffic).
 
 Eikö toistimesi luona ole Wi-Fiä, mutta sen vieressä on tietokone?
-[Rakenna silloin siltamääritys](/guides/mctomqtt/).
+[Tee sen sijaan silta-asetukset](/guides/mctomqtt/).
 
 ## Laiteohjelmiston flashaus {#flash}
 
@@ -137,9 +138,10 @@ Kirjoita `get mqtt.status`. Jokaisen paikan tila näkyy:
 
 - `ok`: yhdistetty.
 - `wait`: paikasta puuttuu asetus, esimerkiksi lentokenttäkoodi.
-- `disc`: ei vielä yhdistetty. Tarkista Wi-Fi komennolla `get wifi.status`.
-- `fail`: paikka epäonnistui 7 kertaa peräkkäin noin 20 minuutin aikana. Nyt
-  se yrittää kerran 30 minuutissa. Tarkista brokerin osoite ja kirjautumistiedot.
+- `disc`: yhteyttä ei ole vielä muodostettu. Tarkista Wi-Fi-yhteys komennolla `get wifi.status`.
+- `fail`: paikan yhdistäminen epäonnistui 7 kertaa peräkkäin noin 20 minuutin
+  aikana. Nyt paikka yrittää kerran 30 minuutissa. Tarkista brokerin osoite ja
+  kirjautumistiedot.
 - `inactive`: kortilla ei ole tilaa tälle paikalle. Katso
   [Broker-paikat](#brokers).
 

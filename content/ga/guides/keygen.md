@@ -6,11 +6,11 @@ description: Déan eochair MeshCore le réimír a roghnaíonn tú féin, i do bh
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '009b5708'
-  seeded: '2026-11-02'
+  source_hash: '6377a717'
+  seeded: '2026-12-13'
   fields: {title: 'e798fa1b', lead: 'a855fdb1', description: 'e2c1d5de'}
-  sections: ['009b5708']
-  blocks: ['843e44ff', '2586eaae']
+  sections: ['6377a717']
+  blocks: ['843e44ff', '3fd0fb04']
 ---
 
 Cuireann athsheoltóir teachtaireachtaí ar aghaidh do gach duine thart air. I gconair,
@@ -19,6 +19,6 @@ a réimír. Nuair a bhíonn an réimír chéanna ag athsheoltóir in aice leat, 
 cé acu den dá cheann a chuir teachtaireacht ar aghaidh. Roghnaíonn MeshCore an eochair go randamach.
 Anseo, cruthaíonn tú eochair a bhfuil an réimír is mian leat aici.
 
-Roghnaigh 2 bheart. Ar an 13 Deireadh Fómhair 2026, chonaic an [MeshCore Analyzer](https://meshcore-analyzer.eu/)
-go raibh gach réimír 1 bheart i gcomhúsáid san Eoraip. Socrú de chuid an tseoltóra is ea méid haise na conaire.
-Cinneann sé cé mhéad beart de gach réimír a théann isteach i gconair; féach [orduithe CLI](/guides/cli/).
+Roghnaigh réimír 2 bheart. Ar 13 Deireadh Fómhair 2026, fuair an [MeshCore Analyzer](https://meshcore-analyzer.eu/)
+amach go raibh gach réimír 1 bheart roinnte san Eoraip. Is é méid haise na conaire, socrú de chuid
+an tseoltóra, a shocraíonn cé mhéad beart de gach réimír a théann isteach i gconair; féach [orduithe CLI](/guides/cli/).

@@ -1,16 +1,16 @@
 ---
 title: Gwida għall-antenni
 lead: L-antenna t-tajba, immuntata sew, tasal iktar 'il bogħod milli tasal b'iktar qawwa. Iċċekkja l-antenna fuq il-companion tiegħek, imbagħad agħżel, qabbad u immonta waħda għal repeater.
-description: 'Agħżel u immonta antenna ta'' MeshCore għal 868 MHz: iċċekkja whip ta'' companion, tipi ta'' antenni u gain, konnetturi, telf tal-kejbil kull metru, filtri, immuntar u kif il-gain jgħodd għal-limitu legali.'
+description: 'Agħżel u mmonta antenna MeshCore għal 868 MHz: iċċekkja whip ta'' companion, it-tipi ta'' antenni u l-gain, il-konnetturi, it-telf tal-kejbil għal kull metru, il-filtri, l-immuntar u kif il-gain jgħodd għal-limitu legali.'
 eyebrow: Companion u repeater · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-13'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 L-għoli, antenna sintonizzata u kejbil qasir iżidulek il-firxa iktar minn kull milliwatt żejjed. Din il-gwida tibda bil-companion, ir-radju li minnu tibgħat il-messaġġi. Imbagħad titkellem dwar l-antenna fuq repeater, node li jgħaddi l-messaġġi minn fuq bejt jew arblu.
@@ -21,7 +21,7 @@ L-għoli, antenna sintonizzata u kejbil qasir iżidulek il-firxa iktar minn kull
 Waħħal l-antenna qabel ma tixgħel ir-radju. Radju LoRa li jittrasmetti mingħajr antenna jista' jagħmel ħsara liċ-ċippa tiegħu.
 {{< /callout >}}
 
-L-antenna li ġiet mal-bord tiegħek hija biżżejjed. Waħħalha, żomm in-node wieqaf u ibda ibgħat il-messaġġi. Antenna aħjar fuq companion ftit iżżidlek; repeater fil-firxa tiegħek iżidlek ħafna.
+L-antenna li ġiet mal-board tiegħek taqdi x-xogħol. Waħħalha, żomm in-node wieqaf u ibda ibgħat messaġġi. Antenna aħjar fuq companion ftit tgħin; repeater fil-firxa jgħin ħafna.
 
 Ixtri whip separat biss meta dak li ġie mal-bord ikun imkisser jew nieqes. Mhux kull whip li jinbiegħ għal 868 MHz huwa sintonizzat għal din il-frekwenza. [Iċċekkjah b'NanoVNA](#nanovna), analizzatur tal-antenni daqs il-but, qabel ma tafdah, jew issellef wieħed minn bord li jaħdem.
 
@@ -42,7 +42,10 @@ Hemm kopji ta' antenni magħrufa għall-bejgħ. Xi antenni li jinbiegħu għal 8
 
 ## Il-gain u r-raġġ {#gain}
 
-Il-gain ma jżidx il-qawwa. Jieħu s-sinjal li kien imur 'il fuq u 'l isfel u jibagħtu tul l-orizzont. Bħal torċ li tiffoka: l-istess batterija, raġġ itwal u idjaq. Dipole u collinear tal-istess manifattur juru dan:
+Il-gain ma jżidx qawwa. Jieħu s-sinjal li kieku jmur 'il fuq u 'l isfel
+u jibagħtu tul l-orizzont. Bħal torċa li tiffokaha: l-istess batterija,
+raġġ itwal u idjaq. Dipole u collinear mill-istess manifattur
+juru dan:
 
 | Antenna | Gain | Wisa' vertikali tar-raġġ |
 |---|---|---|
@@ -55,7 +58,15 @@ Id-dijagramma taqta' mill-arblu, kif jidher mill-ġenb. Dawwarha madwar l-arblu 
 
 Fuq bejt, trid raġġ ċatt. Fuq għolja ferm 'il fuq min-nodes, raġġ ta' 23 grad jgħaddi minn fuq rashom; dipole jkoprihom. Yagi tmur iktar 'il bogħod minn hekk: 16.6 dBi f'raġġ għoli 23 grad u wiesa' 25 grad (Amphenol Procom 7176870), u xejn lejn il-ġnub.
 
-Il-gain jitkejjel meta mqabbel ma' referenza. dBi jqabbel ma' antenna ideali li tibgħat indaqs f'kull direzzjoni. dBd iqabbel ma' dipole ta' nofs mewġa, li għandu 2.15 dBi hu stess: anki l-iktar antenna sempliċi ma tibgħat xejn dritt 'il fuq jew 'l isfel. Dipole itwal, ta' 1.25 tul ta' mewġa, jilħaq 5.2 dBi. Collinear minflok ipoġġi elementi ta' nofs mewġa wieħed fuq l-ieħor: iktar ma jpoġġi, iktar jogħla l-gain. Agħfas l-istess sinjal f'nofs l-ispazju u hemmhekk ikun darbtejn iktar qawwi: 3 dB. Agħfsu f'kwart, u jkun 4 darbi iktar qawwi: 6 dB. Il-manifatturi jagħtu l-gain f'dBi; il-limitu legali jgħodd f'dBd, ara [Fi ħdan il-limitu legali](#legal).
+Il-gain jitkejjel b'paragun ma' referenza. dBi jqabbel ma' antenna ideali li tibgħat l-istess
+f'kull direzzjoni. dBd jqabbel ma' dipole ta' nofs mewġa,
+li fih innifsu għandu 2.15 dBi: anke l-iktar antenna sempliċi ma tibgħat xejn dritt
+'il fuq jew 'l isfel. Dipole itwal, ta' 1.25 tul ta' mewġa, jilħaq 5.2 dBi. Collinear,
+minflok, ipoġġi elementi ta' nofs mewġa wieħed fuq l-ieħor: iktar ma jkollu elementi,
+iktar jogħla l-gain. Jekk tagħfas l-istess sinjal f'nofs l-ispazju, hemmhekk ikun
+b'saħħtu d-doppju: 3 dB. F'kwart, b'saħħtu 4 darbiet: 6 dB.
+Il-manifatturi jagħtu l-gain f'dBi; il-limitu legali jitkejjel f'dBd, ara
+[Fil-limitu legali](#legal).
 
 ### Liema gain għall-post tiegħek {#choose-gain}
 
@@ -71,7 +82,12 @@ Gain għoli jgħin biss meta taf fejn jinsabu n-nodes: tul l-orizzont madwar rep
 
 ## Għaliex vertikali {#vertical}
 
-L-antenni jisimgħu lil xulxin l-aħjar meta jippuntaw fl-istess direzzjoni. It-telf jikber mal-angolu ta' bejniethom: 45 grad jiswewk 3 dB, nofs is-sinjal tiegħek. F'90 grad, antenna mimduda u oħra wieqfa, fit-teorija ma jasal xejn. Il-mesh tkun wieqfa, għalhekk l-antenna tiegħek ukoll trid tkun wieqfa. Dan jgħodd ukoll għal companion fuq skrivanija: jekk timduh, kull node madwarek jisma' inqas.
+L-antenni jisimgħu lil xulxin l-aħjar meta jkunu jippuntaw lejn l-istess naħa. It-telf jikber
+mal-angolu bejniethom: 45 grad iqumlek 3 dB, nofs is-sinjal tiegħek. B'90
+grad, antenna mimduda ma' waħda wieqfa, fit-teorija ma jasal xejn.
+Il-mesh huwa wieqaf, għalhekk anki l-antenna tiegħek tkun wieqfa. L-istess
+jgħodd għal companion fuq mejda: jekk timmiddu, kull node madwarek jisma'
+inqas.
 
 ## Konnetturi {#connectors}
 
@@ -114,12 +130,12 @@ Il-filtri jvarjaw ħafna, għalhekk iċċekkja d-datasheet qabel ma tixtri. Il-q
 
 ## Immuntar {#mounting}
 
-- **'Il fuq mit-tarf tal-bejt.** L-antenna teħtieġ veduta ċara f'kull direzzjoni li sservi. Anki ftit metri 'l fuq mill-btieħi ta' madwar jgħinu. [Agħżel post](/repeater-guide/#site) fil-gwida tar-repeater turik kif tiċċekkja l-veduta.
-- **'Il bogħod mill-metall.** Kanali tal-ilma, arbli, antenni oħra u btieħi tal-metall ħdejn l-antenna jibdlu x-xejra u s-sintonizzazzjoni tagħha. Immuntaha fuq ras l-arblu, mhux ħdejh.
-- **Wieqfa.** Uża livell; ara [Għaliex vertikali](#vertical).
-- **Ċirku tat-taqtir.** Ħalli l-kejbil jiddendel taħt il-konnettur qabel ma jitla' jew jidħol. Hekk l-ilma jqattar minflok ma jidħol fil-ġonta.
-- **Issiġilla kull konnettur ta' barra.** L-ilma f'konnettur iżid it-telf u jsaddad il-pin. Issiġillah kontra x-xita u ċċekkja s-siġill kull sena.
-- **Sajjetti.** Antenna fuq bejt hija mira. Arrestor tal-iskariku tal-gass fil-kejbil jiskatta f'każ ta' żieda f'daqqa fil-vultaġġ u jibagħtha lejn l-art. Segwi [Hardware](/repeater-guide/#hardware) fil-gwida tar-repeater u r-regoli lokali tiegħek dwar l-ertjar.
+- **Fuq it-tarf tal-bejt.** L-antenna teħtieġ veduta ċara f'kull direzzjoni li tkopri. Anki ftit metri 'l fuq mill-bjut ta' madwar jgħinu. [Agħżel post](/repeater-guide/#site) fil-gwida tar-repeater turik kif tiċċekkja l-veduta.
+- **'Il bogħod mill-metall.** Il-katusi, l-arbli, antenni oħra u bjut tal-metall ħdejn l-antenna jbiddlu l-mudell tar-radjazzjoni u s-sintonizzazzjoni tagħha. Waħħalha fuq nett tal-arblu, mhux mal-ġenb tiegħu.
+- **Wieqfa.** Uża livell tal-bużżieqa; ara [Għaliex vertikali](#vertical).
+- **Drip loop.** Ħalli l-kejbil jiddendel taħt il-konnettur qabel ma jitla' jew jidħol ġewwa. Hekk l-ilma jqattar 'l isfel minflok ma jinżel fil-ġonta.
+- **Issiġilla kull konnettur ta' barra.** L-ilma f'konnettur iżid it-telf u jsaddi l-pin. Issiġillah kontra x-xita u ċċekkja s-siġill kull sena.
+- **Sajjetti.** Antenna fuq bejt hija mira. Arrestor tal-iskariku tal-gass fil-kejbil jiskatta meta jkun hemm surge u jibagħtu lejn l-art. Segwi [Hardware](/repeater-guide/#hardware) fil-gwida tar-repeater u r-regoli lokali tiegħek għall-earthing.
 
 ## Fi ħdan il-limitu legali {#legal}
 

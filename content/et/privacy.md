@@ -5,18 +5,24 @@ description: Mida meshcore-info.eu sinu kohta salvestab, mida ta teistelt server
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6c14cbde'
-  seeded: '2026-11-02'
+  source_hash: '418650f5'
+  seeded: '2026-12-12'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', 'd95a599e', '5577774a', '0162b1a7', 'd487d7f9', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '5c266ab2', '7bc756ee', '06869261', '187a6edc', '98a5b59f', 'cc58079c', '118f5506', '19a82552', 'fd1a0c4d', '9ec51846', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Mida see sait ei tee {#not}
 
-- See ei kasuta analüütika-, statistika- ega jälgimisskripte, ei meie ega kellegi teise omi.
-- See laadib fondid, stiilid ja skriptid ainult sellelt saidilt. Siin pole teistelt saitidelt põimitud videoid, sotsiaalmeedianuppe ega reklaame.
-- Siin pole kontosid ega kommentaare. Saidi kaks vormi, võtmegeneraator ja kanalivalija, ei saada meile midagi.
+- Sait ei kasuta analüütika-, statistika- ega jälgimisskripte, ei meie ega kellegi teise omi.
+- Sait laadib fondid, stiilid ja skriptid ainult siit. Siin pole
+  teistelt saitidelt manustatud videoid, sotsiaalmeedia nuppe ega reklaame.
+- Saidil pole kasutajakontosid ega kommentaare. Võtmegeneraator, jadakonsool ja
+  sihtnumbri otsing lehel Kohalikud grupid töötavad sinu brauseris: mida sa
+  sinna kirjutad, jääb sinu seadmesse.
+- Lehe Kohtumised vorm ei saada meile midagi. See avab GitHubis issue, kuhu on
+  sinu vastused sisse kirjutatud, ja GitHub saab need alles siis, kui sa selle
+  issue esitad.
 
 ## Mis jääb sinu brauserisse {#browser}
 
@@ -26,14 +32,12 @@ alamdomeenides, nii et iga leht avaneb nii, nagu valisid.
 Küpsises on ainult see üks sõna. Kui sa midagi ei vali, ei sea sait küpsist.
 Küpsise eemaldamiseks kustuta brauseris saidi andmed.
 
-Avaleht jätab selles vahekaardis meelde ka selle, et nägid avafilmi, nii et
-teisel külastusel samas vahekaardis avaneb kohe sisu. See märge kaob, kui
-vahekaardi sulged.
+Avaleht jätab ka meelde, et oled selle avafilmi näinud, aga ainult selles vahekaardis. Nii viib teine külastus samas vahekaardis otse sisuni. See märge kaob, kui sa vahekaardi sulged.
 
 Kontrollnimekirjaga lehel, näiteks
-[paigalduse kontrollnimekirjas](/repeater-guide/#checklist), jätab brauser meelde,
-millised punktid märkisid, nii et tagasi tulles on need endiselt märgitud. Märked jäävad
-sinu seadmesse, kuni need eemaldad.
+[repiitri kontrollnimekirjas](/guides/repeater-checklist/), jätab sinu brauser meelde,
+millised punktid sa linnukesega märkisid. Kui tuled tagasi, on need ikka märgitud. Need
+jäävad sinu seadmesse, kuni sa linnukesed eemaldad.
 
 Esileht loeb sinu brauseri eelistatud keeli ja avab saidi sobiva keeleversiooni.
 See kontroll toimub sinu brauseris ega saada midagi välja. Kui esileht on keele valinud
@@ -43,12 +47,12 @@ Keelevaliku eemaldamiseks kustuta brauseris saidi andmed.
 
 ## Mida sait teistelt serveritelt küsib {#requests}
 
-Avaleht ja võrgu leht näitavad reaalajas numbreid saidilt
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu), mida haldab sama vabatahtlike
-rühm. Kanalite otsimise leht küsib sellelt serverilt sinu valitud riigi kanaleid.
-Iga päring sisaldab sinu IP-aadressi, brauseri nime ja versiooni (user agent) ning
-kanalite otsimise lehel ka sinu valitud riiki. Ükski teine leht teiste serveritega
-ühendust ei võta.
+Avaleht ja leht Võrk näitavad reaalajas arve saidilt
+[meshcore-analyzer.eu](https://meshcore-analyzer.eu). Seda saiti haldab sama vabatahtlike
+rühm. Leht Leia kanalid küsib sellest serverist sinu valitud riigi kanaleid.
+Iga päring sisaldab sinu IP-aadressi, sinu brauseri nime ja versiooni (user agent)
+ning lehel Leia kanalid ka sinu valitud riiki. Ükski teine leht ei ühendu
+ühegi teise serveriga.
 
 ## Mida meie veebimajutaja näeb {#host}
 
@@ -58,6 +62,15 @@ ning brauseri nime ja versiooni (user agent), nagu iga veebiserveri puhul. Cloud
 [privaatsuspoliitika](https://www.cloudflare.com/privacypolicy/) kirjeldab, kuidas ettevõte
 neid andmeid käsitleb. Cloudflare palub sinu brauseril ka ebaõnnestunud ühendusest
 talle teatada, et katkestusi näha.
+
+Mõni leht on olemas ka piirkondlikus keeles. Neil lehtedel küsib sait meie
+veebimajutajalt, millisest riigist ja piirkonnast sinu päring tuleb, et
+pakkuda sulle seda keelt. Veebimajutaja tuletab selle sinu IP-aadressist.
+Midagi ei salvestata ega logita. Kui oled keele valinud, lõpetab sait
+küsimise.
+
+Püsivara kirjutamise tööriist hangib sinu plaadi püsivarafaili selle saidi kaudu
+MeshCore'i GitHubi väljalasetest. GitHub näeb meie veebimajutajat, mitte sind.
 
 Seda saiti haldavad vabatahtlikud ei lülita Cloudflare'i veebianalüütikat sisse ja neil
 pole juurdepääsu üksikute külastajate logidele.

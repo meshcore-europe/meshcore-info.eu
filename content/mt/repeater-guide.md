@@ -6,42 +6,44 @@ eyebrow: 868 MHz · sa 500 mW · mingħajr liċenzja
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd42ee2ac'
-  seeded: '2026-11-21'
+  source_hash: '3c01776d'
+  seeded: '2026-12-13'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['05ee477a', '938c518c', '824ab38e', '662ea23c', '70faf508', 'b9991666', '69d7162f', 'bf712994', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['20ac0371', 'ed2b1adf', '432543ee', '7af42c89', 'd0f7543a', '9ef3580f', '3476aef7', '1bab7bec', 'bbea9a0c', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '957ae975', '98874949', '96d1ebad', 'dbd9fa1f', 'aa06d32b', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', 'e7f16724', 'd2e34ff0', 'bb195cfc', '90338c64', '2b1d995b', '992bed82', '62eb1543', '210f1b66', 'e817b1f7', '63f961dc', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', 'f5cfb426', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', '8aac2b33', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '684c9f4f', 'ede40fa5', 'b295580f', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
-Ir-ripetituri huma s-sinsla tal-mesh. Il-companions, ir-radjijiet li minnhom tibgħat il-messaġġi, ma jgħaddux il-messaġġi 'l quddiem. Għalhekk, mingħajr ripetituri tilħaq biss lin-nies fil-medda diretta tiegħek. Ripetitur fil-post it-tajjeb ikabbar il-mesh għal kulħadd madwaru. Din il-gwida ssegwi l-firmware MeshCore v1.18.0.
+Ir-repeaters iżommu l-mesh għaddej. Il-companions, ir-radjijiet li minnhom tibgħat il-messaġġi, ma jibagħtux il-messaġġi 'l quddiem. Għalhekk, mingħajr repeaters, tilħaq biss lin-nies fil-medda diretta tiegħek. Repeater fil-post it-tajjeb iwessa' l-mesh għal kulħadd madwaru. Din il-gwida timxi mal-firmware MeshCore 1.19.0.
 
 Qabel ma tibda, kellem lill-[grupp lokali](/community/) tiegħek. Il-grupp jaf fejn hemm nuqqas ta' kopertura, liema [preset tuża ż-żona tiegħek](/guides/settings/) u kif jissemmew ir-ripetituri. Fittex ir-ripetituri qrib tiegħek fuq il-[mapep tal-kopertura](/map/), u sellem fuq il-[kanali](/guides/channels/) pubbliċi jew lokali.
 
 ## Għandek bżonn wieħed? {#need}
 
-Ripetitur jerġa' jibgħat kull messaġġ flood li jisma', u r-ripetituri kollha fil-medda jaqsmu l-istess ħin fuq l-arja. Fejn il-mesh diġà jilħqek, ripetitur ieħor iżid it-traffiku, mhux il-kopertura. Companion f'post għoli, f'tieqa tal-attic jew fuq gallarija, jista' jkun biżżejjed.
+Repeater jgħaddi kull messaġġ flood li jisma'. Ir-repeaters kollha fil-medda jaqsmu l-istess ħin fl-arja. Fejn il-mesh diġà jilħqek, repeater ieħor iżid it-traffiku, mhux il-kopertura. Companion imqiegħed f'post għoli, f'tieqa tal-attic jew fuq gallarija, jista' jkun dak kollu li għandek bżonn.
 
 Waħħal ripetitur fejn hemm nuqqas ta' kopertura:
 
 - il-[mapep tal-kopertura](/map/) ma juru l-ebda ripetitur qrib tiegħek, jew juru biss ripetituri li l-companion tiegħek ma jismax;
 - il-grupp lokali tiegħek jgħid li ż-żona għandha bżonn wieħed.
 
+Mappa turi fejn jinsabu r-repeaters, mhux jekk il-companion tiegħek jilħaqhomx.
+Iċċekkja dan qabel ma tiddeċiedi:
+
+- **Sib in-nodes qrib tiegħek.** Din l-għodda fl-app MeshCore titlob lir-repeaters fil-medda diretta biex iwieġbu. Turik ukoll kemm jismagħek tajjeb kull wieħed minnhom. Il-companion tiegħek għandu bżonn firmware 1.10.0 jew verżjoni aktar ġdida.
+- **Dur fiż-żona.** Ħu l-companion tiegħek madwar iż-żona, ibgħat ping lir-repeaters u ibgħat messaġġi ta' prova. Fejn il-messaġġi ma jibqgħux jgħaddu, hemm nuqqas ta' kopertura.
+- **Segwi messaġġ ta' prova.** Ibgħat messaġġ fuq kanal u fittex għalih fuq [analyser](/map/). L-analyser juri liema repeaters għaddewh 'il quddiem.
+
+F'żona mimlija, ir-repeater tiegħek jisma' ħafna oħrajn. Allura [qawwa tat-trażmissjoni](#erp) aktar baxxa tista' tkun biżżejjed, u żżomm lir-repeater tiegħek milli jżid it-traffiku 'l bogħod.
+
 ## Agħżel il-post {#site}
 
 L-għoli jgħodd aktar mill-qawwa. LoRa fuq 868 MHz jasal l-aħjar f'linja tal-vista ħielsa. L-għoljiet, il-binjiet u s-siġar fitti jnaqqsu l-medda ferm aktar milli jistgħu jpattu ftit milliwatts żejda.
 
-- **Itla' fl-għoli.** Saqaf, arblu, bini għoli jew għolja jkopru ferm aktar
-  minn xifer tat-tieqa. Anki ftit metri fuq is-soqfa ta' madwarek jgħinu.
-- **Żomm l-antenna fil-beraħ.** Waħħalha 'l fuq mit-truf tas-saqaf, 'il bogħod
-  mill-metall, mill-katusi u minn antenni oħra.
-- **Iċċekkja l-vista.** Għodod bħal [HeyWhatsThat](https://www.heywhatsthat.com/)
-  juruk x'jidher minn post. L-app MeshCore
-  [tikkalkula x'jista' jilħaq repeater f'dak il-post](#check-site).
-- **Ħalli spazju ħieles.** Path tar-radju jeħtieġ spazju ħieles madwar il-linja
-  diretta, mhux il-linja biss. Fi 868 MHz dak l-ispazju huwa madwar 20 m
-  f'nofs path ta' 5 km. Fuq 20 km huwa madwar 40 m.
-- **Itlob il-permess.** Ikseb il-kunsens tas-sid għas-saqaf jew l-arblu, u
-  ftiehem kif se tilħaq ir-repeater għall-manutenzjoni.
+- **Itla' fil-għoli.** Saqaf, arblu, bini għoli jew għolja jkopru ħafna aktar minn xifer tat-tieqa. Anki ftit metri fuq is-soqfa ta' madwarek jgħinu. Għal eżempji, ara l-[postijiet li juża DTIS](https://www.dtis.io/locaties) fl-Olanda: 30 repeater, minn 10 sa 208 m fl-għoli. F'Drenthe, repeater jinsab fuq it-[torri tat-TV f'Hoogersmilde](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/).
+- **Żomm l-antenna fil-miftuħ.** Waħħalha 'l fuq mit-truf tas-saqaf, 'il bogħod mill-metall, mill-kanali tal-ilma tax-xita u minn antenni oħra.
+- **Iċċekkja l-vista.** Għodod bħal [HeyWhatsThat](https://www.heywhatsthat.com/) juruk x'jidher minn post. L-app MeshCore [tikkalkula x'jista' jilħaq repeater f'dak il-post](#check-site).
+- **Ħalli spazju ħieles.** Path tar-radju jeħtieġ spazju ħieles madwar il-linja diretta, mhux il-linja biss. Fuq 868 MHz, dak l-ispazju huwa ta' xi 20 m madwar in-nofs ta' path ta' 5 km. Fuq 20 km huwa ta' xi 40 m.
+- **Itlob il-permess.** Ikseb il-kunsens tas-sid għas-saqaf jew għall-arblu, u ftiehem miegħu kif se tilħaq ir-repeater għall-manutenzjoni. Ibagħtlu [Repeater fuq il-bini tiegħek](/guides/host-a-repeater/). Il-gwida twieġeb il-mistoqsijiet tiegħu u fiha ftehim qasir biex jiffirmah.
 
 ### Iċċekkja post fl-app {#check-site}
 
@@ -58,7 +60,9 @@ l-għoli li qed tippjana fis-settings tal-għodda. Antenna Coverage tibda b'ante
 li tirċievi f'għoli ta' 1 m. Mingħajr radju mqabbad, Line of Sight tibda fuq 915 MHz:
 daħħal il-frekwenza tal-[preset](/guides/settings/) tiegħek fis-settings tagħha.
 
-L-għodod jikkalkulaw mid-data tal-għoli u ma jittestjawx ir-radju tiegħek. Iċċekkja s-siġar u l-binjiet il-ġodda int stess, imbagħad ħu companion sal-post u ara liema repeaters jisma'.
+L-għodod jikkalkulaw mid-data tal-għoli u ma jittestjawx ir-radju tiegħek. Iċċekkja s-siġar u
+l-binjiet ġodda int stess, imbagħad ħu companion sal-post u ara liema
+repeaters jisma'.
 
 ![Line of Sight fl-app ta' MeshCore: l-art bejn 2 punti u l-ispazju li s-sinjal għandu bżonn fuqha](/media/guides/line-of-sight.webp)
 
@@ -66,11 +70,28 @@ L-għodod jikkalkulaw mid-data tal-għoli u ma jittestjawx ir-radju tiegħek. I�
 
 ## Hardware {#hardware}
 
-- **Bord.** Agħżel bord nRF52 li juża ftit enerġija, bħall-[Heltec T114](/devices/), RAK WisBlock jew is-SenseCAP Solar Node. Il-bordijiet ESP32 jużaw aktar enerġija (il-paġna tal-apparati timmarkahom High), u għalhekk huwa diffiċli tħaddimhom bix-xemx.
-- **Antenna.** Uża antenna magħmula għal 868 MHz u waħħalha vertikali. Il-[gwida tal-antenni](/guides/antenna/) tispjega t-tipi, il-konnetturi, il-kejbil u t-twaħħil. Il-gain tal-antenna jgħodd għal-limitu legali tal-qawwa: ara [Il-limiti legali](#legal).
-- **Kejbil.** Żomm il-kejbil koassjali qasir, jew uża kejbil b'telf baxx. Fuq 868 MHz, ftit metri ta' kejbil irqiq jistgħu jitilfu nofs il-qawwa tiegħek.
-- **Kaxxa.** Kaxxa li tiflaħ it-temp (IP65 jew aħjar) b'cable gland, toqba tal-arja jew tad-drenaġġ kontra l-kondensazzjoni, u kulur ċar jew dell mix-xemx. Il-batteriji jbatu fis-sħana, u ma tistax tiċċarġjahom taħt iż-żero.
-- **Sajjetti.** Antenna fuq il-bejt hija mira għas-sajjetti. Imxi mar-regoli lokali dwar l-ertjar, jew waħħalha f'post fejn sajjetta ma tilħaqx il-wajers tal-bini.
+- **Board.** Agħżel board nRF52 li jikkonsma ftit enerġija, bħal
+  [Heltec T114](/devices/), RAK WisBlock jew is-SenseCAP Solar Node. Il-boards
+  ESP32 jikkonsmaw aktar enerġija (il-paġna tal-apparat timmarkahom High).
+  Għalhekk huwa diffiċli tħaddimhom bl-enerġija tax-xemx.
+- **Antenna.** Uża antenna magħmula għal 868 MHz, immuntata wieqfa.
+  [Il-gwida tal-antenni](/guides/antenna/) tkopri t-tipi, il-connectors, il-kejbil
+  u l-immuntar. Il-gain tal-antenna jgħodd fil-limitu legali tal-qawwa. Ara
+  [Limiti legali](#legal).
+- **Kejbil.** Żomm il-kejbil koassjali qasir, jew uża kejbil b'telf baxx. F'868
+  MHz, ftit metri ta' kejbil irqiq jistgħu jitilfu nofs il-qawwa tiegħek.
+- **Kaxxa.** Kaxxa li ma jidħolx ilma fiha (IP65 jew aħjar) b'cable gland,
+  b'toqba ta' ventilazzjoni jew ta' drenaġġ kontra l-kondensazzjoni, u b'kulur
+  ċar jew dell kontra x-xemx. Il-batteriji jbatu fis-sħana. Taħt iż-żero ma
+  jistgħux jiġu ċċarġjati.
+- **Sajjetti.** Antenna fuq saqaf hija mira. Segwi r-regoli lokali tal-earthing,
+  jew immuntaha fejn sajjetta ma tilħaqx il-wajers tal-bini.
+
+**Ara bini sħaħ.** Il-komunità Ċeka telenka
+[bini ta' repeaters](https://meshcore.cz/en:hardware:stavby) bil-partijiet,
+il-prezzijiet u klassifikazzjoni tar-riskju tan-nar. Dawn huma eżempji, u l-wiki ma
+vverifikathomx. Il-batteriji jistgħu jaqbdu n-nar: ibni wieħed int stess biss jekk
+tifhem fl-elettronika.
 
 ## L-enerġija u d-daqs tas-sistema solari {#power}
 
@@ -86,6 +107,43 @@ Imbagħad iddeċiedi d-daqs tal-batterija u tal-pannell:
 
 Eżempju maħdum, b'numri preżunti: ripetitur li juża 1 Wh kuljum jeħtieġ batterija ta' mill-inqas 7 Wh għal ġimgħa ta' riżerva, madwar 2 Ah ta' kapaċità li tista' tintuża f'3.7 V. Jekk PVGIS jgħid li pannell ta' 1 W fil-post tiegħek jagħti 0.5 Wh kuljum f'Diċembru, għandek bżonn pannell ta' mill-inqas 2 W. Pannell ta' 3 sa 5 W iħalli marġni għas-sħab, għas-silġ u għat-tixjiħ.
 
+### Mejjel il-pannell {#panel}
+
+Ix-xemx tax-xitwa tibqa' baxxa, għalhekk pannell mimdud ċatt jaqbad ftit dawl.
+Dawwru lejn in-nofsinhar u mejjlu minn 60 sa 70°. Is-silġ ukoll jiżloq minnu aktar malajr.
+
+Dan hu kemm jagħti kull watt ta' pannell f'jum medju ta' Diċembru:
+
+| Post | Ċatt | Immejjel 60° |
+| --- | --- | --- |
+| Ruma | 1.34 Wh | 3.13 Wh |
+| Munich | 0.71 Wh | 1.85 Wh |
+| Amsterdam | 0.37 Wh | 1.08 Wh |
+| Stokkolma | 0.08 Wh | 0.54 Wh |
+| Trondheim | 0.01 Wh | 0.08 Wh |
+| Tromsø | 0 Wh | 0 Wh |
+
+Ikkalkulati b'PVGIS 5.2 għal pannell li jħares lejn in-nofsinhar, b'telf ta' 14%. Is-siġar,
+il-binjiet u l-borra jnaqqsu dawn in-numri. L-aħħar verifika: 3 ta' Diċembru 2026.
+
+**Fit-tramuntana l-bogħod**, ix-xemx ma żżommx repeater għaddej matul ix-xitwa. Qrib
+Tromsø ma tagħti xejn f'Diċembru u Jannar, ikun x'ikun l-angolu. Agħżel post b'elettriku
+mill-mains, jew stenna li r-repeater jieqaf sakemm terġa' tiġi x-xemx.
+
+### Agħżel pannell li jaqbel mal-bord {#panel-voltage}
+
+Wisq volts jistgħu jagħmlu ħsara lill-input solari tal-bord. Iċċekkja l-limitu tal-bord tiegħek
+qabel ma tixtri pannell:
+
+- Il-base board RAK19007 jaċċetta
+  [mhux aktar minn 5.5 V](https://docs.rakwireless.com/product-categories/wisblock/rak19007/datasheet/).
+- Għall-Heltec T114, Heltec jirrakkomanda
+  [pannell ta' madwar 5 V](https://heltec.org/project/mesh-node-t114/).
+- Il-Heltec MeshSolar jeħtieġ pannell ta'
+  [18 sa 24 V](https://resource.heltec.cn/download/MeshSolar/datasheet/MeshSolar_V1.0.0.pdf).
+
+Pannell ta' 12 V għandu bżonn charger magħmul apposta għalih, bejn il-pannell u l-batterija.
+
 ## Ikkonfigurah {#config}
 
 **Installa l-firmware.** Uża l-[web flasher](https://flasher.meshcore.io) u agħżel il-firmware **Repeater** għall-bord tiegħek. Il-passi tal-installazzjoni tal-firmware tinsabhom f'[Ibda](/get-started/#flash).
@@ -94,8 +152,9 @@ Eżempju maħdum, b'numri preżunti: ripetitur li juża 1 Wh kuljum jeħtieġ ba
 
 | X'inhu | Kmand |
 |---|---|
-| Biddel il-password tal-admin | `password <new password>` |
+| Ibdel il-password tal-admin | `password <new password>` |
 | Password għall-mistednin, li jistgħu jaqraw l-istatus tiegħu | `set guest.password <password>` |
+| Password biex taqra s-sensuri tiegħu wkoll, mill-verżjoni 1.19 | `set ro.password <password>` |
 | Agħtih isem | `set name <name>` |
 | Preset tar-radju: frekwenza, bandwidth, SF, CR (agħmel reboot biex jidħol fis-seħħ) | `set radio 869.618,62.5,8,8` |
 | Limitu tad-duty cycle, f'perċentwal | `set dutycycle 10` |
@@ -113,6 +172,21 @@ password u jaqra l-istatus tar-repeater u l-ġirien tiegħu. Kull talba hija
 traffiku fuq il-mesh. Agħżel password għall-mistednin u agħtiha lin-nies li
 għandhom bżonnha.
 
+Mill-verżjoni 1.19, repeater jista' jkollu wkoll password għall-qari biss. Min jidħol biha
+jaqra wkoll is-sensuri tar-repeater, u ma jibdel xejn. Fil-bidu din il-password tkun
+vojta, u allura ħadd ma jista' jużaha. It-3 passwords iridu jkunu differenti minn
+xulxin.
+
+**Ibgħat ftit adverts.** Repeater jgħaddi l-messaġġi mingħajr adverts. L-adverts tiegħu
+iżiduh biss mal-listi tal-kuntatti ta' nies oħra. Advert flood jinxtered bħal ewwel
+messaġġ: kull repeater li jismgħu jerġa' jibagħtu, sa 8 hops b'mod awtomatiku.
+Repeater jibgħat wieħed kull 47 siegħa b'mod awtomatiku. Itfih bil-kmand
+`set flood.advert.interval 0`, ħlief jekk il-[grupp lokali](/community/) tiegħek jitolbu.
+Jekk iżżommu, l-itwal intervall huwa ta' 168 siegħa. Advert zero-hop
+jasal biss għand nodes fil-medda diretta u jiswa trażmissjoni waħda. Repeater ġdid
+jibgħat wieħed kull 2 minuti sakemm taħżen xi setting. Biex iżżommhom,
+issettja `advert.interval` bejn 60 u 240 minuta.
+
 **Agħżel isem.** Semmih kif il-grupp lokali tiegħek isemmi r-repeaters tiegħu.
 Jekk m'intix f'grupp, poġġi fih il-pajjiż, il-post u isem qasir, bħal
 `DE-63477-MUF1`. Hekk operaturi oħra jaraw fejn jinsab ir-repeater. Isem jieħu
@@ -120,19 +194,19 @@ sa 31 byte, u 23 jidħlu f'advert li jġorr ukoll pożizzjoni.
 
 L-eżempju ta' `set radio` hawn fuq huwa EU/UK (Narrow). Minflok, uża l-valuri tal-preset taż-żona tiegħek: [Is-settings rakkomandati](/guides/settings/) jelenkawhom skont il-pajjiż.
 
-**Issettja l-arloġġ.** Mingħajr modulu tal-arloġġ (RTC), repeater jitlef il-ħin kull
-meta jaqa' d-dawl u jerġa' jibda f'Mejju 2024. Waqt li jaħdem, l-arloġġ tiegħu
-jiżvija wkoll: jimxi aktar 'il quddiem jew jibqa' lura. Għalhekk issettja l-arloġġ
-minn żmien għal żmien: idħol mill-bogħod mill-app u uża `clock sync`, jew issettja
-l-ħin bl-USB. B'modulu RTC rari jkollok bżonn tagħmel dan: iżomm il-ħin meta jaqa'
-d-dawl u jiżvija ferm inqas. Il-firmware isib waħdu modulu DS3231, RV3028, PCF8563
-jew RX8130.
+**Issettja l-arloġġ.** Mingħajr modulu tal-arloġġ (RTC), repeater jitlef il-ħin ma' kull qtugħ
+tad-dawl u jerġa' jibda minn Mejju 2024. Waqt li jaħdem, l-arloġġ tiegħu jitbiegħed ukoll mill-ħin:
+jimxi 'l quddiem jew lura. Għalhekk issettja l-arloġġ minn żmien għal żmien: idħol mill-bogħod
+mill-app u uża `clock sync`, jew issettja l-ħin permezz tal-USB. B'modulu RTC rari jkollok bżonn tagħmel dan:
+il-modulu jżomm il-ħin anke meta jinqata' d-dawl u jitbiegħed ferm inqas. Il-firmware isib waħdu modulu
+DS3231, RV3028, PCF8563 jew RX8130.
 
-**Bord b'GPS** jissettja t-tnejn għalik. Wara `gps on` ir-repeater jieħu l-ħin
-mill-GPS kull 30 minuta, u `gps setloc` jikkopja l-pożizzjoni tiegħu f'`lat` u
-`lon`. Il-GPS jikkonsma l-enerġija l-ħin kollu li jkun mixgħul. Jekk taħdem
-bl-enerġija solari, ħaddem `gps setloc` darba fis-sit u itfih b'`gps off`.
-Imbagħad l-arloġġ jerġa' jkollu bżonn `clock sync`.
+**Board bil-GPS** jissettjalek it-tnejn. Wara `gps on` ir-repeater jieħu
+l-ħin mill-GPS kull 30 minuta, u `gps setloc` jikkopja l-pożizzjoni tiegħu f'`lat`
+u `lon`. Il-GPS jikkonsma l-enerġija sakemm ikun mixgħul. Jekk taħdem bl-enerġija solari,
+ħaddem `gps setloc` darba fis-sit u itfih b'`gps off`. Imbagħad l-arloġġ
+jerġa' jkollu bżonn `clock sync`. Mill-verżjoni 1.19, `gps period 1h` iqajjem
+il-GPS darba fis-siegħa minflok ma jżommu mixgħul.
 
 **Immaniġġjah mill-bogħod.** Ladarba jkun fuq il-mesh, idħol mill-app MeshCore bil-password tal-admin. Hemmhekk taqra l-istatus tiegħu u tuża l-istess kmandi bir-radju. Xi kmandi jaħdmu bl-USB biss, bħal `set freq` u r-reset tal-fabbrika `erase`.
 
@@ -142,7 +216,10 @@ Il-lista sħiħa tal-kmandi tinsab fir-[referenza tas-CLI ta' MeshCore](https://
 
 ## Aġġornah fuq l-arja {#update}
 
-Ladarba r-ripetitur ikun fl-għoli, taġġornah mill-art. Idħol mill-app MeshCore bil-password tal-admin, iftaħ il-linja tal-kmandi tiegħu u ikteb `start ota`. Dak li jiġri wara jiddependi mill-bord. Bordijiet oħra jwieġbu `Error`, u dawk taġġornahom bl-USB.
+Ladarba r-repeater ikun fil-għoli, taġġornah mill-art. Idħol mill-app
+MeshCore bil-password tal-admin, iftaħ il-command line tiegħu u ikteb
+`start ota`. Il-passi għall-boards nRF52 u ESP32 jinsabu hawn taħt. Kull board ieħor iwieġeb `Error`:
+aġġornah bl-USB.
 
 **Bordijiet nRF52**, bħal RAK, Heltec T114, Seeed XIAO u SenseCAP Solar:
 
@@ -160,9 +237,12 @@ Wara aġġornament, `ver` juri l-verżjoni tal-firmware li qed taħdem issa.
 
 **Bordijiet ESP32**, bħall-Heltec V3 u V4:
 
-1. Niżżel il-`.bin` **non-merged** għall-bord tiegħek mill-web flasher: il-fajl li f'ismu m'hemmx "merged".
-2. Ikteb `start ota`. Ir-ripetitur jiftaħ network WiFi bl-isem `MeshCore-OTA` u jwieġeb bl-indirizz tal-paġna tat-tlugħ.
-3. Fil-medda tal-WiFi, qabbad it-telefon jew il-laptop ma' dak in-network, iftaħ l-indirizz u tella' l-fajl.
+1. Niżżel il-fajl `.bin` **non-merged** għall-bord tiegħek mill-web flasher:
+   il-fajl li m'għandux "merged" f'ismu.
+2. Ikteb `start ota`. Ir-repeater jiftaħ netwerk Wi-Fi bl-isem `MeshCore-OTA`
+   u jwieġeb bl-indirizz tal-paġna tal-upload tiegħu.
+3. Meta tkun fil-medda tal-Wi-Fi, qabbad it-telefon jew il-laptop tiegħek ma' dak in-netwerk, iftaħ
+   l-indirizz u tella' l-fajl.
 
 ## Il-limiti legali {#legal}
 

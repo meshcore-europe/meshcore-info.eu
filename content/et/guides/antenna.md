@@ -1,16 +1,16 @@
 ---
 title: Antennijuhend
 lead: Õige ja hästi paigaldatud antenniga jõuad kaugemale kui suurema võimsusega. Kontrolli oma companion-seadme antenni, seejärel vali repiiterile antenn, ühenda see ja paigalda.
-description: 'Vali ja paigalda MeshCore''i antenn 868 MHz jaoks: companion-seadme piitsantenni kontroll, antennitüübid ja võimendus, liitmikud, kaabli kadu meetri kohta, filtrid, paigaldus ja võimenduse arvestamine seadusliku piiri juures.'
+description: 'Vali ja paigalda MeshCore antenn 868 MHz jaoks: kontrolli companion-seadme piitsantenni, antennitüüpe ja võimendust, pistikuid, kaabli kadu meetri kohta, filtreid, paigaldust ning seda, kuidas võimendus arvestub seadusliku piirmäära sisse.'
 eyebrow: Companion-seade ja repiiter · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-12'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 Kõrgus, häälestatud antenn ja lühike kaabel annavad rohkem levi kui ükski lisamillivatt. See juhend algab companion-seadmest, raadiost, millega sõnumeid saadad. Seejärel tuleb juttu repiiteri antennist. Repiiter on katusel või mastis asuv sõlm, mis annab sõnumeid edasi.
@@ -21,7 +21,7 @@ Kõrgus, häälestatud antenn ja lühike kaabel annavad rohkem levi kui ükski l
 Ühenda antenn enne raadio sisselülitamist. Kui LoRa-raadio saadab ilma antennita, võib see oma kiibi ära rikkuda.
 {{< /callout >}}
 
-Plaadiga kaasas olnud antennist piisab. Ühenda see, hoia sõlme püsti ja hakka sõnumeid saatma. Parem antenn annab companion-seadmele vähe juurde, levialas olev repiiter aga palju.
+Plaadiga kaasas olnud antenn teeb oma töö ära. Kinnita see, hoia sõlme püsti ja hakka sõnumeid saatma. Companion-seadmele annab parem antenn vähe juurde; levialas olev repiiter annab palju.
 
 Osta eraldi piitsantenn ainult siis, kui kaasasolev on katki või puudub. Kõik 868 MHz jaoks müüdavad piitsantennid ei ole sellele sagedusele häälestatud. [Kontrolli seda NanoVNA-ga](#nanovna), taskusuuruse antennianalüsaatoriga, enne kui seda usaldad, või laena antenn töötavalt plaadilt.
 
@@ -42,7 +42,7 @@ Müügil on tuntud antennide koopiaid ja mõni 868 MHz antennina müüdav antenn
 
 ## Võimendus ja kiir {#gain}
 
-Võimendus ei lisa võimsust. See võtab signaali, mis läheks üles ja alla, ning saadab selle piki horisonti. See on nagu taskulamp, mille valgust koondad: patarei on sama, kiir pikem ja kitsam. Seda näitavad sama tootja dipool ja kollineaarantenn:
+Võimendus ei lisa võimsust. See võtab signaali, mis muidu läheks üles ja alla, ning saadab selle piki horisonti. Nagu taskulamp, mille valgust koondad: sama patarei, pikem ja kitsam valgusvihk. Sama tootja dipool ja kollineaarantenn näitavad seda:
 
 | Antenn | Võimendus | Kiire vertikaalne laius |
 |---|---|---|
@@ -55,7 +55,7 @@ Joonisel on lõige läbi masti, küljelt vaadatuna. Pööra seda ümber masti ja
 
 Katusel vajad just lamedat kiirt. Sõlmedest kõrgel oleval mäel läheb 23-kraadine kiir neil üle pea, dipool aga katab need. Yagi läheb veel kaugemale: 16.6 dBi kiires, mis on 23 kraadi kõrge ja 25 kraadi lai (Amphenol Procom 7176870), ning külgedele ei lähe midagi.
 
-Võimendust mõõdetakse võrdlusantenni suhtes. dBi võrdleb ideaalse antenniga, mis saadab signaali igas suunas võrdselt. dBd võrdleb poollainedipooliga, millel endal on 2.15 dBi: isegi kõige lihtsam antenn ei saada midagi otse üles ega alla. Pikem dipool, 1.25 lainepikkust, jõuab 5.2 dBi-ni. Kollineaarantenn laob selle asemel poollaine-elemendid üksteise kohale: mida rohkem elemente, seda suurem võimendus. Kui surud sama signaali poole väiksemasse ruumi, on see seal kaks korda tugevam: 3 dB. Kui veerandisse, siis 4 korda tugevam: 6 dB. Tootjad annavad võimenduse dBi-des, seaduslik piir on arvestatud dBd-des, vaata jaotist [Seadusliku piiri sees](#legal).
+Võimendust mõõdetakse võrdluse suhtes. dBi võrdleb ideaalse antenniga, mis saadab igas suunas ühtemoodi. dBd võrdleb poollainedipooliga, millel endal on 2.15 dBi: isegi kõige lihtsam antenn ei saada midagi otse üles ega alla. Pikem dipool, 1.25 lainepikkust, jõuab 5.2 dBi-ni. Kollineaarantenn laob selle asemel poollaine-elemente üksteise peale: mida rohkem neid on, seda suurem on võimendus. Suru sama signaal poole väiksemasse ruumi ja see on seal kaks korda tugevam: 3 dB. Veerandisse suruna on see 4 korda tugevam: 6 dB. Tootjad annavad võimenduse dBi-des, seaduslik piir arvestab dBd-des, vaata [Seadusliku piiri sees](#legal).
 
 ### Milline võimendus sobib sinu asukohale {#choose-gain}
 
@@ -71,7 +71,7 @@ Suur võimendus aitab ainult siis, kui tead, kus sõlmed asuvad: repiiteri ümbe
 
 ## Miks vertikaalselt {#vertical}
 
-Antennid kuulevad üksteist kõige paremini, kui need on samas suunas. Kadu kasvab koos nendevahelise nurgaga: 45 kraadi juures kaotad 3 dB, poole oma signaalist. 90 kraadi juures, kui lamav antenn on püstise vastas, ei jõua teoreetiliselt kohale midagi. Võrgu antennid seisavad püsti, seega peab ka sinu antenn püsti seisma. See kehtib ka laual oleva companion-seadme kohta: kui paned selle pikali, kuulevad kõik sõlmed sinu ümber sind halvemini.
+Antennid kuulevad üksteist kõige paremini, kui nad on ühes suunas. Mida suurem on nendevaheline nurk, seda suurem on kadu: 45 kraadi juures kaotad 3 dB, poole oma signaalist. 90 kraadi juures, kui lamav antenn on püstise vastas, ei jõua teoreetiliselt midagi kohale. Võrgu antennid seisavad püsti, seega seisab püsti ka sinu antenn. Sama kehtib laual oleva companion-seadme kohta: kui paned selle pikali, kuuleb iga sõlm sinu ümber vähem.
 
 ## Liitmikud {#connectors}
 
@@ -114,12 +114,12 @@ Filtrid on väga erinevad, seega kontrolli enne ostmist andmelehte. Filtri nimis
 
 ## Paigaldus {#mounting}
 
-- **Katuseservast kõrgemale.** Antenn vajab vaba vaatevälja igas suunas, mida see teenindab. Isegi mõni meeter ümbritsevatest katustest kõrgemal aitab. Repiiteri juhendi jaotis [Vali asukoht](/repeater-guide/#site) näitab, kuidas vaatevälja kontrollida.
-- **Metallist eemale.** Antenni kõrval olevad vihmaveerennid, mastid, teised antennid ja metallkatused muudavad selle kiirgusmustrit ja häälestust. Paigalda see masti tippu, mitte selle kõrvale.
-- **Püsti.** Kasuta vesiloodi, vaata jaotist [Miks vertikaalselt](#vertical).
-- **Tilgasilmus.** Lase kaablil enne üles või sisse suundumist liitmikust allapoole rippuda. Nii tilgub vesi maha ega valgu ühenduskohta.
-- **Tihenda iga välisliitmik.** Vesi liitmikus suurendab kadu ja söövitab tihvti. Tihenda liitmik vihma vastu ja kontrolli tihendust igal aastal.
-- **Välk.** Katusel olev antenn on märklaud. Kaablisse paigaldatud gaaslahenduspiirik rakendub liigpinge korral ja juhib selle maasse. Maanduse puhul järgi repiiteri juhendi jaotist [Riistvara](/repeater-guide/#hardware) ja kohalikke nõudeid.
+- **Katuse servast kõrgemal.** Antennil peab olema vaba vaade igas suunas, mida see katab. Isegi mõni meeter ümbritsevatest katustest kõrgemal aitab. Repiiteri juhendi osa [Vali asukoht](/repeater-guide/#site) näitab, kuidas vaadet kontrollida.
+- **Metallist eemal.** Antenni kõrval olevad vihmaveerennid, mastid, teised antennid ja plekk-katused muudavad selle kiirgusmustrit ja häälestust. Paigalda antenn masti tippu, mitte selle kõrvale.
+- **Püsti.** Kasuta vesiloodi; vaata [Miks vertikaalselt](#vertical).
+- **Tilgasilmus.** Lase kaablil liitmiku all rippuda, enne kui see üles või sisse läheb. Nii tilgub vesi maha ega jookse ühenduskohta.
+- **Tihenda iga välisliitmik.** Liitmikku sattunud vesi suurendab kadu ja söövitab kontakttihvti. Tihenda liitmik vihma eest ja kontrolli tihendit igal aastal.
+- **Välk.** Katusel olev antenn on sihtmärk. Kaablisse paigaldatud gaaslahenduspiirik rakendub liigpinge korral ja juhib selle maasse. Järgi repiiteri juhendi osa [Riistvara](/repeater-guide/#hardware) ja oma kohalikke maandusreegleid.
 
 ## Seadusliku piiri sees {#legal}
 

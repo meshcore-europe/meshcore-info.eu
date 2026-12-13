@@ -5,20 +5,20 @@ description: Τρέξε το meshcoretomqtt σε ένα Raspberry Pi ή σε ά�
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e0f7daa0'
-  seeded: '2026-10-31'
+  source_hash: '6ea21cd5'
+  seeded: '2026-12-13'
   fields: {title: 'fd2dd667', lead: 'fa0c29ce', description: 'ed719ece'}
-  sections: ['af5761f3', 'dca6b13e', '06316a22', '61b943e5', '55d5754a']
-  blocks: ['af5761f3', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', 'b3d5ca4d', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
+  sections: ['b9f2aee4', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
+  blocks: ['b9f2aee4', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
 ---
 
-Αναμεταδότης είναι ένας κόμβος που προωθεί τα μηνύματα. Θέλεις η κίνησή του να φτάνει σε
-έναν MQTT broker: στον δικό σου για ένα dashboard ή μια βάση δεδομένων, ή στον broker του
+Ο αναμεταδότης είναι ένας κόμβος που προωθεί μηνύματα. Θέλεις η κίνησή του να φτάνει σε έναν MQTT
+broker: στον δικό σου για ένα dashboard ή μια βάση δεδομένων, ή στον broker του
 [MeshCore Analyzer](https://meshcore-analyzer.eu/). Ή ο αναμεταδότης σου δεν έχει
-δικό του Wi-Fi, αλλά δίπλα του βρίσκεται ένα Raspberry Pi ή ένας server.
+δικό του Wi-Fi, αλλά δίπλα του υπάρχει ένα Raspberry Pi ή ένας server.
 Το [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), ένα εργαλείο της κοινότητας,
-είναι η γέφυρα: στέλνει την κίνηση από εκείνον τον υπολογιστή. Ο αναμεταδότης σου συνεχίζει
-να αναμεταδίδει, γιατί η γέφυρα διαβάζει μόνο ό,τι καταγράφει εκείνος μέσω USB.
+είναι η γέφυρα: στέλνει την κίνηση από αυτόν τον υπολογιστή. Ο αναμεταδότης σου συνεχίζει
+να αναμεταδίδει, γιατί η γέφυρα διαβάζει μόνο όσα καταγράφει εκείνος μέσω USB.
 
 ## Τι χρειάζεσαι {#need}
 
@@ -38,8 +38,8 @@ translation:
 
 ## Εγκατάσταση {#install}
 
-Σύνδεσε τον αναμεταδότη στον υπολογιστή. Μετά τρέξε το script εγκατάστασης του
-meshcoretomqtt σε εκείνον τον υπολογιστή:
+Σύνδεσε τον αναμεταδότη στον υπολογιστή και μετά τρέξε το script εγκατάστασης του meshcoretomqtt
+σε αυτόν τον υπολογιστή:
 
 ```text
 curl -fsSL https://raw.githubusercontent.com/Cisien/meshcoretomqtt/main/install.sh | sudo bash

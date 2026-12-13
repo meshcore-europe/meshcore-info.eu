@@ -5,11 +5,11 @@ description: Maach aus engem ESP32-Repeater e MeshCore-Observer mat der DMC-Obse
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7b9a9320'
-  seeded: '2026-11-02'
+  source_hash: '81677637'
+  seeded: '2026-12-13'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '0ccd4a85', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '602a1021']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', '49ad02ce', '19b33688', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', 'f6131e02', '99dc83fb']
+  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 En Observer ass e Knuet, deen och mellt, wat en héiert, an dat iwwer MQTT, via
@@ -29,16 +29,17 @@ aus dem Quellcode vun der Firmware erausgelies, Build `32dd8ad` vum 19. Oktober 
 ## Wat s du brauchs {#need}
 
 - En ESP32-Board mat Wi-Fi, wéi en Heltec V3 oder V4, e LilyGo T3S3 oder e
-  Xiao S3. An der [Release](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
-  stinn all Boards. nRF52-Boards wéi de RAK4631 hu kee Wi-Fi.
-- E Wi-Fi-Netz op 2.4 GHz do, wou de Board steet.
-- En USB-Datekabel, a Chrome, Edge oder Opera op dengem Computer.
-- De Code vum Fluchhafen, deen am nootste bei dengem Knuet läit, 3 Buschtawe wéi `AMS` oder `BRU`.
-  Domat wëssen d'Brokeren (d'Serveren, déi deng Rapporte kréien), a wéi
-  enger Regioun däin Observer steet.
+  Xiao S3. D'[Release](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
+  lëscht all Boards op. nRF52-Boards wéi de RAK4631 hu kee Wi-Fi.
+- E 2.4 GHz Wi-Fi-Netz do, wou de Board steet.
+- En USB-Datekabel, an Chrome, Edge oder Opera op dengem Computer.
+- De Fluchhafecode, deen am noosten un dengem Node läit, 3 Buschtawen wéi `AMS` oder `BRU`.
+  En seet de Brokeren (de Serveren, déi deng Rapporte kréien), a wéi enger Géigend
+  däin Observer ass. De Code ännert net, wéi eng Noriichten däin Node weidergëtt.
+  Dat maachen d'[Regiounen](/guides/settings/#traffic).
 
-Kee Wi-Fi do, wou däi Repeater steet, mee e Computer dernieft?
-[Bau dann amplaz eng Bridge-Config](/guides/mctomqtt/).
+Keen Wi-Fi do, wou däi Repeater steet, mee e Computer dernieft?
+[Bau amplaz eng Bridge-Konfiguratioun](/guides/mctomqtt/).
 
 ## D'Firmware flashen {#flash}
 
@@ -132,8 +133,8 @@ Tipp `get mqtt.status`. All Slot weist säin Zoustand:
 - `ok`: verbonnen.
 - `wait`: dem Slot feelt eng Astellung, wéi de Fluchhafecode.
 - `disc`: nach net verbonnen. Kontrolléier däi Wi-Fi mat `get wifi.status`.
-- `fail`: de Slot ass 7 Mol hannereneen ausgefall, bannent ongeféier 20 Minutten, a
-  probéiert elo eemol all 30 Minutten. Kontrolléier d'Adress an de Login vum Broker.
+- `fail`: de Slot ass 7 Mol hannereneen ausgefall, bannent ongeféier 20 Minutten,
+  a probéiert et elo eemol all 30 Minutten. Kontrolléier d'Adress an d'Umeldung vum Broker.
 - `inactive`: de Board huet keng Plaz fir dëse Slot. Kuck
   [Broker-Slots](#brokers).
 

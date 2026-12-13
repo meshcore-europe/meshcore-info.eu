@@ -5,11 +5,11 @@ description: 'Għargħar u spam fuq mesh ta'' MeshCore: kif tagħraf kull tip, l
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '500188ff'
-  seeded: '2026-11-02'
+  source_hash: 'f3424fe8'
+  seeded: '2026-12-13'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', '133c764a', 'a3bb5172', 'f4cc9cad', 'ace7b1ee', '89651002', 'f4dfdf59', '764c832c', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', 'e862fb9b', '0046b51f', '25f34d1d', 'c3c3ea52', '853a0f1d', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'fb79c493', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', '537d0930', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', 'ace7b1ee', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
 ---
 
 Il-messaġġi jaslu tard jew ma jaslux? Public jimtela biż-żibel? Dak huwa għargħar:
@@ -29,24 +29,24 @@ Is-settings fit-tabelli ġejjin minn dak li jagħmel il-firmware. Mhux kollha wa
 għargħar fuq mesh reali s'issa.
 
 {{< callout type="warning" >}}
-Xi settings f'din il-paġna jeħtieġu l-firmware DMC. **MeshCore** 1.18.0 standard
-għandu r-reġjuni, il-limiti tal-hops `flood.max.*`, l-iskoperta tal-loops u d-duty
-cycle. Il-filtru tal-pakketti, ir-regoli li jħallu r-repeater tiegħek jarmi ż-żibel,
-jiġi mal-**firmware DMC** ta'
-[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). L-istess jgħodd għad-duty-cycle
-gating u l-filtru tal-companion. Din il-paġna ssegwi d-dev build DMC 1.18.0
-`ecfb2d4` tad-19 ta' Ottubru 2026. Il-paġna tal-[filtru tal-pakketti](/guides/filter/#firmware)
-tgħidlek minn fejn iġġibu.
+Xi settings f'din il-paġna jeħtieġu l-firmware DMC. **MeshCore** stock 1.19.0
+għandu reġjuni, il-limiti tal-hop `flood.max.*`, is-sejbien tal-loops u d-duty
+cycle. Il-filtru tal-pakketti, ir-regoli li jħallu r-repeater tiegħek jarmi ż-żibel, jiġi
+mal-**firmware DMC** minn
+[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). L-istess jgħodd
+għad-duty-cycle gating u għall-filtru tal-companion. Din il-paġna ssegwi d-dev build DMC
+1.19.0.1 tal-5 ta' Diċembru 2026 (`99e4f96`). Il-paġna
+[filtru tal-pakketti](/guides/filter/#firmware) tgħidlek minn fejn iġġibu.
 {{< /callout >}}
 
-| Dak li tara | X'inhu | X'jgħin |
+| X'tara | X'inhu | X'jgħin |
 | --- | --- | --- |
-| Talbiet lir-repeaters minn nodu wieħed, lejl u nhar, u mesh li jibqa' bil-mod għal jiem | Sistema ta' home automation jew bot li jitlob l-istatus tar-repeaters ta' spiss wisq | `filter on`. Imbagħad il-filtru tal-pakketti jħalli jgħaddu 5 talbiet kull minuta. Għid lis-sid. |
-| L-istess tip ta' messaġġ fuq kanal, kull minuta | Bot li jibgħat messaġġi ta' spiss wisq | [Imblokka l-kanal](/guides/filter/#channel) jew [naqqas il-pass tal-mittent](/guides/filter/#sender). Għid lis-sid. |
-| Messaġġi li ma jinqrawx fuq Public u kanali oħra | Nodu b'firmware difettuż jew b'settings tar-radju ħżiena | `filter malformed on` jarmihom fuq Public. Għid lis-sid. |
-| L-advert ta' nodu wieħed kull ftit minuti | Nodu ssettjat biex jibgħat adverts ta' spiss wisq | `filter advert 24` iħalli jgħaddi advert wieħed kuljum minn kull nodu. `set flood.max.advert 3` iżomm l-adverts fi ħdan 3 hops. |
-| Messaġġi minn 'il bogħod, b'reġjuni li ma jappartjenux hawn | Bridge li jgħaqqad meshes permezz tal-internet | `set flood.max.unscoped 1`, u poġġi r-repeater tiegħek biss fir-[reġjuni li jservi](/guides/settings/#traffic). |
-| L-istess messaġġ jgħaddi kemm-il darba, bl-ID tar-repeater tiegħek fir-rotta aktar minn darba | Repeater li jibdel il-pakketti u jgħaddihom 'il quddiem, u għalhekk jidħlu f'loop | L-iskoperta tal-loops taħdem fuq `minimal` b'mod awtomatiku. `set loop.detect moderate` jarmi loop aktar kmieni. |
+| Talbiet lir-repeaters minn node wieħed, lejl u nhar, u mesh li jibqa' bil-mod għal jiem | Sistema ta' home automation jew bot li jitlob lir-repeaters l-istatus tagħhom wisq spiss | `filter on`. Il-filtru tal-pakketti mbagħad iħalli 5 talbiet fil-minuta. Għid lis-sid. |
+| L-istess tip ta' messaġġ fuq kanal, kull minuta | Bot li jibgħat wisq spiss | [Imblokka l-kanal](/guides/filter/#channel) jew [naqqas il-pass tal-mittent](/guides/filter/#sender). Għid lis-sid. |
+| Messaġġi li ma jinqrawx fuq Public u kanali oħra | Node b'firmware imkisser jew b'settings tar-radju ħżiena | `filter malformed on` jarmihom fuq Public. Għid lis-sid. |
+| L-advert ta' node wieħed kull ftit minuti | Node issettjat biex jibgħat adverts wisq spiss | `filter advert 24` iħalli l-advert ta' kull node darba kuljum. `set flood.max.advert 3` iżomm l-adverts fi 3 hops. |
+| Messaġġi minn 'il bogħod, b'reġjuni li ma jappartjenux hawn | Bridge li jgħaqqad mesh ma' oħrajn fuq l-internet | `set flood.max.unscoped 1`, u poġġi r-repeater tiegħek biss fir-[reġjuni li jservi](/guides/settings/#traffic). |
+| L-istess messaġġ jgħaddi darba wara l-oħra, bl-ID tar-repeater tiegħek fil-path tiegħu aktar minn darba | Repeater li jbiddel il-pakketti u jgħaddihom 'il quddiem, u għalhekk jduru f'loop | Is-sejbien tal-loops jaħdem fuq `minimal` b'mod awtomatiku. `set loop.detect moderate` jarmi loop aktar kmieni. |
 
 ## Għargħar apposta {#purpose}
 
@@ -54,15 +54,15 @@ Xi għargħar huwa spam: żibel mibgħut apposta biex jintasab il-mesh. Il-mitte
 ibiddel l-ismijiet, iċ-ċwievet u r-rotot, għalhekk l-ebda regola waħda ma twaqqaf
 l-għargħar.
 
-| Dak li tara | X'inhu | X'jgħin |
+| X'tara | X'inhu | X'jgħin |
 | --- | --- | --- |
-| Ħafna nodi ġodda b'ismijiet każwali, kull wieħed b'ċavetta ġdida | Adverts foloz | `filter rate 04 5 60` iħalli jgħaddu 5 adverts kull minuta. `filter advert` ma jgħinx: kull advert ġej minn [ċavetta ġdida](#forged). |
-| Messaġġi b'test li ma jinqrax minn mittenti ivvintati, ħafna drabi b'data ta' aktar minn sena ilu | Spam fuq il-kanali | `filter malformed on` jarmihom fuq Public. `filter age 60` jarmi dawk b'data qadima fuq Public u fuq il-[kanali osservati](/guides/filter/#settings). |
-| Sa 200 messaġġ dirett kull minuta lil nodi li ma jeżistux, bl-ebda konferma lura | Għargħar ta' messaġġi diretti | `filter rate 02 5 60`. L-app tiegħek ma turikx dawn il-messaġġi, iżda observer jurihom. |
-| Mewġat ta' talbiet minn nodu wieħed lil għexieren ta' oħrajn | Spam ta' talbiet | B'`filter on`, il-filtru tal-pakketti jħalli jgħaddu 5 talbiet kull minuta. |
-| Messaġġ jerġa' lura 10 sa 20 minuta wara, bi kważi l-istess rotta | Replay: kopja mibgħuta mill-ġdid | Repeater jiftakar l-aħħar 160 pakkett li ra, għalhekk fuq mesh mgħobbi kopja aktar tard terġa' tgħaddi. `filter age` jarmi messaġġ ta' grupp eqdem milli tħalli int. |
-| Messaġġi minn Public mibgħuta mill-ġdid taħt mittent ivvintat, xi drabi b'data qadima | Echo spam | `filter age 60`. `filter malformed on` jarmi wkoll data żbaljata b'aktar minn ġimgħa. |
-| Messaġġ kull ftit sekondi fuq diversi kanali, kull wieħed minn isem ġdid, b'domandi ordinarji | Mewġa ta' bots | `filter rate 05 10 60`, u [imblokka l-kanali](/guides/filter/#channel) li ż-żona tiegħek ma tużax. Kull isem huwa ġdid, għalhekk ir-[regoli tal-mittent](#forged) ma jaqbduhx. |
+| Ħafna nodes ġodda b'ismijiet każwali, kull wieħed b'ċavetta ġdida | Adverts foloz | `filter rate 04 5 60` iħalli 5 adverts fil-minuta. `filter advert` ma jgħinx: kull advert ġej minn [ċavetta ġdida](#forged). |
+| Messaġġi b'test li ma jinqarax minn mittenti inventati, ħafna drabi b'data ta' aktar minn sena ilu | Spam fuq il-kanali | `filter malformed on` jarmihom fuq Public. `filter age 60` jarmi dawk b'data qadima fuq Public u fuq il-[kanali osservati](/guides/filter/#settings). Jarmi wkoll dawk b'data fil-futur. |
+| Sa 200 messaġġ dirett fil-minuta lil nodes li ma jeżistux, u l-ebda konferma ma tiġi lura | Għargħar ta' messaġġi diretti | `filter rate 02 5 60`. L-app tiegħek ma turikx dawn il-messaġġi. Observer jurihom. |
+| Ħafna talbiet f'daqqa minn node wieħed lil għexieren ta' oħrajn | Spam ta' talbiet | B'`filter on`, il-filtru tal-pakketti jħalli 5 talbiet fil-minuta. |
+| Messaġġ jerġa' jasal 10 sa 20 minuta wara, bi path kważi l-istess | Replay: kopja mibgħuta mill-ġdid | Repeater jiftakar l-aħħar 160 pakkett li ra. Għalhekk, fuq mesh mimli, kopja li tasal aktar tard tgħaddi mill-ġdid. `filter age` jarmi messaġġ tal-grupp eqdem milli tħalli int. |
+| Messaġġi minn Public mibgħuta mill-ġdid taħt mittent inventat, xi drabi b'data qadima | Spam tal-eku | `filter age 60`. `filter malformed on` jarmi wkoll data li hi żbaljata b'aktar minn ġimgħa. |
+| Messaġġ kull ftit sekondi fuq diversi kanali, kull wieħed b'isem ġdid, b'mistoqsijiet ordinarji | Mewġa ta' bots | `filter rate 05 10 60`, u [imblokka l-kanali](/guides/filter/#channel) li ż-żona tiegħek ma tużax. Kull isem hu ġdid, għalhekk ir-[regoli tal-mittent](#forged) ma jaqbduhx. |
 
 ## X'ħadem {#worked}
 
@@ -100,7 +100,7 @@ jibqgħu jaħdmu.
 
 ## Settings għal kull għargħar {#always}
 
-Dawn jibqgħu jgħoddu, ikun x'ikun l-għargħar fuq il-mesh:
+Dawn jgħinu lil kull ħaġa li tagħmel flood fil-mesh:
 
 - **Duty cycle ta' 10%.** B'hekk ir-repeater tiegħek qatt ma jittrasmetti aktar milli
   tippermetti l-liġi, ikun x'ikun li jidħol. Il-[gwida tar-repeater](/repeater-guide/#duty-cycle)
@@ -131,8 +131,11 @@ get dc.gate.status
 
 {{< dc-gate >}}
 
-Dak li jarmi ma jidhirx f'`filter stats`. Meta r-repeater jerġa' jikkalma, ir-reġjuni
-jerġgħu lura, l-aktar ta' ġewwa l-ewwel.
+Dak li jarmi ma jidhirx f'`filter stats`. Meta r-repeater jerġa' jikkalma,
+ir-reġjuni jerġgħu lura, mill-iktar wieħed ta' ġewwa. Dan jibda taħt il-25%:
+il-limitu ta' 35% nieqes marġni ta' 10. Tibdilhom b'`set dc.gate.thresh`
+u `set dc.gate.hyst`. Żomm il-marġni taħt il-limitu, inkella r-reġjuni qatt
+ma jerġgħu lura. Fuq sub-band ta' 1%, limitu ta' 10 sa 15 jixraq aħjar.
 
 ## Kif tara għargħar {#see}
 
@@ -147,6 +150,8 @@ Il-kopja bl-iqsar rotta għaddiet mill-inqas repeaters reali, għalhekk instemg�
 lejn il-mittent.
 
 {{< copies >}}
+
+Fl-Olanda, [MC Spam Detector](https://mc-spamdetector.nl/) juri jekk hemmx flood għaddej bħalissa, u jelenka dawk ta' qabel.
 
 Fuq ir-repeater tiegħek, `filter stats` juri x'rema l-filtru tal-pakketti. `filter stats top`
 juri l-ewwel byte tal-IDs tan-nodi li minnhom ġejjin l-aktar pakketti mormija. Ħafna

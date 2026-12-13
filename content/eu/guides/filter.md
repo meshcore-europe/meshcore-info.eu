@@ -5,28 +5,22 @@ description: 'DMC errepikagailu-firmwarearen pakete-iragazkia: zer baztertzen du
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b07d39a8'
-  seeded: '2026-11-02'
+  source_hash: '55824168'
+  seeded: '2026-12-13'
   fields: {title: '20a3ef1f', lead: 'd948682d', description: 'a8c57a9f'}
-  sections: ['d06c9ddd', 'b1d9a8d1', '2dd3448d', 'ee64176e', 'a3cb880e', '09b568f0', 'a1a4fb68', '95fe64ae', 'dbac19c3', '05123b18', '3fa1bb28', 'e98b2285']
-  blocks: ['b6231504', 'c66e4d9a', 'c0502fb4', 'fa699506', 'f7008037', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '119fc5b9', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', 'f553d783', '1a83fda3', 'b6f87585', '64e2bbfa', 'dc79ca3a', '6ed9acff', 'd3701ccc', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', 'c7b214c1', 'e8da9f3e', '0742c6c4', '7f2f59ae', '2789fc6d', 'ae920329', '7dd6f173', 'e1ca9ac7', 'ac11c47b', 'ec7913ae']
+  sections: ['fe2409ef', '70a2e770', '2dd3448d', '05a62d20', 'a3cb880e', '09b568f0', 'a1a4fb68', '2895401e', 'e4a21f52', '0e401ce5', '7a1ae9b4', '7808ed96']
+  blocks: ['1731966e', 'e01bba5d', 'c0502fb4', 'fa699506', 'efb8021c', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '9556c44f', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', '6684b55e', 'b0047a6f', '1a83fda3', 'b6f87585', '64e2bbfa', '27ce4437', '18957994', '90b74594', '61f2e253', '6ed9acff', '8a076465', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', '0ac58cac', 'e8da9f3e', '902534f1', '55086c8e', 'affc1090', 'b082701f', 'ae920329', '7dd6f173', 'e1ca9ac7', 'a625650b', 'ec7913ae']
 ---
 
-Errepikagailu batek (mezuak birbidaltzen dituen nodo batek) entzuten duen guztia errepikatzen du.
-Mesh lanpetu batean, horren artean zaborra ere badago. Bot batek minuturo argitaratzen du.
-Nodo batek bere iragarkia (besteek aurki dezaten bidaltzen duen agurra) berriro bidaltzen du minutu gutxi batzuetik behin.
-Herrialdearen erdia zeharkatu duten mezuak ere iristen dira. Errepikapen bakoitzak aireko denbora kentzen die inguruko guztiei.
-Pakete-iragazkiarekin, zure errepikagailuak trafiko hori bazter dezake, birbidali beharrean.
-Zure mesha zerk gainezkatzen duen lehenik jakiteko, eta iragazkiaz gain zerk laguntzen duen ikusteko, irakurri
-[Egin mesha erresilientea](/guides/resilient/).
+Errepikagailu batek (mezuak aurrera bidaltzen dituen nodo batek) entzuten duen guztia errepikatzen du. Mesh sare lanpetu batean, horren artean zaborra ere badago. Bot batek minuturo mezu bat argitaratzen du. Nodo batek bere iragarkia (besteek hura aurkitzeko erabiltzen duten agurra) minutu batzuetan behin birbidaltzen du. Herrialde erdia zeharkatu duten mezuak iristen dira. Errepikapen bakoitzak emisio-denbora kentzen die zure inguruko guztiei. Pakete-iragazkiari esker, zure errepikagailuak trafiko hori bazter dezake, aurrera bidali beharrean. Zure mesh sarea zerk betetzen duen lehenik jakiteko, eta iragazkiaz gain zerk laguntzen duen jakiteko, ikusi [Egin mesh sarea erresilientea](/guides/resilient/).
 
 {{< callout type="warning" >}}
-Pakete-iragazkia **DMC errepikagailu-firmwarearen** parte da, hau da,
-[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore) proiektuaren errepikagailu-bertsioarena.
-MeshCore estandarrak ez du pakete-iragazkirik. `region denyf *` eta `set flood.max.unscoped` ditu,
-[CLI komandoak](/guides/cli/) orrian. Gida honek 2026ko urriaren 19ko 1.18.0 dev builda (`ecfb2d4`) hartzen du oinarri.
-1.17.1 bertsio egonkorrak hop, abiadura, kanal, hash eta akastun paketeen iragazkiak baino ez ditu.
-Dry-runik ere ez du.
+Pakete-iragazkia **DMC repeater firmware**-aren parte da. Hori [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore)
+proiektuaren errepikagailu-bertsioa da. MeshCore estandarrak ez du pakete-iragazkirik.
+`region denyf *` eta `set flood.max.unscoped` ditu, [CLI komandoak](/guides/cli/)
+orrian. Gida hau 2026ko abenduaren 5eko 1.19.0.1 dev bertsioan oinarritzen da (`99e4f96`).
+1.19.0 bertsio egonkorrak ez ditu `filter snr` eta `filter allow` komandoak.
+Zaintza-zerrendan ez du kanal pribaturik onartzen ere.
 {{< /callout >}}
 
 ## Zer egiten duen iragazkiak {#what}
@@ -35,13 +29,16 @@ Iragazkiak zure errepikagailuak flooding bidez (irismeneko nodo guztietara bidal
 Ez du inoiz ukitzen zure errepikagailuak berak bidaltzen duena, ezta nodo baterako bide ezagun bat jarraitzen duten paketeak ere.
 Zure kontaktuetara doazen eta haietatik datozen mezu zuzenak eta eskaerak ere pasatzen dira. Hauek bazter ditzake:
 
-- dagoeneko baimentzen duzun adina errepikagailu (hop) igaro dituzten paketeak, pakete-mota bakoitzeko;
-- minutuan baimentzen duzuna baino mota bateko pakete gehiago;
-- azken orduetan iragarkia bidali duen nodo baten iragarkia;
-- blokeatzen duzun kanal bateko mezuak;
-- blokeatzen duzun errepikagailu batetik etorritako guztia;
-- igorle bateko edo hitz bat duten talde-mezuak, edo horietako batzuk bakarrik;
-- akastunak edo baimentzen duzuna baino zaharragoak diren talde-mezuak.
+- zuk pakete-mota bakoitzeko onartzen duzun adina errepikagailutatik (jauzi) dagoeneko igaro diren paketeak;
+- zuk minutuko onartzen duzuna baino mota bateko pakete gehiago;
+- azken orduetan dagoeneko iragarki bat bidali duen nodo baten iragarkia;
+- kontuan hartzeko ahulegi entzun dituen flood-ak;
+- zuk blokeatzen duzun kanal bateko mezuak;
+- zuk blokeatzen duzun errepikagailu batetik pasatu den guztia;
+- igorle bakar batenak diren edo hitz edo eredu jakin bat duten talde-mezuak,
+  edo horietako batzuk baino ez;
+- talde-mezu hautsiak, edo zuk onartzen duzuna baino atzerago edo aurrerago
+  datatutakoak.
 
 Iragazkia **itzalita** dago zuk piztu arte. Komandoekin konfiguratzen duzu.
 Idatzi USB bidez, webgune honetako [serieko kontsolan](/firmware/console/).
@@ -55,8 +52,8 @@ Instalatu **DutchMeshCore Repeater**
 
 ## Probatu lehenik {#dryrun}
 
-Dry-run moduan, iragazkiak baztertuko lukeen pakete bakoitza zenbatzen du, baina birbidali egiten du hala ere.
-Horrela doi dezakezu ezarpen bat, ezer baztertu aurretik:
+Dry-run moduan, iragazkiak baztertuko lukeen pakete bakoitza zenbatzen du, baina hala ere aurrera bidaltzen du.
+Probatu ezarpen bat horrela, ezarpenak ezer baztertu aurretik:
 
 ```text
 filter on
@@ -114,8 +111,12 @@ Firmwarearen beraren dokumentazioak `filter hash 2` ere ezartzen du hemen. Orri 
 filter channel add #bot
 ```
 
-Zure errepikagailuak kanala entzuten jarraitzen du. Ez die gehiago birbidaltzen beste errepikagailuei eta companion nodoei (jendeak mezuak bidaltzeko erabiltzen dituen nodoei).
-Gehienez 16 kanal.
+Zure errepikagailuak oraindik entzuten du kanala. Ez die jada beste errepikagailuei eta companion-ei (jendeak mezuak bidaltzeko erabiltzen dituen nodoei) birbidaltzen. Gehienez 16 kanal. Kanal baten izena `#` ikurrarekin hasten da, edo `Public` da.
+
+Kanalek 1 byteko hash bat erabiltzen dute, beraz, gutxi gorabehera 256 kanaletik 1ek du
+`#bot` kanalaren hash bera. Iragazkiak kanalaren gakoa ere egiaztatzen du, beraz, beste kanal horiek
+igaro egiten dira. `filter channel add hash #bot` komandoak hash-a soilik hartzen du kontuan blokeatzeko, eta, beraz,
+beste kanal horiek ere baztertzen ditu.
 
 ### Moteldu igorle bat {#sender}
 
@@ -126,13 +127,21 @@ filter watch add #test
 filter sender add Bob 60
 ```
 
-Orain Boben mezuak minutuan behin pasatzen dira Public kanalean eta `#test` kanalean. Gainerakoak baztertu egiten dira.
-Iragazkiak mezuko izenari begiratzen dio, beraz izena aldatzen duen igorleak saihestu egiten du.
+Orain, Bobek Public kanalean eta `#test` kanalean bidaltzen dituen mezuetatik bat pasatzen da minuturo. Gainerakoak baztertu egiten dira. Iragazkiak mezuko izena hartzen du kontuan, beraz izena aldatzen duen igorleak iragazkia saihesten du.
+
+Gehiegi harrapatzen duen arau batek, adibidez guztientzako `filter sender add *` arauak,
+igorle bat salbuets dezake:
+
+```text
+filter allow add PA1XYZ Public
+```
+
+PA1XYZ-k orain igorle- eta testu-arau guztiak gainditzen ditu Public kanalean. Gehienez 8 salbuespen.
+Ez zehaztu kanala, arauek irakurtzen dituzten kanal guztiak hartzeko.
 
 ### Blokeatu aurreko errepikagailu bat {#path}
 
-Zaborra errepikagailu batetik datorrenean, blokeatu haren aurrizkia: IDaren lehen zatia, hamaseitarrean (hex).
-Horretarako 1.18 dev builda behar duzu. 1.17.1 bertsioak ez du bide-iragazkirik.
+Zaborra errepikagailu bakar batetik sartzen denean, blokeatu haren aurrizkia: bere IDaren lehen zatia, hamaseitarrean (hex).
 
 ```text
 filter path add a1b2
@@ -160,20 +169,22 @@ Pakete-motek zenbaki bana dute. Errepikagailuan, `filter types` komandoak zenbak
 
 | Komandoa | Zer egiten duen | Hasierako balioa |
 | --- | --- | --- |
-| `filter on` / `filter off` | Iragazkia piztu edo itzaltzen du. | itzalita |
-| `filter dryrun on` / `off` | Baztertzeak zenbatzen ditu, baina dena birbidaltzen du. | itzalita |
-| `filter hops <type> <max>` | Dagoeneko hainbeste errepikagailu igaro dituen mota bateko paketeak baztertzen ditu, 0tik 64ra. | 32 talde-mezuetarako, 8 gainerakoetarako |
-| `filter rate <type> <limit> <secs> [soft]` | Mota bateko `limit` pakete pasatzen ditu gehienez `secs` bakoitzean. `soft` erabilita, birbidaltzea pixkanaka murrizten da `soft` baliotik `limit` baliora. `0` balioak muga kentzen du. | Mezu zuzenetarako eta talde-mezuetarako 20 60 s-tan, iragarkietarako 10, gainerakoetarako 5 |
-| `filter advert <hours>` | Nodo bakoitzaren iragarkia hainbeste ordutan behin birbidaltzen du, gehienez 720. | 0 (itzalita) |
-| `filter channel add <#name>` | Kanal bat birbidaltzeari uzten dio. | bat ere ez |
-| `filter path add <hex>` | Aurrizki hau duen errepikagailu batetik etorritako guztia baztertzen du, 2tik 8ra hex digitu. | bat ere ez |
-| `filter sender add <name> [secs] [prob]` | Igorle baten talde-mezuak baztertzen ditu, Public kanalean eta behatutako kanaletan. `Bot*` balioak Bot-ekin hasten diren izen guztiak hartzen ditu. | bat ere ez |
-| `filter text add <word> [secs] [prob]` | Hitz bat duten talde-mezuak baztertzen ditu, Public kanalean eta behatutako kanaletan. `^word` balioak hasieran bakarrik bilatzen du. | bat ere ez |
-| `filter watch add <#name>` | Igorle- eta testu-arauek kanal hau ere irakur dezaten uzten du, gehienez 4. Public beti irakurtzen da. | Public |
-| `filter malformed on` / `off` | Public kanaleko mezu hutsak, akastunak edo astebete baino gehiagoko data-aldea dutenak baztertzen ditu (data-egiaztapenak erlojua ezarri arte itxaroten du). | itzalita |
-| `filter age <minutes>` / `off` | Hau baino zaharragoak diren talde-mezuak baztertzen ditu, Public kanalean eta behatutako kanaletan, 1etik 10080ra. | itzalita |
-| `filter hash <bytes>` | Hau baino bide-ID laburragoa duten paketeak baztertzen ditu, 1etik 3ra. | 1 |
-| `filter reset` | Ezarpen guztiak lehenetsitako baliora itzultzen ditu. | |
+| `filter on` / `filter off` | Iragazkia piztu edo itzali. | itzalita |
+| `filter dryrun on` / `off` | Baztertutakoak zenbatu, baina dena birbidali. | itzalita |
+| `filter hops <type> <max>` | Mota bateko paketeak baztertu, dagoeneko hainbeste errepikagailutatik igaro badira, 0tik 64ra. | 32 talde-mezuentzat, 8 gainerakoentzat |
+| `filter rate <type> <limit> <secs> [soft]` | Mota bateko gehienez `limit` pakete birbidali `secs` segundo bakoitzeko. `soft` erabiltzen baduzu, birbidaltzea pixkanaka murrizten da `soft` balioetik `limit` baliora. `0` balioak muga kentzen du. | 20 60 s-an mezu zuzenentzat eta talde-mezuentzat, 10 iragarkientzat, 5 gainerakoentzat |
+| `filter advert <hours>` | Nodo bakoitzaren iragarkia hainbeste ordutan behin birbidali, 720 arte. `filter advert clear` komandoak ahazten du zein nodo igaro diren dagoeneko. | 0 (itzalita) |
+| `filter snr <dB>` / `off` | Seinale-zarata erlazioa hau baino txikiagoa duten flood-ak ez birbidali, -30etik 20ra. | itzalita |
+| `filter channel add <#name>` | Kanal bateko mezuak birbidaltzeari utzi. `filter channel add hash <#name>` komandoak hash bera duten kanal guztiak blokeatzen ditu. | bat ere ez |
+| `filter path add <hex>` | 2tik 8ra digitu hamaseitarreko aurrizki hau duen errepikagailu batetik igarotako guztia baztertu. | bat ere ez |
+| `filter sender add <name> [secs] [prob]` | Igorle baten talde-mezuak baztertu, Public kanalean eta zaindutako kanaletan. `Bot*` ereduak Bot-ekin hasten diren izen guztiak hartzen ditu. | bat ere ez |
+| `filter text add <word> [secs] [prob]` | Hitz bat duten talde-mezuak baztertu, Public kanalean eta zaindutako kanaletan. `^word` ereduak hasieran bakarrik egiten du bat, `word$` ereduak amaieran bakarrik. | bat ere ez |
+| `filter allow add <sender> [channel]` | Igorle bati igorle- eta testu-arau guztiak gainditzen utzi, 8 arte. | bat ere ez |
+| `filter watch add <#name>` | Igorle- eta testu-arauei kanal hau ere irakurtzen utzi, 4 arte. Public beti irakurtzen da. `filter watch add <name> <key>` komandoak kanal pribatu bat gehitzen du bere gakoaren bidez, hamaseitarrez. | Public |
+| `filter malformed on` / `off` | Public mezu hutsak, hautsiak edo datan astebete baino gehiagoko aldea dutenak baztertu (data-egiaztapena ez da abiatzen erlojua ezarri arte). | itzalita |
+| `filter age <minutes>` / `off` | Minutu kopuru hau baino gehiago atzera edo aurrera datatutako talde-mezuak baztertu, Public kanalean eta zaindutako kanaletan, 1etik 10080ra. | itzalita |
+| `filter hash <bytes>` | Byte kopuru hau baino bide-ID laburragoa duten paketeak baztertu, 1etik 3ra. | 1 |
+| `filter reset` | Ezarpen guztiei balio lehenetsia itzuli. | |
 
 `add` bakoitzak `remove` eta `list` ditu, adibidez `filter channel remove #bot`.
 Igorle- eta testu-arauetan, `secs` balioak mezu bat pasatzen uzten du hainbeste segundotan behin.
@@ -181,12 +192,18 @@ Igorle- eta testu-arauetan, `secs` balioak mezu bat pasatzen uzten du hainbeste 
 Gehienez 8 igorle-arau eta 8 testu-arau. Izenek eta hitzek maiuskulak eta minuskulak bereizten dituzte.
 Izen batek gehienez 15 karaktere ditu, eta hitz batek gehienez 23.
 
-Bi ezarpenek espero baino gehiago baztertzen dute:
+Izen edo hitz bat eredu bat izan daiteke. `[0-9]` ereduak zifra bat hartzen du, `{2,4}` ereduak aurrekoa 2 eta 4 aldiz bitartean errepikatzen du,
+eta `a|b` ereduak bietako edozein hartzen du. `.{0,6}` ereduak gehienez
+6 karaktere hartzen ditu, edozein motatakoak. Beraz, `Bot[0-9]{2,4}` ereduak Bot12, Bot123 eta Bot1234 harrapatzen ditu.
+Eredu batek ezin du zuriunerik izan: errepikagailuak komandoa zuriune bakoitzean zatitzen du.
+Zuriune baterako, erabili `.{1}`, `buy.{1}now` adibidean bezala.
 
-- `filter hash 2` ezarpenak ia trafiko guztia baztertzen du. Nodoek 1 byteko bide-IDak bidaltzen dituzte lehenespenez.
-- `filter age` ezarpena zure errepikagailuaren erlojuaz fidatzen da. Ezarri erlojua aplikazioko `clock sync` komandoarekin, egiaztatu `clock` komandoarekin, eta hasi balio zabal batekin: `filter age 60`.
+Ezarpen hauek espero duzuna baino gehiago baztertzen dute:
 
-Ezarpen guztiak gordeta geratzen dira berrabiarazi ondoren.
+- `filter hash 2` ezarpenak ia trafiko guztia baztertzen du. Nodoek 1 byteko bide-IDak bidaltzen dituzte modu lehenetsian.
+- `filter age` ezarpena zure errepikagailuaren erlojuaz fidatzen da. Ezarri ordua aplikaziotik `clock sync` komandoarekin, egiaztatu `clock` komandoarekin, eta hasi balio zabal batekin: `filter age 60`. Iritsi ezin zatzaion errepikagailu batek entzuten dituen iragarkietatik har dezake ordua, `clock mesh on` komandoarekin.
+
+Ezarpen guztiek berrabiarazi ondoren irauten dute.
 
 ## Zer baztertu duen {#stats}
 
@@ -197,9 +214,9 @@ Ezarpen guztiak gordeta geratzen dira berrabiarazi ondoren.
 ```
 
 `filter stats <topic>` komandoak ezarpen baten xehetasunak erakusten ditu. Gaiak hauek dira:
-`hops`, `rate`, `channel`, `hash`, `malformed`, `advert`, `path`, `sender`, `text` eta `age`.
-`filter stats top` komandoak baztertze gehien eragin dituzten nodoen IDen lehen bytea erakusten du.
-Nodo askok byte bera dute.
-`filter stats air` komandoak erakusten du zenbat aireko denbora aurreztu duen zure errepikagailuak pakete hauek ez birbidaltzean.
+`hops`, `rate`, `channel`, `hash`, `malformed`, `advert`, `snr`, `path`,
+`sender`, `text`, `allow` eta `age`. `filter stats top` komandoak baztertze gehien eragiten dituzten nodoen IDen lehen bytea erakusten du.
+Nodo askok dute byte hori bera.
+`filter stats air` komandoak erakusten du zure errepikagailuak zenbat aire-denbora aurreztu duen pakete horiek birbidali gabe.
 
 Kontagailuak 0tik hasten dira berriro berrabiarazi ondoren eta `clear stats` komandoaren ondoren.

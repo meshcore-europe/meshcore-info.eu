@@ -1,19 +1,22 @@
 ---
 title: Wat ass MeshCore?
 lead: MeshCore schéckt Textmessagen iwwer Funk, vun Node zu Node. Et funktionéiert ouni Internet an ouni Abonnement.
-description: 'Wat MeshCore ass a wat net: Node-Typen, Routing, Verschlësselung an d''868-MHz-Band.'
-eyebrow: MeshCore v1.18.0
+description: MeshCore schéckt Textmessagen iwwer LoRa-Funk, vun Node zu Node, ouni Internet an ouni Abonnement. Node-Typen, Routing, Verschlësselung an d'868-MHz-Band.
+eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '70b86ac3'
-  seeded: '2026-11-11'
-  fields: {title: '06eda66b', lead: 'c0174569', description: 'c2255f49', eyebrow: '8610c822'}
-  sections: ['aa768ac3', '9e1e2d85', '0a55792c', 'c3de803d', '493b444f', '429f699c', 'f8008f48', 'd516c212', '0894fe81']
-  blocks: ['c3c9c568', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', 'd1df283f', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', 'd5a92bbf', 'b44d4637', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', '5d796ffb', '1a490368', 'f0dd237f', '053d85bc', '02f1fe2f', 'e6b5b258']
+  source_hash: 'd21293b4'
+  seeded: '2026-12-13'
+  fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
-MeshCore ass fräi Software fir kleng LoRa-Radioen. LoRa ass eng Funktechnik, déi wéineg Daten op grouss Distanzen iwwerdréit a ganz wéineg Stroum brauch. E Radio mat MeshCore heescht *Node*. Mat der App op dengem Telefon oder Laptop, oder mat sengem eegene Bildschierm a senger Tastatur, schécks du domat Text u Leit, déi Kilometer wäit ewech sinn. Do ass keen Tuerm, Router oder Provider dertëschent.
+MeshCore ass gratis Software fir kleng LoRa-Radioen. LoRa ass eng Radiotechnik,
+déi kleng Datemengen iwwer grouss Distanzen schéckt, mat ganz wéineg Stroum. E Radio mat MeshCore
+heescht *Node*. Du koppels en mat der App op dengem Handy oder Laptop, oder du benotz säin eegenen
+Écran a seng Tastatur. Da schéckt en Text u Leit, déi Kilometer wäit ewech sinn. Et ass keen Tuerm, kee Router a kee Provider dertëschent.
 
 D'Software ass Open Source. D'Entwécklung leeft op
 [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore) ënner der MIT-Lizenz.
@@ -56,7 +59,7 @@ Kengem gehéiert de Mesh. All Node an all Repeater gehéiert engem aus der Commu
 
 ## Déi 3 Zorte vun Noden {#roles}
 
-Du wiels d'Zort vun engem Node, wann s du e flashs. Däin éischten Node ass e Companion.
+Du wiels, wat fir eng Zort Node et ass, wann s du en flashs. Däin éischten Node ass e Companion.
 
 **Companion.** Däin eegene Radio. Du verbënns en iwwer Bluetooth oder USB mat der MeshCore-App op dengem Telefon oder Laptop; verschiddener hunn en eegene Bildschierm an eng eegen Tastatur. An der App liess a schreifs du. De Companion späichert deng Kontakter a Kanäl, an och d'Messagen, déi ukomm sinn, wärend d'App net verbonnen war. E Companion gëtt keng Message fir anerer weider.
 
@@ -68,9 +71,31 @@ Du wiels d'Zort vun engem Node, wann s du e flashs. Däin éischten Node ass e C
 
 All Node huet e geheime Schlëssel an en ëffentleche Schlëssel. Den ëffentleche Schlëssel ass seng Identitéit. E Node mellt sech mat engem *Advert*: engem signéierte Paket mat sengem Numm an, wann s du dat wëlls, senger Positioun. Een erschéngt an denge Kontakter, nodeems ee vu sengen Adverten dech erreecht huet, oder wann s du säi QR-Code scanns. An der App gëtt et e Knäppchen, fir däin eegenen ze schécken.
 
-Däin éischte Message un e Kontakt geet als *Flood* eraus. All Repeater, deen en héiert, gëtt en eemol weider a setzt ënnerwee seng eege kuerz ID derbäi. D'Äntwert bréngt dës Lëscht vun IDen zeréck. Vun do u ginn deng Messagen un dee Kontakt iwwer déi opgezeechent Route, an nëmmen d'Repeateren op där Route schécken. Wann d'Route ofbrécht, schéckt d'App erëm e Flood.
+Däin éischte Message un e Kontakt geet als *Flood* eraus. All Repeater, deen en
+héiert, gëtt en eng Kéier weider an hänkt ënnerwee seng eege kuerz ID drun. D'Äntwert
+bréngt dës Lëscht vun IDen zréck. Vun do u follegen deng Messagen un dee Kontakt
+dem gespäicherte Wee, an nëmmen d'Repeateren op deem Wee senden. Wann de Wee
+ofbrécht, mécht d'App nees e Flood. All Richtung huet hiren eegene Wee, dofir
+kënnen deng Messagen an d'Äntwerten iwwer aner Repeateren goen.
 
-Messagen un e Kanal hu keng eenzel Adress, dofir gi se ëmmer als Flood eraus. Repeateren erënnere sech drun, wat se viru Kuerzem weiderginn hunn, a geheie Kopien ewech, déi nach eng Kéier iwwer en anere Wee ukommen. E Message ka bis zu 64 Repeateren duerchqueren, oder 32, wou de Preset 2-Byte-IDe benotzt.
+Den Empfänger bestätegt all Direktmessage. Beim éischte Message reest d'Bestätegung
+mam Wee mat a geet als Flood zréck. Duerno follegt se dem Wee zréck. Deng App
+markéiert e Message eréischt als ukomm, wann d'Bestätegung bei dir ukënnt. Et
+ka also sinn, datt déi aner Persoun e scho gelies huet, wärend deng App nach
+waart. An deem Fall ass d'Bestätegung verluer gaangen, oder d'Signal zréck war
+ze schwaach.
+
+Adverts spillen beim Routing keng Roll. Repeateren ginn Flooden weider a follegen
+Routen, ouni och nëmmen een Advert héieren ze hunn. En Advert oder e QR-Code setzt dech
+nëmmen an d'Kontakter vun enger anerer Persoun. Déi brauch däin ëffentleche Schlëssel, fir dir eng Direktmessage ze schécken.
+
+Messagen un e Kanal hunn keng eenzeg Adress, dofir ginn se ëmmer als Flood eraus. Keen
+bestätegt se: du gesäis net, wien eng kritt huet, an en Node ausser Reechwäit verpasst
+se fir ëmmer. Nëmmen e [Room Server](#roles) behält Posts fir spéider.
+
+Repeateren erënnere sech un dat, wat se viru Kuerzem weiderginn hunn, a verwerfe Kopien, déi
+nach eng Kéier iwwer en anere Wee ukommen. E Message ka bis zu 64 Repeateren passéieren, oder 32, wann de Preset 2-Byte-IDe
+benotzt.
 
 ## Verschlësselung a Privatsphär {#encryption}
 
@@ -81,6 +106,10 @@ Kanäl si mat engem gemeinsame Schlëssel verschlësselt. Wien se liese kann, h�
 - **Public** ass op all Companion agestallt. Säi Schlëssel ass publizéiert, also ka jiddereen e liesen.
 - **Hashtag-Kanäl**, wéi `#utrecht`, huelen hire Schlëssel aus hirem Numm. Jiddereen, deen den Numm kennt, ka matmaachen, dofir behandel se och als ëffentlech.
 - **Privat Kanäl** benotzen en zoufällege Schlëssel, deen s du selwer deels, zum Beispill als QR-Code.
+
+Den Numm vum Sender an enger Kanalmessage ass bloussen Text. Näischt kontrolléiert en, dofir
+kann jiddereen, deen de Schlëssel huet, ënner egal wéi engem Numm schreiwen. Eng Direktmessage ass mam Schlëssel
+vum Sender signéiert, do weess de also, wien se geschriwwen huet.
 
 Adverte si signéiert, awer net verschlësselt. Den Numm vun dengem Node, a seng Positioun, wann s du se deels, gesäit jiddereen a Reechwäit. Wiel en Numm, dee net méi verréit, wéi s du wëlls.
 
@@ -94,52 +123,63 @@ Jiddereen an enger Regioun benotzt de selwechte Preset, soss kënnen d'Radioe se
 
 ## Wofir d'Leit et benotzen {#uses}
 
-- Kontakt halen op Wanderungen, um Mier an op Festivallen, wou de Mobilfunknetz
-  iwwerlaascht ass oder feelt.
-- E Reservekanal fir d'Famill oder d'Noperen, wann de Stroum oder de Mobilfunknetz
-  ausfält.
-- Eng Reserve fir lokal Behörden, wann hir gewéinlech Netzer ausfalen.
+- Fir a Kontakt ze bleiwen op Wanderungen, um Mier an op Festivallen, wou d'Mobilnetz
+  iwwerlaascht ass oder feelt. Dat geet och
+  [ouni Repeater](/guides/without-a-repeater/).
+- E Reservekanal fir Famill oder Noperen, wann de Stroum oder d'Mobilnetzer
+  ausfalen. Den 28. Abrëll 2025 haten Spuenien a Portugal keen Stroum, op verschiddene Plazen
+  bis zu 20 Stonnen.
+- Eng Reserve fir lokal Autoritéiten, wann hir gewéinlech Netzer ausfalen. Zu
+  Amsterdam hunn [d'Waag an d'Stad](https://waag.org/en/project/nodenet/)
+  dat vum Dezember 2025 bis Mee 2026 getest, mat 30 MeshCore-Noden, déi
+  Awunner doheem haten.
+  An Drenthe hunn d'[Sécherheetsregioun an 2 Firmen](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) e
+  Repeater op den TV-Tuerm vun Hoogersmilde gesat, fir dat ze testen.
 - Lokale Chat op Funkgeräter, déi d'Leit selwer besëtzen.
-- Eng Sich- a Rettungsequipe a Kontakt halen, wou et kee Mobilfunknetz gëtt.
-  MeshCore SAR, eng App vun der Communautéit op [Projeten](/projects/), bréngt
-  Kaarten a gedeelte Positiounen derbäi.
-- Vun doheem aus e wäiten Uert kontrolléieren. Repeateren a Sensor-Noden mellen
-  hir Batteriespannung an aner Moosswäerter, wann s du se froes.
-- E Sensor iwwerwaachen. Op engem Sensor-Node leeft d'MeshCore-Firmware fir
-  Miessungen. En späichert de Verlaf vu senger Batteriespannung. Wann s du
-  dech als Admin aloggs, warnt en dech, wann d'Batterie schwaach gëtt. Fir aner
-  Moosswäerter setz du Warnunge mat dengem eegene Code derbäi.
-- Eppes wäit ewech schalten, zum Beispill eng Pomp. Dat setz du mat dengem
-  eegene Code an d'Sensor-Firmware derbäi.
+- Eng Sich- a Rettungsequipe a Kontakt halen, wou et kee Mobilnetz gëtt.
+  MeshCore SAR, eng App vun der Communautéit op [Projeten](/projects/), bréngt Kaarten a
+  gedeelte Positiounen dobäi.
+- Vun doheem aus eng Plaz wäit ewech kontrolléieren. Repeateren a Sensor-Noden mellen hir
+  Batteriespannung an aner Moosswäerter, wann s du se frees.
+- E Sensor iwwerwaachen. E Sensor-Node leeft mat der MeshCore-Firmware fir Miessungen.
+  En hält en Historique vu senger Batteriespannung. Logg dech als Admin an, da
+  warnt en dech, wann d'Batterie schwaach gëtt. Warnunge fir aner Moosswäerter
+  setz du mat dengem eegene Code dobäi.
+- Eppes wäit ewech schalten, zum Beispill eng Pomp. Dat setz du mat dengem eegene Code
+  an d'Sensor-Firmware.
 - Experimentéiere mat Funk, Antennen, Solarenergie an Open-Source-Software.
 
 Verschidden Autoritéite bauen oder testen e Backup op Basis vu MeshCore. Mir hunn dës
 Beispiller am November 2026 nogekuckt.
 
-- De Zyklon Gabrielle huet an Tairāwhiti, an Neiséiland, all Kommunikatioun ënnerbrach. Am
-  September 2025 huet de Katastropheschutz vun der Regioun MeshCore
-  [ee vu mindestens 6 Reservewee fir d'Kommunikatioun](https://www.scoop.co.nz/stories/AK2509/S00669.htm) genannt.
-  Hien huet och Repeateren mat Solarenergie als Réckgrat opgebaut.
-- Den däitsche Landkrees Bad Kissingen
-  [baut en Textnetz op MeshCore op](https://www.landkreis-badkissingen.de/wirtschaft/digitalisierung/kommunikationsnetze/index.html)
-  fir Behörden, Noutdéngschter a kritesch Standuerter. D'Pompjeescasernen
+- Den Zyklon Gabrielle huet zu Tairāwhiti, an Neiséiland, all Kommunikatioun ofgeschnidden. Am
+  September 2025 huet d'Katastrophemanagement vun der Regioun MeshCore
+  [als eng vu mindestens 6 Reservemanéiere fir ze kommunizéieren](https://www.scoop.co.nz/stories/AK2509/S00669.htm) genannt.
+  Et war och dobäi, Solar-Repeateren als Réckgrat opzebauen.
+- De däitsche Landkrees Bad Kissingen
+  [baut en Textnetz op MeshCore op](https://www.landkreis-badkissingen.de/wirtschaft/digitalisierung/kommunikationsnetze/index.html),
+  fir Autoritéiten, Noutdéngschter a kritesch Plazen. D'Pompjeescasernen
   ginn als éischt ugeschloss.
-- De Gemengerot vun Hilversum, an Holland, huet
-  [mat 34 géint 1 fir e Versuch gestëmmt](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien),
+- De Gemengerot vun Hilversum, an den Nidderlanden, huet
+  [mat 34 zu 1 fir en Test gestëmmt](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien),
   mat engem Repeater um Tuerm vum Stadhaus. D'Gemeng
-  [evaluéiert de Versuch am Hierscht 2027](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/).
-- Zwou hollännesch Sécherheetsregiounen, déi bei enger Kris den Asaz organiséieren,
+  [evaluéiert en am Hierscht 2027](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/).
+- 2 nidderlännesch Sécherheetsregiounen, déi d'Reaktioun op eng Kris organiséieren,
   experimentéiere mat MeshCore:
-  [Süd-Limbuerg](https://nos.nl/nieuwsuur/artikel/2607176-communicatie-hulpdiensten-valt-uit-bij-lange-stroomstoring-oplossing-niet-in-zicht)
+  [Südlimburg](https://nos.nl/nieuwsuur/artikel/2607176-communicatie-hulpdiensten-valt-uit-bij-lange-stroomstoring-oplossing-niet-in-zicht)
   an [Drenthe](https://www.rtvdrenthe.nl/nieuws/18438486/hackerspace-drenthe-werkt-aan-een-noodnetwerk-voor-de-provincie).
-  Drenthe seet, et wier ze fréi fir ze soen, wéi oder wéini et MeshCore asetze kéint.
-- Zu Dalfsen, och an Holland,
-  [maache Fräiwëlleger zesumme mat de Gemengen e Pilotprojet](https://noodnetoverijssel.nl/).
-  Si setzen als éischt op Sprechfunk a benotzen MeshCore als zweet Schicht fir Text.
+  Drenthe seet, et wier ze fréi fir ze soen, wéi oder wéini et MeshCore kéint asetzen.
+- Zu Dalfsen, och an den Nidderlanden,
+  [féiere Fräiwëlleger e Pilotprojet zesumme mat de Gemengen](https://noodnetoverijssel.nl/).
+  Si setzen an éischter Linn op Sprechfunk a benotzen MeshCore als zweet Schicht fir Text.
 
 Ob de Mesh bei dir an engem Noutfall funktionéiert, weess keen.
 
 ## Wou d'Donnéeën hierkommen {#data}
 
-D'Sich op der Säit [lokal Gruppen](/community/) fënnt eng Plaz mat enger Kopie vun de fräie Lëschte vu Plazen a Postleitzuele vu [GeoNames](https://www.geonames.org/), déi ënner der Lizenz
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) stinn. D'Kopie läit op dësem Site. Deng Sich verléisst ni däin Apparat, a keng Ufro geet u GeoNames.
+D'Sich op der Säit [lokal Gruppen](/community/) sicht Uertschaften an enger Kopie
+vun de gratis Lëschte mat Uertschaften a Postleitzuelen vu [GeoNames](https://www.geonames.org/),
+ënner der Lizenz
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). D'Kopie läit op
+dësem Site. Deng Sich verléisst ni däin Apparat, a keng Ufro geet un
+GeoNames.

@@ -3,7 +3,7 @@
     "language": "ro",
     "name": "Română",
     "managed_by": "community",
-    "updated": "2026-11-30"
+    "updated": "2026-12-13"
   },
   "site_tagline": {
     "value": "Mesagerie off-grid în toată Europa",
@@ -22,6 +22,12 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "f31fb882"
+  },
+  "meta_title.apps": {
+    "value": "Aplicația MeshCore pentru Android, iOS, PC și web",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "609c8eb6"
   },
   "meta_title.community": {
     "value": "Grupuri locale MeshCore în Europa",
@@ -88,6 +94,30 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "feefe939"
+  },
+  "meta_title.guides-room-server": {
+    "value": "Configurarea unui room server MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "61ddbf4f"
+  },
+  "meta_title.guides-without-a-repeater": {
+    "value": "MeshCore fără repetor, pentru grupuri",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "2ff4463d"
+  },
+  "meta_title.guides-host-a-repeater": {
+    "value": "Un repetor MeshCore pe clădirea ta",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "9780bb5c"
+  },
+  "meta_title.found-a-repeater": {
+    "value": "Ai găsit un repetor MeshCore? Ce e cutia",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "2831d2f8"
   },
   "meta_title.guides-filter": {
     "value": "Filtru de pachete pentru repetoarele MeshCore",
@@ -162,10 +192,10 @@
     "_source": "c9b8cb68"
   },
   "meta_title.support": {
-    "value": "Rezolvă problemele MeshCore",
+    "value": "Ajutor MeshCore: rezolvă o problemă, află cum se face",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "2c54394c"
+    "_seeded": "2026-12-13",
+    "_source": "647a0ffc"
   },
   "meta_title.support-no-nodes": {
     "value": "MeshCore nu vede niciun nod",
@@ -202,6 +232,36 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "c9f8e18b"
+  },
+  "meta_title.support-add-contact": {
+    "value": "Cum adaugi un contact în MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "f7c11a64"
+  },
+  "meta_title.support-private-message": {
+    "value": "Cum trimiți un mesaj privat în MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "b4e9f0cd"
+  },
+  "meta_title.support-reach-repeater": {
+    "value": "Cum te conectezi la un repetor MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "c2efe6be"
+  },
+  "meta_title.support-manage-repeater": {
+    "value": "Cum configurezi de la distanță un repetor MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "fc729a49"
+  },
+  "meta_title.support-change-key": {
+    "value": "Cum îți schimbi cheia publică MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "920c9aa7"
   },
   "site_description": {
     "value": "Ghidul comunității pentru MeshCore în Europa: primii pași, hardware, grupuri locale, hărți de acoperire și repetoare. Non-comercial și open source.",
@@ -1505,6 +1565,12 @@
     "_seeded": "2026-10-28",
     "_source": "c205924d"
   },
+  "project_cat_network": {
+    "value": "Rețea",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1744b964"
+  },
   "project_archived": {
     "value": "Arhivat",
     "_ai": true,
@@ -2291,6 +2357,18 @@
     "_seeded": "2026-10-26",
     "_source": "0eab0a7c"
   },
+  "device.heltec-meshpocket-v2.notes": {
+    "value": "O baterie externă cu un nod în interior, care îți încarcă telefonul wireless. Are GPS și funcționează și ca repetor sau room server.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "03434691"
+  },
+  "device.heltec-rc52.notes": {
+    "value": "O placă mică fără ecran și fără conector de baterie. Ecranul și GPS-ul vin ca plăci de extensie.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "215ba513"
+  },
   "device.heltec-meshsolar.notes": {
     "value": "Placă pentru un repetor solar: primește de la unu la patru acumulatori și un panou de 18 până la 24 V. GPS și ecranul sunt accesorii.",
     "_ai": true,
@@ -2465,6 +2543,18 @@
     "_seeded": "2026-11-21",
     "_source": "5f56d266"
   },
+  "community.nl-nodenet-amsterdam.desc": {
+    "value": "Waag Futurelab și Primăria Amsterdam au testat o rețea mesh pentru situații de urgență, cu 30 de noduri găzduite de locuitori din Amsterdam. Pilotul a durat din decembrie 2025 până în mai 2026.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "f79fa147"
+  },
+  "community.nl-nodenet-rotterdam.desc": {
+    "value": "Waag Futurelab și Primăria Rotterdam caută cine lucrează deja cu rețele mesh în regiunea Rotterdam și cum poate ajuta orașul cu o rețea mesh pentru urgențe. Proiectul durează până la sfârșitul lui 2026. Poți contacta echipa prin pagina proiectului.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "a967038e"
+  },
   "community.be-radio-actief.desc": {
     "value": "Wiki și Discord belgian, pornite de radioamatori care au adus MeshCore în Belgia la finalul lui 2025. Parte dintr-o comunitate radio mai largă.",
     "_ai": true,
@@ -2564,8 +2654,8 @@
   "community.dk-meshcom-sonderjylland.desc": {
     "value": "Ghiduri în daneză despre primii pași, setări radio și hardware, cu un jurnal de construcție pentru un repetor solar și un analizor live.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "77f2c22e"
+    "_seeded": "2026-12-13",
+    "_source": "ac280630"
   },
   "community.se-meshat.desc": {
     "value": "Loc de întâlnire suedez pentru rețele mesh, cu forum, Discord și cameră Matrix. Rulează servicii MeshCore de MQTT și hărți și acoperă și alte proiecte mesh.",
@@ -2718,10 +2808,10 @@
     "_source": "2a7d4602"
   },
   "community.de-ffnw.desc": {
-    "value": "Asociație Freifunk care rulează din 2013 o rețea comunitară WiFi mesh în regiunea Weser-Ems și acum rulează și repetoare MeshCore.",
+    "value": "Asociație Freifunk care administrează din 2013 o rețea mesh Wi-Fi comunitară în regiunea Weser-Ems și acum administrează și repetoare MeshCore.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "6fd9acc0"
+    "_seeded": "2026-12-13",
+    "_source": "2063a98b"
   },
   "community.de-meshcore-dresden.desc": {
     "value": "Grup care construiește o rețea MeshCore în Dresda și împrejurimi, cu regiunile și canalele ei listate.",
@@ -2819,6 +2909,18 @@
     "_seeded": "2026-11-30",
     "_source": "ef379b20"
   },
+  "community.de-the-maesh.desc": {
+    "value": "Comunitate MeshCore pentru regiunea Stuttgart, susținută de Freifunk Stuttgart, cu un ghid de început, setări pentru repetoare, canalul #stuttgart și regiunea de-bw-str.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "c22f5e0f"
+  },
+  "community.de-hessenmesh.desc": {
+    "value": "Rețea MeshCore pentru landul Hessa, pentru locuitori, servicii de urgență și primării, cu canalul #hessen.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "53406626"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Grup de utilizatori de radio mesh pentru comitatul Mayo.",
     "_ai": true,
@@ -2884,6 +2986,12 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "5357e7fd"
+  },
+  "community.es-madmesh.desc": {
+    "value": "Comunitate MeshCore pentru Madrid și centrul Spaniei, cu ghiduri de configurare, setări pentru repetoare și regiunea es-centro. Grupul său de Telegram e pentru toată Spania.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "6e9fca4b"
   },
   "community.es-nomadmesh.desc": {
     "value": "Rețea MeshCore comunitară în Alpujarras.",
@@ -2952,16 +3060,16 @@
     "_source": "ade9ad40"
   },
   "map.cz-analyzer-backup.desc": {
-    "value": "A doua instanță CoreScope pentru rețeaua cehă, cu aproximativ tot atâția observatori cât analizorul principal. Folosește-o când cel principal nu funcționează.",
+    "value": "A doua instanță CoreScope pentru rețeaua cehă, cu aproximativ tot atâția observatori ca analizorul principal. Folosește-o când cel principal nu funcționează.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "f789aae5"
+    "_seeded": "2026-12-13",
+    "_source": "9e4cf33d"
   },
   "map.cz-rfa-corescope.desc": {
     "value": "Instanță CoreScope mică, cu câțiva observatori într-o parte a Cehiei. Comunitatea cehă o listează ca analizor de rezervă.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "246c8232"
+    "_seeded": "2026-12-13",
+    "_source": "3e7e375c"
   },
   "map.cz-live-map.desc": {
     "value": "Hartă live a rețelei cehe care desenează ruta fiecărui pachet pe măsură ce sosește, cu activitatea nodurilor, statistici și linie de vizibilitate.",
@@ -3210,10 +3318,10 @@
     "_source": "f3bb8a9a"
   },
   "project.meshcore-regions.desc": {
-    "value": "Catalog JSON editabil de comunitate cu codurile de regiune MeshCore folosite în lume.",
+    "value": "Catalog JSON, editabil de comunitate, cu codurile de regiune MeshCore folosite în toată lumea.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "ea403726"
+    "_seeded": "2026-12-13",
+    "_source": "3e57d205"
   },
   "project.zephcore.desc": {
     "value": "Port al MeshCore de pe Arduino pe sistemul de operare în timp real Zephyr.",
@@ -3456,10 +3564,10 @@
     "_source": "e955c5f7"
   },
   "project.local-meshcore-analyzer.desc": {
-    "value": "Un program pentru Windows care se conectează la radioul tău companion. Îți arată cât trafic duce fiecare repetor din apropiere, pe regiune, tip de mesaj și canal. Găsește și pachetele care circulă în buclă și desenează rutele pe o hartă. Datele pachetelor rămân pe computerul tău. Gratuit pentru uz privat, necomercial.",
+    "value": "Un instrument pentru Windows și Linux care se conectează la radioul tău companion și arată cât trafic transportă repetoarele din apropiere, pe regiune, tip de mesaj și canal. Găsește și pachetele care circulă în buclă și desenează rutele pe o hartă. Datele pachetelor rămân pe computerul tău. Gratuit pentru uz privat, necomercial.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "22799ea6"
+    "_seeded": "2026-12-13",
+    "_source": "3136dddf"
   },
   "project.lusofw.desc": {
     "value": "Firmware MeshCore de la comunitatea din Portugalia, folosit și în Brazilia și Galicia. Pornește de la MeshCore standard și rămâne compatibil cu el, cu setări implicite portugheze, cum ar fi regiuni setate după poziția nodului.",
@@ -3473,11 +3581,23 @@
     "_seeded": "2026-11-30",
     "_source": "e451f2ca"
   },
-  "project.meshcore-ninja.desc": {
-    "value": "Un catalog al ecosistemului MeshCore: rețele regionale cu setările lor radio, dispozitive, versiuni de firmware și software. Are și carcase imprimabile 3D și o listă de comenzi pentru repetoare.",
+  "project.dtis.desc": {
+    "value": "O rețea de 30 de repetoare MeshCore în toată Olanda, montate la 10 până la 208 m înălțime la universități, colegii și alți parteneri. SkyLab le instalează, cu sprijinul SURF.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "7b521ff1"
+    "_seeded": "2026-12-13",
+    "_source": "18c5b4fe"
+  },
+  "project.meshcore-ninja.desc": {
+    "value": "Un catalog al ecosistemului MeshCore: rețele regionale cu setările lor radio, dispozitive, versiuni de firmware și software. Are și carcase printabile 3D și o listă de comenzi pentru repetoare.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "7eca93b2"
+  },
+  "project.meshcore-fuota.desc": {
+    "value": "Actualizează firmware-ul repetoarelor MeshCore prin LoRa, chiar prin mesh. Actualizarea circulă ca patch cu un manifest semnat, iar un repetor revine la vechiul firmware când cel nou eșuează de 3 ori la pornirea de test. Bazat pe MeshCore 1.18.0.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "3d638ad5"
   },
   "guides_group_start": {
     "value": "Primul tău nod",
@@ -3576,10 +3696,10 @@
     "_source": "33ec7ac8"
   },
   "guides_card_resilient_desc": {
-    "value": "Ceva perturbă mesh-ul din zona ta? Află ce este și activează pe repetorul tău setarea care îl oprește.",
+    "value": "Ceva perturbă mesh-ul din jurul tău? Află ce este și activează pe repetorul tău setarea care îl oprește.",
     "_ai": true,
-    "_seeded": "2026-10-31",
-    "_source": "a0476ea5"
+    "_seeded": "2026-12-13",
+    "_source": "8a371928"
   },
   "guides_card_filter_title": {
     "value": "Filtru de pachete",
@@ -3626,8 +3746,8 @@
   "guides_card_cli_desc": {
     "value": "Comenzile unui repetor, fiecare cu ce face.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "977f43d6"
+    "_seeded": "2026-12-13",
+    "_source": "a58dd107"
   },
   "firmware_card_flasher_title": {
     "value": "Flash",
@@ -3713,6 +3833,18 @@
     "_seeded": "2026-10-26",
     "_source": "8877399e"
   },
+  "area_change_de_hh_regions": {
+    "value": "Adaugă regiunile pe care le deservește repetorul tău: HanseMesh, Hamburg și nordul Germaniei. Nu adăuga de, pentru că repetoarele din Hamburg o blochează.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "0b747464"
+  },
+  "area_change_de_mv_mse_regions": {
+    "value": "Adaugă regiunile pe care le deservește repetorul tău: Germania, Mecklenburg-Vorpommern în interiorul ei, iar în aceasta Mecklenburgische Seenplatte și orașul tău.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "8d1a3ff5"
+  },
   "area_change_de_mv_regions": {
     "value": "Adaugă regiunile pe care le deservește repetorul tău, fiecare în interiorul celei de deasupra: Europe, Germany, Mecklenburg-Vorpommern și orașul tău.",
     "_ai": true,
@@ -3761,11 +3893,95 @@
     "_seeded": "2026-10-26",
     "_source": "4e3414d1"
   },
+  "area_change_es_centro_regions": {
+    "value": "Adaugă Spania și, în interiorul ei, centrul Spaniei (es-centro). Centrul Spaniei devine regiunea implicită.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "55ad5014"
+  },
+  "area_change_path_hash_3": {
+    "value": "Folosește un hash de rută de 3 octeți: deosebește 16.7 milioane de repetoare în loc de 256.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "bfbf7981"
+  },
+  "area_change_es_centro_max": {
+    "value": "Nu mai retransmite pachetele flood după 10 salturi. Valoarea implicită din firmware este 64.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1c86cfed"
+  },
+  "area_change_es_centro_max_advert": {
+    "value": "Lasă anunțurile să parcurgă cel mult 8 salturi, valoarea implicită din firmware. MadMesh permite mai mult decât cele 3 salturi pe care această pagină le recomandă pentru orice repetor.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "65313e39"
+  },
+  "area_change_es_centro_max_unscoped": {
+    "value": "Nu mai retransmite pachetele fără regiune după 10 salturi. MadMesh permite mai mult decât saltul 1 pe care această pagină îl recomandă pentru orice repetor.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "43fe4b9f"
+  },
+  "area_change_zero_hop_off": {
+    "value": "Dezactivează anunțul pe care îl aud doar vecinii tăi direcți.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "50df9ac7"
+  },
+  "area_change_flood_advert_24": {
+    "value": "Trimite propriul anunț flood la fiecare 24 de ore.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "6b7bd03e"
+  },
+  "area_change_es_centro_companion_region": {
+    "value": "Setează regiunea implicită (Default Region Scope) la es-centro. Dă canalului public regiunea es.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "10e07232"
+  },
+  "area_change_companion_path_hash_3": {
+    "value": "Setează dimensiunea implicită a hash-ului de rută la 3 octeți.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "523d4b4b"
+  },
   "area_preset": {
     "value": "Presetare radio",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "6fd605ec"
+  },
+  "area_note_es_centro": {
+    "value": "Pentru Comunidad de Madrid și părțile din Castilla-La Mancha și Castilla y León dintre Sierra de Guadarrama și Montes de Toledo. Grupul local a ales es-centro ca regiune implicită de la 1 decembrie 2026.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "97deda71"
+  },
+  "area_note_de_hh": {
+    "value": "Hamburg și împrejurimile folosesc SF7 din 6 decembrie 2026. Aplicația nu are o presetare pentru Hamburg, așa că alege Netherlands: are aceleași valori. Pe o legătură slabă poți folosi CR8 în loc de CR5.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1bf184a8"
+  },
+  "area_note_de_mv_mse": {
+    "value": "MSEmesh din districtul Mecklenburgische Seenplatte folosește EU/UK (Narrow) fără modificări, deci SF8. Restul landului Mecklenburg-Vorpommern folosește SF9.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "9627680c"
+  },
+  "area_note_de_mv": {
+    "value": "Mecklenburg-Vorpommern folosește SF9 din 1 decembrie 2026, pentru că repetoarele sale sunt puține și departe unele de altele. Aplicația nu are o presetare pentru el, așa că alege EU/UK (Narrow) și setează manual spreading factor la 9.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "4e5d9cea"
+  },
+  "area_radio_preset_value": {
+    "value": "presetare: {value}",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1095bf6d"
   },
   "area_note_pt_bridges": {
     "value": "Portugalia folosește ambele presetări, iar bridge-urile transportă tot traficul MeshCore între ele. Portugal 433 are nevoie de o placă cu radio pe 433 MHz.",
@@ -4283,6 +4499,12 @@
     "_seeded": "2026-10-26",
     "_source": "3f05bbfc"
   },
+  "regions_body_flat": {
+    "value": "O regiune este un cod pentru o zonă. Dă-i repetorului tău regiunile în care se află. El transmite mai departe mesajele pentru oricare dintre ele.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "70e3951a"
+  },
   "regions_map_body": {
     "value": "Codurile folosite diferă de la o zonă la alta. Harta arată regiunile pe care le folosesc repetoarele din jurul tău: folosește-le pe cele ale vecinilor tăi, altfel repetorul tău le aruncă mesajele.",
     "_ai": true,
@@ -4626,10 +4848,22 @@
     "_source": "681e1209"
   },
   "cli_build_wifi": {
-    "value": "WiFi",
+    "value": "Wi-Fi",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-13",
+    "_source": "337253f2"
+  },
+  "cli_build_screen": {
+    "value": "un ecran",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "bdbecfbb"
+  },
+  "cli_build_buzzer": {
+    "value": "un buzzer",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "d17d5784"
   },
   "cli_group_operational": {
     "value": "Repornire, resetare și actualizare",
@@ -4722,10 +4956,16 @@
     "_source": "681e1209"
   },
   "cli_group_wifi": {
-    "value": "WiFi",
+    "value": "Wi-Fi",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-13",
+    "_source": "337253f2"
+  },
+  "cli_group_screen": {
+    "value": "Ecran și buzzer",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "ca1e26ba"
   },
   "cmd_reboot_desc": {
     "value": "Repornește nodul imediat, iar nodul nu îți trimite niciun răspuns. Folosește-o pentru setările care intră în vigoare doar după o repornire.",
@@ -4758,10 +4998,10 @@
     "_source": "39198623"
   },
   "cmd_start_ota_desc": {
-    "value": "Pornește o actualizare de firmware prin aer pe plăcile ESP32 și nRF52 care o acceptă. ESP32 deschide un punct de acces WiFi, nRF52 pornește o actualizare prin Bluetooth.",
+    "value": "Pornește o actualizare de firmware prin aer pe plăcile ESP32 și nRF52 care o suportă. ESP32 deschide un punct de acces Wi-Fi, nRF52 pornește o actualizare prin Bluetooth.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "69bd5985"
+    "_seeded": "2026-12-13",
+    "_source": "fc015cac"
   },
   "cmd_erase_desc": {
     "value": "Șterge sistemul de fișiere al nodului, inclusiv setările și identitatea, doar prin serial. Folosește-o pentru o resetare din fabrică, pentru că nu o poți anula.",
@@ -4780,6 +5020,12 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "21526c3a"
+  },
+  "cmd_advert_loc_desc": {
+    "value": "Alege poziția din anunțuri: niciuna, poziția GPS live (share) sau lat și lon salvate (prefs). Este aceeași setare ca gps advert și funcționează și pe un nod fără GPS.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "927622d2"
   },
   "cmd_advert_zerohop_desc": {
     "value": "Trimite un anunț doar vecinilor direcți și niciun repetor nu îl transmite mai departe. Folosește-o ca să anunți nodul în apropiere fără să încarci tot mesh-ul.",
@@ -5093,6 +5339,12 @@
     "_seeded": "2026-10-26",
     "_source": "67348593"
   },
+  "cmd_ro_password_desc": {
+    "value": "Setează o parolă cu care oamenii se pot autentifica doar cu drept de citire. Omite parola ca să dezactivezi autentificările doar pentru citire.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "807e8fe1"
+  },
   "cmd_owner_info_desc": {
     "value": "Setează un text de contact pe care alții îl pot cere de la nod, de exemplu numele tău. Scrie un caracter | oriunde vrei să înceapă o linie nouă.",
     "_ai": true,
@@ -5196,10 +5448,10 @@
     "_source": "b8156296"
   },
   "cmd_gps_desc": {
-    "value": "Arată dacă GPS-ul e pornit, dacă are fix și câți sateliți vede. Formele on și off comută GPS-ul și salvează alegerea.",
+    "value": "Arată dacă GPS-ul este pornit, cât de veche e ultima lui poziționare și câți sateliți a avut. Formele on și off pornesc sau opresc GPS-ul și salvează alegerea.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "6b7484f4"
+    "_seeded": "2026-12-13",
+    "_source": "455da595"
   },
   "cmd_gps_diag_desc": {
     "value": "Arată dacă GPS-ul e pornit, câți sateliți vede și dacă are fix. Folosește-o când nodul nu primește nicio poziție.",
@@ -5224,6 +5476,36 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "e7bb3d85"
+  },
+  "cmd_gps_fix_desc": {
+    "value": "Arată poziția ultimei poziționări GPS, sateliții ei și cât de veche este. Fără poziționare, arată de cât timp caută GPS-ul.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "5d53a5ec"
+  },
+  "cmd_gps_once_desc": {
+    "value": "Obține acum o poziționare. Un GPS oprit pornește pentru ea și se oprește din nou după aceea. Adaugă -s ca să setezi și ceasul după ora GPS.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "ddcd693c"
+  },
+  "cmd_gps_period_desc": {
+    "value": "Setează cât doarme GPS-ul între poziționări, ca să economisească energie; cu 0 rămâne pornit. Setarea unei perioade pornește și GPS-ul.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1ee5e4b4"
+  },
+  "cmd_gps_firstfix_desc": {
+    "value": "Setează cât poate căuta GPS-ul prima poziționare înainte să doarmă până la perioada următoare. Cu 0 caută până o găsește.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "388ce6f2"
+  },
+  "cmd_gps_fix_stats_desc": {
+    "value": "Arată cât i-a trebuit GPS-ului pentru ultima poziționare după o pornire și cel mai lung timp de până acum. Numără și pornirile consecutive cu poziționare și fără.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "6010c825"
   },
   "cmd_sensor_list_desc": {
     "value": "Listează setările personalizate ale managerului de senzori, cu valorile lor. O listă lungă se încheie cu indexul de la care continui.",
@@ -5274,10 +5556,10 @@
     "_source": "7322814d"
   },
   "cmd_bridge_channel_desc": {
-    "value": "Setează canalul WiFi pe care un bridge ESP-NOW îl folosește pentru legătură. Fiecare bridge care vorbește cu acesta are nevoie de același canal.",
+    "value": "Setează canalul Wi-Fi pe care o punte ESP-NOW îl folosește pentru legătura sa. Fiecare punte care comunică cu aceasta are nevoie de același canal.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "924d978f"
+    "_seeded": "2026-12-13",
+    "_source": "fa096806"
   },
   "cmd_bridge_secret_desc": {
     "value": "Setează secretul comun care cifrează pachetele pe un bridge ESP-NOW. Folosește același secret pe fiecare bridge care vorbește cu acesta.",
@@ -5297,41 +5579,113 @@
     "_seeded": "2026-10-26",
     "_source": "82dc0ee0"
   },
-  "cmd_tz_offset_desc": {
-    "value": "Setează fusul tău orar în ore întregi față de UTC. Companionul îl folosește pentru ceasul de pe ecran.",
+  "cmd_ble_name_desc": {
+    "value": "Setează numele Bluetooth pe care îl vede telefonul tău la asociere, după o repornire. Omite numele ca să revii la MeshCore- urmat de numele nodului.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "d2a9942a"
+    "_seeded": "2026-12-13",
+    "_source": "a82d4f85"
+  },
+  "cmd_tz_offset_desc": {
+    "value": "Setează fusul tău orar în ore față de UTC, de exemplu 1 sau 5.5. Companionul îl folosește pentru ceasul de pe ecranul său.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "ba9e5a1e"
   },
   "cmd_wifi_ssid_desc": {
-    "value": "Arată sau setează numele rețelei WiFi la care se conectează companionul. Setează și wifi.pwd, apoi repornește ca să te conectezi.",
+    "value": "Arată sau setează numele rețelei Wi-Fi la care se conectează companionul. Setează și wifi.pwd, apoi repornește ca să te conectezi.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "6e53eb6a"
+    "_seeded": "2026-12-13",
+    "_source": "0191acaf"
   },
   "cmd_wifi_pwd_desc": {
-    "value": "Arată sau setează parola rețelei WiFi; repornește ca să o aplici. Un contact căruia îi permiți să trimită comenzi o poate citi și el.",
+    "value": "Arată sau setează parola rețelei Wi-Fi; repornește ca să o aplici. Un contact căruia îi permiți să trimită comenzi o poate citi și el.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "15b5453a"
+    "_seeded": "2026-12-13",
+    "_source": "7f2ba41d"
   },
   "cmd_wifi_enabled_desc": {
-    "value": "Pornește WiFi cu 1 sau îl oprește cu 0, după o repornire. Fără un nume de rețea, companionul nu pornește WiFi.",
+    "value": "Pornește Wi-Fi cu 1 sau îl oprește cu 0, după o repornire. Fără un nume de rețea, companionul nu pornește Wi-Fi.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "7dbbf8f1"
+    "_seeded": "2026-12-13",
+    "_source": "119b49e7"
   },
   "cmd_wifi_clear_desc": {
-    "value": "Șterge numele și parola rețelei WiFi din companion. Repornește ca să aplici modificarea.",
+    "value": "Șterge numele și parola rețelei Wi-Fi din companion. Repornește ca să aplici modificarea.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "29938727"
+    "_seeded": "2026-12-13",
+    "_source": "1b68ba6d"
   },
   "cmd_wifi_status_desc": {
-    "value": "Arată dacă companionul e conectat la WiFi și adresa lui IP din rețeaua ta. Companionul primește conexiuni de la aplicație pe acea adresă, portul 5000.",
+    "value": "Arată dacă companionul este conectat la Wi-Fi și adresa lui IP din rețeaua ta. Companionul acceptă conexiuni de la aplicație la acea adresă, pe portul 5000.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "38894245"
+    "_seeded": "2026-12-13",
+    "_source": "96529ac0"
+  },
+  "cmd_buzzer_desc": {
+    "value": "Pornește sau oprește buzzerul companionului. Este aceeași setare ca butonul pentru buzzer de pe ecranul plăcii.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "14db9bb6"
+  },
+  "cmd_ui_show_clock_desc": {
+    "value": "Afișează un ceas pe ecranul companionului. Setează mai întâi fusul orar cu tz.offset.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "323d607b"
+  },
+  "cmd_ui_auto_off_delay_desc": {
+    "value": "Setează după câte secunde se stinge ecranul. Cu 0 ecranul rămâne aprins.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "343053d7"
+  },
+  "cmd_ui_auto_off_blank_desc": {
+    "value": "Golește un ecran e-ink când se stinge și pune controlerul în repaus. Cu 0 rămâne ultima imagine, cu o pictogramă de repaus peste baterie.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "c64b5004"
+  },
+  "cmd_ui_auto_off_keep_msgs_desc": {
+    "value": "Lasă o previzualizare a mesajului pe un ecran e-ink când se stinge. Are efect doar cât timp ui.auto_off_blank este 1.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "be6e778c"
+  },
+  "cmd_ui_max_partial_desc": {
+    "value": "Setează după câte reîmprospătări parțiale un ecran e-ink se redesenează complet. Folosește-o când imaginea se rupe des; se aplică la următoarea trezire a ecranului.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1db89446"
+  },
+  "cmd_ui_backlight_delay_desc": {
+    "value": "Setează câte secunde rămâne aprinsă iluminarea de fundal după ce pornește. Folosește -1 ca să rămână aprinsă și -2 ca să rămână stinsă.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "69a4723a"
+  },
+  "cmd_ui_backlight_on_keys_desc": {
+    "value": "Aprinde iluminarea de fundal când apeși o tastă. O placă cu buton pentru iluminare pornește de la 0.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "45d6198c"
+  },
+  "cmd_ui_backlight_on_msgs_desc": {
+    "value": "Aprinde iluminarea de fundal când sosește un mesaj.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "936b5c91"
+  },
+  "cmd_ui_nd_name_desc": {
+    "value": "Afișează nume pe ecranul de descoperire a nodurilor; cu 0 afișează începutul fiecărei chei publice. Cu nume, ecranul nu poate cuprinde mereu ambele valori de semnal.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "67f2cc00"
+  },
+  "cmd_ui_gps_action_desc": {
+    "value": "Alege ce face tasta GPS de pe ecran: toggle pornește și oprește GPS-ul, once obține o poziționare. O placă cu comutator GPS pornește cu once.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "d4c1db5f"
   },
   "keygen_find_title": {
     "value": "1. Găsește un prefix liber",
@@ -5556,16 +5910,40 @@
     "_source": "2b7ffced"
   },
   "guides_card_support_title": {
-    "value": "Rezolvă o problemă",
+    "value": "Ajutor",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-13",
+    "_source": "b79cac92"
   },
   "guides_card_support_desc": {
-    "value": "Niciun nod, mesaje pierdute, Bluetooth, harta sau flasherul: cauza și soluția.",
+    "value": "Rezolvă o problemă, cum ar fi lipsa nodurilor sau mesaje pierdute, ori află cum adaugi un contact sau cum ajungi la un repetor.",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "23c9d6dc"
+    "_seeded": "2026-12-13",
+    "_source": "cb5d84b0"
+  },
+  "guides_card_room_server_title": {
+    "value": "Configurează un room server",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "f009824a"
+  },
+  "guides_card_room_server_desc": {
+    "value": "Un avizier de mesaje pentru zona ta: cine a fost în afara razei primește postările pe care le-a ratat.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "e572565b"
+  },
+  "guides_card_without_a_repeater_title": {
+    "value": "Mesaje fără repetor",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "89263373"
+  },
+  "guides_card_without_a_repeater_desc": {
+    "value": "Pentru un grup în drumeție, pe o barcă sau pe câmpul unui festival: ce funcționează în raza directă și cum ajungi mai departe.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "59e5bc68"
   },
   "ch_count_one": {
     "value": "1 canal auzit în {country}.",
@@ -6005,6 +6383,48 @@
     "_seeded": "2026-10-26",
     "_source": "8bc96136"
   },
+  "release.v1-19-0.1": {
+    "value": "Un repetor sau un senzor poate primi o parolă doar pentru citire cu set ro.password. Parolele de admin, de oaspete și doar pentru citire trebuie acum să fie diferite între ele.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "843357ec"
+  },
+  "release.v1-19-0.2": {
+    "value": "GPS-ul poate economisi energie: gps period îl trezește la un interval, iar gps once obține o poziționare. Și un companion acceptă comenzile GPS.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "576d9177"
+  },
+  "release.v1-19-0.3": {
+    "value": "Un companion primește comenzi pentru numele Bluetooth, buzzer, citirea bateriei și setările ecranului.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "5a460e45"
+  },
+  "release.v1-19-0.4": {
+    "value": "Un repetor își trimite citirile senzorilor oricui se abonează la ele, cum făcea deja un senzor. Un senzor poate raporta și că s-a mutat.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "51695515"
+  },
+  "release.v1-19-0.5": {
+    "value": "Un companion cu ecran primește un ceas potrivit pentru ecrane mici și o blocare a joystickului cu dublă apăsare pe meniu. Nu afișează coordonate înainte ca GPS-ul să aibă o poziționare.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "27d5a496"
+  },
+  "release.v1-19-0.6": {
+    "value": "Plăci noi: Heltec MeshPocket V2 și RC52, DFRobot LoRaWAN ESP32-S3 și Raspberry Pi Pico 2 W.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "0254b8d1"
+  },
+  "release.v1-19-0.7": {
+    "value": "Reparat: USB serial pe Xiao ESP32-S3 Wio și cipul de ceas pe Thinknode M6. Un admin nu mai pierde accesul când un nod are numărul maxim de admini.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "585dde22"
+  },
   "release.v1-18-0.1": {
     "value": "Companion-ul tău primește o linie de comandă: deschide Command Line în aplicație, versiunea 1.50 sau mai nouă. Un contact căruia îi dai permisiunea Remote CLI îi poate trimite comenzi prin mesh.",
     "_ai": true,
@@ -6036,10 +6456,10 @@
     "_source": "1355f413"
   },
   "release.v1-18-0.6": {
-    "value": "Firmware-ul companion Bluetooth face și WiFi pe mai multe plăci, printre care Heltec, Wireless Paper, RAK și Xiao S3; configurează-l în aplicație.",
+    "value": "Firmware-ul companion pentru Bluetooth funcționează și prin Wi-Fi pe mai multe plăci, printre care Heltec, Wireless Paper, RAK și Xiao S3; configurează-l în aplicație.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "0d070c73"
+    "_seeded": "2026-12-13",
+    "_source": "b8c6f1bf"
   },
   "release.v1-17-1.1": {
     "value": "Pe plăcile cu amplificator extern, setarea de câștig la recepție se salvează acum. Verifică radio.fem.rxgain și radio.rxgain pe repetorul tău după actualizare.",
@@ -6756,16 +7176,28 @@
     "_source": "e6dbc0b0"
   },
   "menu_support": {
-    "value": "Rezolvă o problemă",
+    "value": "Ajutor",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-13",
+    "_source": "b79cac92"
   },
   "menu_support_sub": {
-    "value": "Cauza și soluția, pentru fiecare problemă",
+    "value": "Rezolvă o problemă sau află cum se face",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "a2b02b6f"
+    "_seeded": "2026-12-13",
+    "_source": "453411a2"
+  },
+  "menu_apps": {
+    "value": "Aplicații MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1fea7973"
+  },
+  "menu_apps_sub": {
+    "value": "Pentru telefon, computer sau browser",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "b553bccc"
   },
   "menu_fw_console": {
     "value": "Consolă serială",
@@ -6910,6 +7342,30 @@
     "_ai": true,
     "_seeded": "2026-11-21",
     "_source": "29c34a2e"
+  },
+  "menu_guide_room_server": {
+    "value": "Room server",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "68b91cc5"
+  },
+  "menu_guide_room_server_sub": {
+    "value": "Un avizier de mesaje pentru zona ta",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "bf7976fe"
+  },
+  "menu_guide_without_repeater": {
+    "value": "Fără repetor",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "e35bef65"
+  },
+  "menu_guide_without_repeater_sub": {
+    "value": "Cu un grup în drumeție sau pe o barcă",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "fbb03002"
   },
   "menu_guide_resilient": {
     "value": "Fă mesh-ul rezistent",

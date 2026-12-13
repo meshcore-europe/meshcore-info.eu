@@ -5,20 +5,20 @@ description: Futtasd a meshcoretomqtt eszközt egy Raspberry Pi-on vagy más sz�
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e0f7daa0'
-  seeded: '2026-10-31'
+  source_hash: '6ea21cd5'
+  seeded: '2026-12-13'
   fields: {title: 'fd2dd667', lead: 'fa0c29ce', description: 'ed719ece'}
-  sections: ['af5761f3', 'dca6b13e', '06316a22', '61b943e5', '55d5754a']
-  blocks: ['af5761f3', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', 'b3d5ca4d', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
+  sections: ['b9f2aee4', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
+  blocks: ['b9f2aee4', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
 ---
 
-Az átjátszó olyan csomópont, amely továbbadja az üzeneteket. Szeretnéd a forgalmát
-egy MQTT brokerre küldeni: a sajátodra egy dashboardhoz vagy adatbázishoz, vagy a
-[MeshCore Analyzer](https://meshcore-analyzer.eu/) brokerére. Vagy az átjátszódnak
-nincs saját Wi-Fi-je, de áll mellette egy Raspberry Pi vagy egy szerver.
-A [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), egy közösségi eszköz,
-lesz a bridge: ez küldi a forgalmat arról a számítógépről. Az átjátszód közben tovább
-ismétel, mert a bridge csak azt olvassa, amit az átjátszó USB-n naplóz.
+Az átjátszó olyan csomópont, amely továbbadja az üzeneteket. A forgalmát egy MQTT
+brókerre szeretnéd küldeni: a sajátodra egy dashboardhoz vagy adatbázishoz, vagy a
+[MeshCore Analyzer](https://meshcore-analyzer.eu/) brókerére. Vagy az átjátszódnak
+nincs saját Wi-Fi-je, de egy Raspberry Pi vagy egy szerver van mellette.
+A [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt) közösségi eszköz,
+és ez a híd: arról a számítógépről küldi a forgalmat. Az átjátszód közben tovább ismétel,
+mert a híd csak azt olvassa, amit az átjátszó USB-n naplóz.
 
 ## Amire szükséged van {#need}
 
@@ -38,8 +38,8 @@ ezt a kapcsolót a kártyád buildjéhez:
 
 ## Telepítés {#install}
 
-Csatlakoztasd az átjátszót a számítógéphez, majd futtasd azon a számítógépen a
-meshcoretomqtt telepítőszkriptjét:
+Csatlakoztasd az átjátszót a számítógéphez, majd futtasd azon a számítógépen
+a meshcoretomqtt telepítőszkriptjét:
 
 ```text
 curl -fsSL https://raw.githubusercontent.com/Cisien/meshcoretomqtt/main/install.sh | sudo bash

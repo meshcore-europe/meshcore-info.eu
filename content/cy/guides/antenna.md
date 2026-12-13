@@ -1,16 +1,16 @@
 ---
 title: Canllaw antena
 lead: Mae'r antena iawn, wedi'i osod yn dda, yn cyrraedd ymhellach na mwy o bŵer. Gwiria'r antena ar dy gydymaith, yna dewisa, cysyllta a gosod un ar gyfer ailadroddydd.
-description: 'Dewis a gosod antena MeshCore ar gyfer 868 MHz: gwirio chwip cydymaith, mathau o antena a chynnydd, cysylltwyr, colled cebl y metr, hidlyddion, gosod a sut mae cynnydd yn cyfrif tuag at y terfyn cyfreithiol.'
+description: 'Dewis a gosod antena MeshCore ar gyfer 868 MHz: gwirio chwip cydymaith, mathau o antena a chynnydd, cysylltwyr, colled cebl fesul metr, hidlwyr, mowntio a sut mae cynnydd yn cyfrif tuag at y terfyn cyfreithiol.'
 eyebrow: Cydymaith ac ailadroddydd · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-13'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 Mae uchder, antena wedi'i diwnio a chebl byr yn rhoi mwy o gyrhaeddiad nag
@@ -25,9 +25,9 @@ Cysyllta'r antena cyn i ti droi'r radio ymlaen. Gall radio LoRa sy'n
 trosglwyddo heb antena niweidio'i sglodyn ei hun.
 {{< /callout >}}
 
-Mae'r antena a ddaeth gyda dy fwrdd yn gwneud y gwaith. Cysyllta fe, dal y
-nod ar ei sefyll, a dechreua anfon negeseuon. Ychydig a enilli di o antena
-gwell ar gydymaith; llawer a enilli di o ailadroddydd o fewn cyrraedd.
+Mae'r antena a ddaeth gyda dy fwrdd yn gwneud y gwaith. Cysyllta hi, dal y
+nod yn unionsyth, a dechreua anfon negeseuon. Ychydig a enillith antena
+well ar gydymaith; mae ailadroddydd o fewn cyrraedd yn ennill llawer.
 
 Paid â phrynu chwip ar wahân oni bai bod yr un a ddaeth gyda'r bwrdd wedi
 torri neu ar goll. Dydy pob chwip sydd ar werth ar gyfer 868 MHz ddim wedi'i
@@ -68,9 +68,9 @@ cyn i ti ei gosod.
 ## Cynnydd a'r paladr {#gain}
 
 Dydy cynnydd ddim yn ychwanegu pŵer. Mae'n cymryd y signal a fyddai'n mynd i
-fyny ac i lawr ac yn ei anfon ar hyd y gorwel. Mae fel tortsh rwyt ti'n ei
-ffocysu: yr un batri, paladr hirach a chulach. Mae deupol a cholinear gan yr
-un gwneuthurwr yn dangos hyn:
+fyny ac i lawr ac yn ei anfon ar hyd y gorwel. Fel tortsh rwyt ti'n ei ffocysu:
+yr un batri, paladr hirach a chulach. Mae deupol a cholinear gan yr un gwneuthurwr
+yn dangos hyn:
 
 | Antena | Cynnydd | Lled fertigol y paladr |
 |---|---|---|
@@ -90,15 +90,16 @@ mae paladr 23 gradd yn pasio dros eu pennau; mae deupol yn eu cyrraedd. Mae
 Yagi yn mynd â hyn ymhellach: 16.6 dBi mewn paladr 23 gradd o uchder a 25 gradd
 o led (Amphenol Procom 7176870), a dim i'r ochrau.
 
-Rwyt ti'n cyfrif cynnydd yn erbyn cyfeirnod. Mae dBi yn cymharu ag antena delfrydol
-sy'n anfon yn gyfartal i bob cyfeiriad. Mae dBd yn cymharu â deupol hanner ton,
-sydd â 2.15 dBi ei hun: dydy hyd yn oed yr antena symlaf ddim yn anfon dim yn
-syth i fyny nac i lawr. Mae deupol hirach, 1.25 tonfedd, yn cyrraedd 5.2 dBi.
-Yn lle hynny, mae colinear yn pentyrru elfennau hanner ton uwchben ei gilydd:
-po fwyaf mae'n eu pentyrru, uchaf yw'r cynnydd. Gwasga'r un signal i hanner
-y gofod ac mae'n ddwywaith mor gryf yno: 3 dB. I chwarter, ac mae'n 4 gwaith
-mor gryf: 6 dB. Mae gwneuthurwyr yn nodi cynnydd mewn dBi; mae'r terfyn
-cyfreithiol yn cyfrif mewn dBd, gwela [O fewn y terfyn cyfreithiol](#legal).
+Caiff cynnydd ei fesur yn erbyn cyfeirnod. Mae dBi yn cymharu ag antena
+delfrydol sy'n anfon yn gyfartal i bob cyfeiriad. Mae dBd yn cymharu â deupol
+hanner ton, sydd â 2.15 dBi ei hun: dydy hyd yn oed yr antena symlaf ddim yn
+anfon dim yn syth i fyny nac i lawr. Mae deupol hirach, 1.25 tonfedd, yn
+cyrraedd 5.2 dBi. Yn lle hynny, mae colinear yn pentyrru elfennau hanner ton
+uwchben ei gilydd: po fwyaf y mae'n eu pentyrru, uchaf yn y byd yw'r cynnydd.
+Gwasga'r un signal i hanner y gofod ac mae'n ddwywaith mor gryf yno: 3 dB. I
+chwarter y gofod, mae 4 gwaith mor gryf: 6 dB. Mae gwneuthurwyr yn nodi'r
+cynnydd mewn dBi; mae'r terfyn cyfreithiol yn cyfrif mewn dBd, gweler
+[O fewn y terfyn cyfreithiol](#legal).
 
 ### Pa gynnydd i dy safle di {#choose-gain}
 
@@ -126,12 +127,12 @@ gydag ef sydd orau iddo.
 
 ## Pam yn fertigol {#vertical}
 
-Mae antenâu yn clywed ei gilydd orau pan fyddan nhw'n pwyntio'r un ffordd. Mae'r
-golled yn tyfu gyda'r ongl rhyngddyn nhw: mae 45 gradd yn costio 3 dB, hanner dy
-signal. Ar 90 gradd, antena fflat yn erbyn un syth, does dim yn cyrraedd mewn
-theori. Mae'r rhwydwaith mesh yn sefyll yn syth, felly mae dy antena di'n sefyll
-yn syth hefyd. Mae hyn hefyd yn wir am gydymaith ar ddesg: gosoda fe'n fflat ac
-mae pob nod o dy gwmpas yn clywed llai.
+Mae antenâu'n clywed ei gilydd orau pan fyddan nhw'n pwyntio i'r un cyfeiriad. Mae'r
+golled yn tyfu gyda'r ongl rhyngddyn nhw: mae 45 gradd yn colli 3 dB, hanner dy
+signal. Ar 90 gradd, gydag antena fflat ac un unionsyth, does dim byd yn cyrraedd
+mewn egwyddor. Mae'r rhwyll yn sefyll yn unionsyth, felly dylai dy antena di sefyll felly hefyd.
+Mae'r un peth yn wir am gydymaith ar ddesg: os wyt ti'n ei osod yn fflat, mae pob nod
+o'th gwmpas yn clywed llai.
 
 ## Cysylltwyr {#connectors}
 
@@ -194,22 +195,23 @@ pasio gynnwys amledd dy ragosodiad.
 
 ## Gosod {#mounting}
 
-- **Uwchben ymyl y to.** Mae angen golygfa glir ar yr antena i bob cyfeiriad mae'n ei
-  wasanaethu. Mae hyd yn oed ychydig fetrau uwchben y toeau o gwmpas yn helpu. Mae
-  [Dewis safle](/repeater-guide/#site) yn y canllaw ailadroddydd yn dangos sut i
-  wirio'r olygfa.
-- **I ffwrdd o fetel.** Mae cwteri, mastiau, antenâu eraill a thoeau metel wrth
-  ymyl yr antena yn newid ei batrwm a'i diwnio. Gosoda fe ar ben y mast, nid wrth
-  ei ochr.
-- **Yn syth i fyny.** Defnyddia lefel wirod; gwela [Pam yn fertigol](#vertical).
-- **Dolen ddiferu.** Gad i'r cebl hongian o dan y cysylltydd cyn iddo fynd i fyny
-  neu i mewn. Yna mae dŵr yn diferu i ffwrdd yn lle rhedeg i mewn i'r uniad.
-- **Selia bob cysylltydd awyr agored.** Mae dŵr mewn cysylltydd yn codi'r golled
-  ac yn cyrydu'r pin. Selia fe rhag glaw a gwiria'r sêl bob blwyddyn.
-- **Mellt.** Mae antena ar do yn darged. Mae arestiwr rhyddhau nwy yn y cebl yn
+- **Uwchben ymyl y to.** Mae angen golwg glir ar yr antena i bob cyfeiriad
+  y mae'n ei wasanaethu. Mae hyd yn oed ychydig fetrau uwchben y toeau o'i
+  chwmpas yn helpu. Mae [Dewis safle](/repeater-guide/#site) yn y canllaw
+  ailadroddydd yn dangos sut i wirio'r olygfa.
+- **Draw oddi wrth fetel.** Mae cafnau, mastiau, antenâu eraill a thoeau metel wrth
+  ymyl yr antena yn newid ei phatrwm a'i thiwnio. Gosoda hi ar ben y mast, nid
+  wrth ei ochr.
+- **Yn unionsyth.** Defnyddia lefel wirod; gwela [Pam yn fertigol](#vertical).
+- **Dolen ddiferu.** Gad i'r cebl hongian o dan y cysylltydd cyn iddo fynd i
+  fyny neu i mewn. Wedyn mae dŵr yn diferu i ffwrdd yn lle rhedeg i mewn i'r
+  uniad.
+- **Selia bob cysylltydd yn yr awyr agored.** Mae dŵr mewn cysylltydd yn codi'r
+  golled ac yn cyrydu'r pin. Selia'r cysylltydd rhag glaw a gwiria'r sêl bob blwyddyn.
+- **Mellt.** Mae antena ar do yn darged. Mae atalydd gollwng nwy yn y cebl yn
   tanio pan ddaw ymchwydd ac yn ei anfon i'r ddaear. Dilyna
   [Caledwedd](/repeater-guide/#hardware) yn y canllaw ailadroddydd a dy reolau
-  lleol ar gyfer daearu.
+  lleol ar ddaearu.
 
 ## O fewn y terfyn cyfreithiol {#legal}
 

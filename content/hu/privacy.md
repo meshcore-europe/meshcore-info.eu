@@ -5,20 +5,23 @@ description: Mit tárol rólad a meshcore-info.eu, mit kérdez le más szerverek
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6c14cbde'
-  seeded: '2026-10-31'
+  source_hash: '418650f5'
+  seeded: '2026-12-13'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', 'd95a599e', '5577774a', '0162b1a7', 'd487d7f9', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '5c266ab2', '7bc756ee', '06869261', '187a6edc', '98a5b59f', 'cc58079c', '118f5506', '19a82552', 'fd1a0c4d', '9ec51846', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Mit nem csinál ez az oldal {#not}
 
-- Nem futtat analitikai, statisztikai vagy követő szkripteket, sem a sajátunkat, sem másokét.
+- Nem futtat analitikai, statisztikai vagy nyomkövető szkripteket, sem a sajátunkat, sem másét.
 - A betűtípusait, stílusait és szkriptjeit csak erről az oldalról tölti be. Nincsenek
-  más oldalakról beágyazott videók, közösségimédia-gombok vagy hirdetések.
-- Nincsenek fiókok vagy hozzászólások. Az oldal két űrlapja, a kulcsgenerátor és a
-  csatornaválasztó, semmit nem küld nekünk.
+  más oldalakról beágyazott videók, nincsenek közösségimédia-gombok és nincsenek hirdetések.
+- Nincsenek fiókok és hozzászólások. A kulcsgenerátor, a soros konzol és
+  a Helyi csoportok oldal irányítószám-keresője a böngésződben fut: amit
+  ott beírsz, az az eszközödön marad.
+- A Találkozók oldal űrlapja semmit nem küld nekünk. Megnyit egy GitHub issue-t
+  a válaszaiddal kitöltve, és a GitHub csak akkor kapja meg őket, amikor beküldöd az issue-t.
 
 ## Mi marad a böngésződben {#browser}
 
@@ -28,14 +31,14 @@ meshcore-info.eu oldalra és az aldomainjeire érvényes. Így minden oldal úgy
 ahogy választottad. A süti csak ezt az egy szót tartalmazza. Ha sosem választasz,
 az oldal nem állít be sütit. A törléséhez töröld a böngésződben az oldal adatait.
 
-A kezdőlap ezen a böngészőlapon azt is megjegyzi, hogy láttad a nyitófilmjét. Így ha
-ugyanezen a lapon másodszor jössz ide, rögtön a tartalomnál nyílik meg. Ez a
-feljegyzés eltűnik, amikor bezárod a lapot.
+A kezdőlap azt is megjegyzi, csak erre a lapra, hogy már láttad a nyitófilmjét. Így ha
+ugyanabban a lapban másodszor is megnyitod, egyből a tartalomhoz jutsz. Ez a feljegyzés
+eltűnik, amikor bezárod a lapot.
 
-Az ellenőrzőlistás oldalakon, például a
-[telepítési ellenőrzőlistán](/repeater-guide/#checklist), a böngésződ megjegyzi,
-mely tételeket pipáltad ki. Így amikor visszajössz, továbbra is ki lesznek pipálva. Az
-eszközödön maradnak, amíg ki nem veszed a pipát.
+Az ellenőrzőlistás oldalakon, például az
+[átjátszó-ellenőrzőlistán](/guides/repeater-checklist/), a böngésződ megjegyzi,
+mely pontokat pipáltad ki. Így amikor visszatérsz, még mindig ki vannak pipálva.
+A pipák az eszközödön maradnak, amíg ki nem veszed őket.
 
 A nyitóoldal kiolvassa a böngésződben beállított kedvelt nyelveket. Ezután az
 oldal megfelelő nyelvi változatát nyitja meg. Ez az ellenőrzés a böngésződben
@@ -46,12 +49,12 @@ nélkül. A törléséhez töröld a böngésződben az oldal adatait.
 
 ## Mit kérdez az oldal más szerverektől {#requests}
 
-A kezdőlap és a Hálózat oldal élő számokat mutat a
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu) oldalról. Ezt ugyanaz az
-önkéntes csoport üzemelteti. A Csatornák keresése oldal ettől a szervertől kéri le
-a választott ország csatornáit. Minden kérés tartalmazza az IP-címedet és a
-böngésződ nevét és verzióját (a user agentet). A Csatornák keresése oldalon a
-választott országot is tartalmazza. Más oldal nem lép kapcsolatba más szerverrel.
+A kezdőlap és a Hálózat oldal élő számadatokat mutat a
+[meshcore-analyzer.eu](https://meshcore-analyzer.eu) oldalról. Ezt ugyanaz az önkéntes
+csoport üzemelteti. A Csatornák keresése oldal ettől a szervertől kéri le a
+kiválasztott ország csatornáit. Minden kérés tartalmazza az IP-címedet, a böngésződ nevét
+és verzióját (a user agentet), a Csatornák keresése oldalon pedig a választott országot is.
+Más oldal nem kapcsolódik más szerverhez.
 
 ## Amit a tárhelyszolgáltatónk lát {#host}
 
@@ -62,6 +65,15 @@ bármely webszervernél. A Cloudflare
 [adatvédelmi irányelvei](https://www.cloudflare.com/privacypolicy/) leírják, hogyan
 kezeli ezeket az adatokat. A Cloudflare arra is megkéri a böngésződet, hogy
 jelezze neki, ha a kapcsolat sikertelen. Így észreveszi a kieséseket.
+
+Néhány oldal regionális nyelven is elérhető. Ezeken az oldalakon
+a webhely megkérdezi a tárhelyszolgáltatónkat, melyik országból és régióból érkezik a kérésed,
+hogy fel tudja ajánlani ezt a nyelvet. A szolgáltató ezt az IP-címedből állapítja meg.
+Semmit nem tárolunk és nem naplózunk. Ha már választottál nyelvet, a webhely többé
+nem kérdez.
+
+A firmware-telepítő ezen az oldalon keresztül tölti le a panelodhoz való firmware-fájlt
+a MeshCore GitHubon közzétett kiadásai közül. A GitHub a szerverünket látja, téged nem.
 
 Az oldalt üzemeltető önkéntesek nem kapcsolják be a Cloudflare webanalitikáját.
 Az egyes látogatók naplóihoz sincs hozzáférésük.

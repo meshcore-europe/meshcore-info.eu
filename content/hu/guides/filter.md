@@ -5,30 +5,23 @@ description: 'A DMC átjátszó-firmware csomagszűrője: mit dob el, kész beá
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b07d39a8'
-  seeded: '2026-10-31'
+  source_hash: '55824168'
+  seeded: '2026-12-13'
   fields: {title: '20a3ef1f', lead: 'd948682d', description: 'a8c57a9f'}
-  sections: ['d06c9ddd', 'b1d9a8d1', '2dd3448d', 'ee64176e', 'a3cb880e', '09b568f0', 'a1a4fb68', '95fe64ae', 'dbac19c3', '05123b18', '3fa1bb28', 'e98b2285']
-  blocks: ['b6231504', 'c66e4d9a', 'c0502fb4', 'fa699506', 'f7008037', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '119fc5b9', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', 'f553d783', '1a83fda3', 'b6f87585', '64e2bbfa', 'dc79ca3a', '6ed9acff', 'd3701ccc', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', 'c7b214c1', 'e8da9f3e', '0742c6c4', '7f2f59ae', '2789fc6d', 'ae920329', '7dd6f173', 'e1ca9ac7', 'ac11c47b', 'ec7913ae']
+  sections: ['fe2409ef', '70a2e770', '2dd3448d', '05a62d20', 'a3cb880e', '09b568f0', 'a1a4fb68', '2895401e', 'e4a21f52', '0e401ce5', '7a1ae9b4', '7808ed96']
+  blocks: ['1731966e', 'e01bba5d', 'c0502fb4', 'fa699506', 'efb8021c', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '9556c44f', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', '6684b55e', 'b0047a6f', '1a83fda3', 'b6f87585', '64e2bbfa', '27ce4437', '18957994', '90b74594', '61f2e253', '6ed9acff', '8a076465', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', '0ac58cac', 'e8da9f3e', '902534f1', '55086c8e', 'affc1090', 'b082701f', 'ae920329', '7dd6f173', 'e1ca9ac7', 'a625650b', 'ec7913ae']
 ---
 
-Az átjátszó (egy csomópont, amely továbbadja az üzeneteket) mindent megismétel, amit hall.
-Egy forgalmas mesh-en ez szemetet is jelent. Egy bot percenként posztol. Egy csomópont
-pár percenként újra elküldi az advertjét, azt a köszönést, amelyből a többiek megtalálják.
-Olyan üzenetek érkeznek, amelyek fél országon át utaztak. Minden ismétlés adásidőt vesz
-el mindenkitől körülötted. A csomagszűrővel az átjátszód eldobja ezt a forgalmat, és nem
-adja tovább. Ha előbb azt akarod kideríteni, mi árasztja el a mesh-edet, és mi segít még
-a szűrőn kívül, olvasd el a
-[Tedd ellenállóbbá a mesh-t](/guides/resilient/) oldalt.
+Az átjátszó (egy csomópont, amely továbbadja az üzeneteket) mindent megismétel, amit hall. Egy forgalmas mesh-en ebbe a szemét is beletartozik. Egy bot percenként posztol. Egy csomópont néhány percenként újraküldi az advertjét, azt a köszönést, amelyből a többiek megtalálják. Olyan üzenetek is érkeznek, amelyek fél országot bejártak. Minden ismétlés a körülötted lévőktől vesz el adásidőt. A csomagszűrővel az átjátszód eldobhatja ezt a forgalmat, ahelyett hogy továbbadná. Ha tudni szeretnéd, mi árasztja el elsőként a mesh-edet, és mi segít még a szűrőn kívül, olvasd el ezt: [A mesh ellenállóvá tétele](/guides/resilient/).
 
 {{< callout type="warning" >}}
-A csomagszűrő a **DMC átjátszó-firmware** része, ez a
-[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore) átjátszó-változata. A gyári
-MeshCore-ban nincs csomagszűrő. Abban a `region denyf *` és a
-`set flood.max.unscoped` parancs van, lásd a [CLI-parancsok](/guides/cli/) oldalt. Ez az
-útmutató a 2026. október 19-i 1.18.0 dev buildet (`ecfb2d4`) követi. A stabil
-1.17.1 buildben csak az ugrás-, sebesség-, csatorna-, hash- és hibáscsomag-szűrő van.
-Dry-run sincs benne.
+A csomagszűrő a **DMC átjátszó firmware** része. Ez a
+[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore) átjátszó buildje.
+A gyári MeshCore-ban nincs csomagszűrő. Van benne `region denyf *` és
+`set flood.max.unscoped`, ezeket a [CLI parancsok](/guides/cli/) oldalon
+találod. Ez az útmutató a 2026. december 5-i 1.19.0.1 dev buildet követi
+(`99e4f96`). A stabil 1.19.0 buildben nincs `filter snr`, nincs `filter allow`,
+és a figyelőlistára nem vehetsz fel privát csatornákat.
 {{< /callout >}}
 
 ## Mit csinál a szűrő {#what}
@@ -38,14 +31,17 @@ minden hatótávon belüli csomópontnak elküldi). Soha nem nyúl ahhoz, amit a
 küld. Azokhoz a csomagokhoz sem, amelyek ismert útvonalon mennek egy csomóponthoz. A saját
 kapcsolataidtól jövő és nekik szóló közvetlen üzenetek és kérések is átmennek. Ezeket dobhatja el:
 
-- csomagokat, amelyek már annyi átjátszón (ugráson) mentek át, amennyit engedsz,
-  csomagtípusonként;
-- egy típusból több csomagot, mint amennyit percenként engedsz;
-- egy csomópont advertjét, ha az az elmúlt órákban már küldött advertet;
-- üzeneteket egy általad tiltott csatornán;
-- mindent, ami egy általad tiltott átjátszón keresztül jött;
-- egy feladó csoportüzeneteit vagy egy adott szót tartalmazó csoportüzeneteket, vagy csak egy részüket;
-- hibás vagy a megengedettnél régebbi csoportüzeneteket.
+- azokat a csomagokat, amelyek már annyi átjátszón (ugráson) mentek át, amennyit csomagtípusonként
+  megengedsz;
+- egy típusból percenként több csomagot, mint amennyit megengedsz;
+- egy csomópont advertjét, ha az már küldött egyet az elmúlt órákban;
+- azokat a floodokat, amelyeket túl gyengén hallott ahhoz, hogy számítsanak;
+- az általad tiltott csatorna üzeneteit;
+- mindent, ami egy általad tiltott átjátszón keresztül érkezett;
+- egy adott feladó csoportüzeneteit, vagy az adott szót vagy mintát tartalmazókat, vagy
+  csak ezek egy részét;
+- a hibás csoportüzeneteket, vagy azokat, amelyek dátuma a megengedettnél
+  régebbi vagy későbbi.
 
 A szűrő **ki van kapcsolva**, amíg be nem kapcsolod. Parancsokkal állítod be. Ezeket USB-n
 gépelheted be az oldal [soros konzoljában](/firmware/console/). Vagy elküldheted őket a
@@ -59,8 +55,7 @@ Flasheld a **DutchMeshCore Repeater** firmware-t a
 
 ## Előbb próbáld ki {#dryrun}
 
-Dry-run módban a szűrő megszámol minden csomagot, amelyet eldobna, de továbbra is
-továbbadja őket. Így belőheted a beállítást, mielőtt a szűrő bármit eldobna:
+Próbaüzemben a szűrő minden csomagot megszámol, amelyet eldobna, de mégis továbbadja őket. Így tesztelj egy beállítást, mielőtt az bármit eldobna:
 
 ```text
 filter on
@@ -120,9 +115,12 @@ a `filter hash 2` parancsot is beállítja. Ez az oldal kihagyja (az okát lásd
 filter channel add #bot
 ```
 
-Az átjátszód továbbra is hallja a csatornát. Viszont már nem adja tovább más
-átjátszóknak és companionöknek (azoknak a csomópontoknak, amelyekről az emberek üzennek).
-Legfeljebb 16 csatorna.
+Az átjátszód továbbra is hallja a csatornát. Más átjátszóknak és companionöknek viszont már nem adja tovább (ezekről a csomópontokról üzennek az emberek). Legfeljebb 16 csatorna. A csatorna neve `#` jellel kezdődik, vagy `Public`.
+
+A csatornák hashe 1 bájtos, így körülbelül 256 csatornából 1-nek ugyanaz a hashe, mint a
+`#bot` csatornáé. A szűrő a csatornakulcsot is ellenőrzi, így ezek a csatornák
+továbbra is átjutnak. A `filter channel add hash #bot` csak a hash alapján tilt, ezért
+a többi csatornát is eldobja.
 
 ### Egy feladó lassítása {#sender}
 
@@ -133,15 +131,20 @@ filter watch add #test
 filter sender add Bob 60
 ```
 
-Bob üzenetei a Public csatornán és a `#test` csatornán mostantól percenként egyszer
-mennek át. A többit a szűrő eldobja. A szűrő az üzenetben szereplő nevet nézi, ezért
-az a feladó, aki átnevezi magát, átjut rajta.
+Bob üzenetei a Public és a `#test` csatornán mostantól percenként egyszer mennek át. A többit a szűrő eldobja. A szűrő az üzenetben szereplő nevet figyeli. Ha a feladó megváltoztatja a nevét, átjut rajta.
+
+Ha egy szabály túl sokat fog meg, például a mindenkire érvényes `filter sender add *`, egy feladót kivehetsz alóla:
+
+```text
+filter allow add PA1XYZ Public
+```
+
+A PA1XYZ a Public csatornán mostantól minden feladó- és szövegszabályon átjut. Legfeljebb 8 kivétel.
+Ha kihagyod a csatornát, a kivétel minden csatornára érvényes, amelyet a szabályok figyelnek.
 
 ### Egy korábbi átjátszó tiltása {#path}
 
-Ha a szemét egy átjátszón keresztül jön, tiltsd le az előtagját: az azonosítója első
-részét hexadecimálisan (hex). Ehhez az 1.18 dev build kell. Az 1.17.1-ben nincs
-útvonalszűrő.
+Ha a szemét egyetlen átjátszón keresztül érkezik, tiltsd le az előtagját: az azonosítója első részét, hexadecimális (hex) alakban.
 
 ```text
 filter path add a1b2
@@ -168,21 +171,23 @@ mutatja a firmware neveivel, például `TXT_MSG` és `GRP_TXT`:
 | `04` | advert | `10` | többrészes |
 | `05` | csoportüzenet | `11` | vezérlés |
 
-| Parancs | Mit csinál | Alapérték |
+| Parancs | Mit csinál | Kezdőérték |
 | --- | --- | --- |
 | `filter on` / `filter off` | Be- vagy kikapcsolja a szűrőt. | ki |
-| `filter dryrun on` / `off` | Számolja az eldobásokat, de mindent továbbad. | ki |
-| `filter hops <type> <max>` | Eldobja a típust, ha már ennyi átjátszón átment, 0 és 64 között. | csoportüzeneteknél 32, a többinél 8 |
-| `filter rate <type> <limit> <secs> [soft]` | Egy típusból legfeljebb `limit` darabot enged át `secs` másodpercenként. `soft` megadásával az átengedés `soft`-tól `limit`-ig fokozatosan csökken. A `0` kikapcsolja a korlátot. | 60 s alatt 20 közvetlen és csoportüzenet, 10 advert, 5 a többiből |
-| `filter advert <hours>` | Minden csomópont advertjét ennyi óránként egyszer engedi át, legfeljebb 720. | 0 (ki) |
-| `filter channel add <#name>` | Nem adja tovább a csatornát. | nincs |
-| `filter path add <hex>` | Eldob mindent, ami ilyen előtagú átjátszón jött, 2 és 8 közötti hexa számjegy. | nincs |
+| `filter dryrun on` / `off` | Megszámolja az eldobásokat, de mindent továbbad. | ki |
+| `filter hops <type> <max>` | Eldobja az adott típust, ha már ennyi átjátszón ment át, 0 és 64 között. | csoportüzeneteknél 32, a többinél 8 |
+| `filter rate <type> <limit> <secs> [soft]` | Egy típusból legfeljebb `limit` csomagot ad tovább `secs` másodpercenként. A `soft` értékkel az átengedés `soft`-tól `limit`-ig fokozatosan csökken. A `0` kikapcsolja a korlátot. | közvetlen üzeneteknél és csoportüzeneteknél 20 / 60 s, advertöknél 10, a többinél 5 |
+| `filter advert <hours>` | Minden csomópont advertjét ennyi óránként egyszer adja tovább, legfeljebb 720. A `filter advert clear` elfelejti, mely csomópontok jutottak már át. | 0 (ki) |
+| `filter snr <dB>` / `off` | Nem adja tovább azt a floodot, amelyet ennél kisebb jel-zaj viszonnyal hallott, -30 és 20 között. | ki |
+| `filter channel add <#name>` | Leállítja egy csatorna továbbadását. A `filter channel add hash <#name>` minden azonos hashű csatornát letilt. | nincs |
+| `filter path add <hex>` | Eldob mindent, ami ilyen előtagú átjátszón át érkezett, 2–8 hex számjegy. | nincs |
 | `filter sender add <name> [secs] [prob]` | Eldobja egy feladó csoportüzeneteit a Public és a figyelt csatornákon. A `Bot*` minden Bot kezdetű névre illeszkedik. | nincs |
-| `filter text add <word> [secs] [prob]` | Eldobja az adott szót tartalmazó csoportüzeneteket a Public és a figyelt csatornákon. A `^word` csak az elejére illeszkedik. | nincs |
-| `filter watch add <#name>` | A feladó- és szövegszabályok ezt a csatornát is olvassák, legfeljebb 4 csatornát. A Publicot mindig olvassák. | Public |
-| `filter malformed on` / `off` | Eldobja az üres, hibás vagy egy hétnél többel eltérő dátumú Public üzeneteket (a dátumellenőrzés megvárja, hogy beálljon az óra). | ki |
-| `filter age <minutes>` / `off` | Eldobja az ennél régebbi csoportüzeneteket a Public és a figyelt csatornákon, 1 és 10080 között. | ki |
-| `filter hash <bytes>` | Eldobja az ennél rövidebb útvonal-azonosítójú csomagokat, 1 és 3 között. | 1 |
+| `filter text add <word> [secs] [prob]` | Eldobja az adott szót tartalmazó csoportüzeneteket a Public és a figyelt csatornákon. A `^word` csak az elején, a `word$` csak a végén illeszkedik. | nincs |
+| `filter allow add <sender> [channel]` | Egy feladót minden feladó- és szövegszabályon átenged, legfeljebb 8-at. | nincs |
+| `filter watch add <#name>` | A feladó- és szövegszabályok ezt a csatornát is olvassák, legfeljebb 4-et. A Public csatornát mindig olvassák. A `filter watch add <name> <key>` egy privát csatornát vesz fel a kulcsa alapján, hex alakban. | Public |
+| `filter malformed on` / `off` | Eldobja az üres, hibás vagy több mint egy héttel eltérő dátumú Public üzeneteket (a dátumellenőrzés megvárja az óra beállítását). | ki |
+| `filter age <minutes>` / `off` | Eldobja a Public és a figyelt csatornákon azokat a csoportüzeneteket, amelyek dátuma ennél többel van a múltban vagy a jövőben, 1 és 10080 között. | ki |
+| `filter hash <bytes>` | Eldobja azokat a csomagokat, amelyek útvonal-azonosítója ennél rövidebb, 1 és 3 között. | 1 |
 | `filter reset` | Minden beállítást visszaállít az alapértékre. | |
 
 Minden `add` parancsnak van `remove` és `list` párja, például `filter channel remove #bot`.
@@ -191,14 +196,20 @@ A `prob` a szabályt csak a találatok ekkora részére alkalmazza, 1 és 100 k�
 Legfeljebb 8 feladó- és 8 szövegszabály lehet. A nevek és szavak kis- és nagybetűérzékenyek.
 Egy név legfeljebb 15, egy szó legfeljebb 23 karakter.
 
-Két beállítás többet dob el, mint várnád:
+Egy név vagy szó minta is lehet. A `[0-9]` egy számjegyre illeszkedik. A `{2,4}` az előtte álló részt 2–4-szer ismétli. Az `a|b` a kettő közül bármelyikre illeszkedik. A `.{0,6}` legfeljebb 6 tetszőleges karakterre illeszkedik. Így a `Bot[0-9]{2,4}` elkapja a Bot12, a Bot123 és a Bot1234 nevet.
+A minta nem tartalmazhat szóközt: az átjátszó minden szóköznél kettévágja a parancsot.
+Egy szóköz helyett írd ezt: `.{1}`, például `buy.{1}now`.
 
-- A `filter hash 2` szinte az összes forgalmat eldobja. A csomópontok alapból 1 bájtos
-  útvonal-azonosítót küldenek.
-- A `filter age` az átjátszód órájára hagyatkozik. Állítsd be az appból a `clock sync`
-  paranccsal, ellenőrizd a `clock` paranccsal, és kezdj bőkezű értékkel: `filter age 60`.
+Ezek a beállítások többet dobnak el, mint gondolnád:
 
-Újraindítás után minden beállítás megmarad.
+- A `filter hash 2` szinte minden forgalmat eldob. A csomópontok alapértelmezésben 1 bájtos útvonal-azonosítót
+  küldenek.
+- A `filter age` az átjátszód órájára támaszkodik. Állítsd be az appból a `clock sync`
+  paranccsal, ellenőrizd a `clock` paranccsal, és kezdj bő értékkel: `filter age 60`. Ha egy
+  átjátszót nem érsz el, az a `clock mesh on` paranccsal a hallott advertekből is
+  veheti az időt.
+
+Újraindítás után is minden beállítás megmarad.
 
 ## Mit dobott el {#stats}
 
@@ -209,10 +220,10 @@ A `filter` okonként mutatja az összesítést:
 ```
 
 A `filter stats <topic>` egy beállítás részleteit mutatja. A témák:
-`hops`, `rate`, `channel`, `hash`, `malformed`, `advert`, `path`, `sender`,
-`text` és `age`. A `filter stats top` azoknak a csomópont-azonosítóknak az első bájtját
-mutatja, amelyek a legtöbb eldobás mögött állnak. Ezen a bájton sok csomópont osztozik.
-A `filter stats air` megmutatja, mennyi adásidőt spórolt az átjátszód azzal, hogy nem
-adta tovább ezeket a csomagokat.
+`hops`, `rate`, `channel`, `hash`, `malformed`, `advert`, `snr`, `path`,
+`sender`, `text`, `allow` és `age`. A `filter stats top` azoknak a csomópont-azonosítóknak az első bájtját mutatja,
+amelyekhez a legtöbb eldobott csomag tartozik. Ezen a bájton sok csomópont osztozik.
+A `filter stats air` azt az adásidőt mutatja, amelyet az átjátszód megspórolt azzal, hogy ezeket
+a csomagokat nem adta tovább.
 
 Újraindítás és a `clear stats` után a számlálók újra 0-ról indulnak.

@@ -5,11 +5,11 @@ description: A DMC observer firmware-rel egy ESP32-es átjátszóból MeshCore o
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7b9a9320'
-  seeded: '2026-10-31'
+  source_hash: '81677637'
+  seeded: '2026-12-13'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '0ccd4a85', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '602a1021']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', '49ad02ce', '19b33688', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', 'f6131e02', '99dc83fb']
+  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Az observer olyan csomópont, amely azt is jelenti MQTT-n, amit hall, Wi-Fin
@@ -30,17 +30,18 @@ Az alábbi parancsokat a firmware forráskódjából vettük, a 2026. október 1
 
 ## Amire szükséged lesz {#need}
 
-- Egy Wi-Fis ESP32 lap, például Heltec V3 vagy V4, LilyGo T3S3 vagy
-  Xiao S3. A [kiadás](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
-  felsorolja az összes lapot. Az nRF52 lapokon, például a RAK4631-en, nincs Wi-Fi.
-- Egy 2.4 GHz-es Wi-Fi hálózat ott, ahol a lap áll.
-- Egy USB adatkábel, és Chrome, Edge vagy Opera a számítógépeden.
+- Egy Wi-Fis ESP32-es panel, például Heltec V3 vagy V4, LilyGo T3S3 vagy
+  Xiao S3. A [kiadásnál](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
+  minden panel szerepel. Az nRF52-es panelekben, például a RAK4631-ben, nincs Wi-Fi.
+- 2.4 GHz-es Wi-Fi hálózat ott, ahol a panel van.
+- USB-adatkábel, a számítógépeden pedig Chrome, Edge vagy Opera.
 - A csomópontodhoz legközelebbi repülőtér kódja, 3 betű, például `AMS` vagy `BRU`.
-  Ebből tudják a brokerek (a szerverek, amelyek fogadják a jelentéseidet),
-  melyik területen van az observered.
+  Ebből tudják a brokerek (a jelentéseidet fogadó szerverek),
+  melyik területen van a megfigyelőd. A kód nem befolyásolja, mely üzeneteket
+  adja tovább a csomópontod. Ezt a [régiók](/guides/settings/#traffic) döntik el.
 
-Nincs Wi-Fi ott, ahol az átjátszód áll, de van mellette egy számítógép?
-Akkor inkább [készíts egy bridge konfigurációt](/guides/mctomqtt/).
+Nincs Wi-Fi az átjátszód helyén, de van mellette egy számítógép?
+Akkor inkább [készíts bridge-konfigurációt](/guides/mctomqtt/).
 
 ## A firmware flashelése {#flash}
 
@@ -135,13 +136,13 @@ portszabály nem érvényes.
 > msgs: on, 1: meshcore-analyzer-eu (ok), 2: dutchmeshcore-2 (ok), q:0
 ```
 
-- `ok`: kapcsolódva.
-- `wait`: a helyről hiányzik egy beállítás, például a reptérkód.
-- `disc`: még nincs kapcsolat. A Wi-Fit a `get wifi.status` paranccsal ellenőrizd.
-- `fail`: a hely 7-szer egymás után hibázott, nagyjából 20 perc alatt, és
+- `ok`: csatlakozva.
+- `wait`: a helynél hiányzik egy beállítás, például a reptérkód.
+- `disc`: még nincs kapcsolat. Ellenőrizd a Wi-Fit a `get wifi.status` paranccsal.
+- `fail`: a hely 7-szer egymás után sikertelen volt, nagyjából 20 perc alatt, és
   most 30 percenként egyszer próbálkozik. Ellenőrizd a broker címét és a
   belépési adatokat.
-- `inactive`: a lapon nincs hely ehhez a helyhez. Lásd:
+- `inactive`: ez a hely már nem fér el a panelen. Lásd:
   [Broker-helyek](#brokers).
 
 Aztán keresd meg az átjátszód nevét az

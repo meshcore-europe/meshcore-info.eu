@@ -5,41 +5,55 @@ description: Na rudaí a stórálann meshcore-info.eu fút, na rudaí a iarrann 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6c14cbde'
-  seeded: '2026-11-02'
+  source_hash: '418650f5'
+  seeded: '2026-12-13'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', 'd95a599e', '5577774a', '0162b1a7', 'd487d7f9', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '5c266ab2', '7bc756ee', '06869261', '187a6edc', '98a5b59f', 'cc58079c', '118f5506', '19a82552', 'fd1a0c4d', '9ec51846', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Rudaí nach ndéanann an suíomh seo {#not}
 
-- Ní ritheann sé scripteanna anailíse, staitisticí ná rianaithe, cinn dár gcuid féin ná cinn de chuid aon duine eile.
-- Ní luchtaíonn sé a chlónna, a stíleanna agus a scripteanna ach ón suíomh seo. Níl aon fhíseán leabaithe ó shuíomhanna eile ann, ná cnaipí meán sóisialta, ná fógraí.
-- Níl cuntais ná nótaí tráchta air. Ní sheolann an dá fhoirm ar an suíomh, an gineadóir eochracha agus an roghnóir cainéal, aon rud chugainn.
+- Ní ritheann sé aon scripteanna anailíse, staitisticí ná rianaithe, cinn dár gcuid féin ná cinn duine ar bith eile.
+- Lódálann sé a chuid clónna, stíleanna agus scripteanna ón suíomh seo amháin. Níl físeáin leabaithe ó shuímh eile ann, níl cnaipí meán sóisialta ann agus níl fógraíocht ann.
+- Níl cuntais ná nótaí tráchta ann. Ritheann an gineadóir eochracha, an consól sraitheach agus an cuardach éirchóid ar Grúpaí áitiúla i do bhrabhsálaí: fanann a gclóscríobhann tú ansin ar do ghléas.
+- Ní sheolann an fhoirm ar Cruinnithe aon rud chugainn. Osclaíonn sí saincheist ar GitHub agus do fhreagraí líonta isteach inti. Ní fhaigheann GitHub iad go dtí go gcuirfidh tú an tsaincheist sin isteach.
 
 ## Rudaí a fhanann i do bhrabhsálaí {#browser}
 
 Nuair a roghnaíonn tú leanúint an chórais, dorcha nó geal sa roghchlár téama, coinníonn do bhrabhsálaí an rogha sin i bhfianán darb ainm `dmc-mode` ar feadh 1 bhliain. Socraítear é ar meshcore-info.eu agus ar a fho-fhearainn, mar sin osclaíonn gach leathanach mar a roghnaigh tú. Níl san fhianán ach an focal sin. Mura roghnaíonn tú rud ar bith, ní shocraíonn an suíomh aon fhianán. Glan sonraí suímh do bhrabhsálaí chun é a bhaint.
 
-Cuimhníonn an leathanach baile freisin, don chluaisín seo, go bhfaca tú a scannán tosaigh, mar sin tosaíonn an dara cuairt sa chluaisín céanna ag an ábhar. Imíonn an nóta sin nuair a dhúnann tú an cluaisín.
+Cuimhníonn an leathanach baile freisin, don chluaisín seo amháin, go bhfaca tú a scannán tosaigh. Mar sin téann an dara cuairt sa chluaisín céanna díreach chuig an ábhar. Imíonn an nóta sin nuair a dhúnann tú an cluaisín.
 
-Ar leathanach le seicliosta, ar nós an [seicliosta imscartha](/repeater-guide/#checklist), coinníonn do bhrabhsálaí na míreanna a chuir tú tic leo, mar sin bíonn an tic fós orthu nuair a thagann tú ar ais. Fanann siad ar do ghléas go dtí go mbainfidh tú an tic díobh.
+Ar leathanach a bhfuil seicliosta air, mar shampla an
+[seicliosta athsheoltóra](/guides/repeater-checklist/), cuimhníonn do bhrabhsálaí
+ar na míreanna a thiceáil tú. Mar sin bíonn siad ticeáilte fós nuair a fhilleann tú.
+Fanann siad ar do ghléas go dtí go mbainfidh tú an tic díobh.
 
 Léann an leathanach tosaigh teangacha roghnaithe do bhrabhsálaí agus osclaíonn sé an leagan den suíomh sa teanga a oireann dóibh. Ritheann an tseiceáil sin i do bhrabhsálaí agus ní sheolann sí aon rud. Nuair a roghnaíonn sí teanga, nó nuair a roghnaíonn tú féin ceann sa roghchlár teanga, coinníonn do bhrabhsálaí an teanga sin ar do ghléas. Osclaíonn an leathanach tosaigh inti an chéad uair eile ansin, gan an nóta faoin teanga. Glan sonraí suímh do bhrabhsálaí chun í a bhaint.
 
 ## Rudaí a iarrann an suíomh ar fhreastalaithe eile {#requests}
 
-Taispeánann an leathanach baile agus an leathanach Network uimhreacha beo ó
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu), atá á rith ag an ngrúpa céanna
-oibrithe deonacha. Iarrann an leathanach Find channels ar an bhfreastalaí sin
-cainéil na tíre a roghnaíonn tú. Tá do sheoladh IP, ainm agus leagan do bhrabhsálaí
-(an user agent) i ngach iarratas agus, ar Find channels, an tír a roghnaigh tú.
-Ní dhéanann aon leathanach eile teagmháil le freastalaí eile.
+Taispeánann an leathanach baile agus an leathanach Líonra uimhreacha beo ó
+[meshcore-analyzer.eu](https://meshcore-analyzer.eu). Is é an grúpa céanna
+oibrithe deonacha a ritheann an freastalaí sin. Iarrann an leathanach Aimsigh
+cainéil ar an bhfreastalaí sin cainéil na tíre a roghnaíonn tú. Bíonn i ngach
+iarratas do sheoladh IP, ainm agus leagan do bhrabhsálaí (an gníomhaire
+úsáideora) agus, ar an leathanach Aimsigh cainéil, an tír a roghnaigh tú. Ní
+dhéanann aon leathanach eile teagmháil le freastalaí eile.
 
 ## Rudaí a fheiceann ár n-óstach {#host}
 
 Is comhlacht óstála é Cloudflare, agus seolann sé gach leathanach chugat. Chun leathanach a sheoladh chugat, láimhseálann freastalaithe Cloudflare d'iarratas. Tá do sheoladh IP, seoladh an leathanaigh agus user agent do bhrabhsálaí san iarratas sin, mar a bhíonn le haon fhreastalaí gréasáin. Míníonn [beartas príobháideachais](https://www.cloudflare.com/privacypolicy/) Cloudflare conas a láimhseálann sé na sonraí sin. Iarrann Cloudflare ar do bhrabhsálaí freisin ceangal ar theip air a thuairisciú dó, ionas go bhfeicfidh sé bristeacha seirbhíse.
+
+Tá leaganacha de roinnt leathanach i dteanga réigiúnach freisin. Ar na leathanaigh sin,
+fiafraíonn an suíomh dár n-óstach cén tír agus cén réigiún as a dtagann d'iarratas,
+ionas gur féidir leis an teanga sin a thairiscint duit. Aimsíonn an t-óstach é sin
+ó do sheoladh IP. Ní stóráiltear ná ní logáiltear aon rud. Nuair a bheidh teanga
+roghnaithe agat, ní chuireann an suíomh an cheist a thuilleadh.
+
+Faigheann an flasher an comhad dochtearraí do do bhord tríd an suíomh seo, ó
+eisiúintí MeshCore ar GitHub. Feiceann GitHub ár n-óstach, ní tusa.
 
 Ní chuireann na hoibrithe deonacha a ritheann an suíomh seo anailís ghréasáin Cloudflare ar siúl, agus níl rochtain acu ar logaí cuairteoirí aonair.
 

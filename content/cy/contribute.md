@@ -1,15 +1,15 @@
 ---
 title: Cyfrannu
-lead: Gwirfoddolwyr sy'n ysgrifennu, yn gwirio ac yn cyfieithu'r canllaw hwn. Dyma sut gelli di helpu, gyda chyfrif GitHub neu hebddo.
+lead: Gwirfoddolwyr sy'n ysgrifennu, gwirio a chyfieithu'r wefan hon. Dyma sut i helpu, gyda chyfrif GitHub neu hebddo.
 description: Ychwanega dy gymuned, dyfais neu brosiect, adolyga gyfieithiad, neu gwella ganllaw ar meshcore-info.eu.
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '1ae1bf12'
-  seeded: '2026-11-21'
-  fields: {title: '97b0c61b', lead: 'e9b40d4d', description: '3bd97cd2'}
-  sections: ['6e9d4b61', 'aca796d7', 'd4848d5b', '09da3428', '4b12bb2c', '645c82d3', 'c755b654']
-  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f2c726cd', '2e9d1fdd', 'b2a902ba', 'b15ce10b', '2be86888', '3db6cb63', '27956f26', 'a252a0ee', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
+  source_hash: '023909c7'
+  seeded: '2026-12-13'
+  fields: {title: '97b0c61b', lead: '676d9d91', description: '3bd97cd2'}
+  sections: ['6e9d4b61', '7b37f7d6', 'd4848d5b', '09da3428', '4b12bb2c', '645c82d3', 'c755b654']
+  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', '2be86888', '3db6cb63', '27956f26', 'a252a0ee', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
 ---
 
 Mae popeth ar y wefan hon mewn
@@ -26,8 +26,8 @@ yn bwrw ymlaen â'r mater wedyn.
 
 Wyt ti'n rhedeg grŵp MeshCore lleol y gall unrhyw un ymuno ag ef? Llenwa'r
 [ffurflen gymuned](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=add-community.yml)
-gyda'r enw, yr ardal a'r dolenni cyhoeddus. Ar ôl i ni ei ychwanegu, bydd dy grŵp yn ymddangos
-ar y dudalen [Grwpiau lleol](/community/) ym mhob iaith.
+gyda'r enw, yr ardal a'r dolenni cyhoeddus. Ar ôl ei ychwanegu, bydd dy
+grŵp yn ymddangos ar y dudalen [Grwpiau lleol](/community/) ym mhob iaith.
 
 ## Awgryma ddyfais neu brosiect {#device-project}
 

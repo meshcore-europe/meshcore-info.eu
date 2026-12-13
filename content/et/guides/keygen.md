@@ -6,11 +6,11 @@ description: Loo brauseris MeshCore'i võti enda valitud prefiksiga, et marsruud
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '009b5708'
-  seeded: '2026-11-02'
+  source_hash: '6377a717'
+  seeded: '2026-12-12'
   fields: {title: 'e798fa1b', lead: 'a855fdb1', description: 'e2c1d5de'}
-  sections: ['009b5708']
-  blocks: ['843e44ff', '2586eaae']
+  sections: ['6377a717']
+  blocks: ['843e44ff', '3fd0fb04']
 ---
 
 Kordaja annab sõnumeid edasi kõigi jaoks, kes on tema ümber. Marsruudis tähistab MeshCore iga
@@ -19,6 +19,6 @@ Kui sinu lähedal oleval kordajal on sama prefiks, ei selgu marsruudist,
 kumb neist kahest sõnumi edastas. MeshCore valib võtme juhuslikult. Siin
 lood võtme, millel on soovitud prefiks.
 
-Võta 2 baiti. 13. oktoobril 2026 nägi [MeshCore Analyzer](https://meshcore-analyzer.eu/),
-et Euroopas on iga 1-baidine prefiks mitme kordaja kasutuses. Marsruudi räsi suurus (saatja seadistus)
-määrab, mitu baiti igast prefiksist marsruuti läheb; vaata lehte [CLI-käsud](/guides/cli/).
+Vali 2-baidine prefiks. 13. oktoobril 2026 leidis [MeshCore Analyzer](https://meshcore-analyzer.eu/),
+et Euroopas on iga 1-baidine prefiks mitmel sõlmel kasutusel. Teekonna räsi suurus on
+saatja seadistus ja määrab, mitu baiti igast prefiksist teekonda läheb; vaata [CLI käske](/guides/cli/).

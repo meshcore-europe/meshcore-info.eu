@@ -1,22 +1,19 @@
 ---
 title: Mikä MeshCore on?
 lead: MeshCore lähettää tekstiviestejä radiolla solmusta solmuun. Se toimii ilman internetiä ja ilman liittymää.
-description: 'Mitä MeshCore on ja mitä se ei ole: solmutyypit, reititys, salaus ja 868 MHz:n taajuusalue.'
-eyebrow: MeshCore v1.18.0
+description: MeshCore lähettää tekstiviestejä LoRa-radiolla solmulta solmulle ilman internetiä tai liittymää. Solmutyypit, reititys, salaus ja 868 MHz:n taajuusalue.
+eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '70b86ac3'
-  seeded: '2026-11-11'
-  fields: {title: '06eda66b', lead: 'c0174569', description: 'c2255f49', eyebrow: '8610c822'}
-  sections: ['aa768ac3', '9e1e2d85', '0a55792c', 'c3de803d', '493b444f', '429f699c', 'f8008f48', 'd516c212', '0894fe81']
-  blocks: ['c3c9c568', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', 'd1df283f', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', 'd5a92bbf', 'b44d4637', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', '5d796ffb', '1a490368', 'f0dd237f', '053d85bc', '02f1fe2f', 'e6b5b258']
+  source_hash: 'd21293b4'
+  seeded: '2026-12-13'
+  fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
-MeshCore on ilmainen ohjelmisto pienille LoRa-radioille. LoRa on radiotekniikka,
-joka lähettää vähän dataa pitkälle hyvin vähällä energialla. Radiota, jossa on
-MeshCore, kutsutaan *solmuksi*. Kun yhdistät sen puhelimesi tai kannettavasi
-sovellukseen tai käytät sen omaa näyttöä ja näppäimistöä, voit lähettää tekstiä kilometrien päähän. Välissä ei ole mastoa, reititintä eikä operaattoria.
+MeshCore on ilmainen ohjelmisto pienille LoRa-radioille. LoRa on radiotekniikka, joka lähettää pieniä datamääriä pitkien matkojen päähän hyvin pienellä teholla. Radiota, jossa on MeshCore, kutsutaan *solmuksi*. Kun yhdistät sen puhelimesi tai kannettavasi sovellukseen tai käytät sen omaa näyttöä ja näppäimistöä, lähetät tekstiä ihmisille kilometrien päähän. Välissä ei ole mastoa, reititintä eikä palveluntarjoajaa.
 
 Ohjelmisto on avointa lähdekoodia. Sitä kehitetään osoitteessa
 [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore) MIT-lisenssillä.
@@ -89,15 +86,29 @@ jos niin valitset, sen sijainti. Henkilö ilmestyy yhteystietoihisi, kun jokin h
 ilmoituksistaan tavoittaa sinut tai kun skannaat hänen QR-koodinsa. Sovelluksessa on painike, jolla lähetät oman ilmoituksesi.
 
 Ensimmäinen viestisi yhteystiedolle lähtee *floodina*. Jokainen toistin, joka
-kuulee sen, välittää sen kerran ja lisää matkalla siihen oman lyhyen tunnuksensa.
-Vastaus tuo tämän tunnuslistan takaisin. Siitä eteenpäin viestisi tälle yhteystiedolle
-kulkevat tallennettua reittiä, ja vain reitin varrella olevat toistimet lähettävät.
-Kun reitti katkeaa, sovellus lähettää taas floodina.
+kuulee sen, välittää sen kerran ja lisää matkalla siihen oman lyhyen tunnisteensa. Vastaus
+tuo tämän tunnistelistan takaisin. Siitä lähtien viestisi tälle yhteystiedolle
+kulkevat tallennettua reittiä, ja vain reitin varrella olevat toistimet lähettävät ne. Kun reitti
+katkeaa, sovellus lähettää taas floodina. Kummallakin suunnalla on oma reittinsä, joten
+viestisi ja vastaukset voivat kulkea eri toistimien kautta.
 
-Kanavaviesteillä ei ole yhtä osoitetta, joten ne lähtevät aina floodina.
-Toistimet muistavat, mitä ne ovat äskettäin välittäneet, ja hylkäävät kopiot, jotka
-saapuvat uudelleen toista reittiä. Viesti voi kulkea enintään 64 toistimen kautta tai 32:n kautta, jos esiasetus käyttää 2-tavuisia
-tunnuksia.
+Vastaanottaja kuittaa jokaisen yksityisviestin. Ensimmäisessä viestissä kuittaus
+kulkee reitin mukana ja palaa floodina. Sen jälkeen se palaa reittiä pitkin.
+Sovelluksesi merkitsee viestin perille menneeksi vasta, kun kuittaus
+tavoittaa sinut. Toinen osapuoli on siis voinut lukea viestin, vaikka sovelluksesi
+odottaa vielä. Silloin kuittaus katosi tai paluusignaali oli liian heikko.
+
+Ilmoitukset eivät vaikuta reititykseen. Toistimet välittävät floodeja ja seuraavat reittejä,
+vaikka eivät olisi kuulleet yhtään ilmoitusta. Ilmoitus tai QR-koodi ainoastaan lisää sinut
+jonkun yhteystietoihin. Hän tarvitsee julkisen avaimesi, jotta voi lähettää sinulle yksityisviestin.
+
+Kanavalle lähetetyillä viesteillä ei ole yhtä osoitetta, joten ne lähtevät aina floodina. Kukaan
+ei kuittaa niitä: et näe, kuka viestin sai, ja kantaman ulkopuolella oleva solmu
+menettää sen lopullisesti. Vain [room server](#roles) säilyttää viestit myöhemmäksi.
+
+Toistimet muistavat, mitä ne ovat hiljattain välittäneet eteenpäin, ja hylkäävät kopiot, jotka saapuvat
+uudelleen toista reittiä pitkin. Viesti voi kulkea enintään 64 toistimen kautta tai 32 toistimen kautta, jos esiasetus käyttää 2-tavuisia
+tunnisteita.
 
 ## Salaus ja yksityisyys {#encryption}
 
@@ -113,6 +124,10 @@ avain on:
   Kuka tahansa nimen tietävä voi liittyä, joten pidä niitäkin julkisina.
 - **Yksityiset kanavat** käyttävät satunnaista avainta, jonka jaat itse, esimerkiksi
   QR-koodina.
+
+Kanavaviestin lähettäjän nimi on pelkkää tekstiä. Mikään ei tarkista sitä, joten
+kuka tahansa avaimen haltija voi kirjoittaa millä nimellä tahansa. Yksityisviesti on
+allekirjoitettu lähettäjän avaimella, joten siitä tiedät, kuka sen kirjoitti.
 
 Ilmoitukset on allekirjoitettu, mutta niitä ei ole salattu. Solmusi nimen ja sijainnin, jos
 jaat sen, näkevät kaikki kantaman sisällä. Valitse nimi, joka ei kerro enempää
@@ -134,54 +149,60 @@ tietää, mitä muunnelmaa.
 
 ## Mihin sitä käytetään {#uses}
 
-- Yhteydenpito vaelluksilla, merellä ja festivaaleilla, joilla mobiiliverkko
-  on ruuhkautunut tai puuttuu kokonaan.
-- Varayhteys perheelle tai naapureille, kun sähköt tai mobiiliverkot
-  pettävät.
-- Varayhteys paikallisille viranomaisille, kun niiden tavalliset verkot pettävät.
-- Paikallinen keskustelu ihmisten omilla radioilla.
-- Etsintä- ja pelastusryhmän yhteydenpito siellä, missä mobiiliverkkoa ei ole.
-  MeshCore SAR on yhteisön sovellus [Projektit-sivulla](/projects/). Se tuo mukaan kartat ja
-  jaetut sijainnit.
-- Syrjäisen kohteen tarkistaminen kotoa käsin. Toistimet ja anturisolmut kertovat
+- Yhteydenpitoon vaelluksilla, merellä ja festivaaleilla, missä matkapuhelinverkko
+  on ylikuormittunut tai sitä ei ole. Tämä toimii myös
+  [ilman toistinta](/guides/without-a-repeater/).
+- Varakanavaksi perheelle tai naapureille, kun sähkö tai matkapuhelinverkot
+  pettävät. 28. huhtikuuta 2025 Espanjasta ja Portugalista katosi sähkö, paikoin
+  jopa 20 tunniksi.
+- Varayhteydeksi paikallisviranomaisille, kun niiden tavalliset verkot pettävät.
+  Amsterdamissa [Waag ja kaupunki](https://waag.org/en/project/nodenet/)
+  testasivat tätä joulukuusta 2025 toukokuuhun 2026. Mukana oli 30 MeshCore-solmua,
+  joita asukkaat pitivät kotonaan.
+  Drenthessä [turvallisuusalue ja 2 yritystä](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/)
+  asensivat toistimen Hoogersmilden TV-mastoon kokeillakseen tätä.
+- Paikalliseen keskusteluun ihmisten omilla radioilla.
+- Etsintä- ja pelastusryhmän yhteydenpitoon siellä, missä matkapuhelinverkkoa ei ole.
+  MeshCore SAR on yhteisön sovellus [Projektit](/projects/)-sivulla. Se tuo mukaan kartat
+  ja jaetut sijainnit.
+- Etäkohteen tarkistamiseen kotoa käsin. Toistimet ja anturisolmut kertovat
   akkujännitteensä ja muita lukemia, kun pyydät.
-- Anturin seuraaminen. Anturisolmussa toimii MeshCoren mittaamiseen tarkoitettu
-  laiteohjelmisto. Se tallentaa akkujännitteensä historiaa. Kirjaudu sisään
-  ylläpitäjänä, niin se hälyttää sinulle, kun akku on vähissä. Hälytykset muille
-  lukemille lisäät omalla koodillasi.
-- Kaukana olevan laitteen kytkeminen, esimerkiksi pumpun. Tämän lisäät
-  anturin laiteohjelmistoon omalla koodillasi.
-- Kokeileminen radion, antennien, aurinkosähkön ja avoimen lähdekoodin ohjelmistojen parissa.
+- Anturin valvontaan. Anturisolmu käyttää MeshCoren mittaamiseen tehtyä laiteohjelmistoa.
+  Se pitää kirjaa akkujännitteestään. Kirjaudu sisään ylläpitäjänä,
+  niin se hälyttää sinulle, kun akku on vähissä. Hälytykset muille lukemille lisäät
+  omalla koodillasi.
+- Kaukana olevan laitteen, esimerkiksi pumpun, ohjaamiseen. Tämän lisäät anturin
+  laiteohjelmistoon omalla koodillasi.
+- Kokeiluihin radion, antennien, aurinkovoiman ja avoimen lähdekoodin ohjelmistojen parissa.
 
 Jotkin viranomaiset rakentavat tai testaavat MeshCoreen perustuvaa varayhteyttä. Tarkistimme nämä esimerkit marraskuussa 2026.
 
-- Hirmumyrsky Gabrielle katkaisi kaikki yhteydet Tairāwhitissa Uudessa-Seelannissa.
+- Hirmumyrsky Gabrielle katkaisi kaikki yhteydet Tairāwhitissä Uudessa-Seelannissa.
   Syyskuussa 2025 alueen valmiusviranomainen nimesi MeshCoren
-  [yhdeksi vähintään 6 varaviestintätavasta](https://www.scoop.co.nz/stories/AK2509/S00669.htm).
-  Lisäksi se rakensi aurinkovoimalla toimivia toistimia verkon rungoksi.
+  [yhdeksi vähintään 6 varayhteystavasta](https://www.scoop.co.nz/stories/AK2509/S00669.htm).
+  Viranomainen rakensi myös aurinkovoimalla toimivia toistimia verkon rungoksi.
 - Saksalainen Bad Kissingenin piirikunta
-  [rakentaa MeshCoren varaan tekstiverkkoa](https://www.landkreis-badkissingen.de/wirtschaft/digitalisierung/kommunikationsnetze/index.html)
+  [rakentaa MeshCoreen perustuvaa tekstiverkkoa](https://www.landkreis-badkissingen.de/wirtschaft/digitalisierung/kommunikationsnetze/index.html)
   viranomaisille, pelastuspalveluille ja kriittisille kohteille. Paloasemat
   liittyvät verkkoon ensimmäisinä.
-- Alankomaissa Hilversumin kunnanvaltuusto
+- Hilversumin kunnanvaltuusto Alankomaissa
   [äänesti kokeilun puolesta äänin 34–1](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien).
   Kokeilussa toistin on kaupungintalon tornissa. Kunta
   [arvioi kokeilun syksyllä 2027](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/).
-- Kaksi alankomaalaista turvallisuusaluetta (ne järjestävät kriisin hoidon) kokeilee
-  MeshCorea:
+- 2 hollantilaista turvallisuusaluetta kokeilee MeshCorea. Turvallisuusalueet järjestävät
+  kriisin hoidon. Ne ovat
   [Etelä-Limburg](https://nos.nl/nieuwsuur/artikel/2607176-communicatie-hulpdiensten-valt-uit-bij-lange-stroomstoring-oplossing-niet-in-zicht)
   ja [Drenthe](https://www.rtvdrenthe.nl/nieuws/18438486/hackerspace-drenthe-werkt-aan-een-noodnetwerk-voor-de-provincie).
   Drenthen mukaan on liian aikaista sanoa, miten tai milloin se voisi käyttää MeshCorea.
-- Dalfsenissa, myös Alankomaissa, vapaaehtoiset
-  [vetävät pilottia yhdessä kuntien kanssa](https://noodnetoverijssel.nl/).
-  He käyttävät ensisijaisesti puheradiota ja MeshCorea toisena kerroksena tekstiviestintään.
+- Myös Alankomaissa sijaitsevassa Dalfsenissa vapaaehtoiset
+  [pyörittävät pilottia yhdessä kuntien kanssa](https://noodnetoverijssel.nl/).
+  He käyttävät ensisijaisesti puheradiota ja MeshCorea toisena kerroksena tekstiviesteille.
 
 Toimiiko lähelläsi oleva mesh hätätilanteessa, sitä ei tiedä kukaan.
 
 ## Mistä tiedot tulevat {#data}
 
-[Paikalliset ryhmät](/community/) -sivun haku löytää paikan
-[GeoNamesin](https://www.geonames.org/) ilmaisten paikka- ja postinumeroluetteloiden kopiosta.
-Luettelot on julkaistu lisenssillä
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Kopio on tällä
-sivustolla. Hakusi ei koskaan poistu laitteeltasi, eikä GeoNamesiin lähde yhtään pyyntöä.
+[Paikalliset ryhmät](/community/) -sivun haku etsii paikkoja kopiosta [GeoNamesin](https://www.geonames.org/) ilmaisista paikka- ja postinumeroluetteloista. Niiden lisenssi on
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Kopio on
+tällä sivustolla. Hakusi ei koskaan lähde laitteeltasi, eikä GeoNamesille
+mene yhtään pyyntöä.

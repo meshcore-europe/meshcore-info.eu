@@ -2,19 +2,19 @@
 title: Cuir tús leis
 lead: Ó chlár nua go dtí do chéad teachtaireacht ar an mogalra. Tá clár LoRa, ríomhaire le Chrome nó Edge, agus fón nó ríomhaire glúine don aip de dhíth ort.
 description: Lódáil MeshCore ó do bhrabhsálaí, péireáil an aip, roghnaigh an réamhshocrú raidió a úsáidtear i do cheantar, seol do chéad teachtaireacht agus téigh isteach i do chainéal áitiúil.
-eyebrow: 6 chéim · MeshCore v1.18.0
+eyebrow: 6 chéim · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '0490a311'
-  seeded: '2026-11-04'
-  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '4fa6fe1e'}
-  sections: ['16c3728c', '5b6d136a', 'df7a1665', '6da9fd7a', 'cb5fb72e', 'a1cf8b26', '1741ed35', '66d00206']
-  blocks: ['16c3728c', '2a70a7ed', '6f8e6f5f', '16c11d47', 'e90b7859', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', 'ae20cb8e', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '53276869', 'f25b16fa', '7c893ae2', '7f5927b4', '26e13713', '39a142cf', 'a786620c', '216897fa', '2d222782', 'a9755900', 'f081b357']
+  source_hash: '13b8196a'
+  seeded: '2026-12-13'
+  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '5e491269'}
+  sections: ['184d22f8', 'c5d171d2', 'df7a1665', '9031b58d', 'cb5fb72e', 'a1cf8b26', 'b5081d3f', '1890977a']
+  blocks: ['184d22f8', '2a70a7ed', '6f8e6f5f', '16c11d47', '4b1b3466', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', '83302cd7', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '2d51322a', 'f25b16fa', '7c893ae2', '7f5927b4', '237d5276', '39a142cf', 'a786620c', '216897fa', 'c28003fc', 'a9755900', 'f081b357']
 ---
 
-Tá na céimeanna seo bunaithe ar fhirmware MeshCore v1.18.0 agus ar uirlisí oifigiúla
-Dheireadh Fómhair 2026. D'fhéadfadh ainmneacha na roghchlár san aip a bheith beagán difriúil ó leagan go leagan.
+Tá na céimeanna seo bunaithe ar dhochtearraí MeshCore 1.19.0 agus ar na huirlisí oifigiúla mar a bhí siad
+i mí Dheireadh Fómhair 2026. D'fhéadfadh ainmneacha na roghchlár san aip a bheith beagán difriúil ó leagan go leagan.
 
 ## 1. Roghnaigh gléas {#device}
 
@@ -26,7 +26,8 @@ agus a mhéarchlár féin aige agus a oibríonn as féin.
 Faigh an leagan 868 MHz. Déanann an aeróg a thagann leis an gnó; taispeánann an
 [treoir aeróige](/guides/antenna/) duit conas ceann a sheiceáil.
 
-An bhfuil Meshtastic ar do chlár anois? Má chuireann tú MeshCore air, tiocfaidh sé in áit Meshtastic, agus ní labhraíonn an dá cheann lena chéile.
+An bhfuil Meshtastic ar do chlár faoi láthair? Má lódálann tú MeshCore, tógfaidh sé áit Meshtastic,
+agus ní féidir leis an dá cheann labhairt le chéile.
 
 {{< callout type="warning" >}}
 Ceangail an aeróg sula gcuireann tú an raidió ar siúl. Má tharchuireann raidió LoRa gan aeróg,
@@ -50,9 +51,10 @@ agus iompórtáil í ina dhiaidh sin.
 
 ## 3. Suiteáil an aip {#app}
 
-Tá aip oifigiúil MeshCore ar fáil do Android, iOS, Windows agus macOS;
-tá nasc chuig gach leagan ar [meshcore.io](https://meshcore.io). Tá aip ghréasáin ann freisin ag
-[app.meshcore.nz](https://app.meshcore.nz) a ritheann i Chrome nó Edge ar ríomhaire.
+Tá aip oifigiúil MeshCore ar fáil do Android, iOS, Windows agus macOS.
+Tá nasc chuig gach leagan ar [meshcore.io](https://meshcore.io). Tá aip
+ghréasáin ann freisin, ag [app.meshcore.nz](https://app.meshcore.nz), a oibríonn i Chrome nó
+Edge ar ríomhaire. Tá gach leagan agus a phraghas ar [aipeanna MeshCore](/apps/).
 
 ## 4. Péireáil do nód {#pair}
 
@@ -86,20 +88,20 @@ do réamhshocrú nua.
 
 ## 6. Abair heileo {#hello}
 
-1. **Fógair tú féin.** Seol *fógra* ón aip. Taistealaíonn fógra "tuile" trí na hathsheoltóirí
-   (nóid a chuireann teachtaireachtaí ar aghaidh), mar sin is féidir le gach duine
-   ar an mogalra tú a chur leo.
+1. **Fógair tú féin.** Seol *fógra* ón aip. Taistealaíonn fógra "tuile" trí na
+   hathsheoltóirí (nóid a sheolann teachtaireachtaí ar aghaidh), ionas gur féidir le gach duine
+   ar an mogalra tú a chur leis.
    Ní fhógraíonn compánaigh iad féin go huathoibríoch riamh.
-2. **Aimsigh daoine eile.** Nochtann daoine i do theagmhálaithe nuair a shroicheann a gcuid fógraí
-   thú. Seolann athsheoltóirí fógra tuile gach 47 uair an chloig de réir réamhshocraithe, mar sin
-   d'fhéadfadh sé 2 lá a thógáil sula mbeidh do liosta lán.
-3. **Seol teachtaireacht.** Oscail teagmhálaí agus scríobh. Téann an chéad teachtaireacht mar thuile
-   tríd an líonra; cuireann an faighteoir in iúl duit an bealach a ghlac sí, agus leanann
-   na teachtaireachtaí ina dhiaidh sin an bealach sin.
-4. **Téigh isteach i gcainéil.** Tá an cainéal **Public** socraithe cheana féin; sroicheann gach rud
-   a scríobhann tú ann gach duine ar an mogalra. Cuir *cainéal haischlibe* do réigiúin leis
+2. **Aimsigh daoine eile.** Feictear daoine i do theagmhálaithe nuair a shroicheann a bhfógraí
+   thú. Seolann athsheoltóirí fógra tuile gach 47 uair an chloig de réir réamhshocraithe. Mar sin,
+   d'fhéadfadh sé 2 lá a thógáil go líonfar do liosta.
+3. **Seol teachtaireacht.** Oscail teagmhálaí agus scríobh. Téann an chéad teachtaireacht ina
+   tuile tríd an mogalra. Tuairiscíonn an faighteoir an bealach a ghlac sí, agus leanann
+   na teachtaireachtaí ina dhiaidh sin an bealach céanna.
+4. **Téigh isteach i gcainéil.** Tá an cainéal **Public** socraithe cheana féin. Sroicheann aon
+   rud a scríobhann tú ann gach duine ar an mogalra. Cuir *cainéal haischlibe* do réigiúin leis
    (ainm a thosaíonn le `#`) trína ainm a chlóscríobh. Inseoidh do
-   [ghrúpa áitiúil](/community/) duit cé na cainéil atá gníomhach.
+   [ghrúpa áitiúil](/community/) duit cad iad na cainéil atá gníomhach.
    Ar mhaith leat bualadh leo go pearsanta? Féach na [cruinnithe](/meetings/) gar duit.
 
 ## Nuair nach n-oibríonn rud éigin {#troubleshooting}
@@ -112,10 +114,10 @@ Ar an Heltec V3, tá raon gearr ag an aeróg bheag Bluetooth ionsuite; coinnigh 
 Bain an gléas as socruithe Bluetooth d'fhóin, atosaigh Bluetooth, agus péireáil arís leis an
 PIN ar an scáileán nó le `123456`.
 
-**Níl aon duine i mo theagmhálaithe.**
-Seiceáil go bhfuil do réamhshocrú ag teacht le do cheantar. Seol fógra "flood". Mura bhfuil
-athsheoltóir ar bith laistigh de raon, ní chloisfidh tú ach raidiónna atá gar duit; taispeánann
-[leathanach na léarscáile](/map/) cá bhfuil athsheoltóirí.
+**Níl duine ar bith i measc mo theagmhálaithe.**
+Seiceáil go bhfuil do réamhshocrú ag teacht le do cheantar. Seol fógra tuile. Mura bhfuil
+athsheoltóir ar bith faoi raon, ní chloisfidh tú ach raidiónna atá gar duit; taispeánann an
+[leathanach léarscáile](/map/) cá bhfuil athsheoltóirí.
 
 **Taispeánann teagmhálaí "last seen" laethanta ó shin cé go bhfuil sé gníomhach.**
 Tá an t-am mícheart ar cheann den dá nód. Faigheann compánach an t-am ó d'fhón; caithfidh a
@@ -135,11 +137,12 @@ foghlamtha, agus ní chuireann seiceáil réigiúin stop leis sin. Fiafraigh de 
 [ghrúpa áitiúil](/community/) cé na réigiúin atá ag na hathsheoltóirí timpeall ort, agus seiceáil
 [na socruithe do do cheantar](/guides/settings/#traffic).
 
-**Ní cheanglaíonn an aip le do chompánach a thuilleadh.**
+**Ní dhéanann an aip ceangal le do chompánach a thuilleadh.**
 Tá cnaipe úsáideora ar roinnt clár, mar shampla roinnt clár RAK agus an Heltec T114.
-Coinnigh brúite é sna chéad 8 soicind tar éis don chlár tosú. Osclaíonn an compánach consól
-tarrthála trí USB. Sa chonsól ar [flasher.meshcore.io](https://flasher.meshcore.io), socraíonn
-`set pin <pin>` PIN Bluetooth nua agus glanann `erase` an gléas.
+Coinnigh síos é laistigh den chéad 8 soicind tar éis don chlár tosú. Osclaíonn an compánach
+consól tarrthála trí USB. Sa chonsól ar
+[flasher.meshcore.io](https://flasher.meshcore.io), socraíonn `set pin <pin>` PIN
+Bluetooth nua agus glanann `erase` an gléas.
 
 **Ní féidir leis an uirlis lódála an port sraitheach a oscailt ar Linux.**
 Teastaíonn rochtain ar an bport ó d'úsáideoir, mar shampla

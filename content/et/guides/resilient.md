@@ -5,11 +5,11 @@ description: 'Üleujutused ja spämm MeshCore võrgus: kuidas iga liiki ära tun
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '500188ff'
-  seeded: '2026-11-02'
+  source_hash: 'f3424fe8'
+  seeded: '2026-12-12'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', '133c764a', 'a3bb5172', 'f4cc9cad', 'ace7b1ee', '89651002', 'f4dfdf59', '764c832c', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', 'e862fb9b', '0046b51f', '25f34d1d', 'c3c3ea52', '853a0f1d', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'fb79c493', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', '537d0930', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', 'ace7b1ee', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
 ---
 
 Kas sõnumid jõuavad kohale hilja või ei jõua üldse? Kas Public täitub
@@ -30,24 +30,24 @@ Tabelite seaded põhinevad sellel, mida püsivara teeb. Kõik neist pole veel
 päris võrgus üleujutust peatanud.
 
 {{< callout type="warning" >}}
-Mõne selle lehe seade jaoks on vaja DMC püsivara. Tavalises **MeshCore** 1.18.0
-versioonis on piirkonnad, hüpete piirangud `flood.max.*`, silmuste tuvastamine
-ja töötsükkel. Pakettfilter (reeglid, millega su kordaja rämpsu ära viskab)
-tuleb **DMC püsivaraga**, mille leiad
-[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore) lehelt. Sama
-kehtib töötsüklipõhise piiramise ja kaasseadme filtri kohta. See leht järgib
-DMC 1.18.0 arendusjärku `ecfb2d4`, mis on 19. oktoobrist 2026. Lehel
-[pakettfilter](/guides/filter/#firmware) on kirjas, kust selle saad.
+Mõni sellel lehel olev seadistus vajab DMC püsivara. Tavalises **MeshCore** 1.19.0
+versioonis on olemas piirkonnad, hüpete piirangud `flood.max.*`, silmuste tuvastus ja
+töötsükkel. Paketifilter on reeglid, millega su repiiter rämpsu ära viskab.
+Selle toob kaasa **DMC püsivara** grupilt
+[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Sama kehtib
+töötsükli piiramise ja companion'i filtri kohta. See leht järgib DMC
+1.19.0.1 arendusversiooni 5. detsembrist 2026 (`99e4f96`). Lehel
+[paketifilter](/guides/filter/#firmware) on kirjas, kust selle saad.
 {{< /callout >}}
 
-| Mida näed | Mis see on | Mis aitab |
+| Mida sa näed | Mis see on | Mis aitab |
 | --- | --- | --- |
-| Ühelt sõlmelt tuleb kordajatele päringuid päeval ja öösel ning võrk püsib päevi aeglane | Koduautomaatika või bott küsib kordajatelt olekut liiga tihti | `filter on`. Seejärel laseb pakettfilter läbi 5 päringut minutis. Anna omanikule teada. |
-| Kanalil ilmub iga minut sama tüüpi sõnum | Bott postitab liiga tihti | [Blokeeri kanal](/guides/filter/#channel) või [aeglusta saatjat](/guides/filter/#sender). Anna omanikule teada. |
-| Publicus ja teistes kanalites on loetamatud sõnumid | Sõlmel on katkine püsivara või valed raadioseaded | `filter malformed on` viskab need Publicus ära. Anna omanikule teada. |
-| Ühe sõlme kuulutus tuleb iga paari minuti järel | Sõlm on seatud liiga tihti kuulutama | `filter advert 24` laseb iga sõlme kuulutuse läbi kord päevas. `set flood.max.advert 3` hoiab kuulutused 3 hüppe piires. |
-| Kaugelt tulevad sõnumid piirkondadega, mis siia ei kuulu | Sild ühendab võrke interneti kaudu | `set flood.max.unscoped 1` ja pane oma kordaja ainult nendesse [piirkondadesse, mida see teenindab](/guides/settings/#traffic). |
-| Sama sõnum läheb ikka ja jälle läbi ning su kordaja ID on selle teekonnas mitu korda | Kordaja muudab pakette ja saadab need edasi, nii et need liiguvad silmuses | Silmuste tuvastamine töötab vaikimisi tasemel `minimal`. `set loop.detect moderate` viskab silmuse varem ära. |
+| Ühe sõlme päringud repiitritele päeval ja öösel ning võrk, mis jääb päevadeks aeglaseks | Koduautomaatika või bot, mis küsib repiitritelt nende olekut liiga tihti | `filter on`. Paketifilter laseb siis läbi 5 päringut minutis. Anna omanikule teada. |
+| Kanalil sama laadi sõnum iga minut | Bot, mis postitab liiga tihti | [Blokeeri kanal](/guides/filter/#channel) või [aeglusta saatjat](/guides/filter/#sender). Anna omanikule teada. |
+| Loetamatud sõnumid kanalil Public ja teistel kanalitel | Sõlm, millel on katkine püsivara või valed raadioseaded | `filter malformed on` viskab need kanalil Public ära. Anna omanikule teada. |
+| Ühe sõlme kuulutus iga paari minuti järel | Sõlm, mis on seatud kuulutusi liiga tihti saatma | `filter advert 24` laseb iga sõlme kuulutuse läbi kord päevas. `set flood.max.advert 3` hoiab kuulutused 3 hüppe piires. |
+| Sõnumid kaugelt, piirkondadega, mis siia ei kuulu | Sild, mis ühendab võrke interneti kaudu | `set flood.max.unscoped 1` ja pane oma repiiter ainult [piirkondadesse, mida see teenindab](/guides/settings/#traffic). |
+| Sama sõnum tuleb ikka ja jälle läbi ning su repiitri ID on selle teekonnas mitu korda | Repiiter, mis muudab pakette ja saadab need edasi, nii et need käivad ringiratast | Silmuste tuvastus töötab vaikimisi tasemel `minimal`. `set loop.detect moderate` viskab silmuse varem ära. |
 
 ## Meelega tekitatud üleujutused {#purpose}
 
@@ -55,15 +55,15 @@ Mõni üleujutus on spämm: rämps, mille keegi saadab meelega võrgu
 ummistamiseks. Saatja vahetab nimesid, võtmeid ja teekondi, nii et ükski
 üksik reegel üleujutust ei peata.
 
-| Mida näed | Mis see on | Mis aitab |
+| Mida sa näed | Mis see on | Mis aitab |
 | --- | --- | --- |
-| Palju uusi juhuslike nimedega sõlmi, igaühel uus võti | Võltskuulutused | `filter rate 04 5 60` laseb läbi 5 kuulutust minutis. `filter advert` ei aita: iga kuulutus tuleb [uuelt võtmelt](#forged). |
-| Väljamõeldud saatjatelt tulevad loetamatu tekstiga sõnumid, sageli üle aasta vana kuupäevaga | Kanalispämm | `filter malformed on` viskab need Publicus ära. `filter age 60` viskab vana kuupäevaga sõnumid ära Publicus ja [jälgitavatel kanalitel](/guides/filter/#settings). |
-| Kuni 200 otsesõnumit minutis sõlmedele, mida pole olemas, ja kinnitusi tagasi ei tule | Otsesõnumite üleujutus | `filter rate 02 5 60`. Sinu rakendus neid sõnumeid ei näita, vaatleja näitab. |
-| Ühelt sõlmelt lähevad päringupursked kümnetele teistele | Päringuspämm | Kui `filter on` on sees, laseb pakettfilter läbi 5 päringut minutis. |
-| Sõnum tuleb 10 kuni 20 minutit hiljem tagasi peaaegu sama teekonnaga | Taasesitus: uuesti saadetud koopia | Kordaja mäletab viimast 160 paketti, mida ta nägi, nii et hõivatud võrgus läheb hilisem koopia uuesti läbi. `filter age` viskab ära grupisõnumi, mis on vanem, kui lubad. |
-| Publicu sõnumid saadetakse uuesti väljamõeldud saatja nimel, mõnikord vana kuupäevaga | Kajaspämm | `filter age 60`. `filter malformed on` viskab ära ka sõnumi, mille kuupäev on üle nädala vale. |
-| Mitmel kanalil tuleb iga paari sekundi järel sõnum, iga kord uue nimega, ja selles küsitakse tavalisi asju | Bottide laine | `filter rate 05 10 60` ja [blokeeri kanalid](/guides/filter/#channel), mida su piirkonnas ei kasutata. Iga nimi on uus, nii et [saatjareeglid](#forged) seda ei taba. |
+| Palju uusi juhuslike nimedega sõlmi, igaühel uus võti | Võltsitud kuulutused | `filter rate 04 5 60` laseb läbi 5 kuulutust minutis. `filter advert` ei aita: iga kuulutus tuleb [uuelt võtmelt](#forged). |
+| Loetamatu tekstiga sõnumid väljamõeldud saatjatelt, sageli üle aasta vana kuupäevaga | Kanalispämm | `filter malformed on` viskab need kanalil Public ära. `filter age 60` viskab kanalil Public ja [jälgitavatel kanalitel](/guides/filter/#settings) ära vana kuupäevaga sõnumid. Sama teeb see tulevikukuupäevaga sõnumitega. |
+| Kuni 200 otsesõnumit minutis sõlmedele, mida pole olemas, ja ühtegi kinnitust tagasi ei tule | Otsesõnumite üleujutus | `filter rate 02 5 60`. Sinu rakendus neid sõnumeid ei näita, vaatleja näitab. |
+| Ühe sõlme päringupursked kümnetele teistele | Päringuspämm | Kui `filter on` on sees, laseb paketifilter läbi 5 päringut minutis. |
+| Sõnum tuleb tagasi 10 kuni 20 minutit hiljem, peaaegu sama teekonnaga | Kordus: uuesti saadetud koopia | Repiiter mäletab viimast 160 paketti, mida ta on näinud. Seega pääseb hõivatud võrgus hilisem koopia uuesti läbi. `filter age` viskab ära grupisõnumi, mis on vanem, kui sa lubad. |
+| Kanali Public sõnumid, mis saadetakse uuesti väljamõeldud saatja nimel, vahel vana kuupäevaga | Kajaspämm | `filter age 60`. `filter malformed on` viskab ära ka sõnumi, mille kuupäev on üle nädala vale. |
+| Sõnum iga paari sekundi järel mitmel kanalil, igaüks uue nimega, tavaliste küsimustega | Botilaine | `filter rate 05 10 60` ja [blokeeri kanalid](/guides/filter/#channel), mida su piirkonnas ei kasutata. Iga nimi on uus, seega [saatjareeglid](#forged) seda ei taba. |
 
 ## Mis on toiminud {#worked}
 
@@ -103,7 +103,7 @@ piirkonnad ja töötsükkel töötavad edasi.
 
 ## Seaded iga üleujutuse jaoks {#always}
 
-Need kehtivad, ükskõik mis võrku üle ujutab:
+Need on abiks kõigele, mis võrgus üleujutusena levib:
 
 - **Töötsükkel 10%.** Nii ei saada su kordaja kunagi rohkem, kui seadus lubab,
   ükskõik mis sisse tuleb. Sellest räägib
@@ -138,8 +138,7 @@ get dc.gate.status
 
 {{< dc-gate >}}
 
-Seda, mida see ära viskab, `filter stats` ei näita. Kui kordajal on jälle
-vaikne, tulevad piirkonnad tagasi, alates kõige sisemisest.
+Mida see ära viskab, seda `filter stats` ei näita. Kui repiiter jääb jälle vaikseks, tulevad piirkonnad tagasi, alates kõige sisemisest. See algab alla 25% juures: 35% lävi miinus varu 10. Muuda neid käskudega `set dc.gate.thresh` ja `set dc.gate.hyst`. Hoia varu lävest väiksem, muidu ei tule piirkonnad kunagi tagasi. 1% alamribal sobib paremini lävi 10 kuni 15.
 
 ## Kuidas üleujutust näha {#see}
 
@@ -156,6 +155,9 @@ väljamõeldud algus. Lühima teekonnaga koopia läbis kõige vähem ehtsaid
 kordajaid, seega kuuldi seda saatjale kõige lähemal.
 
 {{< copies >}}
+
+Hollandis näitab [MC Spam Detector](https://mc-spamdetector.nl/), kas praegu
+käib üleujutus, ja loetleb ka varasemaid.
 
 Oma kordajal näed käsuga `filter stats`, mida pakettfilter ära viskas.
 `filter stats top` näitab nende sõlme-ID-de esimest baiti, mille taga on enamik

@@ -1,16 +1,16 @@
 ---
 title: Ghid de antene
 lead: O antenă potrivită, montată bine, ajunge mai departe decât mai multă putere. Verifică antena de pe companionul tău, apoi alege, conectează și montează una pentru un repetor.
-description: 'Alege și montează o antenă MeshCore pentru 868 MHz: verificarea antenei whip a unui companion, tipuri de antene și câștig, conectori, pierderi în cablu pe metru, filtre, montare și cum intră câștigul în limita legală.'
+description: 'Alege și montează o antenă MeshCore pentru 868 MHz: verifică antena whip a unui companion, tipurile de antene și câștigul, conectorii, pierderea în cablu pe metru, filtrele, montajul și cum se socotește câștigul în limita legală.'
 eyebrow: Companion și repetor · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-13'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 Înălțimea, o antenă acordată și un cablu scurt îți aduc o rază mai mare
@@ -25,9 +25,7 @@ Montează antena înainte să pornești radioul. Un radio LoRa care
 transmite fără antenă își poate distruge propriul cip.
 {{< /callout >}}
 
-Antena primită cu placa e suficientă. Montează-o, ține nodul vertical și
-începe să trimiți mesaje. O antenă mai bună pe un companion aduce puțin;
-un repetor în rază aduce mult.
+Antena primită cu placa își face treaba. Montează-o, ține nodul vertical și începe să trimiți mesaje. O antenă mai bună pe un companion ajută puțin. Un repetor în rază ajută mult.
 
 Cumpără o antenă whip separată doar dacă cea primită e stricată sau
 lipsește. Nu orice whip vândut pentru 868 MHz e acordat pe această
@@ -69,7 +67,7 @@ s-o montezi.
 
 ## Câștigul și fasciculul {#gain}
 
-Câștigul nu adaugă putere. Ia semnalul care ar pleca în sus și în jos
+Câștigul nu adaugă putere. Ia semnalul care ar merge în sus și în jos
 și îl trimite de-a lungul orizontului. E ca o lanternă pe care o
 focalizezi: aceeași baterie, un fascicul mai lung și mai îngust. Un dipol
 și o colineară de la același producător arată asta:
@@ -94,14 +92,13 @@ acoperă. O Yagi duce asta mai departe: 16.6 dBi într-un fascicul înalt de
 lateral.
 
 Câștigul se măsoară față de o referință. dBi compară cu o antenă ideală
-care emite egal în toate direcțiile. dBd compară cu un dipol în semiundă,
+care emite la fel în toate direcțiile. dBd compară cu un dipol semiundă,
 care are el însuși 2.15 dBi: nici cea mai simplă antenă nu emite nimic
-direct în sus sau în jos. Un dipol mai lung, de 1.25 lungimi de undă,
-ajunge la 5.2 dBi. O colineară, în schimb, așază elemente în semiundă unul
-peste altul: cu cât are mai multe, cu atât câștigul e mai mare. Strânge
-același semnal în jumătate din spațiu și acolo e de două ori mai puternic: 3
-dB. Într-un sfert, de 4 ori mai puternic: 6 dB. Producătorii dau câștigul
-în dBi; limita legală se calculează în dBd, vezi
+drept în sus sau în jos. Un dipol mai lung, de 1.25 lungimi de undă,
+ajunge la 5.2 dBi. O colineară așază în schimb elemente semiundă unul
+deasupra altuia: cu cât are mai multe, cu atât câștigul e mai mare.
+Înghesuie același semnal în jumătate din spațiu și acolo e dublu de puternic: 3 dB. Într-un sfert, de 4 ori mai puternic: 6 dB.
+Producătorii dau câștigul în dBi; limita legală se socotește în dBd, vezi
 [În limita legală](#legal).
 
 ### Ce câștig se potrivește locului tău {#choose-gain}
@@ -133,11 +130,11 @@ că i se potrivește cel mai bine câștigul mic cu care a venit.
 ## De ce vertical {#vertical}
 
 Antenele se aud cel mai bine când sunt orientate la fel. Pierderea crește
-cu unghiul dintre ele: 45 de grade costă 3 dB, adică jumătate din semnal.
-La 90 de grade, o antenă culcată față de una verticală, teoretic nu ajunge
-nimic. Mesh-ul stă vertical, deci și antena ta. Asta e valabil și pentru
-un companion pe birou: dacă îl culci, toate nodurile din jur te aud mai
-slab.
+cu unghiul dintre ele: la 45 de grade pierzi 3 dB, jumătate din semnal. La
+90 de grade, o antenă culcată față de una verticală, teoretic nu ajunge
+nimic. Mesh-ul stă vertical, deci și antena ta. Același lucru e valabil
+pentru un companion pe birou: dacă îl pui culcat, fiecare nod din jurul tău
+aude mai puțin.
 
 ## Conectori {#connectors}
 
@@ -204,24 +201,23 @@ tale.
 
 ## Montare {#mounting}
 
-- **Deasupra marginii acoperișului.** Antena are nevoie de vedere liberă
-  în fiecare direcție pe care o deservește. Chiar și câțiva metri peste
-  acoperișurile din jur ajută. [Alege un amplasament](/repeater-guide/#site)
-  din ghidul de repetoare arată cum verifici vederea.
-- **Departe de metal.** Jgheaburile, catargele, alte antene și
-  acoperișurile metalice de lângă antenă îi schimbă diagrama și acordul.
-  Montează antena în vârful catargului, nu lângă el.
+- **Deasupra marginii acoperișului.** Antena are nevoie de vizibilitate liberă în
+  fiecare direcție pe care o acoperă. Chiar și câțiva metri deasupra
+  acoperișurilor din jur ajută. [Alege un loc](/repeater-guide/#site) din
+  ghidul pentru repetoare îți arată cum verifici vizibilitatea.
+- **Departe de metal.** Jgheaburile, catargele, alte antene și acoperișurile
+  de metal de lângă antenă îi schimbă diagrama și acordul. Montează antena
+  în vârful catargului, nu lângă el.
 - **Vertical.** Folosește o nivelă cu bulă; vezi [De ce vertical](#vertical).
-- **Bucla de scurgere.** Lasă cablul să atârne sub conector înainte să
-  urce sau să intre în clădire. Astfel apa picură în loc să curgă în
-  îmbinare.
-- **Etanșează fiecare conector din exterior.** Apa dintr-un conector
-  mărește pierderea și corodează pinul. Etanșează-l împotriva ploii și
-  verifică etanșarea în fiecare an.
-- **Fulgere.** O antenă pe acoperiș e o țintă. Un descărcător cu gaz pe
-  cablu se declanșează la o supratensiune și o descarcă la pământ. Pentru
-  împământare, urmează [Hardware](/repeater-guide/#hardware)
-  din ghidul de repetoare și regulile locale.
+- **Buclă de scurgere.** Lasă cablul să atârne sub conector înainte să urce
+  sau să intre. Așa apa picură de pe el și nu se scurge în îmbinare.
+- **Etanșează fiecare conector exterior.** Apa dintr-un conector crește
+  pierderile și corodează pinul. Etanșează-l împotriva ploii și verifică
+  etanșarea în fiecare an.
+- **Trăsnet.** O antenă pe acoperiș e o țintă. Un descărcător cu gaz montat
+  pe cablu se declanșează la o supratensiune și o descarcă la pământ. Respectă
+  [Hardware](/repeater-guide/#hardware) din ghidul pentru repetoare și
+  regulile locale pentru împământare.
 
 ## În limita legală {#legal}
 

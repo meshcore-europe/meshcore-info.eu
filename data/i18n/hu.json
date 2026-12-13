@@ -3,7 +3,7 @@
     "language": "hu",
     "name": "Magyar",
     "managed_by": "community",
-    "updated": "2026-11-30"
+    "updated": "2026-12-13"
   },
   "site_tagline": {
     "value": "Hálózatfüggetlen üzenetküldés Európa-szerte",
@@ -22,6 +22,12 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "f31fb882"
+  },
+  "meta_title.apps": {
+    "value": "MeshCore app Androidra, iOS-re, PC-re és webre",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "609c8eb6"
   },
   "meta_title.community": {
     "value": "MeshCore helyi csoportok Európában",
@@ -88,6 +94,30 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "feefe939"
+  },
+  "meta_title.guides-room-server": {
+    "value": "MeshCore room server beállítása",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "61ddbf4f"
+  },
+  "meta_title.guides-without-a-repeater": {
+    "value": "MeshCore átjátszó nélkül, csoportoknak",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "2ff4463d"
+  },
+  "meta_title.guides-host-a-repeater": {
+    "value": "MeshCore átjátszó a házad tetején",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "9780bb5c"
+  },
+  "meta_title.found-a-repeater": {
+    "value": "MeshCore átjátszót találtál? Ez van a dobozban",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "2831d2f8"
   },
   "meta_title.guides-filter": {
     "value": "Csomagszűrő MeshCore átjátszókhoz",
@@ -162,10 +192,10 @@
     "_source": "c9b8cb68"
   },
   "meta_title.support": {
-    "value": "MeshCore-problémák megoldása",
+    "value": "MeshCore súgó: hibaelhárítás és útmutatók",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "2c54394c"
+    "_seeded": "2026-12-13",
+    "_source": "647a0ffc"
   },
   "meta_title.support-no-nodes": {
     "value": "A MeshCore nem lát egy csomópontot sem",
@@ -202,6 +232,36 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "c9f8e18b"
+  },
+  "meta_title.support-add-contact": {
+    "value": "Kapcsolat hozzáadása a MeshCore-ban",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "f7c11a64"
+  },
+  "meta_title.support-private-message": {
+    "value": "Privát üzenet küldése a MeshCore-ban",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "b4e9f0cd"
+  },
+  "meta_title.support-reach-repeater": {
+    "value": "Csatlakozás egy MeshCore átjátszóhoz",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "c2efe6be"
+  },
+  "meta_title.support-manage-repeater": {
+    "value": "MeshCore átjátszó távoli beállítása",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "fc729a49"
+  },
+  "meta_title.support-change-key": {
+    "value": "A MeshCore nyilvános kulcsod cseréje",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "920c9aa7"
   },
   "site_description": {
     "value": "A közösségi útmutató a MeshCore-hoz Európában: első lépések, hardver, helyi csoportok, lefedettségi térképek és átjátszók. Nem kereskedelmi és nyílt forráskódú.",
@@ -1505,6 +1565,12 @@
     "_seeded": "2026-10-28",
     "_source": "c205924d"
   },
+  "project_cat_network": {
+    "value": "Hálózat",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1744b964"
+  },
   "project_archived": {
     "value": "Archivált",
     "_ai": true,
@@ -2291,6 +2357,18 @@
     "_seeded": "2026-10-26",
     "_source": "0eab0a7c"
   },
+  "device.heltec-meshpocket-v2.notes": {
+    "value": "Powerbank beépített csomóponttal, amely vezeték nélkül tölti a telefonodat. Van benne GPS, és átjátszóként vagy room serverként is működik.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "03434691"
+  },
+  "device.heltec-rc52.notes": {
+    "value": "Kis panel kijelző és akkucsatlakozó nélkül. A kijelző és a GPS bővítőpanelként kapható.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "215ba513"
+  },
   "device.heltec-meshsolar.notes": {
     "value": "Panel napelemes átjátszóhoz: egy-négy cellát és 18-24 V-os napelemet fogad. A GPS és a képernyő kiegészítő.",
     "_ai": true,
@@ -2465,6 +2543,18 @@
     "_seeded": "2026-11-21",
     "_source": "5f56d266"
   },
+  "community.nl-nodenet-amsterdam.desc": {
+    "value": "A Waag Futurelab és Amszterdam városa vészhelyzeti mesh hálózatot tesztelt, 30 csomóponttal amszterdami lakóknál. A kísérlet 2025 decemberétől 2026 májusáig tartott.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "f79fa147"
+  },
+  "community.nl-nodenet-rotterdam.desc": {
+    "value": "A Waag Futurelab és Rotterdam városa felméri, kik dolgoznak már mesh hálózatokkal a rotterdami régióban. Azt is vizsgálják, hogyan segítheti a város egy vészhelyzeti mesh hálózat létrejöttét. 2026 végéig tart. A csapatot a projektoldalon éred el.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "a967038e"
+  },
   "community.be-radio-actief.desc": {
     "value": "Belga wiki és Discord, rádióamatőrök indították, akik 2025 végén elhozták a MeshCore-t Belgiumba. Egy szélesebb rádiós hobbiközösség része.",
     "_ai": true,
@@ -2564,8 +2654,8 @@
   "community.dk-meshcom-sonderjylland.desc": {
     "value": "Dán útmutatók a kezdéshez, a rádióbeállításokhoz és a hardverhez, egy napelemes átjátszó építési naplójával és egy élő elemzővel.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "77f2c22e"
+    "_seeded": "2026-12-13",
+    "_source": "ac280630"
   },
   "community.se-meshat.desc": {
     "value": "Svéd találkozóhely a mesh-hálózatokhoz, fórummal, Discorddal és Matrix-szobával. MeshCore MQTT- és térképszolgáltatásokat futtat, és más mesh-projektekkel is foglalkozik.",
@@ -2718,10 +2808,10 @@
     "_source": "2a7d4602"
   },
   "community.de-ffnw.desc": {
-    "value": "Freifunk egyesület, amely 2013 óta közösségi WiFi mesh-t üzemeltet a Weser-Ems régióban, és most MeshCore átjátszókat is működtet.",
+    "value": "Freifunk egyesület, amely 2013 óta közösségi Wi-Fi mesh hálózatot üzemeltet a Weser-Ems régióban, és most MeshCore átjátszókat is.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "6fd9acc0"
+    "_seeded": "2026-12-13",
+    "_source": "2063a98b"
   },
   "community.de-meshcore-dresden.desc": {
     "value": "Csoport, amely MeshCore-hálózatot épít Drezdában és környékén, régióit és csatornáit felsorolva.",
@@ -2819,6 +2909,18 @@
     "_seeded": "2026-11-30",
     "_source": "ef379b20"
   },
+  "community.de-the-maesh.desc": {
+    "value": "MeshCore közösség a stuttgarti régióban, a Freifunk Stuttgart támogatásával. Van kezdő útmutatója, átjátszó-beállításai, #stuttgart csatornája és de-bw-str régiója.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "c22f5e0f"
+  },
+  "community.de-hessenmesh.desc": {
+    "value": "MeshCore hálózat Hessen tartományban lakóknak, mentőszolgálatoknak és önkormányzatoknak, #hessen csatornával.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "53406626"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Mesh rádiós felhasználói csoport Mayo megyében.",
     "_ai": true,
@@ -2884,6 +2986,12 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "5357e7fd"
+  },
+  "community.es-madmesh.desc": {
+    "value": "MeshCore közösség Madridban és Közép-Spanyolországban, beállítási útmutatókkal, átjátszó-beállításokkal és az es-centro régióval. A Telegram csoportja egész Spanyolországnak szól.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "6e9fca4b"
   },
   "community.es-nomadmesh.desc": {
     "value": "Közösségi MeshCore-hálózat az Alpujarrasban.",
@@ -2952,16 +3060,16 @@
     "_source": "ade9ad40"
   },
   "map.cz-analyzer-backup.desc": {
-    "value": "Második CoreScope-példány a cseh hálózathoz, nagyjából annyi megfigyelővel, mint a fő elemző. Akkor használd, ha a fő elemző nem működik.",
+    "value": "A cseh hálózat második CoreScope példánya, nagyjából ugyanannyi megfigyelővel, mint a fő elemző. Akkor használd, ha a fő elemző nem elérhető.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "f789aae5"
+    "_seeded": "2026-12-13",
+    "_source": "9e4cf33d"
   },
   "map.cz-rfa-corescope.desc": {
-    "value": "Kis CoreScope-példány néhány megfigyelővel Csehország egyik részén. A cseh közösség tartalék elemzőként tartja nyilván.",
+    "value": "Kis CoreScope példány néhány megfigyelővel Csehország egyik részén. A cseh közösség tartalék elemzőként tartja számon.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "246c8232"
+    "_seeded": "2026-12-13",
+    "_source": "3e7e375c"
   },
   "map.cz-live-map.desc": {
     "value": "A cseh hálózat élő térképe, amely minden beérkező csomag útját kirajzolja. Mutatja a csomópontok aktivitását, a statisztikákat és a rálátást is.",
@@ -3210,10 +3318,10 @@
     "_source": "f3bb8a9a"
   },
   "project.meshcore-regions.desc": {
-    "value": "Közösség által szerkeszthető JSON katalógus a világszerte használt MeshCore régiókódokról.",
+    "value": "A világszerte használt MeshCore régiókódok közösség által szerkeszthető JSON katalógusa.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "ea403726"
+    "_seeded": "2026-12-13",
+    "_source": "3e57d205"
   },
   "project.zephcore.desc": {
     "value": "A MeshCore portja Arduinóról a Zephyr valós idejű operációs rendszerre.",
@@ -3456,10 +3564,10 @@
     "_source": "e955c5f7"
   },
   "project.local-meshcore-analyzer.desc": {
-    "value": "Windows-eszköz, amely csatlakozik a companion rádiódhoz. Megmutatja, a közeli átjátszók mennyi forgalmat visznek, régió, üzenettípus és csatorna szerint. Megtalálja a körbe járó csomagokat is, és térképre rajzolja az útvonalakat. A csomagadatok a számítógépeden maradnak. Magáncélra, nem kereskedelmi használatra ingyenes.",
+    "value": "Windowsos és linuxos eszköz, amely a companion rádiódhoz csatlakozik. Megmutatja, melyik közeli átjátszó mekkora forgalmat visz, régió, üzenettípus és csatorna szerint. Megtalálja a körbe járó csomagokat is, és térképre rajzolja az útvonalakat. A csomagadatok a gépeden maradnak. Magáncélra, nem kereskedelmi használatra ingyenes.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "22799ea6"
+    "_seeded": "2026-12-13",
+    "_source": "3136dddf"
   },
   "project.lusofw.desc": {
     "value": "A portugál közösség MeshCore firmware-e, amelyet Brazíliában és Galíciában is használnak. Az eredeti MeshCore-ra épül és kompatibilis marad vele, portugál alapbeállításokkal, például a csomópont helyzetéből beállított régiókkal.",
@@ -3473,11 +3581,23 @@
     "_seeded": "2026-11-30",
     "_source": "e451f2ca"
   },
-  "project.meshcore-ninja.desc": {
-    "value": "A MeshCore ökoszisztéma katalógusa: regionális hálózatok a rádióbeállításaikkal, eszközök, firmware-buildek és szoftverek. 3D-nyomtatható házakat és az átjátszóparancsok listáját is tartalmazza.",
+  "project.dtis.desc": {
+    "value": "30 MeshCore átjátszóból álló hálózat Hollandia-szerte, 10–208 m magasan, egyetemeken, főiskolákon és más partnereknél. A SkyLab telepíti őket, a SURF támogatásával.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "7b521ff1"
+    "_seeded": "2026-12-13",
+    "_source": "18c5b4fe"
+  },
+  "project.meshcore-ninja.desc": {
+    "value": "A MeshCore ökoszisztéma katalógusa: regionális hálózatok a rádióbeállításaikkal, eszközök, firmware-buildek és szoftverek. 3D-nyomtatható házak és az átjátszóparancsok listája is megtalálható benne.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "7eca93b2"
+  },
+  "project.meshcore-fuota.desc": {
+    "value": "LoRa-n, magán a mesh hálózaton keresztül frissíti a MeshCore átjátszók firmware-ét. A frissítés patchként érkezik, aláírt manifeszttel. Ha az új firmware 3-szor elbukik a tesztindításon, az átjátszó visszaáll a régire. A MeshCore 1.18.0-ra épül.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "3d638ad5"
   },
   "guides_group_start": {
     "value": "Az első csomópontod",
@@ -3576,10 +3696,10 @@
     "_source": "33ec7ac8"
   },
   "guides_card_resilient_desc": {
-    "value": "Valami zavarja a mesh-t a közeledben? Derítsd ki, mi az, és kapcsold be az átjátszódon a beállítást, amely megállítja.",
+    "value": "Valami zavarja a mesh hálózatot a környékeden? Derítsd ki, mi az, és kapcsold be az átjátszódon a beállítást, amely megállítja.",
     "_ai": true,
-    "_seeded": "2026-10-31",
-    "_source": "a0476ea5"
+    "_seeded": "2026-12-13",
+    "_source": "8a371928"
   },
   "guides_card_filter_title": {
     "value": "Csomagszűrő",
@@ -3624,10 +3744,10 @@
     "_source": "a13cc6cb"
   },
   "guides_card_cli_desc": {
-    "value": "Az átjátszó parancsai, mindegyiknél azzal, hogy mit csinál.",
+    "value": "Egy átjátszó parancsai, mindegyik mellett, hogy mit csinál.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "977f43d6"
+    "_seeded": "2026-12-13",
+    "_source": "a58dd107"
   },
   "firmware_card_flasher_title": {
     "value": "Flashelés",
@@ -3713,6 +3833,18 @@
     "_seeded": "2026-10-26",
     "_source": "8877399e"
   },
+  "area_change_de_hh_regions": {
+    "value": "Add hozzá a régiókat, amelyeket az átjátszód kiszolgál: HanseMesh, Hamburg és Észak-Németország. A de régiót hagyd ki, mert a hamburgi átjátszók blokkolják.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "0b747464"
+  },
+  "area_change_de_mv_mse_regions": {
+    "value": "Add hozzá a régiókat, amelyeket az átjátszód kiszolgál: Németország, azon belül Mecklenburg-Elő-Pomeránia, azon belül pedig a Mecklenburgische Seenplatte és a településed.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "8d1a3ff5"
+  },
   "area_change_de_mv_regions": {
     "value": "Add hozzá a régiókat, amelyeket az átjátszód kiszolgál, mindegyiket a fölötte lévőn belül: Európa, Németország, Mecklenburg-Vorpommern és a településed.",
     "_ai": true,
@@ -3761,11 +3893,95 @@
     "_seeded": "2026-10-26",
     "_source": "4e3414d1"
   },
+  "area_change_es_centro_regions": {
+    "value": "Add hozzá Spanyolországot, azon belül pedig Közép-Spanyolországot (es-centro). Közép-Spanyolország lesz az alapértelmezett régió.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "55ad5014"
+  },
+  "area_change_path_hash_3": {
+    "value": "Használj 3 bájtos útvonal-hasht: 256 helyett 16,7 millió átjátszót tud megkülönböztetni.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "bfbf7981"
+  },
+  "area_change_es_centro_max": {
+    "value": "10 ugrás után ne továbbítsa a flood csomagokat. A firmware alapértéke 64.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1c86cfed"
+  },
+  "area_change_es_centro_max_advert": {
+    "value": "Az advertek legfeljebb 8 ugrást tegyenek meg, ez a firmware alapértéke. A MadMesh többet enged, mint az a 3 ugrás, amelyet ez az oldal minden átjátszónak javasol.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "65313e39"
+  },
+  "area_change_es_centro_max_unscoped": {
+    "value": "10 ugrás után ne továbbítsa a régió nélküli csomagokat. A MadMesh többet enged, mint az az 1 ugrás, amelyet ez az oldal minden átjátszónak javasol.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "43fe4b9f"
+  },
+  "area_change_zero_hop_off": {
+    "value": "Kapcsold ki az advertet, amelyet csak a közvetlen szomszédaid hallanak.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "50df9ac7"
+  },
+  "area_change_flood_advert_24": {
+    "value": "Küldd el a saját flood advertedet 24 óránként.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "6b7bd03e"
+  },
+  "area_change_es_centro_companion_region": {
+    "value": "Állítsd az alapértelmezett régiót (Default Region Scope) es-centro értékre. A nyilvános csatornának add az es régiót.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "10e07232"
+  },
+  "area_change_companion_path_hash_3": {
+    "value": "Állítsd az alapértelmezett útvonal-hash méretét 3 bájtra.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "523d4b4b"
+  },
   "area_preset": {
     "value": "Rádióprofil",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "6fd605ec"
+  },
+  "area_note_es_centro": {
+    "value": "A Comunidad de Madrid, valamint Castilla-La Mancha és Castilla y León Sierra de Guadarrama és Montes de Toledo közötti részei számára. A helyi csoport 2026. december 1-jétől az es-centro régiót választotta alapértelmezettnek.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "97deda71"
+  },
+  "area_note_de_hh": {
+    "value": "Hamburg és környéke 2026. december 6. óta SF7-et használ. Az appban nincs előbeállítás Hamburgra, ezért válaszd Hollandiát: ugyanazok az értékei. Gyenge kapcsolaton CR5 helyett használhatsz CR8-at.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1bf184a8"
+  },
+  "area_note_de_mv_mse": {
+    "value": "A Mecklenburgische Seenplatte járásban az MSEmesh változtatás nélkül az EU/UK (Narrow) beállítást használja, tehát SF8-at. Mecklenburg-Elő-Pomeránia többi része SF9-et használ.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "9627680c"
+  },
+  "area_note_de_mv": {
+    "value": "Mecklenburg-Elő-Pomeránia 2026. december 1. óta SF9-et használ, mert kevés átjátszója van, és messze vannak egymástól. Az appban nincs rá előbeállítás, ezért válaszd az EU/UK (Narrow) beállítást, és kézzel állítsd a spreading factort 9-re.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "4e5d9cea"
+  },
+  "area_radio_preset_value": {
+    "value": "előbeállítás: {value}",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1095bf6d"
   },
   "area_note_pt_bridges": {
     "value": "Portugália mindkét előbeállítást használja, és hidak viszik át köztük a teljes MeshCore forgalmat. A Portugal 433-hoz 433 MHz-es rádióval szerelt panel kell.",
@@ -4283,6 +4499,12 @@
     "_seeded": "2026-10-26",
     "_source": "3f05bbfc"
   },
+  "regions_body_flat": {
+    "value": "A régió egy terület kódja. Add meg az átjátszódnak azokat a régiókat, amelyekben áll. Bármelyikükhöz tartozó üzeneteket továbbítja.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "70e3951a"
+  },
   "regions_map_body": {
     "value": "Hogy mely kódok vannak használatban, területenként eltér. A térkép a körülötted lévő átjátszók régióit mutatja: használd azokat, amelyeket a szomszédaid, különben az átjátszód eldobja az üzeneteiket.",
     "_ai": true,
@@ -4626,10 +4848,22 @@
     "_source": "681e1209"
   },
   "cli_build_wifi": {
-    "value": "WiFi",
+    "value": "Wi-Fi",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-13",
+    "_source": "337253f2"
+  },
+  "cli_build_screen": {
+    "value": "kijelző",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "bdbecfbb"
+  },
+  "cli_build_buzzer": {
+    "value": "csipogó",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "d17d5784"
   },
   "cli_group_operational": {
     "value": "Újraindítás, visszaállítás és frissítés",
@@ -4722,10 +4956,16 @@
     "_source": "681e1209"
   },
   "cli_group_wifi": {
-    "value": "WiFi",
+    "value": "Wi-Fi",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-13",
+    "_source": "337253f2"
+  },
+  "cli_group_screen": {
+    "value": "Kijelző és csipogó",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "ca1e26ba"
   },
   "cmd_reboot_desc": {
     "value": "Azonnal újraindítja a csomópontot, és a csomópont nem küld választ. Használd olyan beállításokhoz, amelyek csak újraindítás után lépnek életbe.",
@@ -4758,10 +4998,10 @@
     "_source": "39198623"
   },
   "cmd_start_ota_desc": {
-    "value": "Elindítja a vezeték nélküli firmware-frissítést az ezt támogató ESP32 és nRF52 paneleken. Az ESP32 WiFi hozzáférési pontot nyit, az nRF52 Bluetooth-frissítést indít.",
+    "value": "Vezeték nélküli firmware-frissítést indít az ezt támogató ESP32 és nRF52 paneleken. Az ESP32 Wi-Fi hozzáférési pontot nyit, az nRF52 Bluetooth-frissítést indít.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "69bd5985"
+    "_seeded": "2026-12-13",
+    "_source": "fc015cac"
   },
   "cmd_erase_desc": {
     "value": "Törli a csomópont fájlrendszerét, a beállításaival és identitásával együtt, csak soros kapcsolaton. Gyári visszaállításra használd, mert nem vonható vissza.",
@@ -4780,6 +5020,12 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "21526c3a"
+  },
+  "cmd_advert_loc_desc": {
+    "value": "Kiválasztja az advertekben szereplő pozíciót: semmi, az élő GPS-pozíció (share) vagy a mentett lat és lon (prefs). Ugyanaz a beállítás, mint a gps advert, és GPS nélküli csomóponton is működik.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "927622d2"
   },
   "cmd_advert_zerohop_desc": {
     "value": "Csak a közvetlen szomszédoknak küld advertet, és egyetlen átjátszó sem adja tovább. Használd a csomópont helyi bejelentésére az egész mesh terhelése nélkül.",
@@ -5093,6 +5339,12 @@
     "_seeded": "2026-10-26",
     "_source": "67348593"
   },
+  "cmd_ro_password_desc": {
+    "value": "Jelszót állít be, amellyel csak olvasási joggal lehet belépni. Ha kihagyod a jelszót, a csak olvasási belépés kikapcsol.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "807e8fe1"
+  },
   "cmd_owner_info_desc": {
     "value": "Beállít egy elérhetőségi szöveget, amit mások lekérhetnek a csomóponttól, például a nevedet. Írj | karaktert oda, ahol új sort akarsz kezdeni.",
     "_ai": true,
@@ -5196,10 +5448,10 @@
     "_source": "b8156296"
   },
   "cmd_gps_desc": {
-    "value": "Megmutatja, hogy a GPS be van-e kapcsolva, van-e pozíciója, és hány műholdat lát. Az on és off forma kapcsolja a GPS-t, és menti a választást.",
+    "value": "Megmutatja, be van-e kapcsolva a GPS, milyen régi az utolsó helymeghatározása, és hány műhold volt hozzá. Az on és off alak be- vagy kikapcsolja a GPS-t, és elmenti a választást.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "6b7484f4"
+    "_seeded": "2026-12-13",
+    "_source": "455da595"
   },
   "cmd_gps_diag_desc": {
     "value": "Megmutatja, hogy a GPS be van-e kapcsolva, hány műholdat lát, és van-e pozíciója. Akkor használd, ha a csomópont nem kap pozíciót.",
@@ -5224,6 +5476,36 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "e7bb3d85"
+  },
+  "cmd_gps_fix_desc": {
+    "value": "Megmutatja az utolsó GPS-helymeghatározás pozícióját, műholdjait és korát. Helymeghatározás nélkül azt mutatja, mióta keres a GPS.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "5d53a5ec"
+  },
+  "cmd_gps_once_desc": {
+    "value": "Most kér egy helymeghatározást. A kikapcsolt GPS erre bekapcsol, utána újra kikapcsol. Add hozzá a -s kapcsolót, hogy az órát is a GPS-időhöz állítsa.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "ddcd693c"
+  },
+  "cmd_gps_period_desc": {
+    "value": "Beállítja, mennyit alszik a GPS két helymeghatározás között, energiatakarékosságból; 0 esetén bekapcsolva marad. Az időköz beállítása a GPS-t is bekapcsolja.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1ee5e4b4"
+  },
+  "cmd_gps_firstfix_desc": {
+    "value": "Beállítja, meddig keresheti a GPS az első helymeghatározását, mielőtt a következő időközig elalszik. 0 esetén addig keres, amíg nincs meg.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "388ce6f2"
+  },
+  "cmd_gps_fix_stats_desc": {
+    "value": "Megmutatja, mennyi idő kellett a GPS-nek indulás után az utolsó helymeghatározáshoz, és mi volt eddig a leghosszabb. Azt is számolja, hány egymást követő indulás volt helymeghatározással és hány anélkül.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "6010c825"
   },
   "cmd_sensor_list_desc": {
     "value": "Felsorolja a szenzorkezelő egyéni beállításait az értékeikkel. Egy hosszú lista azzal az indexszel végződik, ahonnan folytathatod.",
@@ -5274,10 +5556,10 @@
     "_source": "7322814d"
   },
   "cmd_bridge_channel_desc": {
-    "value": "Beállítja a WiFi csatornát, amit egy ESP-NOW bridge a kapcsolatához használ. Minden bridge-nek, amely ezzel beszél, ugyanez a csatorna kell.",
+    "value": "Beállítja a Wi-Fi csatornát, amelyet egy ESP-NOW híd a kapcsolatához használ. Minden hídnak, amely ezzel kommunikál, ugyanaz a csatorna kell.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "924d978f"
+    "_seeded": "2026-12-13",
+    "_source": "fa096806"
   },
   "cmd_bridge_secret_desc": {
     "value": "Beállítja a megosztott titkot, amely az ESP-NOW bridge csomagjait kódolja. Ugyanezt a titkot használd minden bridge-en, amely ezzel beszél.",
@@ -5297,41 +5579,113 @@
     "_seeded": "2026-10-26",
     "_source": "82dc0ee0"
   },
-  "cmd_tz_offset_desc": {
-    "value": "Beállítja az időzónádat egész órákban az UTC-hez képest. A companion a kijelzőjén lévő órához használja.",
+  "cmd_ble_name_desc": {
+    "value": "Újraindítás után beállítja a Bluetooth-nevet, amelyet a telefonod párosításkor lát. Ha kihagyod a nevet, visszaáll a MeshCore- és utána a csomópont nevére.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "d2a9942a"
+    "_seeded": "2026-12-13",
+    "_source": "a82d4f85"
+  },
+  "cmd_tz_offset_desc": {
+    "value": "Beállítja az időzónádat órában az UTC-hez képest, például 1 vagy 5.5. A companion ezt használja a kijelzőjén lévő órához.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "ba9e5a1e"
   },
   "cmd_wifi_ssid_desc": {
-    "value": "Megmutatja vagy beállítja a WiFi hálózat nevét, amelyhez a companion csatlakozik. Állítsd be a wifi.pwd-t is, majd indítsd újra a csatlakozáshoz.",
+    "value": "Megmutatja vagy beállítja a Wi-Fi hálózat nevét, amelyhez a companion csatlakozik. Állítsd be a wifi.pwd értéket is, majd indítsd újra a csatlakozáshoz.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "6e53eb6a"
+    "_seeded": "2026-12-13",
+    "_source": "0191acaf"
   },
   "cmd_wifi_pwd_desc": {
-    "value": "Megmutatja vagy beállítja a WiFi hálózat jelszavát, az érvényesítéshez indítsd újra. A parancsküldésre jogosult kapcsolat is kiolvashatja.",
+    "value": "Megmutatja vagy beállítja a Wi-Fi hálózat jelszavát; az érvényesítéshez indítsd újra. Egy kapcsolat, akinek parancsküldést engedsz, szintén kiolvashatja.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "15b5453a"
+    "_seeded": "2026-12-13",
+    "_source": "7f2ba41d"
   },
   "cmd_wifi_enabled_desc": {
-    "value": "1-gyel bekapcsolja, 0-val kikapcsolja a WiFi-t, újraindítás után. Hálózatnév nélkül a companion nem indítja el a WiFi-t.",
+    "value": "Újraindítás után 1-gyel bekapcsolja, 0-val kikapcsolja a Wi-Fi-t. Hálózatnév nélkül a companion nem indítja el a Wi-Fi-t.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "7dbbf8f1"
+    "_seeded": "2026-12-13",
+    "_source": "119b49e7"
   },
   "cmd_wifi_clear_desc": {
-    "value": "Törli a WiFi hálózat nevét és jelszavát a companionból. Az érvényesítéshez indítsd újra.",
+    "value": "Törli a Wi-Fi hálózat nevét és jelszavát a companionról. A változás érvényesítéséhez indítsd újra.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "29938727"
+    "_seeded": "2026-12-13",
+    "_source": "1b68ba6d"
   },
   "cmd_wifi_status_desc": {
-    "value": "Megmutatja, hogy a companion csatlakozik-e a WiFi-hez, és az IP-címét a hálózatodban. A companion ezen a címen, az 5000-es porton fogadja az app kapcsolatait.",
+    "value": "Megmutatja, csatlakozik-e a companion Wi-Fi-hez, és mi az IP-címe a hálózatodban. A companion ezen a címen, az 5000-es porton fogadja az app kapcsolódásait.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "38894245"
+    "_seeded": "2026-12-13",
+    "_source": "96529ac0"
+  },
+  "cmd_buzzer_desc": {
+    "value": "Be- vagy kikapcsolja a companion csipogóját. Ugyanaz a beállítás, mint a csipogókapcsoló a panel kijelzőjén.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "14db9bb6"
+  },
+  "cmd_ui_show_clock_desc": {
+    "value": "Órát jelenít meg a companion kijelzőjén. Előbb állítsd be az időzónádat a tz.offset paranccsal.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "323d607b"
+  },
+  "cmd_ui_auto_off_delay_desc": {
+    "value": "Beállítja, hány másodperc után kapcsol ki a kijelző. 0 esetén a kijelző bekapcsolva marad.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "343053d7"
+  },
+  "cmd_ui_auto_off_blank_desc": {
+    "value": "Kikapcsoláskor letörli az e-ink kijelzőt, és alvó módba teszi a vezérlőjét. 0 esetén az utolsó kép marad, egy alvás ikonnal az akkumulátor fölött.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "c64b5004"
+  },
+  "cmd_ui_auto_off_keep_msgs_desc": {
+    "value": "Kikapcsoláskor üzenet-előnézetet hagy az e-ink kijelzőn. Csak akkor van hatása, ha a ui.auto_off_blank értéke 1.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "be6e778c"
+  },
+  "cmd_ui_max_partial_desc": {
+    "value": "Beállítja, hány részleges frissítés után rajzolja újra teljesen az e-ink kijelző a képet. Akkor használd, ha a kép gyakran szakadozik; a kijelző következő ébredésekor lép érvénybe.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1db89446"
+  },
+  "cmd_ui_backlight_delay_desc": {
+    "value": "Beállítja, hány másodpercig marad égve a háttérvilágítás, miután bekapcsolt. -1-gyel mindig égve marad, -2-vel mindig kikapcsolva.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "69a4723a"
+  },
+  "cmd_ui_backlight_on_keys_desc": {
+    "value": "Gombnyomásra bekapcsolja a háttérvilágítást. A háttérvilágítás-gombbal rendelkező panelen 0 az alapérték.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "45d6198c"
+  },
+  "cmd_ui_backlight_on_msgs_desc": {
+    "value": "Üzenet érkezésekor bekapcsolja a háttérvilágítást.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "936b5c91"
+  },
+  "cmd_ui_nd_name_desc": {
+    "value": "Neveket mutat a csomópont-felderítő képernyőn; 0 esetén minden nyilvános kulcs elejét mutatja. Nevekkel a képernyőre nem mindig fér ki mindkét jelérték.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "67f2cc00"
+  },
+  "cmd_ui_gps_action_desc": {
+    "value": "Kiválasztja, mit csinál a kijelzőn a GPS gomb: a toggle be- és kikapcsolja a GPS-t, a once egy helymeghatározást kér. GPS-kapcsolós panelen a once az alapérték.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "d4c1db5f"
   },
   "keygen_find_title": {
     "value": "1. Keress egy szabad prefixet",
@@ -5556,16 +5910,40 @@
     "_source": "2b7ffced"
   },
   "guides_card_support_title": {
-    "value": "Probléma megoldása",
+    "value": "Súgó",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-13",
+    "_source": "b79cac92"
   },
   "guides_card_support_desc": {
-    "value": "Nincsenek csomópontok, elvesznek az üzenetek, Bluetooth, a térkép vagy a flasher: az ok és a megoldás.",
+    "value": "Hárítsd el a hibát, például ha nem látsz csomópontokat, vagy elvesznek az üzenetek. Vagy nézd meg, hogyan adhatsz hozzá kapcsolatot, vagy érhetsz el egy átjátszót.",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "23c9d6dc"
+    "_seeded": "2026-12-13",
+    "_source": "cb5d84b0"
+  },
+  "guides_card_room_server_title": {
+    "value": "Room server beállítása",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "f009824a"
+  },
+  "guides_card_room_server_desc": {
+    "value": "Üzenőfal a környékednek: aki hatótávon kívül volt, megkapja a lemaradt bejegyzéseket.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "e572565b"
+  },
+  "guides_card_without_a_repeater_title": {
+    "value": "Üzenetküldés átjátszó nélkül",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "89263373"
+  },
+  "guides_card_without_a_repeater_desc": {
+    "value": "Túrázó, hajózó vagy fesztiválozó csoportnak: mi működik közvetlen hatótávon belül, és hogyan érhetsz el messzebbre.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "59e5bc68"
   },
   "ch_count_one": {
     "value": "1 csatornát hallottak itt: {country}.",
@@ -6005,6 +6383,48 @@
     "_seeded": "2026-10-26",
     "_source": "8bc96136"
   },
+  "release.v1-19-0.1": {
+    "value": "Egy átjátszó vagy szenzor a set ro.password paranccsal csak olvasási jelszót kaphat. Az admin, a vendég és a csak olvasási jelszónak mostantól különböznie kell egymástól.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "843357ec"
+  },
+  "release.v1-19-0.2": {
+    "value": "A GPS energiát takaríthat meg: a gps period időközönként felébreszti, a gps once egy helymeghatározást kér. A companion is fogadja a GPS-parancsokat.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "576d9177"
+  },
+  "release.v1-19-0.3": {
+    "value": "A companion parancsokat kap a Bluetooth-nevéhez, a csipogójához, az akkumulátor-leolvasáshoz és a kijelzőbeállításokhoz.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "5a460e45"
+  },
+  "release.v1-19-0.4": {
+    "value": "Az átjátszó elküldi a szenzoradatait mindenkinek, aki feliratkozik rájuk, ahogy a szenzor már eddig is. A szenzor azt is jelezheti, hogy elmozdult.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "51695515"
+  },
+  "release.v1-19-0.5": {
+    "value": "A kijelzős companion kis kijelzőkre illő órát kap, és joystickzárat a menü dupla megnyomásával. Amíg a GPS-nek nincs helymeghatározása, nem mutat koordinátákat.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "27d5a496"
+  },
+  "release.v1-19-0.6": {
+    "value": "Új panelek: Heltec MeshPocket V2 és RC52, DFRobot LoRaWAN ESP32-S3 és Raspberry Pi Pico 2 W.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "0254b8d1"
+  },
+  "release.v1-19-0.7": {
+    "value": "Javítva: USB soros kapcsolat a Xiao ESP32-S3 Wio-n és az óra chip a Thinknode M6-on. Az admin már nem veszíti el a hozzáférését, ha a csomópont elérte az adminok maximális számát.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "585dde22"
+  },
   "release.v1-18-0.1": {
     "value": "A companionod parancssort kap: nyisd meg a Command Line-t az appban, 1.50-es vagy újabb verzióban. Egy kapcsolat, akinek Remote CLI jogot adsz, parancsokat küldhet neki a mesh-en át.",
     "_ai": true,
@@ -6036,10 +6456,10 @@
     "_source": "1355f413"
   },
   "release.v1-18-0.6": {
-    "value": "A Bluetooth companion firmware több panelen WiFi-t is tud, köztük Heltec, Wireless Paper, RAK és Xiao S3; állítsd be az appban.",
+    "value": "A Bluetooth companion firmware több panelen Wi-Fi-t is tud, köztük Heltec, Wireless Paper, RAK és Xiao S3 paneleken; az appban állíthatod be.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "0d070c73"
+    "_seeded": "2026-12-13",
+    "_source": "b8c6f1bf"
   },
   "release.v1-17-1.1": {
     "value": "Külső erősítős paneleken a vételi erősítés beállítása mostantól mentésre kerül. Frissítés után ellenőrizd az átjátszódon a radio.fem.rxgain és radio.rxgain értékét.",
@@ -6756,16 +7176,28 @@
     "_source": "e6dbc0b0"
   },
   "menu_support": {
-    "value": "Probléma megoldása",
+    "value": "Súgó",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-13",
+    "_source": "b79cac92"
   },
   "menu_support_sub": {
-    "value": "Az ok és a megoldás, problémánként",
+    "value": "Hibaelhárítás és útmutatók",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "a2b02b6f"
+    "_seeded": "2026-12-13",
+    "_source": "453411a2"
+  },
+  "menu_apps": {
+    "value": "MeshCore appok",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1fea7973"
+  },
+  "menu_apps_sub": {
+    "value": "Telefonra, számítógépre vagy böngészőbe",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "b553bccc"
   },
   "menu_fw_console": {
     "value": "Soros konzol",
@@ -6910,6 +7342,30 @@
     "_ai": true,
     "_seeded": "2026-11-21",
     "_source": "29c34a2e"
+  },
+  "menu_guide_room_server": {
+    "value": "Room server",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "68b91cc5"
+  },
+  "menu_guide_room_server_sub": {
+    "value": "Üzenőfal a környékednek",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "bf7976fe"
+  },
+  "menu_guide_without_repeater": {
+    "value": "Átjátszó nélkül",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "e35bef65"
+  },
+  "menu_guide_without_repeater_sub": {
+    "value": "Csoportban túrán vagy hajón",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "fbb03002"
   },
   "menu_guide_resilient": {
     "value": "Tedd ellenállóvá a mesh-t",

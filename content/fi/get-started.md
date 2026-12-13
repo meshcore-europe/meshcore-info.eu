@@ -2,20 +2,18 @@
 title: Aloita tästä
 lead: Uudesta laitteesta ensimmäiseen viestiisi meshissä. Tarvitset LoRa-laitteen, tietokoneen, jossa on Chrome tai Edge, sekä puhelimen tai kannettavan sovellusta varten.
 description: Asenna MeshCore selaimella, yhdistä sovellus, valitse alueesi käyttämä radioasetus, lähetä ensimmäinen viestisi ja liity paikalliseen kanavaan.
-eyebrow: 6 vaihetta · MeshCore v1.18.0
+eyebrow: 6 vaihetta · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '0490a311'
-  seeded: '2026-11-04'
-  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '4fa6fe1e'}
-  sections: ['16c3728c', '5b6d136a', 'df7a1665', '6da9fd7a', 'cb5fb72e', 'a1cf8b26', '1741ed35', '66d00206']
-  blocks: ['16c3728c', '2a70a7ed', '6f8e6f5f', '16c11d47', 'e90b7859', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', 'ae20cb8e', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '53276869', 'f25b16fa', '7c893ae2', '7f5927b4', '26e13713', '39a142cf', 'a786620c', '216897fa', '2d222782', 'a9755900', 'f081b357']
+  source_hash: '13b8196a'
+  seeded: '2026-12-13'
+  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '5e491269'}
+  sections: ['184d22f8', 'c5d171d2', 'df7a1665', '9031b58d', 'cb5fb72e', 'a1cf8b26', 'b5081d3f', '1890977a']
+  blocks: ['184d22f8', '2a70a7ed', '6f8e6f5f', '16c11d47', '4b1b3466', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', '83302cd7', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '2d51322a', 'f25b16fa', '7c893ae2', '7f5927b4', '237d5276', '39a142cf', 'a786620c', '216897fa', 'c28003fc', 'a9755900', 'f081b357']
 ---
 
-Nämä ohjeet perustuvat MeshCore-laiteohjelmistoon v1.18.0 ja lokakuun 2026
-virallisiin työkaluihin. Sovelluksen valikoiden nimet voivat vaihdella hieman
-versioiden välillä.
+Nämä ohjeet perustuvat MeshCore-laiteohjelmiston versioon 1.19.0 ja virallisten työkalujen lokakuun 2026 tilanteeseen. Sovelluksen valikoiden nimet voivat vaihdella hieman versiosta toiseen.
 
 ## 1. Valitse laite {#device}
 
@@ -28,7 +26,7 @@ itsenäisesti.
 Hanki 868 MHz:n versio. Mukana tuleva antenni riittää.
 [Antenniohjeesta](/guides/antenna/) näet, miten antennin voi tarkistaa.
 
-Pyöriikö laitteessasi nyt Meshtastic? MeshCoren asentaminen korvaa sen, eivätkä nämä kaksi
+Onko laitteessasi nyt Meshtastic? Kun asennat MeshCoren, se korvaa Meshtasticin, eivätkä nämä kaksi
 pysty viestimään keskenään.
 
 {{< callout type="warning" >}}
@@ -54,11 +52,11 @@ tyhjennyksen jälkeen.
 
 ## 3. Asenna sovellus {#app}
 
-Virallinen MeshCore-sovellus on saatavilla Androidille, iOS:lle, Windowsille
-ja macOS:lle. Linkit kaikkiin versioihin löydät sivulta
-[meshcore.io](https://meshcore.io). Lisäksi osoitteessa
-[app.meshcore.nz](https://app.meshcore.nz) on verkkosovellus, joka toimii
-tietokoneen Chromessa tai Edgessä.
+Virallinen MeshCore-sovellus on saatavilla Androidille, iOS:lle, Windowsille ja macOS:lle.
+Sivulla [meshcore.io](https://meshcore.io) on linkit kaikkiin versioihin. Lisäksi
+osoitteessa [app.meshcore.nz](https://app.meshcore.nz) on verkkosovellus, joka toimii
+tietokoneen Chromessa tai Edgessä. Sivulla [MeshCore-sovellukset](/apps/) on lueteltu
+kaikki versiot ja niiden hinnat.
 
 ## 4. Muodosta pariliitos solmuun {#pair}
 
@@ -95,20 +93,20 @@ uusi esiasetus ei vaadi sovelluspäivitystä.
 ## 6. Tervehdi muita {#hello}
 
 1. **Ilmoita itsestäsi.** Lähetä sovelluksesta *ilmoitus*. Flood-ilmoitus
-   kulkee toistimien (solmujen, jotka välittävät viestejä eteenpäin) kautta,
-   joten kaikki meshissä voivat lisätä sinut.
+   kulkee toistimien (solmujen, jotka välittävät viestejä eteenpäin) kautta.
+   Näin jokainen meshissä voi lisätä sinut.
    Companionit eivät koskaan ilmoita itsestään automaattisesti.
-2. **Löydä muut.** Ihmiset näkyvät yhteystiedoissasi, kun heidän ilmoituksensa
+2. **Löydä muut.** Muut ilmestyvät yhteystietoihisi, kun heidän ilmoituksensa
    tavoittavat sinut. Toistimet lähettävät oletuksena flood-ilmoituksen 47
-   tunnin välein, joten listasi täyttyminen voi kestää 2 päivää.
+   tunnin välein. Siksi listasi täyttyminen voi kestää 2 päivää.
 3. **Lähetä viesti.** Avaa yhteystieto ja kirjoita. Ensimmäinen viesti
-   leviää verkkoon floodina. Vastaanottaja kertoo takaisin reitin, jota
-   viesti kulki, ja myöhemmät viestit kulkevat samaa reittiä.
-4. **Liity kanaviin.** **Public**-kanava on valmiiksi käytössä. Kaikki, mitä
-   kirjoitat sinne, tavoittaa jokaisen meshissä. Lisää alueesi *hashtag-kanava*
-   (nimi, joka alkaa merkillä `#`) kirjoittamalla sen nimen.
+   leviää meshiin floodina. Vastaanottaja lähettää takaisin tiedon reitistä,
+   jota viesti kulki. Myöhemmät viestit kulkevat samaa reittiä.
+4. **Liity kanaviin.** **Public**-kanava on valmiina. Kaikki, mitä
+   kirjoitat sinne, tavoittaa jokaisen meshissä. Lisää alueesi
+   *hashtag-kanava* (nimi, joka alkaa merkillä `#`) kirjoittamalla sen nimen.
    [Paikallinen ryhmäsi](/community/) kertoo, mitkä kanavat ovat aktiivisia.
-   Haluatko tavata heitä kasvokkain? Katso lähelläsi olevat
+   Haluatko tavata heidät kasvokkain? Katso lähelläsi olevat
    [tapaamiset](/meetings/).
 
 ## Kun jokin ei toimi {#troubleshooting}
@@ -122,9 +120,9 @@ kantama on lyhyt, joten pidä puhelin lähellä.
 Poista laite puhelimen Bluetooth-asetuksista, käynnistä Bluetooth uudelleen
 ja muodosta pariliitos taas näytön PIN-koodilla tai koodilla `123456`.
 
-**Yhteystietoihini ei ilmesty ketään.**
-Tarkista, että esiasetuksesi vastaa aluettasi. Lähetä flood-ilmoitus. Jos
-kantaman sisällä ei ole toistinta, kuulet vain lähellä olevat radiot.
+**Kukaan ei näy yhteystiedoissani.**
+Tarkista, että esiasetuksesi sopii alueellesi. Lähetä flood-ilmoitus. Jos
+kantaman päässä ei ole toistinta, kuulet vain lähellä olevia radioita.
 [Karttasivulta](/map/) näet, missä toistimia on.
 
 **Yhteystiedon kohdalla lukee "viimeksi nähty" päiviä sitten, vaikka hän on aktiivinen.**
@@ -146,13 +144,12 @@ aluetarkistus pysäytä niitä. Kysy [paikalliselta ryhmältäsi](/community/),
 mitkä alueet lähistön toistimilla on, ja tarkista
 [alueesi asetukset](/guides/settings/#traffic).
 
-**Sovellus ei enää yhdisty companioniisi.**
-Joissakin laitteissa on käyttäjäpainike, esimerkiksi osassa RAK-laitteita ja
-Heltec T114:ssä. Pidä sitä painettuna 8 ensimmäisen sekunnin aikana laitteen
-käynnistyttyä. Companion avaa tällöin pelastuskonsolin USB:n kautta.
+**Sovellus ei enää saa yhteyttä companioniisi.**
+Joissakin laitteissa on käyttäjäpainike, esimerkiksi joissakin RAK-laitteissa ja
+Heltec T114:ssä. Pidä sitä painettuna 8 sekunnin kuluessa laitteen
+käynnistymisestä. Companion avaa silloin pelastuskonsolin USB:n kautta.
 Osoitteen [flasher.meshcore.io](https://flasher.meshcore.io) konsolissa
-`set pin <pin>` asettaa uuden Bluetooth-PIN-koodin ja `erase` tyhjentää
-laitteen.
+`set pin <pin>` asettaa uuden Bluetooth-PIN-koodin ja `erase` tyhjentää laitteen.
 
 **Asennin ei saa sarjaporttia auki Linuxissa.**
 Käyttäjätunnuksellasi pitää olla pääsy porttiin, esimerkiksi komennolla

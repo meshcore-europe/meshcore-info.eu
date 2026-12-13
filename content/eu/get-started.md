@@ -2,18 +2,19 @@
 title: Lehen urratsak
 lead: Plaka berri batetik mesh sareko zure lehen mezura. LoRa plaka bat, Chrome edo Edge duen ordenagailu bat eta aplikaziorako telefono edo ordenagailu eramangarri bat behar dituzu.
 description: Flasheatu MeshCore nabigatzailetik, parekatu aplikazioa, aukeratu zure eremuak erabiltzen duen irrati-aurrezarpena, bidali zure lehen mezua eta sartu zure tokiko kanalean.
-eyebrow: 6 urrats · MeshCore v1.18.0
+eyebrow: 6 urrats · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '0490a311'
-  seeded: '2026-11-04'
-  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '4fa6fe1e'}
-  sections: ['16c3728c', '5b6d136a', 'df7a1665', '6da9fd7a', 'cb5fb72e', 'a1cf8b26', '1741ed35', '66d00206']
-  blocks: ['16c3728c', '2a70a7ed', '6f8e6f5f', '16c11d47', 'e90b7859', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', 'ae20cb8e', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '53276869', 'f25b16fa', '7c893ae2', '7f5927b4', '26e13713', '39a142cf', 'a786620c', '216897fa', '2d222782', 'a9755900', 'f081b357']
+  source_hash: '13b8196a'
+  seeded: '2026-12-13'
+  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '5e491269'}
+  sections: ['184d22f8', 'c5d171d2', 'df7a1665', '9031b58d', 'cb5fb72e', 'a1cf8b26', 'b5081d3f', '1890977a']
+  blocks: ['184d22f8', '2a70a7ed', '6f8e6f5f', '16c11d47', '4b1b3466', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', '83302cd7', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '2d51322a', 'f25b16fa', '7c893ae2', '7f5927b4', '237d5276', '39a142cf', 'a786620c', '216897fa', 'c28003fc', 'a9755900', 'f081b357']
 ---
 
-Urrats hauek MeshCore firmwarearen v1.18.0 bertsioan eta 2026ko urriko tresna ofizialetan oinarrituta daude. Aplikazioko menuen izenak apur bat alda daitezke bertsio batetik bestera.
+Urrats hauek MeshCore firmware 1.19.0 eta tresna ofizialetan oinarritzen dira, 2026ko urrian zeuden moduan.
+Aplikazioko menuen izenak apur bat alda daitezke bertsio batetik bestera.
 
 ## 1. Aukeratu gailu bat {#device}
 
@@ -21,7 +22,7 @@ Urrats hauek MeshCore firmwarearen v1.18.0 bertsioan eta 2026ko urriko tresna of
 
 Hartu 868 MHz-ko bertsioa. Berarekin datorren antenak balio du; [antena-gidan](/guides/antenna/) ikusiko duzu nola egiaztatu antena bat.
 
-Zure plakak Meshtastic darabil orain? MeshCore flasheatzen baduzu, Meshtastic ordezkatzen du, eta bi sistemak ez dira elkarren artean komunikatzen.
+Zure plakak Meshtastic darabil orain? MeshCore flasheatzen baduzu, Meshtastic ordezkatzen du, eta bi sistemek ezin dute elkarrekin hitz egin.
 
 {{< callout type="warning" >}}
 Konektatu antena irratia piztu aurretik. Antenarik gabe transmititzen duen LoRa irrati batek bere txipa honda dezake.
@@ -38,7 +39,11 @@ Erabili *erase* hutsetik hasteko bakarrik: ezabatzean, gailuaren identitatea eta
 
 ## 3. Instalatu aplikazioa {#app}
 
-MeshCore aplikazio ofiziala Android, iOS, Windows eta macOS sistemetarako dago; [meshcore.io](https://meshcore.io) webgunean bertsio guztien estekak aurkituko dituzu. Web aplikazio bat ere badago [app.meshcore.nz](https://app.meshcore.nz) helbidean, ordenagailuko Chrome edo Edge nabigatzailean dabilena.
+MeshCore aplikazio ofiziala Android, iOS, Windows eta macOS-erako eskuragarri dago;
+[meshcore.io](https://meshcore.io) webguneak bertsio guztietarako estekak ditu.
+Web aplikazio bat ere badago, [app.meshcore.nz](https://app.meshcore.nz), eta
+ordenagailuko Chrome edo Edge nabigatzailean dabil. [MeshCore aplikazioak](/apps/)
+orrian bertsio guztiak eta horien prezioa ikusiko dituzu.
 
 ## 4. Parekatu zure nodoa {#pair}
 
@@ -61,11 +66,21 @@ Ez zaude ziur? Zure [tokiko taldeak](/community/) badaki zein aurrezarpen erabil
 
 ## 6. Esan kaixo {#hello}
 
-1. **Aurkeztu zure burua.** Bidali *iragarki* bat aplikaziotik. "Flood" iragarki bat errepikagailuetatik igarotzen da (mezuak aurrera pasatzen dituzten nodoak), beraz mesh sareko edonork gehi zaitzake.
+1. **Iragarri zure burua.** Bidali *iragarki* bat aplikaziotik. "Flood" iragarki bat
+   errepikagailuetatik igarotzen da (mezuak aurrera pasatzen dituzten nodoak), eta
+   horrela mesh sareko edonork gehi zaitzake.
    Companion-ek ez dute inoiz beren burua automatikoki iragartzen.
-2. **Aurkitu besteak.** Besteen iragarkiak zuregana iristen direnean, zure kontaktuetan agertzen dira. Errepikagailuek, berez, flood iragarki bat bidaltzen dute 47 orduro, beraz zure zerrenda betetzeko 2 egun igaro daitezke.
-3. **Bidali mezu bat.** Ireki kontaktu bat eta idatzi. Lehen mezua flood moduan zabaltzen da sarean. Hartzaileak mezuak egin duen bidea jakinarazten dizu, eta hurrengo mezuak bide horretatik doaz.
-4. **Sartu kanaletan.** **Public** kanala dagoeneko konfiguratuta dago. Han idazten duzun guztia mesh sareko denengana iristen da. Gehitu zure eskualdeko *hashtag kanala* (`#` ikurrarekin hasten den izena) haren izena idatziz. Zure [tokiko taldeak](/community/) esango dizu zein kanal dauden aktibo. Aurrez aurre ezagutu nahi dituzu? Begiratu zure inguruko [topaketak](/meetings/).
+2. **Aurkitu besteak.** Jendea zure kontaktuetan agertzen da haien iragarkiak zuregana
+   iristen direnean. Lehenespenez, errepikagailuek flood iragarki bat bidaltzen dute
+   47 orduz behin, eta zure zerrenda betetzeko 2 egun behar izan daitezke.
+3. **Bidali mezu bat.** Ireki kontaktu bat eta idatzi. Lehen mezua flood bidez
+   zabaltzen da mesh sarean. Hartzaileak mezuak egindako bidea jakinarazten dizu, eta
+   hurrengo mezuak bide horretatik doaz.
+4. **Sartu kanaletan.** **Public** kanala prest dago jada; han idazten duzuna mesh
+   sareko guztiengana iristen da. Zure eskualdeko *hashtag kanala* (`#`
+   ikurrarekin hasten den izena) gehitzeko, idatzi haren izena. Zure
+   [tokiko taldeak](/community/) esango dizu zein kanal dauden aktibo.
+   Aurrez aurre ezagutu nahi dituzu? Ikusi zure inguruko [topaketak](/meetings/).
 
 ## Zerbait ondo ez dabilenean {#troubleshooting}
 
@@ -75,8 +90,9 @@ Seguruenik USB companion-a flasheatu duzu. Flasheatu berriro eta aukeratu Blueto
 **Parekatzeak huts egiten du behin eta berriro.**
 Kendu gailua telefonoaren Bluetooth ezarpenetatik, berrabiarazi Bluetooth eta parekatu berriro pantailako PINarekin edo `123456` erabilita.
 
-**Inor ez da agertzen nire kontaktuetan.**
-Egiaztatu zure aurrezarpena zure eremukoa dela. Bidali flood advert bat. Errepikagailurik irismenean ez badago, gertuko irratiak bakarrik entzungo dituzu; [maparen orrian](/map/) ikusiko duzu non dauden errepikagailuak.
+**Ez da inor agertzen nire kontaktuetan.**
+Egiaztatu zure preseta zure eremuari dagokiola. Bidali flood iragarki bat. Irismenean errepikagailurik ez badago, gertuko irratiak bakarrik entzungo dituzu;
+[mapa orriak](/map/) erakusten du non dauden errepikagailuak.
 
 **Kontaktu baten "last seen" duela egun batzuetakoa da, nahiz eta aktibo egon.**
 Bi nodoetako batek ordu okerra du. Companion batek telefonotik hartzen du ordua; errepikagailuen eta room server-en (talde baterako mezuak gordetzen dituzten nodoen) ordua jabeak ezarri behar du.
@@ -87,8 +103,12 @@ Bi aldeek izan behar dute bestea kontaktu gisa. Nodo batek ezagutzen ez duen nor
 **Kontaktu zaharrak badabiltza, berriak ez dira inoiz konektatzen.**
 Lehen mezua sarean hedatzen da (flood), eta errepikagailu batek mezuaren eskualdea duenean bakarrik pasatzen du aurrera. Hurrengo mezuek ikasitako bide bati jarraitzen diote, eta eskualde-egiaztapen batek ere ez ditu geldiarazten. Galdetu zure [tokiko taldeari](/community/) zure inguruko errepikagailuek zein eskualde dituzten, eta begiratu [zure eremuko ezarpenak](/guides/settings/#traffic).
 
-**Aplikazioa ez da jada konektatzen zure companion-era.**
-Plaka batzuek erabiltzaile-botoi bat dute, hala nola RAK plaka batzuek eta Heltec T114-k. Eduki sakatuta plaka abiatu ondorengo lehen 8 segundoetan. Companion-ak erreskate-kontsola bat irekitzen du USB bidez. [flasher.meshcore.io](https://flasher.meshcore.io) webguneko kontsolan, `set pin <pin>` komandoak Bluetooth PIN berria ezartzen du eta `erase` komandoak gailua garbitzen du.
+**Aplikazioa jada ez da zure companion-era konektatzen.**
+Plaka batzuek erabiltzaile-botoi bat dute, adibidez RAK plaka batzuek eta Heltec T114-k.
+Eduki botoia sakatuta plaka abiarazi eta lehen 8 segundoetan. Companion-ak
+erreskate-kontsola bat irekitzen du USB bidez. [flasher.meshcore.io](https://flasher.meshcore.io)
+webguneko kontsolan, `set pin <pin>` aginduak Bluetooth PIN berri bat ezartzen du,
+eta `erase` aginduak gailuko dena ezabatzen du.
 
 **Flasherrak ezin du serieko ataka ireki Linuxen.**
 Zure erabiltzaileak atakarako sarbidea behar du, adibidez `sudo setfacl -m u:$USER:rw /dev/ttyUSB0`, edo `dialout` taldeko kide izan behar du.

@@ -6,43 +6,58 @@ eyebrow: 868 MHz · bis zu 500 mW · ouni Lizenz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd42ee2ac'
-  seeded: '2026-11-21'
+  source_hash: '3c01776d'
+  seeded: '2026-12-13'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['05ee477a', '938c518c', '824ab38e', '662ea23c', '70faf508', 'b9991666', '69d7162f', 'bf712994', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['20ac0371', 'ed2b1adf', '432543ee', '7af42c89', 'd0f7543a', '9ef3580f', '3476aef7', '1bab7bec', 'bbea9a0c', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '957ae975', '98874949', '96d1ebad', 'dbd9fa1f', 'aa06d32b', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', 'e7f16724', 'd2e34ff0', 'bb195cfc', '90338c64', '2b1d995b', '992bed82', '62eb1543', '210f1b66', 'e817b1f7', '63f961dc', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', 'f5cfb426', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', '8aac2b33', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '684c9f4f', 'ede40fa5', 'b295580f', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
-D'Repeatere droen d'Mesh. Companions, d'Radioen, mat deenen s du Message schécks, gi keng Message weider. Ouni Repeatere erreechs du also nëmmen d'Leit an denger direkter Reechwäit. E Repeater op der richteger Plaz vergréissert d'Mesh fir jiddereen ronderëm. Dëse Guide baséiert op der MeshCore-Firmware v1.18.0.
+Repeater droen d'Mesh. Companions, d'Radioen, mat deenen s du Messagen schécks, ginn keng Messagen weider. Ouni Repeater erreechs du dofir nëmmen d'Leit an direkter Reechwäit. E Repeater op der richteger Plaz erweidert d'Mesh fir jiddereen ronderëm. Dëse Guide baséiert op der MeshCore-Firmware 1.19.0.
 
 Schwätz virum Ufank mat denger [lokaler Grupp](/community/). Si weess, wou d'Ofdeckung feelt, [wéi ee Preset deng Regioun benotzt](/guides/settings/) a wéi s du Repeatere nenne solls. Kuck op den [Ofdeckungskaarten](/map/) no Repeateren an denger Géigend, a so Moien op den ëffentlechen oder lokale [Kanäl](/guides/channels/).
 
 ## Brauchs du een? {#need}
 
-E Repeater schéckt all Flood-Message weider, déi en héiert, an all Repeateren a Reechwäit deelen déi selwecht Sendezäit. Wou d'Mesh dech schonn erreecht, bréngt nach e Repeater méi Traffic, keng méi grouss Ofdeckung. E Companion op enger héijer Plaz, un enger Späicherfënster oder um Balcon, ka scho genuch sinn.
+E Repeater gëtt all Flood-Message weider, déi en héiert. All Repeateren a Reechwäit deelen sech déi selwecht Sendezäit. Wou d'Mesh dech schonn erreecht, bréngt nach e Repeater méi Traffic, awer keng méi Ofdeckung. Wann s du e Companion héich opstells, un enger Späicherfënster oder op engem Balcon, ka dat scho genuch sinn.
 
 Riicht e Repeater do an, wou d'Ofdeckung feelt:
 
 - d'[Ofdeckungskaarte](/map/) weise keng Repeateren an denger Géigend, oder nëmmen där, déi däi Companion net héiert;
 - deng lokal Grupp seet, datt d'Géigend ee brauch.
 
+E Kaart weist, wou Repeatere sinn, awer net, ob däi Companion se erreecht.
+Kontrolléier dat, ier s de decidéiers:
+
+- **Noperen Nodes entdecken.** Dëst Tool an der MeshCore-App fuerdert d'Repeateren an direkter Reechwäit op, z'äntweren. Et weist, wéi gutt all eenzelen dech héiert. Däi Companion brauch d'Firmware 1.10.0 oder méi nei.
+- **Trëppel ronderëm.** Huel däi Companion mat duerch d'Géigend, ping d'Repeateren a schéck Testmessagen. Wou se net méi duerchkommen, feelt d'Ofdeckung.
+- **Verfolleg eng Testmessage.** Schéck eng Message op engem Kanal a kuck se op engem [Analyser](/map/) no. Hie weist, wéi eng Repeateren se weiderginn hunn.
+
+An enger beliefter Géigend héiert däi Repeater vill aner Repeateren. Da kann eng méi niddreg
+[Sendeleeschtung](#erp) duergoen, an esou bréngt däi Repeater wäit ewech
+keen zousätzlechen Traffic.
+
 ## Wiel e Standuert {#site}
 
 Héicht zielt méi wéi Leeschtung. LoRa op 868 MHz geet am beschte laanscht eng fräi Siichtlinn. Hiwwelen, Gebaier an dicht Beem kaschte vill méi Reechwäit, wéi e puer Milliwatt méi erëmbréngen.
 
-- **Géi no uewen.** En Daach, e Mast, en héicht Gebai oder en Hiwwel deckt
-  vill méi of wéi eng Fënsterbänk. Schonn e puer Meter iwwer den Diecher
-  ronderëm hëllefen.
-- **Hal d'Antenne fräi.** Montéier se iwwer d'Daachkanten, ewech vu
-  Metall, Kéngelen an aneren Antennen.
-- **Préif d'Siicht.** Tools wéi [HeyWhatsThat](https://www.heywhatsthat.com/)
+- **Géi an d'Héicht.** En Daach, e Mast, en héicht Gebai oder en Hiwwel deckt vill méi
+  of wéi eng Fënsterbänk. Och e puer Meter iwwer den Diecher ronderëm hëllefen.
+  Beispiller fënns du bei de [Standuerter, déi DTIS benotzt](https://www.dtis.io/locaties)
+  an Holland: 30 Repeateren, 10 bis 208 m héich. An Drenthe steet e Repeater um
+  [Fernsehtuerm vun Hoogersmilde](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/).
+- **Hal d'Antenn fräi.** Monteier se iwwer den Daachkanten, ewech vu Metall,
+  Daachrennen an aneren Antennen.
+- **Kontrolléier d'Vue.** Tools wéi [HeyWhatsThat](https://www.heywhatsthat.com/)
   weisen, wat ee vun enger Plaz aus gesäit. D'MeshCore-App
   [rechent aus, wat e Repeater do erreeche kann](#check-site).
-- **Looss Plaz fräi.** E Funkwee brauch fräie Raum ronderëm déi direkt Linn,
-  net nëmmen d'Linn selwer. Bei 868 MHz sinn dat ongeféier 20 m ronderëm
-  d'Mëtt vun engem Wee vu 5 km. Iwwer 20 km sinn et ongeféier 40 m.
-- **Fro no Erlaabnes.** Hol dir d'Zoustëmmung vum Besëtzer fir den Daach oder
-  de Mast, a maach aus, wéi s du fir d'Wartung bei de Repeater kënns.
+- **Looss Plaz fräi.** E Radiowee brauch fräie Raum ronderëm déi direkt Linn,
+  net nëmmen d'Linn selwer. Op 868 MHz sinn dat ongeféier 20 m ronderëm d'Mëtt
+  vun engem Wee vu 5 km. Iwwer 20 km sinn et ongeféier 40 m.
+- **Fro no Erlaabnes.** Huel dir d'Zoustëmmung vum Besëtzer fir den Daach oder de Mast.
+  Maach aus, wéi s du fir den Ënnerhalt bei de Repeater kënns. Schéck him
+  [E Repeater op dengem Gebai](/guides/host-a-repeater/). Et beäntwert seng
+  Froen an huet eng kuerz Ofmaach zum Ënnerschreiwen.
 
 ### Préif e Standuert an der App {#check-site}
 
@@ -62,7 +77,9 @@ fänkt mat enger Empfangsantenn op 1 m un. Ouni ugeschlossene Radio fänkt Line
 of Sight op 915 MHz un: stell d'Frequenz vun dengem [Preset](/guides/settings/)
 a sengen Astellungen an.
 
-D'Tools rechne mat Héichtdaten a testen net däi Radio. Préif Beem an nei Gebaier selwer, huel dann e Companion mat op d'Plaz a kuck, wéi eng Repeateren en héiert.
+D'Tools rechnen mat Héichtendaten a testen däi Radio net. Kontrolléier Beem an nei
+Gebaier selwer. Huel dann e Companion op d'Plaz a kuck, wéi eng Repeateren en
+héiert.
 
 ![Line of Sight an der MeshCore-App: de Buedem tëscht 2 Punkten, an de Raum, deen d'Signal driwwer brauch](/media/guides/line-of-sight.webp)
 
@@ -70,11 +87,28 @@ D'Tools rechne mat Héichtdaten a testen net däi Radio. Préif Beem an nei Geba
 
 ## Hardware {#hardware}
 
-- **Board.** Wiel en nRF52-Board mat nidderegem Verbrauch, wéi den [Heltec T114](/devices/), RAK WisBlock oder de SenseCAP Solar Node. ESP32-Boards brauche méi Stroum (d'Apparater-Säit markéiert se mat High), an dat mécht de Solarbetrib schwéier.
-- **Antenn.** Benotz eng Antenn, déi fir 868 MHz gemaach ass, a montéier se vertikal; den [Antennen-Guide](/guides/antenna/) erkläert Typen, Stecker, Kabel a Montage. Den Antennegain zielt bei der gesetzlecher Leeschtungslimitt mat; kuck [Gesetzlech Limitten](#legal).
-- **Kabel.** Hal d'Koaxialkabel kuerz, oder benotz Kabel mat nidderegem Verloscht. Op 868 MHz kënnen e puer Meter dënne Kabel d'Halschent vun denger Leeschtung kaschten.
-- **Gehäis.** Eng wiederfest Këscht (IP65 oder besser) mat enger Kabeldurchféierung, engem Lëftungs- oder Oflafslach géint Kondensatioun, an enger heller Faarf oder engem Sonneschutz. Batterië leiden ënner Hëtzt, an ënnert dem Gefréierpunkt kanns du se net lueden.
-- **Blëtz.** Eng Antenn um Daach ass en Zil. Hal dech un déi lokal Regele fir d'Äerdung, oder montéier se do, wou e Blëtz net un d'Stroumleitunge vum Gebai kënnt.
+- **Board.** Wiel e spuersamt nRF52-Board, wéi den
+  [Heltec T114](/devices/), RAK WisBlock oder de SenseCAP Solar Node. ESP32-Boards
+  brauche méi Stroum (d'Säit mat den Apparater markéiert se mat High). Dowéinst
+  ass et schwéier, se mat Solarstroum ze bedreiwen.
+- **Antenn.** Benotz eng Antenn fir 868 MHz a monteier se vertikal. Den
+  [Antennen-Guide](/guides/antenna/) erkläert Typen, Stecker, Kabel a
+  Montage. De Gewënn vun der Antenn gëtt beim gesetzleche Leeschtungslimit matgerechent. Kuck
+  [Gesetzlech Grenzen](#legal).
+- **Kabel.** Hal d'Koaxialkabel kuerz, oder benotz Kabel mat wéineg Verloscht. Op 868 MHz
+  kënnen e puer Meter dënnt Kabel d'Halschent vun denger Leeschtung kaschten.
+- **Gehäis.** Eng wiederfest Këscht (IP65 oder besser) mat enger Kabeldurchféierung,
+  engem Lëftungs- oder Oflafloch géint Kondenswaasser, an enger heller Faarf oder engem
+  Sonneschutz. Batterië leiden ënner Hëtzt a loossen sech ënner null Grad net lueden.
+- **Blëtz.** Eng Antenn op engem Daach ass en Zil fir de Blëtz. Hal dech un déi lokal Regele
+  fir d'Äerdung, oder monteier se do, wou e Blëtzaschlag d'Elektroleitunge vum Gebai net
+  erreeche géif.
+
+**Kuck der komplett Builds un.** D'tschechesch Communautéit lëscht
+[Repeater-Builds](https://meshcore.cz/en:hardware:stavby) mat hiren Deeler,
+Präisser an enger Bewäertung vum Brandrisiko op. Et si Beispiller, an d'Wiki huet
+se net nogekuckt. Batterië kënne Feier fänken: bau esou e Build nëmme selwer, wann s du
+dech mat Elektronik auskenns.
 
 ## Stroum a Solaranlag dimensionéieren {#power}
 
@@ -90,6 +124,43 @@ Leg dono d'Gréisst vun der Batterie an dem Panneau fest:
 
 E Rechebeispill mat ugehollenen Zuelen: e Repeater, deen 1 Wh pro Dag verbraucht, brauch eng Batterie vun op d'mannst 7 Wh fir eng Woch Reserv, ongeféier 2 Ah notzbar Kapazitéit bei 3.7 V. Wann PVGIS seet, datt e 1 W-Panneau op dengem Standuert am Dezember 0.5 Wh pro Dag liwwert, brauchs du op d'mannst e 2 W-Panneau. Mat 3 bis 5 W hues du Spillraum fir Wolleken, Schnéi an Alterung.
 
+### Stell de Panneau schréi {#panel}
+
+D'Wantersonn steet déif, dofir fänkt e Panneau, deen flaach läit, wéineg Liicht op. Riicht
+en no Süden a stell en 60 bis 70° schréi. Esou rutscht och de Schnéi méi séier erof.
+
+Esou vill liwwert all Watt Panneau un engem duerchschnëttlechen Dag am Dezember:
+
+| Uert | Flaach | 60° schréi |
+| --- | --- | --- |
+| Roum | 1.34 Wh | 3.13 Wh |
+| München | 0.71 Wh | 1.85 Wh |
+| Amsterdam | 0.37 Wh | 1.08 Wh |
+| Stockholm | 0.08 Wh | 0.54 Wh |
+| Trondheim | 0.01 Wh | 0.08 Wh |
+| Tromsø | 0 Wh | 0 Wh |
+
+Berechent mat PVGIS 5.2 fir e Panneau, deen no Süden weist, mat 14% Verloschter. Beem,
+Gebaier a Schnéi setzen dës Zuelen erof. Fir d'lescht nogekuckt: 3. Dezember 2026.
+
+**Am héijen Norden** bréngt d'Sonn e Repeater net duerch de Wanter. Bei
+Tromsø liwwert se am Dezember an am Januar näischt, egal a wéi engem Wénkel. Wiel eng Plaz
+mat Netzstroum, oder rechen domat, datt de Repeater stoe bleift, bis d'Sonn zréck ass.
+
+### Pass de Panneau dem Board un {#panel-voltage}
+
+Ze vill Volt kënnen de Solaragang vun engem Board futti maachen. Kuck d'Limit vun dengem Board no,
+ier s du e Panneau kafs:
+
+- D'Basisboard RAK19007 verdréit
+  [maximal 5.5 V](https://docs.rakwireless.com/product-categories/wisblock/rak19007/datasheet/).
+- Fir den Heltec T114 rot Heltec zu
+  [engem Panneau vun ongeféier 5 V](https://heltec.org/project/mesh-node-t114/).
+- D'Heltec MeshSolar brauch e Panneau vun
+  [18 bis 24 V](https://resource.heltec.cn/download/MeshSolar/datasheet/MeshSolar_V1.0.0.pdf).
+
+E 12 V-Panneau brauch e passende Chargeur tëscht dem Panneau an der Batterie.
+
 ## Riicht en an {#config}
 
 **Flashen.** Benotz de [Web-Flasher](https://flasher.meshcore.io) a wiel d'**Repeater**-Firmware fir däi Board. D'Schrëtt fir ze flashe fënns du ënner [Éischt Schrëtt](/get-started/#flash).
@@ -98,16 +169,17 @@ E Rechebeispill mat ugehollenen Zuelen: e Repeater, deen 1 Wh pro Dag verbraucht
 
 | Wat | Befeel |
 |---|---|
-| D'Admin-Passwuert änneren | `password <new password>` |
+| Änner d'Admin-Passwuert | `password <new password>` |
 | Passwuert fir Gäscht, déi säi Status liese kënnen | `set guest.password <password>` |
-| En Numm ginn | `set name <name>` |
-| Radio-Preset: Frequenz, Bandbreet, SF, CR (gëllt nom Neistart) | `set radio 869.618,62.5,8,8` |
-| Duty-Cycle-Limitt, a Prozent | `set dutycycle 10` |
+| Passwuert, fir och seng Sensoren ze liesen, zënter 1.19 | `set ro.password <password>` |
+| Gëff him en Numm | `set name <name>` |
+| Radio-Preset: Frequenz, Bandbreet, SF, CR (aktiv no engem Restart) | `set radio 869.618,62.5,8,8` |
+| Duty-Cycle-Limit, a Prozent | `set dutycycle 10` |
 | Sendeleeschtung vum Radiochip, an dBm | `set tx <dBm>` |
-| Positioun, fir datt en op Kaarten erschéngt | `set lat <degrees>` an `set lon <degrees>` |
-| Kontaktdaten fir aner Bedreiwer | `set owner.info <text>` |
-| Stonnen tëscht Flood-Adverts, déi de ganze Mesh héiert | `set flood.advert.interval <hours>` |
-| Sech elo ukënnegen | `advert` |
+| Positioun, fir datt en op de Kaarte gewise gëtt | `set lat <degrees>` an `set lon <degrees>` |
+| Kontaktinformatioune fir aner Bedreiwer | `set owner.info <text>` |
+| Stonnen tëscht Flood-Adverts, déi dat ganzt Mesh héiert | `set flood.advert.interval <hours>` |
+| Kënneg en elo un | `advert` |
 | Nei starten | `reboot` |
 
 D'Standard-Admin-Passwuert ass `password`, a jiddereen, deen sech domat aloggt, gëtt Admin. Änner et, ier de Repeater ufänkt ze senden.
@@ -117,6 +189,21 @@ Gaascht aloggen an de Status vum Repeater a seng Noperen liesen. All Ufro ass
 Traffic am Mesh. Setz e Gäschtpasswuert a gëff et de Leit, déi et
 brauchen.
 
+Zënter 1.19 kann e Repeater och e Passwuert mat nëmme Liesrechter hunn. Wien sech
+domat aloggt, liest och d'Sensore vum Repeater an ännert näischt. Am Ufank ass
+et eidel, an da ka keen et benotzen. Déi 3 Passwierder mussen ënnerschiddlech
+sinn.
+
+**Hal d'Adverts rar.** E Repeater routt och ouni Adverts. Seng Adverts setzen en
+nëmmen op d'Kontaktlëschte vun anere Leit. E Flood-Advert verbreet sech wéi eng
+éischt Message: all Repeater, deen en héiert, schéckt en nach eng Kéier, standardméisseg bis zu 8 Hops.
+E Repeater schéckt standardméisseg all 47 Stonnen een. Schalt en mat
+`set flood.advert.interval 0` aus, ausser deng [lokal Grupp](/community/) freet
+dech drëm. Wann s du en behäls, sinn 168 Stonnen de längsten Intervall. En Zero-Hop-Advert
+erreecht nëmmen Nodes an direkter Reechwäit a kascht eng Sendung. En neie Repeater
+schéckt all 2 Minutten een, bis s du eng Astellung späichers. Wann s du se behale wëlls,
+setz `advert.interval` op en Wäert tëscht 60 an 240 Minutten.
+
 **Wiel en Numm.** Nenn en esou, wéi däi lokale Grupp seng Repeateren nennt.
 Ouni Grupp setz d'Land, d'Uertschaft an e kuerzen Numm dran, wéi
 `DE-63477-MUF1`. Aner Bedreiwer gesinn dann, wou de Repeater steet. En Numm
@@ -124,19 +211,19 @@ kann bis zu 31 Bytes hunn, an 23 passen an en Advert, deen och eng Positioun ent
 
 D'Beispill `set radio` uewen ass EU/UK (Narrow). Benotz amplaz d'Wäerter vum Preset vun denger Regioun: [Recommandéiert Astellungen](/guides/settings/) lëscht se pro Land op.
 
-**D'Auer stellen.** Ouni Auermodul (RTC) verléiert e Repeater bei all Stroumausfall
-d'Zäit a fänkt am Mee 2024 nei un. Wärend e leeft, gëtt seng Auer och ongenau:
-si geet ëmmer méi vir oder no. Stell d'Auer dofir vun Zäit zu Zäit: logg dech
-vun der App aus op Distanz an a benotz `clock sync`, oder stell d'Zäit iwwer USB.
-Mat engem RTC-Modul muss du dat seele maachen: en hält d'Zäit och bei
-Stroumausfäll a gëtt vill manner ongenau. D'Firmware fënnt en DS3231-, RV3028-,
-PCF8563- oder RX8130-Modul vu selwer.
+**D'Auer stellen.** Ouni Auermodul (RTC) verléiert e Repeater bei all Stroumausfall d'Zäit
+a fänkt erëm am Mee 2024 un. Wärend en leeft, geet seng Auer och falsch: se geet ëmmer
+méi vir oder no. Stell d'Auer dofir vun Zäit zu Zäit: logg dech vun der App aus op Distanz an
+a benotz `clock sync`, oder stell d'Zäit iwwer USB. Mat engem RTC-Modul brauchs du dat
+seelen: en hält d'Zäit och bei Stroumausfäll a geet vill manner falsch. D'Firmware
+erkennt e Modul vum Typ DS3231, RV3028, PCF8563 oder RX8130 vu selwer.
 
-**E Board mat GPS** stellt béides fir dech an. No `gps on` hëlt de Repeater
-all 30 Minutten d'Zäit vum GPS, an `gps setloc` kopéiert seng Positioun an
-`lat` an `lon`. De GPS verbraucht Stroum, soulaang en un ass. Bei Solarstroum
-fiers du `gps setloc` eemol op der Plaz aus a schalts en mat `gps off` aus. D'Auer
-brauch dann erëm `clock sync`.
+**E Board mat GPS** stellt béides fir dech an. No `gps on` hëlt de Repeater all
+30 Minutten d'Zäit vum GPS, an `gps setloc` kopéiert seng Positioun an `lat`
+an `lon`. De GPS verbraucht Stroum, soulaang en un ass. Mat Solarstroum féier
+`gps setloc` eemol um Standuert aus a schalt de GPS mat `gps off` aus. D'Auer brauch
+dann erëm `clock sync`. Zënter 1.19 weckt `gps period 1h` de GPS eemol an der
+Stonn, amplaz en dauernd unzeloossen.
 
 **Op Distanz verwalten.** Soubal en an der Mesh ass, logg dech mam Admin-Passwuert aus der MeshCore-App an. Do liess du säi Status a benotz déi selwecht Befeeler iwwer Radio. Verschidde Befeeler funktionéieren nëmmen iwwer USB, wéi `set freq` an de Factory-Reset `erase`.
 
@@ -146,7 +233,10 @@ Déi komplett Lëscht vun de Befeeler fënns du an der [MeshCore CLI-Referenz](h
 
 ## Aktualiséier en iwwer Funk {#update}
 
-Wann de Repeater eemol uewen ass, aktualiséiers du en vum Buedem aus. Logg dech mam Admin-Passwuert aus der MeshCore-App an, maach seng Kommandozeil op an tipp `start ota`. Wat duerno kënnt, hänkt vum Board of; aner Boards äntweren `Error`, an déi aktualiséiers du iwwer USB.
+Wann de Repeater eemol héich uewen ass, aktualiséiers du en vum Buedem aus. Logg dech mam
+Admin-Passwuert aus der MeshCore-App an, maach seng Kommandozeil op a tipp
+`start ota`. D'Schrëtt fir nRF52- an ESP32-Boards kommen hei drënner. All anert Board äntwert `Error`:
+aktualiséier et iwwer USB.
 
 **nRF52-Boards**, wéi RAK, Heltec T114, Seeed XIAO a SenseCAP Solar:
 
@@ -165,9 +255,12 @@ No engem Update weist `ver` d'Firmware-Versioun, déi elo leeft.
 
 **ESP32-Boards**, wéi den Heltec V3 a V4:
 
-1. Lued déi **net-gemergte** `.bin` fir däi Board vum Web-Flasher erof: de Fichier ouni "merged" am Numm.
-2. Tipp `start ota`. De Repeater mécht e WiFi-Netz mam Numm `MeshCore-OTA` op an äntwert mat der Adress vu senger Upload-Säit.
-3. Verbann däin Telefon oder Laptop a WiFi-Reechwäit mat deem Netz, maach d'Adress op a lued de Fichier erop.
+1. Lued de **net zesummegefaasste** `.bin` fir däi Board vum Web-Flasher erof:
+   de Fichier ouni "merged" am Numm.
+2. Tipp `start ota`. De Repeater mécht e Wi-Fi-Netz mam Numm `MeshCore-OTA` op
+   an äntwert mat der Adress vu senger Upload-Säit.
+3. Verbann däin Telefon oder Laptop an der Wi-Fi-Reechwäit mat deem Netz, maach
+   d'Adress op a lued de Fichier erop.
 
 ## Gesetzlech Limitten {#legal}
 

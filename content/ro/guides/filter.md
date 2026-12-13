@@ -5,30 +5,30 @@ description: 'Filtrul de pachete din firmware-ul de repetor DMC: ce aruncă, set
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b07d39a8'
-  seeded: '2026-10-31'
+  source_hash: '55824168'
+  seeded: '2026-12-13'
   fields: {title: '20a3ef1f', lead: 'd948682d', description: 'a8c57a9f'}
-  sections: ['d06c9ddd', 'b1d9a8d1', '2dd3448d', 'ee64176e', 'a3cb880e', '09b568f0', 'a1a4fb68', '95fe64ae', 'dbac19c3', '05123b18', '3fa1bb28', 'e98b2285']
-  blocks: ['b6231504', 'c66e4d9a', 'c0502fb4', 'fa699506', 'f7008037', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '119fc5b9', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', 'f553d783', '1a83fda3', 'b6f87585', '64e2bbfa', 'dc79ca3a', '6ed9acff', 'd3701ccc', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', 'c7b214c1', 'e8da9f3e', '0742c6c4', '7f2f59ae', '2789fc6d', 'ae920329', '7dd6f173', 'e1ca9ac7', 'ac11c47b', 'ec7913ae']
+  sections: ['fe2409ef', '70a2e770', '2dd3448d', '05a62d20', 'a3cb880e', '09b568f0', 'a1a4fb68', '2895401e', 'e4a21f52', '0e401ce5', '7a1ae9b4', '7808ed96']
+  blocks: ['1731966e', 'e01bba5d', 'c0502fb4', 'fa699506', 'efb8021c', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '9556c44f', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', '6684b55e', 'b0047a6f', '1a83fda3', 'b6f87585', '64e2bbfa', '27ce4437', '18957994', '90b74594', '61f2e253', '6ed9acff', '8a076465', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', '0ac58cac', 'e8da9f3e', '902534f1', '55086c8e', 'affc1090', 'b082701f', 'ae920329', '7dd6f173', 'e1ca9ac7', 'a625650b', 'ec7913ae']
 ---
 
-Un repetor (un nod care transmite mesajele mai departe) repetă tot ce aude.
-Pe un mesh aglomerat, asta include și gunoi. Un bot postează în fiecare minut.
-Un nod își trimite anunțul (salutul prin care ceilalți îl găsesc) din nou la
-câteva minute. Sosesc mesaje care au străbătut jumătate de țară. Fiecare
-repetare consumă timp de emisie de la toți cei din jurul tău. Cu filtrul de
-pachete, repetorul tău aruncă acest trafic în loc să-l transmită mai departe.
-Ca să afli întâi ce inundă mesh-ul tău și ce mai ajută în afară de filtru,
-citește [Fă mesh-ul rezistent](/guides/resilient/).
+Un repetor (un nod care transmite mai departe mesajele) repetă tot ce aude.
+Într-un mesh aglomerat, printre ele sunt și mesaje inutile. Un bot postează în fiecare minut. Un nod își retrimite
+anunțul (salutul prin care ceilalți îl găsesc) la câteva minute o dată.
+Sosesc mesaje care au străbătut jumătate de țară. Fiecare repetare consumă
+din timpul de emisie al tuturor celor din jurul tău. Cu filtrul de pachete, repetorul tău aruncă
+acest trafic în loc să-l transmită mai departe. Ca să afli întâi ce îți inundă mesh-ul
+și ce mai ajută în afară de filtru, citește
+[Fă mesh-ul rezistent](/guides/resilient/).
 
 {{< callout type="warning" >}}
-Filtrul de pachete face parte din **firmware-ul de repetor DMC**, varianta de
-repetor a [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore).
-MeshCore standard nu are filtru de pachete. Are în schimb `region denyf *` și
-`set flood.max.unscoped`, descrise pe pagina [Comenzi CLI](/guides/cli/).
-Ghidul acesta urmează versiunea dev 1.18.0 `ecfb2d4` din 19 octombrie 2026.
-Versiunea stabilă 1.17.1 are doar filtrele de salturi, rată, canal, hash și
-pachete defecte. Nu are nici modul dry-run.
+Filtrul de pachete face parte din **firmware-ul de repetor DMC**, versiunea pentru repetoare
+a [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). MeshCore-ul
+standard nu are filtru de pachete. Are în schimb `region denyf *` și
+`set flood.max.unscoped`, pe pagina [Comenzi CLI](/guides/cli/). Ghidul
+acesta descrie versiunea dev 1.19.0.1 din 5 decembrie 2026 (`99e4f96`). Versiunea
+stabilă 1.19.0 nu are `filter snr`, nici `filter allow` și nici canale private
+pe lista de urmărire.
 {{< /callout >}}
 
 ## Ce face filtrul {#what}
@@ -40,14 +40,16 @@ singur nod. Trec și mesajele directe și cererile de la și spre contactele tal
 Filtrul poate arunca:
 
 - pachete care au trecut deja prin atâtea repetoare (salturi) câte permiți tu,
-  pe tip de pachet;
-- mai multe pachete de un tip decât permiți tu pe minut;
-- un anunț de la un nod care s-a anunțat deja în ultimele ore;
+  pentru fiecare tip de pachet;
+- mai multe pachete de același tip pe minut decât permiți tu;
+- un anunț de la un nod care a trimis deja unul în ultimele ore;
+- flood-uri pe care le-a auzit prea slab ca să conteze;
 - mesaje de pe un canal pe care îl blochezi;
 - tot ce a venit printr-un repetor pe care îl blochezi;
-- mesaje de grup de la un anumit expeditor sau cu un anumit cuvânt, ori doar o
-  parte din ele;
-- mesaje de grup defecte sau mai vechi decât permiți tu.
+- mesaje de grup de la un anumit expeditor sau cu un anumit cuvânt sau
+  tipar, sau doar o parte din ele;
+- mesaje de grup corupte sau cu o dată mai în urmă sau mai în viitor decât
+  permiți tu.
 
 Filtrul este **oprit** până îl pornești tu. Îl configurezi cu comenzi. Le
 tastezi prin USB în [consola serială](/firmware/console/) de pe acest site.
@@ -62,8 +64,8 @@ observator din [MQTT pe observatorul tău](/guides/mqtt/) are același filtru.
 
 ## Încearcă-l întâi {#dryrun}
 
-În modul dry-run, filtrul numără fiecare pachet pe care l-ar arunca, dar îl
-transmite totuși mai departe. Așa calibrezi o setare înainte să arunce ceva:
+În modul dry-run, filtrul numără fiecare pachet pe care l-ar arunca, dar tot îl
+transmite mai departe. Testează așa o setare înainte să arunce ceva:
 
 ```text
 filter on
@@ -126,9 +128,12 @@ e în [Toate setările](#settings)).
 filter channel add #bot
 ```
 
-Repetorul tău aude în continuare canalul. Nu-l mai transmite însă altor
-repetoare și companion-uri (nodurile din care oamenii trimit mesaje). Poți
-bloca până la 16 canale.
+Repetorul tău aude în continuare canalul. Nu îl mai transmite mai departe altor repetoare și companioni (nodurile de pe care oamenii trimit mesaje). Până la 16 canale. Numele unui canal începe cu `#` sau este `Public`.
+
+Canalele folosesc un hash de 1 octet, deci aproximativ 1 canal din 256 are același hash ca
+`#bot`. Filtrul verifică și cheia canalului, așa că acele alte canale
+trec mai departe. `filter channel add hash #bot` blochează doar după hash, deci
+le oprește și pe celelalte canale.
 
 ### Încetinește un expeditor {#sender}
 
@@ -139,15 +144,22 @@ filter watch add #test
 filter sender add Bob 60
 ```
 
-Mesajele lui Bob de pe canalul Public și de pe `#test` trec acum o dată pe
-minut. Restul e aruncat. Filtrul compară numele din mesaj, așa că un
-expeditor care își schimbă numele trece de el.
+Mesajele lui Bob de pe canalul Public și de pe `#test` trec acum o dată pe minut. Restul sunt eliminate. Filtrul verifică numele din mesaj, așa că un expeditor care își schimbă numele trece de el.
+
+O regulă care prinde prea mult, de exemplu `filter sender add *` pentru toată lumea,
+poate face o excepție pentru un singur expeditor:
+
+```text
+filter allow add PA1XYZ Public
+```
+
+PA1XYZ trece acum de toate regulile de expeditor și de text de pe Public. Până la 8 excepții.
+Lasă canalul necompletat ca să acoperi toate canalele pe care le citesc regulile.
 
 ### Blochează un repetor din amonte {#path}
 
-Când gunoiul vine printr-un singur repetor, blochează-i prefixul: prima parte
-a ID-ului său, în hexazecimal (hex). Ai nevoie de versiunea dev 1.18. Versiunea
-1.17.1 nu are filtru de rută.
+Când mesajele nedorite vin printr-un singur repetor, blochează-i prefixul: prima
+parte din ID-ul lui, în hexazecimal (hex).
 
 ```text
 filter path add a1b2
@@ -177,19 +189,21 @@ numere cu denumirile din firmware, cum ar fi `TXT_MSG` și `GRP_TXT`:
 | Comandă | Ce face | Valoare inițială |
 | --- | --- | --- |
 | `filter on` / `filter off` | Pornește sau oprește filtrul. | oprit |
-| `filter dryrun on` / `off` | Numără pachetele care ar fi aruncate, dar le transmite pe toate mai departe. | oprit |
-| `filter hops <type> <max>` | Aruncă un tip care a trecut deja prin atâtea repetoare, între 0 și 64. | 32 pentru mesaje de grup, 8 pentru restul |
-| `filter rate <type> <limit> <secs> [soft]` | Lasă să treacă cel mult `limit` pachete de un tip la fiecare `secs`. Cu `soft`, trecerea scade treptat de la `soft` la `limit`. `0` dezactivează limita. | 20 la 60 s pentru mesaje directe și de grup, 10 pentru anunțuri, 5 pentru restul |
-| `filter advert <hours>` | Lasă anunțul fiecărui nod să treacă o dată la atâtea ore, până la 720. | 0 (oprit) |
-| `filter channel add <#name>` | Nu mai transmite un canal mai departe. | niciunul |
-| `filter path add <hex>` | Aruncă tot ce a venit printr-un repetor cu acest prefix, de 2 până la 8 cifre hex. | niciunul |
-| `filter sender add <name> [secs] [prob]` | Aruncă mesajele de grup ale unui expeditor, pe Public și pe canalele urmărite. `Bot*` se potrivește cu orice nume care începe cu Bot. | niciuna |
-| `filter text add <word> [secs] [prob]` | Aruncă mesajele de grup care conțin un cuvânt, pe Public și pe canalele urmărite. `^word` se potrivește doar la început. | niciuna |
-| `filter watch add <#name>` | Regulile de expeditor și de text citesc și acest canal, până la 4 canale. Public e citit mereu. | Public |
-| `filter malformed on` / `off` | Aruncă mesajele de pe Public care sunt goale, defecte sau cu data decalată cu peste o săptămână (verificarea datei așteaptă până e setat ceasul). | oprit |
-| `filter age <minutes>` / `off` | Aruncă mesajele de grup mai vechi de atât, pe Public și pe canalele urmărite, între 1 și 10080. | oprit |
-| `filter hash <bytes>` | Aruncă pachetele cu un ID de rută mai scurt de atât, între 1 și 3. | 1 |
-| `filter reset` | Readuce fiecare setare la valoarea implicită. | |
+| `filter dryrun on` / `off` | Numără pachetele aruncate, dar le transmite pe toate mai departe. | oprit |
+| `filter hops <type> <max>` | Aruncă un tip de pachet care a trecut deja prin atâtea repetoare, de la 0 la 64. | 32 pentru mesajele de grup, 8 pentru restul |
+| `filter rate <type> <limit> <secs> [soft]` | Transmite cel mult `limit` pachete de un tip la fiecare `secs` secunde. Cu `soft`, transmiterea scade treptat de la `soft` la `limit`. `0` dezactivează limita. | 20 la fiecare 60 s pentru mesajele directe și de grup, 10 pentru anunțuri, 5 pentru restul |
+| `filter advert <hours>` | Transmite anunțul fiecărui nod o dată la atâtea ore, până la 720. `filter advert clear` uită ce noduri au trecut deja. | 0 (oprit) |
+| `filter snr <dB>` / `off` | Nu transmite mai departe un flood auzit sub acest raport semnal-zgomot, de la -30 la 20. | oprit |
+| `filter channel add <#name>` | Oprește transmiterea unui canal. `filter channel add hash <#name>` blochează toate canalele cu același hash. | niciunul |
+| `filter path add <hex>` | Aruncă tot ce a venit printr-un repetor cu acest prefix, de la 2 la 8 cifre hex. | niciunul |
+| `filter sender add <name> [secs] [prob]` | Aruncă mesajele de grup de la un expeditor, pe Public și pe canalele urmărite. `Bot*` prinde orice nume care începe cu Bot. | niciunul |
+| `filter text add <word> [secs] [prob]` | Aruncă mesajele de grup care conțin un cuvânt, pe Public și pe canalele urmărite. `^word` prinde doar la început, `word$` doar la sfârșit. | niciunul |
+| `filter allow add <sender> [channel]` | Lasă un expeditor să treacă de toate regulile de expeditor și de text, până la 8. | niciunul |
+| `filter watch add <#name>` | Lasă regulile de expeditor și de text să citească și acest canal, până la 4. Public e citit mereu. `filter watch add <name> <key>` adaugă un canal privat după cheia lui, în hex. | Public |
+| `filter malformed on` / `off` | Aruncă mesajele de pe Public goale, defecte sau cu o dată decalată cu peste o săptămână (verificarea datei așteaptă până când ceasul e setat). | oprit |
+| `filter age <minutes>` / `off` | Aruncă mesajele de grup datate mai departe în trecut sau în viitor decât atât, pe Public și pe canalele urmărite, de la 1 la 10080. | oprit |
+| `filter hash <bytes>` | Aruncă pachetele cu un ID de rută mai scurt decât atât, de la 1 la 3. | 1 |
+| `filter reset` | Readuce toate setările la valorile implicite. | |
 
 Fiecare `add` are un `remove` și un `list`, de exemplu `filter channel remove #bot`.
 În regulile de expeditor și de text, `secs` lasă să treacă un mesaj la atâtea
@@ -198,13 +212,19 @@ secunde. `prob` aplică regula doar acelui procent din potriviri, între 1 și
 cuvinte contează majusculele. Un nume are cel mult 15 caractere, un cuvânt
 cel mult 23.
 
-Două setări aruncă mai mult decât te-ai aștepta:
+Un nume sau un cuvânt poate fi un tipar. `[0-9]` prinde o cifră, iar `{2,4}` repetă
+ce se află înaintea lui de 2 până la 4 ori. `a|b` prinde fie una, fie cealaltă. `.{0,6}` prinde
+până la 6 caractere oarecare. Astfel, `Bot[0-9]{2,4}` prinde Bot12, Bot123 și Bot1234.
+Un tipar nu poate conține un spațiu: repetorul împarte comanda la fiecare spațiu.
+Folosește `.{1}` în locul unui spațiu, ca în `buy.{1}now`.
 
-- `filter hash 2` aruncă aproape tot traficul. Nodurile trimit implicit ID-uri
-  de rută de 1 byte.
-- `filter age` se bazează pe ceasul repetorului tău. Setează-l cu `clock sync`
-  din aplicație, verifică-l cu `clock` și începe cu o valoare generoasă:
-  `filter age 60`.
+Aceste setări elimină mai mult decât te-ai aștepta:
+
+- `filter hash 2` elimină aproape tot traficul. Nodurile trimit implicit ID-uri de rută de 1 octet.
+- `filter age` se bazează pe ceasul repetorului tău. Îl setezi cu `clock sync` din
+  aplicație, îl verifici cu `clock` și pornești cu o valoare generoasă: `filter age 60`. Un repetor
+  la care nu ajungi își poate lua ora din anunțurile pe care le aude, cu
+  `clock mesh on`.
 
 Toate setările se păstrează după o repornire.
 
@@ -217,10 +237,10 @@ Toate setările se păstrează după o repornire.
 ```
 
 `filter stats <topic>` arată detaliile pentru o singură setare. Subiectele sunt
-`hops`, `rate`, `channel`, `hash`, `malformed`, `advert`, `path`, `sender`,
-`text` și `age`. `filter stats top` arată primul byte din ID-urile nodurilor
-din spatele celor mai multe pachete aruncate. Multe noduri au același byte.
-`filter stats air` arată timpul de emisie economisit de repetorul tău pentru că
-nu a transmis aceste pachete mai departe.
+`hops`, `rate`, `channel`, `hash`, `malformed`, `advert`, `snr`, `path`,
+`sender`, `text`, `allow` și `age`. `filter stats top` arată primul octet din ID-urile
+nodurilor care au cele mai multe pachete respinse. Multe noduri au același octet.
+`filter stats air` arată timpul de emisie economisit de repetorul tău
+pentru că nu a retransmis aceste pachete.
 
 Contoarele pornesc din nou de la 0 după o repornire și după `clear stats`.

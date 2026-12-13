@@ -1,23 +1,22 @@
 ---
 title: Mi a MeshCore?
 lead: A MeshCore rádión küld szöveges üzeneteket, csomópontról csomópontra. Nem kell hozzá internet vagy előfizetés.
-description: 'A MeshCore mi és mi nem: csomóponttípusok, útválasztás, titkosítás és a 868 MHz-es sáv.'
-eyebrow: MeshCore v1.18.0
+description: A MeshCore LoRa rádión küld szöveges üzeneteket, csomópontról csomópontra, internet és előfizetés nélkül. Csomóponttípusok, útválasztás, titkosítás és a 868 MHz-es sáv.
+eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '70b86ac3'
-  seeded: '2026-11-11'
-  fields: {title: '06eda66b', lead: 'c0174569', description: 'c2255f49', eyebrow: '8610c822'}
-  sections: ['aa768ac3', '9e1e2d85', '0a55792c', 'c3de803d', '493b444f', '429f699c', 'f8008f48', 'd516c212', '0894fe81']
-  blocks: ['c3c9c568', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', 'd1df283f', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', 'd5a92bbf', 'b44d4637', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', '5d796ffb', '1a490368', 'f0dd237f', '053d85bc', '02f1fe2f', 'e6b5b258']
+  source_hash: 'd21293b4'
+  seeded: '2026-12-13'
+  fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
-A MeshCore ingyenes szoftver kis LoRa rádiókhoz. A LoRa olyan rádiós technika,
-amely kevés adatot visz messzire, nagyon kis energiával. A MeshCore-t futtató
-rádió neve *csomópont*. Párosítod a telefonodon vagy laptopodon futó appal,
-vagy a saját kijelzőjével és billentyűzetével használod. Így szöveget küldhetsz
-több kilométerre lévő embereknek. Nincs köztetek torony, router vagy szolgáltató.
+A MeshCore ingyenes szoftver kis LoRa rádiókhoz. A LoRa egy rádiós technika:
+kis adatmennyiséget küld nagy távolságra, nagyon kevés energiával. A MeshCore-t futtató rádió neve
+*csomópont*. Ha párosítod a telefonodon vagy laptopodon futó appal, vagy a saját
+kijelzőjével és billentyűzetével használod, kilométerekre lévő embereknek küldhetsz vele szöveget. Nincs köztetek torony, router vagy szolgáltató.
 
 A szoftver nyílt forráskódú. A fejlesztés a
 [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore) oldalon folyik, MIT
@@ -66,7 +65,7 @@ A mesh addig ér, ameddig az ő átjátszóik.
 
 ## A csomópontok 3 fajtája {#roles}
 
-A csomópont fajtáját a firmware felírásakor választod ki. Az első csomópontod companion lesz.
+A csomópont típusát akkor választod ki, amikor feltöltöd rá a firmware-t. Az első csomópontod egy companion.
 
 **Companion.** A saját rádiód. Bluetooth-on vagy USB-n párosítod a telefonodon
 vagy laptopodon futó MeshCore appal; némelyiknek saját kijelzője és billentyűzete van.
@@ -91,15 +90,30 @@ ha úgy döntesz, a pozíciójával. Valaki akkor jelenik meg a kapcsolataid kö
 ha eljutott hozzád valamelyik advertje, vagy ha beolvasod a QR-kódját. Az appban egy gombbal elküldheted a sajátodat.
 
 Egy kapcsolatnak küldött első üzeneted *floodként* megy ki. Minden átjátszó, amely
-meghallja, egyszer továbbadja, és közben hozzáfűzi a saját rövid azonosítóját. A
-válasz visszaviszi ezt az azonosítólistát. Ettől kezdve a kapcsolatnak küldött
-üzeneteid a rögzített útvonalon haladnak, és csak az azon lévő átjátszók adnak.
-Ha az útvonal megszakad, az app újra floodot küld.
+meghallja, egyszer továbbadja, és közben hozzáfűzi a saját rövid azonosítóját. A válasz
+ezt az azonosítólistát hozza vissza. Ettől kezdve az ennek a kapcsolatnak szóló üzeneteid
+a rögzített útvonalat követik, és csak az útvonalon lévő átjátszók adnak. Ha az útvonal
+megszakad, az app újra floodot küld. Mindkét iránynak saját útvonala van, így az
+üzeneteid és a válaszok különböző átjátszókon is áthaladhatnak.
 
-A csatornaüzeneteknek nincs egyetlen címzettje, ezért mindig floodként mennek.
-Az átjátszók megjegyzik, mit adtak tovább nemrég, és eldobják a másolatokat, amelyek
-más útvonalon újra beérkeznek. Egy üzenet legfeljebb 64 átjátszón juthat át, vagy
-32-n, ha a preset 2 bájtos azonosítókat használ.
+A címzett minden közvetlen üzenetet visszaigazol. Első üzenetnél a
+visszaigazolás az útvonallal együtt, floodként jön vissza. Ezután az útvonalon
+halad vissza. Az appod csak akkor jelöli meg megérkezettként az üzenetet, amikor a
+visszaigazolás eljut hozzád. Ezért előfordulhat, hogy a másik fél már olvasta, miközben az appod
+még vár. Ilyenkor a visszaigazolás elveszett, vagy a visszafelé tartó jel túl gyenge volt.
+
+Az advertek nem játszanak szerepet az útválasztásban. Az átjátszók akkor is továbbadják
+a floodokat és követik az útvonalakat, ha egyetlen advertet sem hallottak. Egy advert
+vagy egy QR-kód csak felvesz valakinek a kapcsolatai közé. A nyilvános kulcsodra
+van szüksége ahhoz, hogy közvetlen üzenetet küldhessen neked.
+
+A csatornára küldött üzeneteknek nincs egyetlen címzettjük, ezért mindig flooddal terjednek. Senki
+sem igazolja vissza őket: nem látod, ki kapta meg őket, és a hatótávon kívüli csomópont
+végleg lemarad róluk. Csak egy [room server](#roles) tárolja el a bejegyzéseket későbbre.
+
+Az átjátszók megjegyzik, mit továbbítottak nemrég, és eldobják azokat a másolatokat, amelyek
+másik úton újra beérkeznek. Egy üzenet legfeljebb 64 átjátszón haladhat át, vagy 32-n, ha az előbeállítás 2 bájtos
+azonosítókat használ.
 
 ## Titkosítás és adatvédelem {#encryption}
 
@@ -115,6 +129,10 @@ van meg ez a kulcs:
   Aki ismeri a nevet, csatlakozhat, ezért ezeket is kezeld nyilvánosként.
 - A **privát csatornák** véletlen kulcsot használnak, amelyet te magad osztasz meg,
   például QR-kódként.
+
+A csatornaüzenetben a küldő neve sima szöveg. Senki sem ellenőrzi, ezért
+bárki, akinél megvan a kulcs, bármilyen néven írhat. A közvetlen üzenetet a küldő
+a saját kulcsával aláírja, így ott tudod, ki írta.
 
 Az advertek alá vannak írva, de nincsenek titkosítva. A csomópontod nevét, és a
 pozícióját, ha megosztod, mindenki látja a hatótávon belül. Olyan nevet válassz,
@@ -135,54 +153,58 @@ egymást. Néhány ország és régió egy változatot használ: a
 
 ## Mire használják az emberek {#uses}
 
-- Kapcsolattartás túrákon, a tengeren és fesztiválokon, ahol a mobilhálózat
-  túlterhelt vagy nincs.
+- Kapcsolattartás túrán, tengeren és fesztiválokon, ahol a mobilhálózat
+  túlterhelt vagy nincs. Ez
+  [átjátszó nélkül](/guides/without-a-repeater/) is működik.
 - Tartalék csatorna a családnak vagy a szomszédoknak, ha kiesik az áram vagy a
-  mobilhálózat.
-- Tartalék a helyi hatóságoknak, ha kiesnek a szokásos hálózataik.
+  mobilhálózat. 2025. április 28-án Spanyolországban és Portugáliában elment az áram,
+  egyes helyeken akár 20 órára.
+- Tartalék a helyi hatóságoknak, ha a szokásos hálózataik kiesnek. Amszterdamban
+  a [Waag és a város](https://waag.org/en/project/nodenet/) 2025 decemberétől
+  2026 májusáig tesztelte ezt 30 MeshCore csomóponttal, amelyeket a lakók otthon
+  tartottak.
+  Drenthében a [katasztrófavédelmi régió és 2 cég](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/)
+  egy átjátszót szerelt a hoogersmildei tévétoronyra, hogy kipróbálja.
 - Helyi csevegés az emberek saját rádióin.
-- Kapcsolattartás egy kutató-mentő csapaton belül ott, ahol nincs mobilhálózat.
-  A MeshCore SAR egy közösségi app a [Projektek](/projects/) oldalon. Térképekkel és
-  megosztott pozíciókkal egészíti ki a MeshCore-t.
-- Egy távoli helyszín ellenőrzése otthonról. Az átjátszók és a szenzorcsomópontok
-  kérésre elküldik az akkumulátorfeszültségüket és más mért értékeiket.
-- Egy szenzor figyelése. A szenzorcsomóponton a MeshCore méréshez készült firmware-e
-  fut. Tárolja az akkumulátorfeszültsége előzményeit. Ha adminként lépsz be,
-  figyelmeztet, amikor lemerülőben van az akkumulátor. Más mért értékekhez saját
-  kóddal adhatsz hozzá figyelmeztetéseket.
-- Egy távoli eszköz, például egy szivattyú kapcsolása. Ezt saját kóddal adod
-  hozzá a szenzor-firmware-hez.
+- Kapcsolattartás egy kutató-mentő csapaton belül, ahol nincs mobilhálózat.
+  A [Projektek](/projects/) oldalon szereplő MeshCore SAR közösségi app térképeket
+  és megosztott helyzeteket ad hozzá.
+- Távoli helyszín ellenőrzése otthonról. Az átjátszók és a szenzorcsomópontok
+  elküldik az akkumulátorfeszültségüket és más mért értékeiket, ha lekérdezed őket.
+- Szenzor figyelése. A szenzorcsomópont a MeshCore mérésre szolgáló firmware-ét
+  futtatja. Megőrzi az akkumulátorfeszültsége előzményeit. Ha adminként
+  belépsz, figyelmeztet, amikor az akkumulátor lemerülőben van. Más mért értékekhez
+  saját kóddal adsz hozzá figyelmeztetést.
+- Valami távoli kapcsolása, például egy szivattyúé. Ezt saját kóddal adod
+  hozzá a szenzorfirmware-hez.
 - Kísérletezés rádióval, antennákkal, napenergiával és nyílt forráskódú szoftverrel.
 
 Néhány hatóság MeshCore-alapú tartalékrendszert épít vagy tesztel. Ezeket a példákat 2026 novemberében ellenőriztük.
 
-- A Gabrielle ciklon minden kommunikációt megszakított Új-Zélandon, Tairāwhitiben.
+- A Gabrielle ciklon minden kommunikációt megszakított Új-Zéland Tairāwhiti régiójában.
   2025 szeptemberében a régió katasztrófavédelme a MeshCore-t
-  [legalább 6 tartalék kommunikációs mód egyikeként](https://www.scoop.co.nz/stories/AK2509/S00669.htm) nevezte meg.
-  A gerinchálózathoz napelemes átjátszókat is épített.
+  [a legalább 6 tartalék kommunikációs mód egyikének](https://www.scoop.co.nz/stories/AK2509/S00669.htm)
+  nevezte. Napelemes átjátszókat is épített a hálózat gerincéül.
 - A németországi Bad Kissingen járás
   [MeshCore-alapú szöveges hálózatot épít](https://www.landkreis-badkissingen.de/wirtschaft/digitalisierung/kommunikationsnetze/index.html)
-  a hatóságok, a mentőszervezetek és a létfontosságú létesítmények számára. Elsőként a
+  a hatóságoknak, a mentőszolgálatoknak és a kritikus létesítményeknek. Elsőként a
   tűzoltóállomások csatlakoznak.
-- A hollandiai Hilversum városi tanácsa
-  [34:1 arányban megszavazott egy kísérletet](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien):
-  egy átjátszó kerül a városháza tornyára. Az önkormányzat
+- A hollandiai Hilversum képviselő-testülete
+  [34:1 arányban megszavazott egy próbaüzemet](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien)
+  a városháza tornyán elhelyezett átjátszóval. Az önkormányzat
   [2027 őszén értékeli ki](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/).
-- Két holland biztonsági régió (ezek szervezik a válságkezelést) kísérletezik
-  a MeshCore-ral:
+- 2 holland biztonsági régió (ezek szervezik a válsághelyzetek kezelését)
+  kísérletezik a MeshCore-ral:
   [Dél-Limburg](https://nos.nl/nieuwsuur/artikel/2607176-communicatie-hulpdiensten-valt-uit-bij-lange-stroomstoring-oplossing-niet-in-zicht)
   és [Drenthe](https://www.rtvdrenthe.nl/nieuws/18438486/hackerspace-drenthe-werkt-aan-een-noodnetwerk-voor-de-provincie).
-  Drenthe szerint még túl korai megmondani, hogyan vagy mikor használhatná.
+  Drenthe szerint még korai megmondani, hogyan vagy mikor használhatná.
 - A szintén hollandiai Dalfsenben önkéntesek
-  [kísérleti projektet visznek az önkormányzatokkal közösen](https://noodnetoverijssel.nl/).
-  Elsősorban hangrádiót használnak, a szöveges üzenetekhez pedig második rétegként a MeshCore-t.
+  [kísérleti projektet folytatnak az önkormányzatokkal közösen](https://noodnetoverijssel.nl/).
+  Elsősorban hangrádiót használnak, a MeshCore-t pedig második rétegként használják a szöveges üzenetekhez.
 
 Senki sem tudja, hogy a közeledben lévő mesh működik-e vészhelyzetben.
 
 ## Honnan származnak az adatok {#data}
 
-A [helyi csoportok](/community/) oldal keresője a [GeoNames](https://www.geonames.org/)
-ingyenes település- és irányítószám-listáinak egy másolatával találja meg a helyeket.
-A listák licence
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). A másolatot ez az oldal
-tárolja. A keresésed nem hagyja el az eszközödet, és a GeoNames felé semmilyen kérés nem megy.
+A [helyi csoportok](/community/) oldal keresője a [GeoNames](https://www.geonames.org/) ingyenes hely- és irányítószám-listáinak egy másolatában keresi a helyeket. Ezek a listák
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licencűek. A másolat ezen az oldalon található. A keresésed nem hagyja el az eszközödet, és a GeoNames felé egyetlen kérés sem megy.

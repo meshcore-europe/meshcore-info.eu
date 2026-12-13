@@ -2,15 +2,15 @@
 title: Hărți de acoperire
 layout: map
 lead: Vezi până unde ajunge mesh-ul, unde sunt nodurile și pe ce drum circulă mesajele. Comunități din toată Europa întrețin aceste hărți.
-description: Hărți MeshCore live, hărți de acoperire și analizoare de pachete pentru Europa și pentru fiecare țară.
+description: 'Hărți MeshCore live, hărți de acoperire și analizoare de pachete pentru Europa și pe țări: vezi nodurile din apropierea ta și unde ajunge mesh-ul.'
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '24bfdf6b'
-  seeded: '2026-11-04'
-  fields: {title: '4b9f20a0', lead: 'fedb89bb', description: 'b5719f82'}
-  sections: ['24bfdf6b']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '70c417f2', '9fef7e16']
+  source_hash: '6063c41f'
+  seeded: '2026-12-13'
+  fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
+  sections: ['6063c41f']
+  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
 Un nod apare pe aceste hărți când proprietarul lui îl publică sau când îl aude un
@@ -26,7 +26,7 @@ a copiei care a ajuns prima. Celelalte nu se înregistrează.
 Ți se pare neverosimilă o rută de pe hartă? Verifică 2 dintre nodurile ei cu Line of Sight
 în aplicația MeshCore. [Ghidul pentru repetoare](/repeater-guide/#check-site) îți arată cum.
 
-Aceste hărți au nevoie de internet. Mesh-ul nu are nevoie. [De ce](/network/)
+Aceste hărți au nevoie de internet, mesh-ul nu. [Rețeaua](/network/) explică de ce.
 
 Ai un repetor, adică un nod care dă mesajele mai departe? Setează-i poziția cu `set lat` și `set lon`, iar hărțile
 îl pot plasa. [Ghidul pentru repetor](/repeater-guide/#config) îți arată cum.

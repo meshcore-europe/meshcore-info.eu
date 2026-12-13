@@ -5,11 +5,11 @@ description: 'Floodit ja roskaviestit MeshCore-meshissä: miten tunnistat kunkin
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '500188ff'
-  seeded: '2026-10-31'
+  source_hash: 'f3424fe8'
+  seeded: '2026-12-13'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', '133c764a', 'a3bb5172', 'f4cc9cad', 'ace7b1ee', '89651002', 'f4dfdf59', '764c832c', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', 'e862fb9b', '0046b51f', '25f34d1d', 'c3c3ea52', '853a0f1d', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'fb79c493', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', '537d0930', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', 'ace7b1ee', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
 ---
 
 Tulevatko viestit perille myöhässä tai eivät lainkaan? Täyttyykö Public
@@ -33,24 +33,23 @@ niistä eivät ole vielä pysäyttäneet floodia oikeassa meshissä.
 
 {{< callout type="warning" >}}
 Osa tämän sivun asetuksista vaatii DMC-laiteohjelmiston. Tavallisessa
-**MeshCore** 1.18.0:ssa on alueet, hyppyrajat `flood.max.*`, silmukoiden
-tunnistus ja duty cycle. Pakettisuodatin eli säännöt, joilla toistimesi
-pudottaa roskan, tulee **DMC-laiteohjelmiston** mukana
-[Dutch-MeshCorelta](https://github.com/Dutch-MeshCore/MeshCore). Sen mukana
-tulevat myös duty cycle -rajoitus ja companion-suodatin. Tämä sivu perustuu
-DMC 1.18.0 -kehitysversioon `ecfb2d4` 19. lokakuuta 2026;
-[pakettisuodattimen](/guides/filter/#firmware) sivulla kerrotaan, mistä sen
-saa.
+**MeshCore** 1.19.0:ssa on alueet, hyppyrajat `flood.max.*`, silmukoiden
+tunnistus ja duty cycle. Pakettisuodatin on joukko sääntöjä, joilla toistimesi
+pudottaa roskaliikenteen. Se kuuluu [Dutch-MeshCoren](https://github.com/Dutch-MeshCore/MeshCore)
+**DMC-laiteohjelmistoon**. Siihen kuuluvat myös duty cycle -portitus ja
+companion-suodatin. Tämä sivu perustuu DMC 1.19.0.1:n kehitysversioon
+5. joulukuuta 2026 (`99e4f96`). Sivulla
+[Pakettisuodatin](/guides/filter/#firmware) kerrotaan, mistä saat sen.
 {{< /callout >}}
 
 | Mitä näet | Mistä on kyse | Mikä auttaa |
 | --- | --- | --- |
-| Pyyntöjä toistimille yhdestä solmusta yötä päivää, ja mesh pysyy hitaana päiväkausia | Kotiautomaatio tai botti, joka kysyy toistimilta niiden tilaa liian usein | `filter on`. Pakettisuodatin päästää silloin läpi 5 pyyntöä minuutissa. Kerro omistajalle. |
-| Samanlainen viesti kanavalla joka minuutti | Botti, joka lähettää liian usein | [Estä kanava](/guides/filter/#channel) tai [hidasta lähettäjää](/guides/filter/#sender). Kerro omistajalle. |
-| Lukukelvottomia viestejä Publicissa ja muilla kanavilla | Solmu, jonka laiteohjelmisto on rikki tai radioasetukset väärät | `filter malformed on` pudottaa ne Publicissa. Kerro omistajalle. |
-| Saman solmun ilmoitus muutaman minuutin välein | Solmu, joka on asetettu lähettämään ilmoituksia liian usein | `filter advert 24` päästää kunkin solmun ilmoituksen läpi kerran vuorokaudessa. `set flood.max.advert 3` pitää ilmoitukset 3 hypyn sisällä. |
-| Viestejä kaukaa, ja niissä alueita, jotka eivät kuulu tänne | Silta, joka yhdistää meshejä internetin yli | `set flood.max.unscoped 1`, ja liitä toistimesi vain niihin [alueisiin, joita se palvelee](/guides/settings/#traffic). |
-| Sama viesti kulkee yhä uudelleen, ja toistimesi tunnus on sen reitissä useammin kuin kerran | Toistin, joka muuttaa paketteja ja välittää ne eteenpäin, jolloin ne kiertävät silmukassa | Silmukoiden tunnistus on oletuksena tasolla `minimal`. `set loop.detect moderate` pudottaa silmukan aiemmin. |
+| Yksi solmu lähettää pyyntöjä toistimille yötä päivää, ja mesh pysyy hitaana päiväkausia | Kotiautomaatio tai botti kysyy toistimilta niiden tilaa liian usein | `filter on`. Pakettisuodatin päästää silloin läpi 5 pyyntöä minuutissa. Kerro omistajalle. |
+| Samanlainen viesti kanavalla joka minuutti | Botti lähettää viestejä liian usein | [Estä kanava](/guides/filter/#channel) tai [hidasta lähettäjää](/guides/filter/#sender). Kerro omistajalle. |
+| Lukukelvottomia viestejä Publicissa ja muilla kanavilla | Solmussa on rikkinäinen laiteohjelmisto tai väärät radioasetukset | `filter malformed on` pudottaa ne Publicissa. Kerro omistajalle. |
+| Saman solmun ilmoitus muutaman minuutin välein | Solmu on asetettu lähettämään ilmoituksia liian usein | `filter advert 24` päästää kunkin solmun ilmoituksen läpi kerran päivässä. `set flood.max.advert 3` pitää ilmoitukset 3 hypyn sisällä. |
+| Viestejä kaukaa, ja niissä on alueita, jotka eivät kuulu tänne | Silta yhdistää meshejä internetin kautta | `set flood.max.unscoped 1`, ja liitä toistimesi vain [alueisiin, joita se palvelee](/guides/settings/#traffic). |
+| Sama viesti kulkee ohi yhä uudelleen, ja toistimesi tunniste on sen reitissä useammin kuin kerran | Toistin muuttaa paketteja ja välittää ne eteenpäin, joten ne kiertävät silmukassa | Silmukoiden tunnistus toimii oletuksena tasolla `minimal`. `set loop.detect moderate` pudottaa silmukan aiemmin. |
 
 ## Tahalliset floodit {#purpose}
 
@@ -60,13 +59,13 @@ sääntö ei pysäytä floodia.
 
 | Mitä näet | Mistä on kyse | Mikä auttaa |
 | --- | --- | --- |
-| Monta uutta solmua satunnaisilla nimillä, jokaisella uusi avain | Väärennetyt ilmoitukset | `filter rate 04 5 60` päästää läpi 5 ilmoitusta minuutissa. `filter advert` ei auta: jokainen ilmoitus tulee [uudesta avaimesta](#forged). |
-| Viestejä lukukelvottomalla tekstillä keksityiltä lähettäjiltä, usein yli vuoden takaisella päiväyksellä | Kanavaroskaposti | `filter malformed on` pudottaa ne Publicissa. `filter age 60` pudottaa vanhalla päiväyksellä olevat Publicissa ja [seuratuilla kanavilla](/guides/filter/#settings). |
-| Jopa 200 yksityisviestiä minuutissa solmuille, joita ei ole olemassa, eikä yhtään kuittausta takaisin | Yksityisviestien flood | `filter rate 02 5 60`. Sovelluksesi ei näytä näitä viestejä, observer näyttää. |
-| Pyyntöryöppyjä yhdestä solmusta kymmenille muille | Pyyntöroskaposti | Kun `filter on` on päällä, pakettisuodatin päästää läpi 5 pyyntöä minuutissa. |
-| Viesti palaa 10–20 minuuttia myöhemmin lähes samalla reitillä | Uudelleentoisto: kopio, joka lähetetään uudelleen | Toistin muistaa 160 viimeksi näkemäänsä pakettia, joten vilkkaassa meshissä myöhempi kopio pääsee taas läpi. `filter age` pudottaa ryhmäviestin, joka on sallimaasi vanhempi. |
-| Publicin viestejä uudelleen lähetettyinä keksityn lähettäjän nimissä, joskus vanhalla päiväyksellä | Kaikuroskaposti | `filter age 60`. `filter malformed on` pudottaa myös päiväyksen, joka heittää yli viikon. |
-| Viesti muutaman sekunnin välein useilla kanavilla, joka kerta uudelta nimeltä, ja siinä tavallisia kysymyksiä | Bottiaalto | `filter rate 05 10 60`, ja [estä kanavat](/guides/filter/#channel), joita alueellasi ei käytetä. Jokainen nimi on uusi, joten [lähettäjäsäännöt](#forged) eivät osu siihen. |
+| Paljon uusia solmuja satunnaisin nimin, jokaisella uusi avain | Väärennettyjä ilmoituksia | `filter rate 04 5 60` päästää läpi 5 ilmoitusta minuutissa. `filter advert` ei auta: jokainen ilmoitus tulee [uudesta avaimesta](#forged). |
+| Keksittyjen lähettäjien viestejä, joiden teksti on lukukelvotonta ja päiväys usein yli vuoden vanha | Kanavaroskapostia | `filter malformed on` pudottaa ne Publicissa. `filter age 60` pudottaa vanhoiksi päivätyt Publicissa ja [seuratuilla kanavilla](/guides/filter/#settings). Se pudottaa myös tulevaisuuteen päivätyt. |
+| Jopa 200 yksityisviestiä minuutissa solmuille, joita ei ole olemassa, eikä kuittauksia takaisin | Yksityisviestien flood | `filter rate 02 5 60`. Sovelluksesi ei näytä näitä viestejä. Tarkkailija näyttää ne. |
+| Pyyntöryöppyjä yhdestä solmusta kymmenille muille | Pyyntöroskapostia | Kun `filter on` on käytössä, pakettisuodatin päästää läpi 5 pyyntöä minuutissa. |
+| Viesti palaa 10–20 minuuttia myöhemmin lähes samaa reittiä | Toisto: kopio lähetetään uudelleen | Toistin muistaa viimeiset 160 näkemäänsä pakettia. Vilkkaassa meshissä myöhempi kopio pääsee siksi uudelleen läpi. `filter age` pudottaa ryhmäviestin, joka on sallimaasi vanhempi. |
+| Publicin viestejä, jotka lähetetään uudelleen keksityn lähettäjän nimissä, joskus vanhalla päiväyksellä | Kaikuroskapostia | `filter age 60`. `filter malformed on` pudottaa myös viestit, joiden päiväys on yli viikon pielessä. |
+| Viesti muutaman sekunnin välein useilla kanavilla, joka kerta uudelta nimeltä, ja ne kysyvät tavallisia asioita | Bottiaalto | `filter rate 05 10 60`, ja [estä kanavat](/guides/filter/#channel), joita alueellasi ei käytetä. Jokainen nimi on uusi, joten [lähettäjäsäännöt](#forged) eivät pysäytä sitä. |
 
 ## Mikä on toiminut {#worked}
 
@@ -108,7 +107,7 @@ duty cycle toimivat edelleen.
 
 ## Asetukset jokaista floodia vastaan {#always}
 
-Nämä toimivat, olipa flood mikä tahansa:
+Nämä auttavat kaikkea, mikä floodaa meshin:
 
 - **Duty cycle 10 %:ssa.** Toistimesi ei silloin koskaan lähetä enempää kuin
   laki sallii, tuli sisään mitä tahansa. Asiasta kerrotaan
@@ -143,8 +142,7 @@ get dc.gate.status
 
 {{< dc-gate >}}
 
-Rajoituksen pudottamat viestit eivät näy `filter stats` -tuloksissa. Kun
-toistin rauhoittuu, alueet palaavat, sisin ensin.
+Sen pudottamat viestit eivät näy `filter stats` -tilastoissa. Kun toistimella on taas hiljaista, alueet palaavat sisimmästä alkaen. Paluu alkaa alle 25 %:ssa: 35 %:n kynnys miinus 10:n marginaali. Muuta arvoja komennoilla `set dc.gate.thresh` ja `set dc.gate.hyst`. Pidä marginaali kynnystä pienempänä, muuten alueet eivät koskaan palaa. 1 %:n alikaistalla kynnys 10–15 sopii paremmin.
 
 ## Havaitse flood {#see}
 
@@ -161,6 +159,9 @@ kuitenkin sama keksitty alku. Lyhimmän reitin kopio kulki harvimman aidon
 toistimen kautta, joten se kuultiin lähimpänä lähettäjää.
 
 {{< copies >}}
+
+Alankomaissa [MC Spam Detector](https://mc-spamdetector.nl/) näyttää,
+onko flood käynnissä juuri nyt, ja luettelee aiemmat floodit.
 
 Omassa toistimessasi `filter stats` näyttää, mitä pakettisuodatin pudotti.
 `filter stats top` näyttää solmutunnusten ensimmäisen tavun niiltä, jotka

@@ -3,7 +3,7 @@
     "language": "et",
     "name": "Eesti",
     "managed_by": "community",
-    "updated": "2026-11-30"
+    "updated": "2026-12-12"
   },
   "site_tagline": {
     "value": "Võrguväline sõnumside kogu Euroopas",
@@ -22,6 +22,12 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "f31fb882"
+  },
+  "meta_title.apps": {
+    "value": "MeshCore'i rakendus Androidile, iOS-ile, arvutile ja veebi",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "609c8eb6"
   },
   "meta_title.community": {
     "value": "MeshCore'i kohalikud grupid Euroopas",
@@ -88,6 +94,30 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "feefe939"
+  },
+  "meta_title.guides-room-server": {
+    "value": "MeshCore'i room serveri seadistamine",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "61ddbf4f"
+  },
+  "meta_title.guides-without-a-repeater": {
+    "value": "MeshCore ilma repiiterita, gruppidele",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "2ff4463d"
+  },
+  "meta_title.guides-host-a-repeater": {
+    "value": "MeshCore'i repiiter sinu majal",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "9780bb5c"
+  },
+  "meta_title.found-a-repeater": {
+    "value": "Leidsid MeshCore'i repiiteri? Mis see karp on",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "2831d2f8"
   },
   "meta_title.guides-filter": {
     "value": "Pakettide filter MeshCore'i repiiteritele",
@@ -162,10 +192,10 @@
     "_source": "c9b8cb68"
   },
   "meta_title.support": {
-    "value": "Lahenda MeshCore'i probleemid",
+    "value": "MeshCore'i abi: lahenda probleem, uuri, kuidas",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "2c54394c"
+    "_seeded": "2026-12-12",
+    "_source": "647a0ffc"
   },
   "meta_title.support-no-nodes": {
     "value": "MeshCore ei näe ühtegi sõlme",
@@ -202,6 +232,36 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "c9f8e18b"
+  },
+  "meta_title.support-add-contact": {
+    "value": "Kuidas lisada MeshCore'is kontakti",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "f7c11a64"
+  },
+  "meta_title.support-private-message": {
+    "value": "Kuidas saata MeshCore'is privaatsõnumit",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "b4e9f0cd"
+  },
+  "meta_title.support-reach-repeater": {
+    "value": "Kuidas ühenduda MeshCore'i repiiteriga",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "c2efe6be"
+  },
+  "meta_title.support-manage-repeater": {
+    "value": "Kuidas seadistada MeshCore'i repiiterit eemalt",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "fc729a49"
+  },
+  "meta_title.support-change-key": {
+    "value": "Kuidas muuta oma MeshCore'i avalikku võtit",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "920c9aa7"
   },
   "site_description": {
     "value": "Kogukonna juhend MeshCore'i kohta Euroopas: alustamine, riistvara, kohalikud grupid, levikaardid ja kordusjaamad. Mittetulunduslik ja avatud lähtekoodiga.",
@@ -1505,6 +1565,12 @@
     "_seeded": "2026-11-02",
     "_source": "c205924d"
   },
+  "project_cat_network": {
+    "value": "Võrk",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1744b964"
+  },
   "project_archived": {
     "value": "Arhiveeritud",
     "_ai": true,
@@ -2291,6 +2357,18 @@
     "_seeded": "2026-11-02",
     "_source": "0eab0a7c"
   },
+  "device.heltec-meshpocket-v2.notes": {
+    "value": "Akupank, mille sees on sõlm ja mis laeb su telefoni juhtmevabalt. Sellel on GPS ja see töötab ka repiiteri või room serverina.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "03434691"
+  },
+  "device.heltec-rc52.notes": {
+    "value": "Väike plaat ilma ekraani ja akuliitmikuta. Ekraan ja GPS tulevad laiendusplaatidena.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "215ba513"
+  },
   "device.heltec-meshsolar.notes": {
     "value": "Plaat päikesepaneeliga repiitrile: võtab ühe kuni neli elementi ja 18 kuni 24 V paneeli. GPS ja ekraan on lisad.",
     "_ai": true,
@@ -2465,6 +2543,18 @@
     "_seeded": "2026-11-21",
     "_source": "5f56d266"
   },
+  "community.nl-nodenet-amsterdam.desc": {
+    "value": "Waag Futurelab ja Amsterdami linn katsetasid hädaolukordade võrku, mille 30 sõlme majutasid Amsterdami elanikud. Katseprojekt kestis detsembrist 2025 kuni maini 2026.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "f79fa147"
+  },
+  "community.nl-nodenet-rotterdam.desc": {
+    "value": "Waag Futurelab ja Rotterdami linn uurivad, kes Rotterdami piirkonnas juba võrkudega töötab ja kuidas linn saab hädaolukordade võrku toetada. Projekt kestab 2026. aasta lõpuni. Meeskonnaga saad ühendust projekti lehe kaudu.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "a967038e"
+  },
   "community.be-radio-actief.desc": {
     "value": "Belgia viki ja Discord, mille alustasid raadioamatöörid, kes tõid MeshCore'i Belgiasse 2025. aasta lõpus. See on osa laiemast raadiohobi kogukonnast.",
     "_ai": true,
@@ -2562,10 +2652,10 @@
     "_source": "d0895f3b"
   },
   "community.dk-meshcom-sonderjylland.desc": {
-    "value": "Taanikeelsed juhendid alustamise, raadioseadete ja riistvara kohta, lisaks päikesepaneeliga repiitri ehituspäevik ja reaalajas analüsaator.",
+    "value": "Taanikeelsed juhendid alustamise, raadioseadete ja riistvara kohta, koos päikesepaneeliga repiiteri ehituspäeviku ja reaalajas analüsaatoriga.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "77f2c22e"
+    "_seeded": "2026-12-12",
+    "_source": "ac280630"
   },
   "community.se-meshat.desc": {
     "value": "Rootsi kohtumispaik võrgunduse teemal foorumi, Discord-i ja Matrixi toaga. See haldab MeshCore'i MQTT ja kaarditeenuseid ning käsitleb ka teisi võrguprojekte.",
@@ -2718,10 +2808,10 @@
     "_source": "2a7d4602"
   },
   "community.de-ffnw.desc": {
-    "value": "Freifunki ühing, mis haldab alates 2013. aastast Weser-Emsi piirkonnas kogukondlikku WiFi võrku ja nüüd ka MeshCore'i repiitereid.",
+    "value": "Freifunki ühing, mis haldab alates 2013. aastast Weser-Emsi piirkonnas kogukonna WiFi-võrku ja nüüd ka MeshCore'i repiitereid.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "6fd9acc0"
+    "_seeded": "2026-12-12",
+    "_source": "2063a98b"
   },
   "community.de-meshcore-dresden.desc": {
     "value": "Rühm ehitab MeshCore'i võrku Dresdenis ja selle ümbruses, piirkonnad ja kanalid on loetletud.",
@@ -2819,6 +2909,18 @@
     "_seeded": "2026-11-30",
     "_source": "ef379b20"
   },
+  "community.de-the-maesh.desc": {
+    "value": "MeshCore'i kogukond Stuttgardi piirkonnale, mida toetab Freifunk Stuttgart. Sellel on alustusjuhend, repiiteri seaded, kanal #stuttgart ja piirkond de-bw-str.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "c22f5e0f"
+  },
+  "community.de-hessenmesh.desc": {
+    "value": "MeshCore'i võrk Hesseni liidumaale, elanikele, päästeteenistustele ja omavalitsustele, koos kanaliga #hessen.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "53406626"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Mayo krahvkonna mesh-raadio kasutajate rühm.",
     "_ai": true,
@@ -2884,6 +2986,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "5357e7fd"
+  },
+  "community.es-madmesh.desc": {
+    "value": "MeshCore'i kogukond Madridile ja Kesk-Hispaaniale, koos seadistusjuhendite, repiiteri seadete ja piirkonnaga es-centro. Selle Telegram'i grupp on kogu Hispaaniale.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "6e9fca4b"
   },
   "community.es-nomadmesh.desc": {
     "value": "Kogukonna MeshCore'i võrk Alpujarrases.",
@@ -2952,16 +3060,16 @@
     "_source": "ade9ad40"
   },
   "map.cz-analyzer-backup.desc": {
-    "value": "Teine CoreScope'i eksemplar Tšehhi võrgu jaoks, peaaegu sama paljude vaatlejatega kui põhianalüsaator. Kasuta seda, kui põhianalüsaator ei tööta.",
+    "value": "Tšehhi võrgu teine CoreScope'i eksemplar, umbes sama paljude vaatlejatega kui põhianalüsaator. Kasuta seda, kui põhianalüsaator ei tööta.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "f789aae5"
+    "_seeded": "2026-12-12",
+    "_source": "9e4cf33d"
   },
   "map.cz-rfa-corescope.desc": {
     "value": "Väike CoreScope'i eksemplar mõne vaatlejaga ühes Tšehhi osas. Tšehhi kogukond nimetab seda varuanalüsaatoriks.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "246c8232"
+    "_seeded": "2026-12-12",
+    "_source": "3e7e375c"
   },
   "map.cz-live-map.desc": {
     "value": "Tšehhi võrgu reaalajas kaart, mis joonistab iga saabuva paketi marsruudi, koos sõlmede aktiivsuse, statistika ja otsenähtavusega.",
@@ -3212,8 +3320,8 @@
   "project.meshcore-regions.desc": {
     "value": "Kogukonna muudetav JSON-kataloog MeshCore'i piirkonnakoodidest, mida kasutatakse üle maailma.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "ea403726"
+    "_seeded": "2026-12-12",
+    "_source": "3e57d205"
   },
   "project.zephcore.desc": {
     "value": "MeshCore'i port Arduinolt Zephyri reaalajaoperatsioonisüsteemile.",
@@ -3456,10 +3564,10 @@
     "_source": "e955c5f7"
   },
   "project.local-meshcore-analyzer.desc": {
-    "value": "Windowsi tööriist, mis ühendub sinu companion-raadioga ja näitab, kui palju liiklust sinu lähedal olevad repiitrid edastavad, piirkonna, sõnumitüübi ja kanali kaupa. See leiab ka ringlevad paketid ja joonistab teekonnad kaardile. Pakettide andmed jäävad sinu arvutisse. Tasuta isiklikuks, mitteäriliseks kasutuseks.",
+    "value": "Windowsi ja Linuxi tööriist, mis ühendub sinu companion-raadioga ja näitab, kui palju liiklust su lähedal olevad repiiterid edastavad. Ta jaotab selle piirkonna, sõnumitüübi ja kanali järgi. Samuti leiab ta ringlevad paketid ja joonistab teekonnad kaardile. Pakettide andmed jäävad sinu arvutisse. Tasuta isiklikuks, mitteäriliseks kasutuseks.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "22799ea6"
+    "_seeded": "2026-12-12",
+    "_source": "3136dddf"
   },
   "project.lusofw.desc": {
     "value": "MeshCore'i püsivara Portugali kogukonnalt, mida kasutatakse ka Brasiilias ja Galiitsias. See põhineb tavalisel MeshCore'il ja jääb sellega ühilduvaks, Portugali vaikeseadetega, näiteks piirkonnad määratakse sõlme asukoha järgi.",
@@ -3473,11 +3581,23 @@
     "_seeded": "2026-11-30",
     "_source": "e451f2ca"
   },
-  "project.meshcore-ninja.desc": {
-    "value": "MeshCore'i ökosüsteemi kataloog: piirkondlikud võrgud koos raadioseadetega, seadmed, püsivara versioonid ja tarkvara. Seal on ka 3D-prinditavad korpused ja repiitri käskude loend.",
+  "project.dtis.desc": {
+    "value": "30 MeshCore'i repiitrist koosnev võrk üle Hollandi, 10 kuni 208 m kõrgusel ülikoolides, kõrgkoolides ja teiste partnerite juures. SkyLab paigaldab need SURF-i toel.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "7b521ff1"
+    "_seeded": "2026-12-12",
+    "_source": "18c5b4fe"
+  },
+  "project.meshcore-ninja.desc": {
+    "value": "MeshCore'i ökosüsteemi kataloog: piirkondlikud võrgud koos raadioseadetega, seadmed, püsivara versioonid ja tarkvara. Seal on ka 3D-prinditavad korpused ja repiiteri käskude loend.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "7eca93b2"
+  },
+  "project.meshcore-fuota.desc": {
+    "value": "Uuendab MeshCore'i repiiterite püsivara üle LoRa, võrgu enda kaudu. Uuendus liigub paigana koos allkirjastatud manifestiga. Repiiter läheb tagasi vanale püsivarale, kui uus kukub testkäivitusel 3 korda läbi. Põhineb MeshCore 1.18.0-l.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "3d638ad5"
   },
   "guides_group_start": {
     "value": "Sinu esimene sõlm",
@@ -3576,10 +3696,10 @@
     "_source": "33ec7ac8"
   },
   "guides_card_resilient_desc": {
-    "value": "Midagi häirib võrku sinu lähedal? Uuri välja, mis see on, ja lülita repiiteril sisse seade, mis selle peatab.",
+    "value": "Kas miski segab su lähedal võrku? Uuri välja, mis see on, ja lülita oma repiiteril sisse seade, mis selle peatab.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "a0476ea5"
+    "_seeded": "2026-12-12",
+    "_source": "8a371928"
   },
   "guides_card_filter_title": {
     "value": "Pakettide filter",
@@ -3624,10 +3744,10 @@
     "_source": "a13cc6cb"
   },
   "guides_card_cli_desc": {
-    "value": "Repiiteri käsud, igaühe juures selgitus, mida see teeb.",
+    "value": "Repiiteri käsud, igaühe juures see, mida ta teeb.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "977f43d6"
+    "_seeded": "2026-12-12",
+    "_source": "a58dd107"
   },
   "firmware_card_flasher_title": {
     "value": "Laadi püsivara",
@@ -3713,6 +3833,18 @@
     "_seeded": "2026-11-02",
     "_source": "8877399e"
   },
+  "area_change_de_hh_regions": {
+    "value": "Lisa piirkonnad, mida su repiiter teenindab: HanseMesh, Hamburg ja Põhja-Saksamaa. Jäta de välja, sest Hamburgi repiiterid blokeerivad selle.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "0b747464"
+  },
+  "area_change_de_mv_mse_regions": {
+    "value": "Lisa piirkonnad, mida su repiiter teenindab: Saksamaa, selle sees Mecklenburg-Vorpommern ning selle sees nii Mecklenburgische Seenplatte kui ka sinu linn.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "8d1a3ff5"
+  },
   "area_change_de_mv_regions": {
     "value": "Lisa piirkonnad, mida su repiiter teenindab, igaüks eelmise sees: Europe, Germany, Mecklenburg-Vorpommern ja sinu linn.",
     "_ai": true,
@@ -3761,11 +3893,95 @@
     "_seeded": "2026-11-02",
     "_source": "4e3414d1"
   },
+  "area_change_es_centro_regions": {
+    "value": "Lisa Hispaania ja selle sees Kesk-Hispaania (es-centro). Kesk-Hispaaniast saab vaikepiirkond.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "55ad5014"
+  },
+  "area_change_path_hash_3": {
+    "value": "Kasuta 3-baidist teekonna räsi: see eristab 256 asemel 16,7 miljonit repiiterit.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "bfbf7981"
+  },
+  "area_change_es_centro_max": {
+    "value": "Lõpeta üleujutuspakettide edastamine pärast 10 hüpet. Püsivara vaikeväärtus on 64.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1c86cfed"
+  },
+  "area_change_es_centro_max_advert": {
+    "value": "Lase kuulutustel liikuda kõige rohkem 8 hüpet, nagu püsivara vaikimisi lubab. MadMesh lubab rohkem kui 3 hüpet, mida see leht igale repiiterile soovitab.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "65313e39"
+  },
+  "area_change_es_centro_max_unscoped": {
+    "value": "Lõpeta piirkonnata pakettide edastamine pärast 10 hüpet. MadMesh lubab rohkem kui 1 hüppe, mida see leht igale repiiterile soovitab.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "43fe4b9f"
+  },
+  "area_change_zero_hop_off": {
+    "value": "Lülita välja kuulutus, mida kuulevad ainult su otsesed naabrid.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "50df9ac7"
+  },
+  "area_change_flood_advert_24": {
+    "value": "Saada oma üleujutuskuulutus iga 24 tunni järel.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "6b7bd03e"
+  },
+  "area_change_es_centro_companion_region": {
+    "value": "Määra vaikepiirkonnaks (Default Region Scope) es-centro. Anna avalikule kanalile piirkond es.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "10e07232"
+  },
+  "area_change_companion_path_hash_3": {
+    "value": "Määra teekonna räsi vaikesuuruseks 3 baiti.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "523d4b4b"
+  },
   "area_preset": {
     "value": "Raadio eelseadistus",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "6fd605ec"
+  },
+  "area_note_es_centro": {
+    "value": "Comunidad de Madridile ning Castilla-La Mancha ja Castilla y Leóni osadele Sierra de Guadarrama ja Montes de Toledo vahel. Kohalik grupp valis es-centro vaikepiirkonnaks alates 1. detsembrist 2026.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "97deda71"
+  },
+  "area_note_de_hh": {
+    "value": "Hamburg ja selle ümbrus kasutavad SF7 alates 6. detsembrist 2026. Rakenduses pole Hamburgi eelseadistust, nii et vali Netherlands: sellel on samad väärtused. Nõrgal ühendusel võid CR5 asemel kasutada CR8.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1bf184a8"
+  },
+  "area_note_de_mv_mse": {
+    "value": "MSEmesh Mecklenburgische Seenplatte maakonnas kasutab EU/UK (Narrow) muutmata kujul, ehk SF8. Ülejäänud Mecklenburg-Vorpommern kasutab SF9.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "9627680c"
+  },
+  "area_note_de_mv": {
+    "value": "Mecklenburg-Vorpommern kasutab SF9 alates 1. detsembrist 2026, sest selle repiitereid on vähe ja need on kaugel üksteisest. Rakenduses pole selle jaoks eelseadistust. Vali EU/UK (Narrow) ja määra spreading factor käsitsi 9-ks.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "4e5d9cea"
+  },
+  "area_radio_preset_value": {
+    "value": "eelseadistus: {value}",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1095bf6d"
   },
   "area_note_pt_bridges": {
     "value": "Portugalis kasutatakse mõlemat eelseadistust ja sillad kannavad kogu MeshCore'i liikluse nende vahel. Portugal 433 jaoks on vaja 433 MHz raadioga plaati.",
@@ -4283,6 +4499,12 @@
     "_seeded": "2026-11-02",
     "_source": "3f05bbfc"
   },
+  "regions_body_flat": {
+    "value": "Piirkond on ala kood. Anna oma repiiterile piirkonnad, kus see asub. Ta edastab sõnumeid kõigi nende jaoks.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "70e3951a"
+  },
   "regions_map_body": {
     "value": "Kasutatavad koodid erinevad piirkonniti. Kaart näitab piirkondi, mida sinu ümber olevad repiiterid kasutavad: kasuta samu mis naabrid, muidu loobub su repiiter nende sõnumitest.",
     "_ai": true,
@@ -4628,8 +4850,20 @@
   "cli_build_wifi": {
     "value": "WiFi",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-12",
+    "_source": "337253f2"
+  },
+  "cli_build_screen": {
+    "value": "ekraan",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "bdbecfbb"
+  },
+  "cli_build_buzzer": {
+    "value": "sumisti",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "d17d5784"
   },
   "cli_group_operational": {
     "value": "Taaskäivitus, lähtestamine ja uuendamine",
@@ -4724,8 +4958,14 @@
   "cli_group_wifi": {
     "value": "WiFi",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-12",
+    "_source": "337253f2"
+  },
+  "cli_group_screen": {
+    "value": "Ekraan ja sumisti",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "ca1e26ba"
   },
   "cmd_reboot_desc": {
     "value": "Taaskäivitab sõlme kohe ja sõlm ei saada sulle vastust. Kasuta seda seadete jaoks, mis hakkavad kehtima alles pärast taaskäivitust.",
@@ -4758,10 +4998,10 @@
     "_source": "39198623"
   },
   "cmd_start_ota_desc": {
-    "value": "Käivitab püsivara uuenduse õhu kaudu ESP32 ja nRF52 plaatidel, mis seda toetavad. ESP32 avab WiFi pääsupunkti, nRF52 käivitab Bluetooth-uuenduse.",
+    "value": "Käivitab püsivara juhtmevaba uuenduse ESP32 ja nRF52 plaatidel, mis seda toetavad. ESP32 avab WiFi pääsupunkti, nRF52 käivitab Bluetooth-uuenduse.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "69bd5985"
+    "_seeded": "2026-12-12",
+    "_source": "fc015cac"
   },
   "cmd_erase_desc": {
     "value": "Kustutab sõlme failisüsteemi koos seadete ja identiteediga, ainult jadaühenduse kaudu. Kasuta seda tehaseseadete taastamiseks, sest seda ei saa tagasi võtta.",
@@ -4780,6 +5020,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "21526c3a"
+  },
+  "cmd_advert_loc_desc": {
+    "value": "Valib kuulutuste asukoha: puudub, GPS-i reaalajas asukoht (share) või salvestatud lat ja lon (prefs). See on sama seade mis gps advert ja töötab ka ilma GPS-ita sõlmel.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "927622d2"
   },
   "cmd_advert_zerohop_desc": {
     "value": "Saadab kuulutuse ainult otsenaabritele ja ükski repiiter seda edasi ei saada. Kasuta seda sõlme lähikonnas teatamiseks, ilma kogu võrku koormamata.",
@@ -5093,6 +5339,12 @@
     "_seeded": "2026-11-02",
     "_source": "67348593"
   },
+  "cmd_ro_password_desc": {
+    "value": "Määrab parooli, millega inimesed saavad sisse logida ainult lugemisõigusega. Jäta parool ära, et lugemisõigusega sisselogimised välja lülitada.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "807e8fe1"
+  },
   "cmd_owner_info_desc": {
     "value": "Määrab kontaktteksti, mida teised saavad sõlmelt küsida, näiteks sinu nime. Sisesta märk | kohta, kust tahad uut rida alustada.",
     "_ai": true,
@@ -5196,10 +5448,10 @@
     "_source": "b8156296"
   },
   "cmd_gps_desc": {
-    "value": "Näitab, kas GPS on sees, kas sellel on asukohaparand ja mitut satelliiti see näeb. Kujud on ja off lülitavad GPS-i ja salvestavad valiku.",
+    "value": "Näitab, kas GPS on sees, kui vana on selle viimane asukohamäärang ja mitu satelliiti sellel oli. Vormid on ja off lülitavad GPS-i ning salvestavad valiku.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6b7484f4"
+    "_seeded": "2026-12-12",
+    "_source": "455da595"
   },
   "cmd_gps_diag_desc": {
     "value": "Näitab, kas GPS on sisse lülitatud, mitut satelliiti see näeb ja kas sellel on asukohaparand. Kasuta seda, kui sõlm asukohta ei saa.",
@@ -5224,6 +5476,36 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "e7bb3d85"
+  },
+  "cmd_gps_fix_desc": {
+    "value": "Näitab viimase GPS-i asukohamäärangu asukohta, selle satelliite ja vanust. Määrangu puudumisel näitab see, kui kaua GPS on otsinud.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "5d53a5ec"
+  },
+  "cmd_gps_once_desc": {
+    "value": "Teeb kohe ühe asukohamäärangu. Väljalülitatud GPS lülitub selleks sisse ja pärast uuesti välja. Lisa -s, et seada ka kell GPS-i aja järgi.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "ddcd693c"
+  },
+  "cmd_gps_period_desc": {
+    "value": "Määrab, kui kaua GPS määrangute vahel energia säästmiseks magab; 0 korral jääb see sisse. Perioodi määramine lülitab ka GPS-i sisse.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1ee5e4b4"
+  },
+  "cmd_gps_firstfix_desc": {
+    "value": "Määrab, kui kaua GPS võib esimest määrangut otsida, enne kui jääb järgmise perioodini magama. 0 korral otsib see, kuni leiab.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "388ce6f2"
+  },
+  "cmd_gps_fix_stats_desc": {
+    "value": "Näitab, kui kaua GPS vajas pärast käivitust viimase määrangu jaoks, ja seni pikimat aega. See loeb ka järjestikuseid käivitusi määranguga ja ilma.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "6010c825"
   },
   "cmd_sensor_list_desc": {
     "value": "Loetleb anduribaasi haldaja kohandatud seaded koos nende väärtustega. Pikk loend lõpeb indeksiga, millest saad jätkata.",
@@ -5276,8 +5558,8 @@
   "cmd_bridge_channel_desc": {
     "value": "Määrab WiFi kanali, mida ESP-NOW sild oma ühenduseks kasutab. Iga sild, mis selle sillaga suhtleb, vajab sama kanalit.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "924d978f"
+    "_seeded": "2026-12-12",
+    "_source": "fa096806"
   },
   "cmd_bridge_secret_desc": {
     "value": "Määrab jagatud saladuse, mis krüpteerib ESP-NOW silla paketid. Kasuta sama saladust igal sillal, mis selle sillaga suhtleb.",
@@ -5297,41 +5579,113 @@
     "_seeded": "2026-11-02",
     "_source": "82dc0ee0"
   },
-  "cmd_tz_offset_desc": {
-    "value": "Määrab sinu ajavööndi täistundides UTC-st. Kaasseade kasutab seda oma ekraanil oleva kella jaoks.",
+  "cmd_ble_name_desc": {
+    "value": "Määrab Bluetooth-nime, mida su telefon sidumisel pärast taaskäivitust näeb. Jäta nimi ära, et minna tagasi kujule MeshCore- ja sõlme nimi.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "d2a9942a"
+    "_seeded": "2026-12-12",
+    "_source": "a82d4f85"
+  },
+  "cmd_tz_offset_desc": {
+    "value": "Määrab su ajavööndi tundides UTC suhtes, näiteks 1 või 5.5. Companion kasutab seda oma ekraanil oleva kella jaoks.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "ba9e5a1e"
   },
   "cmd_wifi_ssid_desc": {
-    "value": "Näitab või määrab WiFi võrgu nime, millega kaasseade liitub. Määra ka wifi.pwd ja taaskäivita ühendumiseks.",
+    "value": "Näitab või määrab WiFi-võrgu nime, millega companion liitub. Määra ka wifi.pwd ja taaskäivita, et ühenduda.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6e53eb6a"
+    "_seeded": "2026-12-12",
+    "_source": "0191acaf"
   },
   "cmd_wifi_pwd_desc": {
-    "value": "Näitab või määrab WiFi võrgu parooli; rakendamiseks taaskäivita. Kontakt, kellel lubad käske saata, saab seda samuti lugeda.",
+    "value": "Näitab või määrab WiFi-võrgu parooli. Taaskäivita, et see rakendada. Kontakt, kellel lubad käske saata, saab seda samuti lugeda.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "15b5453a"
+    "_seeded": "2026-12-12",
+    "_source": "7f2ba41d"
   },
   "cmd_wifi_enabled_desc": {
-    "value": "Lülitab pärast taaskäivitust WiFi sisse väärtusega 1 või välja väärtusega 0. Ilma võrgu nimeta kaasseade WiFi-t ei käivita.",
+    "value": "Lülitab pärast taaskäivitust WiFi sisse väärtusega 1 või välja väärtusega 0. Ilma võrgu nimeta ei käivita companion WiFi-t.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "7dbbf8f1"
+    "_seeded": "2026-12-12",
+    "_source": "119b49e7"
   },
   "cmd_wifi_clear_desc": {
-    "value": "Eemaldab kaasseadmest WiFi võrgu nime ja parooli. Muudatuse rakendamiseks taaskäivita.",
+    "value": "Eemaldab companionist WiFi-võrgu nime ja parooli. Taaskäivita, et muudatus rakendada.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "29938727"
+    "_seeded": "2026-12-12",
+    "_source": "1b68ba6d"
   },
   "cmd_wifi_status_desc": {
-    "value": "Näitab, kas kaasseade on WiFi-ga ühendatud, ja selle IP-aadressi sinu võrgus. Kaasseade võtab sellel aadressil, pordis 5000, vastu rakenduse ühendusi.",
+    "value": "Näitab, kas companion on WiFi-ga ühendatud, ja selle IP-aadressi sinu võrgus. Companion võtab sellel aadressil, pordis 5000, vastu rakenduse ühendusi.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "38894245"
+    "_seeded": "2026-12-12",
+    "_source": "96529ac0"
+  },
+  "cmd_buzzer_desc": {
+    "value": "Lülitab companioni sumisti sisse või välja. See on sama seade mis plaadi ekraanil olev sumisti lüliti.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "14db9bb6"
+  },
+  "cmd_ui_show_clock_desc": {
+    "value": "Näitab companioni ekraanil kella. Määra enne oma ajavöönd käsuga tz.offset.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "323d607b"
+  },
+  "cmd_ui_auto_off_delay_desc": {
+    "value": "Määrab, mitme sekundi pärast ekraan välja lülitub. 0 korral jääb ekraan sisse.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "343053d7"
+  },
+  "cmd_ui_auto_off_blank_desc": {
+    "value": "Tühjendab väljalülitumisel e-ink ekraani ja paneb selle kontrolleri magama. 0 korral jääb viimane pilt alles, aku kohal unesümbol.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "c64b5004"
+  },
+  "cmd_ui_auto_off_keep_msgs_desc": {
+    "value": "Jätab väljalülitumisel e-ink ekraanile sõnumi eelvaate. See mõjub ainult siis, kui ui.auto_off_blank on 1.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "be6e778c"
+  },
+  "cmd_ui_max_partial_desc": {
+    "value": "Määrab, mitme osalise värskenduse järel joonistab e-ink ekraan kõik uuesti. Kasuta seda, kui pilt rebeneb tihti; see rakendub ekraani järgmisel ärkamisel.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1db89446"
+  },
+  "cmd_ui_backlight_delay_desc": {
+    "value": "Määrab, mitu sekundit taustvalgus pärast süttimist põleb. Kasuta -1, et hoida see sees, ja -2, et hoida see väljas.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "69a4723a"
+  },
+  "cmd_ui_backlight_on_keys_desc": {
+    "value": "Lülitab taustvalguse sisse, kui vajutad klahvi. Taustvalguse nupuga plaadil on algväärtus 0.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "45d6198c"
+  },
+  "cmd_ui_backlight_on_msgs_desc": {
+    "value": "Lülitab taustvalguse sisse, kui saabub sõnum.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "936b5c91"
+  },
+  "cmd_ui_nd_name_desc": {
+    "value": "Näitab sõlmede avastamise ekraanil nimesid; 0 korral näitab see iga avaliku võtme algust. Nimedega ei mahu ekraanile alati mõlemad signaaliväärtused.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "67f2cc00"
+  },
+  "cmd_ui_gps_action_desc": {
+    "value": "Valib, mida ekraanil olev GPS-klahv teeb: toggle lülitab GPS-i sisse ja välja, once teeb ühe määrangu. GPS-lülitiga plaadil on algväärtus once.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "d4c1db5f"
   },
   "keygen_find_title": {
     "value": "1. Leia vaba prefiks",
@@ -5556,16 +5910,40 @@
     "_source": "2b7ffced"
   },
   "guides_card_support_title": {
-    "value": "Lahenda probleem",
+    "value": "Abi",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-12",
+    "_source": "b79cac92"
   },
   "guides_card_support_desc": {
-    "value": "Sõlmi pole, sõnumid kaovad, Bluetooth, kaart või flasher: põhjus ja lahendus.",
+    "value": "Lahenda probleem, näiteks sõlmede puudumine või kaotsi läinud sõnumid. Või uuri, kuidas lisada kontakti või jõuda repiiterini.",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "23c9d6dc"
+    "_seeded": "2026-12-12",
+    "_source": "cb5d84b0"
+  },
+  "guides_card_room_server_title": {
+    "value": "Seadista room server",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "f009824a"
+  },
+  "guides_card_room_server_desc": {
+    "value": "Sinu piirkonna teadetetahvel: inimesed, kes olid levist väljas, saavad kätte postitused, mis neil vahele jäid.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "e572565b"
+  },
+  "guides_card_without_a_repeater_title": {
+    "value": "Sõnumid ilma repiiterita",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "89263373"
+  },
+  "guides_card_without_a_repeater_desc": {
+    "value": "Grupile matkal, paadis või festivaliplatsil: mis töötab otseses levis ja kuidas jõuda kaugemale.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "59e5bc68"
   },
   "ch_count_one": {
     "value": "1 kanal kuuldud riigis {country}.",
@@ -6005,6 +6383,48 @@
     "_seeded": "2026-11-02",
     "_source": "8bc96136"
   },
+  "release.v1-19-0.1": {
+    "value": "Repiiter või andur saab käsuga set ro.password lugemisõiguse parooli. Admini, külalise ja lugemisõiguse paroolid peavad nüüd üksteisest erinema.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "843357ec"
+  },
+  "release.v1-19-0.2": {
+    "value": "GPS saab energiat säästa: gps period äratab selle kindla intervalliga ja gps once teeb ühe määrangu. Ka companion võtab GPS-käske vastu.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "576d9177"
+  },
+  "release.v1-19-0.3": {
+    "value": "Companion saab käsud oma Bluetooth-nime, sumisti, akunäidu ja ekraaniseadete jaoks.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "5a460e45"
+  },
+  "release.v1-19-0.4": {
+    "value": "Repiiter saadab oma andurinäidud kõigile, kes need tellivad, nagu andur juba tegi. Andur saab ka teatada, et see liikus.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "51695515"
+  },
+  "release.v1-19-0.5": {
+    "value": "Ekraaniga companion saab väikestele ekraanidele sobiva kella ja juhtkangi luku menüü topeltvajutusega. Enne GPS-i määrangut ei näita see koordinaate.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "27d5a496"
+  },
+  "release.v1-19-0.6": {
+    "value": "Uued plaadid: Heltec MeshPocket V2 ja RC52, DFRobot LoRaWAN ESP32-S3 ja Raspberry Pi Pico 2 W.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "0254b8d1"
+  },
+  "release.v1-19-0.7": {
+    "value": "Parandatud: USB serial Xiao ESP32-S3 Wio plaadil ja kellakiip Thinknode M6-l. Admin ei kaota enam ligipääsu, kui sõlmel on maksimaalne arv admine.",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "585dde22"
+  },
   "release.v1-18-0.1": {
     "value": "Sinu kaasseade saab käsurea: ava rakenduses Command Line, versioon 1.50 või uuem. Kontakt, kellele annad Remote CLI õiguse, saab sellele üle võrgu käske saata.",
     "_ai": true,
@@ -6036,10 +6456,10 @@
     "_source": "1355f413"
   },
   "release.v1-18-0.6": {
-    "value": "Bluetooth-kaasseadme püsivara toetab mitmel plaadil ka WiFi-t, nende seas Heltec, Wireless Paper, RAK ja Xiao S3; seadista see rakenduses.",
+    "value": "Bluetoothi companion-püsivara toetab mitmel plaadil ka WiFi-t, nende seas Heltec, Wireless Paper, RAK ja Xiao S3; seadista see rakenduses.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "0d070c73"
+    "_seeded": "2026-12-12",
+    "_source": "b8c6f1bf"
   },
   "release.v1-17-1.1": {
     "value": "Välise võimendiga plaatidel salvestub vastuvõtu võimenduse seade nüüd. Kontrolli pärast uuendamist oma repiiteril väärtusi radio.fem.rxgain ja radio.rxgain.",
@@ -6756,16 +7176,28 @@
     "_source": "e6dbc0b0"
   },
   "menu_support": {
-    "value": "Lahenda probleem",
+    "value": "Abi",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-12",
+    "_source": "b79cac92"
   },
   "menu_support_sub": {
-    "value": "Põhjus ja lahendus iga probleemi kohta",
+    "value": "Lahenda probleem või uuri, kuidas",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "a2b02b6f"
+    "_seeded": "2026-12-12",
+    "_source": "453411a2"
+  },
+  "menu_apps": {
+    "value": "MeshCore'i rakendused",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "1fea7973"
+  },
+  "menu_apps_sub": {
+    "value": "Telefonile, arvutile või brauserile",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "b553bccc"
   },
   "menu_fw_console": {
     "value": "Jadakonsool",
@@ -6910,6 +7342,30 @@
     "_ai": true,
     "_seeded": "2026-11-21",
     "_source": "29c34a2e"
+  },
+  "menu_guide_room_server": {
+    "value": "Room server",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "68b91cc5"
+  },
+  "menu_guide_room_server_sub": {
+    "value": "Sinu piirkonna teadetetahvel",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "bf7976fe"
+  },
+  "menu_guide_without_repeater": {
+    "value": "Ilma repiiterita",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "e35bef65"
+  },
+  "menu_guide_without_repeater_sub": {
+    "value": "Grupiga matkal või paadis",
+    "_ai": true,
+    "_seeded": "2026-12-12",
+    "_source": "fbb03002"
   },
   "menu_guide_resilient": {
     "value": "Tee võrk vastupidavaks",

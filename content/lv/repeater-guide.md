@@ -6,42 +6,45 @@ eyebrow: 868 MHz · līdz 500 mW · bez licences
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd42ee2ac'
-  seeded: '2026-11-21'
+  source_hash: '3c01776d'
+  seeded: '2026-12-13'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['05ee477a', '938c518c', '824ab38e', '662ea23c', '70faf508', 'b9991666', '69d7162f', 'bf712994', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['20ac0371', 'ed2b1adf', '432543ee', '7af42c89', 'd0f7543a', '9ef3580f', '3476aef7', '1bab7bec', 'bbea9a0c', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '957ae975', '98874949', '96d1ebad', 'dbd9fa1f', 'aa06d32b', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', 'e7f16724', 'd2e34ff0', 'bb195cfc', '90338c64', '2b1d995b', '992bed82', '62eb1543', '210f1b66', 'e817b1f7', '63f961dc', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', 'f5cfb426', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', '8aac2b33', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '684c9f4f', 'ede40fa5', 'b295580f', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
-Tīkls balstās uz retranslatoriem. Companion ierīces ir radio, no kuriem tu sūti ziņas, un tās ziņas tālāk nepārsūta. Tāpēc bez retranslatoriem tu sasniedz tikai tos, kas ir tiešā darbības rādiusā. Pareizi novietots retranslators paplašina tīklu visiem apkārtējiem. Šis ceļvedis atbilst MeshCore programmaparatūras versijai v1.18.0.
+Retranslatori uztur mesh tīklu. Companion ierīces ir radioierīces, no kurām tu sūti ziņas. Tās ziņas tālāk nepārsūta, tāpēc bez retranslatoriem tu sasniedz tikai cilvēkus tiešā darbības zonā. Retranslators pareizajā vietā paplašina mesh tīklu visiem apkārtējiem. Šī rokasgrāmata balstās uz MeshCore programmaparatūras versiju 1.19.0.
 
 Pirms sāc, parunā ar savu [vietējo grupu](/community/). Tās dalībnieki zina, kur trūkst pārklājuma, [kuru priekšiestatījumu izmanto tavā apkaimē](/guides/settings/) un kā nosaukt retranslatorus. Apskati [pārklājuma kartēs](/map/), kādi retranslatori ir tev tuvumā, un sasveicinies publiskajos vai vietējos [kanālos](/guides/channels/).
 
 ## Vai tev tāds vajadzīgs? {#need}
 
-Retranslators pārsūta katru dzirdēto flood ziņu, un visi darbības rādiusā esošie retranslatori dala vienu un to pašu ētera laiku. Ja tīkls tevi jau sasniedz, vēl viens retranslators palielina datplūsmu, nevis pārklājumu. Var pietikt ar companion ierīci, ko novieto augstu, pie bēniņu loga vai uz balkona.
+Retranslators pārsūta tālāk katru flood ziņu, ko tas dzird. Visi retranslatori uztveršanas zonā dala vienu un to pašu ētera laiku. Ja mesh tīkls tevi jau sasniedz, vēl viens retranslators palielina datplūsmu, nevis pārklājumu. Tev var pietikt ar companion ierīci, kas novietota augstu: pie bēniņu loga vai uz balkona.
 
 Uzstādi retranslatoru tur, kur trūkst pārklājuma:
 
 - [pārklājuma kartēs](/map/) tev tuvumā nav neviena retranslatora vai ir tikai tādi, kurus tava companion ierīce nedzird;
 - tava vietējā grupa saka, ka apkaimei tāds vajadzīgs.
 
+Karte rāda, kur atrodas retranslatori, bet ne to, vai tava companion ierīce tos sasniedz.
+Pirms izlem, pārbaudi to:
+
+- **Atrodi tuvējos mezglus.** Šis MeshCore lietotnes rīks lūdz atbildēt retranslatorus, kas ir tiešā sasniedzamībā. Tas parāda, cik labi katrs no tiem tevi dzird. Tavai companion ierīcei vajag programmaparatūru 1.10.0 vai jaunāku.
+- **Apstaigā apkārtni.** Ņem companion ierīci līdzi pa apkārtni, pingo retranslatorus un sūti testa ziņas. Kur tās vairs netiek cauri, tur trūkst pārklājuma.
+- **Izseko testa ziņu.** Nosūti ziņu kanālā un atrodi to [analizatorā](/map/). Tur redzams, kuri retranslatori ziņu pārsūtīja tālāk.
+
+Noslogotā apkaimē tavs retranslators dzird daudzus citus. Tad var pietikt ar mazāku
+[raidīšanas jaudu](#erp), un tā tavs retranslators nerada papildu datplūsmu tālākos apgabalos.
+
 ## Izvēlies vietu {#site}
 
 Augstums ir svarīgāks par jaudu. LoRa signāls 868 MHz joslā vislabāk izplatās pa brīvu redzamības līniju. Pakalni, ēkas un blīvi koki atņem daudz vairāk darbības rādiusa, nekā atgūst daži papildu milivati.
 
-- **Izvēlies augstu vietu.** Jumts, masts, augsta ēka vai pakalns aptver daudz lielāku zonu
-  nekā palodze. Palīdz pat daži metri virs apkārtējiem jumtiem.
-- **Turi antenu brīvā vietā.** Uzstādi to virs jumta malām, tālāk no
-  metāla, notekcaurulēm un citām antenām.
-- **Pārbaudi redzamību.** Tādi rīki kā [HeyWhatsThat](https://www.heywhatsthat.com/)
-  rāda, kas no konkrētās vietas ir redzams. MeshCore lietotne
-  [aprēķina, ko tur novietots retranslators var sasniegt](#check-site).
-- **Atstāj brīvu telpu.** Radio ceļam vajag brīvu telpu ap tiešo līniju,
-  ne tikai pašu līniju. 868 MHz joslā šī telpa ir aptuveni 20 m ap
-  5 km ceļa vidu. 20 km ceļam tā ir aptuveni 40 m.
-- **Lūdz atļauju.** Saņem īpašnieka piekrišanu jumtam vai mastam un
-  vienojies, kā tu piekļūsi retranslatoram apkopei.
+- **Izvēlies augstu vietu.** Jumts, masts, augsta ēka vai pakalns aptver daudz lielāku apgabalu nekā palodze. Palīdz pat daži metri virs apkārtējiem jumtiem. Piemērus atradīsi [DTIS izmantotajās vietās](https://www.dtis.io/locaties) Nīderlandē: 30 retranslatori 10 līdz 208 m augstumā. Drentē retranslators atrodas uz [Hogersmildes TV torņa](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/).
+- **Novieto antenu atklātā vietā.** Uzstādi to virs jumta malām, tālāk no metāla, notekcaurulēm un citām antenām.
+- **Pārbaudi redzamību.** Tādi rīki kā [HeyWhatsThat](https://www.heywhatsthat.com/) rāda, kas no konkrētās vietas ir redzams. MeshCore lietotne [aprēķina, ko retranslators tajā vietā var sasniegt](#check-site).
+- **Atstāj brīvu telpu.** Radio ceļam vajag brīvu telpu ap tiešo līniju, ne tikai pašu līniju. 868 MHz frekvencē šī telpa ir aptuveni 20 m ap 5 km ceļa vidu. Uz 20 km ceļa tā ir aptuveni 40 m.
+- **Palūdz atļauju.** Saņem īpašnieka piekrišanu jumta vai masta izmantošanai un vienojies, kā piekļūsi retranslatoram apkopei. Nosūti īpašniekam rakstu [Retranslators uz tavas ēkas](/guides/host-a-repeater/). Tas atbild uz īpašnieka jautājumiem, un tajā ir īsa parakstāma vienošanās.
 
 ### Pārbaudi vietu lietotnē {#check-site}
 
@@ -57,7 +60,9 @@ Datorā rīka izvēlnē izvēlies **Add Point** un ievadi koordinātas.
 
 Abi rīki pēc noklusējuma pieņem, ka antena tavā vietā ir 5 m augstumā, tāpēc rīka iestatījumos norādi plānoto augstumu. Antenna Coverage pēc noklusējuma pieņem, ka uztverošā antena ir 1 m augstumā. Ja radio nav pievienots, Line of Sight pēc noklusējuma izmanto 915 MHz: šī rīka iestatījumos norādi sava [priekšiestatījuma](/guides/settings/) frekvenci.
 
-Rīki rēķina pēc augstuma datiem un tavu radio nepārbauda. Kokus un jaunas ēkas pārbaudi pats, tad aiznes companion ierīci uz šo vietu un paskaties, kurus retranslatorus tā dzird.
+Rīki rēķina pēc augstuma datiem un tavu radio nepārbauda. Kokus un
+jaunas ēkas pārbaudi pats, tad aiznes companion ierīci uz vietu un paskaties, kurus
+retranslatorus tā dzird.
 
 ![Line of Sight MeshCore lietotnē: zeme starp 2 punktiem un telpa, kas signālam vajadzīga virs tās](/media/guides/line-of-sight.webp)
 
@@ -65,11 +70,27 @@ Rīki rēķina pēc augstuma datiem un tavu radio nepārbauda. Kokus un jaunas �
 
 ## Aparatūra {#hardware}
 
-- **Plate.** Izvēlies nRF52 plati ar mazu enerģijas patēriņu, piemēram, [Heltec T114](/devices/), RAK WisBlock vai SenseCAP Solar Node. ESP32 plates patērē vairāk enerģijas (ierīču lapā tām ir atzīme High), tāpēc tās ir grūti darbināt ar saules enerģiju.
-- **Antena.** Izmanto 868 MHz joslai paredzētu antenu un uzstādi to vertikāli. [Antenu ceļvedī](/guides/antenna/) atradīsi informāciju par veidiem, savienotājiem, kabeļiem un stiprināšanu. Antenas pastiprinājums ieskaitās likumā noteiktajā jaudas ierobežojumā; skati sadaļu [Juridiskie ierobežojumi](#legal).
-- **Kabelis.** Lieto īsu koaksiālo kabeli vai kabeli ar maziem zudumiem. 868 MHz joslā daži metri plāna kabeļa var atņemt pusi jaudas.
-- **Korpuss.** Izvēlies laikapstākļiem izturīgu kārbu (IP65 vai labāku) ar kabeļa blīvslēgu, ventilācijas vai drenāžas caurumu pret kondensātu, gaišā krāsā vai ar saulessargu. Baterijām kaitē karstums, un zem nulles tās nevar uzlādēt.
-- **Zibens.** Antena uz jumta ir zibens mērķis. Ievēro vietējos zemējuma noteikumus vai uzstādi antenu tur, kur spēriens nesasniegtu ēkas elektroinstalāciju.
+- **Plate.** Izvēlies energoefektīvu nRF52 plati, piemēram,
+  [Heltec T114](/devices/), RAK WisBlock vai SenseCAP Solar Node. ESP32
+  plates patērē vairāk enerģijas (ierīču lapā tās atzīmētas ar High), tāpēc
+  ar saules enerģiju tās darbināt ir grūti.
+- **Antena.** Izmanto 868 MHz joslai paredzētu antenu un uzstādi to vertikāli;
+  [antenu rokasgrāmatā](/guides/antenna/) aplūkoti antenu veidi, savienotāji, kabelis un
+  uzstādīšana. Antenas pastiprinājums ietilpst atļautās jaudas robežā; skaties
+  [Likumīgie ierobežojumi](#legal).
+- **Kabelis.** Lieto īsu koaksiālo kabeli vai kabeli ar maziem zudumiem. 868 MHz frekvencē daži
+  metri tieva kabeļa var zaudēt pusi no tavas jaudas.
+- **Korpuss.** Ūdensnecaurlaidīga kārba (IP65 vai labāka) ar kabeļa blīvslēgu, ventilācijas
+  vai notekas atveri pret kondensātu un gaišā krāsā vai ar saules aizsegu.
+  Akumulatori cieš karstumā, un tos nevar uzlādēt temperatūrā zem nulles.
+- **Zibens.** Antena uz jumta ir zibens mērķis. Ievēro vietējos zemējuma noteikumus
+  vai uzstādi antenu vietā, kur zibens spēriens nesasniegtu ēkas
+  elektroinstalāciju.
+
+**Apskati pilnus būvējumus.** Čehu kopiena apkopo
+[retranslatoru būvējumus](https://meshcore.cz/en:hardware:stavby) ar to detaļām,
+cenām un ugunsbīstamības novērtējumu. Tie ir piemēri, un wiki tos nav pārbaudījusi.
+Akumulatori var aizdegties: būvē tādu pats tikai tad, ja pārzini elektroniku.
 
 ## Enerģija un saules sistēmas aprēķins {#power}
 
@@ -84,29 +105,74 @@ ESP32 platēs, kuru programmaparatūrā nav tilta. Tad izvēlies baterijas un pa
 
 Aprēķina piemērs ar pieņemtiem skaitļiem: retranslatoram, kas patērē 1 Wh dienā, nedēļas rezervei vajag vismaz 7 Wh bateriju, tas ir, aptuveni 2 Ah izmantojamās ietilpības pie 3.7 V. Ja PVGIS rāda, ka 1 W panelis tavā vietā decembrī dod 0.5 Wh dienā, tev vajag vismaz 2 W paneli. Ar 3 līdz 5 W paliek rezerve mākoņiem, sniegam un novecošanai.
 
+### Sasver paneli {#panel}
+
+Ziemas saule paliek zemu, tāpēc plakaniski novietots panelis uztver maz. Pagriez to
+pret dienvidiem un sasver 60 līdz 70° leņķī. Tā arī sniegs noslīd ātrāk.
+
+Lūk, cik katrs paneļa vats saražo vidējā decembra dienā:
+
+| Vieta | Horizontāli | 60° slīpumā |
+| --- | --- | --- |
+| Roma | 1,34 Wh | 3,13 Wh |
+| Minhene | 0,71 Wh | 1,85 Wh |
+| Amsterdama | 0,37 Wh | 1,08 Wh |
+| Stokholma | 0,08 Wh | 0,54 Wh |
+| Tronheima | 0,01 Wh | 0,08 Wh |
+| Tromse | 0 Wh | 0 Wh |
+
+Aprēķināts ar PVGIS 5.2 panelim, kas vērsts pret dienvidiem, ar 14% zudumiem. Koki,
+ēkas un sniegs šos skaitļus samazina. Pēdējoreiz pārbaudīts: 2026. gada 3. decembrī.
+
+**Tālajos ziemeļos** saule ziemā retranslatoru nespēj uzturēt. Tromses
+apkārtnē decembrī un janvārī tā nedod neko, lai kāds būtu leņķis. Izvēlies vietu
+ar barošanu no elektrotīkla vai rēķinies, ka retranslators apstāsies, līdz saule atgriezīsies.
+
+### Saskaņo paneli ar plati {#panel-voltage}
+
+Pārāk augsts spriegums var sabojāt plates saules ieeju. Pirms pērc paneli, pārbaudi savas plates sprieguma robežu:
+
+- RAK19007 bāzes platei drīkst pievadīt
+  [ne vairāk kā 5,5 V](https://docs.rakwireless.com/product-categories/wisblock/rak19007/datasheet/).
+- Heltec T114 platei Heltec iesaka
+  [aptuveni 5 V paneli](https://heltec.org/project/mesh-node-t114/).
+- Heltec MeshSolar vajadzīgs panelis ar
+  [18 līdz 24 V](https://resource.heltec.cn/download/MeshSolar/datasheet/MeshSolar_V1.0.0.pdf).
+
+12 V panelim starp paneli un bateriju vajag tam paredzētu lādētāju.
+
 ## Iestatīšana {#config}
 
 **Ieraksti programmaparatūru.** Atver [tīmekļa flešotāju](https://flasher.meshcore.io) un izvēlies savai platei **Repeater** programmaparatūru. Ierakstīšanas soļi ir sadaļā [Darba sākums](/get-started/#flash).
 
 **Iestati caur USB.** Kamēr retranslators vēl ir pievienots datoram, atver [config.meshcore.io](https://config.meshcore.io) vai flešotāja konsoli. Vari izmantot arī jebkuru seriālo termināli ar ātrumu 115200 baud. Svarīgākās komandas:
 
-| Kas | Komanda |
+| Ko | Komanda |
 |---|---|
 | Nomaini administratora paroli | `password <new password>` |
 | Parole viesiem, kuri var nolasīt tā statusu | `set guest.password <password>` |
-| Piešķir nosaukumu | `set name <name>` |
+| Parole, ar kuru var nolasīt arī tā sensorus, kopš 1.19 | `set ro.password <password>` |
+| Piešķir tam nosaukumu | `set name <name>` |
 | Radio priekšiestatījums: frekvence, joslas platums, SF, CR (stājas spēkā pēc pārstartēšanas) | `set radio 869.618,62.5,8,8` |
 | Darba cikla ierobežojums procentos | `set dutycycle 10` |
 | Radio mikroshēmas raidīšanas jauda dBm | `set tx <dBm>` |
 | Atrašanās vieta, lai tas būtu redzams kartēs | `set lat <degrees>` un `set lon <degrees>` |
 | Kontaktinformācija citiem operatoriem | `set owner.info <text>` |
-| Stundas starp flood advert ziņām, kuras dzird viss mesh tīkls | `set flood.advert.interval <hours>` |
+| Stundas starp flood advertiem, kurus dzird viss mesh tīkls | `set flood.advert.interval <hours>` |
 | Paziņo par to tūlīt | `advert` |
 | Pārstartē | `reboot` |
 
 Noklusējuma administratora parole ir `password`, un ikviens, kurš ar to piesakās, kļūst par administratoru. Nomaini to, pirms retranslators sāk raidīt ēterā.
 
 Viesa parole sākumā ir tukša. Tad ikviens var pieteikties kā viesis bez paroles un nolasīt retranslatora statusu un tā kaimiņus. Katrs pieprasījums rada datplūsmu mesh tīklā. Iestati viesa paroli un iedod to tiem, kam tā vajadzīga.
+
+Kopš 1.19 retranslatoram var būt arī parole tikai lasīšanai. Kas ar to piesakās,
+var nolasīt arī retranslatora sensorus, bet neko nevar mainīt. Sākumā tā ir tukša,
+un tad to nevar izmantot neviens. Visām 3 parolēm jābūt atšķirīgām.
+
+**Lieto advertus reti.** Retranslators maršrutē arī bez advertiem. Tā adverti to tikai ieliek citu cilvēku kontaktu sarakstos. Flood advert izplatās kā pirmā ziņa: katrs retranslators, kas to dzird, to pārraida vēlreiz, pēc noklusējuma līdz 8 lēcieniem. Pēc noklusējuma retranslators to sūta reizi 47 stundās. Izslēdz to ar
+`set flood.advert.interval 0`, ja vien tava [vietējā grupa](/community/) to nelūdz. Ja to paturi, garākais intervāls ir 168 stundas. Zero-hop advert sasniedz tikai mezglus tiešā sasniedzamībā un patērē vienu raidījumu. Jauns retranslators to sūta ik pēc 2 minūtēm, līdz tu saglabā kādu iestatījumu. Ja vēlies tos paturēt,
+iestati `advert.interval` no 60 līdz 240 minūtēm.
 
 **Izvēlies nosaukumu.** Nosauc to tā, kā tava vietējā grupa nosauc savus retranslatorus.
 Ja grupas nav, ieliec nosaukumā valsti, vietu un īsu vārdu, piemēram,
@@ -115,14 +181,19 @@ var būt līdz 31 baitam garš, un advert ziņā, kurā ir arī atrašanās viet
 
 Iepriekš minētais `set radio` piemērs ir EU/UK (Narrow). Tā vietā izmanto savas apkaimes priekšiestatījuma vērtības: lapā [Ieteicamie iestatījumi](/guides/settings/) tās ir norādītas katrai valstij.
 
-**Iestati pulksteni.** Bez pulksteņa moduļa (RTC) retranslators katrā strāvas pārrāvumā
-zaudē laiku un pēc pārstartēšanas rāda 2024. gada maiju. Kamēr retranslators darbojas, tā
-pulkstenis arī nobīdās: tas steidzas vai atpaliek. Tāpēc laiku pa laikam iestati
-pulksteni: piesakies attālināti no lietotnes un izmanto `clock sync` vai iestati laiku pa
-USB. Ar RTC moduli tas tev vajadzīgs reti: modulis saglabā laiku arī strāvas pārrāvumu laikā un nobīdās
-daudz mazāk. Programmaparatūra pati atrod DS3231, RV3028, PCF8563 vai RX8130 moduli.
+**Iestati pulksteni.** Bez pulksteņa moduļa (RTC) retranslators pie katra strāvas pārrāvuma
+zaudē laiku un atkal sāk no 2024. gada maija. Darbības laikā tā pulkstenis arī
+nobīdās: tas aizsteidzas vai atpaliek. Tāpēc laiku pa laikam iestati pulksteni: attālināti
+piesakies lietotnē un izmanto `clock sync` vai iestati laiku pa USB. Ar
+RTC moduli tas būs jādara reti: tas saglabā laiku arī strāvas pārrāvumu laikā un
+nobīdās daudz mazāk. Programmaparatūra pati atrod DS3231, RV3028, PCF8563 vai RX8130
+moduli.
 
-**Plate ar GPS** iestata abus tavā vietā. Pēc `gps on` retranslators ik pēc 30 minūtēm ņem laiku no GPS, un `gps setloc` ieraksta tā atrašanās vietu laukos `lat` un `lon`. GPS patērē enerģiju visu laiku, kamēr tas ir ieslēgts. Ja retranslators darbojas ar saules enerģiju, palaid `gps setloc` vienreiz uz vietas un izslēdz GPS ar `gps off`. Pēc tam pulkstenis atkal jāiestata ar `clock sync`.
+**Plate ar GPS** iestata abus tavā vietā. Pēc `gps on` retranslators ik pēc 30 minūtēm iegūst laiku no GPS, un `gps setloc` ieraksta tā atrašanās vietu laukos
+`lat` un `lon`. GPS patērē enerģiju visu laiku, kamēr tas ir ieslēgts. Ja barošana nāk no saules paneļa, izpildi
+`gps setloc` vienreiz uz vietas un izslēdz GPS ar `gps off`. Pēc tam pulkstenis atkal jāsinhronizē ar
+`clock sync`. Kopš 1.19 `gps period 1h` pamodina GPS reizi stundā, nevis tur to pastāvīgi
+ieslēgtu.
 
 **Pārvaldi attālināti.** Kad retranslators ir tīklā, piesakies no MeshCore lietotnes ar administratora paroli. Tur tu nolasi tā statusu un pa radio izmanto tās pašas komandas. Dažas komandas darbojas tikai caur USB, piemēram, `set freq` un rūpnīcas iestatījumu atjaunošanas komanda `erase`.
 
@@ -132,7 +203,10 @@ Pilns komandu saraksts ir [MeshCore CLI rokasgrāmatā](https://github.com/meshc
 
 ## Bezvadu atjaunināšana {#update}
 
-Kad retranslators ir uzstādīts augstu, tu to atjaunini no zemes. Piesakies no MeshCore lietotnes ar administratora paroli, atver tā komandrindu un ievadi `start ota`. Tālākais ir atkarīgs no plates. Citas plates atbild `Error`, un tās tu atjaunini caur USB.
+Kad retranslators ir uzstādīts augstu, tu to atjaunini no zemes. Piesakies
+MeshCore lietotnē ar administratora paroli, atver tā komandrindu un ievadi
+`start ota`. Tālāk ir soļi nRF52 un ESP32 platēm. Jebkura cita plate atbild `Error`:
+atjaunini to pa USB.
 
 **nRF52 plates**, piemēram, RAK, Heltec T114, Seeed XIAO un SenseCAP Solar:
 
@@ -150,9 +224,12 @@ Pēc atjaunināšanas `ver` parāda programmaparatūras versiju, kas pašlaik da
 
 **ESP32 plates**, piemēram, Heltec V3 un V4:
 
-1. No tīmekļa flešotāja lejupielādē savas plates **non-merged** `.bin` failu: to, kura nosaukumā nav vārda "merged".
-2. Ievadi `start ota`. Retranslators atver WiFi tīklu ar nosaukumu `MeshCore-OTA` un atbild ar savas augšupielādes lapas adresi.
-3. WiFi darbības zonā pieslēdz tālruni vai klēpjdatoru šim tīklam, atver adresi un augšupielādē failu.
+1. No tīmekļa flešotāja lejupielādē savai platei paredzēto **non-merged** `.bin` failu:
+   to, kura nosaukumā nav vārda "merged".
+2. Ievadi `start ota`. Retranslators atver Wi-Fi tīklu ar nosaukumu `MeshCore-OTA`
+   un atbildē norāda savas augšupielādes lapas adresi.
+3. Wi-Fi zonā savieno tālruni vai klēpjdatoru ar šo tīklu, atver
+   adresi un augšupielādē failu.
 
 ## Juridiskie ierobežojumi {#legal}
 

@@ -5,11 +5,11 @@ description: 'Tuilte agus turscar ar mhogalra MeshCore: conas gach cineál a ait
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '500188ff'
-  seeded: '2026-11-02'
+  source_hash: 'f3424fe8'
+  seeded: '2026-12-13'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', '133c764a', 'a3bb5172', 'f4cc9cad', 'ace7b1ee', '89651002', 'f4dfdf59', '764c832c', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', 'e862fb9b', '0046b51f', '25f34d1d', 'c3c3ea52', '853a0f1d', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'fb79c493', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', '537d0930', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', 'ace7b1ee', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
 ---
 
 An dtagann teachtaireachtaí go déanach, nó nach dtagann siad in aon chor? An líontar Public le dramhaíl? Sin tuile: níos mó tráchta ná mar is féidir leis an mogalra a iompar, a sheoltar trí thimpiste nó d'aon turas. Aimsigh a bhfeiceann tú sna táblaí thíos. Luann gach ró an socrú a stopann é. Cuir an socrú sin ar siúl ar d'athsheoltóir, an nód a chuireann teachtaireachtaí ar aghaidh. Ansin cuir do [ghrúpa áitiúil](/community/) ar an eolas, ionas go ndéanfaidh na hathsheoltóirí thart ort an rud céanna. Gach athsheoltóir a chaitheann tuile amach, fágann sé am craolta ag gach duine eile.
@@ -21,31 +21,31 @@ Tagann tuile thimpisteach ó nód nach eol dá úinéir go bhfuil sé ina chúis
 Tagann na socruithe sna táblaí ón méid a dhéanann na dochtearraí. Níor stop gach ceann acu tuile ar mhogalra fíor go fóill.
 
 {{< callout type="warning" >}}
-Tá na dochtearraí DMC de dhíth ar shocruithe áirithe ar an leathanach seo. Tá réigiúin, na teorainneacha léime `flood.max.*`, brath lúibe agus an timthriall dualgais i **MeshCore** caighdeánach 1.18.0. Is iad na **dochtearraí DMC** ó [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore) a thugann an scagaire paicéad duit, na rialacha a ligeann do d'athsheoltóir dramhaíl a chaitheamh amach. Tagann geatú an timthrialla dualgais agus scagaire an chompánaigh leo freisin. Leanann an leathanach seo tógáil forbartha DMC 1.18.0 `ecfb2d4` dar dáta 19 Deireadh Fómhair 2026; insíonn an leathanach [scagaire paicéad](/guides/filter/#firmware) duit cá bhfaighidh tú í.
+Tá na dochtearraí DMC ag teastáil do roinnt socruithe ar an leathanach seo. Tá réigiúin sa leagan caighdeánach de **MeshCore** 1.19.0. Tá na teorainneacha léime `flood.max.*`, brath lúb agus an timthriall dualgais ann freisin. Tagann an scagaire paicéad leis na **dochtearraí DMC** ó [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Is iad na rialacha a ligeann do d'athsheoltóir dramhaíl a chaitheamh amach an scagaire paicéad. Tagann geatáil an timthrialla dualgais agus scagaire an chompánaigh leis na dochtearraí sin freisin. Leanann an leathanach seo leagan forbartha DMC 1.19.0.1 ón 5 Nollaig 2026 (`99e4f96`). Insíonn an leathanach [scagaire paicéad](/guides/filter/#firmware) duit cá bhfaighidh tú é.
 {{< /callout >}}
 
-| A bhfeiceann tú | Cad atá ann | Cad a chabhraíonn |
+| Cad a fheiceann tú | Cad atá ann | Cad a chabhraíonn |
 | --- | --- | --- |
-| Iarratais chuig athsheoltóirí ó nód amháin, de lá is d'oíche, agus mogalra a fhanann mall ar feadh laethanta | Córas uathoibrithe tí nó bot a iarrann a stádas ar athsheoltóirí rómhinic | `filter on`. Ansin ligeann an scagaire paicéad 5 iarratas in aghaidh an nóiméid tríd. Cuir an t-úinéir ar an eolas. |
-| An cineál céanna teachtaireachta ar chainéal, gach nóiméad | Bot a phostálann rómhinic | [Cuir bac ar an gcainéal](/guides/filter/#channel) nó [cuir moill ar an tseoltóir](/guides/filter/#sender). Cuir an t-úinéir ar an eolas. |
-| Teachtaireachtaí doléite ar Public agus ar chainéil eile | Nód a bhfuil dochtearraí briste nó socruithe raidió míchearta aige | Caitheann `filter malformed on` amach iad ar Public. Cuir an t-úinéir ar an eolas. |
+| Iarratais chuig athsheoltóirí ó nód amháin, de lá is d'oíche, agus mogalra a fhanann mall ar feadh laethanta | Córas uathoibrithe tí nó bota a iarrann a stádas ar athsheoltóirí rómhinic | `filter on`. Ligeann an scagaire paicéad 5 iarratas sa nóiméad tríd ansin. Cuir an t-úinéir ar an eolas. |
+| An cineál céanna teachtaireachta ar chainéal, gach nóiméad | Bota a phostálann rómhinic | [Cuir bac ar an gcainéal](/guides/filter/#channel) nó [moilligh an seoltóir](/guides/filter/#sender). Cuir an t-úinéir ar an eolas. |
+| Teachtaireachtaí nach féidir a léamh ar Public agus ar chainéil eile | Nód le dochtearraí briste nó le socruithe raidió míchearta | Caitheann `filter malformed on` amach iad ar Public. Cuir an t-úinéir ar an eolas. |
 | Fógra nóid amháin gach cúpla nóiméad | Nód atá socraithe chun fógraí a sheoladh rómhinic | Ligeann `filter advert 24` fógra gach nóid tríd uair sa lá. Coinníonn `set flood.max.advert 3` fógraí laistigh de 3 léim. |
-| Teachtaireachtaí ó chian, le réigiúin nach mbaineann leis an áit seo | Droichead a nascann mogalraí thar an idirlíon | `set flood.max.unscoped 1`, agus ná cuir d'athsheoltóir ach sna [réigiúin a bhfreastalaíonn sé orthu](/guides/settings/#traffic). |
-| Téann an teachtaireacht chéanna thart arís is arís, agus tá aitheantas d'athsheoltóra ina conair níos mó ná uair amháin | Athsheoltóir a athraíonn paicéid agus a chuireann ar aghaidh iad, ionas go dtéann siad i lúb | Bíonn brath lúibe ar `minimal` de réir réamhshocraithe. Caitheann `set loop.detect moderate` lúb amach níos túisce. |
+| Teachtaireachtaí ó áiteanna i bhfad uait, le réigiúin nach mbaineann leis an áit seo | Droichead a nascann mogalraí thar an idirlíon | `set flood.max.unscoped 1`, agus cuir d'athsheoltóir sna [réigiúin a bhfreastalaíonn sé orthu](/guides/settings/#traffic) amháin. |
+| Téann an teachtaireacht chéanna thart arís agus arís eile, le haitheantas d'athsheoltóra ina conair níos mó ná uair amháin | Athsheoltóir a athraíonn paicéid agus a chuireann ar aghaidh iad, mar sin téann siad i lúb | Ritheann brath lúibe ar `minimal` de réir réamhshocraithe. Caitheann `set loop.detect moderate` lúb amach níos luaithe. |
 
 ## Tuilte d'aon turas {#purpose}
 
 Turscar atá i roinnt tuilte: dramhaíl a sheoltar d'aon turas chun an mogalra a thachtadh. Athraíonn an seoltóir ainmneacha, eochracha agus conairí, mar sin ní stopann aon riail amháin an tuile.
 
-| A bhfeiceann tú | Cad atá ann | Cad a chabhraíonn |
+| Cad a fheiceann tú | Cad atá ann | Cad a chabhraíonn |
 | --- | --- | --- |
-| Go leor nód nua le hainmneacha randamacha, gach ceann acu le heochair nua | Fógraí bréige | Ligeann `filter rate 04 5 60` 5 fhógra in aghaidh an nóiméid tríd. Ní chabhraíonn `filter advert`: tagann gach fógra ó [eochair nua](#forged). |
-| Teachtaireachtaí le téacs doléite ó sheoltóirí bréige, go minic le dáta níos mó ná bliain ó shin | Turscar cainéil | Caitheann `filter malformed on` amach iad ar Public. Caitheann `filter age 60` amach na cinn le seandáta ar Public agus ar [chainéil faoi fhaire](/guides/filter/#settings). |
-| Suas le 200 teachtaireacht dhíreach in aghaidh an nóiméid chuig nóid nach ann dóibh, gan aon admháil ar ais | Tuile teachtaireachtaí díreacha | `filter rate 02 5 60`. Ní thaispeánann d'aip na teachtaireachtaí seo; taispeánann breathnóir iad. |
-| Ráigeanna iarratas ó nód amháin chuig dosaein nód eile | Turscar iarratas | Le `filter on`, ligeann an scagaire paicéad 5 iarratas in aghaidh an nóiméid tríd. |
-| Tagann teachtaireacht ar ais 10 go 20 nóiméad níos déanaí, leis an gconair beagnach mar an gcéanna | Athsheinm: cóip a seoltar arís | Cuimhníonn athsheoltóir ar na 160 paicéad deireanacha a chonaic sé, mar sin téann cóip níos déanaí tríd arís ar mhogalra gnóthach. Caitheann `filter age` amach teachtaireacht ghrúpa atá níos sine ná mar a cheadaíonn tú. |
-| Teachtaireachtaí ó Public a seoltar arís faoi sheoltóir bréige, uaireanta le seandáta | Turscar macalla | `filter age 60`. Caitheann `filter malformed on` amach freisin dáta atá mícheart faoi níos mó ná seachtain. |
-| Teachtaireacht gach cúpla soicind ar roinnt cainéal, gach ceann ó ainm nua, le gnáthcheisteanna | Tonn botanna | `filter rate 05 10 60`, agus [cuir bac ar na cainéil](/guides/filter/#channel) nach n-úsáideann do cheantar. Tá gach ainm nua, mar sin ní bheireann na [rialacha seoltóra](#forged) air. |
+| Go leor nód nua le hainmneacha randamacha, eochair nua ag gach ceann acu | Fógraí bréige | Ligeann `filter rate 04 5 60` 5 fhógra sa nóiméad tríd. Ní chabhraíonn `filter advert`: tagann gach fógra ó [eochair nua](#forged). |
+| Teachtaireachtaí le téacs nach féidir a léamh ó sheoltóirí cumtha, dáta níos mó ná bliain ó shin orthu go minic | Turscar cainéil | Caitheann `filter malformed on` amach iad ar Public. Caitheann `filter age 60` amach na cinn le dáta sean ar Public agus ar [chainéil faoi fhaire](/guides/filter/#settings). Caitheann sé amach na cinn le dáta sa todhchaí freisin. |
+| Suas le 200 teachtaireacht dhíreach sa nóiméad chuig nóid nach bhfuil ann, agus gan aon admháil ar ais | Tuile teachtaireachtaí díreacha | `filter rate 02 5 60`. Ní thaispeánann d'aip na teachtaireachtaí seo. Taispeánann breathnóir iad. |
+| Pléascanna iarratas ó nód amháin chuig dosaenacha nód eile | Turscar iarratas | Le `filter on`, ligeann an scagaire paicéad 5 iarratas sa nóiméad tríd. |
+| Tagann teachtaireacht ar ais 10 go 20 nóiméad níos déanaí, agus an chonair beagnach mar an gcéanna | Athsheinm: cóip a sheoltar arís | Cuimhníonn athsheoltóir ar na 160 paicéad deireanacha a chonaic sé. Ar mhogalra gnóthach, téann cóip níos déanaí tríd arís mar sin. Caitheann `filter age` amach teachtaireacht ghrúpa atá níos sine ná mar a cheadaíonn tú. |
+| Teachtaireachtaí ó Public a sheoltar arís faoi sheoltóir cumtha, dáta sean orthu uaireanta | Turscar macalla | `filter age 60`. Caitheann `filter malformed on` amach freisin dáta atá mícheart faoi níos mó ná seachtain. |
+| Teachtaireacht gach cúpla soicind ar roinnt cainéal, ainm nua ar gach ceann, ag cur gnáthcheisteanna | Tonn bota | `filter rate 05 10 60`, agus [cuir bac ar na cainéil](/guides/filter/#channel) nach n-úsáideann do cheantar. Is ainm nua gach ainm, mar sin ní aimsíonn na [rialacha seoltóra](#forged) é. |
 
 ## Cad a d'oibrigh {#worked}
 
@@ -70,7 +70,7 @@ Mar sin, ní stopann `filter sender` agus `filter path` seoltóir ach go dtí go
 
 ## Socruithe do gach tuile {#always}
 
-Oibríonn na socruithe seo cibé tuile a bhuaileann an mogalra:
+Cabhraíonn na socruithe seo le pé rud a théann ina thuile tríd an mogalra:
 
 - **Timthriall dualgais ag 10%.** Ansin ní tharchuireann d'athsheoltóir riamh níos mó ná mar a cheadaíonn an dlí, cibé rud a thagann isteach. Pléann an [treoir athsheoltóra](/repeater-guide/#duty-cycle) é.
 - **Réigiúin agus teorainneacha léime.** Is ionann réigiún agus an limistéar ina bhfanann teachtaireacht. Ní chuireann athsheoltóir ar aghaidh ach teachtaireachtaí sna réigiúin atá aige, agus coinníonn `flood.max.*` an trácht gar. Tá an dá rud in [Coinnigh trácht íseal](/guides/settings/#traffic).
@@ -88,7 +88,7 @@ get dc.gate.status
 
 {{< dc-gate >}}
 
-Ní thaispeánann `filter stats` a gcaitheann sé amach. Nuair a bhíonn an t-athsheoltóir ciúin arís, tagann na réigiúin ar ais, an ceann is faide istigh ar dtús.
+Ní thaispeánann `filter stats` an méid a chaitheann sé amach. Nuair a éiríonn an t-athsheoltóir ciúin arís, filleann na réigiúin, an ceann is inmheánaí ar dtús. Tosaíonn sé sin faoi bhun 25%: an tairseach 35% lúide corrlach 10. Athraigh iad le `set dc.gate.thresh` agus `set dc.gate.hyst`. Coinnigh an corrlach faoi bhun na tairsí, nó ní fhillfidh na réigiúin riamh. Ar fhobhanda 1%, oireann tairseach 10 go 15 níos fearr.
 
 ## Tuile a fheiceáil {#see}
 
@@ -97,6 +97,9 @@ Ní thaispeánann d'aip ach a shroicheann thú. Ní chloiseann ach breathnóir t
 Ar an Analyzer, féach ar gach cóip de phaicéad amháin. De ghnáth, léiríonn a chonair cé as ar tháinig sé. Is féidir le seoltóir tuile an chonair a thosú le [haitheantais bhréige](#forged), mar sin ní insíonn na chéad aitheantais aon rud duit. Ach bíonn an tús bréige céanna ar gach cóip. Chuaigh an chóip leis an gconair is giorra tríd an líon is lú fíor-athsheoltóirí, mar sin is gaire don tseoltóir a chualathas í.
 
 {{< copies >}}
+
+San Ísiltír, taispeánann [MC Spam Detector](https://mc-spamdetector.nl/)
+an bhfuil tuile ar siúl anois, agus liostaíonn sé na tuilte a bhí ann roimhe seo.
 
 Ar d'athsheoltóir féin, taispeánann `filter stats` a chaith an scagaire paicéad amach. Taispeánann `filter stats top` an chéad bheart d'aitheantais na nód is cúis leis an gcuid is mó den mhéid a caitheadh amach. Tá an beart sin ag go leor nód, mar sin caolaíonn sé an cuardach ach ní ainmníonn sé an seoltóir.
 

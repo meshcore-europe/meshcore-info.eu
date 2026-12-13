@@ -5,17 +5,17 @@ description: Rith meshcoretomqtt ar Raspberry Pi nó ar ríomhaire eile chun a g
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e0f7daa0'
-  seeded: '2026-11-02'
+  source_hash: '6ea21cd5'
+  seeded: '2026-12-13'
   fields: {title: 'fd2dd667', lead: 'fa0c29ce', description: 'ed719ece'}
-  sections: ['af5761f3', 'dca6b13e', '06316a22', '61b943e5', '55d5754a']
-  blocks: ['af5761f3', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', 'b3d5ca4d', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
+  sections: ['b9f2aee4', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
+  blocks: ['b9f2aee4', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
 ---
 
-Is nód é athsheoltóir a chuireann teachtaireachtaí ar aghaidh. Tá a thrácht uait ar bhróicéir MQTT: do cheann féin le haghaidh deais nó bunachair sonraí, nó ceann an
-[MeshCore Analyzer](https://meshcore-analyzer.eu/). Nó níl Wi-Fi dá chuid féin ag d'athsheoltóir, ach tá Raspberry Pi nó freastalaí lena thaobh.
-Is é [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), uirlis phobail,
-an droichead: seolann sé an trácht ón ríomhaire sin. Leanann d'athsheoltóir air ag athsheoladh, mar ní dhéanann an droichead ach an méid a logálann d'athsheoltóir thar USB a léamh.
+Is nód é athsheoltóir a chuireann teachtaireachtaí ar aghaidh. Ba mhaith leat a thrácht a chur ar bhróicéir MQTT: do bhróicéir féin le haghaidh deaise nó bunachar sonraí, nó bróicéir an
+[MeshCore Analyzer](https://meshcore-analyzer.eu/). Nó níl WiFi dá chuid féin ag d'athsheoltóir, ach tá Raspberry Pi nó freastalaí in aice leis.
+Is é [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), uirlis de chuid an phobail,
+an droichead: seolann sé an trácht ón ríomhaire sin. Leanann d'athsheoltóir air ag athsheoladh, mar ní léann an droichead ach a bhfuil á logáil ag an athsheoltóir thar USB.
 
 ## A bhfuil uait {#need}
 
@@ -33,7 +33,7 @@ Ní logálann na dochtearraí caighdeánacha athsheoltóra ón splancaire paicé
 
 ## Suiteáil {#install}
 
-Plugáil an t-athsheoltóir isteach sa ríomhaire, agus ansin rith script suiteála meshcoretomqtt ar an ríomhaire sin:
+Ceangail an t-athsheoltóir leis an ríomhaire, agus ansin rith script suiteála meshcoretomqtt ar an ríomhaire sin:
 
 ```text
 curl -fsSL https://raw.githubusercontent.com/Cisien/meshcoretomqtt/main/install.sh | sudo bash

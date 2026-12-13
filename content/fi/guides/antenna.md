@@ -1,16 +1,16 @@
 ---
 title: Antenniopas
 lead: Oikea antenni hyvin asennettuna kantaa pidemmälle kuin lisäteho. Tarkista ensin companion-laitteesi antenni. Valitse sitten toistimelle antenni, liitä se ja asenna se.
-description: 'Valitse ja asenna MeshCore-antenni 868 MHz:lle: companion-laitteen piiska-antennin tarkistus, antennityypit ja vahvistus, liittimet, kaapelin vaimennus metriä kohden, suodattimet, asennus ja vahvistuksen vaikutus lailliseen rajaan.'
+description: 'Valitse ja asenna MeshCore-antenni 868 MHz:lle: tarkista companionin piiska-antenni, antennityypit ja vahvistus, liittimet, kaapelihäviö metriä kohden, suodattimet, asennus ja se, miten vahvistus lasketaan lailliseen rajaan.'
 eyebrow: Companion ja toistin · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ccdd807d'
-  seeded: '2026-11-21'
-  fields: {title: '3a76cb0e', lead: 'd82ec429', description: 'ce3f3e73', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'f9b96f42', 'f1f521c0', 'bcfb40ec', '851afd23', '8b7a2209', 'd8832cfa', '5b70b9e8', '14a38e92', 'a5dc1e34', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', 'ad1da217', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', '57d6e138', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '306a3ded', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', '3bd28746', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', 'a631dbfa', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  source_hash: '77fb6a83'
+  seeded: '2026-12-13'
+  fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
+  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 Korkeus, viritetty antenni ja lyhyt kaapeli tuovat enemmän kantamaa kuin
@@ -25,9 +25,9 @@ Kiinnitä antenni ennen kuin kytket radion päälle. LoRa-radio, joka lähettä�
 ilman antennia, voi vaurioittaa omaa piiriään.
 {{< /callout >}}
 
-Piirilevyn mukana tullut antenni riittää. Kiinnitä se, pidä solmua pystyssä
-ja aloita viestittely. Parempi antenni companion-laitteessa hyödyttää vähän.
-Toistin kantaman sisällä hyödyttää paljon.
+Piirilevysi mukana tullut antenni ajaa asiansa. Kiinnitä se, pidä solmu pystyasennossa
+ja aloita viestittely. Parempi antenni companion-laitteessa hyödyttää vähän;
+kantaman sisällä oleva toistin hyödyttää paljon.
 
 Osta erillinen piiska-antenni vain, jos mukana tullut on rikki tai puuttuu.
 Kaikkia 868 MHz:lle myytäviä piiska-antenneja ei ole viritetty sille.
@@ -68,10 +68,10 @@ ennen kuin asennat sen.
 
 ## Vahvistus ja keila {#gain}
 
-Vahvistus ei lisää tehoa. Se ottaa signaalin, joka menisi ylös ja alas, ja
-lähettää sen horisontin suuntaan. Kuin taskulamppu, jonka valon tarkennat:
-sama paristo, pidempi ja kapeampi keila. Saman valmistajan dipoli ja
-kollineaari näyttävät tämän:
+Vahvistus ei lisää tehoa. Se ottaa signaalin, joka menisi ylös ja alas,
+ja lähettää sen horisontin suuntaan. Se toimii kuin taskulamppu, jonka
+tarkennat: sama paristo, pidempi ja kapeampi keila. Saman valmistajan dipoli
+ja kollineaari osoittavat tämän:
 
 | Antenni | Vahvistus | Pystykeilan leveys |
 |---|---|---|
@@ -91,16 +91,15 @@ asteen keila kulkee niiden päiden yli, dipoli taas kattaa ne. Yagi vie tämän
 pidemmälle: 16.6 dBi keilassa, joka on 23 astetta korkea ja 25 astetta leveä
 (Amphenol Procom 7176870), eikä mitään sivuille.
 
-Vahvistus ilmoitetaan suhteessa vertailukohtaan. dBi vertaa ihanteelliseen
-antenniin, joka lähettää tasaisesti joka suuntaan. dBd vertaa
-puoliaaltodipoliin, jonka oma vahvistus on 2.15 dBi: yksinkertaisinkaan
-antenni ei lähetä mitään suoraan ylös tai alas. Pidempi dipoli, 1.25
-aallonpituutta, yltää 5.2 dBi:hin. Kollineaari taas pinoaa
-puoliaaltoelementtejä päällekkäin: mitä enemmän elementtejä, sitä suurempi
-vahvistus. Kun sama signaali puristetaan puoleen tilasta, se on siellä
-kaksi kertaa vahvempi: 3 dB. Neljännekseen puristettuna 4 kertaa vahvempi:
-6 dB. Valmistajat ilmoittavat vahvistuksen dBi:nä, laillinen raja lasketaan
-dBd:nä, katso [Laillisen rajan sisällä](#legal).
+Vahvistus mitataan vertailukohtaa vastaan. dBi vertaa ihanteelliseen antenniin, joka
+lähettää yhtä paljon joka suuntaan. dBd vertaa puoliaaltodipoliin, jonka
+oma vahvistus on 2.15 dBi: yksinkertaisinkaan antenni ei lähetä mitään suoraan
+ylös tai alas. Pidempi dipoli, 1.25 aallonpituutta, yltää 5.2 dBi:hin.
+Kollineaari sen sijaan pinoaa puoliaaltoelementtejä päällekkäin: mitä enemmän
+se pinoaa, sitä suurempi vahvistus. Kun puristat saman signaalin puoleen
+tilasta, se on siellä kaksi kertaa vahvempi: 3 dB. Neljännekseen puristettuna
+se on 4 kertaa vahvempi: 6 dB. Valmistajat ilmoittavat vahvistuksen dBi:nä;
+lakisääteinen raja lasketaan dBd:nä, katso [Laillisen rajan sisällä](#legal).
 
 ### Mikä vahvistus sopii paikallesi {#choose-gain}
 
@@ -130,13 +129,12 @@ sopii parhaiten sen mukana tullut pienen vahvistuksen antenni.
 
 ## Miksi pystyyn {#vertical}
 
-Antennit kuulevat toisiaan parhaiten, kun ne osoittavat samaan suuntaan.
-Vaimennus kasvaa niiden välisen kulman mukaan: 45 astetta maksaa 3 dB eli
-puolet signaalistasi. 90 asteessa, kun vaaka-antenni on pystyantennia
-vasten, teoriassa mitään ei tule perille. Meshin antennit ovat pystyssä,
-joten myös sinun antennisi on pystyssä. Tämä pätee myös pöydällä olevaan
-companion-laitteeseen: jos lasket sen makuulleen, jokainen ympärilläsi oleva
-solmu kuulee huonommin.
+Antennit kuulevat toisensa parhaiten, kun ne osoittavat samaan suuntaan. Häviö kasvaa
+sitä mukaa, kun niiden välinen kulma kasvaa: 45 asteessa menetät 3 dB, eli puolet
+signaalistasi. 90 asteessa, kun vaakasuora antenni on pystysuoraa vastaan, perille
+ei teoriassa tule mitään. Mesh on pystyssä, joten sinunkin antennisi kuuluu pystyyn.
+Sama koskee pöydällä olevaa companion-laitetta: kun lasket sen vaakatasoon, jokainen
+ympärilläsi oleva solmu kuulee huonommin.
 
 ## Liittimet {#connectors}
 
@@ -203,24 +201,23 @@ päästökaistan täytyy kattaa esiasetuksesi taajuus.
 
 ## Asennus {#mounting}
 
-- **Katon reunan yläpuolelle.** Antenni tarvitsee esteettömän näkymän joka
-  suuntaan, jota se palvelee. Jo muutama metri ympäröivien kattojen
-  yläpuolella auttaa. Toistinoppaan kohdassa [Valitse paikka](/repeater-guide/#site)
-  näytetään, miten tarkistat näkymän.
-- **Kauas metallista.** Antennin vieressä olevat rännit, mastot, muut
-  antennit ja peltikatot muuttavat sen säteilykuviota ja viritystä. Asenna
-  antenni maston huipulle, ei sen kylkeen.
+- **Kattoreunan yläpuolelle.** Antennilla täytyy olla esteetön näkyvyys kaikkiin
+  suuntiin, joita se palvelee. Jo muutama metri ympäröivien kattojen yläpuolella
+  auttaa. Toistinoppaan kohta [Valitse paikka](/repeater-guide/#site) näyttää,
+  miten tarkistat näkyvyyden.
+- **Kauas metallista.** Antennin vieressä olevat rännit, mastot, muut antennit
+  ja peltikatot muuttavat sen keilaa ja viritystä. Asenna antenni maston
+  huipulle, älä sen kylkeen.
 - **Pystyyn.** Käytä vesivaakaa, katso [Miksi pystyyn](#vertical).
-- **Tippalenkki.** Anna kaapelin roikkua liittimen alapuolella ennen kuin
-  se nousee ylös tai menee sisään. Silloin vesi tippuu pois eikä valu
-  liitokseen.
-- **Tiivistä jokainen ulkoliitin.** Vesi liittimessä kasvattaa vaimennusta
+- **Tippalenkki.** Anna kaapelin roikkua liittimen alapuolella ennen kuin se
+  nousee ylös tai menee sisään. Silloin vesi tippuu pois eikä valu liitokseen.
+- **Tiivistä jokainen ulkoliitin.** Liittimeen päässyt vesi lisää vaimennusta
   ja syövyttää tappia. Tiivistä liitin sateelta ja tarkista tiiviste joka
   vuosi.
-- **Salama.** Katolla oleva antenni on kohde. Kaapeliin asennettu
-  kaasupurkaussuoja laukeaa ylijännitteessä ja ohjaa sen maahan. Noudata
-  maadoituksessa toistinoppaan kohtaa [Laitteisto](/repeater-guide/#hardware)
-  ja paikallisia määräyksiä.
+- **Salama.** Katolla oleva antenni on maalitaulu. Kaapelissa oleva
+  kaasupurkaussuoja laukeaa ylijännitteestä ja johtaa sen maahan. Noudata
+  toistinoppaan kohtaa [Laitteisto](/repeater-guide/#hardware) ja paikallisia
+  maadoitusmääräyksiä.
 
 ## Laillisen rajan sisällä {#legal}
 

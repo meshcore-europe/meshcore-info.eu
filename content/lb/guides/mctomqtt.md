@@ -5,21 +5,20 @@ description: Mat meshcoretomqtt op engem Raspberry Pi oder engem anere Computer 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e0f7daa0'
-  seeded: '2026-11-02'
+  source_hash: '6ea21cd5'
+  seeded: '2026-12-13'
   fields: {title: 'fd2dd667', lead: 'fa0c29ce', description: 'ed719ece'}
-  sections: ['af5761f3', 'dca6b13e', '06316a22', '61b943e5', '55d5754a']
-  blocks: ['af5761f3', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', 'b3d5ca4d', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
+  sections: ['b9f2aee4', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
+  blocks: ['b9f2aee4', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
 ---
 
-E Repeater ass en Node, deen Noriichte weiderleet. Du wëlls säin Traffic op
-engem MQTT-Broker hunn: op dengem eegene fir en Dashboard oder eng Datebank, oder
-op deem vum [MeshCore Analyzer](https://meshcore-analyzer.eu/). Oder däi Repeater
-huet selwer kee Wi-Fi, mee e Raspberry Pi oder e Server steet dernieft.
-[meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), e Community-Tool,
-ass d'Bréck: et schéckt den Traffic vun deem Computer aus. Däi Repeater leet
-Noriichte weider wéi virdrun, well d'Bréck nëmmen dat liest, wat hien iwwer USB
-protokolléiert.
+E Repeater ass en Node, deen d'Messagen weidergëtt. Du wëlls säin Traffic op engem MQTT
+Broker hunn: op dengem eegene fir en Dashboard oder eng Datebank, oder op deem vum
+[MeshCore Analyzer](https://meshcore-analyzer.eu/). Oder däi Repeater huet keen
+eegene WiFi, mä e Raspberry Pi oder e Server steet dernieft.
+[meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), en Tool vun der Communautéit,
+ass d'Bréck: et schéckt den Traffic vun deem Computer aus. Däi Repeater gëtt
+d'Messagen ëmmer nach weider, well d'Bréck nëmme liest, wat de Repeater iwwer USB protokolléiert.
 
 ## Wat s du brauchs {#need}
 
@@ -38,8 +37,7 @@ a setz dëse Flag an de Build vun dengem Board:
 
 ## Installéieren {#install}
 
-Schléiss de Repeater un de Computer un. Start dann op deem Computer den
-Installatiounsskript vu meshcoretomqtt:
+Schléiss de Repeater un de Computer un. Start dann op deem Computer den Installatiounsskript vu meshcoretomqtt:
 
 ```text
 curl -fsSL https://raw.githubusercontent.com/Cisien/meshcoretomqtt/main/install.sh | sudo bash

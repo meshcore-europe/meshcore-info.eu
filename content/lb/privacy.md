@@ -5,18 +5,23 @@ description: Wat meshcore-info.eu iwwer dech späichert, wat de Site bei anere S
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6c14cbde'
-  seeded: '2026-11-02'
+  source_hash: '418650f5'
+  seeded: '2026-12-13'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', 'd95a599e', '5577774a', '0162b1a7', 'd487d7f9', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '5c266ab2', '7bc756ee', '06869261', '187a6edc', '98a5b59f', 'cc58079c', '118f5506', '19a82552', 'fd1a0c4d', '9ec51846', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Wat dës Säit net mécht {#not}
 
-- Si benotzt keng Analyse-, Statistik- oder Tracking-Scripten, weder eis eege nach déi vun aneren.
-- Si lued hir Schrëften, Stiler a Scripten nëmme vun dëser Säit. Et gëtt keng agebonne Videoe vun anere Säiten, keng Social-Media-Knäpp a keng Reklammen.
-- Si huet keng Konten a keng Kommentaren. Déi zwee Formulairen op der Säit, de Schlësselgenerator an de Kanalwieler, schécken eis näischt.
+- Si benotzt keng Analyse-, Statistik- oder Tracking-Skripter, weder eis eege nach déi vun aneren.
+- Si lued hir Schrëften, Stiler a Skripter nëmme vun dëser Säit. Et gëtt keng
+  agebonne Videoen vun anere Säiten, keng Social-Media-Knäpp a keng Reklammen.
+- Si huet keng Konten a keng Kommentaren. De Schlësselgenerator, déi seriell Konsol an
+  d'Sich no Postcode op Lokal Gruppe lafen an dengem Browser: wat s du do
+  agëss, bleift op dengem Apparat.
+- De Formulaire op Treffe schéckt eis näischt. Hie mécht e GitHub-Issue op, an deem deng
+  Äntwerten schonn agedroe sinn. GitHub kritt se eréischt, wann s du dësen Issue ofschécks.
 
 ## Wat an dengem Browser bleift {#browser}
 
@@ -24,22 +29,26 @@ Wanns du am Thememenü System follegen, donkel oder hell auswiels, späichert d�
 De Cookie enthält nëmmen dat eent Wuert. Wanns du ni eppes auswiels, setzt d'Säit kee Cookie.
 Läsch d'Säitendaten an dengem Browser, fir en ewechzehuelen.
 
-D'Startsäit mierkt sech och fir dësen Tab, datt s du hiren Ufanksfilm gesinn hues, dofir geet en zweete Besuch am selwechten Tab beim Inhalt op. Dës Notiz ass fort, wanns du den Tab zoumaachs.
+D'Haaptsäit mierkt sech och, nëmme fir dësen Tab, datt s du hiren Ufanksfilm gesinn hues. Esou
+geet en zweete Besuch am selwechten Tab direkt op den Inhalt. Dës Notiz verschwënnt, wann s du
+den Tab zoumaachs.
 
 Op enger Säit mat enger Checklëscht, wéi der
-[Checklëscht fir den Opbau](/repeater-guide/#checklist), späichert däi Browser, wéi eng Punkten s du ofgehaakt hues, dofir sinn se nach ëmmer ofgehaakt, wanns du zeréckkënns. Si bleiwen op dengem Apparat, bis du den Haken ewechhëls.
+[Repeater-Checklëscht](/guides/repeater-checklist/), späichert däi Browser, wéi eng
+Punkten s du ofgehaakt hues. Esou sinn se nach ofgehaakt, wann s du zréckkënns. Si bleiwen op
+dengem Apparat, bis s du d'Haken erëm ewechhëls.
 
 D'Startsäit liest déi bevorzugt Sprooche vun dengem Browser a mécht déi passend Sproochversioun vun der Säit op. Dës Kontroll leeft an dengem Browser a schéckt näischt. Soubal si eng Sprooch gewielt huet, oder s du eng am Sproochmenü auswiels, späichert däi Browser déi Sprooch op dengem Apparat. D'Startsäit geet dann déi nächste Kéier an där Sprooch op, ouni den Hiwäis iwwer d'Sprooch.
 Läsch d'Säitendaten an dengem Browser, fir se ewechzehuelen.
 
 ## Wat d'Säit aner Servere freet {#requests}
 
-D'Startsäit an d'Säit Netzwierk weisen Live-Zuele vun
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu). Déi selwecht Grupp vu
-Fräiwëllege bedreift dee Server. D'Säit Kanäl fannen freet dee Server no de Kanäl vum
-Land, dat s du auswiels. All Ufro enthält deng IP-Adress, den Numm an d'Versioun vun dengem Browser
-(de User-Agent) an, op Kanäl fannen, d'Land, dat s du gewielt hues. Keng
-aner Säit kontaktéiert en anere Server.
+D'Haaptsäit an d'Säit „Netzwierk“ weisen aktuell Zuelen vun
+[meshcore-analyzer.eu](https://meshcore-analyzer.eu). Déi selwecht Grupp vu Fräiwëllege
+bedreift dee Server. D'Säit „Kanäl fannen“ freet dee Server no de Kanäl vum
+Land, dat s du auswiels. All Ufro schéckt deng IP-Adress mat, den Numm an d'Versioun
+vun dengem Browser (den User-Agent) an, op „Kanäl fannen“, d'Land, dat s du gewielt hues. Keng
+aner Säit verbënnt sech mat engem anere Server.
 
 ## Wat eise Host gesäit {#host}
 
@@ -48,6 +57,15 @@ d'Servere vu Cloudflare deng Ufro. Déi Ufro enthält deng IP-Adress, d'Adress v
 User-Agent vun dengem Browser, wéi bei all Webserver. D'[Dateschutzerklärung](https://www.cloudflare.com/privacypolicy/)
 vu Cloudflare beschreift, wéi d'Firma mat dësen Donnéeën ëmgeet. Cloudflare freet däi Browser och, him
 eng gescheitert Verbindung ze mellen, domat d'Firma Panne gesäit.
+
+Verschidde Säiten ginn et och an enger regionaler Sprooch. Op dëse Säite freet d'Websäit
+eise Host, aus wéi engem Land an aus wéi enger Regioun deng Ufro kënnt. Esou
+kann se dir déi Sprooch ubidden. De Host fënnt dat iwwer deng IP-Adress eraus.
+Näischt gëtt gespäichert oder protokolléiert. Soubal s du eng Sprooch gewielt hues, freet
+d'Websäit net méi.
+
+De Flasher kritt d'Firmware-Datei fir däi Board iwwer dës Säit, aus de Releases vu
+MeshCore op GitHub. GitHub gesäit eise Host, net dech.
 
 D'Fräiwëlleger, déi dës Säit bedreiwen, schalten d'Webanalyse vu Cloudflare net un a
 hu keen Zougrëff op Logbicher vun eenzele Besucher.

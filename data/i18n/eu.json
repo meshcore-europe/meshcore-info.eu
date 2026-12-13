@@ -3,7 +3,7 @@
     "language": "eu",
     "name": "Euskara",
     "managed_by": "community",
-    "updated": "2026-11-30"
+    "updated": "2026-12-13"
   },
   "site_tagline": {
     "value": "Mezularitza saretik kanpo Europa osoan",
@@ -22,6 +22,12 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "f31fb882"
+  },
+  "meta_title.apps": {
+    "value": "MeshCore aplikazioa Android, iOS, PC eta weberako",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "609c8eb6"
   },
   "meta_title.community": {
     "value": "MeshCore tokiko taldeak Europan",
@@ -88,6 +94,30 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "feefe939"
+  },
+  "meta_title.guides-room-server": {
+    "value": "MeshCore room server bat konfiguratu",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "61ddbf4f"
+  },
+  "meta_title.guides-without-a-repeater": {
+    "value": "MeshCore errepikagailurik gabe, taldeentzat",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "2ff4463d"
+  },
+  "meta_title.guides-host-a-repeater": {
+    "value": "MeshCore errepikagailu bat zure eraikinean",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "9780bb5c"
+  },
+  "meta_title.found-a-repeater": {
+    "value": "MeshCore errepikagailu bat aurkitu duzu? Zer da kaxa hori",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "2831d2f8"
   },
   "meta_title.guides-filter": {
     "value": "Pakete iragazkia MeshCore errepikagailuetarako",
@@ -162,10 +192,10 @@
     "_source": "c9b8cb68"
   },
   "meta_title.support": {
-    "value": "Konpondu MeshCore arazoak",
+    "value": "MeshCore laguntza: konpondu arazo bat, ikasi nola egin",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "2c54394c"
+    "_seeded": "2026-12-13",
+    "_source": "647a0ffc"
   },
   "meta_title.support-no-nodes": {
     "value": "MeshCore-k ez du nodorik ikusten",
@@ -202,6 +232,36 @@
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "c9f8e18b"
+  },
+  "meta_title.support-add-contact": {
+    "value": "Nola gehitu kontaktu bat MeshCore-n",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "f7c11a64"
+  },
+  "meta_title.support-private-message": {
+    "value": "Nola bidali mezu pribatu bat MeshCore-n",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "b4e9f0cd"
+  },
+  "meta_title.support-reach-repeater": {
+    "value": "Nola konektatu MeshCore errepikagailu batera",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "c2efe6be"
+  },
+  "meta_title.support-manage-repeater": {
+    "value": "Nola konfiguratu MeshCore errepikagailu bat urrutitik",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "fc729a49"
+  },
+  "meta_title.support-change-key": {
+    "value": "Nola aldatu zure MeshCore gako publikoa",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "920c9aa7"
   },
   "site_description": {
     "value": "MeshCore Europan erabiltzeko komunitatearen gida: hasiera, hardwarea, talde lokalak, estaldura-mapak eta errepikagailuak. Ez-komertziala eta kode irekikoa.",
@@ -1505,6 +1565,12 @@
     "_seeded": "2026-11-02",
     "_source": "c205924d"
   },
+  "project_cat_network": {
+    "value": "Sarea",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1744b964"
+  },
   "project_archived": {
     "value": "Artxibatuta",
     "_ai": true,
@@ -2291,6 +2357,18 @@
     "_seeded": "2026-11-02",
     "_source": "0eab0a7c"
   },
+  "device.heltec-meshpocket-v2.notes": {
+    "value": "Barruan nodo bat duen bateria eramangarria da, eta zure telefonoa haririk gabe kargatzen du. GPSa du, eta errepikagailu edo room server gisa ere ibil daiteke.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "03434691"
+  },
+  "device.heltec-rc52.notes": {
+    "value": "Plaka txikia da, pantailarik eta bateria-konektorerik gabe. Pantaila eta GPSa hedapen-plaka gisa datoz.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "215ba513"
+  },
   "device.heltec-meshsolar.notes": {
     "value": "Eguzki-errepikagailurako plaka: zelda batetik lauera eta 18 eta 24 V arteko panela hartzen ditu. GPS eta pantaila gehigarriak dira.",
     "_ai": true,
@@ -2465,6 +2543,18 @@
     "_seeded": "2026-11-21",
     "_source": "5f56d266"
   },
+  "community.nl-nodenet-amsterdam.desc": {
+    "value": "Waag Futurelab-ek eta Amsterdamgo Udalak larrialdietarako mesh sare bat probatu zuten, Amsterdamgo jendeak ostatatutako 30 nodorekin. Proba pilotua 2025eko abendutik 2026ko maiatzera arte egon zen martxan.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "f79fa147"
+  },
+  "community.nl-nodenet-rotterdam.desc": {
+    "value": "Waag Futurelab-ek eta Rotterdamgo Udalak aztertzen dute nork lan egiten duen jada mesh sareekin Rotterdam eskualdean. Hiriak larrialdietarako mesh sare batekin nola lagun dezakeen ere aztertzen dute. 2026aren amaierara arte dago martxan. Taldearekin harremanetan jar zaitezke proiektuaren orriaren bidez.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "a967038e"
+  },
   "community.be-radio-actief.desc": {
     "value": "Belgikako wikia eta Discorda, MeshCore 2025aren amaieran Belgikara ekarri zuten irrati-afizionatuek sortuak. Irrati-zaletuen komunitate zabalago baten parte dira.",
     "_ai": true,
@@ -2562,10 +2652,10 @@
     "_source": "d0895f3b"
   },
   "community.dk-meshcom-sonderjylland.desc": {
-    "value": "Danierazko gidak hasteko, irrati-ezarpenetarako eta hardwarerako. Eguzki-errepikagailu baten eraikuntza-egunkaria eta zuzeneko analizatzaile bat ere badaude.",
+    "value": "Hasteko, irrati-ezarpenetarako eta hardwarerako gida daniarrak, eguzki-errepikagailu baten eraikuntza-egunkariarekin eta zuzeneko analizatzaile batekin.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "77f2c22e"
+    "_seeded": "2026-12-13",
+    "_source": "ac280630"
   },
   "community.se-meshat.desc": {
     "value": "Mesh sareetarako Suediako topagunea, foroarekin, Discordekin eta Matrix gelarekin. MeshCore MQTT eta mapa-zerbitzuak kudeatzen ditu, eta beste mesh proiektu batzuk ere lantzen ditu.",
@@ -2718,10 +2808,10 @@
     "_source": "2a7d4602"
   },
   "community.de-ffnw.desc": {
-    "value": "Freifunk elkartea: 2013tik WiFi mesh sare komunitario bat darabil Weser-Ems eskualdean, eta orain MeshCore errepikagailuak ere bai.",
+    "value": "Weser-Ems eskualdean 2013tik komunitate-WiFi mesh sare bat kudeatzen duen Freifunk elkartea. Orain MeshCore errepikagailuak ere kudeatzen ditu.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "6fd9acc0"
+    "_seeded": "2026-12-13",
+    "_source": "2063a98b"
   },
   "community.de-meshcore-dresden.desc": {
     "value": "Dresden eta inguruetan MeshCore sare bat eraikitzen ari den taldea, bere eskualde eta kanalen zerrendarekin.",
@@ -2819,6 +2909,18 @@
     "_seeded": "2026-11-30",
     "_source": "ef379b20"
   },
+  "community.de-the-maesh.desc": {
+    "value": "Stuttgart eskualdeko MeshCore komunitatea, Freifunk Stuttgart-en babesarekin. Hasierako gida, errepikagailu-ezarpenak, #stuttgart kanala eta de-bw-str eskualdea ditu.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "c22f5e0f"
+  },
+  "community.de-hessenmesh.desc": {
+    "value": "Hesse estatuko MeshCore sarea, bizilagun, larrialdi-zerbitzu eta udalerrientzat, #hessen kanalarekin.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "53406626"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Mayo konderriko mesh irrati-erabiltzaileen taldea.",
     "_ai": true,
@@ -2884,6 +2986,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "5357e7fd"
+  },
+  "community.es-madmesh.desc": {
+    "value": "Madril eta Espainia erdialdeko MeshCore komunitatea, konfigurazio-gidekin, errepikagailu-ezarpenekin eta es-centro eskualdearekin. Bere Telegram taldea Espainia osoarentzat da.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "6e9fca4b"
   },
   "community.es-nomadmesh.desc": {
     "value": "Alpujarretako MeshCore sare komunitarioa.",
@@ -2952,16 +3060,16 @@
     "_source": "ade9ad40"
   },
   "map.cz-analyzer-backup.desc": {
-    "value": "Txekiar sarearen bigarren CoreScope instantzia, analizatzaile nagusiak adina behatzaile ditu gutxi gorabehera. Erabili nagusiak huts egiten duenean.",
+    "value": "Txekiar sarearen bigarren CoreScope instantzia, analizatzaile nagusiak adina behatzaile gutxi gorabehera dituena. Erabili nagusia erorita dagoenean.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "f789aae5"
+    "_seeded": "2026-12-13",
+    "_source": "9e4cf33d"
   },
   "map.cz-rfa-corescope.desc": {
-    "value": "CoreScope instantzia txikia, behatzaile gutxi batzuekin Txekiar Errepublikako eremu batean. Txekiar komunitateak ordezko analizatzaile gisa zerrendatzen du.",
+    "value": "CoreScope instantzia txikia, Txekiar Errepublikaren zati bateko behatzaile gutxi batzuekin. Txekiar komunitateak ordezko analizatzaile gisa zerrendatzen du.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "246c8232"
+    "_seeded": "2026-12-13",
+    "_source": "3e7e375c"
   },
   "map.cz-live-map.desc": {
     "value": "Txekiar sarearen zuzeneko mapa: pakete bakoitzaren ibilbidea marrazten du iristen den heinean, nodoen jarduerarekin, estatistikekin eta ikusmen-lerroarekin.",
@@ -3210,10 +3318,10 @@
     "_source": "f3bb8a9a"
   },
   "project.meshcore-regions.desc": {
-    "value": "Munduan erabiltzen diren MeshCore eskualde-kodeen JSON katalogoa, komunitateak edita dezakeena.",
+    "value": "Mundu osoan erabiltzen diren MeshCore eskualde-kodeen JSON katalogoa, komunitateak edita dezakeena.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "ea403726"
+    "_seeded": "2026-12-13",
+    "_source": "3e57d205"
   },
   "project.zephcore.desc": {
     "value": "MeshCoreren portua Arduinotik Zephyr denbora errealeko sistema eragilera.",
@@ -3456,10 +3564,10 @@
     "_source": "e955c5f7"
   },
   "project.local-meshcore-analyzer.desc": {
-    "value": "Zure companion irratira konektatzen den Windows tresna bat. Inguruko errepikagailuek zenbat trafiko daramaten erakusten du, eskualdeka, mezu motaka eta kanalka. Begizta egiten duten paketeak ere aurkitzen ditu, eta ibilbideak mapan marrazten ditu. Paketeen datuak zure ordenagailuan geratzen dira. Doakoa erabilera pribatu eta ez-komertzialerako.",
+    "value": "Windows eta Linuxerako tresna da: zure companion irratira konektatzen da eta zure inguruko errepikagailuek zenbat trafiko daramaten erakusten du. Eskualdeka, mezu motaka eta kanalka erakusten du. Begiztan dabiltzan paketeak ere aurkitzen ditu, eta ibilbideak mapa batean marrazten ditu. Paketeen datuak zure ordenagailuan geratzen dira. Doakoa da erabilera pribatu eta ez-komertzialerako.",
     "_ai": true,
-    "_seeded": "2026-11-21",
-    "_source": "22799ea6"
+    "_seeded": "2026-12-13",
+    "_source": "3136dddf"
   },
   "project.lusofw.desc": {
     "value": "Portugalgo komunitatearen MeshCore firmwarea, Brasilen eta Galizian ere erabiltzen dena. MeshCore estandarrean oinarritzen da eta harekin bateragarria da. Portugalerako balio lehenetsiak ditu, adibidez nodoaren kokapenetik ezarritako eskualdeak.",
@@ -3473,11 +3581,23 @@
     "_seeded": "2026-11-30",
     "_source": "e451f2ca"
   },
-  "project.meshcore-ninja.desc": {
-    "value": "MeshCore ekosistemaren katalogoa: eskualdeko sareak beren irrati-ezarpenekin, gailuak, firmware bertsioak eta softwarea. 3D bidez inprimatzeko kaxak eta errepikagailu-komandoen zerrenda ere baditu.",
+  "project.dtis.desc": {
+    "value": "30 MeshCore errepikagailuko sarea Herbehereetan zehar, 10 eta 208 m arteko altueran jarrita unibertsitate, eskola eta beste bazkide batzuetan. SkyLab-ek instalatzen ditu, SURF-en laguntzarekin.",
     "_ai": true,
-    "_seeded": "2026-11-26",
-    "_source": "7b521ff1"
+    "_seeded": "2026-12-13",
+    "_source": "18c5b4fe"
+  },
+  "project.meshcore-ninja.desc": {
+    "value": "MeshCore ekosistemaren katalogoa: eskualdeko sareak beren irrati-ezarpenekin, gailuak, firmware bertsioak eta softwarea. 3Dn inprima daitezkeen kaxak eta errepikagailu-komandoen zerrenda ere baditu.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "7eca93b2"
+  },
+  "project.meshcore-fuota.desc": {
+    "value": "MeshCore errepikagailuen firmwarea LoRa bidez eguneratzen du, mesh sarearen beraren bidez. Eguneraketa adabaki gisa bidaiatzen du, manifestu sinatu batekin. Firmware berriak proba-abioa 3 aldiz huts egiten badu, errepikagailua firmware zaharrera itzultzen da. MeshCore 1.18.0-n oinarrituta.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "3d638ad5"
   },
   "guides_group_start": {
     "value": "Zure lehen nodoa",
@@ -3576,10 +3696,10 @@
     "_source": "33ec7ac8"
   },
   "guides_card_resilient_desc": {
-    "value": "Zerbaitek mesh-a oztopatzen du zure inguruan? Jakin zer den, eta aktibatu hori geldiarazten duen ezarpena zure errepikagailuan.",
+    "value": "Zerbaitek mesh sarea oztopatzen du zure inguruan? Jakin zer den, eta piztu zure errepikagailuan hori geldiarazten duen ezarpena.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "a0476ea5"
+    "_seeded": "2026-12-13",
+    "_source": "8a371928"
   },
   "guides_card_filter_title": {
     "value": "Pakete-iragazkia",
@@ -3624,10 +3744,10 @@
     "_source": "a13cc6cb"
   },
   "guides_card_cli_desc": {
-    "value": "Errepikagailu baten komandoak, bakoitza zer egiten duenarekin.",
+    "value": "Errepikagailu baten komandoak, bakoitza zer egiten duen azalduta.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "977f43d6"
+    "_seeded": "2026-12-13",
+    "_source": "a58dd107"
   },
   "firmware_card_flasher_title": {
     "value": "Flasheatu",
@@ -3713,6 +3833,18 @@
     "_seeded": "2026-11-02",
     "_source": "8877399e"
   },
+  "area_change_de_hh_regions": {
+    "value": "Gehitu zure errepikagailuak zerbitzatzen dituen eskualdeak: HanseMesh, Hamburg eta Alemaniako iparraldea. Utzi de kanpoan, Hamburgeko errepikagailuek blokeatzen dutelako.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "0b747464"
+  },
+  "area_change_de_mv_mse_regions": {
+    "value": "Gehitu zure errepikagailuak zerbitzatzen dituen eskualdeak: Alemania, haren barruan Mecklenburg-Vorpommern, eta horren barruan Mecklenburgische Seenplatte eta zure herria.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "8d1a3ff5"
+  },
   "area_change_de_mv_regions": {
     "value": "Gehitu zure errepikagailuak zerbitzatzen dituen eskualdeak, bakoitza bere gainekoaren barruan: Europe, Germany, Mecklenburg-Vorpommern eta zure herria.",
     "_ai": true,
@@ -3761,11 +3893,95 @@
     "_seeded": "2026-11-02",
     "_source": "4e3414d1"
   },
+  "area_change_es_centro_regions": {
+    "value": "Gehitu Espainia eta, haren barruan, Espainia erdialdea (es-centro). Espainia erdialdea eskualde lehenetsia bihurtzen da.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "55ad5014"
+  },
+  "area_change_path_hash_3": {
+    "value": "Erabili 3 byteko bide-hasha: 16.7 milioi errepikagailu bereizten ditu, 256 beharrean.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "bfbf7981"
+  },
+  "area_change_es_centro_max": {
+    "value": "Utzi flood paketeak errepikatzeari 10 jauziren ondoren. Firmwarearen balio lehenetsia 64 da.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1c86cfed"
+  },
+  "area_change_es_centro_max_advert": {
+    "value": "Utzi iragarkiei gehienez 8 jauzi egiten, firmwarearen balio lehenetsia. MadMesh-ek orri honek errepikagailu guztientzat gomendatzen dituen 3 jauziak baino gehiago onartzen ditu.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "65313e39"
+  },
+  "area_change_es_centro_max_unscoped": {
+    "value": "Utzi eskualderik gabeko paketeak errepikatzeari 10 jauziren ondoren. MadMesh-ek orri honek errepikagailu guztientzat gomendatzen duen jauzi 1 baino gehiago onartzen du.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "43fe4b9f"
+  },
+  "area_change_zero_hop_off": {
+    "value": "Itzali zure ondoko zuzenek bakarrik entzuten duten iragarkia.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "50df9ac7"
+  },
+  "area_change_flood_advert_24": {
+    "value": "Bidali zure flood iragarkia 24 orduro.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "6b7bd03e"
+  },
+  "area_change_es_centro_companion_region": {
+    "value": "Ezarri eskualde lehenetsia (Default Region Scope) es-centro gisa. Eman kanal publikoari es eskualdea.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "10e07232"
+  },
+  "area_change_companion_path_hash_3": {
+    "value": "Ezarri bide-hasharen tamaina lehenetsia 3 bytetan.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "523d4b4b"
+  },
   "area_preset": {
     "value": "Irrati-preseta",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "6fd605ec"
+  },
+  "area_note_es_centro": {
+    "value": "Comunidad de Madrid-erako, eta Sierra de Guadarrama eta Montes de Toledo arteko Castilla-La Mancha eta Castilla y León-eko zatietarako. Tokiko taldeak es-centro aukeratu zuen eskualde lehenetsi gisa 2026ko abenduaren 1etik aurrera.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "97deda71"
+  },
+  "area_note_de_hh": {
+    "value": "Hamburgek eta inguruak SF7 erabiltzen dute 2026ko abenduaren 6tik. Aplikazioak ez du Hamburgerako presetik, beraz aukeratu Netherlands: balio berberak ditu. Lotura ahul batean CR8 erabil dezakezu CR5en ordez.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1bf184a8"
+  },
+  "area_note_de_mv_mse": {
+    "value": "Mecklenburgische Seenplatte barrutiko MSEmesh-ek EU/UK (Narrow) aldaketarik gabe erabiltzen du, beraz SF8. Mecklenburg-Vorpommern-eko gainerakoak SF9 erabiltzen du.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "9627680c"
+  },
+  "area_note_de_mv": {
+    "value": "Mecklenburg-Vorpommern-ek SF9 erabiltzen du 2026ko abenduaren 1etik, bere errepikagailuak gutxi eta elkarrengandik urrun daudelako. Aplikazioak ez du horretarako presetik, beraz aukeratu EU/UK (Narrow) eta ezarri spreading factor-a 9an eskuz.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "4e5d9cea"
+  },
+  "area_radio_preset_value": {
+    "value": "preset: {value}",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1095bf6d"
   },
   "area_note_pt_bridges": {
     "value": "Portugalek bi presetak erabiltzen ditu, eta zubiek MeshCore trafiko guztia eramaten dute haien artean. Portugal 433-rako 433 MHz-eko irratia duen plaka bat behar duzu.",
@@ -4283,6 +4499,12 @@
     "_seeded": "2026-11-02",
     "_source": "3f05bbfc"
   },
+  "regions_body_flat": {
+    "value": "Eskualdea eremu baten kodea da. Eman zure errepikagailuari bera dagoen eskualdeak. Horietako edozeinentzako mezuak igortzen ditu.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "70e3951a"
+  },
   "regions_map_body": {
     "value": "Erabiltzen diren kodeak eremuaren arabera aldatzen dira. Mapak zure inguruko errepikagailuek erabiltzen dituzten eskualdeak erakusten ditu: erabili zure bizilagunenak, bestela zure errepikagailuak haien mezuak baztertzen ditu.",
     "_ai": true,
@@ -4628,8 +4850,20 @@
   "cli_build_wifi": {
     "value": "WiFi",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-13",
+    "_source": "337253f2"
+  },
+  "cli_build_screen": {
+    "value": "pantaila bat",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "bdbecfbb"
+  },
+  "cli_build_buzzer": {
+    "value": "buzzer bat",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "d17d5784"
   },
   "cli_group_operational": {
     "value": "Berrabiarazi, berrezarri eta eguneratu",
@@ -4724,8 +4958,14 @@
   "cli_group_wifi": {
     "value": "WiFi",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "10df5f54"
+    "_seeded": "2026-12-13",
+    "_source": "337253f2"
+  },
+  "cli_group_screen": {
+    "value": "Pantaila eta buzzerra",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "ca1e26ba"
   },
   "cmd_reboot_desc": {
     "value": "Nodoa berehala berrabiarazten du, eta nodoak ez dizu erantzunik bidaltzen. Erabili berrabiarazi ondoren bakarrik indarrean jartzen diren ezarpenak aplikatzeko.",
@@ -4758,10 +4998,10 @@
     "_source": "39198623"
   },
   "cmd_start_ota_desc": {
-    "value": "Firmwarearen eguneratzea airez abiarazten du, onartzen duten ESP32 eta nRF52 plaketan. ESP32 plakak WiFi sarbide-puntu bat irekitzen du, nRF52 plakak Bluetooth eguneratze bat abiarazten du.",
+    "value": "Firmware-eguneraketa bat abiatzen du airetik, hori onartzen duten ESP32 eta nRF52 plaketan. ESP32k WiFi sarbide-puntu bat irekitzen du, nRF52k Bluetooth eguneraketa bat abiatzen du.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "69bd5985"
+    "_seeded": "2026-12-13",
+    "_source": "fc015cac"
   },
   "cmd_erase_desc": {
     "value": "Nodoaren fitxategi-sistema ezabatzen du, ezarpenak eta identitatea barne, seriekotik bakarrik. Erabili fabrikako berrezartzerako, ezin baituzu desegin.",
@@ -4780,6 +5020,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "21526c3a"
+  },
+  "cmd_advert_loc_desc": {
+    "value": "Iragarkietako kokapena aukeratzen du: bat ere ez, GPS kokapen bizia (share) edo gordetako lat eta lon (prefs). gps advert ezarpen bera da, eta GPSrik gabeko nodo batean ere badabil.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "927622d2"
   },
   "cmd_advert_zerohop_desc": {
     "value": "Iragarki bat zuzeneko auzokideei bakarrik bidaltzen die, eta errepikagailu batek ere ez du aurrera pasatzen. Erabili nodoa inguruan iragartzeko, mesh sare osoa kargatu gabe.",
@@ -5093,6 +5339,12 @@
     "_seeded": "2026-11-02",
     "_source": "67348593"
   },
+  "cmd_ro_password_desc": {
+    "value": "Jendeari irakurtzeko soilik saioa hasteko aukera ematen dion pasahitza ezartzen du. Utzi pasahitza kanpoan irakurtzeko soilik saio-hasierak itzaltzeko.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "807e8fe1"
+  },
   "cmd_owner_info_desc": {
     "value": "Besteek nodoari eska diezaioketen kontaktu-testua ezartzen du, adibidez zure izena. Idatzi | karakterea lerro berri bat hastea nahi duzun lekuan.",
     "_ai": true,
@@ -5196,10 +5448,10 @@
     "_source": "b8156296"
   },
   "cmd_gps_desc": {
-    "value": "GPSa piztuta dagoen, fix-a duen eta zenbat satelite ikusten dituen erakusten du. On eta off formek GPSa aldatzen dute eta aukera gordetzen dute.",
+    "value": "Erakusten du GPSa piztuta dagoen, bere azken finkapena zenbat denbora duen eta finkapen horrek zenbat satelite izan zituen. on eta off formek GPSa pizten eta itzaltzen dute, eta aukera gordetzen dute.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6b7484f4"
+    "_seeded": "2026-12-13",
+    "_source": "455da595"
   },
   "cmd_gps_diag_desc": {
     "value": "GPSa piztuta dagoen, zenbat satelite ikusten dituen eta fix-a duen erakusten du. Erabili nodoak kokapenik lortzen ez duenean.",
@@ -5224,6 +5476,36 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "e7bb3d85"
+  },
+  "cmd_gps_fix_desc": {
+    "value": "Azken GPS finkapenaren kokapena, bere sateliteak eta zenbat denbora duen erakusten du. Finkapenik gabe, GPSa zenbat denboraz bilatzen ari den erakusten du.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "5d53a5ec"
+  },
+  "cmd_gps_once_desc": {
+    "value": "Finkapen bat lortzen du orain. Itzalita zegoen GPSa horretarako pizten da, eta gero berriro itzaltzen da. Gehitu -s erlojua GPS ordutik ere ezartzeko.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "ddcd693c"
+  },
+  "cmd_gps_period_desc": {
+    "value": "GPSak finkapenen artean zenbat lo egiten duen ezartzen du, energia aurrezteko; 0rekin piztuta geratzen da. Aldi bat ezartzeak GPSa ere pizten du.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1ee5e4b4"
+  },
+  "cmd_gps_firstfix_desc": {
+    "value": "GPSak bere lehen finkapena zenbat denboraz bila dezakeen ezartzen du, hurrengo aldira arte lotan geratu aurretik. 0rekin bat lortu arte bilatzen du.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "388ce6f2"
+  },
+  "cmd_gps_fix_stats_desc": {
+    "value": "Abiatu ondoren GPSak bere azken finkapenerako zenbat denbora behar izan zuen erakusten du, eta orain arteko luzeena. Jarraian finkapenarekin eta finkapenik gabe izandako abioak ere zenbatzen ditu.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "6010c825"
   },
   "cmd_sensor_list_desc": {
     "value": "Sentsore-kudeatzailearen ezarpen pertsonalizatuak zerrendatzen ditu, haien balioekin. Zerrenda luze bat jarraitzeko indizearekin amaitzen da.",
@@ -5276,8 +5558,8 @@
   "cmd_bridge_channel_desc": {
     "value": "ESP-NOW zubi batek bere loturarako erabiltzen duen WiFi kanala ezartzen du. Honekin hitz egiten duen zubi orok kanal bera behar du.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "924d978f"
+    "_seeded": "2026-12-13",
+    "_source": "fa096806"
   },
   "cmd_bridge_secret_desc": {
     "value": "ESP-NOW zubi bateko paketeak nahasten dituen sekretu partekatua ezartzen du. Erabili sekretu bera honekin hitz egiten duen zubi guztietan.",
@@ -5297,41 +5579,113 @@
     "_seeded": "2026-11-02",
     "_source": "82dc0ee0"
   },
-  "cmd_tz_offset_desc": {
-    "value": "Zure ordu-eremua ezartzen du, UTC ordutik ordu osotan. Companion-ak bere pantailako erlojurako erabiltzen du.",
+  "cmd_ble_name_desc": {
+    "value": "Zure telefonoak parekatzean ikusten duen Bluetooth izena ezartzen du, berrabiarazi ondoren. Utzi izena kanpoan MeshCore- eta nodoaren izenera itzultzeko.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "d2a9942a"
+    "_seeded": "2026-12-13",
+    "_source": "a82d4f85"
+  },
+  "cmd_tz_offset_desc": {
+    "value": "Zure ordu-eremua ezartzen du UTCtik orduetan, adibidez 1 edo 5.5. Companion-ak bere pantailako erlojurako erabiltzen du.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "ba9e5a1e"
   },
   "cmd_wifi_ssid_desc": {
     "value": "Companion-a konektatzen den WiFi sarearen izena erakusten edo ezartzen du. Ezarri wifi.pwd ere, eta berrabiarazi konektatzeko.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6e53eb6a"
+    "_seeded": "2026-12-13",
+    "_source": "0191acaf"
   },
   "cmd_wifi_pwd_desc": {
-    "value": "WiFi sarearen pasahitza erakusten edo ezartzen du, eta berrabiarazi aplikatzeko. Komandoak bidaltzen uzten diozun kontaktu batek ere irakur dezake.",
+    "value": "WiFi sarearen pasahitza erakusten edo ezartzen du; berrabiarazi aplikatzeko. Komandoak bidaltzeko baimena ematen diozun kontaktu batek ere irakur dezake.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "15b5453a"
+    "_seeded": "2026-12-13",
+    "_source": "7f2ba41d"
   },
   "cmd_wifi_enabled_desc": {
     "value": "WiFi pizten du 1ekin edo itzaltzen du 0rekin, berrabiarazi ondoren. Sare-izenik gabe, companion-ak ez du WiFi abiarazten.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "7dbbf8f1"
+    "_seeded": "2026-12-13",
+    "_source": "119b49e7"
   },
   "cmd_wifi_clear_desc": {
-    "value": "WiFi sarearen izena eta pasahitza companion-etik kentzen ditu. Berrabiarazi aldaketa aplikatzeko.",
+    "value": "WiFi sarearen izena eta pasahitza kentzen ditu companion-etik. Berrabiarazi aldaketa aplikatzeko.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "29938727"
+    "_seeded": "2026-12-13",
+    "_source": "1b68ba6d"
   },
   "cmd_wifi_status_desc": {
-    "value": "Companion-a WiFi sarera konektatuta dagoen erakusten du, eta zure sareko IP helbidea. Companion-ak aplikazioaren konexioak helbide horretan hartzen ditu, 5000 atakan.",
+    "value": "Companion-a WiFira konektatuta dagoen erakusten du, eta zure sareko bere IP helbidea. Companion-ak helbide horretan, 5000 atakan, onartzen ditu aplikazioaren konexioak.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "38894245"
+    "_seeded": "2026-12-13",
+    "_source": "96529ac0"
+  },
+  "cmd_buzzer_desc": {
+    "value": "Companion-aren buzzerra pizten edo itzaltzen du. Plakaren pantailako buzzer-etengailuaren ezarpen bera da.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "14db9bb6"
+  },
+  "cmd_ui_show_clock_desc": {
+    "value": "Erloju bat erakusten du companion-aren pantailan. Ezarri lehenik zure ordu-eremua tz.offset-ekin.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "323d607b"
+  },
+  "cmd_ui_auto_off_delay_desc": {
+    "value": "Pantaila zenbat segundoren ondoren itzaltzen den ezartzen du. 0rekin pantaila piztuta geratzen da.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "343053d7"
+  },
+  "cmd_ui_auto_off_blank_desc": {
+    "value": "E-ink pantaila bat garbitzen du itzaltzean, eta bere kontrolagailua lotan jartzen du. 0rekin azken irudia geratzen da, bateriaren gainean lo-ikono batekin.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "c64b5004"
+  },
+  "cmd_ui_auto_off_keep_msgs_desc": {
+    "value": "Mezu baten aurrebista uzten du e-ink pantaila batean itzaltzean. ui.auto_off_blank 1 denean bakarrik du eragina.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "be6e778c"
+  },
+  "cmd_ui_max_partial_desc": {
+    "value": "E-ink pantaila batek zenbat freskatze partzialen ondoren marrazten duen osorik ezartzen du. Erabili irudia sarri urratzen denean; pantaila hurrengo aldiz esnatzean aplikatzen da.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1db89446"
+  },
+  "cmd_ui_backlight_delay_desc": {
+    "value": "Atzeko argia piztu ondoren zenbat segundoz piztuta geratzen den ezartzen du. Erabili -1 piztuta mantentzeko eta -2 itzalita mantentzeko.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "69a4723a"
+  },
+  "cmd_ui_backlight_on_keys_desc": {
+    "value": "Atzeko argia pizten du tekla bat sakatzen duzunean. Atzeko argiaren botoia duen plaka bat 0an hasten da.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "45d6198c"
+  },
+  "cmd_ui_backlight_on_msgs_desc": {
+    "value": "Atzeko argia pizten du mezu bat iristen denean.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "936b5c91"
+  },
+  "cmd_ui_nd_name_desc": {
+    "value": "Izenak erakusten ditu nodoen aurkikuntza-pantailan; 0rekin gako publiko bakoitzaren hasiera erakusten du. Izenekin, pantailan ez dira beti bi seinale-balioak sartzen.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "67f2cc00"
+  },
+  "cmd_ui_gps_action_desc": {
+    "value": "Pantailako GPS teklak zer egiten duen aukeratzen du: toggle-k GPSa piztu eta itzaltzen du, once-k finkapen bat lortzen du. GPS etengailua duen plaka bat once-n hasten da.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "d4c1db5f"
   },
   "keygen_find_title": {
     "value": "1. Aurkitu aurrizki libre bat",
@@ -5556,16 +5910,40 @@
     "_source": "2b7ffced"
   },
   "guides_card_support_title": {
-    "value": "Konpondu arazo bat",
+    "value": "Laguntza",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-13",
+    "_source": "b79cac92"
   },
   "guides_card_support_desc": {
-    "value": "Nodorik ez, galdutako mezuak, Bluetooth, mapa edo flasherra: kausa eta konponbidea.",
+    "value": "Konpondu arazo bat, adibidez nodorik ez edo galdutako mezuak, edo jakin nola gehitu kontaktu bat edo iritsi errepikagailu batera.",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "23c9d6dc"
+    "_seeded": "2026-12-13",
+    "_source": "cb5d84b0"
+  },
+  "guides_card_room_server_title": {
+    "value": "Konfiguratu room server bat",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "f009824a"
+  },
+  "guides_card_room_server_desc": {
+    "value": "Zure eremurako iragarki-taula: irismenetik kanpo zegoen jendeak galdu zituen mezuak jasotzen ditu.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "e572565b"
+  },
+  "guides_card_without_a_repeater_title": {
+    "value": "Mezuak errepikagailurik gabe",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "89263373"
+  },
+  "guides_card_without_a_repeater_desc": {
+    "value": "Mendi-ibilaldi, itsasontzi edo jaialdi-zelai bateko talde batentzat: zer dabilen irismen zuzenean, eta nola iritsi urrunago.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "59e5bc68"
   },
   "ch_count_one": {
     "value": "{country}: kanal 1 entzunda.",
@@ -6005,6 +6383,48 @@
     "_seeded": "2026-11-02",
     "_source": "8bc96136"
   },
+  "release.v1-19-0.1": {
+    "value": "Errepikagailu edo sentsore batek irakurtzeko soilik pasahitza izan dezake set ro.password-ekin. Admin, gonbidatu eta irakurtzeko soilik pasahitzek orain elkarren artean desberdinak izan behar dute.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "843357ec"
+  },
+  "release.v1-19-0.2": {
+    "value": "GPSak energia aurreztu dezake: gps period-ek tarte batean esnatzen du, eta gps once-k finkapen bat lortzen du. Companion batek ere onartzen ditu GPS komandoak.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "576d9177"
+  },
+  "release.v1-19-0.3": {
+    "value": "Companion batek komandoak ditu bere Bluetooth izenerako, buzzerrerako, bateria-irakurketarako eta pantaila-ezarpenetarako.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "5a460e45"
+  },
+  "release.v1-19-0.4": {
+    "value": "Errepikagailu batek bere sentsore-irakurketak harpidetzen den edonori bidaltzen dizkio, sentsore batek jada egiten zuen bezala. Sentsore batek mugitu dela ere jakinaraz dezake.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "51695515"
+  },
+  "release.v1-19-0.5": {
+    "value": "Pantaila duen companion batek pantaila txikietan sartzen den erlojua du, eta joystick-blokeoa menuan bi aldiz sakatuta. Ez du koordenaturik erakusten GPSak finkapena izan aurretik.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "27d5a496"
+  },
+  "release.v1-19-0.6": {
+    "value": "Plaka berriak: Heltec MeshPocket V2 eta RC52, DFRobot LoRaWAN ESP32-S3 eta Raspberry Pi Pico 2 W.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "0254b8d1"
+  },
+  "release.v1-19-0.7": {
+    "value": "Konponduta: USB seriea Xiao ESP32-S3 Wio-n eta erloju-txipa Thinknode M6-n. Admin batek ez du jada sarbidea galtzen nodo batek admin kopuru maximoa duenean.",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "585dde22"
+  },
   "release.v1-18-0.1": {
     "value": "Zure companion-ak komando-lerroa du orain: ireki Command Line aplikazioan, 1.50 bertsioan edo berriago batean. Remote CLI baimena ematen diozun kontaktu batek komandoak bidal diezazkioke mesh sarearen bidez.",
     "_ai": true,
@@ -6036,10 +6456,10 @@
     "_source": "1355f413"
   },
   "release.v1-18-0.6": {
-    "value": "Bluetooth companion firmwareak WiFia ere badu hainbat plakatan, besteak beste Heltec, Wireless Paper, RAK eta Xiao S3; konfiguratu aplikazioan.",
+    "value": "Bluetooth companion firmwareak WiFi ere egiten du hainbat plakatan, besteak beste Heltec, Wireless Paper, RAK eta Xiao S3; konfiguratu aplikazioan.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "0d070c73"
+    "_seeded": "2026-12-13",
+    "_source": "b8c6f1bf"
   },
   "release.v1-17-1.1": {
     "value": "Kanpoko anplifikadorea duten plaketan, harreraren irabazi-ezarpena gorde egiten da orain. Eguneratu ondoren, egiaztatu radio.fem.rxgain eta radio.rxgain zure errepikagailuan.",
@@ -6756,16 +7176,28 @@
     "_source": "e6dbc0b0"
   },
   "menu_support": {
-    "value": "Konpondu arazo bat",
+    "value": "Laguntza",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "7a0dcd5a"
+    "_seeded": "2026-12-13",
+    "_source": "b79cac92"
   },
   "menu_support_sub": {
-    "value": "Kausa eta konponbidea, arazoz arazo",
+    "value": "Konpondu arazo bat edo jakin nola egin",
     "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "a2b02b6f"
+    "_seeded": "2026-12-13",
+    "_source": "453411a2"
+  },
+  "menu_apps": {
+    "value": "MeshCore aplikazioak",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "1fea7973"
+  },
+  "menu_apps_sub": {
+    "value": "Zure telefono, ordenagailu edo nabigatzailerako",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "b553bccc"
   },
   "menu_fw_console": {
     "value": "Serie-kontsola",
@@ -6910,6 +7342,30 @@
     "_ai": true,
     "_seeded": "2026-11-21",
     "_source": "29c34a2e"
+  },
+  "menu_guide_room_server": {
+    "value": "Room server",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "68b91cc5"
+  },
+  "menu_guide_room_server_sub": {
+    "value": "Zure eremurako iragarki-taula",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "bf7976fe"
+  },
+  "menu_guide_without_repeater": {
+    "value": "Errepikagailurik gabe",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "e35bef65"
+  },
+  "menu_guide_without_repeater_sub": {
+    "value": "Talde batekin mendi-ibilaldian edo itsasontzian",
+    "_ai": true,
+    "_seeded": "2026-12-13",
+    "_source": "fbb03002"
   },
   "menu_guide_resilient": {
     "value": "Egin mesh sarea erresilientea",

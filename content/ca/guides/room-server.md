@@ -5,11 +5,11 @@ description: 'Configura un room server de MeshCore: flasheja''l, defineix-ne el 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '00000000'
+  source_hash: 'e6b089dc'
   seeded: '2026-12-12'
   fields: {title: 'f009824a', lead: 'fee6ea65', description: '64bad31d'}
-  sections: ['e445de0c', 'd5a2ba81', 'a2cac539', '', 'a7e43b6c', '90136e6c']
-  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '7e664843', '8d420aad', '5af18a4f', 'e0312c5c', '', '', '', '', '', '', '', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
+  sections: ['e445de0c', 'd5a2ba81', 'a2cac539', 'd9f101ec', 'a7e43b6c', '90136e6c']
+  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '7e664843', '8d420aad', '5af18a4f', 'e0312c5c', 'ed7ec5eb', 'ab1e7d03', 'adc42fbc', 'e239d5d7', '3ecc7110', '99c60406', '65274640', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
 ---
 
 Aquesta pàgina segueix el firmware 1.19.0 de MeshCore.
@@ -37,34 +37,34 @@ El firmware de MeshCore funciona en plaques LoRa, no en un ordinador Raspberry P
 El seu codi font té una versió de room server per a la Raspberry Pi Pico W, una petita
 placa de microcontrolador.
 
-## 2. Set it up over USB {#setup}
+## 2. Configura'l per USB {#setup}
 
-Keep the board on the USB cable. Open the [serial console](/firmware/console/)
-in Chrome or Edge, and type these commands:
+Deixa la placa connectada al cable USB. Obre la [consola sèrie](/firmware/console/)
+a Chrome o Edge i escriu aquestes ordres:
 
-| What | Command |
+| Què | Ordre |
 | --- | --- |
-| Your area's preset | `set radio <freq>,<bw>,<sf>,<cr>` |
-| Its name | `set name <name>` |
-| Admin password | `password <new password>` |
-| Password to join | `set guest.password <password>` |
-| Its position, optional | `set lat <lat>` and `set lon <lon>` |
-| Restart | `reboot` |
+| El preset de la teva zona | `set radio <freq>,<bw>,<sf>,<cr>` |
+| El seu nom | `set name <name>` |
+| Contrasenya d'administrador | `password <new password>` |
+| Contrasenya per entrar | `set guest.password <password>` |
+| La seva posició, opcional | `set lat <lat>` i `set lon <lon>` |
+| Reinici | `reboot` |
 
-[Recommended settings](/guides/settings/) lists the preset values per area.
-Without the right preset, the room server does not hear the mesh.
+[Configuració recomanada](/guides/settings/) llista els valors del preset de cada zona.
+Sense el preset correcte, el room server no sent la malla.
 
-**Change the admin password.** It starts as `password`, and anyone who logs in
-with it becomes an admin. Since 1.19 it has to differ from the password to
-join.
+**Canvia la contrasenya d'administrador.** Comença com a `password`, i qui hi
+inicia sessió es converteix en administrador. Des de la 1.19 ha de ser diferent
+de la contrasenya per entrar.
 
-**Pick the password to join.** Most builds start with `hello`; `get
-guest.password` shows yours. Everyone who knows it can read and post. Share it
-with the people you want in the room.
+**Tria la contrasenya per entrar.** La majoria de builds comencen amb `hello`; `get
+guest.password` mostra la teva. Tothom qui la coneix pot llegir i publicar. Comparteix-la
+amb les persones que vols a la sala.
 
-**Let others read without a password**, if you want: `set allow.read.only on`
-lets anyone in to read, but not to post. It is off by default, so a wrong password
-gets no answer.
+**Deixa que altres llegeixin sense contrasenya**, si vols: `set allow.read.only on`
+deixa entrar tothom a llegir, però no a publicar. Ve desactivat de sèrie, de manera que una contrasenya
+incorrecta no rep resposta.
 
 ## 3. Col·loca'l {#place}
 

@@ -5,66 +5,60 @@ description: 'Rhestr wirio ar gyfer ailadroddydd MeshCore cyn iddo fynd ar do ne
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '5bbc2cbe'
-  seeded: '2026-11-21'
+  source_hash: '75e42dba'
+  seeded: '2026-12-13'
   fields: {title: 'e982ea2f', lead: '664a2839', description: '01f56863'}
-  sections: ['d512dacf', '4d357087', '75706984', '8a484df5', '33fd8c68']
-  blocks: ['d512dacf', 'a7ba4c46', '6a427551', '2f0a8827', '2bda1638', '589c7b4f', '5fedefb7', 'e12f330e', 'd6d0b21c']
+  sections: ['916da04d', 'fa59a622', '4a833bd1', '21c7dea3', 'b0bca495']
+  blocks: ['916da04d', 'a7ba4c46', '138f2416', '2f0a8827', '88fd1f4a', '589c7b4f', '24e580b9', 'e12f330e', 'f9d29fc2']
 ---
 
-Mae'n anodd cyrraedd ailadroddydd ar do, felly gwiria fe tra mae'n dal ar dy
-ddesg. Mae'r [canllaw ailadroddydd](/repeater-guide/) yn esbonio pob cam. Mae'r
-gwerthoedd, fel y rhagosodiad a'r terfynau naid, yn dod o
-[osodiadau dy ardal](/guides/settings/). Teipia'r gorchmynion dros USB, er
-enghraifft yn y [consol cyfresol](/firmware/console/). Mae'r rhestr hon yn
-dilyn cadarnwedd MeshCore v1.18.0.
+Mae'n anodd cyrraedd ailadroddydd ar do, felly gwiria ef tra bo ar dy ddesg o hyd. Mae'r [canllaw ailadroddydd](/repeater-guide/) yn esbonio pob cam. Mae'r gwerthoedd, fel y rhagosodiad a'r terfynau naid, yn dod o'r [gosodiadau ar gyfer dy ardal](/guides/settings/). Teipia'r gorchmynion dros USB, er enghraifft yn y [consol cyfresol](/firmware/console/). Mae'r rhestr hon yn dilyn cadarnwedd MeshCore 1.19.0.
 
 ## Cyn i ti ddechrau {#start}
 
-- [ ] Mae'r [mapiau darpariaeth](/map/) neu dy [grŵp lleol](/community/) yn
-      dweud bod angen ailadroddydd ar yr ardal. Gweler
-      [Oes angen un arnat ti?](/repeater-guide/#need)
-- [ ] Mae perchennog y safle wedi cytuno, ac rwyt ti'n gallu cyrraedd yr
-      ailadroddydd i'w gynnal.
-- [ ] Mae'r batri a'r panel wedi'u maintioli ar gyfer mis gwaethaf y gaeaf.
-      Gweler [Maintioli pŵer a solar](/repeater-guide/#power).
+- [ ] Mae'r [mapiau darpariaeth](/map/) neu dy [grŵp lleol](/community/) yn dweud
+      bod angen ailadroddydd yn yr ardal. Gwela [Oes angen un arnat ti?](/repeater-guide/#need)
+- [ ] Mae perchennog y safle wedi cytuno, a gelli di gyrraedd yr ailadroddydd
+      i'w gynnal a'i gadw. Gwela [Ailadroddydd ar dy adeilad](/guides/host-a-repeater/).
+- [ ] Mae'r batri a'r panel yn ddigon mawr ar gyfer mis gwaethaf y gaeaf. Gwela
+      [Maint pŵer a solar](/repeater-guide/#power).
 
 ## Wrth dy ddesg, dros USB {#usb}
 
-- [ ] Mae'r bwrdd yn rhedeg cadarnwedd **Repeater**: mae `ver` yn dangos ei
-      fersiwn. Gweler [Ei sefydlu](/repeater-guide/#config).
-- [ ] Ar fwrdd nRF52, mae `OTAFIX` yn yr ateb i `get bootloader.ver`. Gweler
-      [Diweddara fe dros yr awyr](/repeater-guide/#update).
+- [ ] Mae'r bwrdd yn rhedeg cadarnwedd **Repeater**: mae `ver` yn dangos ei fersiwn. Gwela
+      [Ei osod](/repeater-guide/#config).
+- [ ] Ar fwrdd nRF52, mae'r ateb i `get bootloader.ver` yn cynnwys `OTAFIX`.
+      Gwela [Ei ddiweddaru dros yr awyr](/repeater-guide/#update).
 - [ ] Mae `get radio` yn dangos rhagosodiad dy ardal.
-- [ ] Mae `get dutycycle` yn dangos 10. Gweler [Cylch dyletswydd](/repeater-guide/#duty-cycle).
-- [ ] Mae `get tx` ac ennill dy antena gyda'i gilydd yn aros o fewn 500 mW
-      e.r.p. Gweler [Pŵer: e.r.p. a dy antena](/repeater-guide/#erp).
-- [ ] Nid `password` yw'r cyfrinair gweinyddu bellach.
+- [ ] Mae `get dutycycle` yn dangos 10. Gwela [Cylch dyletswydd](/repeater-guide/#duty-cycle).
+- [ ] Mae cyfanswm `get tx` ac enillion dy antena yn aros o fewn 500 mW e.r.p. Gwela
+      [Pŵer: e.r.p. a dy antena](/repeater-guide/#erp).
+- [ ] Nid `password` yw'r cyfrinair gweinyddu mwyach.
 - [ ] Mae `get guest.password` yn dangos cyfrinair.
-- [ ] Mae `get name` yn dangos yr enw mae dy grŵp lleol yn ei roi i'w
-      ailadroddyddion.
+- [ ] Mae `get name` yn dangos yr enw mae dy grŵp lleol yn ei ddefnyddio ar gyfer ei ailadroddyddion.
 - [ ] Mae `get lat` a `get lon` yn dangos lleoliad y safle.
-- [ ] Mae `get owner.info` yn dangos sut mae gweithredwyr eraill yn dy
-      gyrraedd di.
-- [ ] Mae `region` yn dangos rhanbarthau dy ardal. Mae `get flood.max.advert`
-      a `get flood.max.unscoped` yn dangos ei therfynau naid. Gweler
+- [ ] Mae `get owner.info` yn dangos sut gall gweithredwyr eraill dy gyrraedd.
+- [ ] Mae `region` yn dangos rhanbarthau dy ardal. Mae `get flood.max.advert` a
+      `get flood.max.unscoped` yn dangos ei therfynau naid. Gwela
       [Cadw'r traffig yn isel](/guides/settings/#traffic).
-- [ ] Rwyt ti wedi cadw'r allwedd breifat o `get prv.key` yn rhywle diogel.
-- [ ] Mae `clock` yn dangos yr amser ar hyn o bryd, yn UTC.
-- [ ] Ar solar, mae `powersaving` yn dangos `on`.
+- [ ] Rwyt ti wedi cadw'r allwedd breifat o `get prv.key` mewn lle diogel.
+- [ ] Mae `clock` yn dangos yr amser cyfredol, yn UTC.
+- [ ] Ar bŵer solar, mae `powersaving` yn dangos `on`.
 
 ## Ar y to {#roof}
 
 - [ ] Mae'r antena wedi'i chysylltu cyn i'r ailadroddydd gael pŵer.
-- [ ] Mae'r antena'n sefyll yn syth ar ben y mast, ymhell o fetel. Gweler
+- [ ] Mae'r antena'n sefyll yn syth ar ben y mast, i ffwrdd o fetel. Gwela
       [Mowntio](/guides/antenna/#mounting).
-- [ ] Mae pob cysylltydd allanol wedi'i selio, ac mae dolen ddiferu ar y cebl.
-- [ ] Mae'r cas ar gau, gyda thwll awyru neu dwll draenio. Gweler
+- [ ] Mae pob cysylltydd awyr agored wedi'i selio, ac mae dolen ddiferu ar y cebl.
+- [ ] Mae'r cas ar gau, gyda thwll awyru neu dwll draenio. Gwela
       [Caledwedd](/repeater-guide/#hardware).
+- [ ] Mae label ar y blwch yn dweud sut i gysylltu â thi, gyda'r ddolen
+      `meshcore-info.eu/found`. Mae'n esbonio i rywun sy'n dod o hyd iddo
+      [beth yw'r blwch](/found-a-repeater/).
 
 ## Cyn i ti adael {#leave}
 
-- [ ] O bellter, mae dy gydymaith yn cyrraedd yr ailadroddydd yn yr ap.
-- [ ] Rwyt ti wedi anfon `advert`, felly mae nodau ar draws y rhwyll yn dysgu
-      am yr ailadroddydd.
-- [ ] Mae dy [grŵp lleol](/community/) yn gwybod ei fod e ar waith.
+- [ ] O bell, mae dy gydymaith yn cyrraedd yr ailadroddydd yn yr ap.
+- [ ] Rwyt ti wedi anfon `advert`, felly mae nodau ar draws y rhwyll yn dysgu am yr ailadroddydd.
+- [ ] Mae dy [grŵp lleol](/community/) yn gwybod ei fod ar waith.

@@ -5,11 +5,11 @@ description: 'Pārpludinājumi un spams MeshCore tīklā: kā atpazīt katru vei
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '500188ff'
-  seeded: '2026-11-02'
+  source_hash: 'f3424fe8'
+  seeded: '2026-12-13'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', '133c764a', 'a3bb5172', 'f4cc9cad', 'ace7b1ee', '89651002', 'f4dfdf59', '764c832c', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', 'e862fb9b', '0046b51f', '25f34d1d', 'c3c3ea52', '853a0f1d', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'fb79c493', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', '537d0930', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', 'ace7b1ee', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
 ---
 
 Vai ziņas pienāk vēlu vai nepienāk vispār? Vai Public pildās ar atkritumiem? Tas ir
@@ -30,24 +30,24 @@ Tabulās minētie iestatījumi balstās uz to, ko dara programmaparatūra. Ne vi
 tiem jau ir apturējuši pārpludinājumu īstā tīklā.
 
 {{< callout type="warning" >}}
-Dažiem iestatījumiem šajā lapā vajadzīga DMC programmaparatūra. Standarta **MeshCore**
-1.18.0 ietver reģionus, lēcienu ierobežojumus `flood.max.*`, cilpu noteikšanu un darba
-ciklu (duty cycle). Pakešu filtrs ir noteikumi, ar kuriem tavs retranslators atmet
-atkritumus. Tas ir pieejams **DMC programmaparatūrā** no
-[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Tāpat tur ir darba cikla
-ierobežošana un kompanjona filtrs. Šī lapa atbilst DMC 1.18.0 izstrādes būvējumam
-`ecfb2d4` no 2026. gada 19. oktobra. Lapā par
-[pakešu filtru](/guides/filter/#firmware) ir norādīts, kur to iegūt.
+Dažiem šīs lapas iestatījumiem vajag DMC programmaparatūru. Standarta **MeshCore** 1.19.0
+versijā ir reģioni, lēcienu ierobežojumi `flood.max.*`, cilpu noteikšana un darba
+cikls. Pakešu filtru (noteikumus, ar kuriem tavs retranslators atmet nevajadzīgās paketes) nodrošina
+**DMC programmaparatūra** no
+[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Tā nodrošina arī darba
+cikla ierobežošanu un companion filtru. Šī lapa atbilst DMC
+1.19.0.1 izstrādes versijai no 2026. gada 5. decembra (`99e4f96`). Lapā
+[pakešu filtrs](/guides/filter/#firmware) ir norādīts, kur to iegūt.
 {{< /callout >}}
 
 | Ko tu redzi | Kas tas ir | Kas palīdz |
 | --- | --- | --- |
-| Viena mezgla pieprasījumi retranslatoriem dienu un nakti, un tīkls vairākas dienas paliek lēns | Mājas automatizācija vai bots, kas pārāk bieži prasa retranslatoriem statusu | `filter on`. Pēc tam pakešu filtrs pārsūta 5 pieprasījumus minūtē. Pastāsti īpašniekam. |
-| Kanālā katru minūti parādās viena veida ziņa | Bots, kas publicē pārāk bieži | [Bloķē kanālu](/guides/filter/#channel) vai [palēnini sūtītāju](/guides/filter/#sender). Pastāsti īpašniekam. |
-| Nesalasāmas ziņas kanālā Public un citos kanālos | Mezgls ar bojātu programmaparatūru vai nepareiziem radio iestatījumiem | `filter malformed on` atmet tās kanālā Public. Pastāsti īpašniekam. |
-| Viena mezgla pieteikums ik pēc dažām minūtēm | Mezgls, kas iestatīts sūtīt pieteikumus pārāk bieži | `filter advert 24` pārsūta katra mezgla pieteikumu reizi dienā. `set flood.max.advert 3` notur pieteikumus 3 lēcienu robežās. |
-| Ziņas no tālienes ar reģioniem, kas nav no šejienes | Tilts, kas savieno tīklus caur internetu | `set flood.max.unscoped 1` un iekļauj retranslatoru tikai tajos [reģionos, kurus tas apkalpo](/guides/settings/#traffic). |
-| Tā pati ziņa iet cauri atkal un atkal, un tās ceļā tava retranslatora ID ir vairāk nekā vienreiz | Retranslators, kas maina paketes un pārsūta tās tālāk, tāpēc tās nonāk cilpā | Cilpu noteikšana pēc noklusējuma darbojas līmenī `minimal`. `set loop.detect moderate` atmet cilpu ātrāk. |
+| Viens mezgls dienu un nakti sūta pieprasījumus retranslatoriem, un mesh tīkls vairākas dienas paliek lēns | Mājas automatizācijas sistēma vai bots, kas pārāk bieži vaicā retranslatoriem to statusu | `filter on`. Tad pakešu filtrs palaiž cauri 5 pieprasījumus minūtē. Paziņo īpašniekam. |
+| Kanālā katru minūti parādās viena veida ziņa | Bots, kas publicē pārāk bieži | [Bloķē kanālu](/guides/filter/#channel) vai [palēnini sūtītāju](/guides/filter/#sender). Paziņo īpašniekam. |
+| Nesalasāmas ziņas kanālā Public un citos kanālos | Mezgls ar bojātu programmaparatūru vai nepareiziem radio iestatījumiem | `filter malformed on` tās atmet kanālā Public. Paziņo īpašniekam. |
+| Viena mezgla advert ik pēc dažām minūtēm | Mezgls, kuram iestatīts sūtīt advert pārāk bieži | `filter advert 24` palaiž cauri katra mezgla advert reizi dienā. `set flood.max.advert 3` notur advert 3 lēcienu robežās. |
+| Ziņas no tālienes ar reģioniem, kas nav no šejienes | Tilts, kas savieno mesh tīklus caur internetu | `set flood.max.unscoped 1`, un iekļauj savu retranslatoru tikai tajos [reģionos, kurus tas apkalpo](/guides/settings/#traffic). |
+| Viena un tā pati ziņa iet cauri atkal un atkal, un tās ceļā tava retranslatora ID ir vairāk nekā vienreiz | Retranslators, kas maina paketes un pārsūta tās tālāk, tāpēc tās riņķo pa cilpu | Cilpu noteikšana pēc noklusējuma darbojas režīmā `minimal`. `set loop.detect moderate` cilpu atmet ātrāk. |
 
 ## Pārpludinājumi ar nodomu {#purpose}
 
@@ -57,13 +57,13 @@ pārpludinājumu neaptur.
 
 | Ko tu redzi | Kas tas ir | Kas palīdz |
 | --- | --- | --- |
-| Daudz jaunu mezglu ar nejaušiem vārdiem, katram sava jauna atslēga | Viltoti pieteikumi | `filter rate 04 5 60` pārsūta 5 pieteikumus minūtē. `filter advert` nepalīdz: katrs pieteikums nāk no [jaunas atslēgas](#forged). |
-| Ziņas ar nesalasāmu tekstu no izdomātiem sūtītājiem, bieži ar datumu, kas vecāks par gadu | Kanālu spams | `filter malformed on` atmet tās kanālā Public. `filter age 60` atmet ziņas ar vecu datumu kanālā Public un [uzraudzītajos kanālos](/guides/filter/#settings). |
-| Līdz 200 tiešajām ziņām minūtē neesošiem mezgliem, un apstiprinājumi neatnāk | Tiešo ziņu pārpludinājums | `filter rate 02 5 60`. Tava lietotne šīs ziņas nerāda, bet novērotājs tās rāda. |
-| Viena mezgla pieprasījumu uzliesmojumi desmitiem citu mezglu | Pieprasījumu spams | Ar `filter on` pakešu filtrs pārsūta 5 pieprasījumus minūtē. |
-| Ziņa atgriežas pēc 10 līdz 20 minūtēm gandrīz pa to pašu ceļu | Atkārtošana: kāds vēlreiz nosūta kopiju | Retranslators atceras pēdējās 160 redzētās paketes, tāpēc noslogotā tīklā vēlāka kopija atkal iet cauri. `filter age` atmet grupas ziņu, kas ir vecāka, nekā tu atļauj. |
-| Ziņas no kanāla Public, kas nosūtītas vēlreiz ar izdomātu sūtītāju, dažreiz ar vecu datumu | Atbalss spams | `filter age 60`. `filter malformed on` atmet arī ziņu, kuras datums atšķiras vairāk nekā par nedēļu. |
-| Ik pēc dažām sekundēm vairākos kanālos parādās ziņa ar parastu jautājumu, katra ar jaunu vārdu | Botu vilnis | `filter rate 05 10 60` un [bloķē kanālus](/guides/filter/#channel), ko tavā apkārtnē neizmanto. Katrs vārds ir jauns, tāpēc [sūtītāju noteikumi](#forged) to nenotver. |
+| Daudz jaunu mezglu ar nejaušiem vārdiem, katram sava jauna atslēga | Viltoti advert | `filter rate 04 5 60` palaiž cauri 5 advert minūtē. `filter advert` nepalīdz: katrs advert nāk no [jaunas atslēgas](#forged). |
+| Ziņas ar nesalasāmu tekstu no izdomātiem sūtītājiem, bieži datētas vairāk nekā pirms gada | Kanālu spams | `filter malformed on` tās atmet kanālā Public. `filter age 60` atmet ziņas ar vecu datumu kanālā Public un [uzraudzītajos kanālos](/guides/filter/#settings), kā arī ziņas ar datumu nākotnē. |
+| Līdz 200 tiešo ziņu minūtē uz mezgliem, kas neeksistē, un atpakaļ nenāk neviens apstiprinājums | Tiešo ziņu pārpludinājums | `filter rate 02 5 60`. Tava lietotne šīs ziņas nerāda, novērotājs gan tās rāda. |
+| Pieprasījumu sērijas no viena mezgla uz desmitiem citu mezglu | Pieprasījumu spams | Ar `filter on` pakešu filtrs palaiž cauri 5 pieprasījumus minūtē. |
+| Ziņa atgriežas pēc 10 līdz 20 minūtēm, ar gandrīz tādu pašu ceļu | Atkārtojums: vēlreiz nosūtīta kopija | Retranslators atceras pēdējās 160 paketes, ko redzējis, tāpēc noslogotā mesh tīklā vēlāka kopija atkal iet cauri. `filter age` atmet grupas ziņu, kas ir vecāka, nekā tu atļauj. |
+| Ziņas no Public, ko kāds nosūta vēlreiz izdomāta sūtītāja vārdā, dažreiz ar vecu datumu | Atbalss spams | `filter age 60`. `filter malformed on` atmet arī ziņas, kuru datums atšķiras vairāk nekā par nedēļu. |
+| Ziņa ik pēc dažām sekundēm vairākos kanālos, katru reizi no cita jauna vārda, ar parastiem jautājumiem | Botu vilnis | `filter rate 05 10 60` un [bloķē kanālus](/guides/filter/#channel), ko tavā apkārtnē neizmanto. Katrs vārds ir jauns, tāpēc [sūtītāja noteikumi](#forged) to nenoķer. |
 
 ## Kas ir palīdzējis {#worked}
 
@@ -103,7 +103,7 @@ darboties.
 
 ## Iestatījumi pret jebkuru pārpludinājumu {#always}
 
-Šie iestatījumi darbojas neatkarīgi no tā, kas pārpludina tīklu:
+Tie palīdz jebkam, kas mesh tīklā sūta flood:
 
 - **Darba cikls 10%.** Tad tavs retranslators nekad neraida vairāk, nekā atļauj likums,
   lai arī kas ienāktu. Par to raksta
@@ -135,8 +135,11 @@ get dc.gate.status
 
 {{< dc-gate >}}
 
-To, ko šī funkcija atmet, `filter stats` nerāda. Kad retranslatora noslodze atkal
-samazinās, reģioni atgriežas, sākot ar iekšējāko.
+Tas, ko tas atmet, neparādās `filter stats` izvadē. Kad retranslators atkal ir kluss,
+reģioni atgriežas, vispirms iekšējie. Tas sākas zem 25%: 35% slieksnis mīnus
+rezerve 10. Šīs vērtības maini ar `set dc.gate.thresh` un `set dc.gate.hyst`. Iestati
+rezervi mazāku par slieksni, citādi reģioni nekad neatgriezīsies. 1% apakšjoslā labāk
+der slieksnis no 10 līdz 15.
 
 ## Pamani pārpludinājumu {#see}
 
@@ -151,6 +154,8 @@ neko nepasaka. Taču katrai kopijai ir tas pats izdomātais sākums. Kopija ar �
 gājusi caur vismazāk īstiem retranslatoriem, tāpēc tā dzirdēta vistuvāk sūtītājam.
 
 {{< copies >}}
+
+Nīderlandē [MC Spam Detector](https://mc-spamdetector.nl/) rāda, vai šobrīd notiek flood, un uzskaita iepriekšējos.
 
 Savā retranslatorā ar `filter stats` vari redzēt, ko pakešu filtrs ir atmetis.
 `filter stats top` parāda to mezglu ID pirmo baitu, kuru dēļ atmests visvairāk.

@@ -5,11 +5,11 @@ description: Pretvori ESP32 repetitor u MeshCore observer s DMC observer firmwar
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7b9a9320'
-  seeded: '2026-11-02'
+  source_hash: '81677637'
+  seeded: '2026-12-12'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '0ccd4a85', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '602a1021']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', '49ad02ce', '19b33688', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', 'f6131e02', '99dc83fb']
+  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Observer je čvor koji uz to preko Wi-Fi mreže i MQTT-a javlja što čuje. Svaki
@@ -31,14 +31,15 @@ iz izvornog koda firmwarea, build `32dd8ad` od 19. listopada 2026.
 - ESP32 pločica s Wi-Fi vezom, na primjer Heltec V3 ili V4, LilyGo T3S3 ili
   Xiao S3. [Izdanje](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
   navodi sve pločice. nRF52 pločice poput RAK4631 nemaju Wi-Fi.
-- Wi-Fi mreža na 2.4 GHz na mjestu gdje pločica stoji.
+- Wi-Fi mreža na 2.4 GHz na mjestu gdje je pločica.
 - USB podatkovni kabel te Chrome, Edge ili Opera na računalu.
-- Kôd zračne luke najbliže tvom čvoru, 3 slova poput `AMS` ili `BRU`.
-  Iz njega brokeri (poslužitelji koji primaju tvoje izvještaje) znaju u kojem
-  je području tvoj observer.
+- Kod zračne luke najbliže tvom čvoru, 3 slova poput `AMS` ili `BRU`.
+  Taj kod brokerima (poslužiteljima koji primaju tvoje izvještaje) govori u
+  kojem je području tvoj observer. Kod ne mijenja koje poruke tvoj čvor
+  prosljeđuje. To određuju [regije](/guides/settings/#traffic).
 
-Nemaš Wi-Fi na mjestu gdje repetitor stoji, ali pokraj njega imaš računalo?
-Umjesto toga [složi konfiguraciju za most](/guides/mctomqtt/).
+Nemaš Wi-Fi na mjestu repetitora, ali pokraj njega imaš računalo?
+Onda [napravi konfiguraciju mosta](/guides/mctomqtt/).
 
 ## Flashaj firmware {#flash}
 
@@ -131,12 +132,12 @@ Upiši `get mqtt.status`. Uz svaki utor vidjet ćeš njegovo stanje:
 > msgs: on, 1: meshcore-analyzer-eu (ok), 2: dutchmeshcore-2 (ok), q:0
 ```
 
-- `ok`: spojeno.
-- `wait`: utoru nedostaje neka postavka, na primjer kôd zračne luke.
-- `disc`: još nije spojeno. Provjeri Wi-Fi naredbom `get wifi.status`.
-- `fail`: utor nije uspio 7 puta zaredom, u otprilike 20 minuta, i sada pokušava
-  jednom svakih 30 minuta. Provjeri adresu brokera i podatke za prijavu.
-- `inactive`: pločica nema mjesta za ovaj utor. Pogledaj odjeljak
+- `ok`: spojen.
+- `wait`: utoru nedostaje postavka, poput koda zračne luke.
+- `disc`: još nije spojen. Provjeri Wi-Fi naredbom `get wifi.status`.
+- `fail`: utor nije uspio 7 puta zaredom, u otprilike 20 minuta, pa sada
+  pokušava jednom svakih 30 minuta. Provjeri adresu brokera i podatke za prijavu.
+- `inactive`: pločica nema mjesta za ovaj utor. Pogledaj
   [Utori za brokere](#brokers).
 
 Zatim potraži ime svog repetitora na

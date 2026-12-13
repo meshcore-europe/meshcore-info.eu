@@ -5,11 +5,11 @@ description: 'Poplave i spam na MeshCore meshu: kako prepoznati svaku vrstu, koj
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '500188ff'
-  seeded: '2026-11-02'
+  source_hash: 'f3424fe8'
+  seeded: '2026-12-12'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', '133c764a', 'a3bb5172', 'f4cc9cad', 'ace7b1ee', '89651002', 'f4dfdf59', '764c832c', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', 'e862fb9b', '0046b51f', '25f34d1d', 'c3c3ea52', '853a0f1d', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'fb79c493', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', '537d0930', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', 'ace7b1ee', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
 ---
 
 Stižu li ti poruke kasno ili uopće ne stižu? Puni li se Public smećem? To je
@@ -30,23 +30,24 @@ Postavke u tablicama temelje se na onome što firmware radi. Nije svaka od njih
 dosad zaustavila poplavu na stvarnom meshu.
 
 {{< callout type="warning" >}}
-Za neke postavke na ovoj stranici treba ti DMC firmware. Standardni **MeshCore** 1.18.0
-ima regije, ograničenja skokova `flood.max.*`, otkrivanje petlji i duty cycle. Filtar
-paketa, pravila kojima tvoj repetitor odbacuje smeće, dolazi s **DMC firmwareom**
-od [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). S njim dolaze i
-duty-cycle gating i companion filtar. Ova stranica prati DMC 1.18.0 dev build
-`ecfb2d4` od 19. listopada 2026.; na stranici
+Neke postavke na ovoj stranici zahtijevaju DMC firmware. Standardni **MeshCore** 1.19.0
+ima regije, ograničenja skokova `flood.max.*`, otkrivanje petlji i radni
+ciklus (duty cycle). Filtar paketa čine pravila kojima tvoj repetitor odbacuje
+smeće. Njega donosi **DMC firmware** iz projekta
+[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore). Isto vrijedi za
+ograničavanje prema radnom ciklusu i filtar za companion. Ova stranica prati
+DMC 1.19.0.1 dev build od 5. prosinca 2026. (`99e4f96`). Na stranici
 [filtar paketa](/guides/filter/#firmware) piše gdje ga možeš nabaviti.
 {{< /callout >}}
 
 | Što vidiš | Što je to | Što pomaže |
 | --- | --- | --- |
-| Zahtjevi repetitorima s jednog čvora, danju i noću, i mesh koji danima ostaje spor | Kućna automatizacija ili bot koji prečesto traži status od repetitora | `filter on`. Filtar paketa tada propušta 5 zahtjeva u minuti. Javi vlasniku. |
+| Zahtjevi repetitorima od jednog čvora, danju i noću, i mesh koji danima ostaje spor | Sustav za kućnu automatizaciju ili bot koji prečesto traži status od repetitora | `filter on`. Filtar paketa tada propušta 5 zahtjeva u minuti. Javi vlasniku. |
 | Ista vrsta poruke na kanalu, svake minute | Bot koji prečesto objavljuje | [Blokiraj kanal](/guides/filter/#channel) ili [uspori pošiljatelja](/guides/filter/#sender). Javi vlasniku. |
-| Nečitljive poruke na Publicu i drugim kanalima | Čvor s neispravnim firmwareom ili pogrešnim radijskim postavkama | `filter malformed on` odbacuje ih na Publicu. Javi vlasniku. |
-| Advert jednog čvora svakih nekoliko minuta | Čvor namješten da prečesto šalje advert | `filter advert 24` propušta advert svakog čvora jednom dnevno. `set flood.max.advert 3` drži adverte unutar 3 skoka. |
-| Poruke izdaleka, s regijama koje ovamo ne pripadaju | Most koji povezuje meshove preko interneta | `set flood.max.unscoped 1`, a repetitor stavi samo u [regije koje pokriva](/guides/settings/#traffic). |
-| Ista poruka prolazi opet i opet, a ID tvojeg repetitora više se puta pojavljuje u njezinoj putanji | Repetitor koji mijenja pakete i prosljeđuje ih dalje, pa se vrte u petlji | Otkrivanje petlji zadano radi na razini `minimal`. `set loop.detect moderate` ranije odbacuje petlju. |
+| Nečitljive poruke na Public i drugim kanalima | Čvor s pokvarenim firmwareom ili pogrešnim radijskim postavkama | `filter malformed on` ih odbacuje na Public. Javi vlasniku. |
+| Advert jednog čvora svakih nekoliko minuta | Čvor podešen da prečesto šalje adverte | `filter advert 24` propušta advert svakog čvora jednom dnevno. `set flood.max.advert 3` drži adverte unutar 3 skoka. |
+| Poruke izdaleka, s regijama koje ne pripadaju ovamo | Most koji povezuje meshove preko interneta | `set flood.max.unscoped 1`, a svoj repetitor stavi samo u [regije koje opslužuje](/guides/settings/#traffic). |
+| Ista poruka prolazi iznova i iznova, a ID tvojeg repetitora više je puta u njezinu putu | Repetitor koji mijenja pakete i prosljeđuje ih, pa kruže u petlji | Otkrivanje petlji zadano radi na `minimal`. `set loop.detect moderate` ranije odbacuje petlju. |
 
 ## Namjerne poplave {#purpose}
 
@@ -57,12 +58,12 @@ poplavu.
 | Što vidiš | Što je to | Što pomaže |
 | --- | --- | --- |
 | Mnogo novih čvorova s nasumičnim imenima, svaki s novim ključem | Lažni adverti | `filter rate 04 5 60` propušta 5 adverta u minuti. `filter advert` ne pomaže: svaki advert dolazi s [novog ključa](#forged). |
-| Poruke s nečitljivim tekstom od izmišljenih pošiljatelja, često s datumom starijim od godine dana | Spam na kanalima | `filter malformed on` odbacuje ih na Publicu. `filter age 60` odbacuje one sa starim datumom na Publicu i na [nadziranim kanalima](/guides/filter/#settings). |
-| Do 200 izravnih poruka u minuti prema čvorovima koji ne postoje, bez ijedne potvrde primitka | Poplava izravnih poruka | `filter rate 02 5 60`. Te poruke ne vidiš u svojoj aplikaciji, ali ih vidi promatrač. |
-| Naleti zahtjeva s jednog čvora prema desecima drugih | Spam zahtjevima | Uz `filter on`, filtar paketa propušta 5 zahtjeva u minuti. |
-| Poruka se vraća 10 do 20 minuta kasnije, s gotovo istom putanjom | Replay: ponovno poslana kopija | Repetitor pamti zadnjih 160 paketa koje je vidio, pa na prometnom meshu kasnija kopija opet prolazi. `filter age` odbacuje grupnu poruku stariju od granice koju zadaš. |
-| Poruke s Publica ponovno poslane pod izmišljenim pošiljateljem, ponekad sa starim datumom | Echo spam | `filter age 60`. `filter malformed on` odbacuje i poruku čiji datum odstupa više od tjedan dana. |
-| Poruka svakih nekoliko sekundi na više kanala, svaka s novim imenom i običnim pitanjima | Val botova | `filter rate 05 10 60`, a [blokiraj i kanale](/guides/filter/#channel) koje se u tvojem području ne koriste. Svako je ime novo, pa ga [pravila za pošiljatelje](#forged) ne hvataju. |
+| Poruke s nečitljivim tekstom od izmišljenih pošiljatelja, često s datumom starijim od godinu dana | Spam na kanalima | `filter malformed on` ih odbacuje na Public. `filter age 60` odbacuje one sa starim datumom na Public i na [praćenim kanalima](/guides/filter/#settings). Odbacuje i one s datumom u budućnosti. |
+| Do 200 izravnih poruka u minuti čvorovima koji ne postoje, a natrag ne stiže nijedna potvrda | Poplava izravnih poruka | `filter rate 02 5 60`. Tvoja aplikacija ne prikazuje te poruke, ali observer ih prikazuje. |
+| Naleti zahtjeva od jednog čvora prema desecima drugih | Spam zahtjeva | Uz `filter on`, filtar paketa propušta 5 zahtjeva u minuti. |
+| Poruka se vraća 10 do 20 minuta kasnije, s gotovo istim putem | Replay: ponovno poslana kopija | Repetitor pamti zadnjih 160 paketa koje je vidio. Na prometnom meshu kasnija kopija zato ponovno prolazi. `filter age` odbacuje grupnu poruku stariju od granice koju zadaš. |
+| Poruke s kanala Public ponovno poslane pod izmišljenim pošiljateljem, ponekad sa starim datumom | Echo spam | `filter age 60`. `filter malformed on` odbacuje i datum koji odstupa više od tjedan dana. |
+| Poruka svakih nekoliko sekundi na više kanala, svaki put s novim imenom, s običnim pitanjima | Val botova | `filter rate 05 10 60` i [blokiraj kanale](/guides/filter/#channel) koje tvoje područje ne koristi. Svako je ime novo, pa ga [pravila za pošiljatelje](#forged) ne hvataju. |
 
 ## Što je pomoglo {#worked}
 
@@ -102,7 +103,7 @@ regije i duty cycle i dalje rade.
 
 ## Postavke za svaku poplavu {#always}
 
-Ove postavke vrijede kakva god poplava zahvatila mesh:
+Ove postavke pomažu svemu što se floodom širi kroz mesh:
 
 - **Duty cycle na 10%.** Tvoj repetitor tada nikad ne odašilje više nego što
   zakon dopušta, što god stizalo. Više o tome piše u
@@ -136,8 +137,11 @@ get dc.gate.status
 
 {{< dc-gate >}}
 
-Ono što odbaci ne vidi se u `filter stats`. Kad se repetitor ponovno smiri, regije
-se vraćaju, počevši od najuže.
+Ono što odbacuje ne vidi se u `filter stats`. Kad se repetitor ponovno smiri,
+regije se vraćaju, najprije najuža. To počinje ispod 25%: prag od 35% minus
+razmak od 10. Promijeni ih naredbama `set dc.gate.thresh` i `set dc.gate.hyst`.
+Drži razmak ispod praga, inače se regije nikad ne vrate. Na podpojasu od 1%
+bolje odgovara prag od 10 do 15.
 
 ## Kako vidjeti poplavu {#see}
 
@@ -154,6 +158,9 @@ svaka kopija nosi isti izmišljeni početak. Kopija s najkraćom putanjom prošl
 najmanje stvarnih repetitora, pa je čuta najbliže pošiljatelju.
 
 {{< copies >}}
+
+U Nizozemskoj [MC Spam Detector](https://mc-spamdetector.nl/) pokazuje
+je li flood upravo u tijeku i navodi one ranije.
 
 Na tvojem repetitoru `filter stats` pokazuje što je filtar paketa odbacio.
 `filter stats top` pokazuje prvi bajt ID-ova čvorova koji stoje iza većine

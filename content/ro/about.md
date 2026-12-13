@@ -1,22 +1,22 @@
 ---
 title: Ce este MeshCore?
 lead: MeshCore trimite mesaje text prin radio, de la nod la nod. Funcționează fără internet și fără abonament.
-description: 'Ce este MeshCore și ce nu este: tipuri de noduri, rutare, criptare și banda de 868 MHz.'
-eyebrow: MeshCore v1.18.0
+description: MeshCore trimite mesaje text prin radio LoRa, de la nod la nod, fără internet sau abonament. Tipuri de noduri, rutare, criptare și banda de 868 MHz.
+eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '70b86ac3'
-  seeded: '2026-11-11'
-  fields: {title: '06eda66b', lead: 'c0174569', description: 'c2255f49', eyebrow: '8610c822'}
-  sections: ['aa768ac3', '9e1e2d85', '0a55792c', 'c3de803d', '493b444f', '429f699c', 'f8008f48', 'd516c212', '0894fe81']
-  blocks: ['c3c9c568', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', 'd1df283f', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', 'd5a92bbf', 'b44d4637', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', '5d796ffb', '1a490368', 'f0dd237f', '053d85bc', '02f1fe2f', 'e6b5b258']
+  source_hash: 'd21293b4'
+  seeded: '2026-12-13'
+  fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
-MeshCore este un software gratuit pentru radiouri LoRa mici. LoRa este o tehnică radio
-care trimite puține date la distanțe mari, cu foarte puțină energie. Un radio cu MeshCore
-se numește *nod*. Îl asociezi cu aplicația de pe telefon sau laptop, sau îl folosești cu
-ecranul și tastatura lui. Așa trimiți text unor oameni aflați la kilometri distanță. Între tine și ei nu stă niciun turn, router sau furnizor.
+MeshCore este software gratuit pentru radiouri LoRa mici. LoRa este o tehnică radio
+care trimite cantități mici de date la distanțe mari, cu foarte puțină energie. Un radio cu MeshCore se
+numește *nod*. Asociat cu aplicația de pe telefonul sau laptopul tău, ori cu ecranul
+și tastatura proprii, trimite text către oameni aflați la kilometri distanță. Între tine și ei nu stă niciun turn, router sau furnizor.
 
 Software-ul este open source și este dezvoltat la
 [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore), sub licența
@@ -66,7 +66,7 @@ comunitate. Mesh-ul ajunge până unde ajung repetoarele lor.
 
 ## Cele 3 tipuri de nod {#roles}
 
-Tipul unui nod îl alegi când îi încarci firmware-ul. Primul tău nod este un companion.
+Alegi tipul nodului atunci când instalezi firmware-ul pe el. Primul tău nod este un companion.
 
 **Companion.** Radioul tău personal. Îl asociezi cu aplicația MeshCore de pe
 telefon sau laptop prin Bluetooth sau USB. Unele au propriul ecran și propria
@@ -91,16 +91,28 @@ se face cunoscut printr-un *anunț*: un pachet semnat, cu numele lui și, dacă
 vrei, poziția. Cineva apare în contactele tale după ce unul dintre anunțurile
 lui a ajuns la tine sau după ce îi scanezi codul QR. Aplicația are un buton pentru a-l trimite pe al tău.
 
-Primul tău mesaj către un contact pleacă prin *flood*. Fiecare repetor care îl
-aude îl retransmite o dată și își adaugă pe drum propriul ID scurt. Răspunsul
-aduce înapoi lista de ID-uri. Din acel moment, mesajele tale către acel contact
-urmează ruta înregistrată și emit doar repetoarele de pe ea. Când ruta se
-întrerupe, aplicația trimite din nou prin flood.
+Primul tău mesaj către un contact pleacă sub formă de *flood*. Fiecare repetor care
+îl aude îl retransmite o singură dată și adaugă pe drum propriul ID scurt. Răspunsul
+aduce înapoi această listă de ID-uri. De acum înainte, mesajele tale către acel contact
+urmează ruta înregistrată și transmit doar repetoarele de pe ea. Când ruta
+se întrerupe, aplicația trimite din nou prin flood. Fiecare sens are propria rută, așa că
+mesajele tale și răspunsurile pot trece prin repetoare diferite.
 
-Mesajele către un canal nu au o singură adresă, așa că merg mereu prin flood.
-Repetoarele își amintesc ce au retransmis recent și aruncă copiile care sosesc
-din nou pe altă rută. Un mesaj poate trece prin cel mult 64 de repetoare, sau 32 acolo unde presetarea folosește
-ID-uri de 2 octeți.
+Destinatarul confirmă fiecare mesaj direct. La un prim mesaj, confirmarea
+duce ruta cu ea și se întoarce prin flood. După aceea, confirmarea urmează
+ruta înapoi. Aplicația ta marchează un mesaj ca ajuns doar când confirmarea
+ajunge la tine. Așa că celălalt poate să-l fi citit deja, în timp ce aplicația ta încă
+așteaptă. În acest caz, confirmarea s-a pierdut sau semnalul la întoarcere a fost prea slab.
+
+Anunțurile nu joacă niciun rol în rutare. Repetoarele retransmit flood-urile și urmează rutele
+fără să fi auzit măcar un anunț. Un anunț, sau un cod QR, doar te adaugă
+la contactele cuiva. Persoana respectivă are nevoie de cheia ta publică ca să-ți trimită un mesaj direct.
+
+Mesajele către un canal nu au o singură adresă, așa că se transmit mereu prin flood. Nimeni nu le confirmă: nu vezi cine a primit un mesaj, iar un nod aflat în afara razei îl pierde definitiv. Doar un [room server](#roles) păstrează postările pentru mai târziu.
+
+Repetoarele țin minte ce au retransmis recent și elimină copiile care sosesc
+din nou pe altă rută. Un mesaj poate trece prin cel mult 64 de repetoare, sau prin 32 acolo unde presetarea folosește ID-uri
+de 2 octeți.
 
 ## Criptare și confidențialitate {#encryption}
 
@@ -116,6 +128,10 @@ cine are acea cheie:
   Oricine știe numele poate intra, așa că tratează-le tot ca publice.
 - **Canalele private** folosesc o cheie aleatorie pe care o partajezi tu,
   de exemplu printr-un cod QR.
+
+Numele expeditorului dintr-un mesaj pe canal este text simplu. Nu îl verifică nimic, așa că
+oricine are cheia poate scrie sub orice nume. Un mesaj direct este semnat cu
+cheia expeditorului, așa că acolo știi cine l-a scris.
 
 Anunțurile sunt semnate, dar nu criptate. Numele nodului tău și poziția, dacă
 o partajezi, le vede oricine se află în raza de acoperire. Alege un nume care
@@ -138,55 +154,62 @@ local](/community/) știe care.
 ## La ce îl folosesc oamenii {#uses}
 
 - Să rămâi în legătură în drumeții, pe mare și la festivaluri unde rețeaua mobilă
-  e supraîncărcată sau lipsește.
+  e supraîncărcată sau lipsește. Merge și
+  [fără repetor](/guides/without-a-repeater/).
 - Un canal de rezervă pentru familie sau vecini când cad curentul sau rețelele
-  mobile.
-- O rezervă pentru autoritățile locale când le cad rețelele obișnuite.
-- Chat local pe stații radio care aparțin chiar oamenilor care le folosesc.
-- Să ții în legătură o echipă de căutare și salvare acolo unde nu există rețea mobilă.
-  MeshCore SAR, o aplicație a comunității din [Proiecte](/projects/), adaugă hărți și
-  poziții partajate.
-- Să verifici de acasă un loc îndepărtat. Repetoarele și nodurile senzor îți trimit
+  mobile. Pe 28 aprilie 2025, Spania și Portugalia au rămas fără curent, în unele locuri
+  chiar și 20 de ore.
+- O rezervă pentru autoritățile locale când le cad rețelele obișnuite. În
+  Amsterdam, [Waag și primăria](https://waag.org/en/project/nodenet/)
+  au testat asta din decembrie 2025 până în mai 2026, cu 30 de noduri MeshCore
+  pe care locuitorii le-au ținut acasă.
+  În Drenthe, [regiunea de siguranță și 2 firme](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) au montat un
+  repetor pe turnul TV de la Hoogersmilde ca să testeze asta.
+- Chat local pe radiouri care le aparțin chiar oamenilor.
+- Să ții legătura cu o echipă de căutare și salvare acolo unde nu există rețea mobilă.
+  MeshCore SAR, o aplicație a comunității prezentată în [Proiecte](/projects/), adaugă hărți și
+  locații partajate.
+- Să verifici de acasă un loc îndepărtat. Repetoarele și nodurile cu senzori îți trimit
   tensiunea bateriei și alte valori când le ceri.
-- Să urmărești un senzor. Un nod senzor rulează firmware-ul MeshCore pentru măsurători.
-  Păstrează un istoric al tensiunii bateriei. Te autentifici ca admin și nodul
+- Să urmărești un senzor. Un nod cu senzor rulează firmware-ul MeshCore pentru
+  măsurători. Păstrează un istoric al tensiunii bateriei. Dacă te autentifici ca admin,
   te avertizează când bateria se descarcă. Alertele pentru alte valori le adaugi
   cu propriul tău cod.
-- Să pornești sau să oprești de la distanță ceva, de exemplu o pompă. Adaugi asta în
-  firmware-ul senzorului cu propriul tău cod.
-- Să experimentezi cu radioul, antenele, energia solară și software-ul open source.
+- Să pornești sau să oprești ceva aflat departe, de exemplu o pompă. Adaugi asta în firmware-ul
+  pentru senzori cu propriul tău cod.
+- Să experimentezi cu radio, antene, energie solară și software open source.
 
 Unele autorități construiesc sau testează un sistem de rezervă bazat pe MeshCore. Am verificat
 aceste exemple în noiembrie 2026.
 
 - Ciclonul Gabrielle a întrerupt toate comunicațiile în Tairāwhiti, Noua Zeelandă. În
-  septembrie 2025, serviciul de gestionare a urgențelor din regiune a desemnat MeshCore drept
-  [una dintre cel puțin 6 căi de rezervă pentru comunicare](https://www.scoop.co.nz/stories/AK2509/S00669.htm).
-  Serviciul construia și repetoare solare drept coloană vertebrală a rețelei.
+  septembrie 2025, serviciul pentru situații de urgență din regiune a inclus MeshCore printre
+  [cel puțin 6 mijloace de comunicare de rezervă](https://www.scoop.co.nz/stories/AK2509/S00669.htm).
+  Serviciul construia și repetoare solare, ca infrastructură de bază a rețelei.
 - Districtul german Bad Kissingen
   [construiește o rețea de mesaje text pe MeshCore](https://www.landkreis-badkissingen.de/wirtschaft/digitalisierung/kommunikationsnetze/index.html)
-  pentru autorități, serviciile de urgență și obiectivele critice. Primele se conectează
-  remizele de pompieri.
+  pentru autorități, serviciile de urgență și obiectivele critice. Primele care se conectează
+  sunt stațiile de pompieri.
 - Consiliul local din Hilversum, în Țările de Jos,
-  [a votat cu 34 la 1 pentru o testare](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien)
-  cu un repetor pe turnul primăriei. Municipalitatea
-  [o va evalua în toamna lui 2027](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/).
-- Două regiuni de siguranță din Țările de Jos, care organizează intervenția în caz de criză,
-  fac experimente cu MeshCore:
+  [a votat cu 34 la 1 pentru o perioadă de probă](https://hilversum.nl/nieuwsoverzicht/gemeenteraad-buigt-zich-over-financien)
+  cu un repetor pe turnul primăriei. Primăria
+  [va evalua proba în toamna lui 2027](https://www.spreekbuis.nl/hilversum-start-proef-met-onafhankelijk-noodcommunicatienetwerk-meshcore/).
+- 2 regiuni olandeze de siguranță, care organizează răspunsul la crize,
+  testează MeshCore:
   [Limburgul de Sud](https://nos.nl/nieuwsuur/artikel/2607176-communicatie-hulpdiensten-valt-uit-bij-lange-stroomstoring-oplossing-niet-in-zicht)
   și [Drenthe](https://www.rtvdrenthe.nl/nieuws/18438486/hackerspace-drenthe-werkt-aan-een-noodnetwerk-voor-de-provincie).
-  Drenthe consideră că e prea devreme pentru a spune cum sau când l-ar putea folosi.
+  Drenthe spune că e prea devreme să spună cum sau când l-ar putea folosi.
 - În Dalfsen, tot în Țările de Jos, voluntarii
-  [derulează un proiect pilot împreună cu municipalitățile](https://noodnetoverijssel.nl/).
-  Ei folosesc în primul rând radioul pentru voce, iar MeshCore e un al doilea nivel, pentru text.
+  [derulează un proiect pilot împreună cu primăriile](https://noodnetoverijssel.nl/).
+  Folosesc în primul rând radioul de voce, iar MeshCore e un al doilea nivel, pentru text.
 
 Dacă mesh-ul din jurul tău funcționează în caz de urgență, nu știe nimeni.
 
 ## De unde provin datele {#data}
 
-Căutarea de pe pagina [grupurilor locale](/community/) găsește o localitate
-folosind o copie a listelor gratuite de localități și coduri poștale de la
-[GeoNames](https://www.geonames.org/), sub licența
+Căutarea de pe pagina [grupurilor locale](/community/) găsește localitățile într-o copie
+a listelor gratuite de localități și coduri poștale de la [GeoNames](https://www.geonames.org/),
+publicate sub licența
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Copia se află pe
-acest site. Căutarea ta nu părăsește dispozitivul și nicio cerere nu ajunge la
+acest site. Ce cauți nu pleacă niciodată de pe dispozitivul tău și nicio cerere nu ajunge la
 GeoNames.

@@ -5,11 +5,11 @@ description: Ibdel repeater ESP32 f'observer ta' MeshCore bil-firmware DMC obser
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7b9a9320'
-  seeded: '2026-11-02'
+  source_hash: '81677637'
+  seeded: '2026-12-13'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '0ccd4a85', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '602a1021']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', '49ad02ce', '19b33688', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', 'f6131e02', '99dc83fb']
+  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Observer huwa node li jirrapporta wkoll dak li jisma' fuq MQTT, permezz tal-Wi-Fi. Kull observer juri ftit iktar mill-mesh fuq il-[MeshCore Analyzer](https://meshcore-analyzer.eu/) u fuq il-[mapep tal-kopertura](/map/). B'din il-gwida tibdel repeater (node li jgħaddi l-messaġġi) f'observer. Ir-repeater ikompli jgħaddi l-messaġġi, u r-rapport imur f'direzzjoni waħda: xejn ma jerġa' lura fuq il-mesh.
@@ -20,12 +20,13 @@ Din il-gwida hija għall-**firmware DMC observer**, il-build observer ta' [Dutch
 
 ## X'għandek bżonn {#need}
 
-- Bord ESP32 bil-Wi-Fi, bħal Heltec V3 jew V4, LilyGo T3S3 jew Xiao S3. Il-[release](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev) telenka kull bord. Bordijiet nRF52 bħar-RAK4631 m'għandhomx Wi-Fi.
-- Netwerk Wi-Fi ta' 2.4 GHz fejn ikun il-bord.
-- Kejbil USB tad-data, u Chrome, Edge jew Opera fuq il-kompjuter tiegħek.
-- Il-kodiċi tal-eqreb ajruport lejn in-node tiegħek, 3 ittri bħal `AMS` jew `BRU`. Bih il-brokers (is-servers li jirċievu r-rapporti tiegħek) ikunu jafu f'liema żona jinsab l-observer tiegħek.
+- Bord ESP32 b'Wi-Fi, bħal Heltec V3 jew V4, LilyGo T3S3 jew Xiao S3. Il-[release](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev) telenka kull bord. Bordijiet nRF52 bħar-RAK4631 m'għandhomx Wi-Fi.
+- Netwerk Wi-Fi ta' 2.4 GHz fejn qiegħed il-bord.
+- Kejbil USB għad-data, u Chrome, Edge jew Opera fuq il-kompjuter tiegħek.
+- Il-kodiċi tal-ajruport l-eqreb lejn in-node tiegħek, 3 ittri bħal `AMS` jew `BRU`. Il-kodiċi jgħid lill-brokers (is-servers li jirċievu r-rapporti tiegħek) f'liema żona jinsab l-observer tiegħek. Il-kodiċi ma jbiddilx liema messaġġi jgħaddi n-node tiegħek. Ir-[reġjuni](/guides/settings/#traffic) jagħmlu dan.
 
-M'hemmx Wi-Fi fejn hemm ir-repeater tiegħek, imma għandek kompjuter ħdejh? [Ibni konfigurazzjoni ta' bridge](/guides/mctomqtt/) minflok.
+M'hemmx Wi-Fi fejn qiegħed ir-repeater tiegħek, imma għandek kompjuter ħdejh?
+[Ibni konfigurazzjoni ta' bridge](/guides/mctomqtt/) minflok.
 
 ## Agħmel il-flash tal-firmware {#flash}
 
@@ -97,10 +98,11 @@ Ikteb `get mqtt.status`. Kull slot juri l-istat tiegħu:
 > msgs: on, 1: meshcore-analyzer-eu (ok), 2: dutchmeshcore-2 (ok), q:0
 ```
 
-- `ok`: ikkonnettjat.
+- `ok`: konness.
 - `wait`: lis-slot jonqsu setting, bħall-kodiċi tal-ajruport.
-- `disc`: għadu mhux ikkonnettjat. Iċċekkja l-Wi-Fi tiegħek b'`get wifi.status`.
-- `fail`: is-slot falla 7 darbi wara xulxin, f'madwar 20 minuta, u issa jipprova darba kull 30 minuta. Iċċekkja l-indirizz u d-dettalji tal-login tal-broker.
-- `inactive`: il-bord m'għandux spazju għal dan is-slot. Ara [Is-slots tal-brokers](#brokers).
+- `disc`: għadu mhux konness. Iċċekkja l-Wi-Fi tiegħek b'`get wifi.status`.
+- `fail`: is-slot falla 7 darbiet wara xulxin, f'madwar 20 minuta. Issa jerġa' jipprova darba kull 30 minuta. Iċċekkja l-indirizz u l-login tal-broker.
+- `inactive`: il-bord m'għandux spazju għal dan is-slot. Ara
+  [Is-slots tal-brokers](#brokers).
 
 Imbagħad fittex l-isem tar-repeater tiegħek fuq il-[paġna tal-observers tal-Analyzer](https://meshcore-analyzer.eu/#observers). Jidher fi żmien 5 minuti, flimkien ma' dak li sema'.

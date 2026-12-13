@@ -5,11 +5,11 @@ description: Bihurtu ESP32 errepikagailu bat MeshCore behatzaile DMC observer fi
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7b9a9320'
-  seeded: '2026-11-02'
+  source_hash: '81677637'
+  seeded: '2026-12-13'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '0ccd4a85', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '602a1021']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', '49ad02ce', '19b33688', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', 'f6131e02', '99dc83fb']
+  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Behatzailea (observer) entzuten duena MQTT bidez ere jakinarazten duen nodoa da, Wi-Fi erabilita.
@@ -29,16 +29,17 @@ firmwarearen iturburu-kodetik hartu ditugu, 2026ko urriaren 19ko `32dd8ad` konpi
 ## Zer behar duzun {#need}
 
 - Wi-Fi duen ESP32 plaka bat, adibidez Heltec V3 edo V4, LilyGo T3S3 edo
-  Xiao S3. Plaka guztien zerrenda [argitalpenean](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
-  dago. nRF52 plakek, RAK4631 kasu, ez dute Wi-Firik.
-- 2.4 GHz-eko Wi-Fi sare bat plaka dagoen tokian.
-- Datuetarako USB kable bat, eta Chrome, Edge edo Opera zure ordenagailuan.
+  Xiao S3. [Bertsioaren orrian](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
+  plaka guztiak agertzen dira. nRF52 plakek, RAK4631 adibidez, ez dute Wi-Fi-rik.
+- 2.4 GHz-eko Wi-Fi sare bat, plaka dagoen lekuan.
+- USB datu-kable bat, eta Chrome, Edge edo Opera zure ordenagailuan.
 - Zure nodotik hurbilen dagoen aireportuaren kodea, 3 letrakoa, adibidez `AMS` edo `BRU`.
-  Kode horrekin brokerrek (zure txostenak jasotzen dituzten zerbitzariek) badakite
-  zure behatzailea zein eremutan dagoen.
+  Kode horrek brokerrei (zure txostenak jasotzen dituzten zerbitzariei) adierazten die
+  zein eremutan dagoen zure behatzailea. Kodeak ez du aldatzen zure nodoak zein mezu
+  birbidaltzen dituen. [Eskualdeek](/guides/settings/#traffic) erabakitzen dute hori.
 
-Zure errepikagailua dagoen tokian Wi-Firik ez, baina ordenagailu bat ondoan?
-Kasu horretan, [sortu zubi-konfigurazio bat](/guides/mctomqtt/).
+Zure errepikagailua dagoen lekuan ez dago Wi-Fi-rik, baina ordenagailu bat dago ondoan?
+Horren ordez, [sortu zubi-konfigurazio bat](/guides/mctomqtt/).
 
 ## Instalatu firmwarea {#flash}
 
@@ -131,9 +132,9 @@ Idatzi `get mqtt.status`. Zirrikitu bakoitzak bere egoera erakusten du:
 - `ok`: konektatuta.
 - `wait`: zirrikituari ezarpen bat falta zaio, adibidez aireportu-kodea.
 - `disc`: oraindik ez dago konektatuta. Egiaztatu zure Wi-Fi sarea `get wifi.status` komandoarekin.
-- `fail`: zirrikituak 7 aldiz jarraian huts egin du, 20 minutu inguruan, eta orain
-  30 minutuan behin saiatzen da. Egiaztatu brokerraren helbidea eta saio-hasierako datuak.
-- `inactive`: plakak ez du lekurik zirrikitu honetarako. Ikus
+- `fail`: zirrikituak 7 aldiz jarraian huts egin du, 20 minutu inguruko tartean, eta orain
+  30 minuturo behin saiatzen da. Egiaztatu brokerraren helbidea eta saio-hasierako datuak.
+- `inactive`: plakak ez du lekurik zirrikitu honetarako. Ikusi
   [Broker-zirrikituak](#brokers).
 
 Ondoren, bilatu zure errepikagailuaren izena

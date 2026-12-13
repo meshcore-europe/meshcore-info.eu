@@ -5,18 +5,23 @@ description: X'jaħżen meshcore-info.eu dwarek, x'jitlob minn servers oħra u x
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6c14cbde'
-  seeded: '2026-11-02'
+  source_hash: '418650f5'
+  seeded: '2026-12-13'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', 'd95a599e', '5577774a', '0162b1a7', 'd487d7f9', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '5c266ab2', '7bc756ee', '06869261', '187a6edc', '98a5b59f', 'cc58079c', '118f5506', '19a82552', 'fd1a0c4d', '9ec51846', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## X'ma jagħmilx dan is-sit {#not}
 
-- Is-sit ma jħaddem l-ebda skript ta' analitika, statistika jew traċċar, la tagħna u lanqas ta' ħaddieħor.
-- Is-sit itella' t-tipi tal-ittri, l-istili u l-iskripts tiegħu minn dan is-sit biss. M'hemm l-ebda vidjow imdaħħal minn siti oħra, l-ebda buttuna tal-midja soċjali u l-ebda reklam.
-- Is-sit m'għandux kontijiet jew kummenti. Iż-żewġ formoli fuq is-sit, il-ġeneratur taċ-ċwievet u l-għażla tal-kanali, ma jibagħtulna xejn.
+- Ma jħaddem l-ebda script ta' analytics, statistika jew tracking, la tagħna u lanqas ta' ħaddieħor.
+- Il-fonts, l-istili u l-iscripts jtellagħhom minn dan is-sit biss. M'hemmx
+  vidjows imdaħħla minn siti oħra, buttuni tal-midja soċjali jew reklami.
+- M'għandux kontijiet jew kummenti. Il-ġeneratur taċ-ċwievet, il-console serjali
+  u t-tfittxija bil-kodiċi postali f'Gruppi lokali jaħdmu fil-browser tiegħek:
+  dak li tikteb hemm jibqa' fuq l-apparat tiegħek.
+- Il-formola f'Laqgħat ma tibgħatilna xejn. Tiftaħ issue fuq GitHub bit-tweġibiet
+  tiegħek diġà mimlija, u GitHub jirċevihom biss meta tibgħat dik l-issue.
 
 ## X'jibqa' fil-browser tiegħek {#browser}
 
@@ -24,25 +29,36 @@ Meta tagħżel segwi s-sistema, skur jew ċar fil-menu tat-tema, il-browser tieg
 Il-cookie fiha dik il-kelma biss. Jekk qatt ma tagħżel, is-sit ma jqiegħed l-ebda cookie.
 Biex tneħħiha, ħassar id-data tas-sit mill-browser tiegħek.
 
-Il-paġna ewlenija tiftakar ukoll, għal din it-tab, li rajt il-film tal-ftuħ tagħha, għalhekk it-tieni żjara fl-istess tab tiftaħ fuq il-kontenut. Din in-nota tgħib meta tagħlaq it-tab.
+Il-paġna ewlenija tiftakar ukoll, għal din it-tab biss, li rajt il-film tal-bidu tagħha. Għalhekk, żjara oħra fl-istess tab tmur dritt għall-kontenut. Dik in-nota titħassar meta tagħlaq it-tab.
 
-F'paġna b'lista ta' kontroll, bħall-[lista ta' kontroll għall-installazzjoni](/repeater-guide/#checklist), il-browser tiegħek iżomm liema punti mmarkajt, għalhekk jibqgħu mmarkati meta terġa' lura. Jibqgħu fuq it-tagħmir tiegħek sakemm tneħħi l-marka minnhom.
+F'paġna b'checklist, bħal
+[checklist tar-repeater](/guides/repeater-checklist/), il-browser tiegħek iżomm
+liema punti mmarkajt, għalhekk jibqgħu mmarkati meta terġa' lura. Jibqgħu fuq
+l-apparat tiegħek sakemm tneħħilhom il-marka.
 
 Il-paġna ewlenija taqra l-lingwi preferuti tal-browser tiegħek u tiftaħ il-verżjoni tas-sit bil-lingwa li taqbel. Dan il-kontroll isir fil-browser tiegħek u ma jibgħat xejn. Meta l-kontroll jagħżel lingwa, jew meta tagħżel waħda fil-menu tal-lingwi, il-browser tiegħek iżomm dik il-lingwa fuq it-tagħmir tiegħek. Imbagħad il-paġna ewlenija tiftaħ biha d-darba li jmiss, mingħajr in-nota dwar il-lingwa.
 Biex tneħħiha, ħassar id-data tas-sit mill-browser tiegħek.
 
 ## X'jitlob is-sit minn servers oħra {#requests}
 
-Il-paġna ewlenija u l-paġna Network juru numri f'ħin reali minn
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu), imħaddem mill-istess grupp ta'
-voluntiera. Il-paġna Find channels titlob lil dak is-server il-kanali tal-pajjiż
-li tagħżel. Kull talba fiha l-indirizz IP tiegħek, l-isem u l-verżjoni tal-browser
-tiegħek (il-user agent) u, f'Find channels, il-pajjiż li għażilt. L-ebda paġna oħra
-ma tikkuntattja server ieħor.
+Il-paġna ewlenija u l-paġna Network juru numri live minn
+[meshcore-analyzer.eu](https://meshcore-analyzer.eu). Dan is-server iħaddmu l-istess grupp ta'
+voluntiera. Il-paġna Find channels titlob lil dak is-server il-kanali tal-pajjiż li tagħżel.
+Kull talba ġġorr l-indirizz IP tiegħek u l-isem u l-verżjoni tal-browser tiegħek (il-user agent).
+F'Find channels, iġġorr ukoll il-pajjiż li għażilt. L-ebda paġna oħra ma tikkuntattja server ieħor.
 
 ## X'jara l-host tagħna {#host}
 
 Cloudflare, kumpanija tal-hosting, tibgħatlek kull paġna. Biex tibgħatlek paġna, is-servers ta' Cloudflare jipproċessaw it-talba tiegħek. Dik it-talba tinkludi l-indirizz IP tiegħek, l-indirizz tal-paġna u l-user agent tal-browser tiegħek, bħal ma jiġri ma' kull web server. Il-[politika tal-privatezza](https://www.cloudflare.com/privacypolicy/) ta' Cloudflare tispjega kif Cloudflare tittratta dik id-data. Cloudflare titlob ukoll lill-browser tiegħek jirrapportalha konnessjoni li tfalli, biex tkun tista' tara l-interruzzjonijiet.
+
+Xi paġni jeżistu wkoll b'lingwa reġjonali. F'dawk il-paġni, is-sit jistaqsi lill-host
+tagħna minn liema pajjiż u reġjun ġejja t-talba tiegħek, biex ikun jista'
+joffrilek dik il-lingwa. Il-host isib dan mill-indirizz IP tiegħek.
+Xejn ma jinħażen u xejn ma jiġi rreġistrat. Ladarba tagħżel lingwa, is-sit ma
+jibqax jistaqsi.
+
+Il-flasher iġib il-fajl tal-firmware għall-board tiegħek permezz ta' dan is-sit, mir-releases ta'
+MeshCore fuq GitHub. GitHub jara l-host tagħna, mhux lilek.
 
 Il-voluntiera li jħaddmu dan is-sit ma jixegħlux il-web analytics ta' Cloudflare u m'għandhom l-ebda aċċess għal-logs ta' viżitaturi individwali.
 

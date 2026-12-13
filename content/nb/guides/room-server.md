@@ -5,11 +5,11 @@ description: 'Sett opp en MeshCore room server: flash den, velg forhåndsinnstil
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '00000000'
+  source_hash: 'e6b089dc'
   seeded: '2026-12-12'
   fields: {title: 'f009824a', lead: 'fee6ea65', description: '64bad31d'}
-  sections: ['e445de0c', 'd5a2ba81', 'a2cac539', '', 'a7e43b6c', '90136e6c']
-  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '7e664843', '8d420aad', '5af18a4f', 'e0312c5c', '', '', '', '', '', '', '', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
+  sections: ['e445de0c', 'd5a2ba81', 'a2cac539', 'd9f101ec', 'a7e43b6c', '90136e6c']
+  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '7e664843', '8d420aad', '5af18a4f', 'e0312c5c', 'ed7ec5eb', 'ab1e7d03', 'adc42fbc', 'e239d5d7', '3ecc7110', '99c60406', '65274640', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
 ---
 
 Denne siden følger MeshCore firmware 1.19.0.
@@ -37,34 +37,34 @@ MeshCore-firmwaren kjører på LoRa-kort, ikke på en Raspberry Pi-datamaskin.
 Kildekoden har en room server-versjon for Raspberry Pi Pico W, et lite
 mikrokontrollerkort.
 
-## 2. Sett den opp over USB {#setup}
+## 2. Sett den opp via USB {#setup}
 
-La kortet stå koblet til USB-kabelen. Åpne [seriekonsollen](/firmware/console/)
+La kortet være koblet til USB-kabelen. Åpne [seriekonsollen](/firmware/console/)
 i Chrome eller Edge, og skriv inn disse kommandoene:
 
 | Hva | Kommando |
 | --- | --- |
-| Forhåndsinnstillingen for ditt område | `set radio <freq>,<bw>,<sf>,<cr>` |
+| Forhåndsinnstillingen for området ditt | `set radio <freq>,<bw>,<sf>,<cr>` |
 | Navnet | `set name <name>` |
 | Administratorpassord | `password <new password>` |
 | Passord for å bli med | `set guest.password <password>` |
 | Posisjonen, valgfritt | `set lat <lat>` og `set lon <lon>` |
 | Omstart | `reboot` |
 
-[Anbefalte innstillinger](/guides/settings/) viser forhåndsinnstillingene for hvert område.
-Uten riktig forhåndsinnstilling hører ikke room serveren meshen.
+[Anbefalte innstillinger](/guides/settings/) viser verdiene i forhåndsinnstillingen for hvert område.
+Uten riktig forhåndsinnstilling hører ikke room serveren meshet.
 
-**Endre administratorpassordet.** Det er `password` fra start, og alle som logger inn
-med det, blir administrator. Fra og med 1.19 må det være ulikt passordet for å
-bli med.
+**Endre administratorpassordet.** Det er `password` som standard, og alle som logger inn
+med det, blir administrator. Fra og med 1.19 må det være ulikt passordet for
+å bli med.
 
-**Velg passordet for å bli med.** De fleste versjoner starter med `hello`; `get
-guest.password` viser ditt. Alle som kjenner det, kan lese og skrive innlegg. Del det
-med dem du vil ha med i rommet.
+**Velg passordet for å bli med.** De fleste bygg har `hello` fra start. `get
+guest.password` viser hvilket du har. Alle som kjenner det, kan lese og skrive innlegg. Del det
+med dem du vil ha i rommet.
 
 **La andre lese uten passord**, hvis du vil: `set allow.read.only on`
-slipper hvem som helst inn for å lese, men ikke for å skrive innlegg. Det er av som standard,
-så et feil passord får ikke noe svar.
+slipper alle inn for å lese, men ikke for å skrive innlegg. Det er slått av som standard,
+så feil passord gir ikke noe svar.
 
 ## 3. Plasser den {#place}
 

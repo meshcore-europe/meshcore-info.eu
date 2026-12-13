@@ -5,11 +5,11 @@ description: Converte un repetidor ESP32 nun observador de MeshCore co firmware 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7b9a9320'
-  seeded: '2026-11-02'
+  source_hash: '81677637'
+  seeded: '2026-12-13'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '0ccd4a85', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '602a1021']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', '49ad02ce', '19b33688', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', 'f6131e02', '99dc83fb']
+  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Un observador é un nodo que ademais informa do que escoita por MQTT, a través
@@ -29,16 +29,17 @@ do código fonte do firmware, na compilación `32dd8ad` do 19 de outubro de 2026
 ## Que necesitas {#need}
 
 - Unha placa ESP32 con Wi-Fi, como unha Heltec V3 ou V4, unha LilyGo T3S3 ou unha
-  Xiao S3. A [versión publicada](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
-  enumera todas as placas. As placas nRF52, como a RAK4631, non teñen Wi-Fi.
-- Unha rede Wi-Fi de 2.4 GHz no lugar onde está a placa.
+  Xiao S3. A [versión](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
+  lista todas as placas. As placas nRF52, como a RAK4631, non teñen Wi-Fi.
+- Unha rede Wi-Fi de 2.4 GHz no sitio onde está a placa.
 - Un cable USB de datos, e Chrome, Edge ou Opera no teu ordenador.
-- O código do aeroporto máis próximo ao teu nodo, de 3 letras, como `AMS` ou `BRU`.
-  Con el, os brókers (os servidores que reciben os teus informes) saben en que zona
-  está o teu observador.
+- O código do aeroporto máis próximo ao teu nodo, 3 letras como `AMS` ou `BRU`.
+  Indica aos brokers (os servidores que reciben os teus informes) en que zona
+  está o teu observador. O código non cambia as mensaxes que retransmite o teu nodo.
+  Iso fano as [rexións](/guides/settings/#traffic).
 
-Non tes Wi-Fi onde está o repetidor, pero si un ordenador ao lado?
-Nese caso, [crea unha configuración de ponte](/guides/mctomqtt/).
+Non tes Wi-Fi onde está o teu repetidor, pero si un ordenador ao lado?
+[Crea unha configuración de ponte](/guides/mctomqtt/) en vez diso.
 
 ## Instala o firmware {#flash}
 
@@ -133,10 +134,10 @@ Escribe `get mqtt.status`. Verás o estado de cada rañura:
 
 - `ok`: conectada.
 - `wait`: á rañura fáltalle un axuste, como o código de aeroporto.
-- `disc`: aínda sen conectar. Comproba a túa Wi-Fi con `get wifi.status`.
+- `disc`: aínda non está conectada. Comproba a túa Wi-Fi con `get wifi.status`.
 - `fail`: a rañura fallou 7 veces seguidas, durante uns 20 minutos, e agora
-  téntao unha vez cada 30 minutos. Comproba o enderezo e os datos de acceso do bróker.
-- `inactive`: a placa non ten espazo para esta rañura. Consulta
+  téntao unha vez cada 30 minutos. Comproba o enderezo e as credenciais do bróker.
+- `inactive`: a placa non ten espazo para esta rañura. Mira
   [Rañuras de bróker](#brokers).
 
 Despois busca o nome do teu repetidor na

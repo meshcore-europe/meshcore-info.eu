@@ -2,15 +2,15 @@
 title: Mapep tal-kopertura
 layout: map
 lead: Ara sa fejn jasal il-mesh, fejn jinsabu n-nodi u kif jivvjaġġaw il-messaġġi. Komunitajiet madwar l-Ewropa jmexxu dawn il-mapep.
-description: Mapep live ta' MeshCore, mapep tal-kopertura u analizzaturi tal-pakketti għall-Ewropa u għal pajjiżi individwali.
+description: 'Mapep live ta'' MeshCore, mapep tal-kopertura u analizzaturi tal-pakketti għall-Ewropa u għal kull pajjiż: ara n-nodes qrib tiegħek u fejn jasal il-mesh.'
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '24bfdf6b'
-  seeded: '2026-11-04'
-  fields: {title: '4b9f20a0', lead: 'fedb89bb', description: 'b5719f82'}
-  sections: ['24bfdf6b']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '70c417f2', '9fef7e16']
+  source_hash: '6063c41f'
+  seeded: '2026-12-13'
+  fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
+  sections: ['6063c41f']
+  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
 Node jidher fuq dawn il-mapep meta sidu jippubblikah, jew meta *observer* jismgħu:
@@ -27,6 +27,6 @@ irreġistrati.
 Rotta fuq mappa tidher improbabbli? Iċċekkja 2 min-nodes tagħha b'Line of Sight
 fl-app ta' MeshCore. Il-[gwida tar-repeater](/repeater-guide/#check-site) turik kif tagħmel dan.
 
-Dawn il-mapep għandhom bżonn l-internet; il-mesh le. [Għaliex](/network/)
+Dawn il-mapep jeħtieġu l-internet, il-mesh le. [In-netwerk](/network/) jispjega għaliex.
 
 Tħaddem repeater, node li jgħaddi l-messaġġi 'l quddiem? Daħħal il-pożizzjoni tiegħu b'`set lat` u `set lon`, u l-mapep ikunu jistgħu jpoġġuh fuqhom. Il-[gwida tar-repeater](/repeater-guide/#config) turik kif.

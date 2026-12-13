@@ -2,18 +2,18 @@
 title: Első lépések
 lead: Az új paneltől az első üzenetedig a mesh-en. Kell hozzá egy LoRa panel, egy számítógép Chrome-mal vagy Edge-dzsel, és egy telefon vagy laptop az apphoz.
 description: Telepítsd a MeshCore-t a böngésződből, párosítsd az appot, válaszd ki a környéked rádiós beállítását, küldd el az első üzenetedet, és csatlakozz a helyi csatornához.
-eyebrow: 6 lépés · MeshCore v1.18.0
+eyebrow: 6 lépés · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '0490a311'
-  seeded: '2026-11-04'
-  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '4fa6fe1e'}
-  sections: ['16c3728c', '5b6d136a', 'df7a1665', '6da9fd7a', 'cb5fb72e', 'a1cf8b26', '1741ed35', '66d00206']
-  blocks: ['16c3728c', '2a70a7ed', '6f8e6f5f', '16c11d47', 'e90b7859', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', 'ae20cb8e', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '53276869', 'f25b16fa', '7c893ae2', '7f5927b4', '26e13713', '39a142cf', 'a786620c', '216897fa', '2d222782', 'a9755900', 'f081b357']
+  source_hash: '13b8196a'
+  seeded: '2026-12-13'
+  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '5e491269'}
+  sections: ['184d22f8', 'c5d171d2', 'df7a1665', '9031b58d', 'cb5fb72e', 'a1cf8b26', 'b5081d3f', '1890977a']
+  blocks: ['184d22f8', '2a70a7ed', '6f8e6f5f', '16c11d47', '4b1b3466', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', '83302cd7', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '2d51322a', 'f25b16fa', '7c893ae2', '7f5927b4', '237d5276', '39a142cf', 'a786620c', '216897fa', 'c28003fc', 'a9755900', 'f081b357']
 ---
 
-Ezek a lépések a MeshCore firmware v1.18.0 verzióját és a 2026 októberi hivatalos eszközöket követik. Az app menünevei verziónként kissé eltérhetnek.
+Ezek a lépések a MeshCore firmware 1.19.0-s verzióján és a hivatalos eszközök 2026. októberi állapotán alapulnak. Az alkalmazás menüpontjainak neve verziónként kicsit eltérhet.
 
 ## 1. Válassz eszközt {#device}
 
@@ -21,7 +21,7 @@ Az [eszközök oldalán](/devices/) bármelyik panel megfelel, amelynél fel van
 
 A 868 MHz-es változatot szerezd be. A mellékelt antenna megfelel; az [antennás útmutatóból](/guides/antenna/) megtudod, hogyan ellenőrizheted.
 
-A paneleden most Meshtastic fut? Ha MeshCore-t telepítesz rá, az lecseréli, és a kettő nem tud kommunikálni egymással.
+Most Meshtastic fut a paneleden? Ha MeshCore-t flashelsz rá, az lecseréli, és a kettő nem tud egymással kommunikálni.
 
 {{< callout type="warning" >}}
 Az antennát a rádió bekapcsolása előtt csatlakoztasd. Ha egy LoRa rádió antenna nélkül ad, károsíthatja a saját chipjét.
@@ -38,7 +38,11 @@ Az *erase* opciót csak tiszta újrakezdéshez használd: a törlés eltávolít
 
 ## 3. Telepítsd az appot {#app}
 
-A hivatalos MeshCore app Androidra, iOS-re, Windowsra és macOS-re érhető el; a [meshcore.io](https://meshcore.io) oldalon minden verzióhoz találsz linket. Van egy webes app is az [app.meshcore.nz](https://app.meshcore.nz) címen, ez számítógépen fut Chrome-ban vagy Edge-ben.
+A hivatalos MeshCore app Androidra, iOS-re, Windowsra és macOS-re érhető el.
+A [meshcore.io](https://meshcore.io) oldalon minden verzió linkjét megtalálod. Van
+egy webes app is az [app.meshcore.nz](https://app.meshcore.nz) címen, ezt
+számítógépen Chrome-ban vagy Edge-ben futtathatod. A [MeshCore appok](/apps/)
+oldal felsorolja az összes verziót, és azt is, hogy mennyibe kerülnek.
 
 ## 4. Párosítsd a csomópontodat {#pair}
 
@@ -61,12 +65,21 @@ Nem vagy biztos benne? A [helyi csoportod](/community/) tudja, melyik előbeáll
 
 ## 6. Köszönj be {#hello}
 
-1. **Mutatkozz be.** Küldj egy *advertet* az appból. A „flood” advert végighalad az átjátszókon (az üzeneteket továbbító csomópontokon), így a mesh-en mindenki felvehet téged.
-   A companionök sosem mutatkoznak be maguktól.
-2. **Keress másokat.** Mások akkor jelennek meg a kapcsolataid között, amikor az advertjük eljut hozzád. Az átjátszók alapértelmezetten 47 óránként küldenek flood advertet, ezért akár 2 napig is eltarthat, mire megtelik a listád.
-3. **Küldj üzenetet.** Nyiss meg egy kapcsolatot, és írj. Az első üzenet flood módon terjed a hálózaton. A címzett visszaküldi, melyik útvonalon érkezett, és a későbbi üzenetek ezt az útvonalat követik.
-4. **Csatlakozz csatornákhoz.** A **Public** csatorna már be van állítva; amit oda írsz, az a mesh-en mindenkihez eljut. A régiód *hashtag csatornáját* (`#` jellel kezdődő név) úgy adod hozzá, hogy beírod a nevét. A [helyi csoportod](/community/) megmondja, mely csatornák aktívak.
-   Személyesen is találkoznál velük? Nézd meg a közeli [találkozókat](/meetings/).
+1. **Mutatkozz be.** Küldj egy *advertet* az appból. A „flood” advert
+   végighalad az átjátszókon (az üzeneteket továbbadó csomópontokon), így
+   a mesh-en mindenki hozzáadhat téged.
+   A companionök maguktól sosem mutatkoznak be.
+2. **Találd meg a többieket.** Az emberek akkor jelennek meg a kapcsolataid között,
+   amikor az advertjük eljut hozzád. Az átjátszók alapból 47 óránként küldenek
+   flood advertet, így 2 napig is eltarthat, mire feltöltődik a listád.
+3. **Küldj üzenetet.** Nyiss meg egy kapcsolatot, és írj. Az első üzenet
+   flood módon terjed a mesh-en. A címzett visszaküldi, milyen útvonalon érkezett,
+   és a későbbi üzenetek ezt az útvonalat követik.
+4. **Csatlakozz csatornákhoz.** A **Public** csatorna már be van állítva. Amit ide
+   írsz, az a mesh-en mindenkihez eljut. A régiód *hashtag-csatornáját* (`#`
+   jellel kezdődő név) úgy adhatod hozzá, hogy beírod a nevét. A
+   [helyi csoportod](/community/) megmondja, mely csatornák aktívak.
+   Személyesen is találkoznál velük? Nézd meg a közeledben lévő [találkozókat](/meetings/).
 
 ## Ha valami nem működik {#troubleshooting}
 
@@ -76,8 +89,10 @@ Valószínűleg az USB-s companiont telepítetted. Telepítsd újra, és a Bluet
 **A párosítás folyton meghiúsul.**
 Töröld az eszközt a telefonod Bluetooth-beállításaiból, indítsd újra a Bluetooth-t, és párosíts újra a kijelzőn látható PIN-nel vagy a `123456` kóddal.
 
-**Senki sem jelenik meg a kapcsolataim között.**
-Ellenőrizd, hogy az előbeállításod egyezik-e a környékedével. Küldj egy flood advertet. Ha nincs átjátszó a hatótávon belül, csak a közeli rádiókat hallod; a [térkép oldalon](/map/) látod, hol vannak átjátszók.
+**Senki nem jelenik meg a kapcsolataim között.**
+Ellenőrizd, hogy az előbeállításod illik-e a környékedhez. Küldj egy flood advertet. Ha nincs
+átjátszó a hatótávolságodon belül, csak a közeli rádiókat hallod; a
+[térképoldalon](/map/) láthatod, hol vannak átjátszók.
 
 **Egy kapcsolatnál napokkal ezelőtti „utoljára látva” időpont áll, pedig aktív.**
 A két csomópont közül az egyiknek rossz az ideje. A companion a telefonodtól veszi az időt. Az átjátszók és a room serverek (ezek a csomópontok egy csoport üzeneteit tárolják) idejét a tulajdonosuknak kell beállítania.
@@ -89,7 +104,11 @@ Mindkettőtöknek kapcsolatként kell szerepelnie a másiknál. A csomópont eld
 Az első üzenet flood módon terjed, és az átjátszó csak akkor továbbítja, ha kezeli az üzenet régióját. A későbbi üzenetek egy megtanult útvonalat követnek, ezeket nem állítja meg régióellenőrzés. Kérdezd meg a [helyi csoportodat](/community/), mely régiókat kezelik a környékbeli átjátszók, és nézd meg [a környékedre vonatkozó beállításokat](/guides/settings/#traffic).
 
 **Az app már nem csatlakozik a companionödhöz.**
-Egyes paneleken van felhasználói gomb, például néhány RAK panelen és a Heltec T114-en. Tartsd lenyomva a panel indulása utáni első 8 másodpercben. A companion ekkor USB-n keresztül megnyit egy mentőkonzolt. A [flasher.meshcore.io](https://flasher.meshcore.io) konzoljában a `set pin <pin>` új Bluetooth PIN-t állít be, az `erase` pedig törli az eszközt.
+Egyes paneleken van felhasználói gomb, például néhány RAK panelen és a Heltec T114-en.
+Tartsd lenyomva a panel indulása utáni első 8 másodpercben. A companion ekkor
+mentőkonzolt nyit USB-n. A
+[flasher.meshcore.io](https://flasher.meshcore.io) konzoljában a `set pin <pin>` új
+Bluetooth PIN-t állít be, az `erase` pedig törli az eszközt.
 
 **A telepítő nem tudja megnyitni a soros portot Linuxon.**
 A felhasználódnak hozzá kell férnie a porthoz, például a

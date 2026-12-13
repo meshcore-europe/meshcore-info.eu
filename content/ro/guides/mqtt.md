@@ -5,11 +5,11 @@ description: Transformă un repetor ESP32 într-un observer MeshCore cu firmware
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7b9a9320'
-  seeded: '2026-10-31'
+  source_hash: '81677637'
+  seeded: '2026-12-13'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '0ccd4a85', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '602a1021']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', '49ad02ce', '19b33688', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', 'f6131e02', '99dc83fb']
+  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Un observer este un nod care raportează și ce aude, prin MQTT, folosind
@@ -28,17 +28,18 @@ mai jos din codul sursă al firmware-ului, la build-ul `32dd8ad` din 19 octombri
 
 ## De ce ai nevoie {#need}
 
-- O placă ESP32 cu Wi-Fi, de exemplu un Heltec V3 sau V4, un LilyGo T3S3 sau
-  un Xiao S3. În [release](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
-  găsești toate plăcile. Plăcile nRF52, cum ar fi RAK4631, nu au Wi-Fi.
-- O rețea Wi-Fi de 2.4 GHz acolo unde stă placa.
-- Un cablu USB de date și Chrome, Edge sau Opera pe calculator.
-- Codul aeroportului cel mai apropiat de nodul tău, din 3 litere, ca `AMS`
-  sau `BRU`. Din el, brokerii (serverele care primesc rapoartele tale) află
-  în ce zonă se află observer-ul tău.
+- O placă ESP32 cu Wi-Fi, de exemplu Heltec V3 sau V4, LilyGo T3S3 sau
+  Xiao S3. [Release-ul](https://github.com/Dutch-MeshCore/MeshCore/releases/tag/observer-mqtt-dev)
+  enumeră toate plăcile. Plăcile nRF52, cum este RAK4631, nu au Wi-Fi.
+- O rețea Wi-Fi de 2.4 GHz acolo unde se află placa.
+- Un cablu USB de date și Chrome, Edge sau Opera pe calculatorul tău.
+- Codul aeroportului cel mai apropiat de nodul tău, din 3 litere, de exemplu `AMS`
+  sau `BRU`. Codul le arată brokerilor (serverele care primesc rapoartele tale)
+  în ce zonă se află observatorul tău. Codul nu schimbă ce mesaje transmite
+  nodul tău mai departe. De asta se ocupă [regiunile](/guides/settings/#traffic).
 
-Nu ai Wi-Fi acolo unde stă repetorul, dar ai un calculator lângă el?
-Atunci [creează o configurație de bridge](/guides/mctomqtt/).
+Nu ai Wi-Fi acolo unde se află repetorul, dar ai un calculator lângă el?
+Atunci [creează o configurație de punte](/guides/mctomqtt/).
 
 ## Flash-uiește firmware-ul {#flash}
 
@@ -135,8 +136,8 @@ Tastează `get mqtt.status`. Fiecare slot își arată starea:
 
 - `ok`: conectat.
 - `wait`: slotului îi lipsește o setare, de exemplu codul de aeroport.
-- `disc`: nu e conectat încă. Verifică Wi-Fi-ul cu `get wifi.status`.
-- `fail`: slotul a eșuat de 7 ori la rând, în aproximativ 20 de minute, iar
+- `disc`: încă nu e conectat. Verifică Wi-Fi-ul cu `get wifi.status`.
+- `fail`: slotul a eșuat de 7 ori la rând, în aproximativ 20 de minute, și
   acum încearcă o dată la 30 de minute. Verifică adresa și datele de
   autentificare ale brokerului.
 - `inactive`: placa nu are loc pentru acest slot. Vezi
