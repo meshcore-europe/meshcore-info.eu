@@ -427,6 +427,7 @@
   "device.meshnology-w12.notes": "Open-source board with battery and solar inputs. It transmits up to 30 dBm, above the European limit: the repeater guide shows how to stay within it.",
   "community.nl-dutch-meshcore.desc": "Dutch volunteer group for MeshCore users in the Netherlands. It runs shared MQTT collectors, an observer dashboard, a settings helper and a firmware toolbox in the browser.",
   "community.nl-meshcore-net.desc": "Dutch-language Telegram chat and forum where Dutch users trade setup help, channel lists and repeater news.",
+  "community.nl-lora-limburg.desc": "Site of the Limburg MeshCore community, with a node map, the radio settings and region scope (nl-li) used in Limburg, and news on tests such as a bridge between 868 and 433 MHz. To join the group chat, ask a moderator.",
   "community.nl-mesh-twente.desc": "Telegram chat started by meshers in Twente. Meshers from Salland, the Achterhoek and the rest of Overijssel, Drenthe and Gelderland are welcome too.",
   "community.nl-nodenet-amsterdam.desc": "Waag Futurelab and the City of Amsterdam tested a mesh network for emergencies, with 30 nodes hosted by people in Amsterdam. The pilot ran from December 2025 to May 2026.",
   "community.nl-nodenet-rotterdam.desc": "Waag Futurelab and the City of Rotterdam look at who in the Rotterdam region already works with mesh networks, and how the city can help with a mesh network for emergencies. Runs until the end of 2026. You can reach the team through the project page.",
