@@ -3011,12 +3011,6 @@
     "_seeded": "2026-10-26",
     "_source": "114be940"
   },
-  "community.gb-meshcore-wales.desc": {
-    "value": "Fælles radioindstillinger og kanaler for Sydwales og det vestlige England.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "726b552a"
-  },
   "community.gb-northmesh.desc": {
     "value": "Netværk i Nordengland med et live-kort over repeatere, pakkeaktivitet og dækning.",
     "_ai": true,

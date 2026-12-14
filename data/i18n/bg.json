@@ -3011,12 +3011,6 @@
     "_seeded": "2026-11-02",
     "_source": "114be940"
   },
-  "community.gb-meshcore-wales.desc": {
-    "value": "Общи радио настройки и канали за Южен Уелс и Запада.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "726b552a"
-  },
   "community.gb-northmesh.desc": {
     "value": "Мрежа в Северна Англия с карта на живо на репитъри, активност на пакети и покритие.",
     "_ai": true,

@@ -3011,12 +3011,6 @@
     "_seeded": "2026-10-26",
     "_source": "114be940"
   },
-  "community.gb-meshcore-wales.desc": {
-    "value": "Gemensamma radioinställningar och kanaler för södra Wales och västra England.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "726b552a"
-  },
   "community.gb-northmesh.desc": {
     "value": "Nätverk i norra England med en realtidskarta över repeatrar, paketaktivitet och täckning.",
     "_ai": true,

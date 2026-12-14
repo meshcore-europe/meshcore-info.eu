@@ -3011,12 +3011,6 @@
     "_seeded": "2026-11-02",
     "_source": "114be940"
   },
-  "community.gb-meshcore-wales.desc": {
-    "value": "Settings tar-radju u kanali komuni għan-Nofsinhar ta' Wales u l-Punent.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "726b552a"
-  },
   "community.gb-northmesh.desc": {
     "value": "Network tat-Tramuntana tal-Ingilterra b'mappa live tar-repeaters, l-attività tal-packets u l-kopertura.",
     "_ai": true,

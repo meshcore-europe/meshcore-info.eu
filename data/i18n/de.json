@@ -3011,12 +3011,6 @@
     "_seeded": "2026-10-26",
     "_source": "114be940"
   },
-  "community.gb-meshcore-wales.desc": {
-    "value": "Gemeinsame Funkeinstellungen und Kanäle für Südwales und den Westen.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "726b552a"
-  },
   "community.gb-northmesh.desc": {
     "value": "Netzwerk in Nordengland mit einer Live-Karte von Repeatern, Paketaktivität und Abdeckung.",
     "_ai": true,

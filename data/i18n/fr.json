@@ -3011,12 +3011,6 @@
     "_seeded": "2026-10-26",
     "_source": "114be940"
   },
-  "community.gb-meshcore-wales.desc": {
-    "value": "Réglages radio et canaux partagés pour le sud du pays de Galles et l'ouest.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "726b552a"
-  },
   "community.gb-northmesh.desc": {
     "value": "Réseau du nord de l'Angleterre avec une carte en direct des répéteurs, de l'activité des paquets et de la couverture.",
     "_ai": true,

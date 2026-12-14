@@ -3011,12 +3011,6 @@
     "_seeded": "2026-10-26",
     "_source": "114be940"
   },
-  "community.gb-meshcore-wales.desc": {
-    "value": "Yhteiset radioasetukset ja kanavat Etelä-Walesille ja Länsi-Englannille.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "726b552a"
-  },
   "community.gb-northmesh.desc": {
     "value": "Pohjois-Englannin verkko, jolla on reaaliaikainen kartta toistimista, pakettiliikenteestä ja kuuluvuudesta.",
     "_ai": true,

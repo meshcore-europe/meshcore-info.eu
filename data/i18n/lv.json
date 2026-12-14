@@ -3011,12 +3011,6 @@
     "_seeded": "2026-11-02",
     "_source": "114be940"
   },
-  "community.gb-meshcore-wales.desc": {
-    "value": "Kopīgi radio iestatījumi un kanāli Dienvidvelsai un Rietumiem.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "726b552a"
-  },
   "community.gb-northmesh.desc": {
     "value": "Ziemeļanglijas tīkls ar tiešraides karti, kurā redzami retranslatori, pakešu aktivitāte un pārklājums.",
     "_ai": true,

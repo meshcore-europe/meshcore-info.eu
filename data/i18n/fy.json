@@ -3011,12 +3011,6 @@
     "_seeded": "2026-10-31",
     "_source": "114be940"
   },
-  "community.gb-meshcore-wales.desc": {
-    "value": "Mienskiplike radio-ynstellingen en kanalen foar Súd-Wales en it Westen.",
-    "_ai": true,
-    "_seeded": "2026-10-31",
-    "_source": "726b552a"
-  },
   "community.gb-northmesh.desc": {
     "value": "Netwurk yn Noard-Ingelân mei in live kaart fan repeaters, pakketaktiviteit en dekking.",
     "_ai": true,

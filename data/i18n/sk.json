@@ -3011,12 +3011,6 @@
     "_seeded": "2026-11-02",
     "_source": "114be940"
   },
-  "community.gb-meshcore-wales.desc": {
-    "value": "Spoločné rádiové nastavenia a kanály pre Južný Wales a západ Anglicka.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "726b552a"
-  },
   "community.gb-northmesh.desc": {
     "value": "Sieť v severnom Anglicku so živou mapou opakovačov, aktivity paketov a pokrytia.",
     "_ai": true,

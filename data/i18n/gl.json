@@ -3011,12 +3011,6 @@
     "_seeded": "2026-11-02",
     "_source": "114be940"
   },
-  "community.gb-meshcore-wales.desc": {
-    "value": "Axustes de radio e canles comúns para o sur de Gales e o oeste.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "726b552a"
-  },
   "community.gb-northmesh.desc": {
     "value": "Rede do norte de Inglaterra cun mapa en directo de repetidores, actividade de paquetes e cobertura.",
     "_ai": true,

@@ -1453,26 +1453,6 @@
   added: 2026-10-23
   last_checked: 2026-10-23
 
-- id: gb-meshcore-wales
-  country: GB
-  region: Wales
-  scope: region
-  location:
-    lat: 52.293
-    lon: -3.739
-    place: Wales
-    source: "https://www.openstreetmap.org/relation/58437"
-    checked: 2026-10-28
-  radius_km: 140
-  name: MeshCore.Wales
-  links:
-  - type: website
-    url: "https://meshcore.wales/"
-  languages: [en]
-  desc_key: community.gb-meshcore-wales.desc
-  added: 2026-10-23
-  last_checked: 2026-10-23
-
 - id: gb-northmesh
   country: GB
   region: Northern England

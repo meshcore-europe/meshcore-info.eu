@@ -3011,12 +3011,6 @@
     "_seeded": "2026-10-26",
     "_source": "114be940"
   },
-  "community.gb-meshcore-wales.desc": {
-    "value": "Sdílené nastavení rádia a kanály pro jižní Wales a západ Anglie.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "726b552a"
-  },
   "community.gb-northmesh.desc": {
     "value": "Síť v severní Anglii s živou mapou repeaterů, paketové aktivity a pokrytí.",
     "_ai": true,

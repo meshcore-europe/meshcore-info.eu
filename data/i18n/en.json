@@ -506,7 +506,6 @@
   "community.es-nomadmesh.desc": "Community MeshCore network in the Alpujarras.",
   "community.ua-meshcore-ua.desc": "Volunteer-run public mesh for staying in contact across Ukraine, with lists of repeaters, bots and channels.",
   "community.gb-ipnet.desc": "Ipswich community serving the east of England, with CoreScope dashboards and MQTT services.",
-  "community.gb-meshcore-wales.desc": "Shared radio settings and channels for South Wales and the West.",
   "community.gb-northmesh.desc": "Northern England network with a live map of repeaters, packet activity and coverage.",
   "map.meshcore-official-map.desc": "The project's own world map of nodes whose owners chose to publish them, filterable by node type and radio frequency.",
   "map.meshmapper.desc": "Coverage maps built from wardriving runs by local volunteers, split into regional maps, with regions across Europe.",

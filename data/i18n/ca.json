@@ -3011,12 +3011,6 @@
     "_seeded": "2026-11-02",
     "_source": "114be940"
   },
-  "community.gb-meshcore-wales.desc": {
-    "value": "Configuració de ràdio i canals compartits per al sud de Gal·les i l'oest d'Anglaterra.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "726b552a"
-  },
   "community.gb-northmesh.desc": {
     "value": "Xarxa del nord d'Anglaterra amb un mapa en directe de repetidors, activitat de paquets i cobertura.",
     "_ai": true,
