@@ -643,3 +643,14 @@
   desc_key: project.dtis.desc
   status: active
   last_checked: 2026-12-02
+
+- id: lora-bonn
+  name: LoRa Bonn measurement study
+  category: docs
+  repo: "https://github.com/mclab-hbrs/lora-bonn"
+  url: "https://arxiv.org/abs/2109.07768"
+  licence: MIT
+  maintainer: mclab-hbrs
+  desc_key: project.lora-bonn.desc
+  status: archived
+  last_checked: 2026-12-14

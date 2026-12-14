@@ -90,6 +90,13 @@ The tools calculate from height data and do not test your radio. Check trees and
 new buildings yourself, then take a companion to the spot and see which
 repeaters it hears.
 
+A [measurement in Bonn](https://github.com/mclab-hbrs/lora-bonn) shows why.
+Sensors on garbage trucks sent LoRa messages to 9 receivers on roofs for
+230 days. At the same distance, the signal often differed tenfold from one
+street to the next. A calculation with detailed height data predicted it no
+better than a simple formula. Most messages arrived from about 3 km, the
+furthest from 13 km, with LoRaWAN settings rather than MeshCore's.
+
 ![Line of Sight in the MeshCore app: the ground between 2 points, and the space the signal needs above it](/media/guides/line-of-sight.webp)
 
 ![Antenna Coverage in the MeshCore app: the area an antenna on a hill can reach, on a map](/media/guides/antenna-coverage.webp)
