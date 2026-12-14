@@ -236,3 +236,247 @@
   time: "17:00"
   timezone: Europe/Brussels
   last_checked: 2026-12-14
+
+- id: berlin-chaos-mesh
+  group: de-berlin-chaos-mesh
+  link: "https://potatomesh.net/pages/meetup"
+  country: DE
+  name: Berlin Chaos Mesh Meetup
+  join:
+    - kind: in_person
+      place: "Berlin, c-base, Rungestraße 20"
+      location: { lat: 52.513, lon: 13.420 }
+  languages: [de]
+  date: 2026-12-16
+  time: "19:00"
+  timezone: Europe/Berlin
+  repeat: monthly
+  last_checked: 2026-12-14
+
+- id: freifunk-meshcore-esslingen
+  listed_by: de-the-maesh
+  link: "https://freifunk-esslingen.de/2026/12/03/freifunk-und-meshcore-treffen-dezember-esslingen/"
+  country: DE
+  name: Freifunk und Meshcore Treffen Esslingen
+  join:
+    - kind: in_person
+      place: "Esslingen, MakersInn, Küferstraße 46"
+      location: { lat: 48.740, lon: 9.311 }
+  languages: [de]
+  date: 2026-12-21
+  time: "18:30"
+  timezone: Europe/Berlin
+  repeat: monthly
+  last_checked: 2026-12-14
+
+- id: ideenwerft-friedenau-2
+  who: Ideenwerft Friedenau
+  link: "https://ideenwerft-friedenau.de/events"
+  country: DE
+  name: MeshCore-Stammtisch Berlin Südwest
+  join:
+    - kind: in_person
+      place: "Berlin, Stadtteiltreff Der Nachbar, Cranachstraße 7"
+      location: { lat: 52.468, lon: 13.342 }
+  languages: [de]
+  date: 2027-01-14
+  time: "18:15"
+  timezone: Europe/Berlin
+  repeat: monthly
+  last_checked: 2026-12-14
+
+- id: ideenwerft-friedenau-4
+  who: Ideenwerft Friedenau
+  link: "https://ideenwerft-friedenau.de/events"
+  country: DE
+  name: MeshCore-Stammtisch Berlin Südwest
+  join:
+    - kind: in_person
+      place: "Berlin, Stadtteiltreff Der Nachbar, Cranachstraße 7"
+      location: { lat: 52.468, lon: 13.342 }
+  languages: [de]
+  date: 2027-01-28
+  time: "18:15"
+  timezone: Europe/Berlin
+  repeat: monthly
+  last_checked: 2026-12-14
+
+- id: ref68-wittenheim-2027-01
+  who: REF 68, radio-club F6KDL
+  link: "https://www.ref68.com/samedi-9-janvier-2027-un-atelier-pour-decouvrir-meshcore/"
+  country: FR
+  name: Atelier pour découvrir MeshCore
+  join:
+    - kind: in_person
+      place: "Wittenheim, MJC Fernand Anna, 2 rue de la Capucine"
+      location: { lat: 47.800, lon: 7.316 }
+  languages: [fr]
+  date: 2027-01-09
+  time: "13:30"
+  timezone: Europe/Paris
+  last_checked: 2026-12-14
+
+- id: edulab-rennes-2027-02
+  who: Edulab, Université Rennes 2
+  link: "https://edulab.univ-rennes2.fr/#!/events/386"
+  country: FR
+  name: Atelier Réseaux Mesh
+  join:
+    - kind: in_person
+      place: "Rennes, Edulab, bâtiment T, place Recteur Henri Le Moal"
+      location: { lat: 48.121, lon: -1.704 }
+  languages: [fr]
+  date: 2027-02-10
+  time: "09:30"
+  timezone: Europe/Paris
+  last_checked: 2026-12-14
+
+- id: ronninge-startmote-2027-01
+  who: Salems Civilsamhälle
+  link: "https://www.facebook.com/events/1129379439837922/"
+  country: SE
+  name: Startmöte MeshCore
+  join:
+    - kind: in_person
+      place: "Rönninge, Rönninge Folkets Hus, Centralvägen 1"
+      location: { lat: 59.192, lon: 17.749 }
+  languages: [sv]
+  date: 2027-01-14
+  time: "19:00"
+  timezone: Europe/Stockholm
+  last_checked: 2026-12-14
+
+- id: oz5dd-billund-2027-01
+  who: OZ5DD, EDR Billund og Omegn
+  link: "https://www.oz5dd.dk/2026/11/16/foredrag-meshcore-kommunikation-helt-uden-internet/"
+  country: DK
+  name: "Foredrag: MeshCore, kommunikation helt uden internet"
+  join:
+    - kind: in_person
+      place: "Billund, Grenevej 9 D"
+      location: { lat: 55.710, lon: 9.113 }
+  languages: [da]
+  date: 2027-01-14
+  time: "19:00"
+  timezone: Europe/Copenhagen
+  last_checked: 2026-12-14
+
+- id: oz7skb-temaaften-1
+  who: OZ7SKB, EDR Skanderborg
+  link: "https://www.oz7skb.dk/aktivitetskalender/"
+  country: DK
+  name: "MeshCore Temaaften #1"
+  join:
+    - kind: in_person
+      place: "Skanderborg, Niels Ebbesen Skolen, Højvangens Torv 4"
+      location: { lat: 56.045, lon: 9.945 }
+  languages: [da]
+  date: 2027-01-14
+  time: "19:30"
+  timezone: Europe/Copenhagen
+  last_checked: 2026-12-14
+
+- id: oz7skb-temaaften-2
+  who: OZ7SKB, EDR Skanderborg
+  link: "https://www.oz7skb.dk/aktivitetskalender/"
+  country: DK
+  name: "MeshCore Temaaften #2"
+  join:
+    - kind: in_person
+      place: "Skanderborg, Niels Ebbesen Skolen, Højvangens Torv 4"
+      location: { lat: 56.045, lon: 9.945 }
+  languages: [da]
+  date: 2027-01-28
+  time: "19:30"
+  timezone: Europe/Copenhagen
+  last_checked: 2026-12-14
+
+- id: oz7skb-temaaften-3
+  who: OZ7SKB, EDR Skanderborg
+  link: "https://www.oz7skb.dk/aktivitetskalender/"
+  country: DK
+  name: "MeshCore Temaaften #3"
+  join:
+    - kind: in_person
+      place: "Skanderborg, Niels Ebbesen Skolen, Højvangens Torv 4"
+      location: { lat: 56.045, lon: 9.945 }
+  languages: [da]
+  date: 2027-02-25
+  time: "19:30"
+  timezone: Europe/Copenhagen
+  last_checked: 2026-12-14
+
+- id: oz7skb-temaaften-4
+  who: OZ7SKB, EDR Skanderborg
+  link: "https://www.oz7skb.dk/aktivitetskalender/"
+  country: DK
+  name: "MeshCore Temaaften #4"
+  join:
+    - kind: in_person
+      place: "Skanderborg, Niels Ebbesen Skolen, Højvangens Torv 4"
+      location: { lat: 56.045, lon: 9.945 }
+  languages: [da]
+  date: 2027-03-18
+  time: "19:30"
+  timezone: Europe/Copenhagen
+  last_checked: 2026-12-14
+
+- id: oz7skb-temaaften-5
+  who: OZ7SKB, EDR Skanderborg
+  link: "https://www.oz7skb.dk/aktivitetskalender/"
+  country: DK
+  name: "MeshCore Temaaften #5"
+  join:
+    - kind: in_person
+      place: "Skanderborg, Niels Ebbesen Skolen, Højvangens Torv 4"
+      location: { lat: 56.045, lon: 9.945 }
+  languages: [da]
+  date: 2027-04-15
+  time: "19:30"
+  timezone: Europe/Copenhagen
+  last_checked: 2026-12-14
+
+- id: hexaspot-alkmaar-2027-01
+  who: Hexaspot
+  link: "https://www.facebook.com/events/1163460836311532/"
+  country: NL
+  name: MeshCore Event
+  join:
+    - kind: in_person
+      place: "Alkmaar, Wognumsebuurt 3"
+      location: { lat: 52.638, lon: 4.736 }
+  languages: [en]
+  date: 2027-01-15
+  time: "18:00"
+  timezone: Europe/Amsterdam
+  last_checked: 2026-12-14
+
+- id: techgruppen-naestved-2027-01
+  who: TechGruppen
+  link: "https://techgruppen.dk/da/public/events/workshop-meshcore-oplaeg-erfaringsudveksling-og-hands-on"
+  country: DK
+  name: "Meshcore Workshop: Oplæg, erfaringsudveksling og hands on"
+  join:
+    - kind: in_person
+      place: "Næstved, Makerspace Næstved, Teatergade 21"
+      location: { lat: 55.229, lon: 11.765 }
+  languages: [da]
+  date: 2027-01-17
+  time: "09:00"
+  timezone: Europe/Copenhagen
+  last_checked: 2026-12-14
+
+- id: norddeutscher-funktag-2027-01
+  who: Funkergruppe DL0TUH
+  link: "https://www.funktag.de/vortraege"
+  country: DE
+  name: "Norddeutscher Funktag, mit Vortrag Meshtastic vs. Meshcore"
+  join:
+    - kind: in_person
+      place: "Hamburg, TU Hamburg, Gebäude A, Am Schwarzenberg-Campus 1"
+      location: { lat: 53.464, lon: 9.970 }
+  languages: [de]
+  date: 2027-01-09
+  time: "09:00"
+  timezone: Europe/Berlin
+  last_checked: 2026-12-14
