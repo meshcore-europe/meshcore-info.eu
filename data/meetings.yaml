@@ -193,3 +193,46 @@
   time: "15:00"
   timezone: Europe/Brussels
   last_checked: 2026-12-09
+
+- id: ka-mesh-treffen-2027-01
+  group: de-ka-mesh
+  country: DE
+  name: 6. Karlsruher MeshCore Treffen
+  join:
+    - kind: in_person
+      place: "Karlsruhe, PinsaGo Congresso, Augustenburgstraße 75"
+  languages: [de, en]
+  date: 2027-01-17
+  time: "18:00"
+  timezone: Europe/Berlin
+  last_checked: 2026-12-14
+
+- id: darc-l20-duisburg-2027-01
+  who: DARC Rheinhausen (L20)
+  link: "https://yamasagi.github.io/meshcore-treff/"
+  country: DE
+  name: MeshCore-Treff
+  join:
+    - kind: in_person
+      place: "Duisburg, Kultur- und Freizeitzentrum Rheinhausen, Schwarzenberger Straße 147"
+      location: { lat: 51.406, lon: 6.708 }
+  languages: [de]
+  date: 2027-01-09
+  time: "15:00"
+  timezone: Europe/Berlin
+  last_checked: 2026-12-14
+
+- id: cafe-crypte-liege-2027-01
+  who: Cafés cryptés de Liège
+  link: "https://allevents.in/liege/meshtastic-and-meshcore/200031237663718"
+  country: BE
+  name: Meshtastic & Meshcore
+  join:
+    - kind: in_person
+      place: "Liège, Barricade, rue Pierreuse 21"
+      location: { lat: 50.647, lon: 5.573 }
+  languages: [fr]
+  date: 2027-01-06
+  time: "17:00"
+  timezone: Europe/Brussels
+  last_checked: 2026-12-14
