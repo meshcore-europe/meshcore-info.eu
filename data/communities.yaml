@@ -1565,3 +1565,23 @@
   desc_key: community.nl-nodenet-rotterdam.desc
   added: 2026-12-02
   last_checked: 2026-12-02
+
+- id: nl-stta-arnhem
+  country: NL
+  region: Arnhem (Gelderland)
+  scope: city
+  location:
+    lat: 51.984
+    lon: 5.911
+    place: Arnhem
+    source: "https://www.openstreetmap.org/relation/272939"
+    checked: 2026-12-14
+  radius_km: 20
+  name: STTA Arnhem (PI4TTA)
+  links:
+  - type: website
+    url: "https://www.pi4tta.nl/"
+  languages: [nl]
+  desc_key: community.nl-stta-arnhem.desc
+  added: 2026-12-14
+  last_checked: 2026-12-14
