@@ -1484,25 +1484,6 @@
   added: 2026-10-23
   last_checked: 2026-10-23
 
-- id: nl-limburg-whatsapp
-  country: NL
-  region: Limburg
-  scope: region
-  location:
-    lat: 51.19
-    lon: 5.99
-    place: Limburg
-    source: "https://www.openstreetmap.org/relation/47793"
-    checked: 2026-10-28
-  radius_km: 50
-  name: MeshCore Limburg on WhatsApp
-  links:
-  - type: whatsapp
-    ask_at: nl-meshcore-net
-  languages: [nl]
-  added: 2026-10-23
-  last_checked: 2026-10-23
-
 - id: nl-lora-limburg
   country: NL
   region: Limburg
@@ -1520,6 +1501,8 @@
     url: "https://lora-limburg.nl/"
   - type: map
     url: "https://lora-limburg.nl/map"
+  - type: whatsapp
+    ask_at: nl-meshcore-net
   channels:
   - "#limburg"
   languages: [nl]
