@@ -3425,23 +3425,11 @@
     "_seeded": "2026-11-02",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Firmware f'Rust għal Heltec WiFi LoRa 32 V3 li jitkellem MeshCore, Meshtastic u protokolli oħra.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "App offline għal timijiet tat-tfittxija u s-salvataġġ: messaġġi, vuċi, stampi, mappi u pożizzjonijiet komuni fuq MeshCore.",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Firmware companion għall-M5Stack Cardputer ADV b'cap LoRa, bi skrin taċ-chat u temi tal-kuluri.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Firmware touch fi stil retro għal-LilyGO T-Deck, Seeed SenseCAP Indicator u boards oħra bi skrin.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "App Android li tagħmel mappa tal-kopertura MeshCore waqt li timxi jew issuq.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Bridge li jgħaddi messaġġi bejn Meshtastic u MeshCore, fuq link serial jew MQTT.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Firmware repeater li jqabbad ukoll il-mesh ma' broker MQTT, fiż-żewġ direzzjonijiet.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Plugin li jħalli l-app ta' għarfien tas-sitwazzjoni ATAK tuża radju companion MeshCore fuq Bluetooth.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "Librerija TypeScript li tiddekodifika packets MeshCore, inkluża d-dekripazzjoni.",

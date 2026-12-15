@@ -1,7 +1,10 @@
 # Community projects, open source or not. An open-source
 # project has its repo and licence, read from the repository on last_checked;
 # a project without public code has its url instead. status is active when the
-# repository or site was updated in the last 12 months.
+# repository or site was updated in the last 12 months. An app, tool, bridge
+# or firmware without a commit for 6 months is removed; a library, hardware
+# design or documentation stays while it works. featured puts a project in the
+# short set at the top of the page, under what a visitor wants to do.
 # Descriptions live in data/i18n/en.json as project.<id>.desc.
 
 - id: meshcore-firmware
@@ -11,6 +14,7 @@
   licence: MIT
   maintainer: ripplebiz
   desc_key: project.meshcore-firmware.desc
+  featured: start
   status: active
   last_checked: 2026-10-02
 
@@ -31,6 +35,7 @@
   licence: MIT
   maintainer: fdlamotte
   desc_key: project.meshcore-py.desc
+  featured: build
   status: active
   last_checked: 2026-10-02
 
@@ -51,6 +56,7 @@
   licence: MIT
   maintainer: awolden
   desc_key: project.meshcore-ha.desc
+  featured: home
   status: active
   last_checked: 2026-10-02
 
@@ -61,6 +67,7 @@
   licence: MIT
   maintainer: recrof
   desc_key: project.meshcore-flasher.desc
+  featured: start
   status: active
   last_checked: 2026-10-02
 
@@ -70,6 +77,7 @@
   repo: "https://github.com/meshcore-dev/map.meshcore.io"
   licence: MIT
   desc_key: project.meshcore-map.desc
+  featured: network
   status: active
   last_checked: 2026-10-02
 
@@ -100,6 +108,7 @@
   licence: MIT
   maintainer: zjs81
   desc_key: project.meshcore-open.desc
+  featured: app
   status: active
   last_checked: 2026-10-02
 
@@ -288,6 +297,7 @@
   category: tool
   url: "https://meshcore-analyzer.eu/"
   desc_key: project.eu-meshcore-analyzer.desc
+  featured: network
   status: active
   last_checked: 2026-10-23
 
@@ -306,6 +316,7 @@
   category: app
   url: "https://kiekr.app/"
   desc_key: project.kiekr.desc
+  featured: app
   status: active
   last_checked: 2026-10-23
 
@@ -381,16 +392,7 @@
   licence: GPL-3.0
   maintainer: Avi0n
   desc_key: project.meshcore-one.desc
-  status: active
-  last_checked: 2026-10-23
-
-- id: lunarcore
-  name: LunarCore
-  category: firmware
-  repo: "https://github.com/STCisGOOD/lunarcore"
-  licence: MIT
-  maintainer: STCisGOOD
-  desc_key: project.lunarcore.desc
+  featured: app
   status: active
   last_checked: 2026-10-23
 
@@ -400,16 +402,6 @@
   repo: "https://github.com/dz0ny/meshcore-sar"
   maintainer: dz0ny
   desc_key: project.meshcore-sar.desc
-  status: active
-  last_checked: 2026-10-23
-
-- id: cardputer-adv-stachugit
-  name: MeshCore Cardputer ADV (Stachugit)
-  category: firmware
-  repo: "https://github.com/Stachugit/MeshCore-Cardputer-ADV"
-  licence: MIT
-  maintainer: Stachugit
-  desc_key: project.cardputer-adv-stachugit.desc
   status: active
   last_checked: 2026-10-23
 
@@ -449,15 +441,6 @@
   licence: MIT
   maintainer: Slofi
   desc_key: project.overmesh.desc
-  status: active
-  last_checked: 2026-10-23
-
-- id: meshcore-wardrive-android
-  name: MeshCore Wardrive (Android)
-  category: app
-  repo: "https://github.com/mintylinux/Meshcore-Wardrive-Android"
-  maintainer: mintylinux
-  desc_key: project.meshcore-wardrive-android.desc
   status: active
   last_checked: 2026-10-23
 
@@ -516,25 +499,6 @@
   licence: LGPL-2.1
   maintainer: mikecarper
   desc_key: project.meshfirmware.desc
-  status: active
-  last_checked: 2026-10-23
-
-- id: repeater-mqtt-gateway
-  name: MeshCore Repeater MQTT Gateway
-  category: firmware
-  repo: "https://github.com/jmead/Meshcore-Repeater-MQTT-Gateway"
-  licence: MIT
-  maintainer: jmead
-  desc_key: project.repeater-mqtt-gateway.desc
-  status: active
-  last_checked: 2026-10-23
-
-- id: tak-meshcore
-  name: MeshCore ATAK plugin
-  category: bridge
-  repo: "https://github.com/atakmaps/TAK-MESHCORE"
-  maintainer: atakmaps
-  desc_key: project.tak-meshcore.desc
   status: active
   last_checked: 2026-10-23
 
@@ -619,10 +583,11 @@
 - id: meshcore-ninja
   name: MeshCore Ninja
   category: docs
-  repo: "https://github.com/meshcore-cz/meshcore-index"
+  repo: "https://github.com/meshcore-ninja/meshcore-ninja"
   url: "https://meshcore.ninja/"
-  maintainer: meshcore-cz
+  maintainer: meshcore-ninja
   desc_key: project.meshcore-ninja.desc
+  featured: lookup
   status: active
   last_checked: 2026-11-26
 

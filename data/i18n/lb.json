@@ -3425,23 +3425,11 @@
     "_seeded": "2026-11-02",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Rust-Firmware fir den Heltec WiFi LoRa 32 V3, déi MeshCore, Meshtastic an aner Protokoller schwätzt.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "Offline-App fir Sich- a Rettungséquipen: Noriichten, Stëmm, Biller, Kaarten a gedeelte Positiounen iwwer MeshCore.",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Companion-Firmware fir den M5Stack Cardputer ADV mat enger LoRa Cap, mat engem Chat-Ecran a Faarfthemen.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Touch-Firmware am Retro-Stil fir den LilyGO T-Deck, de Seeed SenseCAP Indicator an aner Boards mat Ecran.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "Android-App, déi d'MeshCore-Ofdeckung kartéiert, während s du gees oder fiers.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Bréck, déi Noriichten tëscht Meshtastic a MeshCore weiderginn, iwwer eng seriell Verbindung oder MQTT.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Repeater-Firmware, déi de Mesh och mat engem MQTT-Broker verbënnt, an déi zwou Richtungen.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Plugin, mat deem d'Situational-Awareness-App ATAK e MeshCore-Companion-Radio iwwer Bluetooth benotze kann.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "TypeScript-Bibliothéik, déi MeshCore-Paketen dekodéiert, Entschlësselung abegraff.",

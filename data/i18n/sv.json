@@ -3425,23 +3425,11 @@
     "_seeded": "2026-10-26",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Rust-firmware för Heltec WiFi LoRa 32 V3 som talar MeshCore, Meshtastic och andra protokoll.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "Offline-app för sök- och räddningsteam: meddelanden, röst, bilder, kartor och delade positioner över MeshCore.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Companion-firmware för M5Stack Cardputer ADV med LoRa-cap, med chattskärm och färgteman.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Retroinspirerad touch-firmware för LilyGO T-Deck, Seeed SenseCAP Indicator och andra kort med skärm.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "Android-app som kartlägger MeshCore-täckning medan du går eller kör.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Brygga som skickar meddelanden mellan Meshtastic och MeshCore, över seriell länk eller MQTT.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Repeater-firmware som också kopplar mesh-nätet till en MQTT-broker, i båda riktningarna.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Plugin som låter lägesbildsappen ATAK använda en MeshCore companion-radio över Bluetooth.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "TypeScript-bibliotek som avkodar MeshCore-paket, inklusive dekryptering.",

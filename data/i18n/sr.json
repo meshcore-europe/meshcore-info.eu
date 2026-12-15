@@ -3425,23 +3425,11 @@
     "_seeded": "2026-11-02",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Rust firmver za Heltec WiFi LoRa 32 V3 koji govori MeshCore, Meshtastic i druge protokole.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "Oflajn aplikacija za timove za traganje i spasavanje: poruke, glas, slike, mape i deljene lokacije preko MeshCore-a.",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Companion firmver za M5Stack Cardputer ADV sa LoRa modulom, sa ekranom za čet i temama boja.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Firmver sa retro izgledom i ekranom na dodir za LilyGO T-Deck, Seeed SenseCAP Indicator i druge ploče sa ekranom.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "Android aplikacija koja mapira MeshCore pokrivenost dok hodaš ili voziš.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Most koji prenosi poruke između Meshtastica i MeshCore-a, preko serijske veze ili MQTT-a.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Firmver za repetitor koji povezuje i mesh sa MQTT brokerom, u oba smera.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Dodatak koji aplikaciji za situacionu svest ATAK omogućava da koristi MeshCore companion radio preko Bluetootha.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "TypeScript biblioteka koja dekodira MeshCore pakete, uključujući dešifrovanje.",

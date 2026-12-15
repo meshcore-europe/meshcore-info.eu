@@ -3420,23 +3420,11 @@
     "_seeded": "2026-10-26",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Firmware in Rust per la Heltec WiFi LoRa 32 V3 che parla MeshCore, Meshtastic e altri protocolli.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "App offline per squadre di ricerca e soccorso: messaggi, voce, immagini, mappe e posizioni condivise via MeshCore.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Firmware companion per il M5Stack Cardputer ADV con cap LoRa, con una schermata chat e temi a colori.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Firmware touch in stile retrò per LilyGO T-Deck, Seeed SenseCAP Indicator e altre schede con schermo.",
@@ -3461,12 +3449,6 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "App Android che mappa la copertura MeshCore mentre cammini o guidi.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Ponte che passa i messaggi tra Meshtastic e MeshCore, via collegamento seriale o MQTT.",
@@ -3503,18 +3485,6 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Firmware per ripetitore che collega anche la mesh a un broker MQTT, in entrambe le direzioni.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Plugin che permette all'app di consapevolezza situazionale ATAK di usare una radio companion MeshCore via Bluetooth.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "Libreria TypeScript che decodifica i pacchetti MeshCore, decifratura inclusa.",

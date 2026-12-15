@@ -3425,23 +3425,11 @@
     "_seeded": "2026-10-26",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Firmware v Rustu pro Heltec WiFi LoRa 32 V3, který mluví MeshCore, Meshtastic a dalšími protokoly.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "Offline aplikace pro záchranné a pátrací týmy: zprávy, hlas, obrázky, mapy a sdílené polohy přes MeshCore.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Companion firmware pro M5Stack Cardputer ADV s LoRa capem, s obrazovkou chatu a barevnými motivy.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Dotykový firmware v retro stylu pro LilyGO T-Deck, Seeed SenseCAP Indicator a další desky s displejem.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "Aplikace pro Android, která mapuje pokrytí MeshCore, zatímco jdeš nebo jedeš.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Most, který předává zprávy mezi Meshtastic a MeshCore, přes sériovou linku nebo MQTT.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Firmware repeateru, který navíc propojuje mesh s MQTT brokerem, v obou směrech.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Plugin, který aplikaci ATAK pro situační přehled umožní používat MeshCore companion rádio přes Bluetooth.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "Knihovna v TypeScriptu, která dekóduje pakety MeshCore, včetně dešifrování.",

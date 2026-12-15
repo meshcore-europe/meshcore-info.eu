@@ -3425,23 +3425,11 @@
     "_seeded": "2026-10-26",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Rust-Firmware für das Heltec WiFi LoRa 32 V3, die MeshCore, Meshtastic und andere Protokolle spricht.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "Offline-App für Such- und Rettungsteams: Nachrichten, Sprache, Bilder, Karten und geteilte Standorte über MeshCore.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Companion-Firmware für den M5Stack Cardputer ADV mit LoRa-Cap, mit Chat-Ansicht und Farbthemen.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Touch-Firmware im Retro-Stil für das LilyGO T-Deck, den Seeed SenseCAP Indicator und andere Boards mit Display.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "Android-App, die die MeshCore-Abdeckung kartiert, während du gehst oder fährst.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Brücke, die Nachrichten zwischen Meshtastic und MeshCore weitergibt, über eine serielle Verbindung oder MQTT.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Repeater-Firmware, die das Mesh zusätzlich in beide Richtungen mit einem MQTT-Broker verbindet.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Plugin, mit dem die Lagebild-App ATAK ein MeshCore-Companion-Funkgerät über Bluetooth nutzen kann.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "TypeScript-Bibliothek, die MeshCore-Pakete dekodiert, inklusive Entschlüsselung.",

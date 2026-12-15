@@ -3425,23 +3425,11 @@
     "_seeded": "2026-10-26",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Firmware în Rust pentru Heltec WiFi LoRa 32 V3, care vorbește MeshCore, Meshtastic și alte protocoale.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "Aplicație offline pentru echipe de căutare și salvare: mesaje, voce, imagini, hărți și locații partajate prin MeshCore.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Firmware companion pentru M5Stack Cardputer ADV cu un cap LoRa, cu ecran de chat și teme de culori.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Firmware tactil în stil retro pentru LilyGO T-Deck, Seeed SenseCAP Indicator și alte plăci cu ecran.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "Aplicație Android care cartografiază acoperirea MeshCore în timp ce mergi pe jos sau cu mașina.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Punte care transmite mesaje între Meshtastic și MeshCore, printr-o legătură serială sau MQTT.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Firmware de repetor care conectează și rețeaua mesh la un broker MQTT, în ambele direcții.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Plugin care permite aplicației de conștientizare situațională ATAK să folosească un radio companion MeshCore prin Bluetooth.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "Bibliotecă TypeScript care decodează pachete MeshCore, inclusiv decriptarea.",

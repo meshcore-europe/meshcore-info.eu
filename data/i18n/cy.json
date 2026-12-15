@@ -3425,23 +3425,11 @@
     "_seeded": "2026-11-02",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Cadarnwedd Rust ar gyfer y Heltec WiFi LoRa 32 V3 sy'n siarad MeshCore, Meshtastic a phrotocolau eraill.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "Ap all-lein i dimau chwilio ac achub: negeseuon, llais, delweddau, mapiau a lleoliadau a rennir dros MeshCore.",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Cadarnwedd cydymaith ar gyfer yr M5Stack Cardputer ADV gyda chap LoRa, gyda sgrin sgwrsio a themâu lliw.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Cadarnwedd cyffwrdd ag arddull retro ar gyfer y LilyGO T-Deck, y Seeed SenseCAP Indicator a byrddau eraill gyda sgrin.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "Ap Android sy'n mapio darpariaeth MeshCore wrth i ti gerdded neu yrru.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Pont sy'n trosglwyddo negeseuon rhwng Meshtastic a MeshCore, dros gysylltiad cyfresol neu MQTT.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Cadarnwedd ailadroddydd sydd hefyd yn cysylltu'r rhwyll â brocer MQTT, i'r ddau gyfeiriad.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Ategyn sy'n gadael i'r ap ymwybyddiaeth sefyllfaol ATAK ddefnyddio radio cydymaith MeshCore dros Bluetooth.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "Llyfrgell TypeScript sy'n datgodio pecynnau MeshCore, gan gynnwys dadgryptio.",

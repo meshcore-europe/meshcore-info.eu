@@ -3425,23 +3425,11 @@
     "_seeded": "2026-10-26",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Rust-firmware for Heltec WiFi LoRa 32 V3 som snakker MeshCore, Meshtastic og andre protokoller.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "Offline-app for søk- og redningslag: meldinger, tale, bilder, kart og delte posisjoner over MeshCore.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Companion-firmware for M5Stack Cardputer ADV med LoRa-cap, med chatskjerm og fargetemaer.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Retro-stilet berøringsfirmware for LilyGO T-Deck, Seeed SenseCAP Indicator og andre kort med skjerm.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "Android-app som kartlegger MeshCore-dekning mens du går eller kjører.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Bro som sender meldinger mellom Meshtastic og MeshCore, over en seriell forbindelse eller MQTT.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Repeater-firmware som også kobler mesh-nettverket til en MQTT-megler, i begge retninger.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Plugin som lar situasjonsbevissthetsappen ATAK bruke en MeshCore companion-radio over Bluetooth.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "TypeScript-bibliotek som dekoder MeshCore-pakker, inkludert dekryptering.",

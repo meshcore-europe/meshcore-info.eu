@@ -3425,23 +3425,11 @@
     "_seeded": "2026-11-02",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Rustis kirjutatud püsivara Heltec WiFi LoRa 32 V3-le, mis räägib MeshCore'i, Meshtasticu ja teisi protokolle.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "Võrguühenduseta rakendus otsingu- ja päästemeeskondadele: sõnumid, hääl, pildid, kaardid ja jagatud asukohad üle MeshCore'i.",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Companion-püsivara seadmele M5Stack Cardputer ADV koos LoRa mooduliga, vestlusekraani ja värviteemadega.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Retrostiilis puutepüsivara seadmetele LilyGO T-Deck, Seeed SenseCAP Indicator ja teistele ekraaniga plaatidele.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "Androidi rakendus, mis kaardistab MeshCore'i levi, kui sa kõnnid või sõidad.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Sild edastab sõnumeid Meshtasticu ja MeshCore'i vahel jadaühenduse või MQTT kaudu.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Repiiteri püsivara, mis ühendab võrgu ka MQTT-brokeriga, mõlemas suunas.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Pistikprogramm võimaldab olukorrateadlikkuse rakendusel ATAK kasutada MeshCore'i companion-raadiot Bluetoothi kaudu.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "TypeScripti teek dekodeerib MeshCore'i pakette, sealhulgas dekrüpteerib neid.",

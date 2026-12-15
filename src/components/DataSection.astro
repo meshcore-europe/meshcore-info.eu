@@ -44,6 +44,9 @@ if (layout === 'map') {
   scopes = SCOPES.map((s) => [s, maps.filter((m) => m.scope === s && !shown.has(m.id)).sort(byName)]).filter(([, l]) => l.length);
 }
 if (layout === 'projects') projects = [...loadData('projects')].sort(byName);
+// The short set at the top, in the order of what a visitor wants to do.
+const PICK_ORDER = ['start', 'app', 'lookup', 'network', 'home', 'build'];
+const picks = projects.filter((p) => p.featured).sort((a, b) => PICK_ORDER.indexOf(a.featured) - PICK_ORDER.indexOf(b.featured));
 ---
 {layout === 'devices' && (devices.length ? (
   <Fragment>
@@ -120,6 +123,13 @@ if (layout === 'projects') projects = [...loadData('projects')].sort(byName);
   <Fragment>
     {projects.length ? (
       <Fragment>
+        {picks.length > 0 && (
+          <section class="project-picks" id="picks">
+            <h2>{t(lang, 'projects_picks_title')}</h2>
+            <p>{t(lang, 'projects_picks_lead')}</p>
+            <ul class="card-grid">{picks.map((p) => <ProjectCard lang={lang} p={p} pick />)}</ul>
+          </section>
+        )}
         <FilterForm lang={lang} list="project-list" filters={[{ name: 'category', label: 'filter_category_q', options: opts(['app', 'tool', 'bridge', 'firmware', 'hardware', 'library', 'docs', 'network'], 'project_cat_') }]} />
         <h2 class="vh">{t(lang, 'projects_list_title')}</h2>
         <ul class="card-grid" id="project-list">{projects.map((p) => <ProjectCard lang={lang} p={p} />)}</ul>

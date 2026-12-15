@@ -3425,23 +3425,11 @@
     "_seeded": "2026-10-26",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Micrologiciel en Rust pour le Heltec WiFi LoRa 32 V3 qui parle MeshCore, Meshtastic et d'autres protocoles.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "Application hors ligne pour les équipes de recherche et sauvetage : messages, voix, images, cartes et positions partagées via MeshCore.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Micrologiciel companion pour le M5Stack Cardputer ADV avec un cap LoRa, avec un écran de chat et des thèmes de couleurs.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Micrologiciel tactile au style rétro pour le LilyGO T-Deck, le Seeed SenseCAP Indicator et d'autres cartes avec écran.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "Application Android qui cartographie la couverture MeshCore pendant que tu marches ou roules.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Passerelle qui transmet les messages entre Meshtastic et MeshCore, via une liaison série ou MQTT.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Micrologiciel de répéteur qui connecte aussi le maillage à un broker MQTT, dans les deux sens.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Plugin qui permet à l'application de connaissance situationnelle ATAK d'utiliser une radio companion MeshCore via Bluetooth.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "Bibliothèque TypeScript qui décode les paquets MeshCore, déchiffrement compris.",

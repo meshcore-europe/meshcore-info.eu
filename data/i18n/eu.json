@@ -3425,23 +3425,11 @@
     "_seeded": "2026-11-02",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Heltec WiFi LoRa 32 V3 plakarako Rust firmwarea, MeshCore, Meshtastic eta beste protokolo batzuk erabiltzen dituena.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "Bilaketa eta erreskate taldeentzako lineaz kanpoko aplikazioa: mezuak, ahotsa, irudiak, mapak eta partekatutako kokapenak MeshCore bidez.",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "M5Stack Cardputer ADV gailurako companion firmwarea, LoRa txano batekin, txat-pantailarekin eta kolore-gaiekin.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Estilo retroko ukipen-firmwarea LilyGO T-Deck, Seeed SenseCAP Indicator eta pantaila duten beste plaka batzuetarako.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "Oinez edo autoz zoazen bitartean MeshCore estaldura mapatzen duen Android aplikazioa.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Meshtastic eta MeshCore artean mezuak pasatzen dituen zubia, serie-lotura edo MQTT bidez.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Mesh-a MQTT broker batekin ere konektatzen duen errepikagailu-firmwarea, bi norabideetan.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "ATAK egoera-kontzientziako aplikazioari MeshCore companion irrati bat Bluetooth bidez erabiltzen uzten dion plugina.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "MeshCore paketeak deskodetzen dituen TypeScript liburutegia, deszifratzea barne.",

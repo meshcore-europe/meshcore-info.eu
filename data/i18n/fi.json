@@ -3425,23 +3425,11 @@
     "_seeded": "2026-10-26",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Rust-laiteohjelmisto Heltec WiFi LoRa 32 V3:lle, joka puhuu MeshCorea, Meshtasticia ja muita protokollia.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "Offline-sovellus etsintä- ja pelastusryhmille: viestit, puhe, kuvat, kartat ja jaetut sijainnit MeshCoren yli.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Companion-laiteohjelmisto M5Stack Cardputer ADV:lle LoRa-lisäosalla, chat-näytöllä ja väriteemoilla.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Retrotyylinen kosketuslaiteohjelmisto LilyGO T-Deckille, Seeed SenseCAP Indicatorille ja muille näytöllisille piirilevyille.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "Android-sovellus, joka kartoittaa MeshCoren kuuluvuutta, kun kävelet tai ajat.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Silta, joka välittää viestejä Meshtasticin ja MeshCoren välillä sarjayhteyden tai MQTT:n yli.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Toistimen laiteohjelmisto, joka yhdistää meshin myös MQTT-välittäjään, molempiin suuntiin.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Lisäosa, jonka avulla ATAK-tilannekuvasovellus voi käyttää MeshCore companion-radiota Bluetoothin yli.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "TypeScript-kirjasto, joka purkaa MeshCore-paketit, salauksen purku mukaan lukien.",

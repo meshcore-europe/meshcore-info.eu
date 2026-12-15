@@ -3425,23 +3425,11 @@
     "_seeded": "2026-11-02",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Vdelana programska oprema v Rustu za Heltec WiFi LoRa 32 V3, ki govori MeshCore, Meshtastic in druge protokole.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "Nepovezana aplikacija za reševalne ekipe: sporočila, glas, slike, zemljevidi in deljene lokacije prek MeshCore.",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Vdelana programska oprema companion za M5Stack Cardputer ADV z modulom LoRa, z zaslonom za klepet in barvnimi temami.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Vdelana programska oprema v retro slogu za zaslone na dotik, za LilyGO T-Deck, Seeed SenseCAP Indicator in druge plošče z zaslonom.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "Aplikacija za Android, ki kartira pokritost MeshCore, medtem ko hodiš ali voziš.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Most, ki prenaša sporočila med Meshtastic in MeshCore, prek serijske povezave ali MQTT.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Vdelana programska oprema repetitorja, ki omrežje mesh tudi poveže s posrednikom MQTT, v obe smeri.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Vtičnik, s katerim aplikacija za situacijsko zavedanje ATAK prek Bluetootha uporablja radio MeshCore companion.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "Knjižnica TypeScript, ki dekodira pakete MeshCore, vključno z dešifriranjem.",

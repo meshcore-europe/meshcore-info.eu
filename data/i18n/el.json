@@ -3425,23 +3425,11 @@
     "_seeded": "2026-10-26",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Υλικολογισμικό σε Rust για το Heltec WiFi LoRa 32 V3 που μιλά MeshCore, Meshtastic και άλλα πρωτόκολλα.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "Εφαρμογή εκτός σύνδεσης για ομάδες έρευνας και διάσωσης: μηνύματα, φωνή, εικόνες, χάρτες και κοινές θέσεις μέσω MeshCore.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Υλικολογισμικό companion για το M5Stack Cardputer ADV με LoRa cap, με οθόνη συνομιλίας και χρωματικά θέματα.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Ρετρό υλικολογισμικό αφής για το LilyGO T-Deck, το Seeed SenseCAP Indicator και άλλες πλακέτες με οθόνη.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "Εφαρμογή Android που χαρτογραφεί την κάλυψη MeshCore ενώ περπατάς ή οδηγείς.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Γέφυρα που περνά μηνύματα ανάμεσα σε Meshtastic και MeshCore, μέσω σειριακής σύνδεσης ή MQTT.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Υλικολογισμικό αναμεταδότη που συνδέει επίσης το mesh με broker MQTT, και προς τις δύο κατευθύνσεις.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Πρόσθετο που επιτρέπει στην εφαρμογή επίγνωσης κατάστασης ATAK να χρησιμοποιεί ραδιόφωνο companion MeshCore μέσω Bluetooth.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "Βιβλιοθήκη TypeScript που αποκωδικοποιεί πακέτα MeshCore, μαζί με αποκρυπτογράφηση.",

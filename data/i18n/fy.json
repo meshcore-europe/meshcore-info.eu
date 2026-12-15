@@ -3425,23 +3425,11 @@
     "_seeded": "2026-10-31",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Rust-firmware foar de Heltec WiFi LoRa 32 V3 dy't MeshCore, Meshtastic en oare protokollen praat.",
-    "_ai": true,
-    "_seeded": "2026-10-31",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "Offline app foar sykaksje- en rêdingsteams: berjochten, spraak, ôfbyldings, kaarten en dielde lokaasjes oer MeshCore.",
     "_ai": true,
     "_seeded": "2026-10-31",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Companion-firmware foar de M5Stack Cardputer ADV mei in LoRa-cap, mei in chatskerm en kleurtema's.",
-    "_ai": true,
-    "_seeded": "2026-10-31",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Touchfirmware yn retrostyl foar de LilyGO T-Deck, Seeed SenseCAP Indicator en oare boards mei in skerm.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-10-31",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "Android-app dy't MeshCore-dekking yn kaart bringt wylst do rinst of rydst.",
-    "_ai": true,
-    "_seeded": "2026-10-31",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Brêge dy't berjochten trochjout tusken Meshtastic en MeshCore, oer in seriële ferbining of MQTT.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-10-31",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Repeaterfirmware dy't de mesh ek mei in MQTT-broker ferbynt, yn beide rjochtingen.",
-    "_ai": true,
-    "_seeded": "2026-10-31",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Plugin wêrmei't de situational-awareness-app ATAK in MeshCore-companionradio oer Bluetooth brûke kin.",
-    "_ai": true,
-    "_seeded": "2026-10-31",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "TypeScript-bibleteek dy't MeshCore-pakketten dekodearret, ûntsifering ynbegrepen.",

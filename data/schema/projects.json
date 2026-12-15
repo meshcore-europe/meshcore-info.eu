@@ -16,6 +16,7 @@
       "licence": { "type": "string", "minLength": 1 },
       "maintainer": { "type": "string", "minLength": 1 },
       "desc_key": { "type": "string", "minLength": 1 },
+      "featured": { "enum": ["start", "app", "lookup", "network", "home", "build"] },
       "status": { "enum": ["active", "archived"] },
       "last_checked": { "type": "string", "format": "date" }
     },

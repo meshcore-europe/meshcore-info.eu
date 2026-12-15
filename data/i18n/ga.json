@@ -3425,23 +3425,11 @@
     "_seeded": "2026-11-02",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Dochtearraí Rust don Heltec WiFi LoRa 32 V3 a labhraíonn MeshCore, Meshtastic agus prótacail eile.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "Aip as líne d'fhoirne cuardaigh agus tarrthála: teachtaireachtaí, guth, íomhánna, léarscáileanna agus suíomhanna comhroinnte thar MeshCore.",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Dochtearraí companion don M5Stack Cardputer ADV le caipín LoRa, le scáileán comhrá agus téamaí datha.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Dochtearraí tadhaill i stíl retro don LilyGO T-Deck, don Seeed SenseCAP Indicator agus do bhoird eile le scáileán.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "Aip Android a mhapálann clúdach MeshCore agus tú ag siúl nó ag tiomáint.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Droichead a chuireann teachtaireachtaí idir Meshtastic agus MeshCore, thar nasc sraitheach nó MQTT.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Dochtearraí athsheoltóra a nascann an mesh le bróicéir MQTT freisin, sa dá threo.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Breiseán a ligeann don aip feasachta staide ATAK raidió companion MeshCore a úsáid thar Bluetooth.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "Leabharlann TypeScript a dhíchódaíonn paicéid MeshCore, díchriptiú san áireamh.",

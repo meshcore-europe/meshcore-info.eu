@@ -3425,23 +3425,11 @@
     "_seeded": "2026-11-02",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Firmvér v jazyku Rust pre Heltec WiFi LoRa 32 V3, ktorý podporuje MeshCore, Meshtastic a ďalšie protokoly.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "Offline aplikácia pre pátracie a záchranné tímy: správy, hlas, obrázky, mapy a zdieľané polohy cez MeshCore.",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Firmvér companion pre M5Stack Cardputer ADV s LoRa nástavcom, s obrazovkou chatu a farebnými témami.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Dotykový firmvér v retro štýle pre LilyGO T-Deck, Seeed SenseCAP Indicator a ďalšie dosky s displejom.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "Aplikácia pre Android, ktorá mapuje pokrytie MeshCore, keď ideš pešo alebo autom.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Most, ktorý prenáša správy medzi Meshtastic a MeshCore, cez sériové spojenie alebo MQTT.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Firmvér opakovača, ktorý navyše pripája mesh sieť k MQTT brokeru, v oboch smeroch.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Plugin, vďaka ktorému aplikácia situačného prehľadu ATAK používa rádio MeshCore companion cez Bluetooth.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "Knižnica v TypeScripte, ktorá dekóduje pakety MeshCore, vrátane dešifrovania.",

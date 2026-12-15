@@ -3425,23 +3425,11 @@
     "_seeded": "2026-10-26",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Firmware em Rust para o Heltec WiFi LoRa 32 V3 que fala MeshCore, Meshtastic e outros protocolos.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "App offline para equipas de busca e salvamento: mensagens, voz, imagens, mapas e localizações partilhadas por MeshCore.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Firmware companion para o M5Stack Cardputer ADV com cap LoRa, com um ecrã de chat e temas de cor.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Firmware tátil de estilo retro para o LilyGO T-Deck, o Seeed SenseCAP Indicator e outras placas com ecrã.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "App Android que mapeia a cobertura MeshCore enquanto andas a pé ou de carro.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Ponte que passa mensagens entre Meshtastic e MeshCore, por ligação série ou MQTT.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Firmware de repetidor que também liga a mesh a um broker MQTT, nos dois sentidos.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Plugin que permite à app de consciência situacional ATAK usar um rádio companion MeshCore por Bluetooth.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "Biblioteca em TypeScript que descodifica pacotes MeshCore, incluindo a desencriptação.",

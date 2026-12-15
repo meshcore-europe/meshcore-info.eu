@@ -3425,23 +3425,11 @@
     "_seeded": "2026-10-26",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Rust firmware a Heltec WiFi LoRa 32 V3 panelhez, amely MeshCore, Meshtastic és más protokollokat beszél.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "Offline app kutató-mentő csapatoknak: üzenetek, hang, képek, térképek és megosztott helyzetek MeshCore felett.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Companion firmware az M5Stack Cardputer ADV eszközhöz LoRa kiegészítővel, chat képernyővel és színtémákkal.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Retró stílusú érintős firmware a LilyGO T-Deck, a Seeed SenseCAP Indicator és más kijelzős panelekhez.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "Android app, amely a MeshCore lefedettséget térképezi, miközben gyalogolsz vagy autózol.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Híd, amely üzeneteket továbbít Meshtastic és MeshCore között, soros kapcsolaton vagy MQTT-n.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Átjátszó firmware, amely a mesh hálózatot MQTT brokerhez is kapcsolja, mindkét irányban.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Bővítmény, amellyel az ATAK helyzetismereti app MeshCore companion rádiót használhat Bluetooth felett.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "TypeScript könyvtár, amely MeshCore csomagokat dekódol, visszafejtéssel együtt.",

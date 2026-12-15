@@ -3425,23 +3425,11 @@
     "_seeded": "2026-11-02",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Firmware en Rust per al Heltec WiFi LoRa 32 V3 que parla MeshCore, Meshtastic i altres protocols.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "App sense connexió per a equips de cerca i rescat: missatges, veu, imatges, mapes i ubicacions compartides per MeshCore.",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Firmware companion per al M5Stack Cardputer ADV amb un cap LoRa, amb pantalla de xat i temes de colors.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Firmware tàctil d'estil retro per al LilyGO T-Deck, el Seeed SenseCAP Indicator i altres plaques amb pantalla.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "App d'Android que fa el mapa de la cobertura MeshCore mentre camines o condueixes.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Pont que passa missatges entre Meshtastic i MeshCore, per un enllaç sèrie o per MQTT.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Firmware de repetidor que també connecta la xarxa mesh amb un broker MQTT, en els dos sentits.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Connector que permet a l'app de consciència situacional ATAK fer servir una ràdio companion MeshCore per Bluetooth.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "Biblioteca TypeScript que descodifica paquets MeshCore, desxifratge inclòs.",

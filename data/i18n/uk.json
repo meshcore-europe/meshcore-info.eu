@@ -3425,23 +3425,11 @@
     "_seeded": "2026-11-02",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Прошивка на Rust для Heltec WiFi LoRa 32 V3, яка підтримує MeshCore, Meshtastic та інші протоколи.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "Офлайн-застосунок для пошуково-рятувальних команд: повідомлення, голос, зображення, карти й спільні локації через MeshCore.",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Прошивка компаньйона для M5Stack Cardputer ADV із модулем LoRa, з екраном чату й кольоровими темами.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Сенсорна прошивка в ретростилі для LilyGO T-Deck, Seeed SenseCAP Indicator та інших плат з екраном.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "Застосунок для Android, який картографує покриття MeshCore, поки ти йдеш пішки або їдеш.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Міст передає повідомлення між Meshtastic і MeshCore через послідовне з'єднання або MQTT.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Прошивка ретранслятора також з'єднує меш-мережу з брокером MQTT в обох напрямках.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Плагін дає застосунку ситуаційної обізнаності ATAK використовувати радіо-компаньйон MeshCore через Bluetooth.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "Бібліотека TypeScript декодує пакети MeshCore, зокрема розшифровує їх.",

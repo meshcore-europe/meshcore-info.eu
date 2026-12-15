@@ -3425,23 +3425,11 @@
     "_seeded": "2026-10-26",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Rust-firmware til Heltec WiFi LoRa 32 V3, der taler MeshCore, Meshtastic og andre protokoller.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "Offline app til eftersøgnings- og redningshold: beskeder, tale, billeder, kort og delte positioner over MeshCore.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Companion-firmware til M5Stack Cardputer ADV med en LoRa-cap, med chatskærm og farvetemaer.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Retro-stylet touch-firmware til LilyGO T-Deck, Seeed SenseCAP Indicator og andre boards med skærm.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "Android-app, der kortlægger MeshCore-dækning, mens du går eller kører.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Bro, der sender beskeder mellem Meshtastic og MeshCore, over en seriel forbindelse eller MQTT.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Repeater-firmware, der også forbinder mesh'et med en MQTT-broker, i begge retninger.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Plugin, der lader ATAK-appen til situationsoverblik bruge en MeshCore-companion-radio over Bluetooth.",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "TypeScript-bibliotek, der afkoder MeshCore-pakker, inklusive dekryptering.",

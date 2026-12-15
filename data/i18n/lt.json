@@ -3425,23 +3425,11 @@
     "_seeded": "2026-11-02",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Rust programinė įranga Heltec WiFi LoRa 32 V3, palaikanti MeshCore, Meshtastic ir kitus protokolus.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "Neprisijungus veikianti programėlė paieškos ir gelbėjimo komandoms: žinutės, balsas, vaizdai, žemėlapiai ir bendrinamos vietos per MeshCore.",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Kompaniono programinė įranga M5Stack Cardputer ADV su LoRa kepure, su pokalbių ekranu ir spalvų temomis.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Retro stiliaus jutiklinė programinė įranga LilyGO T-Deck, Seeed SenseCAP Indicator ir kitoms plokštėms su ekranu.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "Android programėlė, kartografuojanti MeshCore aprėptį, kol tu eini ar važiuoji.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Tiltas, perduodantis žinutes tarp Meshtastic ir MeshCore per nuoseklųjį ryšį arba MQTT.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Retransliatoriaus programinė įranga, kuri taip pat abiem kryptimis jungia tinklą su MQTT brokeriu.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Įskiepis, leidžiantis ATAK situacijos suvokimo programėlei naudoti MeshCore kompaniono radiją per Bluetooth.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "TypeScript biblioteka, dekoduojanti MeshCore paketus, įskaitant iššifravimą.",

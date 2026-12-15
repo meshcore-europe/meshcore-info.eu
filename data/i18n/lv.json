@@ -3425,23 +3425,11 @@
     "_seeded": "2026-11-02",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Rust programmaparatūra Heltec WiFi LoRa 32 V3, kas runā MeshCore, Meshtastic un citos protokolos.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "Bezsaistes lietotne meklēšanas un glābšanas komandām: ziņas, balss, attēli, kartes un kopīgotas atrašanās vietas pa MeshCore.",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Companion programmaparatūra M5Stack Cardputer ADV ar LoRa cap, ar tērzēšanas ekrānu un krāsu tēmām.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Retro stila skārienprogrammaparatūra LilyGO T-Deck, Seeed SenseCAP Indicator un citām platēm ar ekrānu.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "Android lietotne, kas kartē MeshCore pārklājumu, kamēr tu ej vai brauc.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Tilts, kas pārsūta ziņas starp Meshtastic un MeshCore pa seriālo savienojumu vai MQTT.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Retranslatora programmaparatūra, kas arī savieno mesh tīklu ar MQTT brokeri abos virzienos.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Spraudnis, ar kuru situācijas pārskata lietotne ATAK lieto MeshCore companion radio pa Bluetooth.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "TypeScript bibliotēka, kas dekodē MeshCore paketes, arī atšifrē tās.",

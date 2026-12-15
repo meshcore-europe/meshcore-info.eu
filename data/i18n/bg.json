@@ -3425,23 +3425,11 @@
     "_seeded": "2026-11-02",
     "_source": "87505963"
   },
-  "project.lunarcore.desc": {
-    "value": "Фърмуер на Rust за Heltec WiFi LoRa 32 V3, който поддържа MeshCore, Meshtastic и други протоколи.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "f2c6fabd"
-  },
   "project.meshcore-sar.desc": {
     "value": "Офлайн приложение за екипи за търсене и спасяване: съобщения, глас, изображения, карти и споделени местоположения през MeshCore.",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "413c9353"
-  },
-  "project.cardputer-adv-stachugit.desc": {
-    "value": "Companion фърмуер за M5Stack Cardputer ADV с LoRa модул, с екран за чат и цветови теми.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "9ab883fb"
   },
   "project.meshcoreterm.desc": {
     "value": "Сензорен фърмуер в ретро стил за LilyGO T-Deck, Seeed SenseCAP Indicator и други платки с екран.",
@@ -3466,12 +3454,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "fbacbc50"
-  },
-  "project.meshcore-wardrive-android.desc": {
-    "value": "Приложение за Android, което картографира покритието на MeshCore, докато вървиш или шофираш.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "6c9c49ec"
   },
   "project.akita-bridge.desc": {
     "value": "Мост, който предава съобщения между Meshtastic и MeshCore през серийна връзка или MQTT.",
@@ -3508,18 +3490,6 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "be0d230e"
-  },
-  "project.repeater-mqtt-gateway.desc": {
-    "value": "Фърмуер за репитър, който свързва и mesh мрежата с MQTT брокер, в двете посоки.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "23f7dfec"
-  },
-  "project.tak-meshcore.desc": {
-    "value": "Плъгин, с който приложението за ситуационна осведоменост ATAK използва companion радио на MeshCore през Bluetooth.",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "acbecd75"
   },
   "project.meshcore-decoder.desc": {
     "value": "Библиотека на TypeScript, която декодира пакети на MeshCore, включително дешифриране.",
