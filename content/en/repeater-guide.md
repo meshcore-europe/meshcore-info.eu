@@ -23,6 +23,14 @@ range share the same airtime. Where the mesh already reaches you, one more
 repeater adds traffic, not coverage. A companion placed high, at an attic
 window or on a balcony, can be all you need.
 
+More repeaters in one place do not share the work. Each one that hears a
+message sends it again, after a short random wait. With 5 repeaters in
+range of each other, one message goes out 6 times, and each repeater spends
+its own [duty cycle](#duty-cycle) on it. A sixth repeater there lets no
+extra message through; it only adds a seventh transmission. Repeaters add
+room only where they carry different messages: where they cannot hear each
+other, or in different [regions](/guides/settings/#traffic).
+
 Put up a repeater where coverage is missing:
 
 - the [coverage maps](/map/) show no repeater near you, or only ones your

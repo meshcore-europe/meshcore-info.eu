@@ -21,9 +21,12 @@ on 868 MHz.
 
 These settings apply to every area. Each repeater passes on every flood
 message it hears. One message from you costs one transmission, plus one for
-each repeater that hears it. Under the 10% duty cycle a repeater can send
-about 680 packets an hour, and everyone around it shares that number. A
-message that travels further than it needs to uses some of it up.
+each repeater that hears it. Under the 10% duty cycle a repeater may
+transmit for 360 seconds an hour. A short channel message takes about 0.5
+seconds on the EU/UK (Narrow) preset and 0.23 seconds on an SF7 preset such
+as Netherlands. A repeater can then pass on about 650 or 1,500 of them an
+hour, and everyone around it shares that number. A message that travels
+further than it needs to uses some of it up.
 
 **Send to the smallest region that reaches the people you write to.**
 Regions nest: a country, a province, a local group, each with its own code,
