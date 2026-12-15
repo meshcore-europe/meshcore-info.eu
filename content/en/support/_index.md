@@ -30,6 +30,8 @@ Each task takes a few steps, most of them in the app.
 - [Add a contact](/support/add-contact/): from an advert or with a QR code.
 - [Send a private message](/support/private-message/): to one contact, encrypted
   end to end.
+- [Make a private channel](/support/private-channel/): a group chat that only
+  the people with its key can read.
 - [Reach a repeater](/support/reach-repeater/): log in over the mesh and check
   that it answers.
 - [Manage a repeater](/support/manage-repeater/): change its settings over the
