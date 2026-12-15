@@ -354,6 +354,22 @@
             "de": "Ein Backbone mit Zellen drumherum"
           },
           "icon": "antenna"
+        },
+        {
+          "id": "guide-power-cut",
+          "page": "guide-power-cut",
+          "href": "/guides/power-cut/",
+          "label": {
+            "nl": "Stroomuitval",
+            "en": "Power cut",
+            "de": "Stromausfall"
+          },
+          "sub": {
+            "nl": "Nu voorbereiden, berichten als de stroom weg is",
+            "en": "Prepare now, message when the power is out",
+            "de": "Jetzt vorbereiten, Nachrichten ohne Strom"
+          },
+          "icon": "shield"
         }
       ],
       "groups": [
@@ -389,7 +405,8 @@
             "guide-room-server",
             "guide-without-repeater",
             "guide-resilient",
-            "guide-hub-and-spoke"
+            "guide-hub-and-spoke",
+            "guide-power-cut"
           ]
         }
       ],
