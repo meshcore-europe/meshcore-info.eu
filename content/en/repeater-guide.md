@@ -29,7 +29,9 @@ range of each other, one message goes out 6 times, and each repeater spends
 its own [duty cycle](#duty-cycle) on it. A sixth repeater there lets no
 extra message through; it only adds a seventh transmission. Repeaters add
 room only where they carry different messages: where they cannot hear each
-other, or in different [regions](/guides/settings/#traffic).
+other, or in different [regions](/guides/settings/#traffic). Why a separate
+backbone with cells around it does not fix this yet is on
+[hub and spoke](/guides/hub-and-spoke/).
 
 Put up a repeater where coverage is missing:
 

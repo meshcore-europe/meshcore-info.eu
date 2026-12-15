@@ -338,6 +338,22 @@
             "de": "Was gegen Floods und Spam hilft"
           },
           "icon": "shield"
+        },
+        {
+          "id": "guide-hub-and-spoke",
+          "page": "guide-hub-and-spoke",
+          "href": "/guides/hub-and-spoke/",
+          "label": {
+            "nl": "Hub and spoke",
+            "en": "Hub and spoke",
+            "de": "Hub and Spoke"
+          },
+          "sub": {
+            "nl": "Een backbone met cellen eromheen",
+            "en": "A backbone with cells around it",
+            "de": "Ein Backbone mit Zellen drumherum"
+          },
+          "icon": "antenna"
         }
       ],
       "groups": [
@@ -372,7 +388,8 @@
             "guide-repeater-checklist",
             "guide-room-server",
             "guide-without-repeater",
-            "guide-resilient"
+            "guide-resilient",
+            "guide-hub-and-spoke"
           ]
         }
       ],
