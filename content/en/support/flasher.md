@@ -38,6 +38,11 @@ needs access to the port:
 sudo setfacl -m u:$USER:rw /dev/ttyUSB0
 ```
 
+Boards that connect over the chip's own USB, such as the Heltec V4, show up
+as `/dev/ttyACM0` instead. Use that name in the command. To find yours, run
+`ls /dev/ttyACM* /dev/ttyUSB*` with the board plugged in and again without
+it. The name that disappears is your board.
+
 Or add yourself to the `dialout` group and log in again.
 
 ## 6. It flashed, but the board does not start {#erase}

@@ -223,6 +223,16 @@
   status: active
   last_checked: 2026-10-02
 
+- id: mcrs
+  name: MCRS
+  category: firmware
+  repo: "https://github.com/neilalexander/mcrs"
+  licence: MIT
+  maintainer: neilalexander
+  desc_key: project.mcrs.desc
+  status: active
+  last_checked: 2026-12-15
+
 - id: meshcore-solo
   name: MeshCore-Solo
   category: firmware

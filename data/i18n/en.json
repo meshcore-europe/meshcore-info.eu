@@ -561,6 +561,7 @@
   "project.meshcore-regions.desc": "Community-editable JSON catalogue of MeshCore region codes used around the world.",
   "project.zephcore.desc": "Port of MeshCore from Arduino to the Zephyr real-time operating system.",
   "project.meshcore-ng.desc": "Dutch firmware fork that adds repeater improvements for dense, busy meshes while staying compatible with stock clients.",
+  "project.mcrs.desc": "Repeater firmware written in Rust that works with the MeshCore network. It starts with its own settings and radio values, so set your local preset after flashing.",
   "project.meshcore-solo.desc": "Companion firmware fork that adds offline GPS navigation with waypoints, a compass and GPX export.",
   "project.meshcore-c.desc": "Dependency-free C implementation of the MeshCore protocol, as a library for any project or a component for ESP-IDF.",
   "project.lora-mesh-nodes.desc": "Collection of DIY mobile and solar node designs with enclosures, printable parts and parts lists.",
