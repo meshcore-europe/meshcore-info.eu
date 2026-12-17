@@ -538,6 +538,7 @@
   "map.ie-mayomesh-live.desc": "Real-time Irish map of nodes, message routes and advert paths, with coverage, line-of-sight and propagation tools.",
   "map.de-meshcorenetz-analyzer.desc": "The MeshCore Analyzer in the colours of MeshCoreNetz.de, opening on northern Germany.",
   "map.de-meshdresden-analyzer.desc": "The MeshCore Analyzer in the colours of MeshDresden.eu, the community mesh of Dresden.",
+  "map.dk-meshcom-analyzer.desc": "The MeshCore Analyzer in the colours of meshcom.dk, the community mesh of Sønderjylland.",
   "map.nl-cornmeister.desc": "The MeshCore Analyzer in the colours of Cornmeister.nl, opening on the Netherlands.",
   "map.be-bemesh-map.desc": "Map of Belgian clients, repeaters, room servers and sensors, where owners can claim their node.",
   "map.be-on8ar-corescope.desc": "CoreScope analyser for traffic heard in Belgium.",

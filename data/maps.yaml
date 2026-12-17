@@ -155,6 +155,16 @@
   desc_key: map.de-meshdresden-analyzer.desc
   last_checked: 2026-10-23
 
+- id: dk-meshcom-analyzer
+  name: meshcom.dk analyzer
+  url: "https://analyzer.meshcom.dk/"
+  scope: region
+  country: DK
+  shows: [nodes, traffic, analyzer]
+  runs_on: eu-meshcore-analyzer
+  desc_key: map.dk-meshcom-analyzer.desc
+  last_checked: 2026-12-17
+
 - id: nl-cornmeister
   name: Cornmeister.nl
   url: "https://cornmeister.nl/"

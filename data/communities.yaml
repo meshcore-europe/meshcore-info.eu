@@ -341,8 +341,6 @@
   scope: country
   name: MeshView DK
   links:
-  - type: website
-    url: "https://meshview.dk/"
   - type: map
     url: "https://meshview.dk/"
   languages: [en]
