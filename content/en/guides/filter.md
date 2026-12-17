@@ -150,6 +150,29 @@ filter allow add PA1XYZ Public
 PA1XYZ now passes every sender and text rule on Public. Up to 8 exceptions.
 Leave out the channel to cover every channel the rules read.
 
+### A sender that changes its name {#changing-name}
+
+Some spam comes under a new name with every message. Look at what stays the
+same, and write the rule for that.
+
+The name keeps its start and only the number changes, such as `Spammer278`
+and then `Spammer540`. Match the start:
+
+```text
+filter sender add Spammer*
+```
+
+The name looks the same every time, but is spelled with look-alike letters
+from other alphabets. Your app shows one name; the filter sees dozens. When
+the text stays the same, match a word from the text:
+
+```text
+filter text add #SpamSlogan
+```
+
+Pick a word that ordinary messages do not use, and try the rule with
+`filter dryrun on` first. A rule on a common word drops real messages too.
+
 ### Block one repeater upstream {#path}
 
 When the junk comes in through one repeater, block its prefix: the first

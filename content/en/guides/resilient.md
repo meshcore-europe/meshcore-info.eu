@@ -87,7 +87,9 @@ A sender writes these parts of a packet, and nothing checks them:
 {{< forged-path >}}
 
 So `filter sender` and `filter path` only stop a sender until they change
-their name or path. A [path block](/guides/filter/#path) also drops the
+their name or path. When part of the name or the text stays the same, a rule
+on that part still holds: see
+[A sender that changes its name](/guides/filter/#changing-name). A [path block](/guides/filter/#path) also drops the
 real traffic of the repeater whose ID is in it. Rate limits, hop limits, the
 age and malformed checks, channel blocks, regions and the duty cycle keep
 working.
