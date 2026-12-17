@@ -270,3 +270,12 @@
   shows: [coverage]
   desc_key: map.mapme-sh.desc
   last_checked: 2026-10-28
+
+- id: dk-meshview
+  name: MeshView DK
+  url: "https://meshview.dk/"
+  scope: country
+  country: DK
+  shows: [nodes, traffic, analyzer]
+  desc_key: map.dk-meshview.desc
+  last_checked: 2026-12-17

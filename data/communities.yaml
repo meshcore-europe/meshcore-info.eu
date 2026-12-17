@@ -336,6 +336,20 @@
   added: 2026-11-17
   last_checked: 2026-11-17
 
+- id: dk-meshview
+  country: DK
+  scope: country
+  name: MeshView DK
+  links:
+  - type: website
+    url: "https://meshview.dk/"
+  - type: map
+    url: "https://meshview.dk/"
+  languages: [en]
+  desc_key: community.dk-meshview.desc
+  added: 2026-12-17
+  last_checked: 2026-12-17
+
 - id: se-meshat
   country: SE
   scope: country
