@@ -6,11 +6,11 @@ description: De MeshCore-radiopreset per gebied in Europa, de regio's daarvan, e
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2c23f83a'
-  seeded: '2026-12-12'
+  source_hash: '7fbb62e6'
+  seeded: '2026-12-18'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['eaaa40dc', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Elk gebied hieronder gebruikt een eigen radiopreset, of wijzigt een paar standaardinstellingen van MeshCore. Alles wat er niet bij staat, blijft op de standaardwaarde, dus je wijzigt alleen wat jouw gebied heeft gewijzigd. Een repeater geeft berichten door voor iedereen. Een companion is de node waarmee je berichten stuurt: gekoppeld aan je telefoon of laptop via Bluetooth of USB, of met een eigen scherm.
@@ -19,7 +19,14 @@ De [repeatergids](/repeater-guide/#config) laat zien hoe je de opdrachtregel van
 
 ## Houd het verkeer laag {#traffic}
 
-Deze instellingen gelden voor elk gebied. Elke repeater geeft elk flood-bericht door dat hij hoort. Eén bericht van jou kost één uitzending, plus één voor elke repeater die het hoort. Bij een duty cycle van 10% kan een repeater ongeveer 680 pakketten per uur sturen. Iedereen in de buurt deelt dat aantal. Een bericht dat verder reist dan nodig, gebruikt daar een deel van op.
+Deze instellingen gelden in elk gebied. Elke repeater geeft elk flood-bericht
+door dat hij hoort. Eén bericht van jou kost één uitzending, plus één voor elke
+repeater die het hoort. Onder de duty cycle van 10% mag een repeater 360
+seconden per uur zenden. Een kort kanaalbericht duurt ongeveer 0,5 seconde op
+de preset EU/UK (Narrow) en 0,23 seconden op een SF7-preset zoals Nederland.
+Een repeater geeft er dan ongeveer 650 of 1.500 per uur door, en iedereen om
+hem heen deelt dat aantal. Een bericht dat verder reist dan nodig, verbruikt
+daar een deel van.
 
 **Stuur naar de kleinste regio waarmee je de mensen bereikt aan wie je schrijft.**
 Regio's vallen binnen elkaar: een land, een provincie, een lokale groep, elk met een

@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-12'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 MeshCore ist freie Software für kleine LoRa-Funkgeräte. LoRa ist eine Funktechnik, die
@@ -159,7 +159,8 @@ nicht. Manche Länder und Regionen nutzen eine Variante: Deine
   [ohne Repeater](/guides/without-a-repeater/).
 - Ein Ersatzkanal für Familie oder Nachbarn, wenn Strom oder Mobilfunknetze
   ausfallen. Am 28. April 2025 fiel in Spanien und Portugal der Strom aus, an manchen
-  Orten bis zu 20 Stunden lang.
+  Orten bis zu 20 Stunden lang. [Wenn der Strom tagelang ausfällt](/guides/power-cut/)
+  zeigt, was du vorher einrichtest.
 - Ein Ersatz für lokale Behörden, wenn ihre üblichen Netze ausfallen. In
   Amsterdam haben [Waag und die Stadt](https://waag.org/en/project/nodenet/)
   das von Dezember 2025 bis Mai 2026 getestet, mit 30 MeshCore-Knoten, die

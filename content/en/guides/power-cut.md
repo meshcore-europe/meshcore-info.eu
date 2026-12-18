@@ -68,3 +68,9 @@ else to keep at home, such as
 [Denk vooruit](https://www.denkvooruit.nl) in the Netherlands and the
 [BBK](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/vorsorge_node.html)
 in Germany.
+
+The European Commission's
+[guidelines on population preparedness](https://civil-protection-knowledge-network.europa.eu/preparedness-0/guidelines-population-preparedness)
+of November 2026 suggest that a household plan says how you reach family
+and friends when mobile networks are down. The mesh can be one way, once
+you have tested it from home. The guidelines name no mesh radio.

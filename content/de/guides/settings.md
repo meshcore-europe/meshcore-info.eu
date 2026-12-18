@@ -6,11 +6,11 @@ description: Das MeshCore-Funk-Preset für jedes Gebiet in Europa, seine Regione
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2c23f83a'
-  seeded: '2026-12-12'
+  source_hash: '7fbb62e6'
+  seeded: '2026-12-18'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['eaaa40dc', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Jedes der folgenden Gebiete nutzt ein eigenes Funk-Preset oder ändert einige
@@ -28,11 +28,14 @@ auch dessen Einstellungen per USB senden. Sieh dir außerdem die
 
 ## Datenverkehr gering halten {#traffic}
 
-Diese Einstellungen gelten für jedes Gebiet. Jeder Repeater gibt jede Flood-Nachricht
-weiter, die er hört. Eine Nachricht von dir kostet eine Aussendung, dazu eine für
-jeden Repeater, der sie hört. Bei einem Duty Cycle von 10 % kann ein Repeater
-etwa 680 Pakete pro Stunde senden. Alle in seiner Umgebung teilen sich diese Zahl.
-Eine Nachricht, die weiter läuft als nötig, verbraucht einen Teil davon.
+Diese Einstellungen gelten in jedem Gebiet. Jeder Repeater leitet jede
+Flood-Nachricht weiter, die er hört. Eine Nachricht von dir kostet eine
+Aussendung, plus eine für jeden Repeater, der sie hört. Unter dem Duty Cycle von
+10% darf ein Repeater 360 Sekunden pro Stunde senden. Eine kurze Kanalnachricht
+dauert etwa 0,5 Sekunden auf dem Preset EU/UK (Narrow) und 0,23 Sekunden auf
+einem SF7-Preset wie Niederlande. Ein Repeater leitet dann etwa 650 oder 1.500
+davon pro Stunde weiter, und alle um ihn herum teilen sich diese Zahl. Eine
+Nachricht, die weiter reist als nötig, verbraucht einen Teil davon.
 
 **Sende an die kleinste Region, die deine Empfänger erreicht.**
 Regionen sind ineinander verschachtelt: ein Land, eine Provinz, eine lokale

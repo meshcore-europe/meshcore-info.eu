@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-12'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 MeshCore is gratis software voor kleine LoRa-radio's. LoRa is een radiotechniek die kleine hoeveelheden data over grote afstanden verstuurt, met heel weinig stroom. Een radio met MeshCore heet een *node*. Je koppelt hem aan de app op je telefoon of laptop, of je gebruikt zijn eigen scherm en toetsenbord. Zo stuur je tekst naar mensen die kilometers verderop zitten. Er zit geen zendmast, router of provider tussen.
@@ -160,7 +160,8 @@ elkaar niet. Sommige landen en regio's gebruiken een variant: je
   [zonder repeater](/guides/without-a-repeater/).
 - Een reservekanaal voor familie of buren als stroom of mobiele netwerken
   uitvallen. Op 28 april 2025 viel in Spanje en Portugal de stroom uit, op sommige plekken
-  tot 20 uur lang.
+  tot 20 uur lang. [Als de stroom dagenlang uitvalt](/guides/power-cut/)
+  laat zien wat je vooraf regelt.
 - Een reserve voor lokale overheden als hun gewone netwerken uitvallen. In
   Amsterdam testten [Waag en de gemeente](https://waag.org/en/project/nodenet/)
   dit van december 2025 tot mei 2026, met 30 MeshCore-nodes die

@@ -5,11 +5,11 @@ description: 'Behebe die häufigen Probleme mit MeshCore und erledige die alltä
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ca005e52'
-  seeded: '2026-12-12'
+  source_hash: '76b7f58d'
+  seeded: '2026-12-18'
   fields: {title: 'b79cac92', lead: '433f9eaf', description: 'b6b631f3'}
-  sections: ['e3b0c442', '214f699e', '26a8b7ef', '691f120e']
-  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', '171f6b64', 'b10034a7', '654f33ff']
+  sections: ['e3b0c442', '214f699e', 'd6fd8f4a', '691f120e']
+  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', 'e6c714c3', 'b10034a7', '654f33ff']
 ---
 
 ## Ein Problem lösen {#problems}
@@ -36,16 +36,17 @@ Sie nennt den Button oder den Befehl, mit dem du die Ursache prüfst.
 
 Jede Aufgabe braucht ein paar Schritte, die meisten davon in der App.
 
-- [Kontakt hinzufügen](/support/add-contact/): über ein Advert oder mit
-  einem QR-Code.
-- [Eine private Nachricht senden](/support/private-message/): an einen Kontakt,
-  Ende-zu-Ende-verschlüsselt.
-- [Einen Repeater erreichen](/support/reach-repeater/): Melde dich über das
-  Mesh an und prüfe, ob er antwortet.
-- [Einen Repeater verwalten](/support/manage-repeater/): Ändere seine
-  Einstellungen über Funk.
-- [Schlüssel ändern](/support/change-key/): ein neues Präfix für einen
-  Repeater oder die Identität deines Companions auf einem neuen Board.
+- [Einen Kontakt hinzufügen](/support/add-contact/): aus einem Advert oder mit einem QR-Code.
+- [Eine private Nachricht senden](/support/private-message/): an einen Kontakt, Ende-zu-Ende
+  verschlüsselt.
+- [Einen privaten Kanal anlegen](/support/private-channel/): ein Gruppenchat, den nur
+  die Menschen mit seinem Schlüssel lesen können.
+- [Einen Repeater erreichen](/support/reach-repeater/): über das Mesh anmelden und prüfen,
+  ob er antwortet.
+- [Einen Repeater verwalten](/support/manage-repeater/): seine Einstellungen über Funk
+  ändern.
+- [Deinen Schlüssel ändern](/support/change-key/): ein neues Präfix für einen Repeater, oder
+  die Identität deines Companions auf einem neuen Board.
 
 ## Kommst du immer noch nicht weiter? {#stuck}
 

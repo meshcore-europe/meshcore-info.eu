@@ -151,7 +151,8 @@ other. Some countries and regions use a variant: your
   [without a repeater](/guides/without-a-repeater/).
 - A backup channel for family or neighbours when power or mobile networks
   fail. On 28 April 2025 Spain and Portugal lost power, in some places for
-  up to 20 hours.
+  up to 20 hours. [When the power is out for days](/guides/power-cut/)
+  shows what to set up before that happens.
 - A backup for local authorities when their usual networks fail. In
   Amsterdam, [Waag and the city](https://waag.org/en/project/nodenet/)
   tested this from December 2025 to May 2026, with 30 MeshCore nodes that

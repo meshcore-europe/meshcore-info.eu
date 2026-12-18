@@ -3,7 +3,7 @@
     "language": "de",
     "name": "Deutsch",
     "managed_by": "community",
-    "updated": "2026-12-12"
+    "updated": "2026-12-18"
   },
   "site_tagline": {
     "value": "Nachrichten ohne Netz, in ganz Europa",
@@ -155,6 +155,18 @@
     "_seeded": "2026-11-30",
     "_source": "f3e7ef10"
   },
+  "meta_title.guides-hub-and-spoke": {
+    "value": "Hub and Spoke bei MeshCore: ein Backbone?",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "e7b935d1"
+  },
+  "meta_title.guides-power-cut": {
+    "value": "MeshCore bei einem langen Stromausfall: jetzt vorbereiten",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "f78aca85"
+  },
   "meta_title.guides-settings": {
     "value": "MeshCore-Einstellungen und Preset pro Land",
     "_ai": true,
@@ -244,6 +256,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "b4e9f0cd"
+  },
+  "meta_title.support-private-channel": {
+    "value": "So legst du einen privaten Kanal in MeshCore an",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "af65007d"
   },
   "meta_title.support-reach-repeater": {
     "value": "So verbindest du dich mit einem MeshCore-Repeater",
@@ -1601,6 +1619,54 @@
     "_seeded": "2026-10-26",
     "_source": "4b87271b"
   },
+  "projects_picks_title": {
+    "value": "Hier anfangen",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2adc964c"
+  },
+  "projects_picks_lead": {
+    "value": "Eine kurze Auswahl für das, was die meisten vorhaben. Die ganze Liste steht weiter unten.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "be47126b"
+  },
+  "project_pick_start": {
+    "value": "MeshCore auf ein Funkgerät bringen",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "8d932a51"
+  },
+  "project_pick_app": {
+    "value": "Vom Handy aus schreiben",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "ecb67bf6"
+  },
+  "project_pick_lookup": {
+    "value": "Ein Board oder ein Netz nachschlagen",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "dc0cc808"
+  },
+  "project_pick_network": {
+    "value": "Das Netz ansehen",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6f3b43a5"
+  },
+  "project_pick_home": {
+    "value": "Dein Smart Home anbinden",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "735d2c47"
+  },
+  "project_pick_build": {
+    "value": "Dein eigenes Tool bauen",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "79f33988"
+  },
   "projects_add_cta": {
     "value": "Projekt einreichen",
     "_ai": true,
@@ -2537,6 +2603,12 @@
     "_seeded": "2026-10-26",
     "_source": "c57f1887"
   },
+  "community.nl-lora-limburg.desc": {
+    "value": "Seite der Limburger MeshCore-Community, mit einer Knotenkarte, den Funkeinstellungen und der Region (nl-li), die in Limburg gilt, und Neuigkeiten zu Tests wie einer Bridge zwischen 868 und 433 MHz.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "96e72f1a"
+  },
   "community.nl-mesh-twente.desc": {
     "value": "Telegram-Chat, den Mesher in Twente gegründet haben. Mesher aus Salland, dem Achterhoek und dem Rest von Overijssel, Drenthe und Gelderland sind auch willkommen.",
     "_ai": true,
@@ -2554,6 +2626,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "a967038e"
+  },
+  "community.nl-stta-arnhem.desc": {
+    "value": "Funkamateur-Stiftung in Arnheim. Neben ihren Sprachrelais betreibt sie einen MeshCore-Repeater. Die Seite handelt von den Sprachrelais.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2b0b89b0"
   },
   "community.be-radio-actief.desc": {
     "value": "Belgisches Wiki und Discord, gestartet von Funkamateuren, die MeshCore Ende 2025 nach Belgien brachten. Teil einer größeren Funkhobby-Community.",
@@ -2656,6 +2734,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "ac280630"
+  },
+  "community.dk-meshview.desc": {
+    "value": "Die dänische Karte und der Analyser des MeshCore-Netzes, ein guter Einstieg für neue Nutzer in Dänemark. Mit Links zu dänischen Anleitungen und zur Community.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "3b8ced83"
   },
   "community.se-meshat.desc": {
     "value": "Schwedischer Treffpunkt für Mesh-Networking, mit Forum, Discord und einem Matrix-Raum. Er betreibt MeshCore-MQTT- und Kartendienste und deckt auch andere Mesh-Projekte ab.",
@@ -3119,6 +3203,12 @@
     "_seeded": "2026-10-26",
     "_source": "b7456441"
   },
+  "map.dk-meshcom-analyzer.desc": {
+    "value": "Der MeshCore Analyzer in den Farben von meshcom.dk, dem Community-Mesh von Sønderjylland.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "a47bd735"
+  },
   "map.nl-cornmeister.desc": {
     "value": "Der MeshCore Analyzer in den Farben von Cornmeister.nl, startet auf den Niederlanden.",
     "_ai": true,
@@ -3196,6 +3286,12 @@
     "_ai": true,
     "_seeded": "2026-10-28",
     "_source": "23bca522"
+  },
+  "map.dk-meshview.desc": {
+    "value": "Die dänische Karte und der Analyser des MeshCore-Netzes: Knoten und Paketverkehr live in Dänemark.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "024b04e4"
   },
   "project.meshcore-firmware.desc": {
     "value": "Die offizielle MeshCore-Firmware und Routing-Bibliothek für LoRa-Boards, mit den Rollen Companion, Repeater, Room Server und Sensor.",
@@ -3328,6 +3424,12 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "5f288c67"
+  },
+  "project.mcrs.desc": {
+    "value": "Repeater-Firmware in Rust, die mit dem MeshCore-Netz zusammenarbeitet. Sie startet mit eigenen Einstellungen und Funkwerten, also stell nach dem Flashen dein lokales Preset ein.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "56625268"
   },
   "project.meshcore-solo.desc": {
     "value": "Companion-Firmware-Fork mit Offline-GPS-Navigation, Wegpunkten, Kompass und GPX-Export.",
@@ -3546,6 +3648,12 @@
     "_seeded": "2026-12-12",
     "_source": "18c5b4fe"
   },
+  "project.lora-bonn.desc": {
+    "value": "Wie weit LoRa in einer Stadt reicht, gemessen: Sensoren auf 4 Müllwagen in Bonn schickten 230 Tage lang LoRa-Nachrichten an 9 Empfänger auf Dächern. Die 112.000 Messungen, die Karte und die Auswertung sind offen.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6931289c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Ein Katalog des MeshCore-Ökosystems: regionale Netze mit ihren Funkeinstellungen, Geräte, Firmware-Builds und Software. Er enthält auch 3D-druckbare Gehäuse und eine Liste der Repeater-Befehle.",
     "_ai": true,
@@ -3659,6 +3767,30 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "8a371928"
+  },
+  "guides_card_hub_and_spoke_title": {
+    "value": "Hub and Spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "guides_card_hub_and_spoke_desc": {
+    "value": "Ein Backbone mit lokalen Zellen drumherum: was es lösen würde, warum MeshCore es noch nicht kann und was heute funktioniert.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "b0ccb54e"
+  },
+  "guides_card_power_cut_title": {
+    "value": "Wenn der Strom tagelang ausfällt",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "d0928dc1"
+  },
+  "guides_card_power_cut_desc": {
+    "value": "Was du jetzt einrichtest, damit du noch schreiben kannst, wenn Strom und Internet weg sind.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "150672ca"
   },
   "guides_card_filter_title": {
     "value": "Paketfilter",
@@ -7337,6 +7469,30 @@
     "_ai": true,
     "_seeded": "2026-10-31",
     "_source": "6b6b932a"
+  },
+  "menu_guide_hub_and_spoke": {
+    "value": "Hub and Spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "menu_guide_hub_and_spoke_sub": {
+    "value": "Ein Backbone mit Zellen drumherum",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "4778fac6"
+  },
+  "menu_guide_power_cut": {
+    "value": "Stromausfall",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "5540d772"
+  },
+  "menu_guide_power_cut_sub": {
+    "value": "Jetzt vorbereiten, bei Stromausfall schreiben",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "09a9d05a"
   },
   "menu_guide_filter": {
     "value": "Paketfilter",

@@ -5,11 +5,11 @@ description: 'Los de bekende problemen met MeshCore op en voer de dagelijkse tak
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ca005e52'
-  seeded: '2026-12-12'
+  source_hash: '76b7f58d'
+  seeded: '2026-12-18'
   fields: {title: 'b79cac92', lead: '433f9eaf', description: 'b6b631f3'}
-  sections: ['e3b0c442', '214f699e', '26a8b7ef', '691f120e']
-  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', '171f6b64', 'b10034a7', '654f33ff']
+  sections: ['e3b0c442', '214f699e', 'd6fd8f4a', '691f120e']
+  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', 'e6c714c3', 'b10034a7', '654f33ff']
 ---
 
 ## Een probleem oplossen {#problems}
@@ -35,16 +35,17 @@ Ook noemt elke pagina de knop of het commando waarmee je die oorzaak controleert
 
 Elke taak bestaat uit een paar stappen, de meeste in de app.
 
-- [Een contact toevoegen](/support/add-contact/): vanuit een advert of met een
-  QR-code.
-- [Een privébericht sturen](/support/private-message/): naar één contact,
-  end-to-end versleuteld.
-- [Een repeater bereiken](/support/reach-repeater/): log in via de mesh en
-  controleer of hij antwoordt.
-- [Een repeater beheren](/support/manage-repeater/): wijzig zijn instellingen
-  via de radio.
-- [Je sleutel wijzigen](/support/change-key/): een nieuwe prefix voor een
-  repeater, of de identiteit van je companion op een nieuw board.
+- [Een contact toevoegen](/support/add-contact/): uit een advert of met een QR-code.
+- [Een privébericht sturen](/support/private-message/): naar één contact, end-to-end
+  versleuteld.
+- [Een privékanaal maken](/support/private-channel/): een groepschat die alleen
+  de mensen met de sleutel kunnen lezen.
+- [Een repeater bereiken](/support/reach-repeater/): log in via de mesh en kijk
+  of hij antwoordt.
+- [Een repeater beheren](/support/manage-repeater/): verander zijn instellingen via
+  de radio.
+- [Je sleutel veranderen](/support/change-key/): een nieuw prefix voor een repeater, of
+  de identiteit van je companion op een nieuw board.
 
 ## Kom je er nog niet uit? {#stuck}
 
