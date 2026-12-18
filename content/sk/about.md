@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-12'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 MeshCore je bezplatný softvér pre malé LoRa rádiá. LoRa je rádiová technológia, ktorá posiela malé množstvá dát na veľké vzdialenosti pri veľmi nízkej spotrebe. Rádio s MeshCore sa volá *uzol*. Spáruješ ho s aplikáciou v telefóne alebo notebooku, alebo použiješ jeho vlastnú obrazovku a klávesnicu. Potom ním posielaš text ľuďom, ktorí sú kilometre ďaleko. Medzi vami nie je žiadny vysielač, router ani poskytovateľ.
@@ -114,30 +114,29 @@ Všetci v oblasti používajú rovnakú predvoľbu, inak sa ich rádiá navzájo
 
 ## Na čo to ľudia používajú {#uses}
 
-- Spojenie na túrach, na mori a na festivaloch, kde je mobilná sieť
+- Zostaneš v spojení na túrach, na mori a na festivaloch, kde je mobilná sieť
   preťažená alebo chýba. Funguje to aj
   [bez repeatera](/guides/without-a-repeater/).
 - Záložný kanál pre rodinu alebo susedov, keď vypadne elektrina alebo mobilné
   siete. 28. apríla 2025 prišli Španielsko a Portugalsko o elektrinu, miestami
-  až na 20 hodín.
-- Záloha pre miestne úrady, keď zlyhajú ich bežné siete. V Amsterdame
-  to [Waag a mesto](https://waag.org/en/project/nodenet/) testovali
-  od decembra 2025 do mája 2026 s 30 uzlami MeshCore, ktoré mali
-  obyvatelia doma.
+  až na 20 hodín. Návod [Keď elektrina vypadne na celé dni](/guides/power-cut/)
+  ukazuje, čo si nastaviť vopred.
+- Záloha pre miestne úrady, keď zlyhajú ich bežné siete. V Amsterdame to
+  [Waag a mesto](https://waag.org/en/project/nodenet/) testovali od decembra 2025
+  do mája 2026 s 30 uzlami MeshCore, ktoré mali obyvatelia doma.
   V Drenthe [bezpečnostný región a 2 firmy](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/)
   umiestnili repeater na televíznu vežu v Hoogersmilde, aby to otestovali.
 - Miestny chat na rádiách, ktoré ľudia sami vlastnia.
 - Spojenie pre pátrací a záchranný tím tam, kde nie je mobilná sieť.
-  MeshCore SAR, komunitná aplikácia zo stránky [Projekty](/projects/), pridáva
-  mapy a zdieľané polohy.
+  MeshCore SAR, komunitná aplikácia v časti [Projekty](/projects/), pridáva mapy
+  a zdieľané polohy.
 - Kontrola vzdialeného miesta z domu. Repeatery a senzorové uzly ti na požiadanie
-  hlásia napätie batérie a ďalšie hodnoty.
-- Sledovanie senzora. Na senzorovom uzle beží firmvér MeshCore na meranie.
-  Uzol uchováva históriu napätia svojej batérie. Prihlás sa ako admin a uzol
-  ťa upozorní, keď je batéria slabá. Upozornenia na iné hodnoty pridáš
-  vlastným kódom.
-- Spínanie niečoho na diaľku, napríklad čerpadla. To pridáš do firmvéru
-  senzora vlastným kódom.
+  pošlú napätie batérie a ďalšie hodnoty.
+- Sledovanie senzora. Na senzorovom uzle beží firmvér MeshCore určený na meranie.
+  Uchováva históriu napätia svojej batérie. Keď sa prihlásiš ako admin, upozorní ťa
+  na slabú batériu. Upozornenia na iné hodnoty si pridáš vlastným kódom.
+- Zapínanie a vypínanie vzdialeného zariadenia, napríklad čerpadla. To si pridáš
+  do senzorového firmvéru vlastným kódom.
 - Experimentovanie s rádiom, anténami, solárnou energiou a softvérom
   s otvoreným zdrojovým kódom.
 

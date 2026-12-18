@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-13'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 Is bogearraí saor in aisce é MeshCore do raidiónna beaga LoRa. Is teicníc raidió é LoRa
@@ -88,31 +88,32 @@ San Eoraip, úsáideann MeshCore cuid bheag den bhanda 868 MHz atá ar fáil do 
 
 ## Cad chuige a n-úsáideann daoine é {#uses}
 
-- Fanacht i dteagmháil ar shiúlóidí, ar muir agus ag féilte, áit a mbíonn an líonra
-  soghluaiste plódaithe nó ar iarraidh. Oibríonn sé seo freisin
+- Fanacht i dteagmháil ar shiúlóidí, ar muir agus ag féilte, áit a bhfuil an líonra móibíleach
+  plódaithe nó nach bhfuil sé ann ar chor ar bith. Oibríonn sé seo freisin
   [gan athsheoltóir](/guides/without-a-repeater/).
-- Cainéal cúltaca don teaghlach nó do na comharsana nuair a chliseann an leictreachas
-  nó na líonraí soghluaiste. Ar 28 Aibreán 2025 chaill an Spáinn agus an Phortaingéil an leictreachas, in áiteanna
-  ar feadh suas le 20 uair an chloig.
-- Cúltaca d'údaráis áitiúla nuair a chliseann a ngnáthlíonraí. In
+- Cainéal cúltaca do theaghlach nó do chomharsana nuair a theipeann ar an leictreachas nó ar na líonraí móibíleacha.
+  Ar 28 Aibreán 2025, chaill an Spáinn agus an Phortaingéil an leictreachas, in áiteanna ar feadh
+  suas le 20 uair an chloig. Taispeánann [Nuair a bhíonn an leictreachas imithe ar feadh laethanta](/guides/power-cut/)
+  cad ba cheart duit a shocrú sula dtarlaíonn sé sin.
+- Cúltaca d'údaráis áitiúla nuair a theipeann ar a ngnáthlíonraí. In
   Amstardam, thástáil [Waag agus an chathair](https://waag.org/en/project/nodenet/)
-  é seo ó Nollaig 2025 go Bealtaine 2026, le 30 nód MeshCore
-  a bhí ag cónaitheoirí ina dtithe féin.
+  é seo ó Nollaig 2025 go Bealtaine 2026, le 30 nód MeshCore a bhí ag
+  cónaitheoirí ina dtithe féin.
   In Drenthe, chuir an [réigiún sábháilteachta agus 2 chomhlacht](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/)
   athsheoltóir ar an túr teilifíse ag Hoogersmilde chun é a thástáil.
-- Comhrá áitiúil ar raidiónna is leis na daoine féin.
-- Foireann chuardaigh agus tarrthála a choinneáil i dteagmháil áit nach bhfuil líonra soghluaiste.
+- Comhrá áitiúil ar raidiónna is le daoine féin.
+- Foireann chuardaigh agus tarrthála a choinneáil i dteagmháil áit nach bhfuil líonra móibíleach ann.
   Cuireann MeshCore SAR, aip phobail atá ar [Tionscadail](/projects/), léarscáileanna agus
-  suíomhanna comhroinnte leis.
-- Súil a choinneáil ar láthair iargúlta ón mbaile. Tuairiscíonn athsheoltóirí agus nóid bhraiteora
-  voltas a gcadhnra agus léamha eile nuair a iarrann tú orthu é.
-- Súil a choinneáil ar bhraiteoir. Ritheann nód braiteora dochtearraí MeshCore atá déanta chun
-  rudaí a thomhas. Coinníonn sé stair de voltas a chadhnra. Logáil isteach mar riarthóir agus
-  tugann sé rabhadh duit nuair a bhíonn an cadhnra ag éirí lag. Cuireann tú rabhaidh
-  do léamha eile leis le do chód féin.
-- Rud éigin i bhfad uait a chasadh air nó as, ar nós caidéil. Cuireann tú é sin
-  le dochtearraí an bhraiteora le do chód féin.
-- Triail a bhaint as raidió, aeróga, cumhacht na gréine agus bogearraí foinse oscailte.
+  suíomhanna roinnte leis.
+- Láthair iargúlta a sheiceáil ón mbaile. Tuairiscíonn athsheoltóirí agus nóid braiteora
+  voltas a gceallraí agus léamha eile nuair a iarrann tú orthu.
+- Súil a choinneáil ar bhraiteoir. Ritheann nód braiteora dochtearraí tomhais
+  MeshCore. Coinníonn sé stair de voltas a cheallraí. Logáil isteach mar riarthóir, agus
+  tabharfaidh sé rabhadh duit nuair a bhíonn an ceallra ag ídiú. Le do chód féin, cuireann tú
+  rabhaidh do léamha eile leis.
+- Rud éigin i bhfad uait a chasadh air nó as, mar shampla caidéal. Le do chód féin, cuireann tú é sin
+  le dochtearraí an bhraiteora.
+- Turgnaimh a dhéanamh le raidió, aeróga, fuinneamh gréine agus bogearraí foinse oscailte.
 
 Tá roinnt údarás ag tógáil nó ag tástáil cúltaca bunaithe ar MeshCore. Sheiceálamar
 na samplaí seo i mí na Samhna 2026.

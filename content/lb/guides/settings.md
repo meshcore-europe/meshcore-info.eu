@@ -6,11 +6,11 @@ description: De MeshCore Radio-Preset fir all Géigend an Europa, hir Regiounen 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2c23f83a'
-  seeded: '2026-12-13'
+  source_hash: '7fbb62e6'
+  seeded: '2026-12-18'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['eaaa40dc', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Jidder Regioun hei ënnendrënner benotzt hiren eegene Radio-Preset, oder se ännert e puer vun de Standardastellunge vu MeshCore. Alles, wat net opgelëscht ass, bleift op dem Standardwäert, du ännert also nëmmen dat, wat deng Regioun geännert huet. E Repeater gëtt Messagë fir jiddereen weider. E Companion ass den Node, vun deem aus s du Messagë schécks: iwwer Bluetooth oder USB mat dengem Handy oder Laptop gekoppelt, oder mat engem eegenen Ecran.
@@ -23,7 +23,7 @@ op 868 MHz gesinn.
 
 ## Haal den Trafic niddreg {#traffic}
 
-Dës Astellunge gëlle fir all Beräich. All Repeater gëtt all Flood-Message weider, déi en héiert. Eng Message vun dir kascht eng Sendung, plus eng fir all Repeater, deen se héiert. Mam Duty Cycle vun 10% kann e Repeater ongeféier 680 Pakete pro Stonn schécken. All déi ronderëm hien deele sech dës Zuel. Eng Message, déi méi wäit geet wéi néideg, verbraucht en Deel dovun.
+Dës Astellunge gëlle fir all Beräich. All Repeater gëtt all Flood-Message weider, déi en héiert. Eng Message vun dir kascht eng Sendung, plus eng fir all Repeater, deen se héiert. Bei engem Duty Cycle vun 10 % däerf e Repeater 360 Sekonnen an der Stonn senden. Eng kuerz Kanal-Message brauch ongeféier 0,5 Sekonnen mam EU/UK (Narrow)-Preset an 0,23 Sekonnen mat engem SF7-Preset wéi Netherlands. E Repeater kann där dann ongeféier 650 oder 1.500 an der Stonn weiderginn, a jidderee ronderëm en deelt dës Zuel. Eng Message, déi méi wäit geet wéi néideg, verbraucht en Deel dovun.
 
 **Schéck un déi klengst Regioun, déi d'Leit erreecht, deene s du schreifs.**
 Regioune leien anenee: e Land, eng Provënz, eng lokal Grupp, all mat hirem eegene Code,

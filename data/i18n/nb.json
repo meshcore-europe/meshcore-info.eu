@@ -3,7 +3,7 @@
     "language": "nb",
     "name": "Norsk bokmål",
     "managed_by": "community",
-    "updated": "2026-12-12"
+    "updated": "2026-12-18"
   },
   "site_tagline": {
     "value": "Meldinger uten nett i hele Europa",
@@ -155,6 +155,18 @@
     "_seeded": "2026-11-30",
     "_source": "f3e7ef10"
   },
+  "meta_title.guides-hub-and-spoke": {
+    "value": "Hub and spoke i MeshCore: et ryggrad-nett?",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "e7b935d1"
+  },
+  "meta_title.guides-power-cut": {
+    "value": "MeshCore under et langt strømbrudd: forbered deg nå",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "f78aca85"
+  },
   "meta_title.guides-settings": {
     "value": "MeshCore-innstillinger og forhåndsinnstilling per land",
     "_ai": true,
@@ -244,6 +256,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "b4e9f0cd"
+  },
+  "meta_title.support-private-channel": {
+    "value": "Slik lager du en privat kanal i MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "af65007d"
   },
   "meta_title.support-reach-repeater": {
     "value": "Slik kobler du til en MeshCore-repeater",
@@ -1601,6 +1619,54 @@
     "_seeded": "2026-10-26",
     "_source": "4b87271b"
   },
+  "projects_picks_title": {
+    "value": "Start her",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2adc964c"
+  },
+  "projects_picks_lead": {
+    "value": "Et kort utvalg for det de fleste vil gjøre. Hele listen står nedenfor.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "be47126b"
+  },
+  "project_pick_start": {
+    "value": "Sett MeshCore på en radio",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "8d932a51"
+  },
+  "project_pick_app": {
+    "value": "Send meldinger fra telefonen",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "ecb67bf6"
+  },
+  "project_pick_lookup": {
+    "value": "Slå opp et kort eller et nettverk",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "dc0cc808"
+  },
+  "project_pick_network": {
+    "value": "Se nettverket",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6f3b43a5"
+  },
+  "project_pick_home": {
+    "value": "Koble til smarthjemmet ditt",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "735d2c47"
+  },
+  "project_pick_build": {
+    "value": "Bygg ditt eget verktøy",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "79f33988"
+  },
   "projects_add_cta": {
     "value": "Send inn et prosjekt",
     "_ai": true,
@@ -2537,6 +2603,12 @@
     "_seeded": "2026-10-26",
     "_source": "c57f1887"
   },
+  "community.nl-lora-limburg.desc": {
+    "value": "Nettsiden til MeshCore-miljøet i Limburg. Her finner du et kart over noder, radioinnstillingene og region-scopet (nl-li) som brukes i Limburg. Siden har også nyheter om tester, som en bro mellom 868 og 433 MHz.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "96e72f1a"
+  },
   "community.nl-mesh-twente.desc": {
     "value": "Telegram-chat startet av meshere i Twente. Meshere fra Salland, Achterhoek og resten av Overijssel, Drenthe og Gelderland er også velkomne.",
     "_ai": true,
@@ -2554,6 +2626,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "a967038e"
+  },
+  "community.nl-stta-arnhem.desc": {
+    "value": "Stiftelse for radioamatører i Arnhem. I tillegg til talerepeaterne sine driver den en MeshCore-repeater. Nettsiden handler om talerepeaterne.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2b0b89b0"
   },
   "community.be-radio-actief.desc": {
     "value": "Belgisk wiki og Discord, startet av radioamatører som tok MeshCore til Belgia sent i 2025. Del av et bredere radiohobbyfellesskap.",
@@ -2656,6 +2734,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "ac280630"
+  },
+  "community.dk-meshview.desc": {
+    "value": "Det danske MeshCore-nettverkskartet og analyseverktøyet, et godt sted å starte for nye danske brukere. Det lenker til danske veiledninger og miljøet.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "3b8ced83"
   },
   "community.se-meshat.desc": {
     "value": "Svensk møteplass for mesh-nettverk, med forum, Discord og et Matrix-rom. Den driver MeshCore MQTT- og karttjenester og dekker også andre mesh-prosjekter.",
@@ -3119,6 +3203,12 @@
     "_seeded": "2026-10-26",
     "_source": "b7456441"
   },
+  "map.dk-meshcom-analyzer.desc": {
+    "value": "MeshCore Analyzer i fargene til meshcom.dk, fellesskapsmeshet i Sønderjylland.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "a47bd735"
+  },
   "map.nl-cornmeister.desc": {
     "value": "MeshCore Analyzer i fargene til Cornmeister.nl, som åpner på Nederland.",
     "_ai": true,
@@ -3196,6 +3286,12 @@
     "_ai": true,
     "_seeded": "2026-10-28",
     "_source": "23bca522"
+  },
+  "map.dk-meshview.desc": {
+    "value": "Det danske MeshCore-nettverkskartet og analyseverktøyet: noder og pakketrafikk i sanntid i Danmark.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "024b04e4"
   },
   "project.meshcore-firmware.desc": {
     "value": "Den offisielle MeshCore-firmwaren og rutingbiblioteket for LoRa-kort, med rollene companion, repeater, romserver og sensor.",
@@ -3328,6 +3424,12 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "5f288c67"
+  },
+  "project.mcrs.desc": {
+    "value": "Repeater-firmware skrevet i Rust som fungerer med MeshCore-nettverket. Den starter med egne innstillinger og radioverdier, så sett din lokale forhåndsinnstilling etter flashing.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "56625268"
   },
   "project.meshcore-solo.desc": {
     "value": "Companion-firmware-fork som legger til offline GPS-navigasjon med veipunkter, kompass og GPX-eksport.",
@@ -3551,6 +3653,12 @@
     "_seeded": "2026-12-12",
     "_source": "18c5b4fe"
   },
+  "project.lora-bonn.desc": {
+    "value": "Hvor langt LoRa når i en by, målt: sensorer på 4 søppelbiler i Bonn sendte LoRa-meldinger til 9 mottakere på tak i 230 dager. De 112 000 målingene, kartet og analysen er åpne.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6931289c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "En katalog over MeshCore-økosystemet: regionale nettverk med radioinnstillingene sine, enheter, firmware-bygg og programvare. Den har også 3D-printbare kabinetter og en liste over repeaterkommandoer.",
     "_ai": true,
@@ -3664,6 +3772,30 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "8a371928"
+  },
+  "guides_card_hub_and_spoke_title": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "guides_card_hub_and_spoke_desc": {
+    "value": "Et ryggrad-nett med lokale celler rundt: hva det ville løst, hvorfor MeshCore ikke kan gjøre det ennå, og hva som fungerer i dag.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "b0ccb54e"
+  },
+  "guides_card_power_cut_title": {
+    "value": "Når strømmen er borte i flere dager",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "d0928dc1"
+  },
+  "guides_card_power_cut_desc": {
+    "value": "Hva du bør sette opp nå, så du fortsatt kan sende meldinger når strømmen og internett er borte.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "150672ca"
   },
   "guides_card_filter_title": {
     "value": "Pakkefilter",
@@ -7342,6 +7474,30 @@
     "_ai": true,
     "_seeded": "2026-10-31",
     "_source": "6b6b932a"
+  },
+  "menu_guide_hub_and_spoke": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "menu_guide_hub_and_spoke_sub": {
+    "value": "Et ryggrad-nett med celler rundt",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "4778fac6"
+  },
+  "menu_guide_power_cut": {
+    "value": "Strømbrudd",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "5540d772"
+  },
+  "menu_guide_power_cut_sub": {
+    "value": "Forbered deg nå, send meldinger når strømmen er borte",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "09a9d05a"
   },
   "menu_guide_filter": {
     "value": "Pakkefilter",

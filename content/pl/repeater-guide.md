@@ -6,11 +6,11 @@ eyebrow: 868 MHz · do 500 mW · bez licencji
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '3c01776d'
-  seeded: '2026-12-12'
+  source_hash: '36c23fd2'
+  seeded: '2026-12-18'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['a991144a', '684c9f4f', 'ede40fa5', 'b295580f', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
 Siatka opiera się na przekaźnikach. Companiony, czyli radia, z których wysyłasz wiadomości, nie przekazują ich dalej. Bez przekaźników docierasz więc tylko do osób w bezpośrednim zasięgu. Przekaźnik w dobrym miejscu poszerza siatkę dla wszystkich w okolicy. Ten poradnik dotyczy firmware MeshCore 1.19.0.
@@ -24,6 +24,16 @@ działają w pobliżu, i przywitaj się na publicznych lub lokalnych
 ## Czy potrzebujesz przekaźnika? {#need}
 
 Przekaźnik retransmituje każdą wiadomość flood, którą odbierze. Wszystkie przekaźniki w zasięgu dzielą ten sam czas nadawania. Jeśli siatka już do ciebie dociera, kolejny przekaźnik zwiększa ruch, a nie zasięg. Czasem wystarczy companion ustawiony wysoko, przy oknie na strychu lub na balkonie.
+
+Więcej przekaźników w jednym miejscu nie dzieli się pracą. Każdy, który usłyszy
+wiadomość, nadaje ją ponownie po krótkiej, losowej przerwie. Gdy 5 przekaźników
+jest we wzajemnym zasięgu, jedna wiadomość trafia w eter 6 razy. Każdy przekaźnik
+zużywa na nią własny [duty cycle](#duty-cycle). Szósty przekaźnik w tym miejscu
+nie przepuści ani jednej dodatkowej wiadomości. Doda tylko siódmą transmisję.
+Przekaźniki dają więcej miejsca tylko tam, gdzie przenoszą różne wiadomości:
+gdzie się nawzajem nie słyszą albo w różnych [regionach](/guides/settings/#traffic).
+Na stronie [hub and spoke](/guides/hub-and-spoke/) przeczytasz, dlaczego osobny
+szkielet z komórkami wokół niego jeszcze tego nie rozwiązuje.
 
 Postaw przekaźnik tam, gdzie brakuje zasięgu:
 
@@ -91,6 +101,13 @@ domyślnie używa 915 MHz: w jego ustawieniach wpisz częstotliwość swojego [p
 Narzędzia liczą na podstawie danych o wysokości terenu i nie testują twojego radia. Drzewa i
 nowe budynki sprawdź sam, a potem weź companiona na miejsce i zobacz, które
 przekaźniki słyszy.
+
+[Pomiar w Bonn](https://github.com/mclab-hbrs/lora-bonn) pokazuje, dlaczego.
+Czujniki na śmieciarkach przez 230 dni wysyłały wiadomości LoRa do 9 odbiorników
+na dachach. W tej samej odległości sygnał często różnił się dziesięciokrotnie między
+sąsiednimi ulicami. Obliczenie oparte na szczegółowych danych wysokościowych
+nie przewidziało go lepiej niż prosty wzór. Większość wiadomości docierała z około
+3 km, a najdalsza z 13 km, przy ustawieniach LoRaWAN, nie tych z MeshCore.
 
 ![Line of Sight w aplikacji MeshCore: teren między 2 punktami i przestrzeń nad nim potrzebna sygnałowi](/media/guides/line-of-sight.webp)
 

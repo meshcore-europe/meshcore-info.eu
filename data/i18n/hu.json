@@ -3,7 +3,7 @@
     "language": "hu",
     "name": "Magyar",
     "managed_by": "community",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "site_tagline": {
     "value": "Hálózatfüggetlen üzenetküldés Európa-szerte",
@@ -155,6 +155,18 @@
     "_seeded": "2026-11-30",
     "_source": "f3e7ef10"
   },
+  "meta_title.guides-hub-and-spoke": {
+    "value": "Hub and spoke a MeshCore-ban: gerinchálózat?",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "e7b935d1"
+  },
+  "meta_title.guides-power-cut": {
+    "value": "MeshCore hosszú áramszünetben: készülj fel most",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "f78aca85"
+  },
   "meta_title.guides-settings": {
     "value": "MeshCore beállítások és előbeállítás országonként",
     "_ai": true,
@@ -244,6 +256,12 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "b4e9f0cd"
+  },
+  "meta_title.support-private-channel": {
+    "value": "Így hozol létre privát csatornát a MeshCore-ban",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "af65007d"
   },
   "meta_title.support-reach-repeater": {
     "value": "Csatlakozás egy MeshCore átjátszóhoz",
@@ -1601,6 +1619,54 @@
     "_seeded": "2026-10-26",
     "_source": "4b87271b"
   },
+  "projects_picks_title": {
+    "value": "Kezdd itt",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2adc964c"
+  },
+  "projects_picks_lead": {
+    "value": "Rövid válogatás ahhoz, amit a legtöbben szeretnének. A teljes lista lent van.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "be47126b"
+  },
+  "project_pick_start": {
+    "value": "Tedd fel a MeshCore-t egy rádióra",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "8d932a51"
+  },
+  "project_pick_app": {
+    "value": "Üzenj a telefonodról",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "ecb67bf6"
+  },
+  "project_pick_lookup": {
+    "value": "Keress rá egy panelre vagy hálózatra",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "dc0cc808"
+  },
+  "project_pick_network": {
+    "value": "Nézd meg a hálózatot",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6f3b43a5"
+  },
+  "project_pick_home": {
+    "value": "Kösd be az okosotthonodat",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "735d2c47"
+  },
+  "project_pick_build": {
+    "value": "Építsd meg a saját eszközödet",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "79f33988"
+  },
   "projects_add_cta": {
     "value": "Projekt beküldése",
     "_ai": true,
@@ -2537,6 +2603,12 @@
     "_seeded": "2026-10-26",
     "_source": "c57f1887"
   },
+  "community.nl-lora-limburg.desc": {
+    "value": "A limburgi MeshCore közösség oldala. Van rajta csomóponttérkép, a Limburgban használt rádióbeállítások és régió-hatókör (nl-li). Híreket is közöl tesztekről, például egy 868 és 433 MHz közötti hídról.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "96e72f1a"
+  },
   "community.nl-mesh-twente.desc": {
     "value": "Twentei mesherek által indított Telegram-csevegés. Sallandból, az Achterhoekből, valamint Overijssel, Drenthe és Gelderland többi részéről is szívesen látják a mesheket.",
     "_ai": true,
@@ -2554,6 +2626,12 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "a967038e"
+  },
+  "community.nl-stta-arnhem.desc": {
+    "value": "Rádióamatőr alapítvány Arnhemben. A hangátjátszói mellett egy MeshCore átjátszót is üzemeltet. Az oldal a hangátjátszókról szól.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2b0b89b0"
   },
   "community.be-radio-actief.desc": {
     "value": "Belga wiki és Discord, rádióamatőrök indították, akik 2025 végén elhozták a MeshCore-t Belgiumba. Egy szélesebb rádiós hobbiközösség része.",
@@ -2656,6 +2734,12 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "ac280630"
+  },
+  "community.dk-meshview.desc": {
+    "value": "A dán MeshCore hálózati térkép és elemző, jó kiindulópont új dán felhasználóknak. Dán útmutatókra és a közösségre is hivatkozik.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "3b8ced83"
   },
   "community.se-meshat.desc": {
     "value": "Svéd találkozóhely a mesh-hálózatokhoz, fórummal, Discorddal és Matrix-szobával. MeshCore MQTT- és térképszolgáltatásokat futtat, és más mesh-projektekkel is foglalkozik.",
@@ -3119,6 +3203,12 @@
     "_seeded": "2026-10-26",
     "_source": "b7456441"
   },
+  "map.dk-meshcom-analyzer.desc": {
+    "value": "A MeshCore Analyzer a meshcom.dk színeiben. A meshcom.dk Sønderjylland közösségi mesh hálózata.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "a47bd735"
+  },
   "map.nl-cornmeister.desc": {
     "value": "A MeshCore Analyzer a Cornmeister.nl színeiben, Hollandiára nyitva.",
     "_ai": true,
@@ -3196,6 +3286,12 @@
     "_ai": true,
     "_seeded": "2026-10-28",
     "_source": "23bca522"
+  },
+  "map.dk-meshview.desc": {
+    "value": "A dán MeshCore hálózati térkép és elemző: csomópontok és élő csomagforgalom Dániában.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "024b04e4"
   },
   "project.meshcore-firmware.desc": {
     "value": "A hivatalos MeshCore firmware és útválasztó könyvtár LoRa-lapokhoz, companion-, átjátszó-, szobaszerver- és szenzorszerepekkel.",
@@ -3328,6 +3424,12 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "5f288c67"
+  },
+  "project.mcrs.desc": {
+    "value": "Rust nyelven írt átjátszó firmware, amely együttműködik a MeshCore hálózattal. Saját beállításokkal és rádióértékekkel indul. Flashelés után állítsd be a helyi előbeállítást.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "56625268"
   },
   "project.meshcore-solo.desc": {
     "value": "Companion firmware fork, amely offline GPS navigációt ad útpontokkal, iránytűvel és GPX exporttal.",
@@ -3551,6 +3653,12 @@
     "_seeded": "2026-12-13",
     "_source": "18c5b4fe"
   },
+  "project.lora-bonn.desc": {
+    "value": "Mérés arról, meddig ér el a LoRa egy városban. Bonnban 4 kukásautó szenzorai 230 napon át küldtek LoRa üzeneteket 9 tetőn lévő vevőnek. A 112 000 mérés, a térkép és az elemzés nyílt.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6931289c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "A MeshCore ökoszisztéma katalógusa: regionális hálózatok a rádióbeállításaikkal, eszközök, firmware-buildek és szoftverek. 3D-nyomtatható házak és az átjátszóparancsok listája is megtalálható benne.",
     "_ai": true,
@@ -3664,6 +3772,30 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "8a371928"
+  },
+  "guides_card_hub_and_spoke_title": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "guides_card_hub_and_spoke_desc": {
+    "value": "Gerinchálózat helyi cellákkal körülötte: mit oldana meg, miért nem tudja még a MeshCore, és mi működik ma.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "b0ccb54e"
+  },
+  "guides_card_power_cut_title": {
+    "value": "Ha napokig nincs áram",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "d0928dc1"
+  },
+  "guides_card_power_cut_desc": {
+    "value": "Mit állíts be most, hogy akkor is küldhess üzeneteket, amikor nincs áram és internet.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "150672ca"
   },
   "guides_card_filter_title": {
     "value": "Csomagszűrő",
@@ -7342,6 +7474,30 @@
     "_ai": true,
     "_seeded": "2026-10-31",
     "_source": "6b6b932a"
+  },
+  "menu_guide_hub_and_spoke": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "menu_guide_hub_and_spoke_sub": {
+    "value": "Gerinchálózat cellákkal körülötte",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "4778fac6"
+  },
+  "menu_guide_power_cut": {
+    "value": "Áramszünet",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "5540d772"
+  },
+  "menu_guide_power_cut_sub": {
+    "value": "Készülj fel most, üzenj áramszünetben",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "09a9d05a"
   },
   "menu_guide_filter": {
     "value": "Csomagszűrő",

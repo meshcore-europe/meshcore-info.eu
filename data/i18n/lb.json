@@ -3,7 +3,7 @@
     "language": "lb",
     "name": "Lëtzebuergesch",
     "managed_by": "community",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "site_tagline": {
     "value": "Messagen ouni Netz, uechter Europa",
@@ -155,6 +155,18 @@
     "_seeded": "2026-11-30",
     "_source": "f3e7ef10"
   },
+  "meta_title.guides-hub-and-spoke": {
+    "value": "Hub and spoke op MeshCore: e Backbone?",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "e7b935d1"
+  },
+  "meta_title.guides-power-cut": {
+    "value": "MeshCore bei engem laange Stroumausfall: bereed dech elo vir",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "f78aca85"
+  },
   "meta_title.guides-settings": {
     "value": "MeshCore-Astellungen a Preset pro Land",
     "_ai": true,
@@ -244,6 +256,12 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "b4e9f0cd"
+  },
+  "meta_title.support-private-channel": {
+    "value": "Wéi s du e private Kanal am MeshCore mëss",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "af65007d"
   },
   "meta_title.support-reach-repeater": {
     "value": "Wéi du dech mat engem MeshCore-Repeater verbënns",
@@ -1601,6 +1619,54 @@
     "_seeded": "2026-11-02",
     "_source": "4b87271b"
   },
+  "projects_picks_title": {
+    "value": "Fänk hei un",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2adc964c"
+  },
+  "projects_picks_lead": {
+    "value": "Eng kuerz Auswiel fir dat, wat déi meescht Leit maache wëllen. Déi ganz Lëscht steet ënnendrënner.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "be47126b"
+  },
+  "project_pick_start": {
+    "value": "MeshCore op e Radio setzen",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "8d932a51"
+  },
+  "project_pick_app": {
+    "value": "Messagen vun dengem Handy schécken",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "ecb67bf6"
+  },
+  "project_pick_lookup": {
+    "value": "E Board oder e Netz nokucken",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "dc0cc808"
+  },
+  "project_pick_network": {
+    "value": "D'Netz gesinn",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6f3b43a5"
+  },
+  "project_pick_home": {
+    "value": "Däin Smart Home verbannen",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "735d2c47"
+  },
+  "project_pick_build": {
+    "value": "Däin eegent Tool bauen",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "79f33988"
+  },
   "projects_add_cta": {
     "value": "Projet areechen",
     "_ai": true,
@@ -2537,6 +2603,12 @@
     "_seeded": "2026-11-02",
     "_source": "c57f1887"
   },
+  "community.nl-lora-limburg.desc": {
+    "value": "Site vun der MeshCore-Communautéit aus Limburg, mat enger Node-Kaart, de Radio-Astellungen an der Regioun-Scope (nl-li), déi a Limburg benotzt ginn, an Neiegkeeten iwwer Tester wéi eng Bréck tëscht 868 an 433 MHz.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "96e72f1a"
+  },
   "community.nl-mesh-twente.desc": {
     "value": "Telegram-Chat, dee Mesher aus Twente gestart hunn. Mesher aus Salland, dem Achterhoek an dem Rescht vun Overijssel, Drenthe a Gelderland sinn och wëllkomm.",
     "_ai": true,
@@ -2554,6 +2626,12 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "a967038e"
+  },
+  "community.nl-stta-arnhem.desc": {
+    "value": "Stëftung fir Radioamateuren an Arnhem. Nieft hire Stëmm-Repeater bedreift si e MeshCore-Repeater. D'Site geet iwwer d'Stëmm-Repeater.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2b0b89b0"
   },
   "community.be-radio-actief.desc": {
     "value": "Belsche Wiki an Discord, ugefaange vu Funkamateuren, déi MeshCore Enn 2025 an d'Belsch bruecht hunn. Deel vun enger méi grousser Radiohobby-Community.",
@@ -2656,6 +2734,12 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "ac280630"
+  },
+  "community.dk-meshview.desc": {
+    "value": "Déi dänesch MeshCore-Netzkaart an Analyser, eng gutt Plaz fir nei dänesch Benotzer fir unzefänken. Si verlinkt op dänesch Guiden an d'Communautéit.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "3b8ced83"
   },
   "community.se-meshat.desc": {
     "value": "Schwedesche Treffpunkt fir Mesh-Netzwierker, mat engem Forum, Discord an engem Matrix-Raum. E bedreift MeshCore-MQTT- a Kaartendéngschter a behandelt och aner Mesh-Projeten.",
@@ -3119,6 +3203,12 @@
     "_seeded": "2026-11-02",
     "_source": "b7456441"
   },
+  "map.dk-meshcom-analyzer.desc": {
+    "value": "De MeshCore Analyzer an de Faarwe vu meshcom.dk, dem Communautéits-Mesh vu Sønderjylland.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "a47bd735"
+  },
   "map.nl-cornmeister.desc": {
     "value": "De MeshCore Analyzer an de Faarwe vu Cornmeister.nl, deen op Holland opgeet.",
     "_ai": true,
@@ -3196,6 +3286,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "23bca522"
+  },
+  "map.dk-meshview.desc": {
+    "value": "Déi dänesch MeshCore-Netzkaart an Analyser: Nodes a Live-Paketverkéier an Dänemark.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "024b04e4"
   },
   "project.meshcore-firmware.desc": {
     "value": "Déi offiziell MeshCore-Firmware a Routing-Bibliothéik fir LoRa-Boards, mat de Rolle Companion, Repeater, Room Server a Sensor.",
@@ -3328,6 +3424,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "5f288c67"
+  },
+  "project.mcrs.desc": {
+    "value": "Repeater-Firmware, an Rust geschriwwen, déi mam MeshCore-Netz funktionéiert. Si start mat hiren eegenen Astellungen a Radiowäerter, also setz däi lokale Preset nom Flashen.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "56625268"
   },
   "project.meshcore-solo.desc": {
     "value": "Companion-Firmware-Fork, deen Offline-GPS-Navigatioun mat Weepunkten, e Kompass a GPX-Export dobäisetzt.",
@@ -3551,6 +3653,12 @@
     "_seeded": "2026-12-13",
     "_source": "18c5b4fe"
   },
+  "project.lora-bonn.desc": {
+    "value": "Wéi wäit LoRa an enger Stad reecht, gemooss: Sensoren op 4 Dreckskamionen zu Bonn hunn 230 Deeg laang LoRa-Messagen u 9 Empfänger op Diecher geschéckt. Déi 112.000 Miessungen, d'Kaart an d'Analys sinn op.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6931289c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "E Katalog vum MeshCore-Ökosystem: regional Netzwierker mat hiren Radio-Astellungen, Apparater, Firmware-Builds a Software. Et gëtt och 3D-dréckbar Gehäuser an eng Lëscht vu Repeater-Commanden.",
     "_ai": true,
@@ -3664,6 +3772,30 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "8a371928"
+  },
+  "guides_card_hub_and_spoke_title": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "guides_card_hub_and_spoke_desc": {
+    "value": "E Backbone mat lokalen Zellen ronderëm: wat et léise géif, firwat MeshCore dat nach net ka, a wat haut funktionéiert.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "b0ccb54e"
+  },
+  "guides_card_power_cut_title": {
+    "value": "Wann de Stroum deelang ewech ass",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "d0928dc1"
+  },
+  "guides_card_power_cut_desc": {
+    "value": "Wat s du elo arichte solls, fir nach Messagen ze schécken, wann de Stroum an den Internet ewech sinn.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "150672ca"
   },
   "guides_card_filter_title": {
     "value": "Paketfilter",
@@ -7342,6 +7474,30 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "6b6b932a"
+  },
+  "menu_guide_hub_and_spoke": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "menu_guide_hub_and_spoke_sub": {
+    "value": "E Backbone mat Zellen ronderëm",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "4778fac6"
+  },
+  "menu_guide_power_cut": {
+    "value": "Stroumausfall",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "5540d772"
+  },
+  "menu_guide_power_cut_sub": {
+    "value": "Elo virbereeden, Messagen schécken wann de Stroum ewech ass",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "09a9d05a"
   },
   "menu_guide_filter": {
     "value": "Paketfilter",

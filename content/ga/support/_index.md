@@ -5,11 +5,11 @@ description: 'Réitigh na fadhbanna coitianta le MeshCore, agus déan na gnátht
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ca005e52'
-  seeded: '2026-12-13'
+  source_hash: '76b7f58d'
+  seeded: '2026-12-18'
   fields: {title: 'b79cac92', lead: '433f9eaf', description: 'b6b631f3'}
-  sections: ['e3b0c442', '214f699e', '26a8b7ef', '691f120e']
-  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', '171f6b64', 'b10034a7', '654f33ff']
+  sections: ['e3b0c442', '214f699e', 'd6fd8f4a', '691f120e']
+  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', 'e6c714c3', 'b10034a7', '654f33ff']
 ---
 
 ## Fadhb a réiteach {#problems}
@@ -37,12 +37,14 @@ an cnaipe nó an t-ordú a sheiceálann í.
 Tá cúpla céim i ngach tasc, an chuid is mó acu san aip.
 
 - [Cuir teagmhálaí leis](/support/add-contact/): ó fhógra nó le cód QR.
-- [Seol teachtaireacht phríobháideach](/support/private-message/): chuig
-  teagmhálaí amháin, criptithe ó cheann go ceann.
+- [Seol teachtaireacht phríobháideach](/support/private-message/): chuig teagmhálaí
+  amháin, criptithe ó cheann go ceann.
+- [Cruthaigh cainéal príobháideach](/support/private-channel/): comhrá grúpa nach
+  féidir a léamh ach ag na daoine a bhfuil a eochair acu.
 - [Sroich athsheoltóir](/support/reach-repeater/): logáil isteach tríd an
-  mogalra agus seiceáil go bhfreagraíonn sé.
+  mogalra agus seiceáil an bhfreagraíonn sé.
 - [Bainistigh athsheoltóir](/support/manage-repeater/): athraigh a shocruithe
-  ar an raidió.
+  tríd an raidió.
 - [Athraigh d'eochair](/support/change-key/): réimír nua d'athsheoltóir, nó
   céannacht do chompánaigh ar bhord nua.
 

@@ -3,7 +3,7 @@
     "language": "fy",
     "name": "Frysk",
     "managed_by": "community",
-    "updated": "2026-12-12"
+    "updated": "2026-12-18"
   },
   "site_tagline": {
     "value": "Berjochten sûnder netwurk, troch hiel Europa",
@@ -155,6 +155,18 @@
     "_seeded": "2026-11-30",
     "_source": "f3e7ef10"
   },
+  "meta_title.guides-hub-and-spoke": {
+    "value": "Hub and spoke op MeshCore: in rêchbonke?",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "e7b935d1"
+  },
+  "meta_title.guides-power-cut": {
+    "value": "MeshCore by in lange stroomûnderbrekking: tariede no",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "f78aca85"
+  },
   "meta_title.guides-settings": {
     "value": "MeshCore-ynstellings en preset per lân",
     "_ai": true,
@@ -244,6 +256,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "b4e9f0cd"
+  },
+  "meta_title.support-private-channel": {
+    "value": "Sa meitsjest in privee kanaal yn MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "af65007d"
   },
   "meta_title.support-reach-repeater": {
     "value": "Sa meitsjest ferbining mei in MeshCore-repeater",
@@ -1601,6 +1619,54 @@
     "_seeded": "2026-10-31",
     "_source": "4b87271b"
   },
+  "projects_picks_title": {
+    "value": "Begjin hjir",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2adc964c"
+  },
+  "projects_picks_lead": {
+    "value": "In koarte kar foar wat de measte minsken dwaan wolle. De folsleine list stiet hjirûnder.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "be47126b"
+  },
+  "project_pick_start": {
+    "value": "Set MeshCore op in radio",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "8d932a51"
+  },
+  "project_pick_app": {
+    "value": "Stjoer berjochten fan dyn telefoan",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "ecb67bf6"
+  },
+  "project_pick_lookup": {
+    "value": "Sykje in board of in netwurk op",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "dc0cc808"
+  },
+  "project_pick_network": {
+    "value": "Besjoch it netwurk",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6f3b43a5"
+  },
+  "project_pick_home": {
+    "value": "Ferbyn dyn smart home",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "735d2c47"
+  },
+  "project_pick_build": {
+    "value": "Bou dyn eigen ark",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "79f33988"
+  },
   "projects_add_cta": {
     "value": "Stjoer in projekt yn",
     "_ai": true,
@@ -2537,6 +2603,12 @@
     "_seeded": "2026-10-31",
     "_source": "c57f1887"
   },
+  "community.nl-lora-limburg.desc": {
+    "value": "Side fan de Limburchske MeshCore-mienskip, mei in nodekaart, de radio-ynstellingen en de regio-scope (nl-li) dy't yn Limburch brûkt wurde. Ek nijs oer testen, lykas in brêge tusken 868 en 433 MHz.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "96e72f1a"
+  },
   "community.nl-mesh-twente.desc": {
     "value": "Telegram-chat, begûn troch meshers yn Twente. Meshers út Sallân, de Achterhoeke en de rest fan Oerisel, Drinte en Gelderlân binne ek wolkom.",
     "_ai": true,
@@ -2554,6 +2626,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "a967038e"
+  },
+  "community.nl-stta-arnhem.desc": {
+    "value": "Stifting foar radioamateurs yn Arnhem. Neist har spraakrepeaters draait se in MeshCore-repeater. De side giet oer de spraakrepeaters.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2b0b89b0"
   },
   "community.be-radio-actief.desc": {
     "value": "Belgyske wiki en Discord, begûn troch radioamateurs dy't MeshCore ein 2025 nei Belgje brochten. Diel fan in bredere mienskip fan radiohobbyisten.",
@@ -2656,6 +2734,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "ac280630"
+  },
+  "community.dk-meshview.desc": {
+    "value": "De Deenske MeshCore-netwurkkaart en -analyzer, in goed begjinpunt foar nije Deenske brûkers. Se ferwiist nei Deenske hantliedingen en de mienskip.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "3b8ced83"
   },
   "community.se-meshat.desc": {
     "value": "Sweedsk moetingsplak foar mesh-netwurken, mei in forum, Discord en in Matrix-romte. Se rinne MeshCore-MQTT- en kaarttsjinsten en dogge ek oare mesh-projekten.",
@@ -3119,6 +3203,12 @@
     "_seeded": "2026-10-31",
     "_source": "b7456441"
   },
+  "map.dk-meshcom-analyzer.desc": {
+    "value": "De MeshCore Analyzer yn de kleuren fan meshcom.dk, de mienskipsmesh fan Sønderjylland.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "a47bd735"
+  },
   "map.nl-cornmeister.desc": {
     "value": "De MeshCore Analyzer yn de kleuren fan Cornmeister.nl, dy't iepenet op Nederlân.",
     "_ai": true,
@@ -3196,6 +3286,12 @@
     "_ai": true,
     "_seeded": "2026-10-31",
     "_source": "23bca522"
+  },
+  "map.dk-meshview.desc": {
+    "value": "De Deenske MeshCore-netwurkkaart en -analyzer: nodes en live pakketferkear yn Denemarken.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "024b04e4"
   },
   "project.meshcore-firmware.desc": {
     "value": "De offisjele MeshCore-firmware en routingbibleteek foar LoRa-boards, mei de rollen companion, repeater, room server en sensor.",
@@ -3328,6 +3424,12 @@
     "_ai": true,
     "_seeded": "2026-10-31",
     "_source": "5f288c67"
+  },
+  "project.mcrs.desc": {
+    "value": "Repeater-firmware skreaun yn Rust dy't wurket mei it MeshCore-netwurk. Se begjint mei eigen ynstellingen en radiowearden. Stel dêrom nei it flashen dyn lokale preset yn.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "56625268"
   },
   "project.meshcore-solo.desc": {
     "value": "Companion-firmwarefork dy't offline GPS-navigaasje tafoeget, mei waypoints, in kompas en GPX-eksport.",
@@ -3551,6 +3653,12 @@
     "_seeded": "2026-12-12",
     "_source": "18c5b4fe"
   },
+  "project.lora-bonn.desc": {
+    "value": "Hoe fier LoRa yn in stêd berikt, mjitten: sensors op 4 jiskewein yn Bonn stjoerden 230 dagen lang LoRa-berjochten nei 9 ûntfangers op dakken. De 112.000 mjittingen, de kaart en de analyze binne iepen.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6931289c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "In katalogus fan it MeshCore-ekosysteem: regionale netwurken mei harren radio-ynstellingen, apparaten, firmware-builds en software. It hat ek 3D-printbere kasten en in list mei repeater-kommando's.",
     "_ai": true,
@@ -3664,6 +3772,30 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "8a371928"
+  },
+  "guides_card_hub_and_spoke_title": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "guides_card_hub_and_spoke_desc": {
+    "value": "In rêchbonke mei lokale sellen deromhinne: wat it oplosse soe, wêrom MeshCore it noch net kin en wat hjoed wurket.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "b0ccb54e"
+  },
+  "guides_card_power_cut_title": {
+    "value": "As de stroom dagenlang fuort is",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "d0928dc1"
+  },
+  "guides_card_power_cut_desc": {
+    "value": "Wat do no ynstelst, sadatsto noch berjochten stjoere kinst as stroom en ynternet fuort binne.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "150672ca"
   },
   "guides_card_filter_title": {
     "value": "Pakketfilter",
@@ -7342,6 +7474,30 @@
     "_ai": true,
     "_seeded": "2026-10-31",
     "_source": "6b6b932a"
+  },
+  "menu_guide_hub_and_spoke": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "menu_guide_hub_and_spoke_sub": {
+    "value": "In rêchbonke mei sellen deromhinne",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "4778fac6"
+  },
+  "menu_guide_power_cut": {
+    "value": "Stroomûnderbrekking",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "5540d772"
+  },
+  "menu_guide_power_cut_sub": {
+    "value": "Tariede no, berjochten stjoere sûnder stroom",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "09a9d05a"
   },
   "menu_guide_filter": {
     "value": "Pakketfilter",

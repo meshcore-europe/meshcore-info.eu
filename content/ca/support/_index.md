@@ -5,11 +5,11 @@ description: 'Resol els problemes habituals de MeshCore i fes les tasques del di
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ca005e52'
-  seeded: '2026-12-12'
+  source_hash: '76b7f58d'
+  seeded: '2026-12-18'
   fields: {title: 'b79cac92', lead: '433f9eaf', description: 'b6b631f3'}
-  sections: ['e3b0c442', '214f699e', '26a8b7ef', '691f120e']
-  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', '171f6b64', 'b10034a7', '654f33ff']
+  sections: ['e3b0c442', '214f699e', 'd6fd8f4a', '691f120e']
+  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', 'e6c714c3', 'b10034a7', '654f33ff']
 ---
 
 ## Resol un problema {#problems}
@@ -35,15 +35,17 @@ l'ordre que la comprova.
 
 Cada tasca té uns quants passos, la majoria a l'app.
 
-- [Afegeix un contacte](/support/add-contact/): des d'un anunci o amb un codi QR.
-- [Envia un missatge privat](/support/private-message/): a un sol contacte,
-  xifrat d'extrem a extrem.
-- [Connecta amb un repetidor](/support/reach-repeater/): inicia sessió a través de
-  la malla i comprova que respon.
+- [Afegeix un contacte](/support/add-contact/): a partir d'un anunci o amb un codi QR.
+- [Envia un missatge privat](/support/private-message/): a un sol contacte, xifrat
+  d'extrem a extrem.
+- [Crea un canal privat](/support/private-channel/): un xat de grup que només
+  pot llegir qui en té la clau.
+- [Contacta amb un repetidor](/support/reach-repeater/): inicia sessió a través de la
+  malla i comprova que respon.
 - [Gestiona un repetidor](/support/manage-repeater/): canvia'n la configuració
   per ràdio.
-- [Canvia la teva clau](/support/change-key/): un prefix nou per a un
-  repetidor, o la identitat del teu companion en una placa nova.
+- [Canvia la teva clau](/support/change-key/): un prefix nou per a un repetidor, o
+  la identitat del teu companion en una placa nova.
 
 ## Encara no te'n surts? {#stuck}
 

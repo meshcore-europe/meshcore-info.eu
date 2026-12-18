@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-13'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 MeshCore huwa software b'xejn għal radjijiet LoRa żgħar. LoRa hija teknika tar-radju
@@ -120,31 +120,32 @@ Kulħadd f'żona juża l-istess preset, inkella r-radjijiet tagħhom ma jisimgħ
 
 ## Għal xiex jużawh in-nies {#uses}
 
-- Biex tibqa' f'kuntatt waqt mixjiet, fuq il-baħar u f'festivals fejn in-netwerk
-  tal-mowbajl ikun mgħobbi żżejjed jew ma jkunx hemm. Dan jaħdem ukoll
+- Tibqa' f'kuntatt waqt mixjiet, fuq il-baħar u f'festivals fejn in-netwerk tal-mowbajl
+  ikun mgħobbi żżejjed jew ma jkunx hemm. Dan jaħdem ukoll
   [mingħajr repeater](/guides/without-a-repeater/).
-- Kanal ta' riżerva għall-familja jew il-ġirien meta jaqa' d-dawl jew jaqgħu n-netwerks
-  tal-mowbajl. Fit-28 ta' April 2025 Spanja u l-Portugall spiċċaw mingħajr dawl, f'xi postijiet
-  sa 20 siegħa.
-- Riżerva għall-awtoritajiet lokali meta jaqgħu n-netwerks li jużaw normalment. F'Amsterdam,
+- Kanal ta' riżerva għall-familja jew il-ġirien meta jaqa' d-dawl jew in-netwerks tal-mowbajl.
+  Fit-28 ta' April 2025, Spanja u l-Portugall tilfu d-dawl, f'xi postijiet sa
+  20 siegħa. [Meta d-dawl ikun maqtugħ għal jiem](/guides/power-cut/)
+  juri x'għandek tipprepara qabel ma jiġri dan.
+- Riżerva għall-awtoritajiet lokali meta jaqgħu n-netwerks tas-soltu tagħhom. F'Amsterdam,
   [Waag u l-belt](https://waag.org/en/project/nodenet/)
   ittestjaw dan minn Diċembru 2025 sa Mejju 2026, b'30 node MeshCore li
-  r-residenti żammew id-dar.
+  r-residenti żammew għandhom id-dar.
   F'Drenthe, ir-[reġjun tas-sigurtà u 2 kumpaniji](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) poġġew
   repeater fuq it-torri tat-TV f'Hoogersmilde biex jittestjawh.
-- Chat lokali fuq radjijiet li huma tan-nies stess.
-- Biex tim tat-tiftix u s-salvataġġ jibqa' f'kuntatt fejn ma hemmx netwerk tal-mowbajl.
+- Chat lokali fuq radjijiet li n-nies ikollhom tagħhom.
+- Iżżomm tim ta' tiftix u salvataġġ f'kuntatt fejn m'hemmx netwerk tal-mowbajl.
   MeshCore SAR, app tal-komunità fuq [Proġetti](/projects/), iżżid mapep u
-  pożizzjonijiet kondiviżi.
-- Biex tiċċekkja sit imbiegħed minn darek. Ir-repeaters u n-nodes tas-sensuri jibagħtulek
-  il-vultaġġ tal-batterija tagħhom u kejl ieħor meta titlobhom.
-- Biex tissorvelja sensur. Node tas-sensur iħaddem il-firmware ta' MeshCore
-  għall-kejl. Iżomm rekord tal-vultaġġ tal-batterija tiegħu. Jekk tidħol bħala admin,
-  iwissik meta l-batterija tkun baxxa. Twissijiet għal kejl ieħor iżżidhom int
-  bil-kodiċi tiegħek stess.
-- Biex tixgħel jew titfi xi ħaġa 'l bogħod, bħal pompa. Dan iżżidu int mal-firmware
-  tas-sensur bil-kodiċi tiegħek stess.
-- Biex tesperimenta bir-radju, l-antenni, l-enerġija solari u s-softwer open source.
+  lokazzjonijiet kondiviżi.
+- Tiċċekkja post imbiegħed mid-dar. Ir-repeaters u n-nodes tas-sensuri jibagħtu
+  l-vultaġġ tal-batterija tagħhom u qari ieħor meta titlobhom.
+- Tissorvelja sensur. Node tas-sensur iħaddem il-firmware ta' MeshCore għall-kejl.
+  Iżomm rekord tal-vultaġġ tal-batterija tiegħu. Jekk tidħol bħala admin,
+  javżak meta l-batterija tkun baxxa. Twissijiet għal qari ieħor iżżidhom
+  int bil-kodiċi tiegħek.
+- Tixgħel jew titfi xi ħaġa 'l bogħod, bħal pompa. Dan iżżidu int mal-firmware
+  tas-sensur bil-kodiċi tiegħek.
+- Tesperimenta bir-radju, l-antenni, l-enerġija solari u s-software open source.
 
 Xi awtoritajiet qed jibnu jew jittestjaw sistema ta' riżerva fuq MeshCore. Iċċekkjajna
 dawn l-eżempji f'Novembru 2026.

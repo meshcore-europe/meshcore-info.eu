@@ -6,11 +6,11 @@ description: MeshCore radio priekšiestatījums katram apgabalam Eiropā, tā re
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2c23f83a'
-  seeded: '2026-12-13'
+  source_hash: '7fbb62e6'
+  seeded: '2026-12-18'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['eaaa40dc', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Katrā zemāk minētajā apgabalā izmanto savu radio priekšiestatījumu vai maina dažus MeshCore
@@ -27,11 +27,13 @@ iestatījumus pa USB un apskatīt [likumā noteiktos ierobežojumus](/repeater-g
 
 ## Samazini datplūsmu {#traffic}
 
-Šie iestatījumi attiecas uz katru apgabalu. Katrs retranslators pārsūta katru flood
-ziņu, ko tas dzird. Viena tava ziņa prasa vienu raidījumu un vēl vienu par
-katru retranslatoru, kas to dzird. Ar 10% darba ciklu retranslators var nosūtīt
-aptuveni 680 paketes stundā, un visi tā apkārtnē dalās ar šo skaitu. Ziņa,
-kas aizceļo tālāk, nekā vajag, patērē daļu no tā.
+Šie iestatījumi attiecas uz katru apgabalu. Katrs retranslators pārraida tālāk katru flood
+ziņu, ko tas uztver. Viena tava ziņa prasa vienu raidījumu un vēl pa vienam par
+katru retranslatoru, kas to uztver. Ievērojot 10% darba ciklu, retranslators drīkst
+raidīt 360 sekundes stundā. Īsas kanāla ziņas raidīšana aizņem aptuveni 0,5
+sekundes ar EU/UK (Narrow) priekšiestatījumu un 0,23 sekundes ar SF7 priekšiestatījumu,
+piemēram, Netherlands. Tātad retranslators stundā var pārraidīt aptuveni 650 vai 1500 šādu ziņu,
+un šis skaits jādala visiem tā apkārtnē. Ziņa, kas aizceļo tālāk, nekā vajag, patērē daļu no tā.
 
 **Sūti uz mazāko reģionu, kas sasniedz cilvēkus, kuriem raksti.**
 Reģioni ietilpst cits citā: valsts, province, vietējā grupa. Katram ir savs kods,

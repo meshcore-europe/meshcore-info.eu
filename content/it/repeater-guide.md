@@ -6,11 +6,11 @@ eyebrow: 868 MHz · fino a 500 mW · senza licenza
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '3c01776d'
-  seeded: '2026-12-12'
+  source_hash: '36c23fd2'
+  seeded: '2026-12-18'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['a991144a', '684c9f4f', 'ede40fa5', 'b295580f', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
 I ripetitori reggono la mesh. I companion, le radio da cui scrivi, non ritrasmettono i messaggi, quindi senza ripetitori raggiungi solo chi è nella tua portata diretta. Un ripetitore nel posto giusto amplia la mesh per tutti quelli che ha intorno. Questa guida si basa sul firmware MeshCore 1.19.0.
@@ -20,6 +20,8 @@ Prima di iniziare, parla con il tuo [gruppo locale](/community/). Sanno dove man
 ## Ti serve davvero? {#need}
 
 Un ripetitore ritrasmette ogni messaggio flood che riceve, e tutti i ripetitori a portata si dividono lo stesso tempo di trasmissione. Dove la mesh ti raggiunge già, un ripetitore in più aggiunge traffico, non copertura. Un companion messo in alto, alla finestra della soffitta o sul balcone, può bastarti.
+
+Più ripetitori nello stesso posto non si dividono il lavoro. Ogni ripetitore che sente un messaggio lo ritrasmette, dopo una breve attesa casuale. Con 5 ripetitori a portata l'uno dell'altro, un messaggio parte 6 volte, e ogni ripetitore ci spende il proprio [duty cycle](#duty-cycle). Lì un sesto ripetitore non fa passare nessun messaggio in più: aggiunge solo una settima trasmissione. I ripetitori aggiungono capacità solo dove portano messaggi diversi: dove non si sentono tra loro, o in [regioni](/guides/settings/#traffic) diverse. Perché una dorsale separata con celle intorno non risolve ancora il problema lo trovi in [hub and spoke](/guides/hub-and-spoke/).
 
 Installa un ripetitore dove manca copertura:
 
@@ -83,6 +85,13 @@ parte con un'antenna ricevente a 1 m. Senza una radio collegata, Line of Sight p
 da 915 MHz: nelle sue impostazioni inserisci la frequenza del tuo [preset](/guides/settings/).
 
 Gli strumenti calcolano in base ai dati di altitudine e non testano la tua radio. Controlla tu alberi ed edifici nuovi, poi porta un companion sul posto e guarda quali ripetitori sente.
+
+Una [misurazione a Bonn](https://github.com/mclab-hbrs/lora-bonn) mostra il perché.
+Per 230 giorni, alcuni sensori sui camion dei rifiuti hanno inviato messaggi LoRa a 9
+ricevitori sui tetti. Alla stessa distanza, il segnale variava spesso di dieci volte
+da una strada all'altra. Un calcolo con dati altimetrici dettagliati non lo
+prevedeva meglio di una formula semplice. La maggior parte dei messaggi arrivava
+da circa 3 km, quello più lontano da 13 km, con le impostazioni di LoRaWAN anziché quelle di MeshCore.
 
 ![Line of Sight nell'app MeshCore: il terreno tra 2 punti e lo spazio che serve al segnale sopra di esso](/media/guides/line-of-sight.webp)
 

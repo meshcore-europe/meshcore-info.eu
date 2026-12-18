@@ -5,11 +5,11 @@ description: 'Għargħar u spam fuq mesh ta'' MeshCore: kif tagħraf kull tip, l
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'f3424fe8'
-  seeded: '2026-12-13'
+  source_hash: '35f24ddb'
+  seeded: '2026-12-18'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', 'ace7b1ee', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
 ---
 
 Il-messaġġi jaslu tard jew ma jaslux? Public jimtela biż-żibel? Dak huwa għargħar:
@@ -92,10 +92,12 @@ Il-mittent jikteb dawn il-partijiet ta' pakkett, u xejn ma jiċċekkjahom:
 
 {{< forged-path >}}
 
-Għalhekk `filter sender` u `filter path` iwaqqfu mittent biss sakemm ibiddel ismu
-jew ir-rotta tiegħu. [Blokk tar-rotta](/guides/filter/#path) jarmi wkoll it-traffiku
-reali tar-repeater li l-ID tiegħu jinsab fih. Il-limiti tar-rata, il-limiti tal-hops,
-il-kontrolli tal-età u ta' malformed, il-blokki tal-kanali, ir-reġjuni u d-duty cycle
+Għalhekk `filter sender` u `filter path` iwaqqfu mittent biss sakemm ibiddel
+ismu jew il-path tiegħu. Meta parti mill-isem jew mit-test tibqa' l-istess, regola
+fuq dik il-parti xorta tibqa' tgħodd: ara
+[Mittent li jbiddel ismu](/guides/filter/#changing-name). [Imblokk tal-path](/guides/filter/#path) jarmi wkoll
+it-traffiku reali tar-repeater li l-ID tiegħu jkun fih. Il-limiti tar-rata, il-limiti tal-hop,
+iċ-ċekkijiet tal-età u tal-format ħażin, l-imblokki tal-kanali, ir-reġjuni u d-duty cycle
 jibqgħu jaħdmu.
 
 ## Settings għal kull għargħar {#always}

@@ -3,7 +3,7 @@
     "language": "ga",
     "name": "Gaeilge",
     "managed_by": "community",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "site_tagline": {
     "value": "Teachtaireachtaí lasmuigh den eangach ar fud na hEorpa",
@@ -155,6 +155,18 @@
     "_seeded": "2026-11-30",
     "_source": "f3e7ef10"
   },
+  "meta_title.guides-hub-and-spoke": {
+    "value": "Mol agus spócaí ar MeshCore: cnámh droma?",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "e7b935d1"
+  },
+  "meta_title.guides-power-cut": {
+    "value": "MeshCore i gcliseadh fada cumhachta: ullmhaigh anois",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "f78aca85"
+  },
   "meta_title.guides-settings": {
     "value": "Socruithe agus réamhshocrú MeshCore de réir tíre",
     "_ai": true,
@@ -244,6 +256,12 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "b4e9f0cd"
+  },
+  "meta_title.support-private-channel": {
+    "value": "Conas cainéal príobháideach a dhéanamh in MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "af65007d"
   },
   "meta_title.support-reach-repeater": {
     "value": "Conas ceangal le hathsheoltóir MeshCore",
@@ -1601,6 +1619,54 @@
     "_seeded": "2026-11-02",
     "_source": "4b87271b"
   },
+  "projects_picks_title": {
+    "value": "Tosaigh anseo",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2adc964c"
+  },
+  "projects_picks_lead": {
+    "value": "Rogha ghearr don rud is mó a theastaíonn ó dhaoine. Tá an liosta iomlán thíos.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "be47126b"
+  },
+  "project_pick_start": {
+    "value": "Cuir MeshCore ar raidió",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "8d932a51"
+  },
+  "project_pick_app": {
+    "value": "Seol teachtaireachtaí ó do ghuthán",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "ecb67bf6"
+  },
+  "project_pick_lookup": {
+    "value": "Aimsigh bord nó líonra",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "dc0cc808"
+  },
+  "project_pick_network": {
+    "value": "Féach ar an líonra",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6f3b43a5"
+  },
+  "project_pick_home": {
+    "value": "Ceangail do theach cliste",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "735d2c47"
+  },
+  "project_pick_build": {
+    "value": "Tóg d'uirlis féin",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "79f33988"
+  },
   "projects_add_cta": {
     "value": "Cuir tionscadal isteach",
     "_ai": true,
@@ -2537,6 +2603,12 @@
     "_seeded": "2026-11-02",
     "_source": "c57f1887"
   },
+  "community.nl-lora-limburg.desc": {
+    "value": "Suíomh phobal MeshCore Limburg, le léarscáil nód, na socruithe raidió agus scóip an réigiúin (nl-li) a úsáidtear i Limburg. Tá nuacht ann freisin faoi thrialacha, mar shampla droichead idir 868 agus 433 MHz.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "96e72f1a"
+  },
   "community.nl-mesh-twente.desc": {
     "value": "Comhrá Telegram a thosaigh lucht mogalra i Twente. Tá fáilte freisin roimh lucht mogalra ó Salland, ón Achterhoek agus ón gcuid eile de Overijssel, Drenthe agus Gelderland.",
     "_ai": true,
@@ -2554,6 +2626,12 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "a967038e"
+  },
+  "community.nl-stta-arnhem.desc": {
+    "value": "Fondúireacht raidió amaitéaraigh in Arnhem. Chomh maith lena hathsheoltóirí gutha, ritheann sí athsheoltóir MeshCore. Baineann an suíomh leis na hathsheoltóirí gutha.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2b0b89b0"
   },
   "community.be-radio-actief.desc": {
     "value": "Vicí agus Discord Beilgeach, a thosaigh amaitéaraigh raidió a thug MeshCore go dtí an Bheilg go déanach in 2025. Is cuid de phobal níos leithne caitheamh aimsire raidió é.",
@@ -2656,6 +2734,12 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "ac280630"
+  },
+  "community.dk-meshview.desc": {
+    "value": "Léarscáil agus anailíseoir líonra MeshCore na Danmhairge, áit mhaith le tosú d'úsáideoirí nua sa Danmhairg. Tá naisc ann chuig treoracha Danmhargacha agus chuig an bpobal.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "3b8ced83"
   },
   "community.se-meshat.desc": {
     "value": "Áit chruinnithe Sualannach do líonrú mogaill, le fóram, Discord agus seomra Matrix. Reáchtálann sé seirbhísí MQTT agus léarscáile MeshCore agus clúdaíonn sé tionscadail mhogaill eile freisin.",
@@ -3119,6 +3203,12 @@
     "_seeded": "2026-11-02",
     "_source": "b7456441"
   },
+  "map.dk-meshcom-analyzer.desc": {
+    "value": "An MeshCore Analyzer i ndathanna meshcom.dk, mogalra pobail Sønderjylland.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "a47bd735"
+  },
   "map.nl-cornmeister.desc": {
     "value": "An MeshCore Analyzer i ndathanna Cornmeister.nl, a osclaíonn ar an Ísiltír.",
     "_ai": true,
@@ -3196,6 +3286,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "23bca522"
+  },
+  "map.dk-meshview.desc": {
+    "value": "Léarscáil agus anailíseoir líonra MeshCore na Danmhairge: nóid agus trácht beo paicéad sa Danmhairg.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "024b04e4"
   },
   "project.meshcore-firmware.desc": {
     "value": "Dochtearraí oifigiúla MeshCore agus leabharlann ródúcháin do bhoird LoRa, le róil companion, athsheoltóra, freastalaí seomra agus braiteora.",
@@ -3328,6 +3424,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "5f288c67"
+  },
+  "project.mcrs.desc": {
+    "value": "Dochtearraí athsheoltóra scríofa in Rust a oibríonn le líonra MeshCore. Tosaíonn sé lena shocruithe agus a luachanna raidió féin, mar sin socraigh do réamhshocrú áitiúil tar éis duit é a fhlaiseáil.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "56625268"
   },
   "project.meshcore-solo.desc": {
     "value": "Forc dochtearraí companion a chuireann loingseoireacht GPS as líne le pointí bealaigh, compás agus easpórtáil GPX leis.",
@@ -3551,6 +3653,12 @@
     "_seeded": "2026-12-13",
     "_source": "18c5b4fe"
   },
+  "project.lora-bonn.desc": {
+    "value": "Cé chomh fada is a shroicheann LoRa i gcathair, tomhaiste: sheol braiteoirí ar 4 leoraí bruscair in Bonn teachtaireachtaí LoRa chuig 9 nglacadóir ar dhíonta ar feadh 230 lá. Tá na 112,000 tomhas, an léarscáil agus an anailís oscailte.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6931289c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Catalóg d'éiceachóras MeshCore: líonraí réigiúnacha lena socruithe raidió, gléasanna, leaganacha dochtearraí agus bogearraí. Tá cásanna inphriontáilte 3D ann freisin agus liosta d'orduithe athsheoltóra.",
     "_ai": true,
@@ -3664,6 +3772,30 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "8a371928"
+  },
+  "guides_card_hub_and_spoke_title": {
+    "value": "Mol agus spócaí",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "guides_card_hub_and_spoke_desc": {
+    "value": "Cnámh droma le cealla áitiúla timpeall air: cad a réiteodh sé, cén fáth nach féidir le MeshCore é a dhéanamh fós, agus cad a oibríonn inniu.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "b0ccb54e"
+  },
+  "guides_card_power_cut_title": {
+    "value": "Nuair a bhíonn an chumhacht imithe ar feadh laethanta",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "d0928dc1"
+  },
+  "guides_card_power_cut_desc": {
+    "value": "Cad ba cheart duit a shocrú anois ionas gur féidir leat teachtaireachtaí a sheoladh fós nuair a bhíonn an chumhacht agus an t-idirlíon imithe.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "150672ca"
   },
   "guides_card_filter_title": {
     "value": "Scagaire paicéad",
@@ -7342,6 +7474,30 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "6b6b932a"
+  },
+  "menu_guide_hub_and_spoke": {
+    "value": "Mol agus spócaí",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "menu_guide_hub_and_spoke_sub": {
+    "value": "Cnámh droma le cealla timpeall air",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "4778fac6"
+  },
+  "menu_guide_power_cut": {
+    "value": "Cliseadh cumhachta",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "5540d772"
+  },
+  "menu_guide_power_cut_sub": {
+    "value": "Ullmhaigh anois, seol teachtaireachtaí nuair a bhíonn an chumhacht imithe",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "09a9d05a"
   },
   "menu_guide_filter": {
     "value": "Scagaire paicéad",

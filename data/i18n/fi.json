@@ -3,7 +3,7 @@
     "language": "fi",
     "name": "Suomi",
     "managed_by": "community",
-    "updated": "2026-12-12"
+    "updated": "2026-12-18"
   },
   "site_tagline": {
     "value": "Viestintää ilman verkkoa kautta Euroopan",
@@ -155,6 +155,18 @@
     "_seeded": "2026-11-30",
     "_source": "f3e7ef10"
   },
+  "meta_title.guides-hub-and-spoke": {
+    "value": "Hub and spoke MeshCoressa: runkoverkko?",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "e7b935d1"
+  },
+  "meta_title.guides-power-cut": {
+    "value": "MeshCore pitkässä sähkökatkossa: valmistaudu nyt",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "f78aca85"
+  },
   "meta_title.guides-settings": {
     "value": "MeshCoren asetukset ja esiasetus maittain",
     "_ai": true,
@@ -244,6 +256,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "b4e9f0cd"
+  },
+  "meta_title.support-private-channel": {
+    "value": "Näin teet yksityisen kanavan MeshCoressa",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "af65007d"
   },
   "meta_title.support-reach-repeater": {
     "value": "Näin yhdistät MeshCore-toistimeen",
@@ -1601,6 +1619,54 @@
     "_seeded": "2026-10-26",
     "_source": "4b87271b"
   },
+  "projects_picks_title": {
+    "value": "Aloita tästä",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2adc964c"
+  },
+  "projects_picks_lead": {
+    "value": "Lyhyt valikoima siihen, mitä useimmat haluavat tehdä. Koko lista on alempana.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "be47126b"
+  },
+  "project_pick_start": {
+    "value": "Asenna MeshCore radioon",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "8d932a51"
+  },
+  "project_pick_app": {
+    "value": "Lähetä viestejä puhelimesta",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "ecb67bf6"
+  },
+  "project_pick_lookup": {
+    "value": "Etsi piirilevy tai verkko",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "dc0cc808"
+  },
+  "project_pick_network": {
+    "value": "Katso verkkoa",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6f3b43a5"
+  },
+  "project_pick_home": {
+    "value": "Yhdistä älykotisi",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "735d2c47"
+  },
+  "project_pick_build": {
+    "value": "Rakenna oma työkalu",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "79f33988"
+  },
   "projects_add_cta": {
     "value": "Ehdota projektia",
     "_ai": true,
@@ -2537,6 +2603,12 @@
     "_seeded": "2026-10-26",
     "_source": "c57f1887"
   },
+  "community.nl-lora-limburg.desc": {
+    "value": "Limburgin MeshCore-yhteisön sivusto. Siellä on solmukartta sekä Limburgissa käytetyt radioasetukset ja alueen rajaus (nl-li). Lisäksi siellä on uutisia kokeista, kuten 868 ja 433 MHz:n välisestä sillasta.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "96e72f1a"
+  },
   "community.nl-mesh-twente.desc": {
     "value": "Twenten mesh-harrastajien perustama Telegram-keskustelu. Myös Sallandin, Achterhoekin sekä muun Overijsselin, Drenthen ja Gelderlandin harrastajat ovat tervetulleita.",
     "_ai": true,
@@ -2554,6 +2626,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "a967038e"
+  },
+  "community.nl-stta-arnhem.desc": {
+    "value": "Radioamatöörisäätiö Arnhemissa. Puhetoistimiensa lisäksi se ylläpitää MeshCore-toistinta. Sivusto käsittelee puhetoistimia.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2b0b89b0"
   },
   "community.be-radio-actief.desc": {
     "value": "Belgialainen wiki ja Discord, jonka perustivat MeshCoren Belgiaan vuoden 2025 lopulla tuoneet radioamatöörit. Osa laajempaa radioharrastajayhteisöä.",
@@ -2656,6 +2734,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "ac280630"
+  },
+  "community.dk-meshview.desc": {
+    "value": "Tanskan MeshCore-verkon kartta ja analysaattori, hyvä aloituspaikka uusille tanskalaisille käyttäjille. Siitä on linkit tanskankielisiin oppaisiin ja yhteisöön.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "3b8ced83"
   },
   "community.se-meshat.desc": {
     "value": "Ruotsalainen kohtaamispaikka mesh-verkoille, jolla on foorumi, Discord ja Matrix-huone. Se pyörittää MeshCoren MQTT- ja karttapalveluja ja kattaa myös muita mesh-projekteja.",
@@ -3119,6 +3203,12 @@
     "_seeded": "2026-10-26",
     "_source": "b7456441"
   },
+  "map.dk-meshcom-analyzer.desc": {
+    "value": "MeshCore Analyzer meshcom.dk:n väreissä. meshcom.dk on Sønderjyllandin yhteisön mesh.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "a47bd735"
+  },
   "map.nl-cornmeister.desc": {
     "value": "MeshCore Analyzer Cornmeister.nl:n väreissä, avautuu Alankomaihin.",
     "_ai": true,
@@ -3196,6 +3286,12 @@
     "_ai": true,
     "_seeded": "2026-10-28",
     "_source": "23bca522"
+  },
+  "map.dk-meshview.desc": {
+    "value": "Tanskan MeshCore-verkon kartta ja analysaattori: solmut ja reaaliaikainen pakettiliikenne Tanskassa.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "024b04e4"
   },
   "project.meshcore-firmware.desc": {
     "value": "Virallinen MeshCore-laiteohjelmisto ja reitityskirjasto LoRa-korteille, companion-, toistin-, huonepalvelin- ja anturirooleilla.",
@@ -3328,6 +3424,12 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "5f288c67"
+  },
+  "project.mcrs.desc": {
+    "value": "Rustilla kirjoitettu toistimen laiteohjelmisto, joka toimii MeshCore-verkossa. Se käynnistyy omilla asetuksillaan ja radioarvoillaan, joten aseta paikallinen esiasetuksesi flashauksen jälkeen.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "56625268"
   },
   "project.meshcore-solo.desc": {
     "value": "Companion-laiteohjelmiston haara, joka lisää offline-GPS-navigoinnin reittipisteillä, kompassilla ja GPX-viennillä.",
@@ -3551,6 +3653,12 @@
     "_seeded": "2026-12-12",
     "_source": "18c5b4fe"
   },
+  "project.lora-bonn.desc": {
+    "value": "Kuinka pitkälle LoRa kantaa kaupungissa, mitattuna: Bonnissa 4 jäteauton anturit lähettivät LoRa-viestejä 9 kattovastaanottimelle 230 päivän ajan. Kaikki 112 000 mittausta, kartta ja analyysi ovat avoimia.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6931289c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Luettelo MeshCore-ekosysteemistä: alueelliset verkot radioasetuksineen, laitteet, laiteohjelmistoversiot ja ohjelmistot. Siinä on myös 3D-tulostettavia koteloita ja luettelo toistinkomennoista.",
     "_ai": true,
@@ -3664,6 +3772,30 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "8a371928"
+  },
+  "guides_card_hub_and_spoke_title": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "guides_card_hub_and_spoke_desc": {
+    "value": "Runkoverkko ja sen ympärillä paikalliset solut: mitä se ratkaisisi, miksi MeshCore ei vielä pysty siihen ja mikä toimii jo nyt.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "b0ccb54e"
+  },
+  "guides_card_power_cut_title": {
+    "value": "Kun sähköt ovat poikki päiviä",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "d0928dc1"
+  },
+  "guides_card_power_cut_desc": {
+    "value": "Mitä sinun kannattaa valmistella nyt, jotta voit lähettää viestejä, kun sähkö ja internet ovat poissa.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "150672ca"
   },
   "guides_card_filter_title": {
     "value": "Pakettisuodatin",
@@ -7342,6 +7474,30 @@
     "_ai": true,
     "_seeded": "2026-10-31",
     "_source": "6b6b932a"
+  },
+  "menu_guide_hub_and_spoke": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "menu_guide_hub_and_spoke_sub": {
+    "value": "Runkoverkko ja sen ympärillä soluja",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "4778fac6"
+  },
+  "menu_guide_power_cut": {
+    "value": "Sähkökatko",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "5540d772"
+  },
+  "menu_guide_power_cut_sub": {
+    "value": "Valmistaudu nyt, viestitä sähkökatkon aikana",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "09a9d05a"
   },
   "menu_guide_filter": {
     "value": "Pakettisuodatin",

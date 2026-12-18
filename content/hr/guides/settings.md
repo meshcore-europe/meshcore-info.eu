@@ -6,11 +6,11 @@ description: MeshCore radio preset po području u Europi, njegove regije te post
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2c23f83a'
-  seeded: '2026-12-13'
+  source_hash: '7fbb62e6'
+  seeded: '2026-12-18'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['eaaa40dc', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Svako područje u nastavku koristi vlastiti radijski preset ili mijenja nekoliko zadanih
@@ -26,11 +26,7 @@ naredbe. Pod svakim područjem možeš i poslati njegove postavke preko USB-a. P
 
 ## Smanji promet {#traffic}
 
-Ove postavke vrijede za svako područje. Svaki repetitor prosljeđuje svaku flood
-poruku koju čuje. Jedna tvoja poruka košta jedno odašiljanje i još po jedno za
-svaki repetitor koji je čuje. Uz duty cycle od 10% repetitor može poslati
-oko 680 paketa na sat, a taj broj dijele svi oko njega. Poruka koja putuje
-dalje nego što treba troši dio tog broja.
+Ove postavke vrijede za svako područje. Svaki repetitor prosljeđuje svaku flood poruku koju čuje. Jedna tvoja poruka troši jedno odašiljanje, plus još jedno za svaki repetitor koji je čuje. Uz radni ciklus od 10 %, repetitor smije odašiljati 360 sekundi na sat. Kratka poruka na kanalu traje oko 0,5 sekundi na presetu EU/UK (Narrow), a 0,23 sekunde na SF7 presetu poput Netherlands. Repetitor tako može proslijediti oko 650 odnosno 1.500 takvih poruka na sat, a taj broj dijele svi oko njega. Poruka koja putuje dalje nego što treba troši dio tog broja.
 
 **Šalji u najmanju regiju kojom dosežeš ljude kojima pišeš.**
 Regije su ugniježđene: država, pokrajina, lokalna grupa, svaka sa svojim kodom,

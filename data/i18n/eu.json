@@ -3,7 +3,7 @@
     "language": "eu",
     "name": "Euskara",
     "managed_by": "community",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "site_tagline": {
     "value": "Mezularitza saretik kanpo Europa osoan",
@@ -155,6 +155,18 @@
     "_seeded": "2026-11-30",
     "_source": "f3e7ef10"
   },
+  "meta_title.guides-hub-and-spoke": {
+    "value": "Hub and spoke MeshCore-n: bizkarrezurra?",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "e7b935d1"
+  },
+  "meta_title.guides-power-cut": {
+    "value": "MeshCore argindar-etenaldi luze batean: prestatu orain",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "f78aca85"
+  },
   "meta_title.guides-settings": {
     "value": "MeshCore ezarpenak eta preseta herrialdeka",
     "_ai": true,
@@ -244,6 +256,12 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "b4e9f0cd"
+  },
+  "meta_title.support-private-channel": {
+    "value": "Nola sortu kanal pribatu bat MeshCore-n",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "af65007d"
   },
   "meta_title.support-reach-repeater": {
     "value": "Nola konektatu MeshCore errepikagailu batera",
@@ -1601,6 +1619,54 @@
     "_seeded": "2026-11-02",
     "_source": "4b87271b"
   },
+  "projects_picks_title": {
+    "value": "Hasi hemen",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2adc964c"
+  },
+  "projects_picks_lead": {
+    "value": "Jende gehienak egin nahi duenerako hautaketa laburra. Zerrenda osoa behean dago.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "be47126b"
+  },
+  "project_pick_start": {
+    "value": "Jarri MeshCore irrati batean",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "8d932a51"
+  },
+  "project_pick_app": {
+    "value": "Bidali mezuak zure telefonotik",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "ecb67bf6"
+  },
+  "project_pick_lookup": {
+    "value": "Bilatu plaka edo sare bat",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "dc0cc808"
+  },
+  "project_pick_network": {
+    "value": "Ikusi sarea",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6f3b43a5"
+  },
+  "project_pick_home": {
+    "value": "Konektatu zure etxe adimenduna",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "735d2c47"
+  },
+  "project_pick_build": {
+    "value": "Eraiki zure tresna propioa",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "79f33988"
+  },
   "projects_add_cta": {
     "value": "Bidali proiektu bat",
     "_ai": true,
@@ -2537,6 +2603,12 @@
     "_seeded": "2026-11-02",
     "_source": "c57f1887"
   },
+  "community.nl-lora-limburg.desc": {
+    "value": "Limburgeko MeshCore komunitatearen gunea. Nodoen mapa, Limburgen erabiltzen diren irrati-ezarpenak eta eskualde-esparrua (nl-li) ditu. Probei buruzko berriak ere baditu, hala nola 868 eta 433 MHz arteko zubi bat.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "96e72f1a"
+  },
   "community.nl-mesh-twente.desc": {
     "value": "Twenteko mesherrek sortutako Telegram txata. Salland, Achterhoek eta Overijssel, Drenthe eta Gelderland osoko mesherrak ere ongi etorriak dira.",
     "_ai": true,
@@ -2554,6 +2626,12 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "a967038e"
+  },
+  "community.nl-stta-arnhem.desc": {
+    "value": "Arnhemeko irrati-afizionatuen fundazioa. Ahots-errepikagailuez gain, MeshCore errepikagailu bat ere badarabil. Guneak ahots-errepikagailuei buruz hitz egiten du.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2b0b89b0"
   },
   "community.be-radio-actief.desc": {
     "value": "Belgikako wikia eta Discorda, MeshCore 2025aren amaieran Belgikara ekarri zuten irrati-afizionatuek sortuak. Irrati-zaletuen komunitate zabalago baten parte dira.",
@@ -2656,6 +2734,12 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "ac280630"
+  },
+  "community.dk-meshview.desc": {
+    "value": "Danimarkako MeshCore sarearen mapa eta analizatzailea, Danimarkako erabiltzaile berrientzat hasteko leku ona. Danimarkako gidetara eta komunitatera estekatzen du.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "3b8ced83"
   },
   "community.se-meshat.desc": {
     "value": "Mesh sareetarako Suediako topagunea, foroarekin, Discordekin eta Matrix gelarekin. MeshCore MQTT eta mapa-zerbitzuak kudeatzen ditu, eta beste mesh proiektu batzuk ere lantzen ditu.",
@@ -3119,6 +3203,12 @@
     "_seeded": "2026-11-02",
     "_source": "b7456441"
   },
+  "map.dk-meshcom-analyzer.desc": {
+    "value": "MeshCore Analyzer meshcom.dk-ren koloreekin, Sønderjyllandeko komunitate-mesh sarea.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "a47bd735"
+  },
   "map.nl-cornmeister.desc": {
     "value": "MeshCore Analyzer Cornmeister.nl-ren koloreetan, Herbehereetan irekitzen dena.",
     "_ai": true,
@@ -3196,6 +3286,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "23bca522"
+  },
+  "map.dk-meshview.desc": {
+    "value": "Danimarkako MeshCore sarearen mapa eta analizatzailea: Danimarkako nodoak eta zuzeneko pakete-trafikoa.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "024b04e4"
   },
   "project.meshcore-firmware.desc": {
     "value": "MeshCore firmware ofiziala eta bideratze-liburutegia LoRa plaketarako, companion, errepikagailu, room server eta sentsore rolekin.",
@@ -3328,6 +3424,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "5f288c67"
+  },
+  "project.mcrs.desc": {
+    "value": "Rust-en idatzitako errepikagailu-firmwarea, MeshCore sarearekin bateragarria. Bere ezarpen eta irrati-balioekin abiatzen da. Beraz, ezarri zure tokiko preseta flasheatu ondoren.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "56625268"
   },
   "project.meshcore-solo.desc": {
     "value": "Companion firmware fork-a, lineaz kanpoko GPS nabigazioa gehitzen duena, bide-puntuekin, iparrorratzarekin eta GPX esportazioarekin.",
@@ -3551,6 +3653,12 @@
     "_seeded": "2026-12-13",
     "_source": "18c5b4fe"
   },
+  "project.lora-bonn.desc": {
+    "value": "LoRa-k hiri batean zenbat irixten duen, neurtuta: Bonngo 4 zabor-kamioitako sentsoreek LoRa mezuak bidali zizkieten teilatuetako 9 hargailuri 230 egunez. 112.000 neurketak, mapa eta analisia irekiak dira.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6931289c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "MeshCore ekosistemaren katalogoa: eskualdeko sareak beren irrati-ezarpenekin, gailuak, firmware bertsioak eta softwarea. 3Dn inprima daitezkeen kaxak eta errepikagailu-komandoen zerrenda ere baditu.",
     "_ai": true,
@@ -3664,6 +3772,30 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "8a371928"
+  },
+  "guides_card_hub_and_spoke_title": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "guides_card_hub_and_spoke_desc": {
+    "value": "Bizkarrezur bat tokiko gelaxkekin inguruan: zer konponduko lukeen, zergatik MeshCore-k ezin duen oraindik egin, eta zerk funtzionatzen duen gaur.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "b0ccb54e"
+  },
+  "guides_card_power_cut_title": {
+    "value": "Argindarrik gabe egunetan zehar",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "d0928dc1"
+  },
+  "guides_card_power_cut_desc": {
+    "value": "Zer prestatu orain, argindarra eta internet joan arren mezuak bidaltzen jarraitu ahal izateko.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "150672ca"
   },
   "guides_card_filter_title": {
     "value": "Pakete-iragazkia",
@@ -7342,6 +7474,30 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "6b6b932a"
+  },
+  "menu_guide_hub_and_spoke": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "menu_guide_hub_and_spoke_sub": {
+    "value": "Bizkarrezur bat gelaxkekin inguruan",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "4778fac6"
+  },
+  "menu_guide_power_cut": {
+    "value": "Argindar-etenaldia",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "5540d772"
+  },
+  "menu_guide_power_cut_sub": {
+    "value": "Prestatu orain, bidali mezuak argindarrik ez dagoenean",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "09a9d05a"
   },
   "menu_guide_filter": {
     "value": "Pakete-iragazkia",

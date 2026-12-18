@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-13'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 MeshCore é software libre para pequenas radios LoRa. LoRa é unha técnica de radio
@@ -148,30 +148,31 @@ entre si. Algúns países e rexións usan unha variante: o teu
 
 ## Para que o usa a xente {#uses}
 
-- Manterte en contacto en camiñadas, no mar e en festivais onde a rede móbil
+- Manter o contacto en camiñadas, no mar e en festivais onde a rede móbil
   está saturada ou non existe. Isto tamén funciona
   [sen repetidor](/guides/without-a-repeater/).
-- Unha canle de reserva para a familia ou a veciñanza cando fallan a luz ou as redes
-  móbiles. O 28 de abril de 2025, España e Portugal quedaron sen luz, nalgúns sitios
-  ata 20 horas.
+- Unha canle de reserva para a familia ou a veciñanza cando falla a luz ou a rede
+  móbil. O 28 de abril de 2025, España e Portugal quedaron sen luz, nalgúns sitios
+  ata 20 horas. [Cando non hai luz durante días](/guides/power-cut/)
+  mostra o que tes que preparar antes de que pase.
 - Unha reserva para as autoridades locais cando fallan as súas redes habituais. En
-  Amsterdam, [Waag e o concello](https://waag.org/en/project/nodenet/)
+  Ámsterdam, [Waag e o concello](https://waag.org/en/project/nodenet/)
   probárono de decembro de 2025 a maio de 2026, con 30 nodos MeshCore que
-  os veciños tiñan na casa.
+  a veciñanza tiña na casa.
   En Drenthe, a [rexión de seguridade e 2 empresas](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) puxeron un
   repetidor na torre de televisión de Hoogersmilde para probalo.
-- Conversas locais en radios que a propia xente ten.
+- Chat local en radios que son da propia xente.
 - Manter en contacto un equipo de busca e salvamento onde non hai rede móbil.
-  MeshCore SAR, unha app da comunidade en [Proxectos](/projects/), engade mapas e
+  MeshCore SAR, unha app da comunidade que está en [Proxectos](/projects/), engade mapas e
   posicións compartidas.
-- Comprobar un sitio afastado desde a casa. Os repetidores e os nodos sensores informan
-  da tensión da súa batería e doutras medicións cando llelo pides.
+- Comprobar un lugar afastado desde a casa. Os repetidores e os nodos sensores informan
+  da tensión da batería e doutras medidas cando llelas pides.
 - Vixiar un sensor. Un nodo sensor leva o firmware de MeshCore para medir
-  cousas. Garda un historial da tensión da súa batería. Inicia sesión como admin e
-  avísate cando a batería está baixa. Os avisos para outras medicións engádelos ti
+  cousas. Garda un historial da tensión da súa batería. Se inicias sesión como admin,
+  avísate cando a batería está baixa. Os avisos para outras medidas engádelos ti
   co teu propio código.
-- Accionar algo a distancia, como unha bomba. Iso engádelo ti ao firmware do sensor
-  co teu propio código.
+- Acender ou apagar algo lonxe, como unha bomba. Iso engádelo ti ao firmware
+  do sensor co teu propio código.
 - Experimentar con radio, antenas, enerxía solar e software de código aberto.
 
 Algunhas autoridades están a construír ou a probar un sistema de reserva baseado en MeshCore. Revisamos

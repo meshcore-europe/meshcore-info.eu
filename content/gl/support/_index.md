@@ -5,11 +5,11 @@ description: 'Resolve os problemas habituais de MeshCore e fai as tarefas do dí
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ca005e52'
-  seeded: '2026-12-13'
+  source_hash: '76b7f58d'
+  seeded: '2026-12-18'
   fields: {title: 'b79cac92', lead: '433f9eaf', description: 'b6b631f3'}
-  sections: ['e3b0c442', '214f699e', '26a8b7ef', '691f120e']
-  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', '171f6b64', 'b10034a7', '654f33ff']
+  sections: ['e3b0c442', '214f699e', 'd6fd8f4a', '691f120e']
+  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', 'e6c714c3', 'b10034a7', '654f33ff']
 ---
 
 ## Resolver un problema {#problems}
@@ -35,12 +35,14 @@ que permite comprobala.
 
 Cada tarefa leva uns poucos pasos, a maioría na app.
 
-- [Engadir un contacto](/support/add-contact/): a partir dun anuncio ou cun código QR.
-- [Enviar unha mensaxe privada](/support/private-message/): a un contacto, cifrada
+- [Engadir un contacto](/support/add-contact/): desde un anuncio ou cun código QR.
+- [Enviar unha mensaxe privada](/support/private-message/): a un só contacto, cifrada
   de extremo a extremo.
+- [Crear unha canle privada](/support/private-channel/): un chat de grupo que só
+  pode ler quen ten a súa chave.
 - [Conectar cun repetidor](/support/reach-repeater/): inicia sesión a través da malla e comproba
   que responde.
-- [Xestionar un repetidor](/support/manage-repeater/): cambia a súa configuración por
+- [Xestionar un repetidor](/support/manage-repeater/): cambia os seus axustes por
   radio.
 - [Cambiar a túa chave](/support/change-key/): un novo prefixo para un repetidor, ou a
   identidade do teu companion nunha placa nova.

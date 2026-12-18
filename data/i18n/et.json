@@ -3,7 +3,7 @@
     "language": "et",
     "name": "Eesti",
     "managed_by": "community",
-    "updated": "2026-12-12"
+    "updated": "2026-12-18"
   },
   "site_tagline": {
     "value": "Võrguväline sõnumside kogu Euroopas",
@@ -155,6 +155,18 @@
     "_seeded": "2026-11-30",
     "_source": "f3e7ef10"
   },
+  "meta_title.guides-hub-and-spoke": {
+    "value": "Hub and spoke MeshCore'is: selgroog?",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "e7b935d1"
+  },
+  "meta_title.guides-power-cut": {
+    "value": "MeshCore pika elektrikatkestuse ajal: valmistu kohe",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "f78aca85"
+  },
   "meta_title.guides-settings": {
     "value": "MeshCore'i seaded ja eelseadistus riigiti",
     "_ai": true,
@@ -244,6 +256,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "b4e9f0cd"
+  },
+  "meta_title.support-private-channel": {
+    "value": "Kuidas teha MeshCore'is privaatne kanal",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "af65007d"
   },
   "meta_title.support-reach-repeater": {
     "value": "Kuidas ühenduda MeshCore'i repiiteriga",
@@ -1601,6 +1619,54 @@
     "_seeded": "2026-11-02",
     "_source": "4b87271b"
   },
+  "projects_picks_title": {
+    "value": "Alusta siit",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2adc964c"
+  },
+  "projects_picks_lead": {
+    "value": "Lühike valik selle jaoks, mida enamik tahab teha. Täielik loend on allpool.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "be47126b"
+  },
+  "project_pick_start": {
+    "value": "Pane MeshCore raadiosse",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "8d932a51"
+  },
+  "project_pick_app": {
+    "value": "Saada sõnumeid telefonist",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "ecb67bf6"
+  },
+  "project_pick_lookup": {
+    "value": "Otsi plaati või võrku",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "dc0cc808"
+  },
+  "project_pick_network": {
+    "value": "Vaata võrku",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6f3b43a5"
+  },
+  "project_pick_home": {
+    "value": "Ühenda oma tark kodu",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "735d2c47"
+  },
+  "project_pick_build": {
+    "value": "Ehita oma tööriist",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "79f33988"
+  },
   "projects_add_cta": {
     "value": "Esita projekt",
     "_ai": true,
@@ -2537,6 +2603,12 @@
     "_seeded": "2026-11-02",
     "_source": "c57f1887"
   },
+  "community.nl-lora-limburg.desc": {
+    "value": "Limburgi MeshCore'i kogukonna sait. Seal on sõlmede kaart, Limburgis kasutatavad raadioseaded ja piirkonna ulatus (nl-li). Lisaks leiad uudiseid katsetest, näiteks sillast 868 ja 433 MHz vahel.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "96e72f1a"
+  },
   "community.nl-mesh-twente.desc": {
     "value": "Telegrami vestlus, mille alustasid Twente võrgukasutajad. Oodatud on ka võrgukasutajad Sallandist, Achterhoekist ning mujalt Overijsselist, Drenthest ja Gelderlandist.",
     "_ai": true,
@@ -2554,6 +2626,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "a967038e"
+  },
+  "community.nl-stta-arnhem.desc": {
+    "value": "Raadioamatööride sihtasutus Arnhemis. Lisaks oma kõnerepiitritele haldab see ka MeshCore'i repiitrit. Sait räägib kõnerepiitritest.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2b0b89b0"
   },
   "community.be-radio-actief.desc": {
     "value": "Belgia viki ja Discord, mille alustasid raadioamatöörid, kes tõid MeshCore'i Belgiasse 2025. aasta lõpus. See on osa laiemast raadiohobi kogukonnast.",
@@ -2656,6 +2734,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "ac280630"
+  },
+  "community.dk-meshview.desc": {
+    "value": "Taani MeshCore'i võrgukaart ja analüsaator, hea koht alustamiseks uutele Taani kasutajatele. See viitab Taani juhenditele ja kogukonnale.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "3b8ced83"
   },
   "community.se-meshat.desc": {
     "value": "Rootsi kohtumispaik võrgunduse teemal foorumi, Discord-i ja Matrixi toaga. See haldab MeshCore'i MQTT ja kaarditeenuseid ning käsitleb ka teisi võrguprojekte.",
@@ -3119,6 +3203,12 @@
     "_seeded": "2026-11-02",
     "_source": "b7456441"
   },
+  "map.dk-meshcom-analyzer.desc": {
+    "value": "MeshCore Analyzer meshcom.dk värvides. meshcom.dk on Sønderjyllandi kogukonnavõrk.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "a47bd735"
+  },
   "map.nl-cornmeister.desc": {
     "value": "MeshCore Analyzer Cornmeister.nl värvides, avaneb Hollandi vaatega.",
     "_ai": true,
@@ -3196,6 +3286,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "23bca522"
+  },
+  "map.dk-meshview.desc": {
+    "value": "Taani MeshCore'i võrgukaart ja analüsaator: sõlmed ja reaalajas pakettliiklus Taanis.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "024b04e4"
   },
   "project.meshcore-firmware.desc": {
     "value": "Ametlik MeshCore'i püsivara ja marsruutimise teek LoRa plaatidele, rollidega companion, repiiter, room server ja andur.",
@@ -3328,6 +3424,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "5f288c67"
+  },
+  "project.mcrs.desc": {
+    "value": "Rustis kirjutatud repiitri püsivara, mis töötab MeshCore'i võrgus. See käivitub oma seadete ja raadioväärtustega, nii et määra pärast välgutamist oma kohalik eelseadistus.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "56625268"
   },
   "project.meshcore-solo.desc": {
     "value": "Companion-püsivara haru, mis lisab võrguühenduseta GPS-navigeerimise teekonnapunktidega, kompassi ja GPX-ekspordi.",
@@ -3551,6 +3653,12 @@
     "_seeded": "2026-12-12",
     "_source": "18c5b4fe"
   },
+  "project.lora-bonn.desc": {
+    "value": "Kui kaugele LoRa linnas ulatub, mõõdetuna: Bonnis saatsid andurid 4 prügiautol 230 päeva jooksul LoRa sõnumeid 9 katusel asuvale vastuvõtjale. 112 000 mõõtmist, kaart ja analüüs on avatud.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6931289c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "MeshCore'i ökosüsteemi kataloog: piirkondlikud võrgud koos raadioseadetega, seadmed, püsivara versioonid ja tarkvara. Seal on ka 3D-prinditavad korpused ja repiiteri käskude loend.",
     "_ai": true,
@@ -3664,6 +3772,30 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "8a371928"
+  },
+  "guides_card_hub_and_spoke_title": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "guides_card_hub_and_spoke_desc": {
+    "value": "Selgroog koos ümbritsevate kohalike rakkudega: mida see lahendaks, miks MeshCore seda veel ei suuda ja mis töötab juba täna.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "b0ccb54e"
+  },
+  "guides_card_power_cut_title": {
+    "value": "Kui elekter on päevi ära",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "d0928dc1"
+  },
+  "guides_card_power_cut_desc": {
+    "value": "Mida praegu seadistada, et saaksid sõnumeid saata ka siis, kui elekter ja internet on kadunud.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "150672ca"
   },
   "guides_card_filter_title": {
     "value": "Pakettide filter",
@@ -7342,6 +7474,30 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "6b6b932a"
+  },
+  "menu_guide_hub_and_spoke": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "menu_guide_hub_and_spoke_sub": {
+    "value": "Selgroog ja seda ümbritsevad rakud",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "4778fac6"
+  },
+  "menu_guide_power_cut": {
+    "value": "Elektrikatkestus",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "5540d772"
+  },
+  "menu_guide_power_cut_sub": {
+    "value": "Valmistu kohe, saada sõnumeid elektrikatkestuse ajal",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "09a9d05a"
   },
   "menu_guide_filter": {
     "value": "Pakettfilter",

@@ -6,11 +6,11 @@ description: MeshCore radijo profilis pagal sritį Europoje, jos regionai ir ret
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2c23f83a'
-  seeded: '2026-12-12'
+  source_hash: '7fbb62e6'
+  seeded: '2026-12-18'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['eaaa40dc', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Kiekviena toliau nurodyta vietovė naudoja savo radijo profilį arba keičia kelis numatytuosius MeshCore nustatymus. Visa, kas nenurodyta, lieka kaip numatyta, tad keiti tik tai, ką pakeitė tavo vietovė. Retransliatorius perduoda žinutes toliau visiems. Kompanionas yra mazgas, iš kurio siunti žinutes: jis susietas su tavo telefonu ar nešiojamuoju kompiuteriu per Bluetooth arba USB arba turi savo ekraną.
@@ -22,7 +22,7 @@ Ten pat rasi [teisinius apribojimus](/repeater-guide/#legal) 868 MHz dažnyje.
 
 ## Mažink radijo srautą {#traffic}
 
-Šie nustatymai galioja visoms vietovėms. Kiekvienas retransliatorius perduoda toliau kiekvieną išgirstą flood žinutę. Viena tavo žinutė kainuoja vieną siuntimą ir dar po vieną kiekvienam ją išgirdusiam retransliatoriui. Esant 10 % darbo ciklui, retransliatorius per valandą gali išsiųsti apie 680 paketų, o šiuo skaičiumi dalijasi visi aplink jį. Žinutė, nukeliaujanti toliau nei reikia, sunaudoja dalį šių paketų.
+Šie nustatymai galioja visoms vietovėms. Kiekvienas retransliatorius perduoda toliau kiekvieną išgirstą flood žinutę. Viena tavo žinutė kainuoja vieną perdavimą ir dar po vieną už kiekvieną ją išgirdusį retransliatorių. Esant 10 % darbo ciklo ribai, retransliatorius gali siųsti 360 sekundžių per valandą. Trumpa kanalo žinutė užtrunka apie 0,5 sekundės su EU/UK (Narrow) profiliu ir 0,23 sekundės su SF7 profiliu, pavyzdžiui, Netherlands. Tada retransliatorius per valandą gali perduoti apie 650 arba 1 500 tokių žinučių, o šį kiekį dalijasi visi aplink jį. Žinutė, nukeliavusi toliau nei reikia, suvartoja dalį šio kiekio.
 
 **Siųsk į mažiausią regioną, kuris pasiekia žmones, kuriems rašai.**
 Regionai įeina vienas į kitą: šalis, provincija, vietos grupė. Kiekvienas turi savo

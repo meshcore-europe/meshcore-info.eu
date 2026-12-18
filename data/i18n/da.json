@@ -3,7 +3,7 @@
     "language": "da",
     "name": "Dansk",
     "managed_by": "community",
-    "updated": "2026-12-12"
+    "updated": "2026-12-18"
   },
   "site_tagline": {
     "value": "Beskeder uden net i hele Europa",
@@ -155,6 +155,18 @@
     "_seeded": "2026-11-30",
     "_source": "f3e7ef10"
   },
+  "meta_title.guides-hub-and-spoke": {
+    "value": "Hub and spoke i MeshCore: et backbone?",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "e7b935d1"
+  },
+  "meta_title.guides-power-cut": {
+    "value": "MeshCore under en lang strømafbrydelse: forbered dig nu",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "f78aca85"
+  },
   "meta_title.guides-settings": {
     "value": "MeshCore-indstillinger og forudindstilling pr. land",
     "_ai": true,
@@ -244,6 +256,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "b4e9f0cd"
+  },
+  "meta_title.support-private-channel": {
+    "value": "Sådan laver du en privat kanal i MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "af65007d"
   },
   "meta_title.support-reach-repeater": {
     "value": "Sådan forbinder du til en MeshCore-repeater",
@@ -1601,6 +1619,54 @@
     "_seeded": "2026-10-26",
     "_source": "4b87271b"
   },
+  "projects_picks_title": {
+    "value": "Start her",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2adc964c"
+  },
+  "projects_picks_lead": {
+    "value": "Et kort udvalg til det, de fleste vil gøre. Den fulde liste står nedenfor.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "be47126b"
+  },
+  "project_pick_start": {
+    "value": "Læg MeshCore på en radio",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "8d932a51"
+  },
+  "project_pick_app": {
+    "value": "Send beskeder fra din telefon",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "ecb67bf6"
+  },
+  "project_pick_lookup": {
+    "value": "Slå et board eller et netværk op",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "dc0cc808"
+  },
+  "project_pick_network": {
+    "value": "Se netværket",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6f3b43a5"
+  },
+  "project_pick_home": {
+    "value": "Forbind dit smarthjem",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "735d2c47"
+  },
+  "project_pick_build": {
+    "value": "Byg dit eget værktøj",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "79f33988"
+  },
   "projects_add_cta": {
     "value": "Indsend et projekt",
     "_ai": true,
@@ -2537,6 +2603,12 @@
     "_seeded": "2026-10-26",
     "_source": "c57f1887"
   },
+  "community.nl-lora-limburg.desc": {
+    "value": "Side for MeshCore-fællesskabet i Limburg. Den har et kort over noder, radioindstillingerne og region-scope (nl-li), der bruges i Limburg. Du finder også nyt om tests, fx en bro mellem 868 og 433 MHz.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "96e72f1a"
+  },
   "community.nl-mesh-twente.desc": {
     "value": "Telegram-chat startet af meshere i Twente. Meshere fra Salland, Achterhoek og resten af Overijssel, Drenthe og Gelderland er også velkomne.",
     "_ai": true,
@@ -2554,6 +2626,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "a967038e"
+  },
+  "community.nl-stta-arnhem.desc": {
+    "value": "Radioamatørforening i Arnhem. Ud over sine tale-repeatere driver den en MeshCore-repeater. Siden handler om tale-repeaterne.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2b0b89b0"
   },
   "community.be-radio-actief.desc": {
     "value": "Belgisk wiki og Discord, startet af radioamatører, der bragte MeshCore til Belgien i slutningen af 2025. Del af et bredere radiohobby-fællesskab.",
@@ -2656,6 +2734,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "ac280630"
+  },
+  "community.dk-meshview.desc": {
+    "value": "Det danske MeshCore-netværkskort og -analyseværktøj, et godt sted at starte som ny dansk bruger. Det linker til danske guides og fællesskabet.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "3b8ced83"
   },
   "community.se-meshat.desc": {
     "value": "Svensk mødested for mesh-netværk, med forum, Discord og et Matrix-rum. Det driver MeshCore-MQTT- og korttjenester og dækker også andre mesh-projekter.",
@@ -3119,6 +3203,12 @@
     "_seeded": "2026-10-26",
     "_source": "b7456441"
   },
+  "map.dk-meshcom-analyzer.desc": {
+    "value": "MeshCore Analyzer i farverne fra meshcom.dk, Sønderjyllands fællesskabs-mesh.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "a47bd735"
+  },
   "map.nl-cornmeister.desc": {
     "value": "MeshCore Analyzer i Cornmeister.nl's farver, der åbner på Nederlandene.",
     "_ai": true,
@@ -3196,6 +3286,12 @@
     "_ai": true,
     "_seeded": "2026-10-28",
     "_source": "23bca522"
+  },
+  "map.dk-meshview.desc": {
+    "value": "Det danske MeshCore-netværkskort og -analyseværktøj: noder og pakketrafik live i Danmark.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "024b04e4"
   },
   "project.meshcore-firmware.desc": {
     "value": "Den officielle MeshCore-firmware og routing-bibliotek til LoRa-boards, med rollerne companion, repeater, room server og sensor.",
@@ -3328,6 +3424,12 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "5f288c67"
+  },
+  "project.mcrs.desc": {
+    "value": "Repeater-firmware skrevet i Rust, der virker med MeshCore-netværket. Den starter med sine egne indstillinger og radioværdier. Vælg derfor din lokale forudindstilling, når du har flashet.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "56625268"
   },
   "project.meshcore-solo.desc": {
     "value": "Companion-firmware-fork, der tilføjer offline GPS-navigation med waypoints, et kompas og GPX-eksport.",
@@ -3551,6 +3653,12 @@
     "_seeded": "2026-12-12",
     "_source": "18c5b4fe"
   },
+  "project.lora-bonn.desc": {
+    "value": "Hvor langt LoRa når i en by, målt: sensorer på 4 skraldebiler i Bonn sendte LoRa-beskeder til 9 modtagere på tage i 230 dage. De 112.000 målinger, kortet og analysen er åbne.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6931289c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Et katalog over MeshCore-økosystemet: regionale netværk med deres radioindstillinger, enheder, firmware-builds og software. Det har også 3D-printbare kabinetter og en liste over repeater-kommandoer.",
     "_ai": true,
@@ -3664,6 +3772,30 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "8a371928"
+  },
+  "guides_card_hub_and_spoke_title": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "guides_card_hub_and_spoke_desc": {
+    "value": "Et backbone med lokale celler omkring: hvad det ville løse, hvorfor MeshCore ikke kan det endnu, og hvad der virker i dag.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "b0ccb54e"
+  },
+  "guides_card_power_cut_title": {
+    "value": "Når strømmen er væk i flere dage",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "d0928dc1"
+  },
+  "guides_card_power_cut_desc": {
+    "value": "Hvad du skal sætte op nu, så du stadig kan sende beskeder, når strøm og internet er væk.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "150672ca"
   },
   "guides_card_filter_title": {
     "value": "Pakkefilter",
@@ -7342,6 +7474,30 @@
     "_ai": true,
     "_seeded": "2026-10-31",
     "_source": "6b6b932a"
+  },
+  "menu_guide_hub_and_spoke": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "menu_guide_hub_and_spoke_sub": {
+    "value": "Et backbone med celler omkring",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "4778fac6"
+  },
+  "menu_guide_power_cut": {
+    "value": "Strømafbrydelse",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "5540d772"
+  },
+  "menu_guide_power_cut_sub": {
+    "value": "Forbered dig nu, send beskeder når strømmen er væk",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "09a9d05a"
   },
   "menu_guide_filter": {
     "value": "Pakkefilter",

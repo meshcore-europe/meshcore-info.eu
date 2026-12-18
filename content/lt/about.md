@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-12'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 MeshCore yra nemokama programinė įranga mažiems LoRa radijo įrenginiams. LoRa yra radijo technologija,
@@ -119,31 +119,31 @@ Visi vienos vietovės žmonės naudoja tą patį profilį, kitaip jų radijo įr
 
 ## Kam žmonės jį naudoja {#uses}
 
-- Ryšiui palaikyti žygiuose, jūroje ir festivaliuose, kur mobiliojo ryšio tinklas
+- Bendrauti žygiuose, jūroje ir festivaliuose, kur mobilusis ryšys
   perkrautas arba jo nėra. Tai veikia ir
   [be retransliatoriaus](/guides/without-a-repeater/).
-- Atsarginiam kanalui šeimai ar kaimynams, kai dingsta elektra arba mobilusis ryšys.
+- Atsarginis kanalas šeimai ar kaimynams, kai dingsta elektra arba mobilusis ryšys.
   2025 m. balandžio 28 d. Ispanijoje ir Portugalijoje dingo elektra, kai kur
-  net iki 20 valandų.
-- Atsarginiam ryšiui vietos valdžiai, kai sutrinka jos įprasti tinklai.
+  iki 20 valandų. Puslapis [Kai elektros nėra kelias dienas](/guides/power-cut/)
+  parodo, ką paruošti iš anksto.
+- Atsarginis ryšys vietos valdžiai, kai sutrinka jos įprasti tinklai.
   Amsterdame [Waag ir miestas](https://waag.org/en/project/nodenet/)
-  tai išbandė nuo 2025 m. gruodžio iki 2026 m. gegužės su 30 MeshCore mazgų,
+  nuo 2025 m. gruodžio iki 2026 m. gegužės tai išbandė naudodami 30 MeshCore mazgų,
   kuriuos gyventojai laikė namuose.
-  Drentėje [saugumo regionas ir 2 įmonės](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/)
-  pastatė retransliatorių ant Hogersmildės televizijos bokšto, kad tai išbandytų.
-- Vietiniams pokalbiams per radijo stoteles, kurios priklauso patiems žmonėms.
-- Paieškos ir gelbėjimo komandos ryšiui ten, kur nėra mobiliojo ryšio tinklo.
+  Drentėje [saugos regionas ir 2 įmonės](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/)
+  bandymui įrengė retransliatorių ant Hogersmildės televizijos bokšto.
+- Vietiniai pokalbiai per radijo įrenginius, kuriuos žmonės turi patys.
+- Palaikyti paieškos ir gelbėjimo komandos ryšį ten, kur nėra mobiliojo ryšio.
   MeshCore SAR, bendruomenės programėlė iš [Projektų](/projects/), prideda žemėlapius
   ir bendrinamas buvimo vietas.
-- Nutolusios vietos patikrinimui iš namų. Retransliatoriai ir jutiklių mazgai praneša
-  savo baterijos įtampą ir kitus rodmenis, kai jų paprašai.
-- Jutiklio stebėjimui. Jutiklio mazge veikia MeshCore matavimų programinė įranga.
-  Jis saugo savo baterijos įtampos istoriją. Prisijungęs kaip administratorius,
-  gausi įspėjimą, kai baterija senka. Įspėjimus kitiems rodmenims pridedi
-  savo kodu.
-- Ko nors toli esančio, pavyzdžiui, siurblio, įjungimui ir išjungimui. Tai pridedi
-  prie jutiklio programinės įrangos savo kodu.
-- Eksperimentams su radiju, antenomis, saulės energija ir atvirojo kodo programine įranga.
+- Iš namų tikrinti nutolusią vietą. Retransliatoriai ir jutiklių mazgai praneša
+  savo baterijos įtampą ir kitus rodmenis, kai jų paklausi.
+- Stebėti jutiklį. Jutiklio mazge veikia MeshCore matavimų programinė įranga.
+  Mazgas saugo baterijos įtampos istoriją. Prisijunk kaip administratorius, ir jis
+  įspės tave, kai baterija išsikraus. Įspėjimus apie kitus rodmenis pridedi savo kodu.
+- Nuotoliniu būdu įjungti ar išjungti ką nors, pavyzdžiui, siurblį. Šią funkciją savo kodu
+  pridedi prie jutiklio programinės įrangos.
+- Eksperimentuoti su radijo ryšiu, antenomis, saulės energija ir atvirojo kodo programine įranga.
 
 Kai kurios valdžios institucijos kuria arba bando atsarginį ryšį MeshCore pagrindu. Šiuos pavyzdžius patikrinome 2026 m. lapkritį.
 

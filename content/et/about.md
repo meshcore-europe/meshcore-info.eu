@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-12'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 MeshCore on tasuta tarkvara väikestele LoRa raadiotele. LoRa on raadiotehnika,
@@ -117,29 +117,30 @@ Kõik ühe piirkonna inimesed kasutavad sama eelseadistust, muidu ei kuule nende
 
 ## Milleks inimesed seda kasutavad {#uses}
 
-- Ühenduse hoidmine matkadel, merel ja festivalidel, kus mobiilsidevõrk
+- Ühenduse hoidmine matkadel, merel ja festivalidel, kus mobiilivõrk
   on ülekoormatud või puudub. See toimib ka
   [ilma repiiterita](/guides/without-a-repeater/).
-- Varukanal perele või naabritele, kui elekter või mobiilsidevõrgud
-  katkevad. 28. aprillil 2025 jäid Hispaania ja Portugal elektrita, kohati
-  kuni 20 tunniks.
-- Varuvõimalus kohalikele omavalitsustele, kui nende tavapärased võrgud katkevad.
-  Amsterdamis katsetasid seda [Waag ja linn](https://waag.org/en/project/nodenet/)
-  2025. aasta detsembrist 2026. aasta maini 30 MeshCore'i sõlmega, mida
-  elanikud kodus hoidsid.
-  Drenthes panid [ohutuspiirkond ja 2 ettevõtet](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/)
-  katsetamiseks repiiteri Hoogersmilde telemastile.
-- Kohalik vestlus raadiotega, mis kuuluvad inimestele endile.
-- Otsingu- ja päästemeeskonna ühenduse hoidmine seal, kus mobiilsidevõrku pole.
-  MeshCore SAR, kogukonna rakendus lehel [Projektid](/projects/), lisab
-  kaardid ja jagatud asukohad.
-- Kauge koha kontrollimine kodust. Repiiterid ja andurisõlmed saadavad
-  oma aku pinge ja muud näidud, kui neilt küsid.
+- Varukanal perele või naabritele, kui elekter või mobiilivõrgud
+  kaovad. 28. aprillil 2025 kadus Hispaanias ja Portugalis elekter, kohati
+  kuni 20 tunniks. Juhend [Kui elektrit pole päevi](/guides/power-cut/)
+  näitab, mida enne seda seadistada.
+- Varulahendus kohalikele omavalitsustele, kui nende tavalised võrgud ei tööta.
+  Amsterdamis testisid [Waag ja linn](https://waag.org/en/project/nodenet/)
+  seda 2025. aasta detsembrist 2026. aasta maini 30 MeshCore'i sõlmega,
+  mida elanikud kodus hoidsid.
+  Drenthes panid [päästepiirkond ja 2 ettevõtet](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/)
+  testimiseks repiiteri Hoogersmilde telemastile.
+- Kohalik vestlus inimeste omaenda raadiotega.
+- Otsingu- ja päästemeeskonna ühenduse hoidmine seal, kus mobiilivõrku pole.
+  MeshCore SAR, kogukonna rakendus lehelt [Projektid](/projects/), lisab kaardid
+  ja jagatud asukohad.
+- Kauge paiga kontrollimine kodust. Repiiterid ja andurisõlmed teatavad sinu
+  küsimise peale oma aku pinge ja muud näidud.
 - Anduri jälgimine. Andurisõlmes töötab MeshCore'i mõõtmiseks mõeldud püsivara.
-  See säilitab oma aku pinge ajalugu. Logi administraatorina sisse ja see
-  hoiatab sind, kui aku hakkab tühjaks saama. Teiste näitude hoiatused
+  See säilitab oma aku pinge ajaloo. Logi sisse administraatorina
+  ja see hoiatab sind, kui aku on tühjenemas. Hoiatused teiste näitude kohta
   lisad oma koodiga.
-- Millegi lülitamine kaugelt, näiteks pumba. Selle lisad andurisõlme
+- Millegi lülitamine kaugelt, näiteks pumba. Selle lisad anduri
   püsivarasse oma koodiga.
 - Katsetamine raadio, antennide, päikeseenergia ja avatud lähtekoodiga tarkvaraga.
 

@@ -6,11 +6,11 @@ description: MeshCore-radioforudindstillingen for hvert område i Europa, dets r
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2c23f83a'
-  seeded: '2026-12-12'
+  source_hash: '7fbb62e6'
+  seeded: '2026-12-18'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['eaaa40dc', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Hvert område nedenfor bruger sin egen radioforudindstilling eller ændrer nogle af MeshCores
@@ -27,7 +27,14 @@ på 868 MHz.
 
 ## Hold trafikken nede {#traffic}
 
-Disse indstillinger gælder for alle områder. Hver repeater sender hver flood-besked, den hører, videre. Én besked fra dig koster én udsendelse plus én for hver repeater, der hører den. Med en duty cycle på 10% kan en repeater sende omkring 680 pakker i timen, og alle omkring den deler det antal. En besked, der når længere ud end nødvendigt, bruger en del af det.
+Disse indstillinger gælder for alle områder. Hver repeater sender hver flood-besked,
+den hører, videre. Én besked fra dig koster én udsendelse plus én for
+hver repeater, der hører den. Med en duty cycle på 10 % må en repeater sende
+i 360 sekunder i timen. En kort kanalbesked tager omkring 0,5
+sekunder med forudindstillingen EU/UK (Narrow) og 0,23 sekunder med en SF7-forudindstilling
+som Netherlands. En repeater kan altså sende omkring 650 eller 1.500 af dem videre i
+timen, og alle i nærheden af den deler det antal. En besked, der når
+længere ud end nødvendigt, bruger noget af det op.
 
 **Send til den mindste region, der når dem, du skriver til.**
 Regioner ligger inden i hinanden: et land, en provins, en lokal gruppe. Hver

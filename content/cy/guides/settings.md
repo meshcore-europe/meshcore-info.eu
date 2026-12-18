@@ -6,11 +6,11 @@ description: Rhagosodiad radio MeshCore fesul ardal yn Ewrop, ei rhanbarthau, a'
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2c23f83a'
-  seeded: '2026-12-13'
+  source_hash: '7fbb62e6'
+  seeded: '2026-12-18'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['eaaa40dc', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Mae pob ardal isod yn defnyddio ei rhagosodiad radio ei hun, neu'n newid rhai o
@@ -27,11 +27,14 @@ a gweld y [terfynau cyfreithiol](/repeater-guide/#legal) ar 868 MHz.
 
 ## Cadw'r traffig yn isel {#traffic}
 
-Mae'r gosodiadau hyn yn berthnasol i bob ardal. Mae pob ailadroddydd yn anfon ymlaen
-bob neges gorlif a glyw. Mae un neges gennyt ti'n costio un trosglwyddiad,
-ac un arall i bob ailadroddydd sy'n ei chlywed. O dan y cylch dyletswydd 10%,
-gall ailadroddydd anfon tua 680 pecyn yr awr. Mae pawb o'i gwmpas yn rhannu'r nifer
-hwnnw. Mae neges sy'n teithio'n bellach nag sydd raid yn defnyddio rhan ohono.
+Mae'r gosodiadau hyn yn berthnasol i bob ardal. Mae pob ailadroddydd yn anfon
+ymlaen bob neges gorlif mae'n ei chlywed. Un trosglwyddiad yw cost un neges gen ti,
+ac un arall am bob ailadroddydd sy'n ei chlywed. O dan y cylch gwaith 10%, caiff
+ailadroddydd drosglwyddo am 360 eiliad yr awr. Mae neges sianel fer yn cymryd tua 0.5
+eiliad ar y rhagosodiad EU/UK (Narrow). Ar ragosodiad SF7 fel Netherlands, mae'n cymryd
+0.23 eiliad. Felly gall ailadroddydd anfon tua 650 neu 1,500 ohonyn nhw bob awr,
+ac mae pawb o'i gwmpas yn rhannu'r nifer hwnnw. Mae neges sy'n teithio ymhellach nag
+sydd raid yn defnyddio rhan ohono.
 
 **Anfona at y rhanbarth lleiaf sy'n cyrraedd y bobl rwyt ti'n ysgrifennu atyn nhw.**
 Mae rhanbarthau'n ffitio o fewn ei gilydd: gwlad, talaith, grŵp lleol, pob un â'i

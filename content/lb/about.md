@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-13'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 MeshCore ass gratis Software fir kleng LoRa-Radioen. LoRa ass eng Radiotechnik,
@@ -123,30 +123,31 @@ Jiddereen an enger Regioun benotzt de selwechte Preset, soss kënnen d'Radioe se
 
 ## Wofir d'Leit et benotzen {#uses}
 
-- Fir a Kontakt ze bleiwen op Wanderungen, um Mier an op Festivallen, wou d'Mobilnetz
+- A Kontakt bleiwen op Wanderungen, um Mier an op Festivaler, wou d'Mobilnetz
   iwwerlaascht ass oder feelt. Dat geet och
   [ouni Repeater](/guides/without-a-repeater/).
-- E Reservekanal fir Famill oder Noperen, wann de Stroum oder d'Mobilnetzer
-  ausfalen. Den 28. Abrëll 2025 haten Spuenien a Portugal keen Stroum, op verschiddene Plazen
-  bis zu 20 Stonnen.
+- E Reservekanal fir d'Famill oder d'Noperen, wann de Stroum oder d'Mobilnetz
+  ausfält. Den 28. Abrëll 2025 haten Spuenien a Portugal kee Stroum, op e puer Plazen
+  bis zu 20 Stonnen. [Wann de Stroum deeglaang ewech ass](/guides/power-cut/)
+  weist, wat s du virdrun astells.
 - Eng Reserve fir lokal Autoritéiten, wann hir gewéinlech Netzer ausfalen. Zu
   Amsterdam hunn [d'Waag an d'Stad](https://waag.org/en/project/nodenet/)
   dat vum Dezember 2025 bis Mee 2026 getest, mat 30 MeshCore-Noden, déi
   Awunner doheem haten.
   An Drenthe hunn d'[Sécherheetsregioun an 2 Firmen](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) e
-  Repeater op den TV-Tuerm vun Hoogersmilde gesat, fir dat ze testen.
-- Lokale Chat op Funkgeräter, déi d'Leit selwer besëtzen.
+  Repeater op den TV-Tuerm vun Hoogersmilde gesat, fir et ze testen.
+- Lokale Chat op Radioen, déi de Leit selwer gehéieren.
 - Eng Sich- a Rettungsequipe a Kontakt halen, wou et kee Mobilnetz gëtt.
-  MeshCore SAR, eng App vun der Communautéit op [Projeten](/projects/), bréngt Kaarten a
-  gedeelte Positiounen dobäi.
-- Vun doheem aus eng Plaz wäit ewech kontrolléieren. Repeateren a Sensor-Noden mellen hir
-  Batteriespannung an aner Moosswäerter, wann s du se frees.
-- E Sensor iwwerwaachen. E Sensor-Node leeft mat der MeshCore-Firmware fir Miessungen.
-  En hält en Historique vu senger Batteriespannung. Logg dech als Admin an, da
-  warnt en dech, wann d'Batterie schwaach gëtt. Warnunge fir aner Moosswäerter
-  setz du mat dengem eegene Code dobäi.
-- Eppes wäit ewech schalten, zum Beispill eng Pomp. Dat setz du mat dengem eegene Code
-  an d'Sensor-Firmware.
+  MeshCore SAR, eng App aus der Communautéit op [Projeten](/projects/), bréngt Kaarten
+  a gedeelte Positiounen derbäi.
+- Vun doheem aus eng ofgeleeë Plaz kontrolléieren. Repeateren a Sensor-Noden mellen
+  hir Batteriespannung an aner Moosswäerter, wann s du dono frees.
+- E Sensor iwwerwaachen. E Sensor-Node leeft mat der MeshCore-Firmware fir
+  Miessungen. En hält eng Historik vu senger Batteriespannung. Wann s du dech als Admin
+  aloggs, warnt en dech, wann d'Batterie eidel gëtt. Warnunge fir aner Moosswäerter
+  setz du mat dengem eegene Code derbäi.
+- Eppes wäit ewech schalten, zum Beispill eng Pompel. Dat setz du mat dengem
+  eegene Code an d'Sensor-Firmware derbäi.
 - Experimentéiere mat Funk, Antennen, Solarenergie an Open-Source-Software.
 
 Verschidden Autoritéite bauen oder testen e Backup op Basis vu MeshCore. Mir hunn dës

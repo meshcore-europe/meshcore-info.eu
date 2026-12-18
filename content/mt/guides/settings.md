@@ -6,11 +6,11 @@ description: Il-preset tar-radju ta' MeshCore għal kull żona fl-Ewropa, ir-re�
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2c23f83a'
-  seeded: '2026-12-13'
+  source_hash: '7fbb62e6'
+  seeded: '2026-12-18'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['eaaa40dc', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Kull żona t'hawn taħt tuża l-preset tar-radju tagħha, jew tbiddel ftit mis-settings default ta' MeshCore. Kull ma mhuwiex imniżżel jibqa' fuq id-default. Għalhekk tibdel biss dak li biddlet iż-żona tiegħek. Repeater jgħaddi l-messaġġi għal kulħadd. Companion huwa n-node li minnu tibgħat il-messaġġi tiegħek. Tqabbdu mat-telefon jew mal-laptop tiegħek bil-Bluetooth jew bl-USB, jew ikollu skrin tiegħu.
@@ -19,7 +19,7 @@ Il-[gwida tar-repeater](/repeater-guide/#config) turik kif tasal għall-command 
 
 ## Żomm it-traffiku baxx {#traffic}
 
-Dawn is-settings jgħoddu għal kull żona. Kull repeater jgħaddi 'l quddiem kull messaġġ flood li jisma'. Messaġġ wieħed tiegħek jiswa trażmissjoni waħda, u oħra għal kull repeater li jismgħu. Bid-duty cycle ta' 10%, repeater jista' jibgħat madwar 680 pakkett fis-siegħa, u kulħadd madwaru jaqsam dak in-numru. Messaġġ li jasal aktar 'il bogħod milli għandu bżonn juża parti minnu.
+Dawn is-settings jgħoddu għal kull żona. Kull repeater jgħaddi 'l quddiem kull messaġġ flood li jisma'. Messaġġ wieħed minnek jiswa trażmissjoni waħda, flimkien ma' waħda għal kull repeater li jismgħu. Taħt id-duty cycle ta' 10%, repeater jista' jittrażmetti għal 360 sekonda fis-siegħa. Messaġġ qasir f'kanal jieħu madwar 0.5 sekondi fuq il-preset EU/UK (Narrow) u 0.23 sekondi fuq preset SF7 bħal Netherlands. Imbagħad repeater jista' jgħaddi madwar 650 jew 1,500 minnhom fis-siegħa, u kulħadd madwaru jaqsam dak in-numru. Messaġġ li jasal aktar 'il bogħod milli għandu bżonn jikel parti minnu.
 
 **Ibgħat lill-iżgħar reġjun li jilħaq lin-nies li tikteb lilhom.**
 Ir-reġjuni jidħlu wieħed ġewwa l-ieħor: pajjiż, provinċja, grupp lokali, kull

@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-13'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 MeshCore este software gratuit pentru radiouri LoRa mici. LoRa este o tehnică radio
@@ -153,30 +153,31 @@ local](/community/) știe care.
 
 ## La ce îl folosesc oamenii {#uses}
 
-- Să rămâi în legătură în drumeții, pe mare și la festivaluri unde rețeaua mobilă
-  e supraîncărcată sau lipsește. Merge și
+- Să ții legătura în drumeții, pe mare și la festivaluri unde rețeaua mobilă
+  este supraîncărcată sau lipsește. Asta merge și
   [fără repetor](/guides/without-a-repeater/).
-- Un canal de rezervă pentru familie sau vecini când cad curentul sau rețelele
-  mobile. Pe 28 aprilie 2025, Spania și Portugalia au rămas fără curent, în unele locuri
-  chiar și 20 de ore.
-- O rezervă pentru autoritățile locale când le cad rețelele obișnuite. În
+- Un canal de rezervă pentru familie sau vecini când cade curentul sau rețeaua
+  mobilă. Pe 28 aprilie 2025, Spania și Portugalia au rămas fără curent, în unele
+  locuri până la 20 de ore. [Când nu ai curent zile întregi](/guides/power-cut/)
+  îți arată ce să pregătești înainte să se întâmple asta.
+- O rezervă pentru autoritățile locale când rețelele lor obișnuite cad. În
   Amsterdam, [Waag și primăria](https://waag.org/en/project/nodenet/)
   au testat asta din decembrie 2025 până în mai 2026, cu 30 de noduri MeshCore
   pe care locuitorii le-au ținut acasă.
   În Drenthe, [regiunea de siguranță și 2 firme](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) au montat un
   repetor pe turnul TV de la Hoogersmilde ca să testeze asta.
-- Chat local pe radiouri care le aparțin chiar oamenilor.
-- Să ții legătura cu o echipă de căutare și salvare acolo unde nu există rețea mobilă.
-  MeshCore SAR, o aplicație a comunității prezentată în [Proiecte](/projects/), adaugă hărți și
-  locații partajate.
-- Să verifici de acasă un loc îndepărtat. Repetoarele și nodurile cu senzori îți trimit
-  tensiunea bateriei și alte valori când le ceri.
+- Chat local pe radiouri care le aparțin oamenilor.
+- Să ții în legătură o echipă de căutare și salvare acolo unde nu există rețea
+  mobilă. MeshCore SAR, o aplicație a comunității de pe pagina [Proiecte](/projects/),
+  adaugă hărți și poziții partajate.
+- Să verifici de acasă un loc îndepărtat. Repetoarele și nodurile cu senzori
+  îți raportează tensiunea bateriei și alte valori când le ceri.
 - Să urmărești un senzor. Un nod cu senzor rulează firmware-ul MeshCore pentru
-  măsurători. Păstrează un istoric al tensiunii bateriei. Dacă te autentifici ca admin,
-  te avertizează când bateria se descarcă. Alertele pentru alte valori le adaugi
-  cu propriul tău cod.
-- Să pornești sau să oprești ceva aflat departe, de exemplu o pompă. Adaugi asta în firmware-ul
-  pentru senzori cu propriul tău cod.
+  măsurători. Păstrează un istoric al tensiunii bateriei. Dacă te autentifici
+  ca admin, te avertizează când bateria se descarcă. Alertele pentru alte valori le
+  adaugi tu, cu propriul cod.
+- Să pornești sau să oprești ceva aflat departe, de exemplu o pompă. Adaugi asta
+  în firmware-ul pentru senzori cu propriul cod.
 - Să experimentezi cu radio, antene, energie solară și software open source.
 
 Unele autorități construiesc sau testează un sistem de rezervă bazat pe MeshCore. Am verificat

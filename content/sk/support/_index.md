@@ -5,11 +5,11 @@ description: 'Vyrieš bežné problémy s MeshCore a zvládni každodenné úloh
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ca005e52'
-  seeded: '2026-12-12'
+  source_hash: '76b7f58d'
+  seeded: '2026-12-18'
   fields: {title: 'b79cac92', lead: '433f9eaf', description: 'b6b631f3'}
-  sections: ['e3b0c442', '214f699e', '26a8b7ef', '691f120e']
-  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', '171f6b64', 'b10034a7', '654f33ff']
+  sections: ['e3b0c442', '214f699e', 'd6fd8f4a', '691f120e']
+  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', 'e6c714c3', 'b10034a7', '654f33ff']
 ---
 
 ## Vyrieš problém {#problems}
@@ -37,10 +37,12 @@ Každá úloha má pár krokov, väčšinu z nich urobíš v aplikácii.
 
 - [Pridaj kontakt](/support/add-contact/): z advertu alebo cez QR kód.
 - [Pošli súkromnú správu](/support/private-message/): jednému kontaktu, šifrovanú
-  od konca po koniec.
+  end-to-end.
+- [Vytvor súkromný kanál](/support/private-channel/): skupinový chat, ktorý
+  prečítajú len ľudia s jeho kľúčom.
 - [Spoj sa s repeaterom](/support/reach-repeater/): prihlás sa cez mesh a over,
   či odpovedá.
-- [Spravuj repeater](/support/manage-repeater/): zmeň jeho nastavenia cez
+- [Spravuj repeater](/support/manage-repeater/): meň jeho nastavenia cez
   rádio.
 - [Zmeň svoj kľúč](/support/change-key/): nový prefix pre repeater alebo
   identita tvojho companionu na novej doske.

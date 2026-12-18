@@ -3,7 +3,7 @@
     "language": "gl",
     "name": "Galego",
     "managed_by": "community",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "site_tagline": {
     "value": "Mensaxes sen rede en toda Europa",
@@ -155,6 +155,18 @@
     "_seeded": "2026-11-30",
     "_source": "f3e7ef10"
   },
+  "meta_title.guides-hub-and-spoke": {
+    "value": "Hub and spoke en MeshCore: unha columna vertebral?",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "e7b935d1"
+  },
+  "meta_title.guides-power-cut": {
+    "value": "MeshCore nun apagamento longo: prepárate agora",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "f78aca85"
+  },
   "meta_title.guides-settings": {
     "value": "Configuración e preset de MeshCore por país",
     "_ai": true,
@@ -244,6 +256,12 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "b4e9f0cd"
+  },
+  "meta_title.support-private-channel": {
+    "value": "Como crear unha canle privada en MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "af65007d"
   },
   "meta_title.support-reach-repeater": {
     "value": "Como conectarte a un repetidor de MeshCore",
@@ -1601,6 +1619,54 @@
     "_seeded": "2026-11-02",
     "_source": "4b87271b"
   },
+  "projects_picks_title": {
+    "value": "Comeza aquí",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2adc964c"
+  },
+  "projects_picks_lead": {
+    "value": "Unha selección curta para o que máis xente quere facer. A lista completa está máis abaixo.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "be47126b"
+  },
+  "project_pick_start": {
+    "value": "Pon MeshCore nunha radio",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "8d932a51"
+  },
+  "project_pick_app": {
+    "value": "Envía mensaxes desde o teu móbil",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "ecb67bf6"
+  },
+  "project_pick_lookup": {
+    "value": "Busca unha placa ou unha rede",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "dc0cc808"
+  },
+  "project_pick_network": {
+    "value": "Mira a rede",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6f3b43a5"
+  },
+  "project_pick_home": {
+    "value": "Conecta a túa casa intelixente",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "735d2c47"
+  },
+  "project_pick_build": {
+    "value": "Crea a túa propia ferramenta",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "79f33988"
+  },
   "projects_add_cta": {
     "value": "Enviar un proxecto",
     "_ai": true,
@@ -2537,6 +2603,12 @@
     "_seeded": "2026-11-02",
     "_source": "c57f1887"
   },
+  "community.nl-lora-limburg.desc": {
+    "value": "Sitio da comunidade MeshCore de Limburg. Ten un mapa de nodos, a configuración de radio e o ámbito de rexión (nl-li) que se usan en Limburg. Tamén publica novas sobre probas, como unha ponte entre 868 e 433 MHz.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "96e72f1a"
+  },
   "community.nl-mesh-twente.desc": {
     "value": "Chat de Telegram que iniciaron meshers de Twente. Os meshers de Salland, o Achterhoek e o resto de Overijssel, Drenthe e Gelderland tamén son benvidos.",
     "_ai": true,
@@ -2554,6 +2626,12 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "a967038e"
+  },
+  "community.nl-stta-arnhem.desc": {
+    "value": "Fundación de radioafeccionados en Arnhem. Ademais dos seus repetidores de voz, ten un repetidor MeshCore. O sitio trata dos repetidores de voz.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2b0b89b0"
   },
   "community.be-radio-actief.desc": {
     "value": "Wiki e Discord belgas, iniciados por radioafeccionados que levaron MeshCore a Bélxica a finais de 2025. Forma parte dunha comunidade máis ampla de afeccionados á radio.",
@@ -2656,6 +2734,12 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "ac280630"
+  },
+  "community.dk-meshview.desc": {
+    "value": "O mapa e analizador da rede MeshCore danesa, un bo punto de partida para novos usuarios daneses. Ten ligazóns a guías danesas e á comunidade.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "3b8ced83"
   },
   "community.se-meshat.desc": {
     "value": "Punto de encontro sueco sobre redes mesh, con foro, Discord e unha sala de Matrix. Xestiona servizos MQTT e de mapas de MeshCore e tamén trata outros proxectos mesh.",
@@ -3119,6 +3203,12 @@
     "_seeded": "2026-11-02",
     "_source": "b7456441"
   },
+  "map.dk-meshcom-analyzer.desc": {
+    "value": "O MeshCore Analyzer coas cores de meshcom.dk, a malla comunitaria de Sønderjylland.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "a47bd735"
+  },
   "map.nl-cornmeister.desc": {
     "value": "O MeshCore Analyzer coas cores de Cornmeister.nl, que se abre nos Países Baixos.",
     "_ai": true,
@@ -3196,6 +3286,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "23bca522"
+  },
+  "map.dk-meshview.desc": {
+    "value": "O mapa e analizador da rede MeshCore danesa: nodos e tráfico de paquetes en directo en Dinamarca.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "024b04e4"
   },
   "project.meshcore-firmware.desc": {
     "value": "O firmware oficial de MeshCore e a biblioteca de enrutamento para placas LoRa, cos roles de companion, repetidor, servidor de sala e sensor.",
@@ -3328,6 +3424,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "5f288c67"
+  },
+  "project.mcrs.desc": {
+    "value": "Firmware de repetidor escrito en Rust que funciona coa rede MeshCore. Arranca coa súa propia configuración e valores de radio, así que pon o teu preset local despois de flashealo.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "56625268"
   },
   "project.meshcore-solo.desc": {
     "value": "Fork do firmware companion que engade navegación GPS sen conexión con puntos de ruta, un compás e exportación a GPX.",
@@ -3551,6 +3653,12 @@
     "_seeded": "2026-12-13",
     "_source": "18c5b4fe"
   },
+  "project.lora-bonn.desc": {
+    "value": "Canto alcanza LoRa nunha cidade, medido: sensores en 4 camións do lixo en Bonn enviaron mensaxes LoRa a 9 receptores en tellados durante 230 días. As 112.000 medicións, o mapa e a análise son abertos.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6931289c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Un catálogo do ecosistema MeshCore: redes rexionais cos seus axustes de radio, dispositivos, compilacións de firmware e software. Tamén ten caixas para imprimir en 3D e unha lista de comandos de repetidor.",
     "_ai": true,
@@ -3664,6 +3772,30 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "8a371928"
+  },
+  "guides_card_hub_and_spoke_title": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "guides_card_hub_and_spoke_desc": {
+    "value": "Unha columna vertebral con celas locais arredor: que resolvería, por que MeshCore aínda non pode facelo e que funciona hoxe.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "b0ccb54e"
+  },
+  "guides_card_power_cut_title": {
+    "value": "Cando non hai luz durante días",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "d0928dc1"
+  },
+  "guides_card_power_cut_desc": {
+    "value": "Que configurar agora para poder seguir enviando mensaxes cando non haxa luz nin internet.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "150672ca"
   },
   "guides_card_filter_title": {
     "value": "Filtro de paquetes",
@@ -7342,6 +7474,30 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "6b6b932a"
+  },
+  "menu_guide_hub_and_spoke": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "menu_guide_hub_and_spoke_sub": {
+    "value": "Unha columna vertebral con celas arredor",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "4778fac6"
+  },
+  "menu_guide_power_cut": {
+    "value": "Apagamento",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "5540d772"
+  },
+  "menu_guide_power_cut_sub": {
+    "value": "Prepárate agora, envía mensaxes cando non haxa luz",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "09a9d05a"
   },
   "menu_guide_filter": {
     "value": "Filtro de paquetes",

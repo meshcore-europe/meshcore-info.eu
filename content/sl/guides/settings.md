@@ -6,11 +6,11 @@ description: Prednastavitev MeshCore radia za vsako območje v Evropi, njegove r
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2c23f83a'
-  seeded: '2026-12-12'
+  source_hash: '7fbb62e6'
+  seeded: '2026-12-18'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['eaaa40dc', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Vsako od spodnjih območij uporablja svojo radijsko prednastavitev ali spremeni nekaj privzetih nastavitev MeshCore. Vse, česar ni na seznamu, ostane privzeto, zato spremeniš le tisto, kar je spremenilo tvoje območje. Repetitor posreduje sporočila vseh naprej. Companion je vozlišče, s katerega pošiljaš sporočila: seznanjeno je s tvojim telefonom ali prenosnikom prek povezave Bluetooth ali USB, ali pa ima svoj zaslon.
@@ -22,11 +22,7 @@ Oglej si še [zakonske omejitve](/repeater-guide/#legal) na 868 MHz.
 
 ## Omeji promet {#traffic}
 
-Te nastavitve veljajo za vsako območje. Vsak repetitor posreduje vsako sporočilo s
-poplavljanjem, ki ga sliši. Eno tvoje sporočilo stane eno oddajo, in še eno za
-vsak repetitor, ki ga sliši. Pri 10-odstotnem obratovalnem ciklu lahko repetitor pošlje
-približno 680 paketov na uro, to število pa si delijo vsi okoli njega.
-Sporočilo, ki potuje dlje, kot je treba, porabi del tega števila.
+Te nastavitve veljajo za vsa območja. Vsak repetitor posreduje vsako sporočilo s poplavljanjem, ki ga sliši. Vsako tvoje sporočilo stane eno oddajo in še eno za vsak repetitor, ki ga sliši. Pri 10-odstotnem obratovalnem ciklu sme repetitor oddajati 360 sekund na uro. Kratko sporočilo v kanalu traja približno 0,5 sekunde na prednastavitvi EU/UK (Narrow) in 0,23 sekunde na prednastavitvi SF7, kot je Netherlands. Repetitor jih tako lahko posreduje približno 650 oziroma 1500 na uro, to število pa si delijo vsi okoli njega. Sporočilo, ki potuje dlje, kot je treba, porabi del tega.
 
 **Pošiljaj v najmanjšo regijo, ki še doseže ljudi, ki jim pišeš.**
 Regije so vgnezdene druga v drugo: država, pokrajina, lokalna skupina, vsaka s svojo

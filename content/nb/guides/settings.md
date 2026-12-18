@@ -6,11 +6,11 @@ description: MeshCore-radioens forhåndsinnstilling per område i Europa, region
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2c23f83a'
-  seeded: '2026-12-12'
+  source_hash: '7fbb62e6'
+  seeded: '2026-12-18'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['eaaa40dc', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Hvert område nedenfor bruker sin egen radioforhåndsinnstilling, eller endrer noen av MeshCores standardverdier. Alt som ikke står oppført, beholder standardverdien, så du endrer bare det området ditt har endret. En repeater sender meldinger videre for alle. En companion er noden du sender meldinger fra: paret med telefonen eller den bærbare PC-en din via Bluetooth eller USB, eller med sin egen skjerm.
@@ -22,11 +22,7 @@ over USB og se de [lovlige grensene](/repeater-guide/#legal) på 868 MHz.
 
 ## Hold trafikken nede {#traffic}
 
-Disse innstillingene gjelder for alle områder. Hver repeater sender videre hver flood-melding
-den hører. Én melding fra deg koster én sending, pluss én for
-hver repeater som hører den. Med en duty cycle på 10 % kan en repeater sende
-omtrent 680 pakker i timen, og alle rundt den deler på dem. En
-melding som går lenger enn nødvendig, bruker opp en del av dem.
+Disse innstillingene gjelder for alle områder. Hver repeater videresender alle flood-meldinger den hører. Én melding fra deg koster én sending, pluss én for hver repeater som hører den. Med en driftssyklus på 10 % kan en repeater sende i 360 sekunder i timen. En kort kanalmelding tar omtrent 0,5 sekunder med forhåndsinnstillingen EU/UK (Narrow) og 0,23 sekunder med en SF7-forhåndsinnstilling som Netherlands. En repeater kan da videresende omtrent 650 eller 1500 slike meldinger i timen, og alle rundt den deler på dette antallet. En melding som går lenger enn nødvendig, bruker opp en del av det.
 
 **Send til den minste regionen som når dem du skriver til.**
 Regioner ligger inni hverandre: et land, et fylke, en lokal gruppe. Hver har sin

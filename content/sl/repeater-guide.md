@@ -6,11 +6,11 @@ eyebrow: 868 MHz · do 500 mW · brez licence
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '3c01776d'
-  seeded: '2026-12-12'
+  source_hash: '36c23fd2'
+  seeded: '2026-12-18'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['a991144a', '684c9f4f', 'ede40fa5', 'b295580f', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
 Mrežo nosijo repetitorji. Companioni, radii, s katerimi pošiljaš sporočila, sporočil ne posredujejo naprej. Brez repetitorjev zato dosežeš le ljudi v neposrednem dosegu. Repetitor na pravem mestu razširi mrežo za vse v svoji okolici. Vodnik velja za vdelano programsko opremo MeshCore 1.19.0.
@@ -20,6 +20,8 @@ Preden začneš, se pogovori s svojo [lokalno skupino](/community/). Člani vedo
 ## Ali ga potrebuješ? {#need}
 
 Repetitor posreduje vsako sporočilo s poplavljanjem, ki ga sliši, in vsi repetitorji v dosegu si delijo isti čas oddajanja. Kjer te mreža že doseže, en repetitor več doda promet, ne pa pokritosti. Companion, ki ga postaviš visoko, ob podstrešno okno ali na balkon, je lahko vse, kar potrebuješ.
+
+Več repetitorjev na enem mestu si ne razdeli dela. Vsak, ki sliši sporočilo, ga po kratkem naključnem čakanju pošlje znova. Če je 5 repetitorjev v dosegu drug drugega, gre eno sporočilo v eter 6-krat. Vsak repetitor za to porabi svoj [delovni cikel](#duty-cycle). Šesti repetitor tam ne prepusti nobenega dodatnega sporočila. Doda le sedmo oddajo. Repetitorji dodajo prostor le tam, kjer prenašajo različna sporočila: kjer se ne slišijo med sabo ali v različnih [regijah](/guides/settings/#traffic). Zakaj ločena hrbtenica s celicami okoli nje tega še ne reši, preberi na strani [zvezda](/guides/hub-and-spoke/).
 
 Repetitor postavi tam, kjer manjka pokritost:
 
@@ -81,6 +83,13 @@ Obe orodji privzeto postavita anteno na tvoji lokaciji na višino 5 m, zato v na
 Orodja računajo na podlagi podatkov o višini in ne preizkušajo tvojega radia. Drevesa in
 nove stavbe preveri sam, nato odnesi companion na to mesto in poglej, katere
 repetitorje sliši.
+
+[Meritev v Bonnu](https://github.com/mclab-hbrs/lora-bonn) pokaže, zakaj.
+Senzorji na smetarskih vozilih so 230 dni pošiljali sporočila LoRa 9 sprejemnikom
+na strehah. Na isti razdalji se je signal od ene ulice do druge pogosto razlikoval
+za desetkrat. Izračun s podrobnimi višinskimi podatki ga ni napovedal nič bolje kot
+preprosta formula. Večina sporočil je prišla z razdalje okoli 3 km, najbolj oddaljeno
+s 13 km, z nastavitvami LoRaWAN in ne z nastavitvami MeshCore.
 
 ![Line of Sight v aplikaciji MeshCore: teren med 2 točkama in prostor, ki ga signal potrebuje nad njim](/media/guides/line-of-sight.webp)
 

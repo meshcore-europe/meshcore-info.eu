@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-12'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 MeshCore ir bezmaksas programmatūra maziem LoRa radio. LoRa ir radiotehnoloģija,
@@ -117,30 +117,31 @@ Visi vienā apvidū izmanto vienu un to pašu iestatījumu komplektu, citādi vi
 
 ## Kam cilvēki to izmanto {#uses}
 
-- Saziņa pārgājienos, jūrā un festivālos, kur mobilais tīkls ir pārslogots
+- Saziņai pārgājienos, jūrā un festivālos, kur mobilais tīkls ir pārslogots
   vai tā nav vispār. Tas strādā arī
   [bez retranslatora](/guides/without-a-repeater/).
-- Rezerves saziņas kanāls ģimenei vai kaimiņiem, kad pazūd elektrība vai
-  mobilie tīkli. 2025. gada 28. aprīlī Spānijā un Portugālē pazuda elektrība,
-  dažviet līdz pat 20 stundām.
-- Rezerve vietējām iestādēm, kad to ierastie tīkli nestrādā. Amsterdamā
-  [Waag un pilsēta](https://waag.org/en/project/nodenet/) to testēja no
-  2025. gada decembra līdz 2026. gada maijam ar 30 MeshCore mezgliem, ko
-  iedzīvotāji turēja mājās.
+- Rezerves kanāls ģimenei vai kaimiņiem, kad pazūd elektrība vai mobilie
+  tīkli. 2025. gada 28. aprīlī Spānijā un Portugālē pazuda elektrība, dažviet
+  līdz 20 stundām. Sadaļa [Kad elektrības nav vairākas dienas](/guides/power-cut/)
+  rāda, kas jāsagatavo, pirms tas notiek.
+- Rezerve vietējām iestādēm, kad to ierastie tīkli nedarbojas. Amsterdamā
+  [Waag un pilsēta](https://waag.org/en/project/nodenet/)
+  to testēja no 2025. gada decembra līdz 2026. gada maijam ar 30 MeshCore
+  mezgliem, ko iedzīvotāji turēja mājās.
   Drentē [drošības reģions un 2 uzņēmumi](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/)
-  testam uzstādīja retranslatoru uz televīzijas torņa Hoogersmildē.
-- Vietēja tērzēšana pašu cilvēku radioierīcēs.
-- Saziņa meklēšanas un glābšanas komandai vietās, kur nav mobilā tīkla.
-  MeshCore SAR, kopienas lietotne no sadaļas [Projekti](/projects/), pievieno
+  testam uzstādīja retranslatoru uz Hoogersmilde TV torņa.
+- Vietēja tērzēšana ar radioierīcēm, kas cilvēkiem pieder pašiem.
+- Saziņa meklēšanas un glābšanas komandai tur, kur nav mobilā tīkla.
+  MeshCore SAR, kopienas lietotne sadaļā [Projekti](/projects/), pievieno
   kartes un kopīgotas atrašanās vietas.
 - Attālas vietas pārbaude no mājām. Retranslatori un sensoru mezgli ziņo
-  savu akumulatora spriegumu un citus rādījumus, kad tu tos pajautā.
-- Sensora uzraudzība. Sensoru mezglā darbojas MeshCore programmaparatūra
-  mērījumiem. Tas glabā sava akumulatora sprieguma vēsturi. Piesakies kā
-  administrators, un tas tevi brīdinās, kad akumulators būs gandrīz tukšs.
+  par sava akumulatora spriegumu un citiem rādījumiem, kad tu tos pieprasi.
+- Sensora uzraudzība. Sensora mezglā darbojas MeshCore programmaparatūra
+  mērījumu veikšanai. Tas glabā sava akumulatora sprieguma vēsturi. Piesakies kā
+  administrators, un tas tevi brīdinās, kad akumulators ir gandrīz tukšs.
   Brīdinājumus par citiem rādījumiem tu pievieno ar savu kodu.
-- Tālu esošas ierīces pārslēgšana, piemēram, sūkņa. To tu pievieno sensora
-  programmaparatūrai ar savu kodu.
+- Attālas ierīces, piemēram, sūkņa, ieslēgšana vai izslēgšana. To tu pievieno
+  sensora programmaparatūrā ar savu kodu.
 - Eksperimenti ar radio, antenām, saules enerģiju un atvērtā koda programmatūru.
 
 Dažas iestādes veido vai testē rezerves sakarus uz MeshCore bāzes. Šos piemērus mēs pārbaudījām 2026. gada novembrī.

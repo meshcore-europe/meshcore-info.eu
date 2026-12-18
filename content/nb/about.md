@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-12'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 MeshCore er gratis programvare for små LoRa-radioer. LoRa er en radioteknikk
@@ -157,28 +157,29 @@ høre hverandre. Noen land og regioner bruker en variant: den
 
 ## Hva folk bruker det til {#uses}
 
-- Holde kontakten på fjellturer, på sjøen og på festivaler der mobilnettet
+- Holde kontakten på fjelltur, på sjøen og på festivaler der mobilnettet
   er overbelastet eller mangler. Dette fungerer også
-  [uten repeater](/guides/without-a-repeater/).
+  [uten en repeater](/guides/without-a-repeater/).
 - En reservekanal for familie eller naboer når strømmen eller mobilnettet
-  svikter. 28. april 2025 mistet Spania og Portugal strømmen, noen steder i
-  opptil 20 timer.
+  svikter. 28. april 2025 mistet Spania og Portugal strømmen, enkelte steder
+  i opptil 20 timer. [Når strømmen er borte i flere dager](/guides/power-cut/)
+  viser hva du bør sette opp før det skjer.
 - En reserve for lokale myndigheter når de vanlige nettene deres svikter. I
   Amsterdam testet [Waag og kommunen](https://waag.org/en/project/nodenet/)
   dette fra desember 2025 til mai 2026, med 30 MeshCore-noder som
   innbyggerne hadde hjemme.
-  I Drenthe satte [beredskapsregionen og 2 bedrifter](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) en
+  I Drenthe satte [beredskapsregionen og 2 bedrifter](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) opp en
   repeater på TV-tårnet ved Hoogersmilde for å teste det.
 - Lokal chat på radioer som folk eier selv.
-- Holde et lete- og redningsmannskap i kontakt der det ikke er mobilnett.
-  MeshCore SAR, en app fra fellesskapet på [Prosjekter](/projects/), legger til kart og
-  delte posisjoner.
-- Sjekke et fjerntliggende sted hjemmefra. Repeatere og sensornoder rapporterer
+- Holde kontakten i et lete- og redningsteam der det ikke er mobilnett.
+  MeshCore SAR, en app fra fellesskapet under [Prosjekter](/projects/), legger
+  til kart og delte posisjoner.
+- Sjekke et avsidesliggende sted hjemmefra. Repeatere og sensornoder rapporterer
   batterispenningen og andre målinger når du spør.
-- Overvåke en sensor. En sensornode kjører MeshCores firmware for målinger.
-  Den lagrer en historikk over batterispenningen. Logg inn som admin, så
-  varsler den deg når batteriet blir lavt. Varsler for andre målinger legger du
-  til med din egen kode.
+- Overvåke en sensor. En sensornode kjører MeshCores firmware for å måle
+  ting. Den lagrer en historikk over batterispenningen sin. Logg inn som admin,
+  så varsler den deg når batteriet blir lavt. Varsler for andre målinger
+  legger du til med din egen kode.
 - Slå av og på noe langt unna, for eksempel en pumpe. Det legger du til i
   sensorfirmwaren med din egen kode.
 - Eksperimentere med radio, antenner, solstrøm og programvare med åpen kildekode.

@@ -6,11 +6,11 @@ description: Rádiová predvoľba MeshCore pre jednotlivé oblasti v Európe, ic
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2c23f83a'
-  seeded: '2026-12-12'
+  source_hash: '7fbb62e6'
+  seeded: '2026-12-18'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['eaaa40dc', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Každá oblasť nižšie používa vlastnú rádiovú predvoľbu alebo mení niekoľko predvolených nastavení MeshCore. Všetko, čo tu nie je uvedené, zostáva na predvolenej hodnote. Meníš teda len to, čo zmenila tvoja oblasť. Repeater preposiela správy pre všetkých. Companion je uzol, z ktorého posielaš správy: je spárovaný s tvojím telefónom alebo notebookom cez Bluetooth či USB, alebo má vlastnú obrazovku.
@@ -19,7 +19,7 @@ V [návode na repeater](/repeater-guide/#config) zistíš, ako sa dostať do pr�
 
 ## Obmedzuj prevádzku {#traffic}
 
-Tieto nastavenia platia v každej oblasti. Každý repeater preposiela každú flood správu, ktorú zachytí. Jedna tvoja správa stojí jedno vysielanie a k tomu jedno za každý repeater, ktorý ju zachytí. Pri 10 % duty cycle môže repeater odoslať asi 680 paketov za hodinu a o tento počet sa delia všetci okolo neho. Správa, ktorá ide ďalej, než musí, z neho minie časť.
+Tieto nastavenia platia pre každú oblasť. Každý repeater prepošle každú flood správu, ktorú zachytí. Jedna tvoja správa stojí jedno vysielanie. K tomu pribudne jedno za každý repeater, ktorý ju zachytí. Pri striede 10 % (duty cycle) smie repeater vysielať 360 sekúnd za hodinu. Krátka správa v kanáli trvá pri predvoľbe EU/UK (Narrow) asi 0,5 sekundy. Pri predvoľbe so SF7, napríklad Netherlands, trvá 0,23 sekundy. Repeater ich potom za hodinu prepošle asi 650 alebo 1 500. O tento počet sa delia všetci okolo neho. Správa, ktorá zájde ďalej, než musí, z neho časť minie.
 
 **Posielaj správy do najmenšieho regiónu, v ktorom zastihneš ľudí, ktorým píšeš.**
 Regióny sú vnorené do seba: krajina, provincia, miestna skupina, každý s vlastným kódom, napríklad `nl`, `nl-ov` a `nl-ov-zwo`. Správa pre `nl-ov-zwo` ostane medzi repeatermi tejto skupiny. Repeater preposiela len regióny, ktoré má sám nastavené: ak má `nl`, ešte to neznamená, že bude preposielať aj `nl-ov`. Zaraď každý repeater do všetkých regiónov, ktoré obsluhuje, a len do nich. Tvoja [miestna skupina](/community/) vie, ktoré to sú.

@@ -5,11 +5,11 @@ description: 'Novērs biežākās MeshCore problēmas un veic ikdienas uzdevumus
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ca005e52'
-  seeded: '2026-12-13'
+  source_hash: '76b7f58d'
+  seeded: '2026-12-18'
   fields: {title: 'b79cac92', lead: '433f9eaf', description: 'b6b631f3'}
-  sections: ['e3b0c442', '214f699e', '26a8b7ef', '691f120e']
-  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', '171f6b64', 'b10034a7', '654f33ff']
+  sections: ['e3b0c442', '214f699e', 'd6fd8f4a', '691f120e']
+  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', 'e6c714c3', 'b10034a7', '654f33ff']
 ---
 
 ## Problēmas risināšana {#problems}
@@ -38,12 +38,14 @@ Katrs uzdevums prasa dažus soļus, lielākoties lietotnē.
 - [Pievieno kontaktu](/support/add-contact/): no advert vai ar QR kodu.
 - [Nosūti privātu ziņu](/support/private-message/): vienam kontaktam, šifrētu
   no gala līdz galam.
-- [Sasniedz retranslatoru](/support/reach-repeater/): pieslēdzies pa mesh
+- [Izveido privātu kanālu](/support/private-channel/): grupas tērzēšanu, ko var
+  lasīt tikai tie, kam ir tā atslēga.
+- [Sazinies ar retranslatoru](/support/reach-repeater/): pieslēdzies pa mesh
   tīklu un pārbaudi, vai tas atbild.
 - [Pārvaldi retranslatoru](/support/manage-repeater/): maini tā iestatījumus
   pa radio.
-- [Nomaini savu atslēgu](/support/change-key/): jauns prefikss retranslatoram
-  vai tava companion identitāte uz jaunas plates.
+- [Maini savu atslēgu](/support/change-key/): jauns prefikss retranslatoram vai
+  sava companion identitāte jaunā platē.
 
 ## Joprojām nesanāk? {#stuck}
 

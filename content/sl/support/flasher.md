@@ -5,11 +5,11 @@ description: Spletni zapisovalnik za MeshCore ne deluje? Uporabi Chrome, Edge al
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '19031f8f'
-  seeded: '2026-12-12'
+  source_hash: '18c721ad'
+  seeded: '2026-12-18'
   fields: {title: 'f292794c', lead: '7b3f77ba', description: '7391c9fe'}
-  sections: ['bf132b25', '07e60746', 'c372e7b8', '447b496e', 'b42fa3a6', '77cc5f93', '4607a624']
-  blocks: ['bf132b25', '102d8b39', 'fa65f413', '32e1d9dc', 'bccadf4d', '4dab4f65', '2b76aaee', '489efc8a', '6ec1d0de', '663e6e3a', 'a6c4da1c', '639c01bb', 'af3b96ea', 'e4fb2b33', '2a804d39', '9f6efd17']
+  sections: ['bf132b25', '07e60746', 'c372e7b8', '447b496e', 'b42fa3a6', '2dd4212b', '4607a624']
+  blocks: ['bf132b25', '102d8b39', 'fa65f413', '32e1d9dc', 'bccadf4d', '4dab4f65', '2b76aaee', '489efc8a', '6ec1d0de', '663e6e3a', 'a6c4da1c', '639c01bb', '117fbcd9', 'af3b96ea', 'e4fb2b33', '2a804d39', '9f6efd17']
 ---
 
 Ta stran velja za vdelano programsko opremo MeshCore 1.19.0 in zapisovalnik na tej strani.
@@ -46,6 +46,11 @@ Tvoj uporabnik potrebuje dostop do porta:
 ```
 sudo setfacl -m u:$USER:rw /dev/ttyUSB0
 ```
+
+Plošče, ki se povežejo prek USB-ja samega čipa, na primer Heltec V4, se
+namesto tega pokažejo kot `/dev/ttyACM0`. V ukazu uporabi to ime. Ime svoje
+plošče najdeš tako, da zaženeš `ls /dev/ttyACM* /dev/ttyUSB*` s priklopljeno
+ploščo in nato še brez nje. Ime, ki izgine, je tvoja plošča.
 
 Lahko pa se dodaš v skupino `dialout` in se znova prijaviš.
 

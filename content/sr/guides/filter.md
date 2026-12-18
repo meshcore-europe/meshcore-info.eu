@@ -5,11 +5,11 @@ description: 'Filter paketa u DMC firmveru za repetitore: šta odbacuje, gotova 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '55824168'
-  seeded: '2026-12-12'
+  source_hash: '00000000'
+  seeded: '2026-12-18'
   fields: {title: '20a3ef1f', lead: 'd948682d', description: 'a8c57a9f'}
-  sections: ['fe2409ef', '70a2e770', '2dd3448d', '05a62d20', 'a3cb880e', '09b568f0', 'a1a4fb68', '2895401e', 'e4a21f52', '0e401ce5', '7a1ae9b4', '7808ed96']
-  blocks: ['1731966e', 'e01bba5d', 'c0502fb4', 'fa699506', 'efb8021c', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '9556c44f', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', '6684b55e', 'b0047a6f', '1a83fda3', 'b6f87585', '64e2bbfa', '27ce4437', '18957994', '90b74594', '61f2e253', '6ed9acff', '8a076465', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', '0ac58cac', 'e8da9f3e', '902534f1', '55086c8e', 'affc1090', 'b082701f', 'ae920329', '7dd6f173', 'e1ca9ac7', 'a625650b', 'ec7913ae']
+  sections: ['fe2409ef', '70a2e770', '2dd3448d', '05a62d20', 'a3cb880e', '09b568f0', 'a1a4fb68', '2895401e', 'e4a21f52', '', '0e401ce5', '7a1ae9b4', '7808ed96']
+  blocks: ['1731966e', 'e01bba5d', 'c0502fb4', 'fa699506', 'efb8021c', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '9556c44f', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', '6684b55e', 'b0047a6f', '1a83fda3', 'b6f87585', '64e2bbfa', '27ce4437', '18957994', '90b74594', '61f2e253', 'fc0aacf7', 'ea1c2257', '5c3bb152', '', '9662f282', '', '95c6fbb5', '6ed9acff', '8a076465', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', '0ac58cac', 'e8da9f3e', '902534f1', '55086c8e', 'affc1090', 'b082701f', 'ae920329', '7dd6f173', 'e1ca9ac7', 'a625650b', 'ec7913ae']
 ---
 
 Repetitor (čvor koji prosleđuje poruke dalje) ponavlja sve što čuje.
@@ -155,6 +155,29 @@ filter allow add PA1XYZ Public
 
 PA1XYZ sada prolazi sva pravila za pošiljaoce i tekst na kanalu Public. Najviše 8 izuzetaka.
 Izostavi kanal da bi izuzetak važio za sve kanale koje pravila čitaju.
+
+### Pošiljalac koji menja ime {#changing-name}
+
+Neki spam stiže sa novim imenom u svakoj poruci. Pogledaj šta se ne
+menja i napiši pravilo za to.
+
+Ime zadržava početak, a menja se samo broj, na primer `Spammer278`
+pa `Spammer540`. Proveravaj početak:
+
+```text
+filter sender add Spammer*
+```
+
+Ime svaki put izgleda isto, ali je napisano sličnim slovima
+iz drugih pisama. Tvoja aplikacija prikazuje jedno ime, a filter vidi desetine. Kad
+tekst ostane isti, filtriraj po reči iz teksta:
+
+```text
+filter text add #SpamSlogan
+```
+
+Izaberi reč koju obične poruke ne koriste i prvo isprobaj pravilo uz
+`filter dryrun on`. Pravilo za čestu reč odbacuje i prave poruke.
 
 ### Blokiraj jedan repetitor na putanji {#path}
 

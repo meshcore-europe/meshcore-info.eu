@@ -3,7 +3,7 @@
     "language": "sk",
     "name": "Slovenčina",
     "managed_by": "community",
-    "updated": "2026-12-12"
+    "updated": "2026-12-18"
   },
   "site_tagline": {
     "value": "Správy mimo siete po celej Európe",
@@ -155,6 +155,18 @@
     "_seeded": "2026-11-30",
     "_source": "f3e7ef10"
   },
+  "meta_title.guides-hub-and-spoke": {
+    "value": "Hub and spoke v MeshCore: chrbtová sieť?",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "e7b935d1"
+  },
+  "meta_title.guides-power-cut": {
+    "value": "MeshCore pri dlhom výpadku prúdu: priprav sa teraz",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "f78aca85"
+  },
   "meta_title.guides-settings": {
     "value": "Nastavenia a predvoľba MeshCore podľa krajiny",
     "_ai": true,
@@ -244,6 +256,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "b4e9f0cd"
+  },
+  "meta_title.support-private-channel": {
+    "value": "Ako vytvoriť súkromný kanál v MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "af65007d"
   },
   "meta_title.support-reach-repeater": {
     "value": "Ako sa pripojiť k repeateru MeshCore",
@@ -1601,6 +1619,54 @@
     "_seeded": "2026-11-02",
     "_source": "4b87271b"
   },
+  "projects_picks_title": {
+    "value": "Začni tu",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2adc964c"
+  },
+  "projects_picks_lead": {
+    "value": "Krátky výber pre to, čo chce robiť väčšina ľudí. Celý zoznam je nižšie.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "be47126b"
+  },
+  "project_pick_start": {
+    "value": "Nahraj MeshCore do rádia",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "8d932a51"
+  },
+  "project_pick_app": {
+    "value": "Píš správy z telefónu",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "ecb67bf6"
+  },
+  "project_pick_lookup": {
+    "value": "Vyhľadaj dosku alebo sieť",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "dc0cc808"
+  },
+  "project_pick_network": {
+    "value": "Pozri si sieť",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6f3b43a5"
+  },
+  "project_pick_home": {
+    "value": "Pripoj svoju inteligentnú domácnosť",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "735d2c47"
+  },
+  "project_pick_build": {
+    "value": "Vytvor si vlastný nástroj",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "79f33988"
+  },
   "projects_add_cta": {
     "value": "Pridaj projekt",
     "_ai": true,
@@ -2537,6 +2603,12 @@
     "_seeded": "2026-11-02",
     "_source": "c57f1887"
   },
+  "community.nl-lora-limburg.desc": {
+    "value": "Stránka komunity MeshCore v Limburgu s mapou uzlov, rádiovými nastaveniami a rozsahom regiónu (nl-li), ktoré sa v Limburgu používajú. Nájdeš tu aj správy o testoch, napríklad o moste medzi 868 a 433 MHz.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "96e72f1a"
+  },
   "community.nl-mesh-twente.desc": {
     "value": "Telegram chat, ktorý založili mesheri v Twente. Vítaní sú aj mesheri zo Sallandu, Achterhoeku a zvyšku Overijsselu, Drenthe a Gelderlandu.",
     "_ai": true,
@@ -2554,6 +2626,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "a967038e"
+  },
+  "community.nl-stta-arnhem.desc": {
+    "value": "Nadácia rádioamatérov v Arnheme. Okrem hlasových repeaterov prevádzkuje aj MeshCore repeater. Stránka sa venuje hlasovým repeaterom.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2b0b89b0"
   },
   "community.be-radio-actief.desc": {
     "value": "Belgická wiki a Discord, ktoré založili rádioamatéri, ktorí priniesli MeshCore do Belgicka koncom roka 2025. Patrí do širšej komunity rádiových nadšencov.",
@@ -2656,6 +2734,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "ac280630"
+  },
+  "community.dk-meshview.desc": {
+    "value": "Dánska mapa a analyzátor siete MeshCore, dobré miesto na začiatok pre nových dánskych používateľov. Odkazuje na dánske návody a komunitu.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "3b8ced83"
   },
   "community.se-meshat.desc": {
     "value": "Švédske miesto stretnutí pre mesh siete s fórom, Discord a miestnosťou v Matrixe. Prevádzkuje služby MQTT a mapy pre MeshCore a venuje sa aj iným mesh projektom.",
@@ -3119,6 +3203,12 @@
     "_seeded": "2026-11-02",
     "_source": "b7456441"
   },
+  "map.dk-meshcom-analyzer.desc": {
+    "value": "MeshCore Analyzer vo farbách meshcom.dk, komunitnej mesh siete Južného Jutska (Sønderjylland).",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "a47bd735"
+  },
   "map.nl-cornmeister.desc": {
     "value": "MeshCore Analyzer vo farbách Cornmeister.nl, otvára sa na Holandsku.",
     "_ai": true,
@@ -3196,6 +3286,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "23bca522"
+  },
+  "map.dk-meshview.desc": {
+    "value": "Dánska mapa a analyzátor siete MeshCore: uzly a živá prevádzka paketov v Dánsku.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "024b04e4"
   },
   "project.meshcore-firmware.desc": {
     "value": "Oficiálny firmvér MeshCore a smerovacia knižnica pre dosky LoRa, s rolami companion, opakovač, room server a senzor.",
@@ -3328,6 +3424,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "5f288c67"
+  },
+  "project.mcrs.desc": {
+    "value": "Firmvér pre repeater napísaný v Ruste, ktorý funguje so sieťou MeshCore. Štartuje s vlastnými nastaveniami a rádiovými hodnotami, takže po nahratí nastav svoju miestnu predvoľbu.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "56625268"
   },
   "project.meshcore-solo.desc": {
     "value": "Fork firmvéru pre companion, ktorý pridáva offline GPS navigáciu s trasovými bodmi, kompas a export GPX.",
@@ -3551,6 +3653,12 @@
     "_seeded": "2026-12-12",
     "_source": "18c5b4fe"
   },
+  "project.lora-bonn.desc": {
+    "value": "Meranie, kam až LoRa dosiahne v meste: senzory na 4 smetiarskych autách v Bonne posielali 230 dní LoRa správy do 9 prijímačov na strechách. 112 000 meraní, mapa aj analýza sú otvorené.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6931289c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Katalóg ekosystému MeshCore: regionálne siete s ich nastaveniami rádia, zariadenia, buildy firmvéru a softvér. Má aj obaly na 3D tlač a zoznam príkazov repeatera.",
     "_ai": true,
@@ -3664,6 +3772,30 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "8a371928"
+  },
+  "guides_card_hub_and_spoke_title": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "guides_card_hub_and_spoke_desc": {
+    "value": "Chrbtová sieť s miestnymi bunkami okolo nej: čo by vyriešila, prečo to MeshCore zatiaľ nevie a čo funguje dnes.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "b0ccb54e"
+  },
+  "guides_card_power_cut_title": {
+    "value": "Keď nie je prúd celé dni",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "d0928dc1"
+  },
+  "guides_card_power_cut_desc": {
+    "value": "Čo si nastaviť teraz, aby si mohol posielať správy aj bez prúdu a internetu.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "150672ca"
   },
   "guides_card_filter_title": {
     "value": "Filter paketov",
@@ -7342,6 +7474,30 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "6b6b932a"
+  },
+  "menu_guide_hub_and_spoke": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "menu_guide_hub_and_spoke_sub": {
+    "value": "Chrbtová sieť s bunkami okolo nej",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "4778fac6"
+  },
+  "menu_guide_power_cut": {
+    "value": "Výpadok prúdu",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "5540d772"
+  },
+  "menu_guide_power_cut_sub": {
+    "value": "Priprav sa teraz, píš správy bez prúdu",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "09a9d05a"
   },
   "menu_guide_filter": {
     "value": "Filter paketov",

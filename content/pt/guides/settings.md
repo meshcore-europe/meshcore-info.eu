@@ -6,11 +6,11 @@ description: A predefinição de rádio MeshCore por zona da Europa, as suas reg
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2c23f83a'
-  seeded: '2026-12-12'
+  source_hash: '7fbb62e6'
+  seeded: '2026-12-18'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['eaaa40dc', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Cada área abaixo usa a sua própria predefinição de rádio, ou altera alguns
@@ -28,7 +28,15 @@ definições por USB e consultar os [limites legais](/repeater-guide/#legal) nos
 
 ## Reduz o tráfego {#traffic}
 
-Estas definições aplicam-se a todas as áreas. Cada repetidor reencaminha todas as mensagens flood que ouve. Uma mensagem tua custa uma transmissão, mais uma por cada repetidor que a ouve. Com o duty cycle de 10%, um repetidor pode enviar cerca de 680 pacotes por hora. Toda a gente à volta dele partilha esse número. Uma mensagem que vai mais longe do que precisa gasta parte dele.
+Estas definições aplicam-se a todas as áreas. Cada repetidor reencaminha todas
+as mensagens flood que ouve. Uma mensagem tua custa uma transmissão, mais uma
+por cada repetidor que a ouve. Com o duty cycle de 10%, um repetidor pode
+transmitir durante 360 segundos por hora. Uma mensagem curta num canal demora
+cerca de 0,5 segundos na predefinição EU/UK (Narrow) e 0,23 segundos numa
+predefinição SF7, como a dos Países Baixos. Assim, um repetidor consegue
+reencaminhar cerca de 650 ou 1500 destas mensagens por hora. Toda a gente à
+sua volta partilha esse número. Uma mensagem que vai mais longe do que precisa
+gasta parte dele.
 
 **Envia para a região mais pequena que alcança as pessoas a quem escreves.**
 As regiões encaixam umas nas outras: um país, uma província, um grupo local.

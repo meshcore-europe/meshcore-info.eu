@@ -6,11 +6,11 @@ description: El preset de ràdio de MeshCore per zona d'Europa, les seves region
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2c23f83a'
-  seeded: '2026-12-12'
+  source_hash: '7fbb62e6'
+  seeded: '2026-12-18'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['eaaa40dc', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Cada zona d'aquí sota fa servir el seu propi preset de ràdio, o canvia uns quants valors per defecte de MeshCore. Tot el que no surt a la llista es queda amb el valor per defecte. Així, només canvies el que ha canviat la teva zona. Un repetidor retransmet els missatges per a tothom. Un companion és el node des del qual envies missatges: vinculat al teu mòbil o portàtil per Bluetooth o USB, o bé amb pantalla pròpia.
@@ -19,7 +19,7 @@ La [guia del repetidor](/repeater-guide/#config) mostra com accedir a la línia 
 
 ## Mantén el trànsit baix {#traffic}
 
-Aquests valors s'apliquen a totes les zones. Cada repetidor retransmet tots els missatges d'inundació que sent. Un missatge teu costa una transmissió, més una per cada repetidor que el sent. Amb el cicle de treball del 10%, un repetidor pot enviar uns 680 paquets per hora, i tothom al seu voltant comparteix aquesta xifra. Un missatge que arriba més lluny del necessari en gasta una part.
+Aquests ajustos valen per a totes les zones. Cada repetidor retransmet tots els missatges d'inundació que rep. Un missatge teu costa una transmissió, més una per cada repetidor que el rep. Amb el cicle de treball del 10%, un repetidor pot transmetre 360 segons cada hora. Un missatge de canal curt triga uns 0,5 segons amb el preset EU/UK (Narrow). Amb un preset SF7, com Netherlands, en triga 0,23. Així, un repetidor en pot retransmetre unes 650 o 1.500 per hora. Tothom al seu voltant comparteix aquesta xifra. Un missatge que arriba més lluny del que cal en gasta una part.
 
 **Envia a la regió més petita que arribi a les persones a qui escrius.**
 Les regions van encaixades l'una dins de l'altra: un país, una província, un

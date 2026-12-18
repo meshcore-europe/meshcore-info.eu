@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-12'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 MeshCore je besplatan softver za male LoRa radio-uređaje. LoRa je radio-tehnika koja šalje male količine podataka na velike daljine, uz vrlo malo energije. Radio-uređaj sa MeshCore-om zove se *čvor*. Uparen sa aplikacijom na tvom telefonu ili laptopu, ili preko sopstvenog ekrana i tastature, šalje tekst ljudima kilometrima daleko. Između nema tornja, rutera ni provajdera.
@@ -144,31 +144,32 @@ međusobno. Neke zemlje i regioni koriste varijantu: tvoja
 
 ## Za šta ga ljudi koriste {#uses}
 
-- Da ostaneš u kontaktu na planinarenju, na moru i na festivalima gde je mobilna mreža
-  preopterećena ili je nema. Ovo radi i
+- Da ostaneš u vezi na planinarenju, na moru i na festivalima gde je mobilna mreža
+  preopterećena ili je nema. To radi i
   [bez repetitora](/guides/without-a-repeater/).
-- Rezervni kanal za porodicu ili komšije kada nestane struje ili padne mobilna
-  mreža. Španija i Portugal su 28. aprila 2025. ostali bez struje, ponegde i
-  do 20 sati.
+- Rezervni kanal za porodicu ili komšije kada nestane struje ili mobilne mreže.
+  Španija i Portugal su 28. aprila 2025. ostali bez struje, ponegde i do
+  20 sati. Tekst [Kada struje nema danima](/guides/power-cut/)
+  pokazuje šta da podesiš pre nego što se to desi.
 - Rezerva za lokalne vlasti kada njihove uobičajene mreže otkažu. U
   Amsterdamu su [Waag i grad](https://waag.org/en/project/nodenet/)
   to testirali od decembra 2025. do maja 2026, sa 30 MeshCore čvorova koje su
   stanovnici držali kod kuće.
-  U Drentu su [bezbednosni region i 2 firme](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) postavili
+  U Drenteu su [bezbednosni region i 2 firme](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) postavili
   repetitor na TV toranj u Hogersmildeu da bi to testirali.
-- Lokalno dopisivanje preko radio-uređaja koje ljudi sami poseduju.
-- Da tim za potragu i spasavanje ostane u kontaktu tamo gde nema mobilne mreže.
-  MeshCore SAR, aplikacija zajednice na stranici [Projekti](/projects/), dodaje mape i
+- Lokalno dopisivanje na radio-uređajima koje ljudi sami poseduju.
+- Održavanje veze u timu za traganje i spasavanje tamo gde nema mobilne mreže.
+  MeshCore SAR, aplikacija zajednice sa stranice [Projekti](/projects/), dodaje mape i
   deljene lokacije.
-- Da od kuće proveriš udaljenu lokaciju. Repetitori i senzorski čvorovi javljaju
+- Provera udaljene lokacije iz kuće. Repetitori i senzorski čvorovi javljaju
   napon baterije i druga merenja kada ih pitaš.
-- Da pratiš senzor. Na senzorskom čvoru radi MeshCore firmver za merenje.
-  On čuva istoriju napona svoje baterije. Kada se prijaviš kao admin,
-  javlja ti kad baterija oslabi. Upozorenja za druga merenja dodaješ
+- Praćenje senzora. Na senzorskom čvoru radi MeshCore firmver za merenja.
+  Čvor čuva istoriju napona svoje baterije. Kad se prijaviš kao admin,
+  upozoriće te kada je baterija pri kraju. Upozorenja za druga merenja dodaješ
   sopstvenim kodom.
-- Da nešto uključiš ili isključiš na daljinu, na primer pumpu. To dodaješ u senzorski
+- Uključivanje i isključivanje nečega na udaljenoj lokaciji, na primer pumpe. To dodaješ u senzorski
   firmver sopstvenim kodom.
-- Eksperimentisanje sa radiom, antenama, solarnom energijom i softverom otvorenog koda.
+- Eksperimentisanje sa radijom, antenama, solarnom energijom i softverom otvorenog koda.
 
 Neki organi vlasti grade ili testiraju rezervni sistem na MeshCore-u. Ove primere smo proverili
 u novembru 2026.

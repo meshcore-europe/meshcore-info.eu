@@ -6,11 +6,11 @@ description: A MeshCore rádiós előbeállítása Európa egyes területein, a 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2c23f83a'
-  seeded: '2026-12-13'
+  source_hash: '7fbb62e6'
+  seeded: '2026-12-18'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['eaaa40dc', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Az alábbi területek mindegyike saját rádiós előbeállítást használ, vagy módosítja
@@ -27,11 +27,14 @@ beállításokat USB-n is elküldheted. Megnézheted a 868 MHz-es sáv
 
 ## Tartsd alacsonyan a forgalmat {#traffic}
 
-Ezek a beállítások minden területre érvényesek. Minden átjátszó továbbít minden flood
-üzenetet, amelyet hall. Egy üzeneted egy adást jelent, plusz egyet minden átjátszónál,
-amely hallja. A 10%-os kitöltési tényező mellett egy átjátszó óránként kb. 680 csomagot
-küldhet, és a körülötte lévők mind ezen a számon osztoznak. Ha egy üzenet messzebbre jut
-a szükségesnél, ebből a keretből fogyaszt.
+Ezek a beállítások minden területre érvényesek. Minden átjátszó továbbad minden flood
+üzenetet, amelyet meghall. Egy üzeneted egy adást jelent, plusz egyet minden
+átjátszónál, amely hallja. A 10%-os duty cycle mellett egy átjátszó óránként 360
+másodpercig adhat. Egy rövid csatornaüzenet az EU/UK (Narrow) előbeállításon kb. 0,5
+másodpercig tart, egy SF7 előbeállításon (például Netherlands) pedig 0,23 másodpercig.
+Egy átjátszó így óránként kb. 650, illetve 1500 ilyet továbbíthat, és ezen a számon
+a környékén mindenki osztozik. Ha egy üzenet a szükségesnél messzebbre jut, ebből
+elhasznál egy részt.
 
 **Arra a legkisebb régióra küldj, amely még eléri a címzettjeidet.**
 A régiók egymásba ágyazódnak: ország, megye, helyi csoport, mindegyik saját

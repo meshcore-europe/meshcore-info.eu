@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-12'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 MeshCore to darmowe oprogramowanie dla małych radiów LoRa. LoRa to technika radiowa,
@@ -123,28 +123,29 @@ Wszyscy w danym obszarze używają tego samego presetu, bo inaczej ich radia si�
 - Kontakt na wędrówkach, na morzu i na festiwalach, gdzie sieć komórkowa
   jest przeciążona albo jej nie ma. Działa to też
   [bez przekaźnika](/guides/without-a-repeater/).
-- Zapasowy kanał dla rodziny lub sąsiadów, gdy zawiedzie prąd albo sieć
-  komórkowa. 28 kwietnia 2025 r. Hiszpania i Portugalia straciły prąd, miejscami
-  nawet na 20 godzin.
-- Zapasowa łączność dla władz lokalnych, gdy zawiodą ich zwykłe sieci.
-  W Amsterdamie [Waag i miasto](https://waag.org/en/project/nodenet/)
+- Zapasowy kanał dla rodziny lub sąsiadów, gdy zawiedzie prąd lub sieć komórkowa.
+  28 kwietnia 2025 r. Hiszpania i Portugalia zostały bez prądu, miejscami nawet
+  na 20 godzin. Poradnik [Gdy prądu nie ma przez kilka dni](/guides/power-cut/)
+  pokazuje, co przygotować, zanim do tego dojdzie.
+- Zapasowa łączność dla władz lokalnych, gdy zawiodą ich zwykłe sieci. W
+  Amsterdamie [Waag i miasto](https://waag.org/en/project/nodenet/)
   testowały to od grudnia 2025 do maja 2026 na 30 węzłach MeshCore, które
-  mieszkańcy trzymali w domu.
-  W Drenthe [region bezpieczeństwa i 2 firmy](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) postawiły
+  mieszkańcy trzymali w swoich domach.
+  W Drenthe [region bezpieczeństwa i 2 firmy](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) umieściły
   przekaźnik na wieży telewizyjnej w Hoogersmilde, żeby to przetestować.
-- Lokalny czat na radiostacjach, które ludzie mają na własność.
-- Łączność zespołu poszukiwawczo-ratowniczego tam, gdzie nie ma sieci komórkowej.
-  MeshCore SAR, aplikacja społeczności opisana w [Projektach](/projects/), dodaje mapy
+- Lokalny czat na radiach, które należą do samych użytkowników.
+- Łączność w zespole poszukiwawczo-ratowniczym tam, gdzie nie ma sieci komórkowej.
+  MeshCore SAR, aplikacja społeczności z działu [Projekty](/projects/), dodaje mapy
   i udostępnianie pozycji.
 - Sprawdzanie odległego miejsca z domu. Przekaźniki i węzły z czujnikami podają
   napięcie baterii i inne odczyty, gdy o nie poprosisz.
-- Monitorowanie czujnika. Węzeł z czujnikiem korzysta z firmware MeshCore do
-  pomiarów. Przechowuje historię napięcia swojej baterii. Gdy zalogujesz się jako
-  admin, ostrzeże cię, kiedy bateria się rozładowuje. Alerty dla innych odczytów
+- Monitorowanie czujnika. Węzeł z czujnikiem działa na firmware MeshCore przeznaczonym
+  do pomiarów. Zapisuje historię napięcia baterii. Zaloguj się jako admin,
+  a powiadomi cię, gdy bateria będzie słaba. Powiadomienia o innych odczytach
   dodajesz własnym kodem.
-- Przełączanie czegoś z daleka, na przykład pompy. Dodajesz to do firmware
+- Zdalne przełączanie czegoś, na przykład pompy. Dodajesz to do firmware
   czujnika własnym kodem.
-- Eksperymenty z radiem, antenami, zasilaniem słonecznym i otwartym oprogramowaniem.
+- Eksperymenty z radiem, antenami, energią słoneczną i otwartym oprogramowaniem.
 
 Niektóre instytucje publiczne budują lub testują zapasową łączność opartą na MeshCore. Te przykłady sprawdziliśmy w listopadzie 2026 r.
 

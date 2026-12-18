@@ -6,11 +6,11 @@ description: MeshCore'i raadio eelseadistus Euroopa alade kaupa, nende piirkonna
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2c23f83a'
-  seeded: '2026-12-13'
+  source_hash: '7fbb62e6'
+  seeded: '2026-12-18'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['eaaa40dc', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Iga allpool toodud piirkond kasutab oma raadioeelseadistust või muudab mõnda MeshCore'i
@@ -26,11 +26,7 @@ sagedusel kehtivaid [seaduslikke piiranguid](/repeater-guide/#legal).
 
 ## Hoia andmeliiklus väikesena {#traffic}
 
-Need seaded kehtivad igas piirkonnas. Iga repiiter edastab iga üleujutussõnumi, mille ta kuuleb.
-Üks sinu sõnum võtab ühe saatmise, lisaks ühe iga repiitri kohta, kes seda
-kuuleb. 10% töötsükli piires saab repiiter saata umbes 680 paketti tunnis. Seda
-arvu jagavad kõik tema ümber. Sõnum, mis liigub kaugemale kui vaja, kulutab
-sellest osa ära.
+Need seaded kehtivad igas piirkonnas. Iga repiiter edastab iga üleujutussõnumi, mille ta kuuleb. Üks sinu sõnum võtab ühe saatmise, lisaks ühe iga repiitri kohta, mis seda kuuleb. 10% töötsükli piirangu all tohib repiiter saata 360 sekundit tunnis. Lühike kanalisõnum võtab EU/UK (Narrow) eelseadistusega umbes 0,5 sekundit. SF7 eelseadistusega, näiteks Netherlands, võtab see 0,23 sekundit. Repiiter jõuab siis edastada umbes 650 või 1500 sellist sõnumit tunnis. Kõik selle ümber olevad jagavad seda arvu. Sõnum, mis läheb kaugemale kui vaja, kulutab sellest osa ära.
 
 **Saada sõnum väikseimasse regiooni, mis jõuab inimesteni, kellele kirjutad.**
 Regioonid paiknevad üksteise sees: riik, provints ja kohalik rühm, igaühel oma kood,

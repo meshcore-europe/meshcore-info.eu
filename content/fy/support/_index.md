@@ -5,11 +5,11 @@ description: 'Los de meast foarkommende problemen mei MeshCore op en doch de dei
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ca005e52'
-  seeded: '2026-12-12'
+  source_hash: '76b7f58d'
+  seeded: '2026-12-18'
   fields: {title: 'b79cac92', lead: '433f9eaf', description: 'b6b631f3'}
-  sections: ['e3b0c442', '214f699e', '26a8b7ef', '691f120e']
-  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', '171f6b64', 'b10034a7', '654f33ff']
+  sections: ['e3b0c442', '214f699e', 'd6fd8f4a', '691f120e']
+  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', 'e6c714c3', 'b10034a7', '654f33ff']
 ---
 
 ## In probleem oplosse {#problems}
@@ -35,13 +35,15 @@ de knop of it kommando dêr't do it mei kontrolearrest.
 
 Elke taak hat in pear stappen, de measte dêrfan yn de app.
 
-- [In kontakt tafoegje](/support/add-contact/): fan in advert of mei in QR-koade.
-- [In privee berjocht stjoere](/support/private-message/): nei ien kontakt,
-  fan ein oant ein fersifere.
-- [In repeater berikke](/support/reach-repeater/): log oer de mesh yn en
-  kontrolearje oft er antwurdet.
-- [In repeater beheare](/support/manage-repeater/): feroarje syn ynstellings
-  oer de radio.
+- [In kontakt tafoegje](/support/add-contact/): út in advert of mei in QR-koade.
+- [In privee berjocht stjoere](/support/private-message/): nei ien kontakt, fan
+  ein oant ein fersifere.
+- [In privee kanaal meitsje](/support/private-channel/): in groepspetear dat
+  allinnich de minsken mei de kaai lêze kinne.
+- [In repeater berikke](/support/reach-repeater/): meld dy fia de mesh oan en
+  kontrolearje oft hy antwurdet.
+- [In repeater beheare](/support/manage-repeater/): feroarje syn ynstellingen
+  fia de radio.
 - [Dyn kaai feroarje](/support/change-key/): in nij prefiks foar in repeater,
   of de identiteit fan dyn companion op in nij board.
 

@@ -6,11 +6,11 @@ description: Preset radiowy MeshCore dla każdego obszaru w Europie, jego region
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2c23f83a'
-  seeded: '2026-12-12'
+  source_hash: '7fbb62e6'
+  seeded: '2026-12-18'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['eaaa40dc', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Każdy z obszarów poniżej używa własnego presetu radiowego albo zmienia kilka
@@ -28,11 +28,14 @@ w paśmie 868 MHz.
 
 ## Ograniczaj ruch {#traffic}
 
-Te ustawienia dotyczą każdego obszaru. Każdy przekaźnik przekazuje dalej każdą
-wiadomość flood, którą usłyszy. Jedna twoja wiadomość to jedna transmisja, plus
-po jednej za każdy przekaźnik, który ją usłyszy. Przy cyklu pracy 10% przekaźnik
-może wysłać około 680 pakietów na godzinę. Wszyscy wokół niego dzielą się tą
-pulą. Wiadomość, która leci dalej, niż musi, zużywa jej część.
+Te ustawienia dotyczą każdego obszaru. Każdy przekaźnik nadaje dalej każdą
+wiadomość flood, którą odbierze. Jedna twoja wiadomość kosztuje jedną transmisję
+i jeszcze po jednej za każdy przekaźnik, który ją odbierze. Przy limicie duty
+cycle 10% przekaźnik może nadawać przez 360 sekund na godzinę. Krótka wiadomość
+na kanale zajmuje około 0,5 sekundy w presecie EU/UK (Narrow) i 0,23 sekundy
+w presecie SF7, takim jak Netherlands. Przekaźnik może więc nadać dalej około
+650 lub 1500 takich wiadomości na godzinę. Wszyscy wokół niego dzielą tę pulę.
+Wiadomość, która dociera dalej, niż trzeba, zużywa część tej puli.
 
 **Wysyłaj do najmniejszego regionu, który dociera do osób, do których piszesz.**
 Regiony zawierają się jeden w drugim: kraj, województwo, lokalna grupa. Każdy

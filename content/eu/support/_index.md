@@ -5,11 +5,11 @@ description: 'Konpondu MeshCore-ren ohiko arazoak eta egin eguneroko zereginak: 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ca005e52'
-  seeded: '2026-12-13'
+  source_hash: '76b7f58d'
+  seeded: '2026-12-18'
   fields: {title: 'b79cac92', lead: '433f9eaf', description: 'b6b631f3'}
-  sections: ['e3b0c442', '214f699e', '26a8b7ef', '691f120e']
-  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', '171f6b64', 'b10034a7', '654f33ff']
+  sections: ['e3b0c442', '214f699e', 'd6fd8f4a', '691f120e']
+  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', 'e6c714c3', 'b10034a7', '654f33ff']
 ---
 
 ## Arazo bat konpondu {#problems}
@@ -35,16 +35,17 @@ egiaztatzeko botoia edo komandoa ere aipatzen du.
 
 Zeregin bakoitzak urrats gutxi batzuk ditu, gehienak aplikazioan.
 
-- [Kontaktu bat gehitu](/support/add-contact/): iragarki batetik edo QR kode
-  batekin.
-- [Mezu pribatu bat bidali](/support/private-message/): kontaktu bakar bati,
-  muturretik muturrera enkriptatuta.
-- [Errepikagailu batera iritsi](/support/reach-repeater/): hasi saioa mesh
-  sarearen bidez eta egiaztatu erantzuten duela.
-- [Errepikagailu bat kudeatu](/support/manage-repeater/): aldatu haren ezarpenak
-  irratiaren bidez.
-- [Zure gakoa aldatu](/support/change-key/): aurrizki berri bat errepikagailu
-  batentzat, edo zure companion-aren identitatea plaka berri batean.
+- [Gehitu kontaktu bat](/support/add-contact/): iragarki batetik edo QR kode batekin.
+- [Bidali mezu pribatu bat](/support/private-message/): kontaktu bakar bati, muturretik
+  muturrera enkriptatuta.
+- [Sortu kanal pribatu bat](/support/private-channel/): gakoa duten pertsonek bakarrik
+  irakur dezaketen talde-txata.
+- [Iritsi errepikagailu batera](/support/reach-repeater/): hasi saioa mesh sarearen bidez
+  eta egiaztatu erantzuten duela.
+- [Kudeatu errepikagailu bat](/support/manage-repeater/): aldatu haren ezarpenak irratiaren
+  bidez.
+- [Aldatu zure gakoa](/support/change-key/): aurrizki berri bat errepikagailu batentzat,
+  edo zure companion-aren identitatea plaka berri batean.
 
 ## Oraindik trabatuta? {#stuck}
 

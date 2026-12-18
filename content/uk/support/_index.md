@@ -5,11 +5,11 @@ description: 'Виправ поширені проблеми MeshCore і вик�
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ca005e52'
-  seeded: '2026-12-12'
+  source_hash: '76b7f58d'
+  seeded: '2026-12-18'
   fields: {title: 'b79cac92', lead: '433f9eaf', description: 'b6b631f3'}
-  sections: ['e3b0c442', '214f699e', '26a8b7ef', '691f120e']
-  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', '171f6b64', 'b10034a7', '654f33ff']
+  sections: ['e3b0c442', '214f699e', 'd6fd8f4a', '691f120e']
+  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', 'e6c714c3', 'b10034a7', '654f33ff']
 ---
 
 ## Розв'язати проблему {#problems}
@@ -35,14 +35,16 @@ translation:
 
 Кожне завдання займає кілька кроків, здебільшого в застосунку.
 
-- [Додати контакт](/support/add-contact/): з анонсу або через QR-код.
+- [Додати контакт](/support/add-contact/): з анонсу або за QR-кодом.
 - [Надіслати особисте повідомлення](/support/private-message/): одному контакту,
   з наскрізним шифруванням.
-- [Зв'язатися з ретранслятором](/support/reach-repeater/): увійди через мережу
-  й перевір, що він відповідає.
+- [Створити приватний канал](/support/private-channel/): груповий чат, який
+  можуть читати лише люди з його ключем.
+- [Зв'язатися з ретранслятором](/support/reach-repeater/): увійди на нього через
+  мережу й перевір, що він відповідає.
 - [Керувати ретранслятором](/support/manage-repeater/): зміни його налаштування
-  через радіо.
-- [Змінити ключ](/support/change-key/): новий префікс для ретранслятора або
+  по радіо.
+- [Змінити свій ключ](/support/change-key/): новий префікс для ретранслятора або
   ідентичність твого компаньйона на новій платі.
 
 ## Досі не вийшло? {#stuck}

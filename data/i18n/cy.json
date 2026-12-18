@@ -3,7 +3,7 @@
     "language": "cy",
     "name": "Cymraeg",
     "managed_by": "community",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "site_tagline": {
     "value": "Negeseuon oddi ar y grid ledled Ewrop",
@@ -155,6 +155,18 @@
     "_seeded": "2026-11-30",
     "_source": "f3e7ef10"
   },
+  "meta_title.guides-hub-and-spoke": {
+    "value": "Both ac adenydd ar MeshCore: asgwrn cefn?",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "e7b935d1"
+  },
+  "meta_title.guides-power-cut": {
+    "value": "MeshCore mewn toriad pŵer hir: paratoa nawr",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "f78aca85"
+  },
   "meta_title.guides-settings": {
     "value": "Gosodiadau a rhagosodiad MeshCore fesul gwlad",
     "_ai": true,
@@ -244,6 +256,12 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "b4e9f0cd"
+  },
+  "meta_title.support-private-channel": {
+    "value": "Sut i wneud sianel breifat yn MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "af65007d"
   },
   "meta_title.support-reach-repeater": {
     "value": "Sut i gysylltu ag ailadroddydd MeshCore",
@@ -1601,6 +1619,54 @@
     "_seeded": "2026-11-02",
     "_source": "4b87271b"
   },
+  "projects_picks_title": {
+    "value": "Dechreua yma",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2adc964c"
+  },
+  "projects_picks_lead": {
+    "value": "Detholiad byr ar gyfer yr hyn mae'r rhan fwyaf o bobl eisiau ei wneud. Mae'r rhestr lawn isod.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "be47126b"
+  },
+  "project_pick_start": {
+    "value": "Rho MeshCore ar radio",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "8d932a51"
+  },
+  "project_pick_app": {
+    "value": "Anfon negeseuon o dy ffôn",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "ecb67bf6"
+  },
+  "project_pick_lookup": {
+    "value": "Chwilia am fwrdd neu rwydwaith",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "dc0cc808"
+  },
+  "project_pick_network": {
+    "value": "Gweld y rhwydwaith",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6f3b43a5"
+  },
+  "project_pick_home": {
+    "value": "Cysyllta dy gartref clyfar",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "735d2c47"
+  },
+  "project_pick_build": {
+    "value": "Adeilada dy declyn dy hun",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "79f33988"
+  },
   "projects_add_cta": {
     "value": "Cyflwyna brosiect",
     "_ai": true,
@@ -2537,6 +2603,12 @@
     "_seeded": "2026-11-02",
     "_source": "c57f1887"
   },
+  "community.nl-lora-limburg.desc": {
+    "value": "Gwefan cymuned MeshCore Limburg. Mae ganddi fap nodau, y gosodiadau radio a chwmpas y rhanbarth (nl-li) a ddefnyddir yn Limburg. Mae hefyd newyddion am brofion, fel pont rhwng 868 a 433 MHz.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "96e72f1a"
+  },
   "community.nl-mesh-twente.desc": {
     "value": "Sgwrs Telegram a ddechreuodd meshers yn Twente. Mae croeso hefyd i meshers o Salland, yr Achterhoek a gweddill Overijssel, Drenthe a Gelderland.",
     "_ai": true,
@@ -2554,6 +2626,12 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "a967038e"
+  },
+  "community.nl-stta-arnhem.desc": {
+    "value": "Sefydliad radio amatur yn Arnhem. Heblaw am ei ailadroddyddion llais, mae'n rhedeg ailadroddydd MeshCore. Mae'r wefan yn ymwneud â'r ailadroddyddion llais.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2b0b89b0"
   },
   "community.be-radio-actief.desc": {
     "value": "Wici a Discord o Wlad Belg, a ddechreuwyd gan radio amaturiaid a ddaeth â MeshCore i Wlad Belg ddiwedd 2025. Mae'n rhan o gymuned hobi radio ehangach.",
@@ -2656,6 +2734,12 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "ac280630"
+  },
+  "community.dk-meshview.desc": {
+    "value": "Map a dadansoddwr rhwydwaith MeshCore Denmarc, lle da i ddefnyddwyr newydd o Ddenmarc ddechrau. Mae'n cysylltu â chanllawiau Daneg a'r gymuned.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "3b8ced83"
   },
   "community.se-meshat.desc": {
     "value": "Man cyfarfod Swedaidd ar gyfer rhwydweithio mesh, gyda fforwm, Discord ac ystafell Matrix. Mae'n rhedeg gwasanaethau MQTT a mapiau MeshCore ac yn trafod prosiectau mesh eraill hefyd.",
@@ -3119,6 +3203,12 @@
     "_seeded": "2026-11-02",
     "_source": "b7456441"
   },
+  "map.dk-meshcom-analyzer.desc": {
+    "value": "Y MeshCore Analyzer yn lliwiau meshcom.dk, rhwyll gymunedol Sønderjylland.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "a47bd735"
+  },
   "map.nl-cornmeister.desc": {
     "value": "Y MeshCore Analyzer yn lliwiau Cornmeister.nl, sy'n agor ar yr Iseldiroedd.",
     "_ai": true,
@@ -3196,6 +3286,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "23bca522"
+  },
+  "map.dk-meshview.desc": {
+    "value": "Map a dadansoddwr rhwydwaith MeshCore Denmarc: nodau a thraffig pecynnau byw yn Nenmarc.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "024b04e4"
   },
   "project.meshcore-firmware.desc": {
     "value": "Y gadarnwedd MeshCore swyddogol a'r llyfrgell lwybro ar gyfer byrddau LoRa, gyda rolau cydymaith, ailadroddydd, gweinydd ystafell a synhwyrydd.",
@@ -3328,6 +3424,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "5f288c67"
+  },
+  "project.mcrs.desc": {
+    "value": "Cadarnwedd ailadroddydd wedi'i hysgrifennu yn Rust sy'n gweithio gyda rhwydwaith MeshCore. Mae'n dechrau gyda'i gosodiadau a'i gwerthoedd radio ei hun, felly gosoda dy ragosodiad lleol ar ôl fflachio.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "56625268"
   },
   "project.meshcore-solo.desc": {
     "value": "Fforc cadarnwedd cydymaith sy'n ychwanegu llywio GPS all-lein gyda chyfeirbwyntiau, cwmpawd ac allforio GPX.",
@@ -3551,6 +3653,12 @@
     "_seeded": "2026-12-13",
     "_source": "18c5b4fe"
   },
+  "project.lora-bonn.desc": {
+    "value": "Pa mor bell mae LoRa yn cyrraedd mewn dinas, wedi'i fesur: anfonodd synwyryddion ar 4 lori sbwriel yn Bonn negeseuon LoRa at 9 derbynnydd ar doeau am 230 diwrnod. Mae'r 112,000 mesuriad, y map a'r dadansoddiad yn agored.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6931289c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Catalog o ecosystem MeshCore: rhwydweithiau rhanbarthol gyda'u gosodiadau radio, dyfeisiau, adeiladau cadarnwedd a meddalwedd. Mae ganddo hefyd gasys i'w hargraffu 3D a rhestr o orchmynion ailadroddydd.",
     "_ai": true,
@@ -3664,6 +3772,30 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "8a371928"
+  },
+  "guides_card_hub_and_spoke_title": {
+    "value": "Both ac adenydd",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "guides_card_hub_and_spoke_desc": {
+    "value": "Asgwrn cefn gyda chelloedd lleol o'i gwmpas: beth fyddai'n ei ddatrys, pam na all MeshCore ei wneud eto, a beth sy'n gweithio heddiw.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "b0ccb54e"
+  },
+  "guides_card_power_cut_title": {
+    "value": "Pan fydd y pŵer i ffwrdd am ddyddiau",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "d0928dc1"
+  },
+  "guides_card_power_cut_desc": {
+    "value": "Beth i'w osod nawr fel y gelli di anfon negeseuon o hyd pan fydd y pŵer a'r rhyngrwyd wedi mynd.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "150672ca"
   },
   "guides_card_filter_title": {
     "value": "Hidlydd pecynnau",
@@ -7342,6 +7474,30 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "6b6b932a"
+  },
+  "menu_guide_hub_and_spoke": {
+    "value": "Both ac adenydd",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "menu_guide_hub_and_spoke_sub": {
+    "value": "Asgwrn cefn gyda chelloedd o'i gwmpas",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "4778fac6"
+  },
+  "menu_guide_power_cut": {
+    "value": "Toriad pŵer",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "5540d772"
+  },
+  "menu_guide_power_cut_sub": {
+    "value": "Paratoa nawr, anfon negeseuon pan fydd y pŵer i ffwrdd",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "09a9d05a"
   },
   "menu_guide_filter": {
     "value": "Hidlydd pecynnau",

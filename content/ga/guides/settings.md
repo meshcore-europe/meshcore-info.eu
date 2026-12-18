@@ -6,11 +6,11 @@ description: An réamhshocrú raidió MeshCore do gach limistéar san Eoraip, a 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2c23f83a'
-  seeded: '2026-12-13'
+  source_hash: '7fbb62e6'
+  seeded: '2026-12-18'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['eaaa40dc', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Úsáideann gach ceantar thíos a réamhshocrú raidió féin, nó athraíonn sé cúpla
@@ -28,7 +28,7 @@ ar 868 MHz.
 
 ## Coinnigh an trácht íseal {#traffic}
 
-Baineann na socruithe seo le gach ceantar. Cuireann gach athsheoltóir gach teachtaireacht tuile a chloiseann sé ar aghaidh. Cosnaíonn teachtaireacht amháin uait tarchur amháin, móide ceann amháin do gach athsheoltóir a chloiseann í. Faoin timthriall dualgais 10%, is féidir le hathsheoltóir thart ar 680 paicéad a sheoladh san uair, agus roinneann gach duine timpeall air an líon sin. Ídíonn teachtaireacht a théann níos faide ná mar is gá cuid de.
+Baineann na socruithe seo le gach ceantar. Cuireann gach athsheoltóir gach teachtaireacht tuile a chloiseann sé ar aghaidh. Cosnaíonn teachtaireacht amháin uait tarchur amháin, móide tarchur amháin do gach athsheoltóir a chloiseann í. Faoin timthriall dualgais 10%, is féidir le hathsheoltóir tarchur ar feadh 360 soicind san uair. Maireann teachtaireacht ghearr cainéil thart ar 0.5 soicind ar an réamhshocrú EU/UK (Narrow) agus 0.23 soicind ar réamhshocrú SF7 ar nós Netherlands. Mar sin is féidir le hathsheoltóir thart ar 650 nó 1,500 díobh a chur ar aghaidh san uair. Roinneann gach duine timpeall air an líon sin. Ídíonn teachtaireacht a théann níos faide ná mar is gá cuid de.
 
 **Seol chuig an réigiún is lú a shroicheann na daoine a scríobhann tú chucu.**
 Luíonn réigiúin taobh istigh dá chéile: tír, cúige, grúpa áitiúil, agus a chód

@@ -6,11 +6,11 @@ eyebrow: 868 MHz · bis zu 500 mW · ouni Lizenz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '3c01776d'
-  seeded: '2026-12-13'
+  source_hash: '36c23fd2'
+  seeded: '2026-12-18'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['a991144a', '684c9f4f', 'ede40fa5', 'b295580f', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
 Repeater droen d'Mesh. Companions, d'Radioen, mat deenen s du Messagen schécks, ginn keng Messagen weider. Ouni Repeater erreechs du dofir nëmmen d'Leit an direkter Reechwäit. E Repeater op der richteger Plaz erweidert d'Mesh fir jiddereen ronderëm. Dëse Guide baséiert op der MeshCore-Firmware 1.19.0.
@@ -20,6 +20,16 @@ Schwätz virum Ufank mat denger [lokaler Grupp](/community/). Si weess, wou d'Of
 ## Brauchs du een? {#need}
 
 E Repeater gëtt all Flood-Message weider, déi en héiert. All Repeateren a Reechwäit deelen sech déi selwecht Sendezäit. Wou d'Mesh dech schonn erreecht, bréngt nach e Repeater méi Traffic, awer keng méi Ofdeckung. Wann s du e Companion héich opstells, un enger Späicherfënster oder op engem Balcon, ka dat scho genuch sinn.
+
+Méi Repeateren op enger Plaz deelen sech d'Aarbecht net. All Repeater, deen eng
+Message héiert, schéckt se nach eng Kéier, no enger kuerzer, zoufälleger Waardezäit.
+Mat 5 Repeateren, déi sech géigesäiteg héieren, geet eng Message 6 Mol eraus. All
+Repeater verbraucht dofir säin eegenen [Duty Cycle](#duty-cycle). E sechste
+Repeater do léisst keng zousätzlech Message duerch. E bréngt nëmmen eng siwent
+Aussendung derbäi. Repeateren bréngen nëmmen do méi Plaz, wou se verschidde Messagen droen:
+wou se sech net héieren, oder a verschiddene [Regiounen](/guides/settings/#traffic).
+Firwat e separate Backbone mat Zellen ronderëm dat nach net léist, steet op
+[Hub and Spoke](/guides/hub-and-spoke/).
 
 Riicht e Repeater do an, wou d'Ofdeckung feelt:
 
@@ -80,6 +90,14 @@ a sengen Astellungen an.
 D'Tools rechnen mat Héichtendaten a testen däi Radio net. Kontrolléier Beem an nei
 Gebaier selwer. Huel dann e Companion op d'Plaz a kuck, wéi eng Repeateren en
 héiert.
+
+E [Miessung a Bonn](https://github.com/mclab-hbrs/lora-bonn) weist, firwat.
+Sensoren op Dreckskamionen hunn 230 Deeg laang LoRa-Messagen un 9 Empfänger op
+Diecher geschéckt. Bei der selwechter Distanz war d'Signal vun enger Strooss zur
+anerer dacks ëm de Facteur zéng anescht. Eng Berechnung mat detailléierten Héichtendaten
+huet et net besser virausgesot wéi eng einfach Formel. Déi meescht Messagen
+sinn aus ongeféier 3 km ukomm, déi wäitst aus 13 km. D'Sensoren hunn
+LoRaWAN-Astellunge benotzt, net déi vu MeshCore.
 
 ![Line of Sight an der MeshCore-App: de Buedem tëscht 2 Punkten, an de Raum, deen d'Signal driwwer brauch](/media/guides/line-of-sight.webp)
 

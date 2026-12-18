@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-13'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 Meddalwedd am ddim ar gyfer radios LoRa bach yw MeshCore. Mae LoRa yn dechneg radio
@@ -119,29 +119,30 @@ Mae pawb mewn ardal yn defnyddio'r un rhagosodiad, neu ni all eu radios glywed e
 ## I beth mae pobl yn ei ddefnyddio {#uses}
 
 - Cadw mewn cysylltiad ar deithiau cerdded, ar y môr ac mewn gwyliau lle mae'r rhwydwaith symudol
-  dan ormod o bwysau neu ddim ar gael. Mae hyn hefyd yn gweithio
+  dan ormod o bwysau neu ddim yno. Mae hyn hefyd yn gweithio
   [heb ailadroddydd](/guides/without-a-repeater/).
 - Sianel wrth gefn i deulu neu gymdogion pan fydd y pŵer neu'r rhwydweithiau symudol
   yn methu. Ar 28 Ebrill 2025 collodd Sbaen a Phortiwgal eu pŵer, mewn rhai mannau am
-  hyd at 20 awr.
+  hyd at 20 awr. Mae [Pan fydd y pŵer i ffwrdd am ddyddiau](/guides/power-cut/)
+  yn dangos beth i'w osod cyn i hynny ddigwydd.
 - Dull wrth gefn i awdurdodau lleol pan fydd eu rhwydweithiau arferol yn methu. Yn
   Amsterdam, profodd [Waag a'r ddinas](https://waag.org/en/project/nodenet/)
-  hyn o fis Rhagfyr 2025 i fis Mai 2026, gyda 30 nod MeshCore roedd
+  hyn o fis Rhagfyr 2025 i fis Mai 2026, gyda 30 nod MeshCore yr oedd
   trigolion yn eu cadw gartref.
-  Yn Drenthe, gosododd y [rhanbarth diogelwch a 2 gwmni](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/)
+  Yn Drenthe, rhoddodd y [rhanbarth diogelwch a 2 gwmni](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/)
   ailadroddydd ar y tŵr teledu yn Hoogersmilde i'w brofi.
-- Sgwrs leol ar radios sy'n eiddo i'r bobl eu hunain.
-- Cadw tîm chwilio ac achub mewn cysylltiad lle nad oes rhwydwaith symudol.
-  Mae MeshCore SAR, ap cymunedol ar y dudalen [Prosiectau](/projects/), yn ychwanegu mapiau a
-  lleoliadau a rennir.
-- Gwirio safle anghysbell o adref. Mae ailadroddyddion a nodau synhwyrydd yn adrodd
+- Sgwrsio lleol ar radios y mae pobl yn berchen arnyn nhw eu hunain.
+- Cadw tîm chwilio ac achub mewn cysylltiad lle does dim rhwydwaith symudol.
+  Mae MeshCore SAR, ap cymunedol ar [Prosiectau](/projects/), yn ychwanegu mapiau a
+  lleoliadau wedi'u rhannu.
+- Gwirio safle anghysbell o adref. Mae ailadroddyddion a nodau synhwyrydd yn rhoi gwybod am
   foltedd eu batri a darlleniadau eraill pan fyddi di'n gofyn.
-- Gwylio synhwyrydd. Mae nod synhwyrydd yn rhedeg cadarnwedd MeshCore ar gyfer mesur
-  pethau. Mae'n cadw hanes o foltedd ei fatri. Mewngofnoda fel gweinyddwr ac mae'n
+- Cadw llygad ar synhwyrydd. Mae nod synhwyrydd yn rhedeg cadarnwedd MeshCore ar gyfer mesur
+  pethau. Mae'n cadw hanes foltedd ei fatri. Mewngofnoda fel gweinyddwr ac mae'n
   dy rybuddio pan fydd y batri'n mynd yn isel. Rwyt ti'n ychwanegu rhybuddion ar gyfer
-  darlleniadau eraill gyda dy god dy hun.
-- Cynnau a diffodd rhywbeth o bell, fel pwmp. Rwyt ti'n ychwanegu hynny
-  at gadarnwedd y synhwyrydd gyda dy god dy hun.
+  darlleniadau eraill â dy god dy hun.
+- Troi rhywbeth ymlaen neu i ffwrdd o bell, fel pwmp. Rwyt ti'n ychwanegu hynny at
+  gadarnwedd y synhwyrydd â dy god dy hun.
 - Arbrofi gyda radio, antenâu, pŵer solar a meddalwedd cod agored.
 
 Mae rhai awdurdodau'n adeiladu neu'n profi system wrth gefn ar MeshCore. Fe wnaethon ni wirio'r enghreifftiau hyn ym mis Tachwedd 2026.

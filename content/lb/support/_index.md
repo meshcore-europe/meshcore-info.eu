@@ -5,11 +5,11 @@ description: 'Léis déi heefegst MeshCore-Problemer a maach déi alldeeglech Au
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ca005e52'
-  seeded: '2026-12-13'
+  source_hash: '76b7f58d'
+  seeded: '2026-12-18'
   fields: {title: 'b79cac92', lead: '433f9eaf', description: 'b6b631f3'}
-  sections: ['e3b0c442', '214f699e', '26a8b7ef', '691f120e']
-  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', '171f6b64', 'b10034a7', '654f33ff']
+  sections: ['e3b0c442', '214f699e', 'd6fd8f4a', '691f120e']
+  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', 'e6c714c3', 'b10034a7', '654f33ff']
 ---
 
 ## E Problem léisen {#problems}
@@ -35,16 +35,17 @@ nennt de Knäppchen oder de Befeel, mat deem s du se préifs.
 
 All Aufgab brauch e puer Schrëtt, déi meescht dovun an der App.
 
-- [E Kontakt bäisetzen](/support/add-contact/): aus engem Advert oder mat
-  engem QR-Code.
-- [Eng privat Message schécken](/support/private-message/): un ee Kontakt,
-  vun Enn zu Enn verschlësselt.
-- [E Repeater erreechen](/support/reach-repeater/): mell dech iwwer de Mesh un
-  a kuck, ob en äntwert.
-- [E Repeater verwalten](/support/manage-repeater/): änner seng Astellungen
-  iwwer de Funk.
-- [Däi Schlëssel wiesselen](/support/change-key/): en neie Prefix fir e
-  Repeater, oder d'Identitéit vun dengem Companion op engem neie Board.
+- [E Kontakt derbäisetzen](/support/add-contact/): vun engem Advert oder mat engem QR-Code.
+- [Eng privat Message schécken](/support/private-message/): un ee Kontakt, vun
+  Enn zu Enn verschlësselt.
+- [E private Kanal uleeën](/support/private-channel/): e Gruppechat, deen nëmmen
+  d'Leit mat sengem Schlëssel liese kënnen.
+- [E Repeater erreechen](/support/reach-repeater/): mell dech iwwer de Mesh un a
+  préif, ob en äntwert.
+- [E Repeater verwalten](/support/manage-repeater/): änner seng Astellungen iwwer
+  de Funk.
+- [Däi Schlëssel änneren](/support/change-key/): en neie Prefix fir e Repeater, oder
+  d'Identitéit vun dengem Companion op engem neie Board.
 
 ## Nach ëmmer hänke bliwwen? {#stuck}
 

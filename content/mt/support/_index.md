@@ -5,11 +5,11 @@ description: 'Solvi l-problemi komuni ta'' MeshCore u agħmel il-ħidmiet ta'' k
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ca005e52'
-  seeded: '2026-12-13'
+  source_hash: '76b7f58d'
+  seeded: '2026-12-18'
   fields: {title: 'b79cac92', lead: '433f9eaf', description: 'b6b631f3'}
-  sections: ['e3b0c442', '214f699e', '26a8b7ef', '691f120e']
-  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', '171f6b64', 'b10034a7', '654f33ff']
+  sections: ['e3b0c442', '214f699e', 'd6fd8f4a', '691f120e']
+  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', 'e6c714c3', 'b10034a7', '654f33ff']
 ---
 
 ## Solvi problema {#problems}
@@ -28,10 +28,11 @@ Dawn huma l-problemi li l-aktar jiltaqgħu magħhom sidien ġodda ta' node. Kull
 Kull kompitu jieħu ftit passi, il-biċċa l-kbira minnhom fl-app.
 
 - [Żid kuntatt](/support/add-contact/): minn advert jew b'kodiċi QR.
-- [Ibgħat messaġġ privat](/support/private-message/): lil kuntatt wieħed, kriptat minn tarf għal tarf.
+- [Ibgħat messaġġ privat](/support/private-message/): lil kuntatt wieħed, ikkriptat minn tarf għal tarf.
+- [Oħloq kanal privat](/support/private-channel/): chat tal-grupp li jaqrawh biss in-nies li għandhom iċ-ċavetta tiegħu.
 - [Ilħaq repeater](/support/reach-repeater/): idħol permezz tal-mesh u ċċekkja li jwieġeb.
 - [Immaniġġja repeater](/support/manage-repeater/): ibdel is-settings tiegħu permezz tar-radju.
-- [Ibdel iċ-ċavetta tiegħek](/support/change-key/): prefiss ġdid għal repeater, jew l-identità tal-companion tiegħek fuq board ġdida.
+- [Ibdel iċ-ċavetta tiegħek](/support/change-key/): prefiss ġdid għal repeater, jew l-identità tal-companion tiegħek fuq board ġdid.
 
 ## Għadek imwaħħal? {#stuck}
 

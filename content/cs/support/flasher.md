@@ -5,11 +5,11 @@ description: Webový flasher pro MeshCore nefunguje? Použij Chrome, Edge nebo O
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '19031f8f'
-  seeded: '2026-12-12'
+  source_hash: '18c721ad'
+  seeded: '2026-12-18'
   fields: {title: 'f292794c', lead: '7b3f77ba', description: '7391c9fe'}
-  sections: ['bf132b25', '07e60746', 'c372e7b8', '447b496e', 'b42fa3a6', '77cc5f93', '4607a624']
-  blocks: ['bf132b25', '102d8b39', 'fa65f413', '32e1d9dc', 'bccadf4d', '4dab4f65', '2b76aaee', '489efc8a', '6ec1d0de', '663e6e3a', 'a6c4da1c', '639c01bb', 'af3b96ea', 'e4fb2b33', '2a804d39', '9f6efd17']
+  sections: ['bf132b25', '07e60746', 'c372e7b8', '447b496e', 'b42fa3a6', '2dd4212b', '4607a624']
+  blocks: ['bf132b25', '102d8b39', 'fa65f413', '32e1d9dc', 'bccadf4d', '4dab4f65', '2b76aaee', '489efc8a', '6ec1d0de', '663e6e3a', 'a6c4da1c', '639c01bb', '117fbcd9', 'af3b96ea', 'e4fb2b33', '2a804d39', '9f6efd17']
 ---
 
 Tato stránka vychází z firmwaru MeshCore 1.19.0 a z flasheru na tomto webu.
@@ -45,6 +45,11 @@ uživatelský účet potřebuje přístup k portu:
 ```
 sudo setfacl -m u:$USER:rw /dev/ttyUSB0
 ```
+
+Desky, které se připojují přes USB přímo v čipu, třeba Heltec V4, se místo toho
+zobrazí jako `/dev/ttyACM0`. V příkazu pak použij tento název. Ten svůj zjistíš
+tak, že spustíš `ls /dev/ttyACM* /dev/ttyUSB*` jednou s připojenou deskou a jednou
+bez ní. Název, který zmizí, patří tvé desce.
 
 Nebo se přidej do skupiny `dialout` a znovu se přihlas.
 

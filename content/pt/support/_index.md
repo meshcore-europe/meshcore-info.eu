@@ -5,11 +5,11 @@ description: 'Resolve os problemas mais comuns do MeshCore e faz as tarefas do d
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ca005e52'
-  seeded: '2026-12-12'
+  source_hash: '76b7f58d'
+  seeded: '2026-12-18'
   fields: {title: 'b79cac92', lead: '433f9eaf', description: 'b6b631f3'}
-  sections: ['e3b0c442', '214f699e', '26a8b7ef', '691f120e']
-  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', '171f6b64', 'b10034a7', '654f33ff']
+  sections: ['e3b0c442', '214f699e', 'd6fd8f4a', '691f120e']
+  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', 'e6c714c3', 'b10034a7', '654f33ff']
 ---
 
 ## Resolver um problema {#problems}
@@ -35,16 +35,17 @@ que a verifica.
 
 Cada tarefa tem alguns passos, a maioria na app.
 
-- [Adicionar um contacto](/support/add-contact/): a partir de um anúncio ou com
-  um código QR.
-- [Enviar uma mensagem privada](/support/private-message/): para um contacto,
-  cifrada de ponta a ponta.
-- [Contactar um repetidor](/support/reach-repeater/): inicia sessão pela mesh e
-  verifica se responde.
-- [Gerir um repetidor](/support/manage-repeater/): altera as definições dele
-  por rádio.
-- [Mudar a tua chave](/support/change-key/): um novo prefixo para um repetidor,
-  ou a identidade do teu companion numa placa nova.
+- [Adicionar um contacto](/support/add-contact/): a partir de um anúncio ou com um código QR.
+- [Enviar uma mensagem privada](/support/private-message/): para um contacto, cifrada
+  de ponta a ponta.
+- [Criar um canal privado](/support/private-channel/): uma conversa de grupo que só
+  quem tem a chave consegue ler.
+- [Alcançar um repetidor](/support/reach-repeater/): inicia sessão pela mesh e confirma
+  que ele responde.
+- [Gerir um repetidor](/support/manage-repeater/): altera as definições dele por
+  rádio.
+- [Mudar a tua chave](/support/change-key/): um prefixo novo para um repetidor, ou a
+  identidade do teu companion numa placa nova.
 
 ## Ainda sem solução? {#stuck}
 

@@ -6,11 +6,11 @@ description: Il preset radio di MeshCore per ogni area in Europa, le sue regioni
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2c23f83a'
-  seeded: '2026-12-12'
+  source_hash: '7fbb62e6'
+  seeded: '2026-12-18'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['eaaa40dc', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Ogni area qui sotto usa un proprio preset radio, oppure cambia alcuni valori predefiniti di MeshCore. Tutto ciò che non è elencato resta al valore predefinito, quindi cambi solo ciò che la tua area ha cambiato. Un ripetitore inoltra i messaggi per tutti. Un companion è il nodo da cui invii i messaggi: è abbinato al tuo telefono o portatile tramite Bluetooth o USB, oppure ha un proprio schermo.
@@ -23,11 +23,7 @@ sugli 868 MHz.
 
 ## Limitare il traffico {#traffic}
 
-Queste impostazioni valgono per ogni area. Ogni ripetitore ritrasmette ogni messaggio
-flood che sente. Un tuo messaggio costa una trasmissione, più una per ogni
-ripetitore che lo sente. Con il duty cycle del 10% un ripetitore può inviare
-circa 680 pacchetti all'ora, e tutti quelli nella sua zona se li dividono.
-Un messaggio che arriva più lontano del necessario ne consuma una parte.
+Queste impostazioni valgono per ogni area. Ogni ripetitore inoltra ogni messaggio flood che sente. Un tuo messaggio costa una trasmissione, più una per ogni ripetitore che lo sente. Con il duty cycle del 10% un ripetitore può trasmettere per 360 secondi all'ora. Un messaggio breve su un canale dura circa 0,5 secondi con il preset EU/UK (Narrow). Con un preset SF7 come Netherlands dura 0,23 secondi. Un ripetitore può quindi inoltrarne circa 650 o 1.500 all'ora, e chi gli sta intorno si divide quel numero. Un messaggio che va più lontano del necessario ne consuma una parte.
 
 **Invia alla regione più piccola che raggiunge le persone a cui scrivi.**
 Le regioni sono annidate: un paese, una provincia, un gruppo locale. Ognuna ha

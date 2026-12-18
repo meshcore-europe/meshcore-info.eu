@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-12'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 MeshCore est un logiciel libre pour de petites radios LoRa. LoRa est une technique radio qui transmet de petites quantités de données sur de longues distances, avec très peu d'énergie. Une radio équipée de MeshCore s'appelle un *nœud*. Appairé à l'appli de ton téléphone ou de ton ordinateur portable, ou avec son propre écran et son clavier, il envoie du texte à des personnes situées à des kilomètres. Il n'y a ni antenne-relais, ni routeur, ni opérateur entre les deux.
@@ -114,28 +114,29 @@ Dans une zone, tout le monde utilise le même préréglage, sinon les radios ne 
 
 ## À quoi les gens l'utilisent {#uses}
 
-- Rester en contact en randonnée, en mer et dans les festivals, là où le réseau mobile
+- Rester en contact en randonnée, en mer et dans les festivals où le réseau mobile
   est saturé ou absent. Cela fonctionne aussi
   [sans répéteur](/guides/without-a-repeater/).
-- Un canal de secours pour la famille ou les voisins quand le courant ou les réseaux mobiles
-  tombent en panne. Le 28 avril 2025, l'Espagne et le Portugal ont été privés de courant,
-  jusqu'à 20 heures par endroits.
+- Un canal de secours pour la famille ou les voisins quand le courant ou les réseaux
+  mobiles tombent en panne. Le 28 avril 2025, l'Espagne et le Portugal ont subi une coupure de courant, par endroits
+  jusqu'à 20 heures. [Quand le courant est coupé pendant des jours](/guides/power-cut/)
+  explique ce qu'il faut préparer à l'avance.
 - Une solution de secours pour les autorités locales quand leurs réseaux habituels tombent en panne. À
   Amsterdam, [Waag et la ville](https://waag.org/en/project/nodenet/)
   l'ont testée de décembre 2025 à mai 2026, avec 30 nœuds MeshCore que
   des habitants gardaient chez eux.
-  Dans la Drenthe, la [région de sécurité et 2 entreprises](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) ont installé un
+  En Drenthe, la [région de sécurité et 2 entreprises](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) ont installé un
   répéteur sur la tour de télévision de Hoogersmilde pour la tester.
-- Discuter en local sur des radios que les gens possèdent eux-mêmes.
+- Discuter en local sur des radios dont les gens sont eux-mêmes propriétaires.
 - Garder une équipe de recherche et de sauvetage en contact là où il n'y a pas de réseau mobile.
   MeshCore SAR, une appli communautaire présentée dans [Projets](/projects/), ajoute des cartes et
-  le partage des positions.
-- Vérifier un site isolé depuis chez toi. Les répéteurs et les nœuds capteurs indiquent
+  des positions partagées.
+- Contrôler un site isolé depuis chez toi. Les répéteurs et les nœuds capteurs indiquent
   la tension de leur batterie et d'autres mesures quand tu le demandes.
-- Surveiller un capteur. Un nœud capteur fait tourner le micrologiciel de MeshCore conçu pour
-  prendre des mesures. Il garde un historique de la tension de sa batterie. Connecte-toi
-  en admin et il t'alerte quand la batterie faiblit. Tu ajoutes des alertes pour
-  d'autres mesures avec ton propre code.
+- Surveiller un capteur. Un nœud capteur fait tourner le micrologiciel de MeshCore dédié aux
+  mesures. Il garde un historique de la tension de sa batterie. Connecte-toi en admin et il
+  t'alerte quand la batterie est faible. Tu ajoutes des alertes pour d'autres mesures
+  avec ton propre code.
 - Commander quelque chose à distance, comme une pompe. Tu l'ajoutes au micrologiciel
   du capteur avec ton propre code.
 - Expérimenter avec la radio, les antennes, l'énergie solaire et les logiciels open source.

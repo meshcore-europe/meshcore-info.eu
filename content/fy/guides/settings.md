@@ -6,11 +6,11 @@ description: De MeshCore radio-preset per gebiet yn Europa, de regio's dêrfan, 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2c23f83a'
-  seeded: '2026-12-12'
+  source_hash: '7fbb62e6'
+  seeded: '2026-12-18'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['eaaa40dc', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Elk gebiet hjirûnder brûkt in eigen radiopreset, of feroaret in pear
@@ -28,7 +28,7 @@ op 868 MHz besjen.
 
 ## Hâld it ferkear leech {#traffic}
 
-Dizze ynstellingen jilde foar elk gebiet. Elke repeater stjoert elk flood-berjocht dat er heart troch. Ien berjocht fan dy kostet ien útstjoering, plus ien foar elke repeater dy't it heart. Under de 10% duty cycle kin in repeater sawat 680 pakketten yn 'e oere stjoere, en elkenien om him hinne dielt dat oantal. In berjocht dat fierder giet as nedich, brûkt dêr in diel fan op.
+Dizze ynstellingen jilde foar elk gebiet. Elke repeater stjoert elk flood-berjocht troch dat er heart. Ien berjocht fan dy kostet ien útstjoering, plus ien foar elke repeater dy't it heart. Ûnder de duty cycle fan 10% mei in repeater 360 sekonden per oere útstjoere. In koart kanaalberjocht duorret sa'n 0,5 sekonden op de EU/UK (Narrow)-preset en 0,23 sekonden op in SF7-preset lykas Netherlands. In repeater kin dêr dan sa'n 650 of 1.500 fan per oere trochstjoere, en elkenien om him hinne dielt dat oantal. In berjocht dat fierder giet as it hoecht, brûkt dêr in diel fan op.
 
 **Stjoer nei de lytste regio dy't de minsken berikt dêr'tst nei skriuwst.**
 Regio's sitte yn inoar: in lân, in provinsje, in pleatslike groep, elk mei in eigen koade,

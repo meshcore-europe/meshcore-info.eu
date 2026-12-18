@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-12'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 MeshCore je svobodný software pro malá LoRa rádia. LoRa je rádiová technologie,
@@ -153,28 +153,30 @@ Některé země a regiony používají variantu. Kterou, ví tvoje
 
 ## K čemu to lidé používají {#uses}
 
-- Kontakt na túrách, na moři a na festivalech, kde je mobilní síť
+- Spojení na túrách, na moři a na festivalech, kde je mobilní síť
   přetížená nebo chybí. Funguje to i
   [bez repeateru](/guides/without-a-repeater/).
-- Záložní kanál pro rodinu nebo sousedy, když vypadne proud nebo selžou mobilní
-  sítě. 28. dubna 2025 zůstaly Španělsko a Portugalsko bez proudu, místy
-  až 20 hodin.
-- Záloha pro místní úřady, když selžou jejich běžné sítě. V Amsterdamu to
-  [Waag a město](https://waag.org/en/project/nodenet/) testovaly od prosince
-  2025 do května 2026. Použily 30 uzlů MeshCore, které měli obyvatelé doma.
+- Záložní spojení pro rodinu nebo sousedy, když vypadne proud nebo mobilní
+  sítě. 28. dubna 2025 přišlo Španělsko a Portugalsko o proud, místy až na
+  20 hodin. [Když není proud celé dny](/guides/power-cut/)
+  ukazuje, co si připravit, než k tomu dojde.
+- Záloha pro místní úřady, když selžou jejich běžné sítě. V
+  Amsterdamu to [Waag a město](https://waag.org/en/project/nodenet/)
+  testovaly od prosince 2025 do května 2026 se 30 uzly MeshCore, které
+  měli obyvatelé doma.
   V Drenthe umístily [bezpečnostní region a 2 firmy](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/)
   repeater na televizní věž v Hoogersmilde, aby to otestovaly.
 - Místní chat na rádiích, která lidé sami vlastní.
 - Spojení pro pátrací a záchranný tým tam, kde není mobilní síť.
   MeshCore SAR, komunitní aplikace v [Projektech](/projects/), přidává mapy
   a sdílené polohy.
-- Kontrola vzdáleného místa z domova. Repeatery a senzorové uzly hlásí
-  napětí baterie a další hodnoty, když se zeptáš.
+- Kontrola vzdáleného místa z domova. Repeatery a senzorové uzly ti na
+  vyžádání nahlásí napětí baterie a další hodnoty.
 - Hlídání senzoru. Na senzorovém uzlu běží firmware MeshCore pro měření.
   Uchovává historii napětí své baterie. Když se přihlásíš jako admin,
-  upozorní tě, až bude baterie docházet. Upozornění na další hodnoty
-  přidáš vlastním kódem.
-- Spínání něčeho na dálku, třeba čerpadla. To přidáš do firmwaru senzoru
+  upozorní tě na slabou baterii. Upozornění pro další hodnoty přidáš
+  vlastním kódem.
+- Zapínání něčeho na dálku, třeba čerpadla. To přidáš do firmwaru senzoru
   vlastním kódem.
 - Experimenty s rádiem, anténami, solární energií a open source softwarem.
 

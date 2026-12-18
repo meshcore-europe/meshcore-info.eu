@@ -3,7 +3,7 @@
     "language": "lv",
     "name": "Latviešu",
     "managed_by": "community",
-    "updated": "2026-12-12"
+    "updated": "2026-12-18"
   },
   "site_tagline": {
     "value": "Saziņa bez tīkla visā Eiropā",
@@ -155,6 +155,18 @@
     "_seeded": "2026-11-30",
     "_source": "f3e7ef10"
   },
+  "meta_title.guides-hub-and-spoke": {
+    "value": "Hub and spoke MeshCore tīklā: mugurkauls?",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "e7b935d1"
+  },
+  "meta_title.guides-power-cut": {
+    "value": "MeshCore ilgā elektrības pārtraukumā: sagatavojies tagad",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "f78aca85"
+  },
   "meta_title.guides-settings": {
     "value": "MeshCore iestatījumi un priekšiestatījums pa valstīm",
     "_ai": true,
@@ -244,6 +256,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "b4e9f0cd"
+  },
+  "meta_title.support-private-channel": {
+    "value": "Kā izveidot privātu kanālu MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "af65007d"
   },
   "meta_title.support-reach-repeater": {
     "value": "Kā savienoties ar MeshCore retranslatoru",
@@ -1601,6 +1619,54 @@
     "_seeded": "2026-11-02",
     "_source": "4b87271b"
   },
+  "projects_picks_title": {
+    "value": "Sāc šeit",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2adc964c"
+  },
+  "projects_picks_lead": {
+    "value": "Īsa izlase tam, ko vēlas darīt lielākā daļa cilvēku. Pilns saraksts ir zemāk.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "be47126b"
+  },
+  "project_pick_start": {
+    "value": "Uzliec MeshCore uz radio",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "8d932a51"
+  },
+  "project_pick_app": {
+    "value": "Sūti ziņas no sava telefona",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "ecb67bf6"
+  },
+  "project_pick_lookup": {
+    "value": "Atrodi plati vai tīklu",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "dc0cc808"
+  },
+  "project_pick_network": {
+    "value": "Apskati tīklu",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6f3b43a5"
+  },
+  "project_pick_home": {
+    "value": "Savieno savu viedo māju",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "735d2c47"
+  },
+  "project_pick_build": {
+    "value": "Izveido savu rīku",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "79f33988"
+  },
   "projects_add_cta": {
     "value": "Iesniedz projektu",
     "_ai": true,
@@ -2537,6 +2603,12 @@
     "_seeded": "2026-11-02",
     "_source": "c57f1887"
   },
+  "community.nl-lora-limburg.desc": {
+    "value": "Limburgas MeshCore kopienas vietne. Tajā ir mezglu karte, Limburgā lietotie radio iestatījumi un reģiona tvērums (nl-li). Ir arī ziņas par testiem, piemēram, par tiltu starp 868 un 433 MHz.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "96e72f1a"
+  },
   "community.nl-mesh-twente.desc": {
     "value": "Telegram čats, ko izveidoja mesh tīkla entuziasti Tventē. Gaidīti arī entuziasti no Sallandes, Ahterhukas un pārējās Overeiselas, Drentes un Gelderlandes.",
     "_ai": true,
@@ -2554,6 +2626,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "a967038e"
+  },
+  "community.nl-stta-arnhem.desc": {
+    "value": "Radioamatieru fonds Arnhemā. Papildus saviem balss retranslatoriem tas uztur MeshCore retranslatoru. Vietne ir par balss retranslatoriem.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2b0b89b0"
   },
   "community.be-radio-actief.desc": {
     "value": "Beļģijas wiki un Discord, ko sāka radioamatieri, kuri 2025. gada beigās atveda MeshCore uz Beļģiju. Daļa no plašākas radio hobija kopienas.",
@@ -2656,6 +2734,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "ac280630"
+  },
+  "community.dk-meshview.desc": {
+    "value": "Dānijas MeshCore tīkla karte un analizators, laba vieta, kur sākt jauniem lietotājiem Dānijā. Tā ved uz dāņu ceļvežiem un kopienu.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "3b8ced83"
   },
   "community.se-meshat.desc": {
     "value": "Zviedrijas satikšanās vieta mesh tīklu interesentiem, ar forumu, Discord un Matrix istabu. Tā uztur MeshCore MQTT un karšu pakalpojumus un aptver arī citus mesh projektus.",
@@ -3119,6 +3203,12 @@
     "_seeded": "2026-11-02",
     "_source": "b7456441"
   },
+  "map.dk-meshcom-analyzer.desc": {
+    "value": "MeshCore Analyzer meshcom.dk krāsās. meshcom.dk ir Dienvidjitlandes (Sønderjylland) kopienas mesh tīkls.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "a47bd735"
+  },
   "map.nl-cornmeister.desc": {
     "value": "MeshCore Analyzer Cornmeister.nl krāsās, kas atveras ar Nīderlandes skatu.",
     "_ai": true,
@@ -3196,6 +3286,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "23bca522"
+  },
+  "map.dk-meshview.desc": {
+    "value": "Dānijas MeshCore tīkla karte un analizators: mezgli un tiešraides pakešu plūsma Dānijā.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "024b04e4"
   },
   "project.meshcore-firmware.desc": {
     "value": "Oficiālā MeshCore programmaparatūra un maršrutēšanas bibliotēka LoRa platēm, ar companion, retranslatora, istabas servera un sensora lomām.",
@@ -3328,6 +3424,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "5f288c67"
+  },
+  "project.mcrs.desc": {
+    "value": "Retranslatora programmaparatūra, rakstīta Rust valodā, kas darbojas ar MeshCore tīklu. Tā startē ar saviem iestatījumiem un radio vērtībām, tāpēc pēc ierakstīšanas iestati savu vietējo priekšiestatījumu.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "56625268"
   },
   "project.meshcore-solo.desc": {
     "value": "Companion programmaparatūras atzars, kas pievieno bezsaistes GPS navigāciju ar ceļa punktiem, kompasu un GPX eksportu.",
@@ -3551,6 +3653,12 @@
     "_seeded": "2026-12-12",
     "_source": "18c5b4fe"
   },
+  "project.lora-bonn.desc": {
+    "value": "Cik tālu LoRa sniedzas pilsētā, izmērīts: sensori uz 4 atkritumu mašīnām Bonnā 230 dienas sūtīja LoRa ziņas 9 uztvērējiem uz jumtiem. 112 000 mērījumi, karte un analīze ir atklāti pieejami.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6931289c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "MeshCore ekosistēmas katalogs: reģionālie tīkli ar to radio iestatījumiem, ierīces, programmaparatūras būvējumi un programmatūra. Tajā ir arī 3D drukājami korpusi un retranslatora komandu saraksts.",
     "_ai": true,
@@ -3664,6 +3772,30 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "8a371928"
+  },
+  "guides_card_hub_and_spoke_title": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "guides_card_hub_and_spoke_desc": {
+    "value": "Mugurkauls ar vietējām šūnām ap to: ko tas atrisinātu, kāpēc MeshCore to vēl nespēj un kas strādā jau šodien.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "b0ccb54e"
+  },
+  "guides_card_power_cut_title": {
+    "value": "Kad elektrības nav vairākas dienas",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "d0928dc1"
+  },
+  "guides_card_power_cut_desc": {
+    "value": "Ko iestatīt jau tagad, lai tu vēl varētu sūtīt ziņas, kad nav ne elektrības, ne interneta.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "150672ca"
   },
   "guides_card_filter_title": {
     "value": "Pakešu filtrs",
@@ -7342,6 +7474,30 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "6b6b932a"
+  },
+  "menu_guide_hub_and_spoke": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "menu_guide_hub_and_spoke_sub": {
+    "value": "Mugurkauls ar šūnām ap to",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "4778fac6"
+  },
+  "menu_guide_power_cut": {
+    "value": "Elektrības pārtraukums",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "5540d772"
+  },
+  "menu_guide_power_cut_sub": {
+    "value": "Sagatavojies tagad, sūti ziņas, kad nav elektrības",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "09a9d05a"
   },
   "menu_guide_filter": {
     "value": "Pakešu filtrs",

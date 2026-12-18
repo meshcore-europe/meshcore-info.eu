@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-13'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 MeshCore LoRa irrati txikietarako software librea da. LoRa datu kopuru txikiak distantzia luzeetara
@@ -98,26 +98,27 @@ Eremu bateko guztiek aurrezarpen bera erabiltzen dute, bestela irratiek ezin dut
 
 ## Zertarako erabiltzen duen jendeak {#uses}
 
-- Mendi-ibilaldietan, itsasoan eta jaialdietan harremanetan egotea, sare mugikorra gainezka dagoenean edo ez dagoenean. Hau
-  [errepikagailurik gabe](/guides/without-a-repeater/) ere badabil.
-- Familiarentzako edo auzokoentzako ordezko kanal bat, argindarrak edo sare mugikorrek
-  huts egiten dutenean. 2025eko apirilaren 28an Espainiak eta Portugalek argindarra galdu zuten, leku batzuetan
-  gehienez 20 orduz.
-- Tokiko agintarientzako ordezko aukera bat, haien ohiko sareek huts egiten dutenean.
+- Mendi-irteeretan, itsasoan eta sare mugikorra gainezka dagoen edo ez dagoen jaialdietan harremanetan egoteko. [Errepikagailurik gabe](/guides/without-a-repeater/)
+  ere badabil.
+- Familiarentzat edo auzokoentzat ordezko kanal bat, argindarrak edo sare mugikorrek huts egiten dutenean. 2025eko apirilaren 28an Espainiak eta Portugalek argindarra galdu zuten, leku batzuetan
+  20 ordu arte. [Argindarra egunetan joaten denean](/guides/power-cut/)
+  gidak erakusten du zer prestatu behar duzun hori gertatu aurretik.
+- Tokiko agintarientzat ordezko aukera bat, beren ohiko sareek huts egiten dutenean.
   Amsterdamen, [Waag-ek eta udalak](https://waag.org/en/project/nodenet/)
   hau probatu zuten 2025eko abendutik 2026ko maiatzera, bizilagunek etxean zituzten
   30 MeshCore nodorekin.
   Drenthen, [segurtasun-eskualdeak eta 2 enpresak](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/)
-  errepikagailu bat jarri zuten Hoogersmildeko telebista-dorrean, proba egiteko.
-- Tokiko txata, jendearen beraren irratietan.
-- Bilaketa eta salbamen talde bat harremanetan mantentzea, sare mugikorrik ez dagoen lekuetan.
-  MeshCore SAR [Proiektuak](/projects/) orrian dagoen komunitate-aplikazio bat da, eta mapak eta
-  kokapen partekatuak gehitzen ditu.
-- Urruneko leku bat etxetik egiaztatzea. Errepikagailuek eta sentsore-nodoek
-  bateriaren tentsioa eta beste neurketa batzuk bidaltzen dituzte, zuk eskatzen duzunean.
-- Sentsore bat zaintzea. Sentsore-nodo batek MeshCore-ren neurketarako firmwarea darabil.
-  Bateriaren tentsioaren historia gordetzen du. Admin gisa saioa hasten baduzu,
-  bateria ahultzen denean abisua bidaltzen dizu. Beste neurketa batzuetarako abisuak zeure kodearekin gehitzen dituzu.
+  errepikagailu bat jarri zuten Hoogersmildeko telebista-dorrean, hau probatzeko.
+- Tokiko txata, jendeak berak dituen irratietan.
+- Bilaketa- eta salbamendu-talde bat harremanetan edukitzea, sare mugikorrik ez dagoen lekuan.
+  MeshCore SAR, [Proiektuak](/projects/) orrian dagoen komunitateko aplikazio bat, mapak eta
+  partekatutako kokapenak gehitzen ditu.
+- Urruneko leku bat etxetik egiaztatzea. Errepikagailuek eta sentsore-nodoek beren
+  bateriaren tentsioa eta beste neurketa batzuk bidaltzen dizkizute, zuk eskatzean.
+- Sentsore bat zaintzea. Sentsore-nodo batek MeshCore-ren neurketetarako firmwarea
+  darabil. Bere bateriaren tentsioaren historia gordetzen du. Hasi saioa admin gisa, eta
+  abisua emango dizu bateria agortzen ari denean. Beste neurketetarako abisuak zeure
+  kodearekin gehitzen dituzu.
 - Urrun dagoen zerbait piztu edo itzaltzea, ponpa bat adibidez. Hori sentsore-firmwareari
   zeure kodearekin gehitzen diozu.
 - Irratiarekin, antenekin, eguzki-energiarekin eta kode irekiko softwarearekin esperimentatzea.

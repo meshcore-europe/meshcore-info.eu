@@ -6,11 +6,11 @@ description: MeshCore-förinställningen för radio per område i Europa, dess r
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2c23f83a'
-  seeded: '2026-12-12'
+  source_hash: '7fbb62e6'
+  seeded: '2026-12-18'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['eaaa40dc', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Varje område nedan använder sin egen radioförinställning eller ändrar några av MeshCores
@@ -23,11 +23,7 @@ Bluetooth eller USB, eller så har den en egen skärm.
 
 ## Håll nere trafiken {#traffic}
 
-De här inställningarna gäller i alla områden. Varje repeater skickar vidare alla flood-meddelanden
-den hör. Ett meddelande från dig kostar en sändning, plus en för varje repeater
-som hör det. Med en duty cycle på 10% kan en repeater skicka ungefär 680 paket i timmen.
-Alla runt omkring den delar på det antalet. Ett meddelande som når längre än det behöver
-tar en del av det i onödan.
+Inställningarna här gäller för alla områden. Varje repeater skickar vidare alla flood-meddelanden den hör. Ett meddelande från dig kostar en sändning, plus en för varje repeater som hör det. Med en duty cycle på 10 % får en repeater sända i 360 sekunder per timme. Ett kort kanalmeddelande tar cirka 0,5 sekunder med förinställningen EU/UK (Narrow). Med en SF7-förinställning som Netherlands tar det 0,23 sekunder. En repeater kan då skicka vidare cirka 650 respektive 1 500 sådana per timme. Alla runt omkring den delar på det antalet. Ett meddelande som når längre än nödvändigt förbrukar en del av det.
 
 **Skicka till den minsta region som når dem du skriver till.** Regioner ligger
 inuti varandra: ett land, en provins, en lokal grupp, var och en med en egen kod,

@@ -5,11 +5,11 @@ description: 'Riješi najčešće probleme s MeshCoreom i obavi svakodnevne zada
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ca005e52'
-  seeded: '2026-12-12'
+  source_hash: '76b7f58d'
+  seeded: '2026-12-18'
   fields: {title: 'b79cac92', lead: '433f9eaf', description: 'b6b631f3'}
-  sections: ['e3b0c442', '214f699e', '26a8b7ef', '691f120e']
-  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', '171f6b64', 'b10034a7', '654f33ff']
+  sections: ['e3b0c442', '214f699e', 'd6fd8f4a', '691f120e']
+  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', 'e6c714c3', 'b10034a7', '654f33ff']
 ---
 
 ## Riješi problem {#problems}
@@ -36,14 +36,16 @@ kojom to provjeravaš.
 Svaki zadatak ima nekoliko koraka, a većinu radiš u aplikaciji.
 
 - [Dodaj kontakt](/support/add-contact/): iz adverta ili pomoću QR koda.
-- [Pošalji privatnu poruku](/support/private-message/): jednom kontaktu,
-  šifrirano s kraja na kraj.
-- [Dođi do repetitora](/support/reach-repeater/): prijavi se preko mesh mreže i
-  provjeri odgovara li.
+- [Pošalji privatnu poruku](/support/private-message/): jednom kontaktu, šifrirano
+  od kraja do kraja.
+- [Napravi privatni kanal](/support/private-channel/): grupni chat koji mogu čitati
+  samo ljudi s njegovim ključem.
+- [Dođi do repetitora](/support/reach-repeater/): prijavi se preko mesha i provjeri
+  odgovara li.
 - [Upravljaj repetitorom](/support/manage-repeater/): promijeni mu postavke
   preko radija.
 - [Promijeni svoj ključ](/support/change-key/): novi prefiks za repetitor ili
-  identitet tvog companiona na novoj pločici.
+  identitet svog companiona na novoj pločici.
 
 ## Još uvijek ne ide? {#stuck}
 

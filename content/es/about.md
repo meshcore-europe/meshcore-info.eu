@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-12'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 MeshCore es software libre para radios LoRa pequeñas. LoRa es una técnica de radio
@@ -161,29 +161,30 @@ sí. Algunos países y regiones usan una variante: tu
 
 ## Para qué lo usa la gente {#uses}
 
-- Mantener el contacto en rutas de senderismo, en el mar y en festivales donde la red
-  móvil está saturada o no existe. Esto también funciona
+- Mantenerte en contacto en rutas de senderismo, en el mar y en festivales donde la red móvil
+  está saturada o no existe. Esto también funciona
   [sin repetidor](/guides/without-a-repeater/).
-- Un canal de reserva para la familia o los vecinos cuando fallan la luz o la red
-  móvil. El 28 de abril de 2025, España y Portugal se quedaron sin luz, en algunos
-  lugares hasta 20 horas.
+- Un canal de reserva para la familia o los vecinos cuando fallan la luz o las redes móviles.
+  El 28 de abril de 2025, España y Portugal se quedaron sin luz, en algunos sitios
+  hasta 20 horas. [Cuando no hay luz durante días](/guides/power-cut/)
+  explica qué preparar antes de que pase.
 - Una reserva para las autoridades locales cuando fallan sus redes habituales. En
   Ámsterdam, [Waag y el ayuntamiento](https://waag.org/en/project/nodenet/)
   lo probaron de diciembre de 2025 a mayo de 2026, con 30 nodos MeshCore que
   los vecinos tenían en casa.
   En Drenthe, la [región de seguridad y 2 empresas](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) pusieron un
   repetidor en la torre de televisión de Hoogersmilde para probarlo.
-- Chat local en radios que son propiedad de los propios usuarios.
+- Chat local en radios que pertenecen a la propia gente.
 - Mantener en contacto a un equipo de búsqueda y rescate donde no hay red móvil.
   MeshCore SAR, una app de la comunidad que está en [Proyectos](/projects/), añade mapas y
-  ubicaciones compartidas.
-- Comprobar un lugar remoto desde casa. Los repetidores y los nodos sensores envían
-  el voltaje de su batería y otras lecturas cuando se lo pides.
-- Vigilar un sensor. Un nodo sensor funciona con el firmware de MeshCore para medir
-  cosas. Guarda un historial del voltaje de su batería. Si inicias sesión como admin,
-  te avisa cuando la batería se está agotando. Los avisos para otras lecturas los añades tú
+  posiciones compartidas.
+- Revisar un lugar remoto desde casa. Los repetidores y los nodos sensores informan de
+  su tensión de batería y de otras lecturas cuando se lo pides.
+- Vigilar un sensor. Un nodo sensor usa el firmware de MeshCore para medir
+  cosas. Guarda un historial de su tensión de batería. Si inicias sesión como admin,
+  te avisa cuando la batería está baja. Los avisos para otras lecturas los añades tú
   con tu propio código.
-- Accionar algo a distancia, como una bomba. Eso lo añades al firmware del sensor
+- Accionar algo a distancia, como una bomba de agua. Eso lo añades tú al firmware del sensor
   con tu propio código.
 - Experimentar con radio, antenas, energía solar y software de código abierto.
 

@@ -5,11 +5,11 @@ description: 'Résous les problèmes MeshCore courants et fais les tâches de to
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ca005e52'
-  seeded: '2026-12-12'
+  source_hash: '76b7f58d'
+  seeded: '2026-12-18'
   fields: {title: 'b79cac92', lead: '433f9eaf', description: 'b6b631f3'}
-  sections: ['e3b0c442', '214f699e', '26a8b7ef', '691f120e']
-  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', '171f6b64', 'b10034a7', '654f33ff']
+  sections: ['e3b0c442', '214f699e', 'd6fd8f4a', '691f120e']
+  blocks: ['e3b0c442', '97bfa0e3', '8e0dfd36', 'df2fad70', '7f546ad4', 'e179e7bb', 'e6c714c3', 'b10034a7', '654f33ff']
 ---
 
 ## Résoudre un problème {#problems}
@@ -38,12 +38,14 @@ Chaque tâche demande quelques étapes, la plupart dans l'appli.
 - [Ajouter un contact](/support/add-contact/) : à partir d'une annonce ou avec un QR code.
 - [Envoyer un message privé](/support/private-message/) : à un seul contact, chiffré
   de bout en bout.
+- [Créer un canal privé](/support/private-channel/) : une discussion de groupe que seules
+  les personnes qui ont sa clé peuvent lire.
 - [Joindre un répéteur](/support/reach-repeater/) : connecte-toi via le maillage et vérifie
   qu'il répond.
 - [Gérer un répéteur](/support/manage-repeater/) : modifie ses réglages par
   radio.
-- [Changer ta clé](/support/change-key/) : un nouveau préfixe pour un répéteur, ou l'identité
-  de ton companion sur une nouvelle carte.
+- [Changer ta clé](/support/change-key/) : un nouveau préfixe pour un répéteur, ou
+  l'identité de ton companion sur une nouvelle carte.
 
 ## Toujours bloqué ? {#stuck}
 

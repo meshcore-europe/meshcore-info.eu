@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-12'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 MeshCore è un software libero per piccole radio LoRa. LoRa è una tecnica radio
@@ -157,29 +157,30 @@ sentono. Alcuni paesi e regioni usano una variante: il tuo
 
 ## A che cosa serve {#uses}
 
-- Restare in contatto durante escursioni, in mare e ai festival dove la rete mobile
+- Restare in contatto durante le escursioni, in mare e ai festival dove la rete mobile
   è sovraccarica o assente. Funziona anche
   [senza un ripetitore](/guides/without-a-repeater/).
-- Un canale di riserva per la famiglia o i vicini quando manca la corrente o la rete
+- Un canale di riserva per la famiglia o i vicini quando mancano la corrente o la rete
   mobile. Il 28 aprile 2025 Spagna e Portogallo sono rimasti senza corrente, in alcune
-  zone fino a 20 ore.
-- Un sistema di riserva per le autorità locali quando le loro reti abituali non funzionano. Ad
+  zone fino a 20 ore. [Quando la corrente manca per giorni](/guides/power-cut/)
+  spiega che cosa preparare prima che succeda.
+- Una riserva per le autorità locali quando le loro reti abituali non funzionano. Ad
   Amsterdam, [Waag e il comune](https://waag.org/en/project/nodenet/)
-  l'hanno testato da dicembre 2025 a maggio 2026, con 30 nodi MeshCore che
+  l'hanno provato da dicembre 2025 a maggio 2026, con 30 nodi MeshCore che
   i residenti tenevano in casa.
-  In Drenthe, la [regione di sicurezza e 2 aziende](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) hanno installato un
-  ripetitore sulla torre TV di Hoogersmilde per testarlo.
-- Chat locale su radio che le persone possiedono.
+  In Drenthe, la [regione di sicurezza e 2 aziende](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) hanno messo un
+  ripetitore sulla torre TV di Hoogersmilde per provarlo.
+- Chat locale su radio che appartengono alle persone stesse.
 - Tenere in contatto una squadra di ricerca e soccorso dove non c'è rete mobile.
   MeshCore SAR, un'app della community su [Progetti](/projects/), aggiunge mappe e
   posizioni condivise.
-- Controllare un sito remoto da casa. Ripetitori e nodi sensore inviano la
-  tensione della batteria e altre letture quando le chiedi.
+- Controllare da casa un sito remoto. Ripetitori e nodi sensore comunicano la
+  tensione della batteria e altre misure quando glielo chiedi.
 - Tenere d'occhio un sensore. Un nodo sensore esegue il firmware di MeshCore per
-  le misurazioni. Conserva uno storico della tensione della batteria. Se accedi come admin,
-  ti avvisa quando la batteria si scarica. Gli avvisi per altre letture li aggiungi
+  le misurazioni. Conserva lo storico della tensione della batteria. Se accedi come admin,
+  ti avvisa quando la batteria è scarica. Gli avvisi per altre misure li aggiungi
   con il tuo codice.
-- Comandare qualcosa a distanza, per esempio una pompa. Lo aggiungi al firmware
+- Comandare a distanza qualcosa, per esempio una pompa. Questa funzione la aggiungi al firmware
   del sensore con il tuo codice.
 - Sperimentare con radio, antenne, energia solare e software open source.
 

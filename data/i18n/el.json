@@ -3,7 +3,7 @@
     "language": "el",
     "name": "Ελληνικά",
     "managed_by": "community",
-    "updated": "2026-12-13"
+    "updated": "2026-12-18"
   },
   "site_tagline": {
     "value": "Μηνύματα χωρίς δίκτυο σε όλη την Ευρώπη",
@@ -155,6 +155,18 @@
     "_seeded": "2026-11-30",
     "_source": "f3e7ef10"
   },
+  "meta_title.guides-hub-and-spoke": {
+    "value": "Hub and spoke στο MeshCore: ένας κορμός;",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "e7b935d1"
+  },
+  "meta_title.guides-power-cut": {
+    "value": "Το MeshCore σε μεγάλη διακοπή ρεύματος: προετοιμάσου τώρα",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "f78aca85"
+  },
   "meta_title.guides-settings": {
     "value": "Ρυθμίσεις και προρύθμιση MeshCore ανά χώρα",
     "_ai": true,
@@ -244,6 +256,12 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "b4e9f0cd"
+  },
+  "meta_title.support-private-channel": {
+    "value": "Πώς φτιάχνεις ιδιωτικό κανάλι στο MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "af65007d"
   },
   "meta_title.support-reach-repeater": {
     "value": "Πώς συνδέεσαι σε αναμεταδότη MeshCore",
@@ -1601,6 +1619,54 @@
     "_seeded": "2026-10-26",
     "_source": "4b87271b"
   },
+  "projects_picks_title": {
+    "value": "Ξεκίνα από εδώ",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2adc964c"
+  },
+  "projects_picks_lead": {
+    "value": "Μια σύντομη επιλογή για ό,τι θέλουν να κάνουν οι περισσότεροι. Η πλήρης λίστα είναι παρακάτω.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "be47126b"
+  },
+  "project_pick_start": {
+    "value": "Βάλε το MeshCore σε έναν ασύρματο",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "8d932a51"
+  },
+  "project_pick_app": {
+    "value": "Στείλε μηνύματα από το κινητό σου",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "ecb67bf6"
+  },
+  "project_pick_lookup": {
+    "value": "Βρες μια πλακέτα ή ένα δίκτυο",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "dc0cc808"
+  },
+  "project_pick_network": {
+    "value": "Δες το δίκτυο",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6f3b43a5"
+  },
+  "project_pick_home": {
+    "value": "Σύνδεσε το έξυπνο σπίτι σου",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "735d2c47"
+  },
+  "project_pick_build": {
+    "value": "Φτιάξε το δικό σου εργαλείο",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "79f33988"
+  },
   "projects_add_cta": {
     "value": "Υπέβαλε ένα έργο",
     "_ai": true,
@@ -2537,6 +2603,12 @@
     "_seeded": "2026-10-26",
     "_source": "c57f1887"
   },
+  "community.nl-lora-limburg.desc": {
+    "value": "Ο ιστότοπος της κοινότητας MeshCore του Limburg. Έχει χάρτη κόμβων, τις ρυθμίσεις ασυρμάτου και το εύρος περιοχής (nl-li) που χρησιμοποιούνται στο Limburg. Έχει και νέα για δοκιμές, όπως μια γέφυρα ανάμεσα σε 868 και 433 MHz.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "96e72f1a"
+  },
   "community.nl-mesh-twente.desc": {
     "value": "Συνομιλία στο Telegram που ξεκίνησαν meshers στο Twente. Καλοδεχούμενοι είναι και οι meshers από το Salland, το Achterhoek και την υπόλοιπη Overijssel, τη Drenthe και τη Gelderland.",
     "_ai": true,
@@ -2554,6 +2626,12 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "a967038e"
+  },
+  "community.nl-stta-arnhem.desc": {
+    "value": "Ίδρυμα ραδιοερασιτεχνών στο Arnhem. Εκτός από τους αναμεταδότες φωνής του, λειτουργεί και έναν αναμεταδότη MeshCore. Ο ιστότοπος αφορά τους αναμεταδότες φωνής.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2b0b89b0"
   },
   "community.be-radio-actief.desc": {
     "value": "Βελγικό wiki και Discord, που ξεκίνησαν ραδιοερασιτέχνες που έφεραν το MeshCore στο Βέλγιο στα τέλη του 2025. Μέρος μιας ευρύτερης κοινότητας ραδιοερασιτεχνισμού.",
@@ -2656,6 +2734,12 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "ac280630"
+  },
+  "community.dk-meshview.desc": {
+    "value": "Ο δανικός χάρτης και αναλυτής του δικτύου MeshCore, καλό σημείο εκκίνησης για νέους χρήστες στη Δανία. Παραπέμπει σε δανικούς οδηγούς και στην κοινότητα.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "3b8ced83"
   },
   "community.se-meshat.desc": {
     "value": "Σουηδικός τόπος συνάντησης για δικτύωση mesh, με φόρουμ, Discord και δωμάτιο Matrix. Τρέχει υπηρεσίες MQTT και χάρτη MeshCore και καλύπτει και άλλα έργα mesh.",
@@ -3119,6 +3203,12 @@
     "_seeded": "2026-10-26",
     "_source": "b7456441"
   },
+  "map.dk-meshcom-analyzer.desc": {
+    "value": "Ο MeshCore Analyzer στα χρώματα του meshcom.dk, του κοινοτικού mesh του Sønderjylland.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "a47bd735"
+  },
   "map.nl-cornmeister.desc": {
     "value": "Ο MeshCore Analyzer στα χρώματα του Cornmeister.nl, που ανοίγει στην Ολλανδία.",
     "_ai": true,
@@ -3196,6 +3286,12 @@
     "_ai": true,
     "_seeded": "2026-10-28",
     "_source": "23bca522"
+  },
+  "map.dk-meshview.desc": {
+    "value": "Ο δανικός χάρτης και αναλυτής του δικτύου MeshCore: κόμβοι και ζωντανή κίνηση πακέτων στη Δανία.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "024b04e4"
   },
   "project.meshcore-firmware.desc": {
     "value": "Το επίσημο υλικολογισμικό MeshCore και η βιβλιοθήκη δρομολόγησης για πλακέτες LoRa, με ρόλους companion, αναμεταδότη, room server και αισθητήρα.",
@@ -3328,6 +3424,12 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "5f288c67"
+  },
+  "project.mcrs.desc": {
+    "value": "Υλικολογισμικό αναμεταδότη γραμμένο σε Rust, που λειτουργεί με το δίκτυο MeshCore. Ξεκινά με δικές του ρυθμίσεις και τιμές ασυρμάτου, οπότε όρισε την τοπική σου προρύθμιση μετά το flashing.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "56625268"
   },
   "project.meshcore-solo.desc": {
     "value": "Fork υλικολογισμικού companion που προσθέτει πλοήγηση GPS εκτός σύνδεσης με σημεία διαδρομής, πυξίδα και εξαγωγή GPX.",
@@ -3551,6 +3653,12 @@
     "_seeded": "2026-12-13",
     "_source": "18c5b4fe"
   },
+  "project.lora-bonn.desc": {
+    "value": "Πόσο μακριά φτάνει το LoRa σε μια πόλη, με μετρήσεις: αισθητήρες σε 4 απορριμματοφόρα στη Βόννη έστελναν μηνύματα LoRa σε 9 δέκτες σε ταράτσες για 230 ημέρες. Οι 112.000 μετρήσεις, ο χάρτης και η ανάλυση είναι ανοιχτά.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6931289c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Ένας κατάλογος του οικοσυστήματος MeshCore: περιφερειακά δίκτυα με τις ρυθμίσεις ραδιοφώνου τους, συσκευές, εκδόσεις υλικολογισμικού και λογισμικό. Έχει επίσης θήκες για 3D εκτύπωση και λίστα με εντολές αναμεταδότη.",
     "_ai": true,
@@ -3664,6 +3772,30 @@
     "_ai": true,
     "_seeded": "2026-12-13",
     "_source": "8a371928"
+  },
+  "guides_card_hub_and_spoke_title": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "guides_card_hub_and_spoke_desc": {
+    "value": "Ένας κορμός με τοπικά κελιά γύρω του: τι θα έλυνε, γιατί το MeshCore δεν μπορεί να το κάνει ακόμα και τι λειτουργεί σήμερα.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "b0ccb54e"
+  },
+  "guides_card_power_cut_title": {
+    "value": "Όταν το ρεύμα λείπει για μέρες",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "d0928dc1"
+  },
+  "guides_card_power_cut_desc": {
+    "value": "Τι να στήσεις τώρα, ώστε να μπορείς να στέλνεις μηνύματα όταν δεν υπάρχει ρεύμα και ίντερνετ.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "150672ca"
   },
   "guides_card_filter_title": {
     "value": "Φίλτρο πακέτων",
@@ -7342,6 +7474,30 @@
     "_ai": true,
     "_seeded": "2026-10-31",
     "_source": "6b6b932a"
+  },
+  "menu_guide_hub_and_spoke": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "menu_guide_hub_and_spoke_sub": {
+    "value": "Ένας κορμός με κελιά γύρω του",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "4778fac6"
+  },
+  "menu_guide_power_cut": {
+    "value": "Διακοπή ρεύματος",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "5540d772"
+  },
+  "menu_guide_power_cut_sub": {
+    "value": "Προετοιμάσου τώρα, στείλε μηνύματα όταν κοπεί το ρεύμα",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "09a9d05a"
   },
   "menu_guide_filter": {
     "value": "Φίλτρο πακέτων",

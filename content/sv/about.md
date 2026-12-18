@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-12'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 MeshCore är fri programvara för små LoRa-radioapparater. LoRa är en radioteknik
@@ -152,26 +152,27 @@ inte höra varandra. Vissa länder och regioner använder en variant: din
   är överbelastat eller saknas. Det fungerar också
   [utan repeater](/guides/without-a-repeater/).
 - En reservkanal för familj eller grannar när strömmen eller mobilnäten
-  slutar fungera. Den 28 april 2025 förlorade Spanien och Portugal strömmen, på vissa platser i
-  upp till 20 timmar.
-- En reserv för lokala myndigheter när deras vanliga nät slutar fungera. I
+  går ner. Den 28 april 2025 blev Spanien och Portugal strömlösa, på vissa
+  platser i upp till 20 timmar. [När strömmen är borta i flera dagar](/guides/power-cut/)
+  visar vad du bör ordna innan det händer.
+- En reserv för lokala myndigheter när deras vanliga nät går ner. I
   Amsterdam testade [Waag och staden](https://waag.org/en/project/nodenet/)
   detta från december 2025 till maj 2026, med 30 MeshCore-noder som
   invånare hade hemma.
   I Drenthe satte [säkerhetsregionen och 2 företag](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) upp en
-  repeater i tv-masten i Hoogersmilde för att testa det.
+  repeater på tv-tornet vid Hoogersmilde för att testa det.
 - Lokal chatt på radioapparater som folk själva äger.
-- Hålla ett sök- och räddningsteam i kontakt där det inte finns något mobilnät.
-  MeshCore SAR, en communityapp under [Projekt](/projects/), lägger till kartor och
+- Hålla kontakten inom ett sök- och räddningsteam där mobilnät saknas.
+  MeshCore SAR, en app från gemenskapen under [Projekt](/projects/), lägger till kartor och
   delade positioner.
-- Kontrollera en avlägsen plats hemifrån. Repeatrar och sensornoder rapporterar sin
-  batterispänning och andra mätvärden när du frågar.
-- Övervaka en sensor. En sensornod kör MeshCores firmware för att mäta
-  saker. Den sparar en historik över sin batterispänning. Logga in som admin, så
-  varnar den dig när batteriet börjar ta slut. Varningar för andra mätvärden lägger du till
-  med egen kod.
-- Slå av och på något långt bort, till exempel en pump. Det lägger du till i sensorns
-  firmware med egen kod.
+- Kontrollera en avlägsen plats hemifrån. Repeatrar och sensornoder rapporterar
+  sin batterispänning och andra mätvärden när du frågar.
+- Övervaka en sensor. En sensornod kör MeshCores firmware för mätningar.
+  Den sparar en historik över sin batterispänning. Logga in som admin, så
+  varnar den dig när batteriet börjar ta slut. Varningar för andra mätvärden
+  lägger du till med din egen kod.
+- Slå av och på något långt bort, till exempel en pump. Det lägger du till i
+  sensorns firmware med din egen kod.
 - Experimentera med radio, antenner, solenergi och programvara med öppen källkod.
 
 Vissa myndigheter bygger eller testar en reservlösning på MeshCore. Vi kontrollerade

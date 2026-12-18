@@ -5,11 +5,11 @@ description: Уеб флашърът на MeshCore не работи? Изпол
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '19031f8f'
-  seeded: '2026-12-13'
+  source_hash: '18c721ad'
+  seeded: '2026-12-18'
   fields: {title: 'f292794c', lead: '7b3f77ba', description: '7391c9fe'}
-  sections: ['bf132b25', '07e60746', 'c372e7b8', '447b496e', 'b42fa3a6', '77cc5f93', '4607a624']
-  blocks: ['bf132b25', '102d8b39', 'fa65f413', '32e1d9dc', 'bccadf4d', '4dab4f65', '2b76aaee', '489efc8a', '6ec1d0de', '663e6e3a', 'a6c4da1c', '639c01bb', 'af3b96ea', 'e4fb2b33', '2a804d39', '9f6efd17']
+  sections: ['bf132b25', '07e60746', 'c372e7b8', '447b496e', 'b42fa3a6', '2dd4212b', '4607a624']
+  blocks: ['bf132b25', '102d8b39', 'fa65f413', '32e1d9dc', 'bccadf4d', '4dab4f65', '2b76aaee', '489efc8a', '6ec1d0de', '663e6e3a', 'a6c4da1c', '639c01bb', '117fbcd9', 'af3b96ea', 'e4fb2b33', '2a804d39', '9f6efd17']
 ---
 
 Тази страница описва фърмуер MeshCore 1.19.0 и флашъра на този сайт.
@@ -46,6 +46,11 @@ translation:
 ```
 sudo setfacl -m u:$USER:rw /dev/ttyUSB0
 ```
+
+Платките, които се свързват през собствения USB на чипа, като Heltec V4,
+се показват вместо това като `/dev/ttyACM0`. Използвай това име в командата. За да
+намериш своето, изпълни `ls /dev/ttyACM* /dev/ttyUSB*` с включена платка и
+после отново без нея. Името, което изчезва, е твоята платка.
 
 Или се добави в групата `dialout` и влез отново в системата.
 

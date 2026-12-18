@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-12'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 MeshCore je brezplačna programska oprema za majhne radijske naprave LoRa. LoRa je radijska tehnika, ki z zelo malo energije pošilja majhne količine podatkov na velike razdalje. Radijski napravi z MeshCore pravimo *vozlišče*. Seznaniš ga z aplikacijo na telefonu ali prenosniku ali pa uporabiš njegov lasten zaslon in tipkovnico. Tako pošiljaš besedilo ljudem, ki so kilometre daleč. Vmes ni nobene bazne postaje, usmerjevalnika ali ponudnika.
@@ -146,32 +146,32 @@ slišijo. Nekatere države in regije uporabljajo različico: katero, ve tvoja
 
 ## Za kaj ga ljudje uporabljajo {#uses}
 
-- Ohranjanje stika na pohodih, na morju in na festivalih, kjer je mobilno omrežje
+- Ostajaš v stiku na pohodih, na morju in na festivalih, kjer je mobilno omrežje
   preobremenjeno ali ga ni. To deluje tudi
   [brez repetitorja](/guides/without-a-repeater/).
-- Rezervni kanal za družino ali sosede, ko izpade elektrika ali mobilno
-  omrežje. 28. aprila 2025 sta Španija in Portugalska ostali brez elektrike,
-  ponekod do 20 ur.
-- Rezervna povezava za lokalne oblasti, ko njihova običajna omrežja odpovejo. V
-  Amsterdamu sta [Waag in mestna občina](https://waag.org/en/project/nodenet/)
-  to preizkušala od decembra 2025 do maja 2026, s 30 vozlišči MeshCore, ki
-  so jih prebivalci hranili doma.
-  V pokrajini Drenthe sta [varnostna regija in 2 podjetji](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/)
-  za preizkus postavila repetitor na televizijski stolp v Hoogersmildu.
-- Lokalni klepet na radijskih postajah, ki jih imajo ljudje v lasti.
-- Ohranjanje stika z ekipo za iskanje in reševanje tam, kjer ni mobilnega omrežja.
+- Rezervni kanal za družino ali sosede, ko odpove elektrika ali mobilno omrežje.
+  28. aprila 2025 sta Španija in Portugalska ostali brez elektrike, ponekod
+  do 20 ur. Vodnik [Ko elektrike ni več dni](/guides/power-cut/)
+  pokaže, kaj nastaviš, preden se to zgodi.
+- Rezerva za lokalne oblasti, ko njihova običajna omrežja odpovejo. V
+  Amsterdamu sta [Waag in mesto](https://waag.org/en/project/nodenet/)
+  to preizkušala od decembra 2025 do maja 2026, s 30 vozlišči MeshCore, ki so
+  jih prebivalci imeli doma.
+  V Drenthu so [varnostna regija in 2 podjetji](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/)
+  za preizkus postavili repetitor na televizijski stolp v Hoogersmildu.
+- Lokalni klepet na radiih, ki so last ljudi samih.
+- Stik med ekipo za iskanje in reševanje tam, kjer ni mobilnega omrežja.
   MeshCore SAR, aplikacija skupnosti na strani [Projekti](/projects/), doda
   zemljevide in deljene položaje.
 - Preverjanje oddaljene lokacije od doma. Repetitorji in senzorska vozlišča
-  na tvojo zahtevo sporočijo napetost baterije in druge meritve.
+  sporočijo napetost baterije in druge meritve, ko jih vprašaš.
 - Spremljanje senzorja. Senzorsko vozlišče poganja vdelano programsko opremo
-  MeshCore za merjenje. Hrani zgodovino napetosti svoje baterije. Če se prijaviš
-  kot skrbnik, te opozori, ko je baterija skoraj prazna. Opozorila za druge
+  MeshCore za merjenje. Hrani zgodovino napetosti svoje baterije. Prijavi se
+  kot skrbnik in opozori te, ko je baterija skoraj prazna. Opozorila za druge
   meritve dodaš z lastno kodo.
-- Vklapljanje nečesa na daljavo, na primer črpalke. To dodaš v vdelano
+- Vklapljanje nečesa daleč stran, na primer črpalke. To dodaš v vdelano
   programsko opremo senzorja z lastno kodo.
-- Eksperimentiranje z radiem, antenami, sončno energijo in odprtokodno
-  programsko opremo.
+- Preizkušanje radia, anten, sončne energije in odprtokodne programske opreme.
 
 Nekatere oblasti gradijo ali preizkušajo rezervni sistem na osnovi MeshCore. Te primere smo preverili novembra 2026.
 

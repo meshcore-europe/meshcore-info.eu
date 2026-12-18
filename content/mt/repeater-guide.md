@@ -6,11 +6,11 @@ eyebrow: 868 MHz · sa 500 mW · mingħajr liċenzja
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '3c01776d'
-  seeded: '2026-12-13'
+  source_hash: '36c23fd2'
+  seeded: '2026-12-18'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['a991144a', '684c9f4f', 'ede40fa5', 'b295580f', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
 Ir-repeaters iżommu l-mesh għaddej. Il-companions, ir-radjijiet li minnhom tibgħat il-messaġġi, ma jibagħtux il-messaġġi 'l quddiem. Għalhekk, mingħajr repeaters, tilħaq biss lin-nies fil-medda diretta tiegħek. Repeater fil-post it-tajjeb iwessa' l-mesh għal kulħadd madwaru. Din il-gwida timxi mal-firmware MeshCore 1.19.0.
@@ -20,6 +20,8 @@ Qabel ma tibda, kellem lill-[grupp lokali](/community/) tiegħek. Il-grupp jaf f
 ## Għandek bżonn wieħed? {#need}
 
 Repeater jgħaddi kull messaġġ flood li jisma'. Ir-repeaters kollha fil-medda jaqsmu l-istess ħin fl-arja. Fejn il-mesh diġà jilħqek, repeater ieħor iżid it-traffiku, mhux il-kopertura. Companion imqiegħed f'post għoli, f'tieqa tal-attic jew fuq gallarija, jista' jkun dak kollu li għandek bżonn.
+
+Aktar repeaters f'post wieħed ma jaqsmux ix-xogħol. Kull wieħed li jisma' messaġġ jerġa' jibagħtu, wara stennija qasira u każwali. B'5 repeaters fil-medda ta' xulxin, messaġġ wieħed joħroġ 6 darbiet. Kull repeater jonfoq id-[duty cycle](#duty-cycle) tiegħu fuqu. Is-sitt repeater hemmhekk ma jgħaddi l-ebda messaġġ żejjed. Iżid biss is-seba' trażmissjoni. Ir-repeaters iżidu l-kapaċità biss fejn iġorru messaġġi differenti: fejn ma jisimgħux lil xulxin, jew f'[reġjuni](/guides/settings/#traffic) differenti. Fuq [hub and spoke](/guides/hub-and-spoke/) issib għaliex backbone separat b'ċelloli madwaru għadu ma jsolvix dan.
 
 Waħħal ripetitur fejn hemm nuqqas ta' kopertura:
 
@@ -63,6 +65,13 @@ daħħal il-frekwenza tal-[preset](/guides/settings/) tiegħek fis-settings tag�
 L-għodod jikkalkulaw mid-data tal-għoli u ma jittestjawx ir-radju tiegħek. Iċċekkja s-siġar u
 l-binjiet ġodda int stess, imbagħad ħu companion sal-post u ara liema
 repeaters jisma'.
+
+[Kejl li sar f'Bonn](https://github.com/mclab-hbrs/lora-bonn) juri għaliex.
+Sensuri fuq trakkijiet taż-żibel bagħtu messaġġi LoRa lil 9 riċevituri fuq is-soqfa
+għal 230 jum. Fl-istess distanza, is-sinjal spiss kien ivarja b'għaxar darbiet minn
+triq għall-oħra. Kalkolu b'data dettaljata tal-għoli ma basarx aħjar minn formula
+sempliċi. Il-biċċa l-kbira tal-messaġġi waslu minn xi 3 km, l-aktar wieħed 'il bogħod minn 13 km,
+bis-settings ta' LoRaWAN minflok dawk ta' MeshCore.
 
 ![Line of Sight fl-app ta' MeshCore: l-art bejn 2 punti u l-ispazju li s-sinjal għandu bżonn fuqha](/media/guides/line-of-sight.webp)
 

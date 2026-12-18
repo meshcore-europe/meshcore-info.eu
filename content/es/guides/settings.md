@@ -6,11 +6,11 @@ description: El preajuste de radio de MeshCore por zona en Europa, sus regiones 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2c23f83a'
-  seeded: '2026-12-12'
+  source_hash: '7fbb62e6'
+  seeded: '2026-12-18'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['eaaa40dc', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Cada una de las zonas siguientes usa su propio preajuste de radio, o cambia algunos valores por defecto de MeshCore. Todo lo que no aparece mantiene el valor por defecto, así que solo cambias lo que se cambió en tu zona. Un repetidor reenvía los mensajes para todos. Un companion es el nodo desde el que envías mensajes: emparejado con tu móvil o portátil por Bluetooth o USB, o con su propia pantalla.
@@ -19,7 +19,7 @@ La [guía del repetidor](/repeater-guide/#config) explica cómo acceder a la lí
 
 ## Reduce el tráfico {#traffic}
 
-Estos ajustes valen para todas las zonas. Cada repetidor reenvía todos los mensajes de inundación que oye. Un mensaje tuyo cuesta una transmisión, más una por cada repetidor que lo oye. Con el ciclo de trabajo del 10%, un repetidor puede enviar unos 680 paquetes por hora, y todos los que están a su alrededor comparten esa cifra. Un mensaje que llega más lejos de lo necesario gasta parte de ella.
+Estos ajustes valen para todas las zonas. Cada repetidor reenvía todos los mensajes de inundación que oye. Un mensaje tuyo cuesta una transmisión, más una por cada repetidor que lo oiga. Con el ciclo de trabajo del 10%, un repetidor puede transmitir 360 segundos por hora. Un mensaje corto en un canal tarda unos 0,5 segundos con el preajuste EU/UK (Narrow). Con un preajuste SF7 como Netherlands tarda 0,23 segundos. Así, un repetidor puede reenviar unos 650 o 1500 mensajes por hora, y todos los que están a su alrededor se reparten esa cifra. Un mensaje que llega más lejos de lo necesario gasta parte de ella.
 
 **Envía a la región más pequeña que llegue a las personas a las que escribes.**
 Las regiones van unas dentro de otras: un país, una provincia, un grupo local.

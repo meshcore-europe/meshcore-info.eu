@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-13'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 A MeshCore ingyenes szoftver kis LoRa rádiókhoz. A LoRa egy rádiós technika:
@@ -157,27 +157,30 @@ egymást. Néhány ország és régió egy változatot használ: a
   túlterhelt vagy nincs. Ez
   [átjátszó nélkül](/guides/without-a-repeater/) is működik.
 - Tartalék csatorna a családnak vagy a szomszédoknak, ha kiesik az áram vagy a
-  mobilhálózat. 2025. április 28-án Spanyolországban és Portugáliában elment az áram,
-  egyes helyeken akár 20 órára.
+  mobilhálózat. 2025. április 28-án Spanyolországban és Portugáliában elment az
+  áram, egyes helyeken akár 20 órára. A
+  [Ha napokig nincs áram](/guides/power-cut/) útmutató megmutatja, mit állíts be
+  előre.
 - Tartalék a helyi hatóságoknak, ha a szokásos hálózataik kiesnek. Amszterdamban
-  a [Waag és a város](https://waag.org/en/project/nodenet/) 2025 decemberétől
-  2026 májusáig tesztelte ezt 30 MeshCore csomóponttal, amelyeket a lakók otthon
-  tartottak.
+  a [Waag és a város](https://waag.org/en/project/nodenet/) ezt 2025 decemberétől
+  2026 májusáig tesztelte, 30 MeshCore csomóponttal, amelyeket lakók tartottak
+  otthon.
   Drenthében a [katasztrófavédelmi régió és 2 cég](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/)
-  egy átjátszót szerelt a hoogersmildei tévétoronyra, hogy kipróbálja.
+  egy átjátszót telepített a hoogersmildei tévétoronyra, hogy kipróbálja.
 - Helyi csevegés az emberek saját rádióin.
 - Kapcsolattartás egy kutató-mentő csapaton belül, ahol nincs mobilhálózat.
-  A [Projektek](/projects/) oldalon szereplő MeshCore SAR közösségi app térképeket
-  és megosztott helyzeteket ad hozzá.
-- Távoli helyszín ellenőrzése otthonról. Az átjátszók és a szenzorcsomópontok
-  elküldik az akkumulátorfeszültségüket és más mért értékeiket, ha lekérdezed őket.
-- Szenzor figyelése. A szenzorcsomópont a MeshCore mérésre szolgáló firmware-ét
-  futtatja. Megőrzi az akkumulátorfeszültsége előzményeit. Ha adminként
-  belépsz, figyelmeztet, amikor az akkumulátor lemerülőben van. Más mért értékekhez
-  saját kóddal adsz hozzá figyelmeztetést.
-- Valami távoli kapcsolása, például egy szivattyúé. Ezt saját kóddal adod
-  hozzá a szenzorfirmware-hez.
-- Kísérletezés rádióval, antennákkal, napenergiával és nyílt forráskódú szoftverrel.
+  A MeshCore SAR, egy közösségi app a [Projektek](/projects/) oldalon, térképeket
+  és megosztott pozíciókat ad hozzá.
+- Egy távoli helyszín ellenőrzése otthonról. Az átjátszók és a szenzorcsomópontok
+  kérésre jelentik az akkumulátorfeszültségüket és más mért értékeiket.
+- Egy szenzor figyelése. A szenzorcsomópont a MeshCore mérési firmware-jét
+  futtatja. Eltárolja az akkumulátorfeszültsége korábbi értékeit. Ha
+  adminként belépsz, figyelmeztet, amikor lemerülőben van az akkumulátor. Más
+  értékekhez saját kóddal adhatsz hozzá figyelmeztetéseket.
+- Egy távoli eszköz, például egy szivattyú kapcsolása. Ezt saját kóddal adod
+  hozzá a szenzor-firmware-hez.
+- Kísérletezés rádióval, antennákkal, napenergiával és nyílt forráskódú
+  szoftverrel.
 
 Néhány hatóság MeshCore-alapú tartalékrendszert épít vagy tesztel. Ezeket a példákat 2026 novemberében ellenőriztük.
 

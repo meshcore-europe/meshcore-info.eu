@@ -5,11 +5,11 @@ description: 'Tuilte agus turscar ar mhogalra MeshCore: conas gach cineál a ait
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'f3424fe8'
-  seeded: '2026-12-13'
+  source_hash: '35f24ddb'
+  seeded: '2026-12-18'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', 'ace7b1ee', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '8508ce40', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
 ---
 
 An dtagann teachtaireachtaí go déanach, nó nach dtagann siad in aon chor? An líontar Public le dramhaíl? Sin tuile: níos mó tráchta ná mar is féidir leis an mogalra a iompar, a sheoltar trí thimpiste nó d'aon turas. Aimsigh a bhfeiceann tú sna táblaí thíos. Luann gach ró an socrú a stopann é. Cuir an socrú sin ar siúl ar d'athsheoltóir, an nód a chuireann teachtaireachtaí ar aghaidh. Ansin cuir do [ghrúpa áitiúil](/community/) ar an eolas, ionas go ndéanfaidh na hathsheoltóirí thart ort an rud céanna. Gach athsheoltóir a chaitheann tuile amach, fágann sé am craolta ag gach duine eile.
@@ -66,7 +66,7 @@ Scríobhann seoltóir na codanna seo de phaicéad, agus ní sheiceálann aon rud
 
 {{< forged-path >}}
 
-Mar sin, ní stopann `filter sender` agus `filter path` seoltóir ach go dtí go n-athraíonn sé a ainm nó a chonair. Caitheann [bac conaire](/guides/filter/#path) amach freisin fíorthrácht an athsheoltóra a bhfuil a aitheantas sa bhac. Leanann teorainneacha ráta, teorainneacha léime, na seiceálacha aoise agus míchumtha, bacanna cainéil, réigiúin agus an timthriall dualgais ag obair.
+Mar sin ní stopann `filter sender` agus `filter path` seoltóir ach go dtí go n-athraíonn sé a ainm nó a chonair. Nuair a fhanann cuid den ainm nó den téacs mar an gcéanna, bíonn éifeacht fós ag riail ar an gcuid sin: féach [Seoltóir a athraíonn a ainm](/guides/filter/#changing-name). Caitheann [bac conaire](/guides/filter/#path) amach freisin fíorthrácht an athsheoltóra a bhfuil a aitheantas ann. Leanann teorainneacha ráta, teorainneacha léime, na seiceálacha aoise agus míchumtha, bacanna cainéil, réigiúin agus an timthriall dualgais ag obair.
 
 ## Socruithe do gach tuile {#always}
 

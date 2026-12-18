@@ -6,11 +6,11 @@ description: Rádiová předvolba MeshCore pro každou oblast v Evropě, její r
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2c23f83a'
-  seeded: '2026-12-12'
+  source_hash: '7fbb62e6'
+  seeded: '2026-12-18'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['eaaa40dc', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Každá z oblastí níže používá vlastní rádiovou předvolbu, nebo mění několik výchozích hodnot MeshCore. Vše, co tu není uvedené, zůstává na výchozí hodnotě. Měníš tedy jen to, co změnila tvoje oblast. Repeater předává zprávy dál pro všechny. Companion je uzel, ze kterého posíláš zprávy: je spárovaný s tvým telefonem nebo notebookem přes Bluetooth nebo USB, nebo má vlastní obrazovku.
@@ -19,7 +19,7 @@ Každá z oblastí níže používá vlastní rádiovou předvolbu, nebo mění 
 
 ## Omez provoz {#traffic}
 
-Tato nastavení platí pro každou oblast. Každý repeater předává dál každou flood zprávu, kterou zachytí. Jedna tvoje zpráva stojí jedno vysílání a k tomu jedno za každý repeater, který ji zachytí. Při střídě 10 % může repeater poslat asi 680 paketů za hodinu a o tento počet se dělí všichni kolem něj. Zpráva, která doletí dál, než potřebuje, z něj část spotřebuje.
+Tato nastavení platí pro každou oblast. Každý repeater předává dál každou flood zprávu, kterou zachytí. Jedna tvoje zpráva stojí jedno vysílání a k tomu jedno za každý repeater, který ji zachytí. Při střídě 10 % smí repeater vysílat 360 sekund za hodinu. Krátká zpráva v kanálu trvá s předvolbou EU/UK (Narrow) zhruba 0,5 sekundy. S předvolbou SF7, například Netherlands, trvá 0,23 sekundy. Repeater jich pak za hodinu předá zhruba 650, respektive 1 500. O toto číslo se dělí všichni v jeho okolí. Zpráva, která doletí dál, než potřebuje, z něj část spotřebuje.
 
 **Posílej do nejmenšího regionu, který pokryje lidi, kterým píšeš.**
 Regiony jsou do sebe vnořené: země, kraj, místní skupina. Každý má vlastní

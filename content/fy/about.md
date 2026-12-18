@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-12'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 MeshCore is fergese software foar lytse LoRa-radio's. LoRa is in radiotechnyk
@@ -148,28 +148,29 @@ hearre. Guon lannen en regio's brûke in fariant: dyn
 ## Wêr't minsken it foar brûke {#uses}
 
 - Kontakt hâlde by kuiertochten, op see en op festivals dêr't it mobile netwurk
-  oerbelêste is of ûntbrekt. Dat kin ek
+  oerbelêste is of ûntbrekt. Dat wurket ek
   [sûnder repeater](/guides/without-a-repeater/).
-- In reservekanaal foar famylje of buorlju as de stroom of de mobile netwurken
-  útfalle. Op 28 april 2025 foel de stroom út yn Spanje en Portugal, op guon plakken
-  oant 20 oeren ta.
+- In reservekanaal foar famylje of buorlju as stroom of mobile netwurken
+  útfalle. Op 28 april 2025 foel yn Spanje en Portugal de stroom út, op guon
+  plakken oant 20 oeren. [As de stroom dagenlang út is](/guides/power-cut/)
+  lit sjen wat'st ynstelst foardat dat bart.
 - In reserve foar pleatslike oerheden as harren gewoane netwurken útfalle. Yn
-  Amsterdam testen [Waag en de gemeente](https://waag.org/en/project/nodenet/)
+  Amsterdam testen [Waag en de stêd](https://waag.org/en/project/nodenet/)
   dat fan desimber 2025 oant maaie 2026, mei 30 MeshCore-nodes dy't
-  ynwenners thús hiene.
-  Yn Drinte pleatsten de [feilichheidsregio en 2 bedriuwen](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) in
+  bewenners thús hiene.
+  Yn Drinte pleatsten de [feiligensregio en 2 bedriuwen](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) in
   repeater op de tv-toer by Hoogersmilde om it te testen.
-- Pleatslik petearje fia radio's dy't minsken sels hawwe.
-- In syk- en rêdingsteam yn kontakt hâlde dêr't gjin mobyl netwurk is.
+- Pleatslik petearjen op radio's dy't minsken sels hawwe.
+- In sykje-en-rêdingsploech yn kontakt hâlde dêr't gjin mobyl netwurk is.
   MeshCore SAR, in mienskipsapp op [Projekten](/projects/), foeget kaarten en
   dielde lokaasjes ta.
-- Fan hûs út in plak op ôfstân kontrolearje. Repeaters en sensornodes jouwe
-  harren batterijspanning en oare mjittingen troch as do dêrom fregest.
-- In sensor yn de gaten hâlde. In sensornode draait de firmware fan MeshCore
+- In plak fier fuort fan hûs út kontrolearje. Repeaters en sensornodes jouwe
+  harren batterijspanning en oare mjittingen troch as do dêrom freegest.
+- In sensor yn 'e gaten hâlde. In sensornode draait de firmware fan MeshCore
   foar it mjitten fan dingen. Hy hâldt in skiednis fan syn batterijspanning by.
-  Logst do yn as admin, dan warskôget er dy as de batterij leech rekket. Warskôgings
-  foar oare mjittingen foegest do ta mei dyn eigen koade.
-- Wat op ôfstân yn- of útskeakelje, lykas in pomp. Dat foegest do ta oan de
+  Log yn as admin, dan warskôget er dy as de batterij leech rint. Warskôgingen
+  foar oare mjittingen foegest ta mei dyn eigen koade.
+- Wat fier fuort yn- of útskeakelje, lykas in pomp. Dat foegest ta oan de
   sensorfirmware mei dyn eigen koade.
 - Eksperimintearje mei radio, antennes, sinne-enerzjy en iepenboarnesoftware.
 

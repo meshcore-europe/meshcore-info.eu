@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-12'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 MeshCore er gratis software til små LoRa-radioer. LoRa er en radioteknik, der sender små mængder data over lange afstande med meget lidt strøm. En radio med MeshCore kaldes en *node*. Når du parrer den med appen på din telefon eller bærbare, eller bruger dens egen skærm og tastatur, sender den tekst til folk kilometer væk. Der er ingen mast, router eller udbyder imellem.
@@ -147,31 +147,32 @@ hinanden. Nogle lande og regioner bruger en variant. Din
 
 ## Hvad folk bruger det til {#uses}
 
-- At holde kontakten på vandreture, til søs og på festivaler, hvor mobilnettet
+- Hold kontakten på vandreture, til søs og på festivaler, hvor mobilnettet
   er overbelastet eller mangler. Det virker også
   [uden en repeater](/guides/without-a-repeater/).
 - En reservekanal for familie eller naboer, når strømmen eller mobilnettet
-  svigter. Den 28. april 2025 mistede Spanien og Portugal strømmen, nogle steder
-  i op til 20 timer.
+  svigter. Den 28. april 2025 mistede Spanien og Portugal strømmen, nogle steder i
+  op til 20 timer. [Når strømmen er væk i flere dage](/guides/power-cut/)
+  viser, hvad du skal sætte op, før det sker.
 - En reserve for lokale myndigheder, når deres sædvanlige net svigter. I
   Amsterdam testede [Waag og kommunen](https://waag.org/en/project/nodenet/)
-  det fra december 2025 til maj 2026 med 30 MeshCore-noder, som
-  beboerne havde derhjemme.
+  dette fra december 2025 til maj 2026 med 30 MeshCore-noder, som
+  beboerne havde stående derhjemme.
   I Drenthe satte [sikkerhedsregionen og 2 virksomheder](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) en
   repeater op på tv-tårnet ved Hoogersmilde for at teste det.
 - Lokal chat på radioer, som folk selv ejer.
-- At holde et eftersøgnings- og redningshold i kontakt, hvor der ikke er mobilnet.
+- Holde et eftersøgnings- og redningshold i kontakt, hvor der ikke er mobilnet.
   MeshCore SAR, en app fra fællesskabet under [Projekter](/projects/), tilføjer kort og
   delte positioner.
-- At tjekke et fjerntliggende sted hjemmefra. Repeatere og sensornoder melder
-  deres batterispænding og andre målinger, når du spørger.
-- At holde øje med en sensor. En sensornode kører MeshCores firmware til
-  målinger. Den gemmer en historik over sin batterispænding. Log ind som admin,
-  så giver den dig besked, når batteriet er ved at være fladt. Advarsler for andre
-  målinger tilføjer du med din egen kode.
-- At tænde eller slukke noget langt væk, for eksempel en pumpe. Det tilføjer du
-  til sensorfirmwaren med din egen kode.
-- At eksperimentere med radio, antenner, solenergi og open source-software.
+- Tjekke et fjerntliggende sted hjemmefra. Repeatere og sensornoder melder deres
+  batterispænding og andre målinger, når du spørger.
+- Holde øje med en sensor. En sensornode kører MeshCores firmware til at måle
+  ting. Den gemmer en historik over sin batterispænding. Log ind som admin, så
+  advarer den dig, når batteriet er ved at være fladt. Advarsler for andre målinger
+  tilføjer du med din egen kode.
+- Tænde eller slukke noget langt væk, for eksempel en pumpe. Det tilføjer du til
+  sensorfirmwaren med din egen kode.
+- Eksperimentere med radio, antenner, solenergi og open source-software.
 
 Nogle myndigheder bygger eller tester en backup på MeshCore. Vi tjekkede
 disse eksempler i november 2026.

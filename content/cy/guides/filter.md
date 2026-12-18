@@ -5,11 +5,11 @@ description: 'Hidlydd pecynnau cadarnwedd ailadroddydd DMC: beth mae''n ei ollwn
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '55824168'
-  seeded: '2026-12-13'
+  source_hash: '00000000'
+  seeded: '2026-12-18'
   fields: {title: '20a3ef1f', lead: 'd948682d', description: 'a8c57a9f'}
-  sections: ['fe2409ef', '70a2e770', '2dd3448d', '05a62d20', 'a3cb880e', '09b568f0', 'a1a4fb68', '2895401e', 'e4a21f52', '0e401ce5', '7a1ae9b4', '7808ed96']
-  blocks: ['1731966e', 'e01bba5d', 'c0502fb4', 'fa699506', 'efb8021c', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '9556c44f', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', '6684b55e', 'b0047a6f', '1a83fda3', 'b6f87585', '64e2bbfa', '27ce4437', '18957994', '90b74594', '61f2e253', '6ed9acff', '8a076465', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', '0ac58cac', 'e8da9f3e', '902534f1', '55086c8e', 'affc1090', 'b082701f', 'ae920329', '7dd6f173', 'e1ca9ac7', 'a625650b', 'ec7913ae']
+  sections: ['fe2409ef', '70a2e770', '2dd3448d', '05a62d20', 'a3cb880e', '09b568f0', 'a1a4fb68', '2895401e', 'e4a21f52', '', '0e401ce5', '7a1ae9b4', '7808ed96']
+  blocks: ['1731966e', 'e01bba5d', 'c0502fb4', 'fa699506', 'efb8021c', '3acbb97b', '5e55d14c', 'bd024580', '68c8a4b1', '9556c44f', '61804e40', '2fa7ebe8', '0610128b', 'a3cb880e', '0e6268be', 'e6d77222', 'f50be141', '2a1ae00c', '095e165f', 'd96efc68', 'b8a89bea', 'a29d0e87', 'c69ba7d1', '6684b55e', 'b0047a6f', '1a83fda3', 'b6f87585', '64e2bbfa', '27ce4437', '18957994', '90b74594', '61f2e253', 'fc0aacf7', 'ea1c2257', '5c3bb152', '', '9662f282', '', '95c6fbb5', '6ed9acff', '8a076465', 'd4a25061', '22092611', '9184f977', 'f70c9e55', 'b2f0d9cb', '0ac58cac', 'e8da9f3e', '902534f1', '55086c8e', 'affc1090', 'b082701f', 'ae920329', '7dd6f173', 'e1ca9ac7', 'a625650b', 'ec7913ae']
 ---
 
 Mae ailadroddydd (nod sy'n trosglwyddo negeseuon ymlaen) yn ailadrodd popeth mae'n ei glywed.
@@ -150,6 +150,29 @@ filter allow add PA1XYZ Public
 
 Bellach mae PA1XYZ yn cael pasio pob rheol anfonwr a thestun ar Public. Hyd at 8 eithriad.
 Gad y sianel allan i gwmpasu pob sianel y mae'r rheolau'n ei darllen.
+
+### Anfonwr sy'n newid ei enw {#changing-name}
+
+Mae peth sbam yn cyrraedd dan enw newydd gyda phob neges. Edrycha ar yr hyn sy'n aros
+yr un fath, a seilia'r rheol ar hynny.
+
+Mae dechrau'r enw yn aros yr un fath a dim ond y rhif sy'n newid, fel `Spammer278`
+ac yna `Spammer540`. Cydwedda â'r dechrau:
+
+```text
+filter sender add Spammer*
+```
+
+Mae'r enw'n edrych yr un fath bob tro, ond mae wedi'i sillafu â llythrennau
+o wyddorau eraill sy'n edrych yn debyg. Mae dy ap yn dangos un enw; mae'r hidlydd yn gweld dwsinau. Pan
+fydd y testun yn aros yr un fath, cydwedda â gair o'r testun:
+
+```text
+filter text add #SpamSlogan
+```
+
+Dewisa air nad yw negeseuon arferol yn ei ddefnyddio, a rho gynnig ar y rheol gyda
+`filter dryrun on` yn gyntaf. Mae rheol ar air cyffredin yn taflu negeseuon go iawn hefyd.
 
 ### Rhwystro un ailadroddydd yn gynharach ar y llwybr {#path}
 

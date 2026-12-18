@@ -3,7 +3,7 @@
     "language": "fr",
     "name": "Français",
     "managed_by": "community",
-    "updated": "2026-12-12"
+    "updated": "2026-12-18"
   },
   "site_tagline": {
     "value": "Messagerie hors réseau à travers l'Europe",
@@ -155,6 +155,18 @@
     "_seeded": "2026-11-30",
     "_source": "f3e7ef10"
   },
+  "meta_title.guides-hub-and-spoke": {
+    "value": "Hub and spoke sur MeshCore : un réseau dorsal ?",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "e7b935d1"
+  },
+  "meta_title.guides-power-cut": {
+    "value": "MeshCore pendant une longue coupure de courant : prépare-toi dès maintenant",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "f78aca85"
+  },
   "meta_title.guides-settings": {
     "value": "Réglages et préréglage MeshCore par pays",
     "_ai": true,
@@ -244,6 +256,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "b4e9f0cd"
+  },
+  "meta_title.support-private-channel": {
+    "value": "Comment créer un canal privé dans MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "af65007d"
   },
   "meta_title.support-reach-repeater": {
     "value": "Comment se connecter à un répéteur MeshCore",
@@ -1601,6 +1619,54 @@
     "_seeded": "2026-10-26",
     "_source": "4b87271b"
   },
+  "projects_picks_title": {
+    "value": "Commence ici",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2adc964c"
+  },
+  "projects_picks_lead": {
+    "value": "Une courte sélection pour ce que la plupart des gens veulent faire. La liste complète est plus bas.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "be47126b"
+  },
+  "project_pick_start": {
+    "value": "Installer MeshCore sur une radio",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "8d932a51"
+  },
+  "project_pick_app": {
+    "value": "Envoyer des messages depuis ton téléphone",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "ecb67bf6"
+  },
+  "project_pick_lookup": {
+    "value": "Rechercher une carte ou un réseau",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "dc0cc808"
+  },
+  "project_pick_network": {
+    "value": "Voir le réseau",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6f3b43a5"
+  },
+  "project_pick_home": {
+    "value": "Connecter ta maison connectée",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "735d2c47"
+  },
+  "project_pick_build": {
+    "value": "Créer ton propre outil",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "79f33988"
+  },
   "projects_add_cta": {
     "value": "Proposer un projet",
     "_ai": true,
@@ -2537,6 +2603,12 @@
     "_seeded": "2026-10-26",
     "_source": "c57f1887"
   },
+  "community.nl-lora-limburg.desc": {
+    "value": "Site de la communauté MeshCore du Limbourg. Il propose une carte des nœuds, les réglages radio et la portée de région (nl-li) utilisés au Limbourg. Tu y trouves aussi des nouvelles sur des tests, comme un pont entre 868 et 433 MHz.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "96e72f1a"
+  },
   "community.nl-mesh-twente.desc": {
     "value": "Chat Telegram lancé par des meshers de Twente. Les meshers de Salland, de l'Achterhoek et du reste de l'Overijssel, de la Drenthe et de la Gueldre sont aussi les bienvenus.",
     "_ai": true,
@@ -2554,6 +2626,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "a967038e"
+  },
+  "community.nl-stta-arnhem.desc": {
+    "value": "Fondation de radioamateurs à Arnhem. En plus de ses répéteurs vocaux, elle gère un répéteur MeshCore. Le site parle des répéteurs vocaux.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2b0b89b0"
   },
   "community.be-radio-actief.desc": {
     "value": "Wiki et Discord belges, lancés par des radioamateurs qui ont amené MeshCore en Belgique fin 2025. Fait partie d'une communauté radio plus large.",
@@ -2656,6 +2734,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "ac280630"
+  },
+  "community.dk-meshview.desc": {
+    "value": "La carte et l'analyseur du réseau MeshCore danois, un bon point de départ pour les nouveaux utilisateurs danois. Il renvoie vers des guides danois et la communauté.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "3b8ced83"
   },
   "community.se-meshat.desc": {
     "value": "Lieu de rencontre suédois pour le réseau maillé, avec un forum, un Discord et un salon Matrix. Il fait tourner des services MQTT et de carte MeshCore et couvre aussi d'autres projets de maillage.",
@@ -3119,6 +3203,12 @@
     "_seeded": "2026-10-26",
     "_source": "b7456441"
   },
+  "map.dk-meshcom-analyzer.desc": {
+    "value": "Le MeshCore Analyzer aux couleurs de meshcom.dk, le maillage communautaire du Sønderjylland.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "a47bd735"
+  },
   "map.nl-cornmeister.desc": {
     "value": "Le MeshCore Analyzer aux couleurs de Cornmeister.nl, ouvrant sur les Pays-Bas.",
     "_ai": true,
@@ -3196,6 +3286,12 @@
     "_ai": true,
     "_seeded": "2026-10-28",
     "_source": "23bca522"
+  },
+  "map.dk-meshview.desc": {
+    "value": "La carte et l'analyseur du réseau MeshCore danois : les nœuds et le trafic de paquets en direct au Danemark.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "024b04e4"
   },
   "project.meshcore-firmware.desc": {
     "value": "Le micrologiciel officiel MeshCore et sa bibliothèque de routage pour cartes LoRa, avec les rôles compagnon, répéteur, serveur de salon et capteur.",
@@ -3328,6 +3424,12 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "5f288c67"
+  },
+  "project.mcrs.desc": {
+    "value": "Micrologiciel de répéteur écrit en Rust, compatible avec le réseau MeshCore. Il démarre avec ses propres réglages et valeurs radio. Après le flashage, règle donc ton préréglage local.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "56625268"
   },
   "project.meshcore-solo.desc": {
     "value": "Fork du micrologiciel companion qui ajoute la navigation GPS hors ligne avec waypoints, une boussole et l'export GPX.",
@@ -3551,6 +3653,12 @@
     "_seeded": "2026-12-12",
     "_source": "18c5b4fe"
   },
+  "project.lora-bonn.desc": {
+    "value": "La portée de LoRa en ville, mesurée : des capteurs sur 4 camions-poubelles à Bonn ont envoyé des messages LoRa à 9 récepteurs sur des toits pendant 230 jours. Les 112 000 mesures, la carte et l'analyse sont ouvertes.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6931289c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Un catalogue de l'écosystème MeshCore : réseaux régionaux avec leurs réglages radio, appareils, versions du micrologiciel et logiciels. On y trouve aussi des boîtiers imprimables en 3D et une liste de commandes de répéteur.",
     "_ai": true,
@@ -3664,6 +3772,30 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "8a371928"
+  },
+  "guides_card_hub_and_spoke_title": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "guides_card_hub_and_spoke_desc": {
+    "value": "Un réseau dorsal entouré de cellules locales : ce qu'il résoudrait, pourquoi MeshCore ne peut pas encore le faire, et ce qui fonctionne aujourd'hui.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "b0ccb54e"
+  },
+  "guides_card_power_cut_title": {
+    "value": "Quand le courant est coupé pendant des jours",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "d0928dc1"
+  },
+  "guides_card_power_cut_desc": {
+    "value": "Ce que tu dois préparer dès maintenant pour envoyer encore des messages sans courant ni internet.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "150672ca"
   },
   "guides_card_filter_title": {
     "value": "Filtre de paquets",
@@ -7342,6 +7474,30 @@
     "_ai": true,
     "_seeded": "2026-10-31",
     "_source": "6b6b932a"
+  },
+  "menu_guide_hub_and_spoke": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "menu_guide_hub_and_spoke_sub": {
+    "value": "Un réseau dorsal entouré de cellules",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "4778fac6"
+  },
+  "menu_guide_power_cut": {
+    "value": "Coupure de courant",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "5540d772"
+  },
+  "menu_guide_power_cut_sub": {
+    "value": "Prépare-toi maintenant, envoie des messages pendant la coupure",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "09a9d05a"
   },
   "menu_guide_filter": {
     "value": "Filtre de paquets",

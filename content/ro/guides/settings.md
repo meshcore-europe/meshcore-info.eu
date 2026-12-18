@@ -6,11 +6,11 @@ description: Presetarea radio MeshCore pentru fiecare zonă din Europa, regiunil
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2c23f83a'
-  seeded: '2026-12-13'
+  source_hash: '7fbb62e6'
+  seeded: '2026-12-18'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['eaaa40dc', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Fiecare zonă de mai jos folosește propria presetare radio sau schimbă câteva dintre setările implicite ale MeshCore. Tot ce nu apare în listă rămâne la valoarea implicită, deci schimbi doar ce a schimbat zona ta. Un repetor transmite mai departe mesajele tuturor. Un companion este nodul de pe care trimiți mesaje: asociat cu telefonul sau laptopul tău prin Bluetooth sau USB, ori unul cu ecran propriu.
@@ -19,7 +19,7 @@ Fiecare zonă de mai jos folosește propria presetare radio sau schimbă câteva
 
 ## Limitează traficul {#traffic}
 
-Aceste setări se aplică în fiecare zonă. Fiecare repetor transmite mai departe orice mesaj flood pe care îl aude. Un mesaj de la tine costă o transmisie, plus câte una pentru fiecare repetor care îl aude. Cu un duty cycle de 10%, un repetor poate trimite circa 680 de pachete pe oră. Toți cei din jurul lui împart acest număr. Un mesaj care ajunge mai departe decât trebuie consumă o parte din el.
+Aceste setări se aplică în fiecare zonă. Fiecare repetor retransmite orice mesaj flood pe care îl aude. Un mesaj de la tine costă o transmisie, plus câte una pentru fiecare repetor care îl aude. Cu un duty cycle de 10%, un repetor poate transmite 360 de secunde pe oră. Un mesaj scurt pe un canal durează circa 0,5 secunde pe presetarea EU/UK (Narrow) și 0,23 secunde pe o presetare SF7, cum e Netherlands. Un repetor poate retransmite deci circa 650, respectiv 1.500 de astfel de mesaje pe oră. Toți cei din jurul lui împart acest număr. Un mesaj care ajunge mai departe decât e nevoie consumă o parte din el.
 
 **Trimite în cea mai mică regiune care ajunge la cei cărora le scrii.**
 Regiunile sunt incluse unele în altele: o țară, o provincie, un grup local,

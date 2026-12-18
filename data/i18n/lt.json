@@ -3,7 +3,7 @@
     "language": "lt",
     "name": "Lietuvių",
     "managed_by": "community",
-    "updated": "2026-12-12"
+    "updated": "2026-12-18"
   },
   "site_tagline": {
     "value": "Žinutės be tinklo visoje Europoje",
@@ -155,6 +155,18 @@
     "_seeded": "2026-11-30",
     "_source": "f3e7ef10"
   },
+  "meta_title.guides-hub-and-spoke": {
+    "value": "Hub and spoke MeshCore tinkle: magistralė?",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "e7b935d1"
+  },
+  "meta_title.guides-power-cut": {
+    "value": "MeshCore per ilgą elektros dingimą: pasiruošk dabar",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "f78aca85"
+  },
   "meta_title.guides-settings": {
     "value": "MeshCore nustatymai ir profilis pagal šalį",
     "_ai": true,
@@ -244,6 +256,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "b4e9f0cd"
+  },
+  "meta_title.support-private-channel": {
+    "value": "Kaip sukurti privatų kanalą MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "af65007d"
   },
   "meta_title.support-reach-repeater": {
     "value": "Kaip prisijungti prie MeshCore retransliatoriaus",
@@ -1601,6 +1619,54 @@
     "_seeded": "2026-11-02",
     "_source": "4b87271b"
   },
+  "projects_picks_title": {
+    "value": "Pradėk čia",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2adc964c"
+  },
+  "projects_picks_lead": {
+    "value": "Trumpa atranka tam, ką nori daryti dauguma žmonių. Visas sąrašas yra žemiau.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "be47126b"
+  },
+  "project_pick_start": {
+    "value": "Įdiek MeshCore į radiją",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "8d932a51"
+  },
+  "project_pick_app": {
+    "value": "Rašyk žinutes iš telefono",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "ecb67bf6"
+  },
+  "project_pick_lookup": {
+    "value": "Surask plokštę ar tinklą",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "dc0cc808"
+  },
+  "project_pick_network": {
+    "value": "Pažiūrėk tinklą",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6f3b43a5"
+  },
+  "project_pick_home": {
+    "value": "Prijunk savo išmanius namus",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "735d2c47"
+  },
+  "project_pick_build": {
+    "value": "Sukurk savo įrankį",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "79f33988"
+  },
   "projects_add_cta": {
     "value": "Pateik projektą",
     "_ai": true,
@@ -2537,6 +2603,12 @@
     "_seeded": "2026-11-02",
     "_source": "c57f1887"
   },
+  "community.nl-lora-limburg.desc": {
+    "value": "Limburgo MeshCore bendruomenės svetainė. Joje rasi mazgų žemėlapį, Limburge naudojamus radijo nustatymus ir regiono sritį (nl-li). Taip pat yra naujienos apie bandymus, pavyzdžiui, tiltą tarp 868 ir 433 MHz.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "96e72f1a"
+  },
   "community.nl-mesh-twente.desc": {
     "value": "Telegram pokalbis, kurį pradėjo Twente meshers. Laukiami ir meshers iš Salland, Achterhoek ir likusios Overijssel, Drenthe bei Gelderland dalies.",
     "_ai": true,
@@ -2554,6 +2626,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "a967038e"
+  },
+  "community.nl-stta-arnhem.desc": {
+    "value": "Radijo mėgėjų fondas Arnheme. Be balso retransliatorių, jis valdo ir MeshCore retransliatorių. Svetainė skirta balso retransliatoriams.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "2b0b89b0"
   },
   "community.be-radio-actief.desc": {
     "value": "Belgijos wiki ir Discord, kuriuos įkūrė radijo mėgėjai, 2025 m. pabaigoje atvežę MeshCore į Belgiją. Tai platesnės radijo mėgėjų bendruomenės dalis.",
@@ -2656,6 +2734,12 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "ac280630"
+  },
+  "community.dk-meshview.desc": {
+    "value": "Danijos MeshCore tinklo žemėlapis ir analizatorius, gera vieta pradėti naujiems Danijos naudotojams. Jame yra nuorodos į danų gidus ir bendruomenę.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "3b8ced83"
   },
   "community.se-meshat.desc": {
     "value": "Švedijos mesh tinklų susitikimo vieta su forumu, Discord ir Matrix kambariu. Ji prižiūri MeshCore MQTT ir žemėlapių paslaugas, apima ir kitus mesh projektus.",
@@ -3119,6 +3203,12 @@
     "_seeded": "2026-11-02",
     "_source": "b7456441"
   },
+  "map.dk-meshcom-analyzer.desc": {
+    "value": "MeshCore Analyzer meshcom.dk spalvomis. meshcom.dk yra Pietų Jutlandijos (Sønderjylland) bendruomenės mesh tinklas.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "a47bd735"
+  },
   "map.nl-cornmeister.desc": {
     "value": "MeshCore Analyzer su Cornmeister.nl spalvomis, atsidarantis ties Nyderlandais.",
     "_ai": true,
@@ -3196,6 +3286,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "23bca522"
+  },
+  "map.dk-meshview.desc": {
+    "value": "Danijos MeshCore tinklo žemėlapis ir analizatorius: mazgai ir gyvas paketų srautas Danijoje.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "024b04e4"
   },
   "project.meshcore-firmware.desc": {
     "value": "Oficiali MeshCore programinė įranga ir maršrutizavimo biblioteka LoRa plokštėms, su kompaniono, retransliatoriaus, kambario serverio ir jutiklio vaidmenimis.",
@@ -3328,6 +3424,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "5f288c67"
+  },
+  "project.mcrs.desc": {
+    "value": "Rust kalba parašyta retransliatoriaus programinė įranga, veikianti su MeshCore tinklu. Ji paleidžiama su savais nustatymais ir radijo reikšmėmis. Todėl po įrašymo nustatyk savo vietinį profilį.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "56625268"
   },
   "project.meshcore-solo.desc": {
     "value": "Kompaniono programinės įrangos atšaka, pridedanti neprisijungus veikiančią GPS navigaciją su kelio taškais, kompasą ir GPX eksportą.",
@@ -3551,6 +3653,12 @@
     "_seeded": "2026-12-12",
     "_source": "18c5b4fe"
   },
+  "project.lora-bonn.desc": {
+    "value": "Išmatuota, kiek toli LoRa siekia mieste. Jutikliai ant 4 šiukšliavežių Bonoje 230 dienų siuntė LoRa žinutes 9 imtuvams ant stogų. 112 000 matavimų, žemėlapis ir analizė yra atviri.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "6931289c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "MeshCore ekosistemos katalogas: regioniniai tinklai su jų radijo nustatymais, įrenginiai, programinės įrangos versijos ir programos. Jame taip pat yra 3D spausdinami korpusai ir retransliatoriaus komandų sąrašas.",
     "_ai": true,
@@ -3664,6 +3772,30 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "8a371928"
+  },
+  "guides_card_hub_and_spoke_title": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "guides_card_hub_and_spoke_desc": {
+    "value": "Magistralė su vietinėmis ląstelėmis aplink: ką ji išspręstų, kodėl MeshCore to dar negali ir kas veikia šiandien.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "b0ccb54e"
+  },
+  "guides_card_power_cut_title": {
+    "value": "Kai elektros nėra kelias dienas",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "d0928dc1"
+  },
+  "guides_card_power_cut_desc": {
+    "value": "Ką paruošti dabar, kad galėtum siųsti žinutes, kai nebus elektros ir interneto.",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "150672ca"
   },
   "guides_card_filter_title": {
     "value": "Paketų filtras",
@@ -7342,6 +7474,30 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "6b6b932a"
+  },
+  "menu_guide_hub_and_spoke": {
+    "value": "Hub and spoke",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "fbf8802c"
+  },
+  "menu_guide_hub_and_spoke_sub": {
+    "value": "Magistralė su ląstelėmis aplink",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "4778fac6"
+  },
+  "menu_guide_power_cut": {
+    "value": "Elektros dingimas",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "5540d772"
+  },
+  "menu_guide_power_cut_sub": {
+    "value": "Pasiruošk dabar, rašyk žinutes, kai nėra elektros",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "09a9d05a"
   },
   "menu_guide_filter": {
     "value": "Paketų filtras",

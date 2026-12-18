@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd21293b4'
-  seeded: '2026-12-12'
+  source_hash: '6097329d'
+  seeded: '2026-12-18'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', '8a0d80fb', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'fbb8672f', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
 ---
 
 MeshCore és programari lliure per a ràdios LoRa petites. LoRa és una tècnica de ràdio
@@ -121,31 +121,32 @@ Tothom d'una mateixa zona fa servir el mateix preajust; si no, les ràdios no es
 
 ## Per a què ho fa servir la gent {#uses}
 
-- Mantenir el contacte en excursions, al mar i en festivals on la xarxa mòbil
+- Mantenir-te en contacte en excursions, al mar i en festivals on la xarxa mòbil
   està saturada o no hi és. Això també funciona
   [sense repetidor](/guides/without-a-repeater/).
-- Un canal de reserva per a la família o els veïns quan falla el corrent o la
-  xarxa mòbil. El 28 d'abril de 2025, Espanya i Portugal es van quedar sense
-  corrent, en alguns llocs fins a 20 hores.
-- Una reserva per a les autoritats locals quan les seves xarxes habituals fallen. A
+- Un canal de reserva per a la família o els veïns quan fallen la llum o les
+  xarxes mòbils. El 28 d'abril de 2025, Espanya i Portugal es van quedar sense
+  llum, en alguns llocs fins a 20 hores. [Quan no hi ha llum durant dies](/guides/power-cut/)
+  t'explica què has de preparar abans que passi.
+- Un sistema de reserva per a les autoritats locals quan fallen les seves xarxes habituals. A
   Amsterdam, [Waag i l'ajuntament](https://waag.org/en/project/nodenet/)
   ho van provar de desembre de 2025 a maig de 2026, amb 30 nodes MeshCore que
   els veïns tenien a casa.
   A Drenthe, la [regió de seguretat i 2 empreses](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) van posar un
   repetidor a la torre de televisió de Hoogersmilde per provar-ho.
-- Xat local amb ràdios que cadascú té en propietat.
+- Xat local amb ràdios que són de qui les fa servir.
 - Mantenir en contacte un equip de cerca i rescat on no hi ha xarxa mòbil.
   MeshCore SAR, una app de la comunitat que trobaràs a [Projectes](/projects/), hi afegeix mapes i
-  posicions compartides.
-- Comprovar un lloc remot des de casa. Els repetidors i els nodes sensors informen del
-  voltatge de la bateria i d'altres lectures quan els ho demanes.
-- Vigilar un sensor. Un node sensor fa servir el firmware de MeshCore per mesurar
-  coses. Guarda un historial del voltatge de la bateria. Si hi inicies sessió com a administrador,
-  t'avisa quan la bateria està baixa. Pots afegir avisos per a altres lectures
+  ubicacions compartides.
+- Comprovar un lloc remot des de casa. Els repetidors i els nodes sensors informen
+  de la tensió de la bateria i d'altres lectures quan els ho demanes.
+- Vigilar un sensor. Un node sensor funciona amb el firmware de MeshCore per mesurar
+  coses. Guarda un historial de la tensió de la seva bateria. Si hi entres com a administrador,
+  t'avisa quan la bateria està baixa. Els avisos per a altres lectures els afegeixes
   amb el teu propi codi.
-- Encendre o apagar alguna cosa llunyana, com ara una bomba. Això ho afegeixes al firmware
+- Activar o aturar una cosa que és lluny, com ara una bomba. Això ho afegeixes al firmware
   del sensor amb el teu propi codi.
-- Experimentar amb ràdio, antenes, energia solar i programari de codi obert.
+- Experimentar amb la ràdio, les antenes, l'energia solar i el programari de codi obert.
 
 Algunes autoritats estan construint o provant un sistema de reserva basat en MeshCore. Vam comprovar aquests exemples el novembre de 2026.
 
