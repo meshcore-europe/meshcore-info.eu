@@ -94,7 +94,7 @@ The team answers questions from the press and from local groups on
 
 ## Wallpapers {#wallpapers}
 
-[![The town as a small diorama on a plinth, a wallpaper half light, half dark](/media/wallpapers/20-press-kit-thumb.webp)](/wallpapers/)
+[![The town as a small diorama on a plinth, a wallpaper half light, half dark](/media/wallpapers/20-press-kit-thumb.webp)](/promo/#scenes)
 
 Each scene from the pages of this site is a desktop wallpaper too, in light
-and in dark. [Get the 27 scenes as wallpapers](/wallpapers/).
+and in dark. [Get the 27 scenes as wallpapers](/promo/#scenes).
