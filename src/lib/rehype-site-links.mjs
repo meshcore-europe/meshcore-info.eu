@@ -5,10 +5,12 @@
 // page without content yet (PLANNED) has a stub in every language, so a link to it stays in the page's language.
 // A link to an English file under /media/ whose name ends in -en (the booklet PDF) points at the same file in the
 // page's language when web/media/ holds one, so a translated page links its own booklet without a new link.
+// A link to a page that moved into another (MOVED in short-links.mjs) points at the new page, anchor and all.
 import { existsSync } from 'node:fs';
 import { visit } from 'unist-util-visit';
 import { contentFile, ROOT } from './site.mjs';
 import { PLANNED } from './shell.mjs';
+import { MOVED } from './short-links.mjs';
 
 const STUBS = new Set(PLANNED.map((p) => p.path));
 
@@ -22,7 +24,8 @@ export function localizeMedia(href, lang, exists = (p) => existsSync(ROOT + 'web
 export function localizeHref(href, lang, built) {
   if (!href.startsWith('/') || href.startsWith('//')) return null;
   const u = new URL(href, 'https://x.invalid');
-  const path = u.pathname.replace(/^\/+|\/+$/g, '');
+  const written = u.pathname.replace(/^\/+|\/+$/g, '');
+  const path = MOVED.find((m) => m.from === written)?.to ?? written;
   const has = (l) => contentFile(l, path) && built(l, path);
   const target = has(lang) ? lang : has('en') ? 'en' : null;
   if (!target) return STUBS.has(path) ? { href: `/${lang}/${path}/${u.search}${u.hash}`, hreflang: null } : null;

@@ -7124,12 +7124,6 @@
     "_seeded": "2026-10-27",
     "_source": "54a57c31"
   },
-  "menu_wallpapers": {
-    "value": "Fundos de ecrã",
-    "_ai": true,
-    "_seeded": "2026-10-27",
-    "_source": "006547c4"
-  },
   "menu_start": {
     "value": "Início",
     "_ai": true,
@@ -8491,12 +8485,6 @@
     "_ai": true,
     "_seeded": "2026-11-10",
     "_source": "731b94f2"
-  },
-  "menu_wallpapers_sub": {
-    "value": "Cenários para o teu ecrã e páginas para colorir",
-    "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "13f6f97b"
   },
   "menu_in_depth": {
     "value": "Em detalhe",

@@ -7139,12 +7139,6 @@
     "_seeded": "2026-10-27",
     "_source": "54a57c31"
   },
-  "menu_wallpapers": {
-    "value": "Fonds d'écran",
-    "_ai": true,
-    "_seeded": "2026-10-27",
-    "_source": "006547c4"
-  },
   "menu_start": {
     "value": "Démarrer",
     "_ai": true,
@@ -8506,12 +8500,6 @@
     "_ai": true,
     "_seeded": "2026-11-10",
     "_source": "731b94f2"
-  },
-  "menu_wallpapers_sub": {
-    "value": "Des scènes pour ton écran, et des coloriages",
-    "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "13f6f97b"
   },
   "menu_in_depth": {
     "value": "En détail",

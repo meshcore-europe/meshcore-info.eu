@@ -3,7 +3,7 @@
 // language, where the language picker takes over, so the anchor and the reader's own language both survive.
 // A page's name comes from data/short_links.yaml; a country is /s/<ISO code>, to its country page, and a part of a
 // country /s/<short> from data/areas.yaml, to its place on that page. /s/ is there because /de and /nl are the languages.
-import { BASE_URL, loadData } from './site.mjs';
+import { BASE_URL, LANG_KEYS, loadData } from './site.mjs';
 
 // The countries MeshCore's own list names for EU/UK (Narrow): the EU and the UK.
 export const COVERED = ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU',
@@ -31,8 +31,18 @@ export function shortLinks() {
   ];
 }
 
-// A 302, so a name can point elsewhere later without browsers holding on to the old page. Every name twice:
-// a path with a slash does not match the one without.
+// Pages that moved into another page: the old address, without a language and in every language, sends the
+// reader on for good, to the new page without a language, where the language picker takes over.
+export const MOVED = [{ from: 'wallpapers', to: 'promo' }];
+
+export function movedLinks() {
+  return MOVED.flatMap(({ from, to }) => ['', ...LANG_KEYS.map((k) => `/${k}`)]
+    .map((lang) => ({ name: `${lang}/${from}`, target: `/${to}/` })));
+}
+
+// A short link is a 302, so a name can point elsewhere later without browsers holding on to the old page; a moved
+// page is a 301. Every name twice: a path with a slash does not match the one without.
 export function redirectsFile() {
-  return shortLinks().flatMap((l) => [`${l.name} ${l.target} 302`, `${l.name}/ ${l.target} 302`]).join('\n') + '\n';
+  const twice = (l, status) => [`${l.name} ${l.target} ${status}`, `${l.name}/ ${l.target} ${status}`];
+  return [...shortLinks().flatMap((l) => twice(l, 302)), ...movedLinks().flatMap((l) => twice(l, 301))].join('\n') + '\n';
 }

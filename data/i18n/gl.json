@@ -7139,12 +7139,6 @@
     "_seeded": "2026-11-02",
     "_source": "54a57c31"
   },
-  "menu_wallpapers": {
-    "value": "Fondos de pantalla",
-    "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "006547c4"
-  },
   "menu_start": {
     "value": "Inicio",
     "_ai": true,
@@ -8506,12 +8500,6 @@
     "_ai": true,
     "_seeded": "2026-11-10",
     "_source": "731b94f2"
-  },
-  "menu_wallpapers_sub": {
-    "value": "Escenas para a túa pantalla e debuxos para colorear",
-    "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "13f6f97b"
   },
   "menu_in_depth": {
     "value": "A fondo",

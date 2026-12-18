@@ -47,7 +47,7 @@
       for (const a of app.account || []) out.push(a);
       if (app.signIn) out.push(app.signIn);
     }
-    // Pages that are in the footer but not in the menu (meshcore-info.eu's Wallpapers, named in the Press kit line).
+    // Pages that are in the footer but not in the menu (nav.extra).
     for (const e of nav.extra || []) out.push(e);
     return out;
   }

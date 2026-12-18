@@ -522,9 +522,9 @@
             "de": "Promo"
           },
           "sub": {
-            "nl": "Poster, boekje en tekst om de mesh te laten zien",
-            "en": "Posters, a booklet and a text to show the mesh",
-            "de": "Poster, Heft und Text, um das Mesh zu zeigen"
+            "nl": "Posters, boekje, kleurplaten en wallpapers",
+            "en": "Posters, a booklet, colouring pages and wallpapers",
+            "de": "Poster, Heft, Ausmalbilder und Wallpaper"
           },
           "icon": "file"
         },
@@ -575,22 +575,6 @@
             "de": "Logo, Bilder, Wallpaper und ein Text über die Seite"
           },
           "icon": "play"
-        },
-        {
-          "id": "wallpapers",
-          "page": "wallpapers",
-          "href": "/wallpapers/",
-          "label": {
-            "nl": "Wallpapers",
-            "en": "Wallpapers",
-            "de": "Wallpaper"
-          },
-          "sub": {
-            "nl": "Scènes voor je scherm, en kleurplaten",
-            "en": "Scenes for your screen, and colouring pages",
-            "de": "Szenen für deinen Bildschirm und Malvorlagen"
-          },
-          "icon": "file"
         }
       ],
       "groups": [
@@ -622,8 +606,7 @@
           "items": [
             "news",
             "contribute",
-            "press-kit",
-            "wallpapers"
+            "press-kit"
           ]
         }
       ],
@@ -894,8 +877,7 @@
         "promo",
         "news",
         "contribute",
-        "press-kit",
-        "wallpapers"
+        "press-kit"
       ]
     },
     {
