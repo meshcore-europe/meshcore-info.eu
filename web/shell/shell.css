@@ -80,7 +80,8 @@
 .mega-item.ext b::after { content: " \2197"; color: var(--text-faint); font-weight: 400; }
 .mega-item[aria-current] .mega-ico { border-color: var(--accent); color: var(--accent-light); }
 .dd-menu a.mega-all { grid-column: 1 / -2; grid-row: 2; justify-self: start; align-self: start; display: inline-flex; width: auto; margin: -12px 0 0 10px; color: var(--link); font-size: var(--fs-sm); font-weight: var(--fw-medium); }
-.mega-card { grid-row: 1 / span 2; }
+/* The card's column is explicit: without it the card depends on .mega-all filling row 2, and a menu with no overview link put it first. */
+.mega-card { grid-column: -2 / -1; grid-row: 1 / span 2; }
 .mega-card { border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--surface); padding: 20px; display: flex; flex-direction: column; gap: 10px; align-self: start; }
 .mega-eyebrow { font-family: var(--label-font); font-size: 11px; letter-spacing: calc(var(--label-spacing) * 1.5); text-transform: var(--label-transform); color: var(--text-muted); }
 .mega-title { font-weight: var(--fw-semibold); font-size: var(--fs-lg); color: var(--heading); }

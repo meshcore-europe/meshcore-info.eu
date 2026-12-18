@@ -513,6 +513,22 @@
           "icon": "code"
         },
         {
+          "id": "promo",
+          "page": "promo",
+          "href": "/promo/",
+          "label": {
+            "nl": "Promo",
+            "en": "Promo",
+            "de": "Promo"
+          },
+          "sub": {
+            "nl": "Poster, boekje en tekst om de mesh te laten zien",
+            "en": "Posters, a booklet and a text to show the mesh",
+            "de": "Poster, Heft und Text, um das Mesh zu zeigen"
+          },
+          "icon": "file"
+        },
+        {
           "id": "news",
           "page": "news",
           "href": "/blog/",
@@ -588,7 +604,8 @@
             "local-groups",
             "meetings",
             "map",
-            "projects"
+            "projects",
+            "promo"
           ],
           "all": {
             "nl": "Alle communities",
@@ -874,6 +891,7 @@
         "meetings",
         "map",
         "projects",
+        "promo",
         "news",
         "contribute",
         "press-kit",

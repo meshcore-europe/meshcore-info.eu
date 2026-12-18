@@ -140,7 +140,7 @@
       const s2 = nav.primary.find((x) => x.id === card.secondary) || findItem(nav, card.secondary);
       actions += `<a class="btn btn-quiet btn-sm" href="${esc(linkFor(s2, ctx.mode))}">${say(s2.label, ctx)}</a>`;
     }
-    if (card.link) actions += `<a class="btn btn-sm" href="${esc(card.link.href)}" target="_blank" rel="noopener">${say(card.link.label, ctx)} \u2197</a>`;
+    if (card.link) actions += `<a class="btn btn-sm" href="${esc(card.link.href)}" target="_blank" rel="noopener">${say(card.link.label, ctx)}</a>`;
     // A live card (Network menu, 2026-10-02): the "network right now" panel of the home, compact. Values come from
     // nav.json as sample data; a live site fills them from the observers API.
     const live = card.live ? `<div class="mega-kpis">${card.live.kpis.map((k) => `<div><span>${say(k.label, ctx)}</span><b>${esc(k.value)}</b></div>`).join('')}</div>` +
