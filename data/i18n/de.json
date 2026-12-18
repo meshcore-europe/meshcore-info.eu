@@ -7728,6 +7728,18 @@
     "_seeded": "2026-10-27",
     "_source": "fc691b26"
   },
+  "menu_promo": {
+    "value": "Promo",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "1305821e"
+  },
+  "menu_promo_sub": {
+    "value": "Poster, eine Broschüre und ein Text, um das Mesh zu zeigen",
+    "_ai": true,
+    "_seeded": "2026-12-18",
+    "_source": "15182a32"
+  },
   "menu_press_kit_sub": {
     "value": "Logo, Bilder, Wallpaper und ein Text über die Seite",
     "_ai": true,

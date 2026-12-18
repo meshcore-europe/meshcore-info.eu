@@ -6,15 +6,15 @@
       "locale": "nl",
       "strings": {
         "human": 29,
-        "ai": 1409,
-        "missing": 2,
+        "ai": 1411,
+        "missing": 0,
         "total": 1440
       },
       "pages": {
         "human": 0,
-        "ai": 54,
+        "ai": 55,
         "stale": 0,
-        "missing": 1,
+        "missing": 0,
         "total": 55
       }
     },
@@ -24,15 +24,15 @@
       "locale": "de",
       "strings": {
         "human": 30,
-        "ai": 1408,
-        "missing": 2,
+        "ai": 1410,
+        "missing": 0,
         "total": 1440
       },
       "pages": {
         "human": 0,
-        "ai": 54,
+        "ai": 55,
         "stale": 0,
-        "missing": 1,
+        "missing": 0,
         "total": 55
       }
     },
