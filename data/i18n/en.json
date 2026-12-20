@@ -614,6 +614,7 @@
   "project.gdfu.desc": "Updates the firmware of nRF52840 repeaters over the radio, on a separate GFSK link next to MeshCore. A bootloader on the repeater, an ESP32 proxy and a web and phone app, so you stay near the proxy instead of climbing to the repeater.",
   "project.dtis.desc": "A network of 30 MeshCore repeaters across the Netherlands, placed 10 to 208 m up at universities, colleges and other partners. SkyLab installs them, with support from SURF.",
   "project.lora-bonn.desc": "How far LoRa reaches in a city, measured: sensors on 4 garbage trucks in Bonn sent LoRa messages to 9 receivers on roofs for 230 days. The 112,000 measurements, the map and the analysis are open.",
+  "project.meshcore-crypto-guide.desc": "How MeshCore encrypts private messages, channels and repeater logins, for people who build tools: the packet layout, the keys and Python examples. Written in January 2026 against the firmware of that time, so check details against the current source.",
   "project.meshcore-ninja.desc": "A catalogue of the MeshCore ecosystem: regional networks with their radio settings, devices, firmware builds and software. It also has 3D-printable cases and a list of repeater commands.",
   "project.meshcore-fuota.desc": "Updates the firmware of MeshCore repeaters over LoRa, through the mesh itself. The update travels as a patch with a signed manifest, and a repeater goes back to its old firmware when the new one fails its test boot 3 times. Based on MeshCore 1.18.0.",
   "guides_group_start": "Your first node",

@@ -629,3 +629,12 @@
   desc_key: project.lora-bonn.desc
   status: archived
   last_checked: 2026-12-14
+
+- id: meshcore-crypto-guide
+  name: A Hitchhiker's Guide to MeshCore Cryptography
+  category: docs
+  url: "https://jacksbrain.com/2026/01/a-hitchhiker-s-guide-to-meshcore-cryptography/"
+  maintainer: jkingsman
+  desc_key: project.meshcore-crypto-guide.desc
+  status: active
+  last_checked: 2026-12-20
