@@ -3,7 +3,7 @@
     "language": "lt",
     "name": "Lietuvių",
     "managed_by": "community",
-    "updated": "2026-12-18"
+    "updated": "2026-12-19"
   },
   "site_tagline": {
     "value": "Žinutės be tinklo visoje Europoje",
@@ -7726,6 +7726,18 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "fc691b26"
+  },
+  "menu_promo": {
+    "value": "Reklama",
+    "_ai": true,
+    "_seeded": "2026-12-19",
+    "_source": "1305821e"
+  },
+  "menu_promo_sub": {
+    "value": "Plakatai, lankstinukas, spalvinimo puslapiai ir ekrano fonai",
+    "_ai": true,
+    "_seeded": "2026-12-19",
+    "_source": "4c64a602"
   },
   "menu_press_kit_sub": {
     "value": "Logotipas, vaizdai, darbalaukio fonai ir tekstas apie svetainę",

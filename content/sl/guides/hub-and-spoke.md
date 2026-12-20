@@ -5,11 +5,11 @@ description: 'Zvezdasta topologija za MeshCore: hrbtenica na lastni frekvenci al
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '00000000'
-  seeded: '2026-12-18'
+  source_hash: '89d3fff4'
+  seeded: '2026-12-19'
   fields: {title: 'c412a57b', lead: '227da96a', description: '56764e4a'}
-  sections: ['90cd12ac', '0e0654af', '0b298fff', 'c12f568f', '6410a432', '']
-  blocks: ['90cd12ac', '9bd6e6b9', 'fe4ee02d', 'b20e5d48', '028cb981', '8abf520c', '4729249e', '0e219105', '28582321', 'e09d6078', '2ab309b6', 'ecfdf417', '7a3087d0', 'd4bb6180', '4fd75330', '27616583', 'e414c4c4', 'dd8979e8', '6a2ba881', '8e5e4975', '']
+  sections: ['90cd12ac', '0e0654af', '0b298fff', 'c12f568f', '6410a432', '785b33a6']
+  blocks: ['90cd12ac', '9bd6e6b9', 'fe4ee02d', 'b20e5d48', '028cb981', '8abf520c', '4729249e', '0e219105', '28582321', 'e09d6078', '2ab309b6', 'ecfdf417', '7a3087d0', 'd4bb6180', '4fd75330', '27616583', 'e414c4c4', 'dd8979e8', '6a2ba881', '8e5e4975', 'd36db5ec']
 ---
 
 Zamisel se pojavi vsakič, ko se lokalna mreža zapolni. MeshCore tega danes ne zmore. Z regijami, manj repetitorji in več companioni dobiš večino tega, kar zamisel obljublja, in to z vdelano programsko opremo, ki jo že uporabljaš. Stran velja za vdelano programsko opremo MeshCore 1.19.0.
@@ -98,9 +98,9 @@ S temi koraki z vdelano programsko opremo 1.19.0 dobiš večino tega, kar obljub
 
 ## Viri {#sources}
 
-- MeshCore 1.19.0 command reference:
-  [bridge, regions and hop limits](https://github.com/meshcore-dev/MeshCore/blob/main/docs/cli_commands.md).
-- 869.40 to 869.65 MHz: [CEPT ERC Recommendation 70-03](https://docdb.cept.org/document/845),
-  Annex 1, band h1.7. See the [legal limits](/repeater-guide/#legal).
+- Referenčni opis ukazov za MeshCore 1.19.0:
+  [most, regije in omejitve skokov](https://github.com/meshcore-dev/MeshCore/blob/main/docs/cli_commands.md).
+- 869.40 do 869.65 MHz: [CEPT ERC Recommendation 70-03](https://docdb.cept.org/document/845),
+  priloga 1, pas h1.7. Glej [zakonske omejitve](/repeater-guide/#legal).
 - 2.4 GHz: [ETSI EN 300 328 V2.2.2](https://www.etsi.org/deliver/etsi_en/300300_300399/300328/02.02.02_60/en_300328v020202p.pdf),
-  clause 4.3.2.2: at most 20 dBm (100 mW) e.i.r.p. Checked on 15 December 2026.
+  točka 4.3.2.2: največ 20 dBm (100 mW) e.i.r.p. Preverjeno 15. decembra 2026.

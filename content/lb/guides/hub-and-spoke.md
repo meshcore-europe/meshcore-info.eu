@@ -5,11 +5,11 @@ description: 'Hub and Spoke fir MeshCore: e Backbone op enger eegener Frequenz o
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '00000000'
-  seeded: '2026-12-18'
+  source_hash: '89d3fff4'
+  seeded: '2026-12-19'
   fields: {title: 'c412a57b', lead: '227da96a', description: '56764e4a'}
-  sections: ['90cd12ac', '0e0654af', '0b298fff', 'c12f568f', '6410a432', '']
-  blocks: ['90cd12ac', '9bd6e6b9', 'fe4ee02d', 'b20e5d48', '028cb981', '8abf520c', '4729249e', '0e219105', '28582321', 'e09d6078', '2ab309b6', 'ecfdf417', '7a3087d0', 'd4bb6180', '4fd75330', '27616583', 'e414c4c4', 'dd8979e8', '6a2ba881', '8e5e4975', '']
+  sections: ['90cd12ac', '0e0654af', '0b298fff', 'c12f568f', '6410a432', '785b33a6']
+  blocks: ['90cd12ac', '9bd6e6b9', 'fe4ee02d', 'b20e5d48', '028cb981', '8abf520c', '4729249e', '0e219105', '28582321', 'e09d6078', '2ab309b6', 'ecfdf417', '7a3087d0', 'd4bb6180', '4fd75330', '27616583', 'e414c4c4', 'dd8979e8', '6a2ba881', '8e5e4975', 'd36db5ec']
 ---
 
 D'Iddi kënnt op, soubal e lokale Mesh voll gëtt. MeshCore kann dat haut net. Mat Regiounen, manner Repeateren a méi Companions kriss du dat meescht vun deem, wat d'Iddi versprécht. Dat geet mat der Firmware, déi bei dir schonn leeft. Dës Säit bezitt sech op d'MeshCore-Firmware 1.19.0.
@@ -82,9 +82,9 @@ Mat dëse Schrëtt kriss du dat meescht vun deem, wat Hub and Spoke versprécht,
 
 ## Quellen {#sources}
 
-- MeshCore 1.19.0 command reference:
-  [bridge, regions and hop limits](https://github.com/meshcore-dev/MeshCore/blob/main/docs/cli_commands.md).
-- 869.40 to 869.65 MHz: [CEPT ERC Recommendation 70-03](https://docdb.cept.org/document/845),
-  Annex 1, band h1.7. See the [legal limits](/repeater-guide/#legal).
+- Befeelsreferenz fir MeshCore 1.19.0:
+  [Bréck, Regiounen an Hop-Limitten](https://github.com/meshcore-dev/MeshCore/blob/main/docs/cli_commands.md).
+- 869.40 bis 869.65 MHz: [CEPT ERC Recommendation 70-03](https://docdb.cept.org/document/845),
+  Annex 1, Band h1.7. Kuck d'[gesetzlech Limitten](/repeater-guide/#legal).
 - 2.4 GHz: [ETSI EN 300 328 V2.2.2](https://www.etsi.org/deliver/etsi_en/300300_300399/300328/02.02.02_60/en_300328v020202p.pdf),
-  clause 4.3.2.2: at most 20 dBm (100 mW) e.i.r.p. Checked on 15 December 2026.
+  Klausel 4.3.2.2: héchstens 20 dBm (100 mW) e.i.r.p. Gepréift de 15. Dezember 2026.

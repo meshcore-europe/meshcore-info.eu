@@ -3,7 +3,7 @@
     "language": "ga",
     "name": "Gaeilge",
     "managed_by": "community",
-    "updated": "2026-12-18"
+    "updated": "2026-12-19"
   },
   "site_tagline": {
     "value": "Teachtaireachtaí lasmuigh den eangach ar fud na hEorpa",
@@ -7726,6 +7726,18 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "fc691b26"
+  },
+  "menu_promo": {
+    "value": "Ábhar poiblíochta",
+    "_ai": true,
+    "_seeded": "2026-12-19",
+    "_source": "1305821e"
+  },
+  "menu_promo_sub": {
+    "value": "Póstaeir, leabhrán, leathanaigh dathúcháin agus cúlbhrait",
+    "_ai": true,
+    "_seeded": "2026-12-19",
+    "_source": "4c64a602"
   },
   "menu_press_kit_sub": {
     "value": "Lógó, íomhánna, cúlbhrait agus téacs faoin suíomh",

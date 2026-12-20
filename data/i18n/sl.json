@@ -3,7 +3,7 @@
     "language": "sl",
     "name": "Slovenščina",
     "managed_by": "community",
-    "updated": "2026-12-18"
+    "updated": "2026-12-19"
   },
   "site_tagline": {
     "value": "Sporočila brez omrežja po vsej Evropi",
@@ -7726,6 +7726,18 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "fc691b26"
+  },
+  "menu_promo": {
+    "value": "Promocija",
+    "_ai": true,
+    "_seeded": "2026-12-19",
+    "_source": "1305821e"
+  },
+  "menu_promo_sub": {
+    "value": "Plakati, knjižica, pobarvanke in ozadja",
+    "_ai": true,
+    "_seeded": "2026-12-19",
+    "_source": "4c64a602"
   },
   "menu_press_kit_sub": {
     "value": "Logotip, slike, ozadja in besedilo o spletnem mestu",

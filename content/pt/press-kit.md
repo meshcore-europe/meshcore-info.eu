@@ -1,6 +1,6 @@
 ---
 title: Kit promocional e de imprensa
-lead: Fala de meshcore-info.eu a outras pessoas com o logótipo, as imagens e um texto pronto. Usa-os em notícias e publicações, e indica meshcore-info.eu como fonte.
+lead: Fala do meshcore-info.eu a outras pessoas com o logótipo, as imagens e um texto pronto. Usa-os em notícias e publicações, e indica o meshcore-info.eu como fonte.
 description: O logótipo, imagens, vídeos e um texto curto sobre meshcore-info.eu, de uso livre para a imprensa e os grupos locais.
 build:
   render: never
@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '771b712a'
-  seeded: '2026-11-11'
-  fields: {title: 'fc691b26', lead: 'af9f43f4', description: 'd4c57fea'}
-  sections: ['e3b0c442', 'ee7ba544', '6f034862', 'f62115a5', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'e992d1d6', '07bc2867', '584c5e22']
-  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '0c76673f', 'eca97c16', '44ccff53', '1289b943', '147f0edb', 'adb108f8', '9f96bbaa', '4d6fa3ea', '442015ad', '04c4da55', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'ffa667e3', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '838c15c8', 'fbc12ebf', '6451cf58']
+  source_hash: 'b67702c7'
+  seeded: '2026-12-19'
+  fields: {title: 'fc691b26', lead: '266f611f', description: 'd4c57fea'}
+  sections: ['e3b0c442', 'ee7ba544', '6f034862', 'f62115a5', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'e992d1d6', '07bc2867', '43a1e8eb']
+  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '0c76673f', 'eca97c16', '44ccff53', '1289b943', '147f0edb', 'adb108f8', '9f96bbaa', '4d6fa3ea', '442015ad', '04c4da55', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'ffa667e3', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '838c15c8', '655a72ee', 'f2bb686a']
 ---
 
 ## Sobre o site {#about}
@@ -97,7 +97,7 @@ A equipa responde a perguntas da imprensa e dos grupos locais no
 
 ## Imagens de fundo {#wallpapers}
 
-[![A vila como um pequeno diorama sobre um pedestal, uma imagem de fundo metade clara, metade escura](/media/wallpapers/20-press-kit-thumb.webp)](/wallpapers/)
+[![A vila como um pequeno diorama sobre um pedestal, um fundo de ecrã metade claro, metade escuro](/media/wallpapers/20-press-kit-thumb.webp)](/promo/#scenes)
 
-Cada cena das páginas deste site é também uma imagem de fundo para o ecrã,
-em claro e em escuro. [Descarrega as 27 cenas como imagens de fundo](/wallpapers/).
+Cada cena das páginas deste site é também uma imagem de fundo para o ambiente de trabalho, em versão clara
+e escura. [Descarrega as 27 cenas como imagens de fundo](/promo/#scenes).

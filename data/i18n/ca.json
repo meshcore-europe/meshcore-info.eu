@@ -3,7 +3,7 @@
     "language": "ca",
     "name": "Català",
     "managed_by": "community",
-    "updated": "2026-12-18"
+    "updated": "2026-12-19"
   },
   "site_tagline": {
     "value": "Missatges sense xarxa per tot Europa",
@@ -7726,6 +7726,18 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "fc691b26"
+  },
+  "menu_promo": {
+    "value": "Promo",
+    "_ai": true,
+    "_seeded": "2026-12-19",
+    "_source": "1305821e"
+  },
+  "menu_promo_sub": {
+    "value": "Pòsters, un fullet, dibuixos per pintar i fons de pantalla",
+    "_ai": true,
+    "_seeded": "2026-12-19",
+    "_source": "4c64a602"
   },
   "menu_press_kit_sub": {
     "value": "Logotip, imatges, fons de pantalla i un text sobre el web",

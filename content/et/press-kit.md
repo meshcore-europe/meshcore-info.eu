@@ -1,6 +1,6 @@
 ---
 title: Reklaami- ja pressimaterjalid
-lead: Räägi teistele meshcore-info.eu-st logo, piltide ja valmis teksti abil. Kasuta neid uudistes ja postitustes ning nimeta allikana meshcore-info.eu.
+lead: Räägi teistele meshcore-info.eu-st, kasutades logo, pilte ja valmisteksti. Kasuta neid uudistes ja postitustes ning nimeta allikana meshcore-info.eu.
 description: Logo, pildid, videod ja lühike tekst meshcore-info.eu kohta, mida ajakirjanikud ja kohalikud grupid võivad vabalt kasutada.
 build:
   render: never
@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '771b712a'
-  seeded: '2026-11-11'
-  fields: {title: 'fc691b26', lead: 'af9f43f4', description: 'd4c57fea'}
-  sections: ['e3b0c442', 'ee7ba544', '6f034862', 'f62115a5', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'e992d1d6', '07bc2867', '584c5e22']
-  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '0c76673f', 'eca97c16', '44ccff53', '1289b943', '147f0edb', 'adb108f8', '9f96bbaa', '4d6fa3ea', '442015ad', '04c4da55', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'ffa667e3', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '838c15c8', 'fbc12ebf', '6451cf58']
+  source_hash: 'b67702c7'
+  seeded: '2026-12-19'
+  fields: {title: 'fc691b26', lead: '266f611f', description: 'd4c57fea'}
+  sections: ['e3b0c442', 'ee7ba544', '6f034862', 'f62115a5', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'e992d1d6', '07bc2867', '43a1e8eb']
+  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '0c76673f', 'eca97c16', '44ccff53', '1289b943', '147f0edb', 'adb108f8', '9f96bbaa', '4d6fa3ea', '442015ad', '04c4da55', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'ffa667e3', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '838c15c8', '655a72ee', 'f2bb686a']
 ---
 
 ## Saidist {#about}
@@ -83,7 +83,7 @@ Meeskond vastab ajakirjanike ja kohalike gruppide küsimustele
 
 ## Taustapildid {#wallpapers}
 
-[![Linn väikese dioraamina alusel, taustapilt pooleldi hele, pooleldi tume](/media/wallpapers/20-press-kit-thumb.webp)](/wallpapers/)
+[![Linn väikese dioraamana alusel, taustapilt pooleldi hele, pooleldi tume](/media/wallpapers/20-press-kit-thumb.webp)](/promo/#scenes)
 
-Iga stseen selle saidi lehtedelt on ka töölaua taustapilt, heledana ja tumedana.
-[Laadi alla 27 stseeni taustapiltidena](/wallpapers/).
+Iga stseen selle saidi lehtedelt on ka töölaua taustapilt, nii heledas kui ka tumedas variandis.
+[Laadi 27 stseeni taustapiltidena alla](/promo/#scenes).

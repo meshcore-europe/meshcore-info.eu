@@ -3,7 +3,7 @@
     "language": "ro",
     "name": "Română",
     "managed_by": "community",
-    "updated": "2026-12-18"
+    "updated": "2026-12-19"
   },
   "site_tagline": {
     "value": "Mesagerie off-grid în toată Europa",
@@ -7726,6 +7726,18 @@
     "_ai": true,
     "_seeded": "2026-10-27",
     "_source": "fc691b26"
+  },
+  "menu_promo": {
+    "value": "Promo",
+    "_ai": true,
+    "_seeded": "2026-12-19",
+    "_source": "1305821e"
+  },
+  "menu_promo_sub": {
+    "value": "Postere, o broșură, pagini de colorat și imagini de fundal",
+    "_ai": true,
+    "_seeded": "2026-12-19",
+    "_source": "4c64a602"
   },
   "menu_press_kit_sub": {
     "value": "Logo, imagini, fundaluri și un text despre site",

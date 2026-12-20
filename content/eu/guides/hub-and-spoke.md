@@ -6,7 +6,7 @@ description: 'Hub and spoke MeshCore-rako: backbone bat bere maiztasunean edo 2.
 translation:
   status: ai
   source_hash: '00000000'
-  seeded: '2026-12-18'
+  seeded: '2026-12-20'
   fields: {title: 'c412a57b', lead: '227da96a', description: '56764e4a'}
   sections: ['90cd12ac', '0e0654af', '0b298fff', 'c12f568f', '6410a432', '']
   blocks: ['90cd12ac', '9bd6e6b9', 'fe4ee02d', 'b20e5d48', '028cb981', '8abf520c', '4729249e', '0e219105', '28582321', 'e09d6078', '2ab309b6', 'ecfdf417', '7a3087d0', 'd4bb6180', '4fd75330', '27616583', 'e414c4c4', 'dd8979e8', '6a2ba881', '8e5e4975', '']

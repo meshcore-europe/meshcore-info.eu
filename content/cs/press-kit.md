@@ -1,6 +1,6 @@
 ---
 title: Propagační materiály a podklady pro tisk
-lead: Řekni ostatním o meshcore-info.eu. Máš tu logo, obrázky a hotový text. Použij je ve zprávách a příspěvcích a jako zdroj uveď meshcore-info.eu.
+lead: Řekni ostatním o meshcore-info.eu pomocí loga, obrázků a připraveného textu. Použij je ve zprávách a příspěvcích a uveď meshcore-info.eu jako zdroj.
 description: Logo, obrázky, videa a krátký text o meshcore-info.eu, které tisk a místní skupiny mohou volně použít.
 build:
   render: never
@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '771b712a'
-  seeded: '2026-11-11'
-  fields: {title: 'fc691b26', lead: 'af9f43f4', description: 'd4c57fea'}
-  sections: ['e3b0c442', 'ee7ba544', '6f034862', 'f62115a5', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'e992d1d6', '07bc2867', '584c5e22']
-  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '0c76673f', 'eca97c16', '44ccff53', '1289b943', '147f0edb', 'adb108f8', '9f96bbaa', '4d6fa3ea', '442015ad', '04c4da55', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'ffa667e3', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '838c15c8', 'fbc12ebf', '6451cf58']
+  source_hash: 'b67702c7'
+  seeded: '2026-12-19'
+  fields: {title: 'fc691b26', lead: '266f611f', description: 'd4c57fea'}
+  sections: ['e3b0c442', 'ee7ba544', '6f034862', 'f62115a5', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'e992d1d6', '07bc2867', '43a1e8eb']
+  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '0c76673f', 'eca97c16', '44ccff53', '1289b943', '147f0edb', 'adb108f8', '9f96bbaa', '4d6fa3ea', '442015ad', '04c4da55', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'ffa667e3', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '838c15c8', '655a72ee', 'f2bb686a']
 ---
 
 ## O webu {#about}
@@ -91,7 +91,7 @@ Tým odpovídá na dotazy novinářů a místních skupin na
 
 ## Tapety {#wallpapers}
 
-[![Městečko jako malé dioráma na podstavci, tapeta napůl světlá, napůl tmavá](/media/wallpapers/20-press-kit-thumb.webp)](/wallpapers/)
+[![Městečko jako malé diorama na podstavci, tapeta napůl světlá, napůl tmavá](/media/wallpapers/20-press-kit-thumb.webp)](/promo/#scenes)
 
-Každá scéna ze stránek tohoto webu je také tapeta na plochu, ve světlé
-i tmavé verzi. [Stáhni si 27 scén jako tapety](/wallpapers/).
+Každá scéna ze stránek tohoto webu je také tapetou na plochu, ve světlé
+i tmavé verzi. [Stáhni si 27 scén jako tapety](/promo/#scenes).

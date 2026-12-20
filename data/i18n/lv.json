@@ -3,7 +3,7 @@
     "language": "lv",
     "name": "Latviešu",
     "managed_by": "community",
-    "updated": "2026-12-18"
+    "updated": "2026-12-19"
   },
   "site_tagline": {
     "value": "Saziņa bez tīkla visā Eiropā",
@@ -7726,6 +7726,18 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "fc691b26"
+  },
+  "menu_promo": {
+    "value": "Promo",
+    "_ai": true,
+    "_seeded": "2026-12-19",
+    "_source": "1305821e"
+  },
+  "menu_promo_sub": {
+    "value": "Plakāti, buklets, krāsojamās lapas un ekrāntapetes",
+    "_ai": true,
+    "_seeded": "2026-12-19",
+    "_source": "4c64a602"
   },
   "menu_press_kit_sub": {
     "value": "Logotips, attēli, ekrāntapetes un teksts par vietni",
