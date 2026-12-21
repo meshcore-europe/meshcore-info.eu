@@ -1,7 +1,7 @@
 ---
-// The home's block under the film: what the local groups share, in 4 equal parts. A map that opens Local groups, the
-// next meetings (web/js/home-meetings.js keeps them current in the browser), the areas with settings of their own, and
-// the latest news.
+// The home's block under the film: what the local groups share, in 2 rows of 2. A map that opens Local groups, the
+// next meetings by month (web/js/home-meetings.js keeps them current in the browser), the areas with settings of their
+// own by country, and the latest news.
 import { t, loadData, hasString } from '../lib/site.mjs';
 import { upcoming, allMeetings, buildDate, localeOf } from '../lib/meetings.mjs';
 import CommunityMap from './CommunityMap.astro';
@@ -9,20 +9,37 @@ import CommunityMap from './CommunityMap.astro';
 const { lang, news, localize } = Astro.props;
 const communities = loadData('communities');
 const countries = [...new Set(communities.map((c) => c.country.toUpperCase()))].sort();
-const SHOWN = 3;
-const rows = upcoming(buildDate()).slice(0, SHOWN);
+// 8 rows on a wide screen; site.css hides the last ones on a tablet (6) and a phone (5).
+const SHOWN = 8;
+const planned = upcoming(buildDate());
+const rows = planned.slice(0, SHOWN);
 const locale = localeOf(lang);
 const shortDate = new Intl.DateTimeFormat(locale, { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' });
+const monthName = new Intl.DateTimeFormat(locale, { month: 'long', year: 'numeric', timeZone: 'UTC' });
+// The rows by month, each row with its place in the list (1 to SHOWN).
+const months = [];
+rows.forEach((row, i) => {
+  const month = row.next.slice(0, 7);
+  if (months.at(-1)?.month !== month) months.push({ month, first: i + 1, rows: [] });
+  months.at(-1).rows.push({ ...row, n: i + 1 });
+});
+const count = (key) => t(lang, key).replace('{n}', String(planned.length));
 const kinds = Object.fromEntries(['in_person', 'online', 'channel'].map((k) => [k, t(lang, `meetings_kind_${k}`)]));
 const what = (m) => [...m.join.map((w) => kinds[w.kind]), m.country.toUpperCase()].join(' · ');
-// A country-wide area by its country's name in this language; an area inside a country names that country, because
-// a name such as Limburg exists in more than one.
-const areaName = (a) => {
-  if (a.short) return `${a.name} (${a.country})`;
-  const key = `country_${a.country.toLowerCase()}`;
-  return hasString(key) ? t(lang, key) : a.name;
+// The areas by country: the country-wide area under its country's name in this language, the areas inside the country
+// (a short link of their own, or inside another area) under it by their own name.
+const countryName = (cc) => {
+  const key = `country_${cc.toLowerCase()}`;
+  return hasString(key) ? t(lang, key) : cc;
 };
-const areas = loadData('areas');
+const byCountry = [];
+for (const a of loadData('areas')) {
+  let c = byCountry.find((x) => x.country === a.country);
+  if (!c) byCountry.push((c = { country: a.country, name: countryName(a.country), whole: null, parts: [] }));
+  if (a.short || a.inside) c.parts.push(a);
+  else c.whole = a;
+}
+const areaHref = (a) => `${localize('/guides/settings/')}#area-${a.id}`;
 const dateOf = (date) => new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : lang, { dateStyle: 'long' }).format(date);
 const shownNews = news.slice(0, 3);
 ---
@@ -34,22 +51,29 @@ const shownNews = news.slice(0, 3);
       <CommunityMap lang={lang} communities={communities} countries={countries} compact linkBase={localize('/community/')} />
       <p><a href={localize('/community/')}>{t(lang, 'home_near_map_all')} →</a></p>
     </div>
-    <div class="card near-part">
-      <h3>{t(lang, 'home_near_meetings_title')}</h3>
+    <div class="card near-part near-when">
+      <div class="near-head"><h3>{t(lang, 'home_near_meetings_title')}</h3><span data-home-meetings-count data-text={t(lang, 'home_near_meetings_count')}>{count('home_near_meetings_count')}</span></div>
       <ul class="near-meetings" data-home-meetings data-shown={SHOWN} data-locale={locale} data-kinds={JSON.stringify(kinds)} data-meetings={JSON.stringify(allMeetings())}>
-        {rows.map(({ meeting: m, next }) => (
-          <li><time class="mono" datetime={next}>{shortDate.format(new Date(`${next}T12:00:00Z`))}</time><span><b>{m.name}</b><small>{what(m)}</small></span></li>
+        {months.map((g) => (
+          <li class="near-month" data-first={g.first}><span class="near-month-name">{monthName.format(new Date(`${g.month}-15T12:00:00Z`))}</span><ul>
+            {g.rows.map(({ meeting: m, next, n }) => (
+              <li class="near-meeting" data-n={n}><time class="mono" datetime={next}>{shortDate.format(new Date(`${next}T12:00:00Z`))}</time><b title={m.name}>{m.name}</b><small>{what(m)}</small></li>
+            ))}
+          </ul></li>
         ))}
       </ul>
-      <p><a href={localize('/meetings/')}>{t(lang, 'meetings_all')} →</a></p>
+      <p><a href={localize('/meetings/')} data-home-meetings-all data-text={t(lang, 'meetings_all_count')}>{count('meetings_all_count')} →</a></p>
     </div>
-    <div class="card near-part">
+    <div class="card near-part near-settings">
       <h3>{t(lang, 'home_near_settings_title')}</h3>
       <p class="muted">{t(lang, 'home_near_settings_lead')}</p>
-      <ul class="tags near-areas">{areas.map((a) => <li><a class="badge" href={`${localize('/guides/settings/')}#area-${a.id}`}>{areaName(a)}</a></li>)}</ul>
+      <ul class="near-areas">{byCountry.map((c) => (
+        <li>{c.whole ? <a class="near-country" href={areaHref(c.whole)}>{c.name}</a> : <span class="near-country">{c.name}</span>}
+          {c.parts.length > 0 && <ul>{c.parts.map((a) => <li><a href={areaHref(a)}>{a.name}</a></li>)}</ul>}</li>
+      ))}</ul>
       <p><a href={localize('/guides/settings/')}>{t(lang, 'home_near_settings_all')} →</a></p>
     </div>
-    <div class="card near-part">
+    <div class="card near-part near-news-part">
       <h3>{t(lang, 'news_latest')}</h3>
       {shownNews.length > 0 && shownNews[0].lang !== lang && <p class="muted">{t(lang, 'news_english_only')}</p>}
       <ul class="near-news">{shownNews.map((p) => (

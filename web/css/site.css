@@ -268,25 +268,52 @@ main.home { padding: 0; }
 .section-head h2, .section-head p { margin: 0; }
 /* The trust bar, after the poopy.co reference: the six reasons in two rows of three. */
 /* The five ways in. Below 1024px two per row, an odd last card the full width. */
-.near-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+/* The mesh near you: 2 rows of 2 on a 12-column grid, map and meetings above, settings and news below. */
+.near-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px; }
+.near-map, .near-news-part { grid-column: span 5; }
+.near-when, .near-settings { grid-column: span 7; }
 .near-part { padding: 20px; display: flex; flex-direction: column; }
 .near-part h3 { margin: 0 0 12px; }
 .near-part > p:last-child { margin: auto 0 0; padding-top: 12px; }
 .near-part > p.muted { margin: 0 0 12px; }
+.near-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin: 0 0 12px; }
+.near-head h3 { margin: 0; }
+.near-head span { color: var(--text-muted); font-size: var(--fs-sm); }
 .near-map .community-map-frame svg { display: block; width: 100%; height: auto; }
 .near-map figcaption { margin-top: 8px; }
-.near-meetings, .near-news { list-style: none; padding: 0; margin: 0; }
-.near-meetings li { display: grid; grid-template-columns: 5.5em minmax(0, 1fr); gap: 12px; padding: 10px 0; border-top: 1px solid var(--border); }
-.near-meetings time { font-size: var(--fs-sm); }
-.near-meetings b, .near-meetings small { display: block; }
-.near-meetings b { font-weight: var(--fw-semibold); }
-.near-meetings small { color: var(--text-muted); font-size: var(--fs-sm); }
+.near-meetings, .near-meetings ul, .near-news, .near-areas, .near-areas ul { list-style: none; padding: 0; margin: 0; }
+.near-month-name { display: block; padding: 14px 0 4px; color: var(--text-muted); font-size: var(--fs-sm); font-weight: var(--fw-semibold); }
+.near-month:first-child .near-month-name { padding-top: 0; }
+.near-meeting { display: grid; grid-template-columns: 5.5em minmax(0, 1fr) auto; align-items: baseline; gap: 0 12px; padding: 9px 0; border-top: 1px solid var(--border); }
+.near-meeting time { font-size: var(--fs-sm); }
+.near-meeting b { font-weight: var(--fw-semibold); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.near-meeting small { color: var(--text-muted); font-size: var(--fs-sm); white-space: nowrap; }
 .near-news li { padding: 10px 0; border-top: 1px solid var(--border); }
 .near-news time { display: block; color: var(--text-muted); font-size: var(--fs-sm); }
-.near-areas a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 14px; color: var(--text); text-decoration: none; }
-.near-areas a:hover { border-color: var(--accent); }
-@media (max-width: 1099px) { .near-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 539px) { .near-grid { grid-template-columns: 1fr; } }
+.near-areas { columns: 2; column-gap: 24px; }
+.near-areas > li { break-inside: avoid; padding: 7px 0; border-top: 1px solid var(--border); }
+.near-country { font-weight: var(--fw-semibold); color: var(--text); }
+a.near-country { text-decoration: none; }
+a.near-country:hover { text-decoration: underline; }
+.near-areas ul { margin-top: 2px; font-size: var(--fs-sm); }
+.near-areas ul li { display: inline; }
+.near-areas ul li + li::before { content: " · "; color: var(--text-muted); }
+.near-areas ul a { color: var(--text-muted); }
+@media (max-width: 1099px) {
+  .near-map, .near-news-part, .near-when, .near-settings { grid-column: span 6; }
+  .near-meeting { grid-template-columns: 5.5em minmax(0, 1fr); }
+  .near-meeting b { white-space: normal; }
+  .near-meeting small { grid-column: 2; white-space: normal; }
+  .near-meeting[data-n="7"], .near-meeting[data-n="8"], .near-month[data-first="7"], .near-month[data-first="8"] { display: none; }
+}
+@media (max-width: 539px) {
+  .near-map, .near-news-part, .near-when, .near-settings { grid-column: 1 / -1; }
+  .near-meeting[data-n="6"], .near-month[data-first="6"] { display: none; }
+  .near-areas { columns: 1; }
+  .near-country, .near-areas ul a { display: inline-flex; align-items: center; min-height: 44px; }
+  .near-areas > li { padding: 0; }
+  .near-areas ul { margin-top: -8px; }
+}
 .paths { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
 @media (max-width: 1023px) { .paths { grid-template-columns: repeat(2, minmax(0, 1fr)); } .paths > li:last-child:nth-child(odd) { grid-column: 1 / -1; } }
 @media (max-width: 539px) { .paths { grid-template-columns: 1fr; } }
