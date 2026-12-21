@@ -7,6 +7,8 @@
 // And _redirects: the short links (short-links.mjs).
 // And sitemap.xml: every page with a canonical address and no noindex.
 // And llms.txt: the languages the site shows, in place of {languages}.
+// And in a right-to-left language, every radio value in the text (868 MHz) isolated left to right, so it does not
+// read as MHz 868.
 import { readFileSync, writeFileSync, renameSync, rmdirSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 
@@ -18,7 +20,7 @@ export function siteHeaders(text) {
   return `${site.trimEnd()}\n\n/meetings/*.ics\n  Content-Type: text/calendar; charset=utf-8\n`;
 }
 import { fileURLToPath } from 'node:url';
-import { ROOT, LANG_KEYS } from './site.mjs';
+import { ROOT, LANG_KEYS, LANGUAGES } from './site.mjs';
 import { redirectsFile } from './short-links.mjs';
 
 const ASSET = /((?:href|src)=")(\/(?:css|js|shell)\/[^"?#]+\.(?:css|js))(")/g;
@@ -88,6 +90,25 @@ export function llmsTxt(text, langs) {
   return text.replace('{languages}', list);
 }
 
+// A radio value as tools/protected.py finds it: a number (or a range of two) and a unit.
+const NUM = '[-\u2212+]?\\d+(?:[.,]\\d+)?';
+const RADIO = new RegExp(`(?<![\\w.,\\-\u2212+])(?:${NUM}\\s?[-\u2013]\\s?)?${NUM}(?:[\\s\u00a0]+|&nbsp;|-)?(?:GHz|MHz|kHz|dBm|dBi|dB|mW|mAh|W)\\b`, 'g');
+// Elements whose text is not touched: code stays as it is, and option, title and textarea hold plain text only.
+const RAW = new Set(['script', 'style', 'pre', 'code', 'kbd', 'samp', 'option', 'title', 'textarea', 'bdi']);
+
+// Wraps each radio value in the text of a page (not in tags, attributes or the elements above) in <bdi dir="ltr">.
+export function isolateRadioValues(html) {
+  let skip = 0;
+  return html.split(/(<[^>]*>)/).map((part) => {
+    const tag = part.match(/^<(\/?)([a-zA-Z][\w-]*)/);
+    if (tag) {
+      if (RAW.has(tag[2].toLowerCase()) && !part.endsWith('/>')) skip += tag[1] ? -1 : 1;
+      return part;
+    }
+    return skip > 0 || part.startsWith('<') ? part : part.replace(RADIO, (m) => `<bdi dir="ltr">${m}</bdi>`);
+  }).join('');
+}
+
 export function finishBuild() {
   return {
     name: 'meshcore-info:finish-build',
@@ -101,6 +122,12 @@ export function finishBuild() {
           if (!existsSync(from)) continue;
           renameSync(from, `${out}${lang}/404.html`);
           rmdirSync(`${out}${lang}/404`);
+        }
+        for (const lang of LANGUAGES.filter((l) => l.dir === 'rtl')) {
+          if (!existsSync(`${out}${lang.key}`)) continue;
+          for (const file of files(`${out}${lang.key}`).filter((f) => f.endsWith('.html'))) {
+            writeFileSync(file, isolateRadioValues(readFileSync(file, 'utf8')));
+          }
         }
         versionAssets(out);
         writeFileSync(`${out}sitemap.xml`, sitemap(sitemapUrls(out)));
