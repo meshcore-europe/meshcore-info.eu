@@ -582,15 +582,15 @@
       "locale": "ar",
       "strings": {
         "human": 0,
-        "ai": 0,
-        "missing": 1444,
+        "ai": 1442,
+        "missing": 2,
         "total": 1444
       },
       "pages": {
         "human": 0,
-        "ai": 0,
+        "ai": 54,
         "stale": 0,
-        "missing": 54,
+        "missing": 0,
         "total": 54
       }
     }
