@@ -282,10 +282,13 @@ main.home { padding: 0; }
 .near-map .community-map-frame svg { display: block; width: 100%; height: auto; }
 .near-map figcaption { margin-top: 8px; }
 .near-meetings, .near-meetings ul, .near-news, .near-areas, .near-areas ul { list-style: none; padding: 0; margin: 0; }
-.near-month-name { display: block; padding: 14px 0 4px; color: var(--text-muted); font-size: var(--fs-sm); font-weight: var(--fw-semibold); }
+.near-meetings { display: grid; grid-template-columns: max-content minmax(0, 1fr) auto; column-gap: 12px; }
+/* Month, its list and each row share the list's columns, so the dates line up whatever their length in a language. */
+.near-month, .near-month > ul, .near-meeting { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
+.near-month-name { grid-column: 1 / -1; display: block; padding: 14px 0 4px; color: var(--text-muted); font-size: var(--fs-sm); font-weight: var(--fw-semibold); }
 .near-month:first-child .near-month-name { padding-top: 0; }
-.near-meeting { display: grid; grid-template-columns: 5.5em minmax(0, 1fr) auto; align-items: baseline; gap: 0 12px; padding: 9px 0; border-top: 1px solid var(--border); }
-.near-meeting time { font-size: var(--fs-sm); }
+.near-meeting { align-items: baseline; padding: 9px 0; border-top: 1px solid var(--border); }
+.near-meeting time { font-size: var(--fs-sm); white-space: nowrap; }
 .near-meeting b { font-weight: var(--fw-semibold); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .near-meeting small { color: var(--text-muted); font-size: var(--fs-sm); white-space: nowrap; }
 .near-news li { padding: 10px 0; border-top: 1px solid var(--border); }
@@ -301,7 +304,7 @@ a.near-country:hover { text-decoration: underline; }
 .near-areas ul a { color: var(--text-muted); }
 @media (max-width: 1099px) {
   .near-map, .near-news-part, .near-when, .near-settings { grid-column: span 6; }
-  .near-meeting { grid-template-columns: 5.5em minmax(0, 1fr); }
+  .near-meetings { grid-template-columns: max-content minmax(0, 1fr); }
   .near-meeting b { white-space: normal; }
   .near-meeting small { grid-column: 2; white-space: normal; }
   .near-meeting[data-n="7"], .near-meeting[data-n="8"], .near-month[data-first="7"], .near-month[data-first="8"] { display: none; }
