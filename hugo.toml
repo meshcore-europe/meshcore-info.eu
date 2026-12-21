@@ -197,3 +197,9 @@ buildFuture = true
   label = "Lëtzebuergesch"
   weight = 33
   contentDir = "content/lb"
+
+[languages.ar]
+  label = "العربية"
+  weight = 34
+  contentDir = "content/ar"
+  direction = "rtl"

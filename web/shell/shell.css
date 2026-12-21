@@ -13,7 +13,7 @@
 .brand-mark .bk { color: var(--text-faint); font-weight: 400; }
 .brand-mark .tld { color: var(--accent); }
 .brand { gap: 8px; }
-.brand-sep { color: var(--text-faint); margin-right: 8px; }
+.brand-sep { color: var(--text-faint); margin-inline-end: 8px; }
 .footer-mark { display: flex; align-items: baseline; gap: 10px; margin-bottom: 8px; }
 .footer-mark .brand-mark { font-size: 18px; }
 .brand-text { display: flex; flex-direction: column; min-width: 0; }
@@ -32,7 +32,7 @@
 .nav-link:hover, .nav-link[aria-current], .nav-link[aria-expanded="true"], .dd.is-active > .nav-link { color: var(--text); background: var(--surface-hover); }
 .caret { font-size: 10px; opacity: .7; }
 
-.controls { display: flex; align-items: center; gap: 8px; margin-left: auto; flex: 0 0 auto; }
+.controls { display: flex; align-items: center; gap: 8px; margin-inline-start: auto; flex: 0 0 auto; }
 .chip-trig {
   display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 6px 10px; font-family: var(--label-font); font-size: var(--label-size); font-weight: var(--fw-medium);
   letter-spacing: var(--label-spacing); text-transform: var(--label-transform);
@@ -49,20 +49,20 @@
 .dd-menu .mode-ico { color: var(--text-muted); }
 
 .dd { position: relative; }
-.dd-menu { position: absolute; right: 0; top: calc(100% + 6px); min-width: 210px; padding: 6px; background: var(--menu-bg); border: 1px solid var(--border); border-radius: 10px; box-shadow: var(--menu-shadow); display: none; z-index: 60; }
-.dd.left .dd-menu { left: 0; right: auto; }
+.dd-menu { position: absolute; inset-inline-end: 0; top: calc(100% + 6px); min-width: 210px; padding: 6px; background: var(--menu-bg); border: 1px solid var(--border); border-radius: 10px; box-shadow: var(--menu-shadow); display: none; z-index: 60; }
+.dd.left .dd-menu { inset-inline-start: 0; inset-inline-end: auto; }
 .dd.open .dd-menu { display: block; }
 /* The language menu as links (a site with the language in its URLs): up to 16 names in two columns. */
 .dd.open .dd-menu.lang-menu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); min-width: 300px; }
 .lang-code { font-family: var(--font-mono); font-weight: 600; }
 .dd-menu a, .dd-menu button {
   display: flex; align-items: center; gap: 10px; width: 100%; min-height: 36px; padding: 8px 10px; border: 0; border-radius: 6px;
-  background: none; color: var(--text); font: inherit; text-align: left; text-decoration: none; cursor: pointer;
+  background: none; color: var(--text); font: inherit; text-align: start; text-decoration: none; cursor: pointer;
 }
 .dd-menu a:hover, .dd-menu button:hover, .dd-menu a:focus-visible, .dd-menu button:focus-visible, .dd-menu a[aria-current] { background: var(--surface-hover); }
-.dd-menu .chk { margin-left: auto; color: var(--accent); visibility: hidden; }
+.dd-menu .chk { margin-inline-start: auto; color: var(--accent); visibility: hidden; }
 .dd-menu [aria-checked="true"] .chk { visibility: visible; }
-.dd-menu .ext::after { content: "\2197"; margin-left: auto; color: var(--text-faint); }
+.dd-menu .ext::after { content: "\2197"; margin-inline-start: auto; color: var(--text-faint); }
 .dd.mega-dd { position: static; }
 .dd-menu.mega { left: 0; right: 0; top: 100%; min-width: 0; padding: 0; border-radius: 0; border-width: 1px 0; box-shadow: var(--menu-shadow); }
 .mega-inner[data-cols="1"] { --mega-cols: 1; }
@@ -94,7 +94,7 @@
 .mega-rows { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--border); }
 .mega-rows li { display: flex; align-items: center; gap: 8px; padding: 7px 0; border-bottom: 1px solid var(--border); font-size: var(--fs-sm); }
 .mega-rows .mono { font-family: var(--font-mono); color: var(--text); }
-.mega-rows b { margin-left: auto; font-family: var(--font-mono); font-weight: var(--fw-medium); color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.mega-rows b { margin-inline-start: auto; font-family: var(--font-mono); font-weight: var(--fw-medium); color: var(--text-muted); font-variant-numeric: tabular-nums; }
 .mega-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
 .dd-menu .mega-actions .btn { width: auto; display: inline-flex; min-height: 32px; padding: 4px 14px; border: 1px solid var(--border-strong); border-radius: var(--control-radius); font-size: var(--label-size); font-weight: var(--fw-medium); }
 .dd-menu .mega-actions .btn-quiet { border-color: transparent; color: var(--link); }
@@ -112,7 +112,7 @@
 
 .approw { position: sticky; top: calc(var(--header-h) + 1px); z-index: 40; background: var(--navbar-bg); backdrop-filter: var(--navbar-filter); -webkit-backdrop-filter: var(--navbar-filter); border-bottom: 1px solid var(--border); }
 .approw-inner { display: flex; gap: 4px; align-items: center; min-height: var(--approw-h); padding-inline: var(--gutter); max-width: 1600px; margin-inline: auto; overflow-x: auto; scrollbar-width: none; }
-.approw-name { font-family: var(--font-mono); text-transform: uppercase; color: var(--text-muted); margin-right: 12px; font-size: 12px; letter-spacing: .12em; white-space: nowrap; }
+.approw-name { font-family: var(--font-mono); text-transform: uppercase; color: var(--text-muted); margin-inline-end: 12px; font-size: 12px; letter-spacing: .12em; white-space: nowrap; }
 .approw a { display: inline-flex; align-items: center; min-height: 32px; padding: 6px 12px; border: 1px solid transparent; border-radius: var(--radius-pill); color: var(--text-muted); font-size: var(--fs-sm); font-weight: var(--fw-semibold); text-decoration: none; white-space: nowrap; }
 .approw a:hover, .approw a[aria-current] { color: var(--text); background: var(--surface-hover); }
 
@@ -121,7 +121,7 @@
 /* The drawer's sections are labels, as the triggers of the desktop menu; the pages under them stay readable type. */
 .drawer-top { font-family: var(--label-font); font-size: var(--label-size); font-weight: var(--fw-medium); letter-spacing: var(--label-spacing); text-transform: var(--label-transform); }
 .drawer-group { border-bottom: 1px solid var(--border); padding-block: 6px; }
-.drawer-group .drawer-link:not(.drawer-top) { padding-left: 24px; color: var(--text-muted); }
+.drawer-group .drawer-link:not(.drawer-top) { padding-inline-start: 24px; color: var(--text-muted); }
 .drawer .drawer-link[aria-current] { background: var(--surface-hover); color: var(--text); }
 .drawer summary { list-style: none; }
 /* The section name in a summary is a link to its main page; the row around it toggles the group. */
@@ -130,13 +130,13 @@
 .drawer summary:has(> .drawer-sec[aria-current="page"]) { background: var(--surface-hover); color: var(--text); }
 .drawer summary::-webkit-details-marker { display: none; }
 /* A drawn chevron, not a text glyph, so it sits in one column open and closed. */
-.drawer summary::after { content: ""; width: 7px; height: 7px; margin: 0 8px 4px auto; border-right: 1.5px solid var(--text-muted); border-bottom: 1.5px solid var(--text-muted); transform: rotate(45deg); transition: transform .15s; }
+.drawer summary::after { content: ""; width: 7px; height: 7px; margin-block: 0 4px; margin-inline: auto 8px; border-right: 1.5px solid var(--text-muted); border-bottom: 1.5px solid var(--text-muted); transform: rotate(45deg); transition: transform .15s; }
 .drawer details[open] > summary::after { margin-bottom: -4px; transform: rotate(-135deg); }
 
 /* A link in the shell that leaves the site (an absolute http(s) address; the shell's own links are relative) ends in
    an arrow, as text links in the pages do (Meshcore-Info-EU#164). */
 :is(.navbar, .drawer, .site-footer) a[href^="http"]:not(:has(img))::after {
-  content: "\2197"; content: "\2197" / ""; display: inline-block; margin-left: .25em; font-size: .85em; text-decoration: none; }
+  content: "\2197"; content: "\2197" / ""; display: inline-block; margin-inline-start: .25em; font-size: .85em; text-decoration: none; }
 .site-footer { margin-top: auto; border-top: 1px solid var(--border); background: var(--navbar-bg); color: var(--text-muted); }
 .footer-inner { display: grid; grid-template-columns: 1.4fr; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 24px; width: min(var(--max), calc(100% - 2 * var(--gutter))); margin-inline: auto; padding-block: 32px; }
 .footer-brand p { color: var(--text-muted); font-size: var(--fs-sm); }

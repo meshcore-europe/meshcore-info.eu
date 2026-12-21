@@ -13,10 +13,10 @@ const config = parse(readFileSync(ROOT + 'hugo.toml', 'utf8'));
 export const BASE_URL = config.baseURL;
 export const PARAMS = config.params;
 
-// In weight order, English first. locale is the lang and hreflang value.
+// In weight order, English first. locale is the lang and hreflang value; dir is the writing direction (rtl for Arabic).
 const ALL = Object.entries(config.languages)
   .sort(([, a], [, b]) => (a.weight ?? 0) - (b.weight ?? 0))
-  .map(([key, l]) => ({ key, label: l.label, locale: l.locale ?? key }));
+  .map(([key, l]) => ({ key, label: l.label, locale: l.locale ?? key, dir: l.direction ?? 'ltr' }));
 const strings = Object.fromEntries(ALL.map(({ key: k }) => [k, JSON.parse(readFileSync(`${ROOT}data/i18n/${k}.json`, 'utf8'))]));
 // A language goes on the site once its home page is translated: a new language starts
 // with a strings file that holds only _meta and no pages, and until then nobody sees it.

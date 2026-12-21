@@ -575,6 +575,24 @@
         "missing": 0,
         "total": 54
       }
+    },
+    {
+      "lang": "ar",
+      "label": "العربية",
+      "locale": "ar",
+      "strings": {
+        "human": 0,
+        "ai": 0,
+        "missing": 1442,
+        "total": 1442
+      },
+      "pages": {
+        "human": 0,
+        "ai": 0,
+        "stale": 0,
+        "missing": 54,
+        "total": 54
+      }
     }
   ]
 }

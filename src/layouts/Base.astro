@@ -36,7 +36,7 @@ const others = (l) => t(l, 'lang_nudge_others').replace('{count}', String(LANGUA
 const regional = REGIONAL.filter((r) => r.id !== lang).map((r) => ({ ...r, ...languageOf(r.id), href: langs.includes(r.id) ? href(r.id) : `/${r.id}/` }));
 ---
 <!doctype html>
-<html lang={locale} data-lang="fixed" data-theme="industrial">
+<html lang={locale} dir={languageOf(lang).dir} data-lang="fixed" data-theme="industrial">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -88,16 +88,16 @@ const regional = REGIONAL.filter((r) => r.id !== lang).map((r) => ({ ...r, ...la
   <Fragment set:html={shellBottom(opts)} />
   {/* In English in every language, as the language picker is: the picked language may not be the visitor's. */}
   {!noAlternates && (
-    <aside class="lang-nudge" lang="en" role="status" data-lang-nudge hidden>
+    <aside class="lang-nudge" lang="en" dir="ltr" role="status" data-lang-nudge hidden>
       <p>{t('en', 'lang_nudge').replace('{language}', languageOf(lang).label)}</p>
-      <button class="btn btn-primary" type="button" lang={locale} data-lang-nudge-keep>{languageOf(lang).label}</button>
+      <button class="btn btn-primary" type="button" lang={locale} dir={languageOf(lang).dir} data-lang-nudge-keep>{languageOf(lang).label}</button>
       <button class="btn btn-quiet" type="button" data-lang-nudge-open>{others('en')}</button>
       <button class="lang-nudge-close" type="button" aria-label={t('en', 'lang_nudge_close')} data-lang-nudge-close>×</button>
     </aside>
   )}
   {/* Offered once to a visitor in the language's area (web/js/lang-nudge.js asks /where), in that language. */}
   {!noAlternates && regional.map((r) => (
-    <aside class="lang-nudge" lang={r.locale} role="status" data-lang-region={JSON.stringify(r.areas)} hidden>
+    <aside class="lang-nudge" lang={r.locale} dir={r.dir} role="status" data-lang-region={JSON.stringify(r.areas)} hidden>
       <p>{t(r.id, 'lang_nudge_region').replace('{language}', r.label)}</p>
       <a class="btn btn-primary" href={r.href} hreflang={r.locale} data-lang-nudge-go={r.id}>{r.label}</a>
       <button class="btn btn-quiet" type="button" data-lang-nudge-open>{others(r.id)}</button>

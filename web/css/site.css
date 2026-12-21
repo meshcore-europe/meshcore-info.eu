@@ -1,7 +1,7 @@
 /* Page styles of meshcore-info.eu on top of the DMC shell (tokens.css, base.css, shell.css).
    Tokens only, no raw colours. A file, not an inline <style>: the CSP forbids inline styles. */
 
-.skip-link { position: absolute; left: 8px; top: -100px; z-index: 100; padding: 8px 12px; background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: var(--radius); }
+.skip-link { position: absolute; inset-inline-start: 8px; top: -100px; z-index: 100; padding: 8px 12px; background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: var(--radius); }
 .skip-link:focus { top: 8px; }
 /* The brand and its section label take one width, the longest label's ("Handleidingen"), so the menu next to
    them starts at the same place on every page. */
@@ -31,7 +31,7 @@ button.badge:hover { color: var(--body-text); border-color: var(--text-muted); }
 .prose { color: var(--body-text); line-height: 1.7; }
 .prose h2 { margin-top: 40px; scroll-margin-top: calc(var(--header-h) + 16px); }
 .prose h3 { margin-top: 28px; scroll-margin-top: calc(var(--header-h) + 16px); }
-.prose ul, .prose ol { padding-left: 22px; }
+.prose ul, .prose ol { padding-inline-start: 22px; }
 .prose li + li { margin-top: 6px; }
 /* Tables in running text: one style, a framed box whose cells wrap. A table may grow past the reading width
    into the empty right half of the page (the page's column is the container, so 100cqw is its width: main.page, or
@@ -48,7 +48,7 @@ main.page, main.home > .container { container-type: inline-size; }
 }
 .prose .table-wrap table { display: table; width: 100%; margin: 0; }
 .prose table { border-collapse: collapse; }
-.prose th, .prose td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--border); vertical-align: top; white-space: normal; }
+.prose th, .prose td { text-align: start; padding: 8px 12px; border-bottom: 1px solid var(--border); vertical-align: top; white-space: normal; }
 .prose tbody tr:last-child > * { border-bottom: 0; }
 .prose td code { overflow-wrap: anywhere; }
 .prose td.num { white-space: nowrap; }
@@ -56,22 +56,22 @@ main.page, main.home > .container { container-type: inline-size; }
 .prose thead th { font-family: var(--label-font); font-size: var(--label-size); letter-spacing: .02em; color: var(--text-muted); font-weight: var(--fw-medium); }
 /* A row heading is data (a preset, a language), not a label: body type, its own case. */
 .prose tbody th { font-family: var(--font-sans); font-size: inherit; letter-spacing: 0; text-transform: none; color: var(--text); font-weight: var(--fw-medium); }
-.prose caption { position: sticky; left: 0; caption-side: top; text-align: left; padding: 10px 12px 2px; color: var(--text-muted); font-size: var(--fs-sm); }
+.prose caption { position: sticky; inset-inline-start: 0; caption-side: top; text-align: start; padding: 10px 12px 2px; color: var(--text-muted); font-size: var(--fs-sm); }
 .page-foot { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--border); font-size: var(--fs-sm); }
 /* A quoted line or formula in running text: set off by a rule, not left as a stray indent. */
-.prose blockquote { margin: 20px 0; padding: 10px 16px; border-left: 3px solid var(--border-strong); background: var(--surface); border-radius: 0 var(--radius) var(--radius) 0; }
+.prose blockquote { margin: 20px 0; padding: 10px 16px; border-inline-start: 3px solid var(--border-strong); background: var(--surface); border-radius: var(--radius); border-start-start-radius: 0; border-end-start-radius: 0; }
 .prose blockquote > :last-child { margin-bottom: 0; }
 /* A checklist (Markdown task list): the box is the marker, wrapped lines align with the text. */
-.prose ul:has(> li > input[type="checkbox"]) { list-style: none; padding-left: 0; }
-.prose li:has(> input[type="checkbox"]) { position: relative; padding-left: 28px; }
-.prose li > input[type="checkbox"] { appearance: none; position: absolute; left: 0; top: .3em; width: 16px; height: 16px; margin: 0;
+.prose ul:has(> li > input[type="checkbox"]) { list-style: none; padding-inline-start: 0; }
+.prose li:has(> input[type="checkbox"]) { position: relative; padding-inline-start: 28px; }
+.prose li > input[type="checkbox"] { appearance: none; position: absolute; inset-inline-start: 0; top: .3em; width: 16px; height: 16px; margin: 0;
   border: 1.5px solid var(--text-muted); border-radius: 3px; background: var(--surface); }
 .prose li > input[type="checkbox"]:checked { background: var(--accent); border-color: var(--accent); }
 /* A checkable list (web/js/checklist.js): the box and its text are one label; the tick shows in the box. */
-.prose li:has(> label > input[type="checkbox"]) { position: relative; padding-left: 28px; }
-.prose ul:has(> li > label > input[type="checkbox"]) { list-style: none; padding-left: 0; }
+.prose li:has(> label > input[type="checkbox"]) { position: relative; padding-inline-start: 28px; }
+.prose ul:has(> li > label > input[type="checkbox"]) { list-style: none; padding-inline-start: 0; }
 .prose li > label { display: block; cursor: pointer; font: inherit; color: inherit; margin: 0; }
-.prose li > label > input[type="checkbox"] { appearance: none; position: absolute; left: 0; top: .3em; box-sizing: border-box; width: 16px; height: 16px; min-height: 0; padding: 0; margin: 0; cursor: pointer;
+.prose li > label > input[type="checkbox"] { appearance: none; position: absolute; inset-inline-start: 0; top: .3em; box-sizing: border-box; width: 16px; height: 16px; min-height: 0; padding: 0; margin: 0; cursor: pointer;
   border: 1.5px solid var(--text-muted); border-radius: 3px; background: var(--surface); }
 .prose li > label > input[type="checkbox"]:checked { background: var(--accent); border-color: var(--accent); box-shadow: inset 0 0 0 3px var(--surface); }
 .prose li > label > input[type="checkbox"]:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -79,7 +79,7 @@ main.page, main.home > .container { container-type: inline-size; }
 /* A text link that leaves the site carries an arrow, so you know before you click. Cards, buttons
    and image links are left alone: the arrow would sit after a whole block. */
 main a[href^="http"]:not([href^="https://meshcore-info.eu"]):not([href^="https://staging.meshcore-info.eu"]):not(.card):not(.btn):not(:has(img, h2, h3))::after {
-  content: "\2197"; content: "\2197" / ""; display: inline-block; margin-left: .15em; font-size: .85em; text-decoration: none; }
+  content: "\2197"; content: "\2197" / ""; display: inline-block; margin-inline-start: .15em; font-size: .85em; text-decoration: none; }
 /* The site name never breaks at its hyphen. */
 .nobr { white-space: nowrap; }
 /* A page that is planned but not built: a notice and the pages of its menu that exist. */
@@ -98,21 +98,21 @@ main a[href^="http"]:not([href^="https://meshcore-info.eu"]):not([href^="https:/
 .lang-grid a:hover { background: var(--surface-hover); }
 /* After the picker chose the language: a callout under the language button in the header, its arrow on that
    button, which gets a ring while the callout shows (web/js/lang-nudge.js places both). */
-.lang-nudge { position: fixed; z-index: 55; top: calc(var(--header-h, 56px) + 12px); right: 16px; max-width: min(340px, calc(100vw - 32px)); display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 12px 8px 12px 16px; background: var(--menu-bg); color: var(--text); border: 1px solid var(--accent); border-radius: 10px; box-shadow: var(--menu-shadow); }
+.lang-nudge { position: fixed; z-index: 55; top: calc(var(--header-h, 56px) + 12px); right: 16px; max-width: min(340px, calc(100vw - 32px)); display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding-block: 12px; padding-inline: 16px 8px; background: var(--menu-bg); color: var(--text); border: 1px solid var(--accent); border-radius: 10px; box-shadow: var(--menu-shadow); }
 .lang-nudge[hidden] { display: none; }
 .lang-nudge::before { content: ""; position: absolute; top: -7px; right: var(--arrow-right, 24px); width: 12px; height: 12px; background: var(--menu-bg); border-left: 1px solid var(--accent); border-top: 1px solid var(--accent); transform: rotate(45deg); }
-.lang-nudge p { margin: 0; flex: 1 1 100%; padding-right: 28px; }
-.lang-nudge-close { position: absolute; top: 6px; right: 6px; background: none; border: 0; color: var(--text-muted); font-size: 22px; line-height: 1; padding: 4px 8px; cursor: pointer; }
+.lang-nudge p { margin: 0; flex: 1 1 100%; padding-inline-end: 28px; }
+.lang-nudge-close { position: absolute; top: 6px; inset-inline-end: 6px; background: none; border: 0; color: var(--text-muted); font-size: 22px; line-height: 1; padding: 4px 8px; cursor: pointer; }
 .lang-nudge-close:hover { color: var(--text); }
 .lang-nudged { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 /* Callouts (the callout shortcode): a note with a coloured edge per type. */
-.callout { margin: 24px 0; padding: 14px 16px; border: 1px solid var(--border); border-left: 4px solid var(--text-muted); border-radius: var(--radius); background: var(--surface); }
+.callout { margin: 24px 0; padding: 14px 16px; border: 1px solid var(--border); border-inline-start: 4px solid var(--text-muted); border-radius: var(--radius); background: var(--surface); }
 .callout > :last-child { margin-bottom: 0; }
 .callout-title { margin: 0 0 6px; font-family: var(--label-font); font-size: var(--label-size); letter-spacing: var(--label-spacing); text-transform: var(--label-transform); color: var(--text); }
-.callout-tip { border-left-color: var(--accent); }
-.callout-warning { border-left-color: var(--warning); }
-.callout-legal { border-left-color: var(--link); }
+.callout-tip { border-inline-start-color: var(--accent); }
+.callout-warning { border-inline-start-color: var(--warning); }
+.callout-legal { border-inline-start-color: var(--link); }
 .callout .meta { font-size: var(--fs-sm); color: var(--text-muted); }
 
 /* Code blocks with a copy button (web/js/copy.js). */
@@ -125,7 +125,7 @@ main a[href^="http"]:not([href^="https://meshcore-info.eu"]):not([href^="https:/
 .ph-hint { margin: 8px 0 0; font-size: var(--fs-sm); color: var(--text-muted); }
 
 /* The translation coverage table (the coverage shortcode). */
-.coverage td.num { font-variant-numeric: tabular-nums; text-align: right; }
+.coverage td.num { font-variant-numeric: tabular-nums; text-align: end; }
 
 /* Card lists on the data pages (devices, local groups, maps, projects). */
 .card-grid { list-style: none; padding: 0; margin: 16px 0 32px; display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
@@ -175,7 +175,7 @@ main a[href^="http"]:not([href^="https://meshcore-info.eu"]):not([href^="https:/
 .specs dd { margin: 0; }
 .link-list { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; }
 .label { color: var(--text-muted); }
-.cc { color: var(--text-muted); margin-right: 6px; }
+.cc { color: var(--text-muted); margin-inline-end: 6px; }
 .cta-box { margin: 32px 0; max-width: 72ch; }
 .note.cta-box { padding: 20px; }
 .cta-box h2 { margin-top: 0; font-size: var(--fs-lg); }
@@ -246,7 +246,7 @@ main.home { padding: 0; }
 .credits-inner { width: min(var(--max), calc(100% - 2 * var(--gutter))); margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 64px; }
 .credits .grp { display: flex; align-items: center; gap: 14px; min-width: 0; }
 .credits .grp + .grp { flex: none; }
-.credits .lbl { font-family: var(--font-mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: rgba(244,246,246,.62); white-space: nowrap; padding-right: 14px; border-right: 1px solid rgba(255,255,255,.18); }
+.credits .lbl { font-family: var(--font-mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: rgba(244,246,246,.62); white-space: nowrap; padding-inline-end: 14px; border-inline-end: 1px solid rgba(255,255,255,.18); }
 .credits .sentence { font-family: var(--font-mono); font-size: 13px; color: rgba(244,246,246,.72); }
 .credits .item { white-space: nowrap; }
 .credits .n { color: #f4f6f6; font-weight: 600; font-variant-numeric: tabular-nums; }
@@ -256,7 +256,7 @@ main.home { padding: 0; }
 .live-dot::after { content: ""; position: absolute; inset: -4px; border-radius: 50%; border: 1px solid #4ade80; animation: live-ping 2s ease-out infinite; }
 @keyframes live-ping { from { transform: scale(.6); opacity: .9; } to { transform: scale(1.8); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .live-dot::after { animation: none; } }
-@media (max-width: 767px) { .credits-inner { flex-direction: column; align-items: flex-start; gap: 6px; padding: 12px 0; } .credits .grp + .grp { display: none; } .credits .lbl { border-right: 0; padding-right: 0; } .credits .grp.live { width: 100%; flex-wrap: wrap; gap: 4px 10px; } .credits .item { white-space: normal; } }
+@media (max-width: 767px) { .credits-inner { flex-direction: column; align-items: flex-start; gap: 6px; padding: 12px 0; } .credits .grp + .grp { display: none; } .credits .lbl { border-inline-end: 0; padding-inline-end: 0; } .credits .grp.live { width: 100%; flex-wrap: wrap; gap: 4px 10px; } .credits .item { white-space: normal; } }
 /* On a phone the numbers take as many lines as the language needs, so they sit under the hero text instead of over it. */
 @media (max-width: 767px) { .xhero { flex-direction: column; justify-content: flex-end; align-items: stretch; height: auto; min-height: max(100svh, 560px); } .xhero-inner { padding-bottom: 24px; } .credits { position: relative; } }
 /* Where the numbers wrap, they stack without the dots between them. */
@@ -294,7 +294,7 @@ main.home { padding: 0; }
 a.path-card { display: flex; flex-direction: column; gap: 6px; height: 100%; text-decoration: none; color: var(--text); }
 .path-card:hover { border-color: var(--accent); }
 .path-card h3 { margin: 0; font-size: var(--fs-lg); }
-.path-card h3::after { content: "\2192"; margin-left: 8px; color: var(--link); display: inline-block; transition: transform .15s; }
+.path-card h3::after { content: "\2192"; margin-inline-start: 8px; color: var(--link); display: inline-block; transition: transform .15s; }
 .path-card:hover h3::after { transform: translateX(3px); }
 .path-card p { margin: 0; color: var(--text-muted); font-size: var(--fs-sm); line-height: 1.5; }
 .news .post-list { margin-top: 0; }
@@ -319,7 +319,7 @@ a.path-card { display: flex; flex-direction: column; gap: 6px; height: 100%; tex
 /* A long page opens with its sections: one numbered list, in the page's own type. */
 .toc { margin: 24px 0 32px; padding: 16px 20px; border: 1px solid var(--border); border-radius: var(--radius-lg); }
 .toc-title { margin: 0 0 8px; font-family: var(--label-font); font-size: var(--label-size); letter-spacing: var(--label-spacing); text-transform: var(--label-transform); font-weight: var(--fw-medium); color: var(--text-muted); }
-.toc ol { margin: 0; padding-left: 1.4em; }
+.toc ol { margin: 0; padding-inline-start: 1.4em; }
 .toc li { margin: 4px 0; }
 .area-preset { display: grid; grid-template-columns: minmax(max-content, 15em) 1fr; gap: 4px 24px; margin: 12px 0; }
 .area-preset dt { color: var(--text-muted); }
@@ -327,7 +327,7 @@ a.path-card { display: flex; flex-direction: column; gap: 6px; height: 100%; tex
 .area-preset .was { color: var(--text-muted); }
 /* One label width on a phone too, so the values line up from area to area. */
 @media (max-width: 539px) { .area-preset { grid-template-columns: 9.5em 1fr; gap: 4px 16px; } }
-.area-changes { padding-left: 1.2em; }
+.area-changes { padding-inline-start: 1.2em; }
 .area-changes li + li { margin-top: 12px; }
 .area-changes pre { margin: 8px 0 0; }
 /* The map of areas (src/data/europe-map.json). */
@@ -367,9 +367,9 @@ a.path-card { display: flex; flex-direction: column; gap: 6px; height: 100%; tex
 @media (max-width: 539px) { .cmd-meta { grid-template-columns: 1fr; gap: 0; } .cmd-meta dd + dt { margin-top: 6px; } }
 .cmd-meta dt { color: var(--text-muted); }
 .cmd-meta dd { margin: 0; }
-.cmd-meta .src { margin-left: 6px; }
+.cmd-meta .src { margin-inline-start: 6px; }
 .filter-search input { min-width: 16em; }
-.presets td.num { text-align: right; font-variant-numeric: tabular-nums; }
+.presets td.num { text-align: end; font-variant-numeric: tabular-nums; }
 /* The key generator (/guides/keygen/). */
 .keygen-form { max-width: 28em; }
 .keygen [hidden] { display: none; }
@@ -426,7 +426,7 @@ a.path-card { display: flex; flex-direction: column; gap: 6px; height: 100%; tex
 .console-suggest .form b { color: var(--accent); font-weight: var(--fw-semibold); }
 .console-suggest .desc { color: var(--text-muted); }
 .console-keys { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0; padding: 6px 12px; border-top: 1px solid var(--border); background: var(--surface); font-size: 12px; color: var(--text-faint); }
-.console-keys a { margin-left: auto; }
+.console-keys a { margin-inline-start: auto; }
 .console-keys kbd { font-size: 11px; padding: 0 5px; border: 1px solid var(--border-strong); border-radius: 3px; color: var(--text-muted); }
 @media (max-width: 640px) { .console-suggest li { grid-template-columns: 1fr; gap: 2px; } }
 /* A button styled as .btn still hides when the tools set hidden on it. */
@@ -518,7 +518,7 @@ a.path-card { display: flex; flex-direction: column; gap: 6px; height: 100%; tex
 }
 
 /* Press kit: a list whose items are linked thumbnails shows as a grid of cards (content/en/press-kit.md). */
-.prose ul:has(> li > a > img) { list-style: none; padding-left: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+.prose ul:has(> li > a > img) { list-style: none; padding-inline-start: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
 .prose ul:has(> li > a > img) > li + li { margin-top: 0; }
 .prose li > a:has(> img) { display: flex; flex-direction: column; gap: 8px; }
 .prose li > a > img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-2); transition: border-color .15s; }
@@ -530,7 +530,7 @@ a.path-card { display: flex; flex-direction: column; gap: 6px; height: 100%; tex
 
 /* Wallpapers: a card per scene, its title linking to the page, then a thumbnail per look side by side.
    Each thumbnail and its Light or Dark label are one link to that version (content/en/wallpapers.md). */
-.prose ul:has(> li > a > img) { list-style: none; padding-left: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 20px; }
+.prose ul:has(> li > a > img) { list-style: none; padding-inline-start: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 20px; }
 .prose ul:has(> li > a > img) > li { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 10px; align-content: start; margin: 0; }
 .prose ul:has(> li > a > img) > li > a:first-child { grid-column: 1 / -1; font-weight: var(--fw-medium); }
 .prose li > a:has(> img) { display: flex; flex-direction: column; gap: 6px; font-size: var(--fs-sm); color: var(--text-muted); text-decoration: none; }
@@ -550,7 +550,7 @@ a.path-card { display: flex; flex-direction: column; gap: 6px; height: 100%; tex
 .rbox.r4 { border-style: dashed; color: var(--text-muted); }
 .rhd { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; min-height: 30px; }
 .rhd b { color: var(--heading); font-weight: var(--fw-medium); }
-.rhd > a { margin-left: auto; font-size: var(--fs-sm); white-space: nowrap; }
+.rhd > a { margin-inline-start: auto; font-size: var(--fs-sm); white-space: nowrap; }
 .rhd > a::after { content: " \2192"; }
 .rhd select { width: auto; flex: 0 1 auto; min-width: 0; max-width: 100%; min-height: 32px; padding: 3px 32px 3px 8px; font-size: var(--fs-sm); border-color: var(--border-strong); }
 .rhd input[data-region-town] { width: auto; flex: 0 1 16rem; min-width: 0; min-height: 32px; padding: 3px 8px; font-size: var(--fs-sm); border-color: var(--border-strong); }
@@ -625,7 +625,7 @@ a.path-card { display: flex; flex-direction: column; gap: 6px; height: 100%; tex
 .rz-thresh { stroke: var(--heading); stroke-width: 2; stroke-dasharray: 6 4; }
 .rz-figure .rz-thresh-label { text-anchor: start; font-size: 15px; }
 .rz-figure .rz-meter-label { font-family: var(--font-sans); font-size: 14px; fill: var(--text-muted); }
-.rz-steps { margin: 4px 0 0; padding-left: 1.4em; }
+.rz-steps { margin: 4px 0 0; padding-inline-start: 1.4em; }
 .rz-steps li { margin: 2px 0; }
 .rz-gate .rz-level { animation: rz-level 12s ease-in-out infinite; }
 .rz-gate .rz-ring-0, .rz-gate .rz-ring-label-0 { animation: rz-gate-0 12s infinite; }
@@ -718,7 +718,7 @@ a.path-card { display: flex; flex-direction: column; gap: 6px; height: 100%; tex
 .meeting-strip { margin: 16px 0 24px; padding: 14px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); }
 .meeting-strip .label { margin: 0 0 8px; font-family: var(--label-font); font-size: var(--label-size); letter-spacing: var(--label-spacing); text-transform: var(--label-transform); font-weight: var(--fw-medium); }
 .meeting-weeks { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); margin-bottom: 4px; font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); }
-.meeting-weeks span { overflow: hidden; white-space: nowrap; padding-left: 3px; }
+.meeting-weeks span { overflow: hidden; white-space: nowrap; padding-inline-start: 3px; }
 .meeting-strip svg { display: block; width: 100%; height: auto; overflow: visible; }
 .meeting-strip svg a { fill: var(--accent); }
 .meeting-strip svg a:hover, .meeting-strip svg a:focus-visible { fill: var(--accent-strong); outline: none; }
@@ -778,18 +778,18 @@ a.path-card { display: flex; flex-direction: column; gap: 6px; height: 100%; tex
 .meeting-add-side section[hidden] { display: none; }
 .meeting-add-side h3 { margin: 0 0 6px; font-size: var(--fs-md); }
 .meeting-add-side code { overflow-wrap: anywhere; }
-.meeting-add-side ol { margin: 0 0 8px; padding-left: 1.3em; }
+.meeting-add-side ol { margin: 0 0 8px; padding-inline-start: 1.3em; }
 .meeting-add-dates { list-style: none; margin: 0; padding: 0; font-size: var(--fs-sm); }
 .meeting-add .muted { color: var(--text-muted); font-size: var(--fs-sm); }
 @media (max-width: 719px) { .meeting-add-grid { grid-template-columns: minmax(0, 1fr); } }
 /* A short link to copy into a mesh message, under a heading (src/components/ShortLink.astro). The origin is dimmed:
    only the name differs per link. */
 .short-link { display: flex; width: fit-content; max-width: 100%; align-items: stretch; margin: 10px 0 16px; font-family: var(--font-mono); font-size: 13px; line-height: 1.3; color: var(--text); background: var(--surface); border: 1px solid var(--border-strong); border-radius: var(--control-radius); }
-.short-link-label { display: flex; align-items: center; padding: 0 12px; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; white-space: nowrap; color: var(--text-muted); border-right: 1px solid var(--border); }
+.short-link-label { display: flex; align-items: center; padding: 0 12px; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; white-space: nowrap; color: var(--text-muted); border-inline-end: 1px solid var(--border); }
 .short-link-url { display: flex; align-items: center; padding: 9px 12px; min-width: 0; font-family: var(--font-mono); overflow-wrap: anywhere; }
 .short-link-origin { color: var(--text-muted); }
 .short-link-url b { font-weight: 600; color: var(--text); }
-.short-link-copy { min-width: 72px; min-height: 36px; padding: 0 14px; font: inherit; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--text); background: none; border: 0; border-left: 1px solid var(--border); border-radius: 0 var(--control-radius) var(--control-radius) 0; cursor: pointer; transition: background .15s, color .15s; }
+.short-link-copy { min-width: 72px; min-height: 36px; padding: 0 14px; font: inherit; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--text); background: none; border: 0; border-inline-start: 1px solid var(--border); border-radius: 0; border-start-end-radius: var(--control-radius); border-end-end-radius: var(--control-radius); cursor: pointer; transition: background .15s, color .15s; }
 .short-link-copy:hover { background: var(--surface-hover); }
 .short-link-copy.copied { color: var(--accent-strong); }
 .short-link-copy:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -821,3 +821,27 @@ a.path-card { display: flex; flex-direction: column; gap: 6px; height: 100%; tex
   .short-table .short-link-url { padding: 0; }
 }
 .note.meeting-add { max-width: none; }
+
+/* Right to left (Arabic). The page has dir="rtl"; margins, paddings and borders above are logical, so they mirror
+   by themselves. Kept left to right inside such a page: code, commands, keys, addresses and radio values, which
+   are typed or copied as they are. Not mirrored: maps, photos, the street on the home and the drawings. */
+@font-face { font-family: 'IBM Plex Sans Arabic'; src: url('/fonts/ibm-plex-sans-arabic-400.woff2') format('woff2'); font-weight: 100 449; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'IBM Plex Sans Arabic'; src: url('/fonts/ibm-plex-sans-arabic-500.woff2') format('woff2'); font-weight: 450 549; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'IBM Plex Sans Arabic'; src: url('/fonts/ibm-plex-sans-arabic-600.woff2') format('woff2'); font-weight: 550 649; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'IBM Plex Sans Arabic'; src: url('/fonts/ibm-plex-sans-arabic-700.woff2') format('woff2'); font-weight: 650 900; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFC; }
+/* Only an Arabic page names the Arabic face, so the faces of every other page stay as they were. IBM Plex Mono has no
+   Arabic: labels and eyebrows in Arabic draw with the Arabic sans. */
+:root:lang(ar) { --font-sans: 'IBM Plex Sans', 'IBM Plex Sans Arabic', 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; --font-mono: 'IBM Plex Mono', 'IBM Plex Sans Arabic', ui-monospace, monospace; }
+/* Letter spacing pulls the joined letters of Arabic apart. */
+:root:lang(ar), :root:lang(ar) * { letter-spacing: 0 !important; }
+[dir="rtl"] pre, [dir="rtl"] code, [dir="rtl"] kbd, [dir="rtl"] samp, [dir="rtl"] .mono,
+[dir="rtl"] .short-link-url, [dir="rtl"] .console-log, [dir="rtl"] .console input, [dir="rtl"] .keygen-form input,
+[dir="rtl"] input[type="url"], [dir="rtl"] input[type="email"], [dir="rtl"] input[inputmode="decimal"] { direction: ltr; unicode-bidi: isolate; }
+[dir="rtl"] pre { text-align: left; }
+[dir="rtl"] .town-stage, [dir="rtl"] .community-map-frame { direction: ltr; }
+[dir="rtl"] .town-stage .tag { direction: rtl; }
+[dir="rtl"] select { padding-right: 12px; padding-left: 36px; background-position: 13px 52%, 18px 52%; }
+[dir="rtl"] .rhd select { padding: 3px 8px 3px 32px; }
+[dir="rtl"] .path-card h3::after { content: "\2190"; }
+[dir="rtl"] .path-card:hover h3::after { transform: translateX(-3px); }
+[dir="rtl"] .xhero::after { background: linear-gradient(270deg, rgba(10,14,16,.82) 0%, rgba(10,14,16,.62) 42%, rgba(10,14,16,.12) 72%), linear-gradient(0deg, rgba(10,14,16,.55) 0%, rgba(10,14,16,0) 40%), linear-gradient(180deg, rgba(10,14,16,.5) 0, rgba(10,14,16,0) 140px); }

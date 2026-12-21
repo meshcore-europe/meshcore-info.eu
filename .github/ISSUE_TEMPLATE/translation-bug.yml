@@ -44,6 +44,7 @@ body:
         - Galego (gl)
         - Cymraeg (cy)
         - Lëtzebuergesch (lb)
+        - العربية (ar)
     validations:
       required: true
   - type: input

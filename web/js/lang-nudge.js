@@ -20,8 +20,16 @@
     // Under the language button, its arrow on the button's middle (CSSOM, which the CSP allows).
     function place() {
       var r = trig.getBoundingClientRect();
-      var right = Math.max(16, window.innerWidth - r.right);
       note.style.top = Math.round(r.bottom + 12) + 'px';
+      // On a right-to-left page the button sits on the left, so the note hangs from the button's left edge.
+      if (document.documentElement.dir === 'rtl') {
+        var left = Math.max(16, r.left);
+        note.style.left = left + 'px';
+        note.style.right = 'auto';
+        note.style.setProperty('--arrow-right', Math.round(left + note.offsetWidth - (r.left + r.width / 2) - 7) + 'px');
+        return;
+      }
+      var right = Math.max(16, window.innerWidth - r.right);
       note.style.right = right + 'px';
       note.style.setProperty('--arrow-right', Math.round(window.innerWidth - right - (r.left + r.width / 2) - 7) + 'px');
     }
