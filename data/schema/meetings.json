@@ -41,6 +41,7 @@
           "additionalProperties": false
         }
       },
+      "signup": { "type": "string", "pattern": "^https://" },
       "languages": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^[a-z]{2,3}$" }, "uniqueItems": true },
       "date": { "type": "string", "format": "date" },
       "time": { "type": "string", "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$" },

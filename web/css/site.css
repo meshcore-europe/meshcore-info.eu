@@ -731,6 +731,7 @@ a.path-card { display: flex; flex-direction: column; gap: 6px; height: 100%; tex
 .meeting-key::before { content: ""; width: 9px; height: 9px; flex: none; background: var(--accent); border-radius: 1px; }
 .meeting-key-online::before { background: none; border: 2px solid var(--accent); border-radius: 50%; box-sizing: border-box; }
 .meeting-key-channel::before { transform: rotate(45deg) scale(.85); }
+.meeting-key-signup::before { content: none; }
 .meeting-key-today::before { width: 1px; height: 13px; background: var(--text); border-radius: 0; }
 .meeting-list { list-style: none; margin: 0 0 12px; padding: 0; border-top: 1px solid var(--border-strong); }
 .meeting-row { display: grid; grid-template-columns: 7.5em minmax(0, 1fr) auto; gap: 4px 18px; padding: 14px 0; border-bottom: 1px solid var(--border); scroll-margin-top: 80px; }

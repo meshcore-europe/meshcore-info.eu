@@ -111,6 +111,7 @@ export function formProblem(v, today) {
   if (v.group === 'none' && !isLink(v.page)) return 'need_page';
   if (!v.name || !(v.place || v.place_online || v.place_channel) || !v.time || !v.languages) return 'need_place';
   if (v.place_online && !isLink(v.place_online)) return 'need_online';
+  if (v.signup && !isLink(v.signup)) return 'need_signup';
   if (!v.first || (v.rule === 'once' && v.first < today)) return 'need_date';
   if (!v.open) return 'need_open';
   return null;
@@ -122,7 +123,7 @@ export function issueQuery(v) {
   const fields = {
     template: 'add-meeting.yml', title: `Add meeting: ${v.name}`, group: isNew || isNone ? '' : v.groupName,
     new_group: isNew ? v.new_group : '', region: isNew ? v.region : '', links: isNew ? v.links : '', who: isNone ? v.who : '', page: isNone ? v.page : '',
-    country: isNew || isNone ? v.country : '', name: v.name, place_in_person: v.place, place_online: v.place_online, place_channel: v.place_channel, first: v.first, time: v.time, rule, languages: v.languages,
+    country: isNew || isNone ? v.country : '', name: v.name, place_in_person: v.place, place_online: v.place_online, place_channel: v.place_channel, signup: v.signup, first: v.first, time: v.time, rule, languages: v.languages,
   };
   return new URLSearchParams(Object.entries(fields).filter(([, value]) => value)).toString();
 }
@@ -175,14 +176,14 @@ export const wayText = (way) => way.place || new URL(way.url).hostname;
 const WAY_NAMES = { in_person: 'In person', online: 'Online', channel: 'On a channel' };
 
 function eventLines(meeting, stamp, onlyDate) {
-  const { id, name, date, time, timezone, repeat, join, link, organiser } = meeting;
+  const { id, name, date, time, timezone, repeat, join, link, organiser, signup } = meeting;
   const start = onlyDate || date;
   // A calendar has one location: the way in person when there is one. The other ways go in the description.
   const main = join.find((w) => w.kind === 'in_person') || join[0];
   const place = wayText(main);
   const url = main.url || join.find((w) => w.url)?.url;
   const others = join.filter((w) => w !== main).map((w) => `${WAY_NAMES[w.kind]}: ${[w.place, w.url].filter(Boolean).join(' ')}`);
-  const details = [organiser, ...others, main.url || (others.length ? '' : link)].filter(Boolean).join('\n');
+  const details = [organiser, ...(signup ? [`Sign up first: ${signup}`] : []), ...others, main.url || (others.length ? '' : link)].filter(Boolean).join('\n');
   const rule = onlyDate || !repeat ? null
     : `FREQ=${repeat === 'weekly' ? 'WEEKLY' : 'MONTHLY'};BYDAY=${repeat === 'weekly' ? '' : placeInMonth(date) === 'last' ? '-1' : placeInMonth(date)}${BYDAY[weekdayOf(date)]};UNTIL=${compact(listedUntil(meeting))}T235959Z`;
   return ['BEGIN:VEVENT', `UID:${id}${onlyDate ? `-${onlyDate}` : ''}@meshcore-info.eu`, `DTSTAMP:${compact(stamp)}T000000Z`,

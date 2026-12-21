@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        A maintainer checks the link and adds the meeting to `data/meetings.yaml`. You do not need a listed group: a new group's meeting goes on the list first, then the group goes on Local groups. Only meetings anyone can join are listed.
+        A maintainer checks the link and adds the meeting to `data/meetings.yaml`. You do not need a listed group: a new group's meeting goes on the list first, then the group goes on Local groups. Only meetings anyone can join are listed. Signing up first is fine.
   - type: input
     id: group
     attributes:
@@ -64,6 +64,11 @@ body:
     attributes:
       label: "On a channel: channel name"
   - type: input
+    id: signup
+    attributes:
+      label: Sign-up page, if people must sign up first
+      description: For a rented room or a booked table. A full link, starting with https://.
+  - type: input
     id: first
     attributes:
       label: First date
@@ -100,5 +105,5 @@ body:
     attributes:
       label: Confirmation
       options:
-        - label: Anyone can join this meeting, without an invite.
+        - label: Anyone can join this meeting, without an invite. Signing up first is fine.
           required: true
