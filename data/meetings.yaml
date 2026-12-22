@@ -480,3 +480,22 @@
   time: "09:00"
   timezone: Europe/Berlin
   last_checked: 2026-12-14
+
+- id: portamesh-community-meeting-2027-02
+  group: de-portamesh
+  country: DE
+  name: MeshCore-Community-Meeting
+  join:
+    - kind: in_person
+      place: "Trier, Media:FORUM, Luxemburger Straße 1"
+      location: { lat: 49.752, lon: 6.625 }
+    - kind: online
+      url: "https://portamesh.de/rl"
+    - kind: channel
+      place: "#trier"
+  signup: "https://www.mediaforum-trier.de/veranstaltungs-termine/meshcore-community-meeting-2027-02-27/"
+  languages: [de]
+  date: 2027-02-27
+  time: "15:00"
+  timezone: Europe/Berlin
+  last_checked: 2026-12-22
