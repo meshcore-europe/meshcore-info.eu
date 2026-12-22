@@ -483,19 +483,35 @@
 
 - id: portamesh-community-meeting-2027-02
   group: de-portamesh
+  link: "https://portamesh.de/rl/"
   country: DE
   name: MeshCore-Community-Meeting
   join:
     - kind: in_person
       place: "Trier, Media:FORUM, Luxemburger Straße 1"
       location: { lat: 49.752, lon: 6.625 }
-    - kind: online
-      url: "https://portamesh.de/rl"
     - kind: channel
       place: "#trier"
   signup: "https://www.mediaforum-trier.de/veranstaltungs-termine/meshcore-community-meeting-2027-02-27/"
   languages: [de]
   date: 2027-02-27
   time: "15:00"
+  timezone: Europe/Berlin
+  last_checked: 2026-12-22
+
+- id: portamesh-stammtisch-2027-01
+  group: de-portamesh
+  link: "https://portamesh.de/rl/"
+  country: DE
+  name: "2. Trierer MeshCore-Stammtisch"
+  join:
+    - kind: in_person
+      place: "Trier, Kegelsporthalle, Karlsweg 5"
+      location: { lat: 49.738, lon: 6.648 }
+    - kind: channel
+      place: "#trier"
+  languages: [de]
+  date: 2027-01-21
+  time: "19:00"
   timezone: Europe/Berlin
   last_checked: 2026-12-22
