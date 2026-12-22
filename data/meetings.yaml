@@ -515,3 +515,16 @@
   time: "19:00"
   timezone: Europe/Berlin
   last_checked: 2026-12-22
+
+- id: meshcore-online-treffen-2027-02
+  group: de-meshcore-de
+  country: DE
+  name: Viertes Meshcore Online-Treffen
+  join:
+    - kind: online
+      url: "https://meet.ffmuc.net/meshcoretreff"
+  languages: [de]
+  date: 2027-02-17
+  time: "19:00"
+  timezone: Europe/Berlin
+  last_checked: 2026-12-22
