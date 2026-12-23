@@ -5,8 +5,8 @@
       "label": "Nederlands",
       "locale": "nl",
       "strings": {
-        "human": 29,
-        "ai": 1409,
+        "human": 112,
+        "ai": 1326,
         "missing": 6,
         "total": 1444
       },
@@ -23,8 +23,8 @@
       "label": "Deutsch",
       "locale": "de",
       "strings": {
-        "human": 30,
-        "ai": 1408,
+        "human": 113,
+        "ai": 1325,
         "missing": 6,
         "total": 1444
       },

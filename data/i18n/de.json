@@ -293,24 +293,14 @@
     "_seeded": "2026-10-26",
     "_source": "ac576a66"
   },
-  "menu": {
-    "value": "Menü",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "99af6606"
-  },
+  "menu": "Menü",
   "nav_label": {
     "value": "Haupt",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "eb814be3"
   },
-  "nav_about": {
-    "value": "Über",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "4efca0d1"
-  },
+  "nav_about": "Über",
   "nav_get_started": {
     "value": "Einstieg",
     "_ai": true,
@@ -323,18 +313,8 @@
     "_seeded": "2026-10-26",
     "_source": "4ba5121d"
   },
-  "nav_community": {
-    "value": "Community",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "bb501d78"
-  },
-  "nav_map": {
-    "value": "Karte",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "be176b00"
-  },
+  "nav_community": "Community",
+  "nav_map": "Karte",
   "nav_repeater_guide": {
     "value": "Repeater-Leitfaden",
     "_ai": true,
@@ -359,24 +339,14 @@
     "_seeded": "2026-10-26",
     "_source": "97b0c61b"
   },
-  "nav_privacy": {
-    "value": "Datenschutz",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "54a57c31"
-  },
+  "nav_privacy": "Datenschutz",
   "in_english": {
     "value": "Diese Seite ist auf Englisch",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "7e9323d9"
   },
-  "lang_switch_label": {
-    "value": "Sprache",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "a4fe6526"
-  },
+  "lang_switch_label": "Sprache",
   "not_translated_yet": {
     "value": "noch nicht übersetzt",
     "_ai": true,
@@ -407,24 +377,14 @@
     "_seeded": "2026-10-26",
     "_source": "e21f935f"
   },
-  "copied": {
-    "value": "Kopiert",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "8d525e5f"
-  },
+  "copied": "Kopiert",
   "short_link": {
     "value": "Kurzlink",
     "_ai": true,
     "_seeded": "2026-11-04",
     "_source": "f44e613a"
   },
-  "short_links_page": {
-    "value": "Seite",
-    "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "0a30a815"
-  },
+  "short_links_page": "Seite",
   "short_links_country": {
     "value": "Einstellungen für Deutschland (nimm deinen eigenen Ländercode)",
     "_ai": true,
@@ -725,12 +685,7 @@
     "_seeded": "2026-10-26",
     "_source": "f40e444b"
   },
-  "strip_countries": {
-    "value": "Länder",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "e45d4cba"
-  },
+  "strip_countries": "Länder",
   "strip_maps": {
     "value": "Abdeckungskarten",
     "_ai": true,
@@ -869,12 +824,7 @@
     "_seeded": "2026-10-21",
     "_source": "d8e92048"
   },
-  "sources": {
-    "value": "Quellen",
-    "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "caf85b08"
-  },
+  "sources": "Quellen",
   "callout_tip": {
     "value": "Tipp",
     "_ai": true,
@@ -899,12 +849,7 @@
     "_seeded": "2026-10-21",
     "_source": "28c6eb01"
   },
-  "filter_any": {
-    "value": "Alle",
-    "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "2b505597"
-  },
+  "filter_any": "Alle",
   "filter_reset": {
     "value": "Filter zurücksetzen",
     "_ai": true,
@@ -995,24 +940,14 @@
     "_seeded": "2026-10-26",
     "_source": "50778470"
   },
-  "power_profile_low": {
-    "value": "Niedrig",
-    "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "f793de20"
-  },
+  "power_profile_low": "Niedrig",
   "power_profile_medium": {
     "value": "Mittel",
     "_ai": true,
     "_seeded": "2026-10-21",
     "_source": "8e588cd1"
   },
-  "power_profile_high": {
-    "value": "Hoch",
-    "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "c4ebc6d4"
-  },
+  "power_profile_high": "Hoch",
   "spec_mcu": {
     "value": "Prozessor",
     "_ai": true,
@@ -1085,24 +1020,9 @@
     "_seeded": "2026-10-26",
     "_source": "f8338fb4"
   },
-  "yes": {
-    "value": "Ja",
-    "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "85a39ab3"
-  },
-  "no": {
-    "value": "Nein",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "1ea442a1"
-  },
-  "none": {
-    "value": "Keine",
-    "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "dc937b59"
-  },
+  "yes": "Ja",
+  "no": "Nein",
+  "none": "Keine",
   "form_handheld": {
     "value": "Handgerät",
     "_ai": true,
@@ -1163,24 +1083,14 @@
     "_seeded": "2026-10-26",
     "_source": "0594fe82"
   },
-  "community_channels": {
-    "value": "Kanäle",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "4c8906cf"
-  },
+  "community_channels": "Kanäle",
   "community_ask_at": {
     "value": "frag nach dem Link bei",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "969f418d"
   },
-  "community_languages": {
-    "value": "Sprachen",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "318655ce"
-  },
+  "community_languages": "Sprachen",
   "community_empty": {
     "value": "Es sind noch keine lokalen Gruppen eingetragen.",
     "_ai": true,
@@ -1265,30 +1175,15 @@
     "_seeded": "2026-11-04",
     "_source": "f9c4a071"
   },
-  "community_map_zoom_in": {
-    "value": "Vergrößern",
-    "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "0e47f09a"
-  },
-  "community_map_zoom_out": {
-    "value": "Verkleinern",
-    "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "bc7b631a"
-  },
+  "community_map_zoom_in": "Vergrößern",
+  "community_map_zoom_out": "Verkleinern",
   "community_map_reset": {
     "value": "Ganze Karte",
     "_ai": true,
     "_seeded": "2026-11-04",
     "_source": "5b8e0478"
   },
-  "community_search_country": {
-    "value": "Land",
-    "_ai": true,
-    "_seeded": "2026-10-31",
-    "_source": "701d021d"
-  },
+  "community_search_country": "Land",
   "community_search_country_pick": {
     "value": "Wähle ein Land",
     "_ai": true,
@@ -1301,30 +1196,10 @@
     "_seeded": "2026-10-31",
     "_source": "0a4387d2"
   },
-  "community_search_radius": {
-    "value": "Entfernung",
-    "_ai": true,
-    "_seeded": "2026-10-31",
-    "_source": "b7bdf7a2"
-  },
-  "community_search_km": {
-    "value": "{n} km",
-    "_ai": true,
-    "_seeded": "2026-10-31",
-    "_source": "e4b21b4b"
-  },
-  "community_search_go": {
-    "value": "Suchen",
-    "_ai": true,
-    "_seeded": "2026-10-31",
-    "_source": "49c266ba"
-  },
-  "community_search_locate": {
-    "value": "Meinen Standort verwenden",
-    "_ai": true,
-    "_seeded": "2026-10-31",
-    "_source": "30cbc33b"
-  },
+  "community_search_radius": "Entfernung",
+  "community_search_km": "{n} km",
+  "community_search_go": "Suchen",
+  "community_search_locate": "Meinen Standort verwenden",
   "community_search_privacy": {
     "value": "Die Suche läuft in deinem Browser. Dein Standort und deine Postleitzahl bleiben auf deinem Gerät.",
     "_ai": true,
@@ -1421,30 +1296,15 @@
     "_seeded": "2026-10-31",
     "_source": "41bd97b1"
   },
-  "link_discord": {
-    "value": "Discord",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "053bc658"
-  },
-  "link_telegram": {
-    "value": "Telegram",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "acdd1e73"
-  },
+  "link_discord": "Discord",
+  "link_telegram": "Telegram",
   "link_signal": {
     "value": "Signal",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "1e9806e4"
   },
-  "link_matrix": {
-    "value": "Matrix",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "76a2171c"
-  },
+  "link_matrix": "Matrix",
   "link_whatsapp": {
     "value": "WhatsApp",
     "_ai": true,
@@ -1487,24 +1347,14 @@
     "_seeded": "2026-10-26",
     "_source": "701d021d"
   },
-  "map_scope_region": {
-    "value": "Regional",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "299a03b1"
-  },
+  "map_scope_region": "Regional",
   "map_shows_nodes": {
     "value": "Knoten",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "7ac36206"
   },
-  "map_shows_coverage": {
-    "value": "Abdeckung",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "523487a5"
-  },
+  "map_shows_coverage": "Abdeckung",
   "map_shows_traffic": {
     "value": "Live-Verkehr",
     "_ai": true,
@@ -1541,36 +1391,21 @@
     "_seeded": "2026-10-26",
     "_source": "6e5054f0"
   },
-  "project_cat_app": {
-    "value": "App",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "0d04bfeb"
-  },
+  "project_cat_app": "App",
   "project_cat_tool": {
     "value": "Werkzeug",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "2e53bdcd"
   },
-  "project_cat_bridge": {
-    "value": "Bridge",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "3892e103"
-  },
+  "project_cat_bridge": "Bridge",
   "project_cat_firmware": {
     "value": "Firmware",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "c2a314c3"
   },
-  "project_cat_hardware": {
-    "value": "Hardware",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "7975300f"
-  },
+  "project_cat_hardware": "Hardware",
   "project_cat_library": {
     "value": "Bibliothek",
     "_ai": true,
@@ -1583,30 +1418,15 @@
     "_seeded": "2026-10-28",
     "_source": "c205924d"
   },
-  "project_cat_network": {
-    "value": "Netzwerk",
-    "_ai": true,
-    "_seeded": "2026-12-12",
-    "_source": "1744b964"
-  },
-  "project_archived": {
-    "value": "Archiviert",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "bdb86505"
-  },
+  "project_cat_network": "Netzwerk",
+  "project_archived": "Archiviert",
   "project_licence": {
     "value": "Lizenz",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "f3ec8e88"
   },
-  "project_repo": {
-    "value": "Quellcode",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "bf046c73"
-  },
+  "project_repo": "Quellcode",
   "projects_empty": {
     "value": "Es sind noch keine Projekte eingetragen.",
     "_ai": true,
@@ -1691,12 +1511,7 @@
     "_seeded": "2026-10-26",
     "_source": "fa795581"
   },
-  "footer_source": {
-    "value": "Quellcode",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "bf046c73"
-  },
+  "footer_source": "Quellcode",
   "footer_license": {
     "value": "Texte unter CC BY 4.0, Code unter MIT.",
     "_ai": true,
@@ -1745,36 +1560,21 @@
     "_seeded": "2026-10-31",
     "_source": "5d73b6d7"
   },
-  "lang_nudge_close": {
-    "value": "Schließen",
-    "_ai": true,
-    "_seeded": "2026-10-28",
-    "_source": "7d9eb7ac"
-  },
+  "lang_nudge_close": "Schließen",
   "coverage_caption": {
     "value": "Übersetzungsstand pro Sprache",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "fdb7f8dd"
   },
-  "coverage_language": {
-    "value": "Sprache",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "a4fe6526"
-  },
+  "coverage_language": "Sprache",
   "coverage_strings": {
     "value": "Oberflächentexte",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "146382ff"
   },
-  "coverage_pages": {
-    "value": "Seiten",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "9046da16"
-  },
+  "coverage_pages": "Seiten",
   "coverage_human": {
     "value": "Geprüft",
     "_ai": true,
@@ -1811,24 +1611,14 @@
     "_seeded": "2026-10-21",
     "_source": "46bda49e"
   },
-  "presets_frequency": {
-    "value": "Frequenz (MHz)",
-    "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "1740a857"
-  },
+  "presets_frequency": "Frequenz (MHz)",
   "presets_bandwidth": {
     "value": "Bandbreite (kHz)",
     "_ai": true,
     "_seeded": "2026-10-21",
     "_source": "5cf2dd7b"
   },
-  "presets_sf": {
-    "value": "Spreading Factor",
-    "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "7cda59eb"
-  },
+  "presets_sf": "Spreading Factor",
   "presets_cr": {
     "value": "Coding Rate",
     "_ai": true,
@@ -1871,24 +1661,14 @@
     "_seeded": "2026-10-31",
     "_source": "90a625a8"
   },
-  "rz_forged_sender": {
-    "value": "Absender",
-    "_ai": true,
-    "_seeded": "2026-10-31",
-    "_source": "c299f9b8"
-  },
+  "rz_forged_sender": "Absender",
   "rz_forged_you": {
     "value": "Du",
     "_ai": true,
     "_seeded": "2026-10-31",
     "_source": "08b04193"
   },
-  "rz_forged_path": {
-    "value": "Pfad",
-    "_ai": true,
-    "_seeded": "2026-10-31",
-    "_source": "62fa5a5b"
-  },
+  "rz_forged_path": "Pfad",
   "rz_forged_made_up": {
     "value": "Vom Absender erfunden",
     "_ai": true,
@@ -1907,12 +1687,7 @@
     "_seeded": "2026-10-31",
     "_source": "492a5c36"
   },
-  "rz_gate_none": {
-    "value": "Keine Region",
-    "_ai": true,
-    "_seeded": "2026-10-31",
-    "_source": "f7d42834"
-  },
+  "rz_gate_none": "Keine Region",
   "rz_gate_country": {
     "value": "Land",
     "_ai": true,
@@ -3792,12 +3567,7 @@
     "_seeded": "2026-12-18",
     "_source": "150672ca"
   },
-  "guides_card_filter_title": {
-    "value": "Paketfilter",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "20a3ef1f"
-  },
+  "guides_card_filter_title": "Paketfilter",
   "guides_card_filter_desc": {
     "value": "Verhindere, dass dein Repeater Müll weitergibt, etwa einen Bot, der nie aufhört, oder einen lauten Kanal.",
     "_ai": true,
@@ -4176,12 +3946,7 @@
     "_seeded": "2026-11-30",
     "_source": "1f3c86f1"
   },
-  "country_settings_title": {
-    "value": "Einstellungen",
-    "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "74a883a0"
-  },
+  "country_settings_title": "Einstellungen",
   "country_settings_none": {
     "value": "Für {country} haben wir noch keine Einstellungen. Frag eine lokale Gruppe unten, welches Preset sie nutzt, oder {link}.",
     "_ai": true,
@@ -4218,12 +3983,7 @@
     "_seeded": "2026-11-30",
     "_source": "ab69428a"
   },
-  "country_maps_title": {
-    "value": "Karten",
-    "_ai": true,
-    "_seeded": "2026-11-30",
-    "_source": "119e66d1"
-  },
+  "country_maps_title": "Karten",
   "country_meetings_title": {
     "value": "Treffen",
     "_ai": true,
@@ -4602,12 +4362,7 @@
     "_seeded": "2026-10-23",
     "_source": "4ccf2219"
   },
-  "regions_europe": {
-    "value": "Europa",
-    "_ai": true,
-    "_seeded": "2026-10-23",
-    "_source": "e595f45d"
-  },
+  "regions_europe": "Europa",
   "regions_pick": {
     "value": "Deine Provinz oder Region",
     "_ai": true,
@@ -4860,12 +4615,7 @@
     "_seeded": "2026-10-26",
     "_source": "68b91cc5"
   },
-  "cli_node_sensor": {
-    "value": "Sensor",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "162cc64c"
-  },
+  "cli_node_sensor": "Sensor",
   "cli_node_companion": {
     "value": "Companion",
     "_ai": true,
@@ -4962,18 +4712,8 @@
     "_seeded": "2026-10-26",
     "_source": "a49f50c1"
   },
-  "cli_group_adverts": {
-    "value": "Adverts",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "8b8ad4a7"
-  },
-  "cli_group_radio": {
-    "value": "Funk",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "2a7dfeb2"
-  },
+  "cli_group_adverts": "Adverts",
+  "cli_group_radio": "Funk",
   "cli_group_system": {
     "value": "Name, Passwort und Uhr",
     "_ai": true,
@@ -4986,24 +4726,9 @@
     "_seeded": "2026-10-26",
     "_source": "bcba696f"
   },
-  "cli_group_regions": {
-    "value": "Regionen",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "610c65d8"
-  },
-  "cli_group_access": {
-    "value": "Zugriff",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "ec5ba0ab"
-  },
-  "cli_group_neighbours": {
-    "value": "Nachbarn",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "24be7e7c"
-  },
+  "cli_group_regions": "Regionen",
+  "cli_group_access": "Zugriff",
+  "cli_group_neighbours": "Nachbarn",
   "cli_group_statistics": {
     "value": "Statistik",
     "_ai": true,
@@ -5028,12 +4753,7 @@
     "_seeded": "2026-10-26",
     "_source": "176c7866"
   },
-  "cli_group_sensors": {
-    "value": "Sensoren",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "76140e34"
-  },
+  "cli_group_sensors": "Sensoren",
   "cli_group_bridge": {
     "value": "Bridge",
     "_ai": true,
@@ -5826,12 +5546,7 @@
     "_seeded": "2026-10-26",
     "_source": "f2e49767"
   },
-  "keygen_stop": {
-    "value": "Stopp",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "cae7d57b"
-  },
+  "keygen_stop": "Stopp",
   "keygen_working": {
     "value": "Probiere Schlüssel: bisher {n}.",
     "_ai": true,
@@ -5874,12 +5589,7 @@
     "_seeded": "2026-10-26",
     "_source": "c80b8962"
   },
-  "keygen_public": {
-    "value": "Öffentlicher Schlüssel",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "4ee252fb"
-  },
+  "keygen_public": "Öffentlicher Schlüssel",
   "keygen_secret": {
     "value": "Das ist der private Schlüssel deines Repeaters. Wer ihn hat, kann sich als dein Repeater ausgeben, also behalte ihn für dich. Dein Browser hat ihn erzeugt, und diese Seite sendet ihn nirgendwohin.",
     "_ai": true,
@@ -5952,18 +5662,8 @@
     "_seeded": "2026-10-26",
     "_source": "923bf6a5"
   },
-  "ch_messages": {
-    "value": "Nachrichten",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "f5cccfb7"
-  },
-  "ch_key": {
-    "value": "Schlüssel",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "99a52df3"
-  },
+  "ch_messages": "Nachrichten",
+  "ch_key": "Schlüssel",
   "ch_source_note": {
     "value": "Live aus dem",
     "_ai": true,
@@ -5982,12 +5682,7 @@
     "_seeded": "2026-10-26",
     "_source": "8531d7e8"
   },
-  "ch_calc_label": {
-    "value": "Kanalname",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "2fe4a2e8"
-  },
+  "ch_calc_label": "Kanalname",
   "guides_card_channels_title": {
     "value": "Kanäle finden",
     "_ai": true,
@@ -6168,30 +5863,15 @@
     "_seeded": "2026-10-21",
     "_source": "54c8157f"
   },
-  "home_town_tag_companion": {
-    "value": "Companion",
-    "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "1dadb328"
-  },
-  "home_town_tag_repeater": {
-    "value": "Repeater",
-    "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "46e7bee1"
-  },
+  "home_town_tag_companion": "Companion",
+  "home_town_tag_repeater": "Repeater",
   "home_town_tag_mast2": {
     "value": "Weitere Repeater",
     "_ai": true,
     "_seeded": "2026-10-21",
     "_source": "3aa62b45"
   },
-  "home_town_companion_title": {
-    "value": "Companion",
-    "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "1dadb328"
-  },
+  "home_town_companion_title": "Companion",
   "home_town_companion_desc": {
     "value": "Das Funkgerät, von dem du schreibst. Kopple es mit deinem Handy oder Laptop, oder nimm eines mit eigenem Display und Tastatur, das allein funktioniert.",
     "_ai": true,
@@ -6204,12 +5884,7 @@
     "_seeded": "2026-10-21",
     "_source": "5eba6690"
   },
-  "home_town_repeater_title": {
-    "value": "Repeater",
-    "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "46e7bee1"
-  },
+  "home_town_repeater_title": "Repeater",
   "home_town_repeater_desc": {
     "value": "Leitet Nachrichten für alle in seiner Umgebung weiter. Die meisten laufen mit Solarstrom. Einen eigenen brauchst du nur dort, wo das Mesh noch nicht hinreicht.",
     "_ai": true,
@@ -6240,12 +5915,7 @@
     "_seeded": "2026-10-21",
     "_source": "6f3b43a5"
   },
-  "planned_label": {
-    "value": "Geplant",
-    "_ai": true,
-    "_seeded": "2026-10-23",
-    "_source": "fb6f7c93"
-  },
+  "planned_label": "Geplant",
   "planned.guides-filter.lead": {
     "value": "Lass Verkehr, den dein Repeater nicht weiterleiten soll, mit dem Paketfilter fallen.",
     "_ai": true,
@@ -6294,12 +5964,7 @@
     "_seeded": "2026-10-23",
     "_source": "5aa10eb5"
   },
-  "planned.guides-mqtt.need.title": {
-    "value": "Was du brauchst",
-    "_ai": true,
-    "_seeded": "2026-10-23",
-    "_source": "e17c85cc"
-  },
+  "planned.guides-mqtt.need.title": "Was du brauchst",
   "planned.guides-mqtt.need.desc": {
     "value": "Ein Board mit Observer-Firmware und WLAN sowie die Adresse eines Brokers.",
     "_ai": true,
@@ -6390,12 +6055,7 @@
     "_seeded": "2026-10-23",
     "_source": "0f5e507d"
   },
-  "net_data_q_title": {
-    "value": "Fragen",
-    "_ai": true,
-    "_seeded": "2026-10-23",
-    "_source": "9a72221a"
-  },
+  "net_data_q_title": "Fragen",
   "net_data_q1": {
     "value": "Ist mein Knoten auf der Karte?",
     "_ai": true,
@@ -6846,12 +6506,7 @@
     "_seeded": "2026-10-23",
     "_source": "71316697"
   },
-  "usb_col_now": {
-    "value": "Jetzt",
-    "_ai": true,
-    "_seeded": "2026-10-23",
-    "_source": "fe18013d"
-  },
+  "usb_col_now": "Jetzt",
   "usb_col_reply": {
     "value": "Antwort",
     "_ai": true,
@@ -6960,12 +6615,7 @@
     "_seeded": "2026-10-23",
     "_source": "4816cbfd"
   },
-  "flash_role_label": {
-    "value": "Rolle",
-    "_ai": true,
-    "_seeded": "2026-10-23",
-    "_source": "14736a2e"
-  },
+  "flash_role_label": "Rolle",
   "flash_role_ble": {
     "value": "Companion, Bluetooth",
     "_ai": true,
@@ -7230,12 +6880,7 @@
     "_seeded": "2026-10-27",
     "_source": "61e8d44a"
   },
-  "menu_firmware": {
-    "value": "Firmware",
-    "_ai": true,
-    "_seeded": "2026-10-27",
-    "_source": "c2a314c3"
-  },
+  "menu_firmware": "Firmware",
   "menu_fw_build": {
     "value": "Firmware-Übersicht",
     "_ai": true,
@@ -7308,12 +6953,7 @@
     "_seeded": "2026-10-27",
     "_source": "1bcbf1dc"
   },
-  "menu_firmware_group_1": {
-    "value": "Auf deinem Funkgerät",
-    "_ai": true,
-    "_seeded": "2026-10-27",
-    "_source": "d3234810"
-  },
+  "menu_firmware_group_1": "Auf deinem Funkgerät",
   "menu_firmware_group_1_all": {
     "value": "Alle Firmware",
     "_ai": true,
@@ -7326,12 +6966,7 @@
     "_seeded": "2026-10-27",
     "_source": "57a5a75f"
   },
-  "menu_firmware_card_eyebrow": {
-    "value": "Firmware",
-    "_ai": true,
-    "_seeded": "2026-10-27",
-    "_source": "c2a314c3"
-  },
+  "menu_firmware_card_eyebrow": "Firmware",
   "menu_firmware_card_title": {
     "value": "Standard-MeshCore",
     "_ai": true,
@@ -7554,12 +7189,7 @@
     "_seeded": "2026-10-27",
     "_source": "6bce982b"
   },
-  "menu_guides_card_eyebrow": {
-    "value": "Wissensbasis",
-    "_ai": true,
-    "_seeded": "2026-10-27",
-    "_source": "f56819a3"
-  },
+  "menu_guides_card_eyebrow": "Wissensbasis",
   "menu_guides_card_title": {
     "value": "MeshWiki",
     "_ai": true,
@@ -7596,12 +7226,7 @@
     "_seeded": "2026-10-27",
     "_source": "4ec1e205"
   },
-  "menu_network_overview": {
-    "value": "Das Netzwerk",
-    "_ai": true,
-    "_seeded": "2026-10-27",
-    "_source": "1b32d67c"
-  },
+  "menu_network_overview": "Das Netzwerk",
   "menu_network_overview_sub": {
     "value": "Observer, Cluster und Status",
     "_ai": true,
@@ -7614,18 +7239,8 @@
     "_seeded": "2026-10-27",
     "_source": "119e66d1"
   },
-  "menu_network_group_1_all": {
-    "value": "Das Netzwerk",
-    "_ai": true,
-    "_seeded": "2026-10-27",
-    "_source": "1b32d67c"
-  },
-  "menu_network_group_2": {
-    "value": "Daten",
-    "_ai": true,
-    "_seeded": "2026-10-27",
-    "_source": "cec3a9b8"
-  },
+  "menu_network_group_1_all": "Das Netzwerk",
+  "menu_network_group_2": "Daten",
   "menu_network_card_eyebrow": {
     "value": "Abdeckung",
     "_ai": true,
@@ -7818,12 +7433,7 @@
     "_seeded": "2026-10-27",
     "_source": "845058ef"
   },
-  "shell_theme": {
-    "value": "Design",
-    "_ai": true,
-    "_seeded": "2026-10-27",
-    "_source": "efb52e71"
-  },
+  "shell_theme": "Design",
   "shell_language": {
     "value": "Sprache",
     "_ai": true,
@@ -7836,12 +7446,7 @@
     "_seeded": "2026-10-27",
     "_source": "df1c3606"
   },
-  "shell_account": {
-    "value": "Konto",
-    "_ai": true,
-    "_seeded": "2026-10-27",
-    "_source": "7e1b0d56"
-  },
+  "shell_account": "Konto",
   "shell_menu": {
     "value": "Menü",
     "_ai": true,
@@ -7854,18 +7459,8 @@
     "_seeded": "2026-10-27",
     "_source": "48b4e3ed"
   },
-  "shell_dark": {
-    "value": "Dunkel",
-    "_ai": true,
-    "_seeded": "2026-10-27",
-    "_source": "60acc53f"
-  },
-  "shell_light": {
-    "value": "Hell",
-    "_ai": true,
-    "_seeded": "2026-10-27",
-    "_source": "dbcd5e7b"
-  },
+  "shell_dark": "Dunkel",
+  "shell_light": "Hell",
   "booklet_title": "MeshCore",
   "booklet_subtitle": "Textnachrichten ohne Internet",
   "booklet_keywords": "Dezentral · Kostenlos · Open Source · Legal",
@@ -7907,24 +7502,14 @@
     "_seeded": "2026-11-04",
     "_source": "5cf02dbb"
   },
-  "meetings_kind_online": {
-    "value": "Online",
-    "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "0d21bd52"
-  },
+  "meetings_kind_online": "Online",
   "meetings_kind_channel": {
     "value": "In einem Kanal",
     "_ai": true,
     "_seeded": "2026-11-04",
     "_source": "6e611a5b"
   },
-  "meetings_today": {
-    "value": "Heute",
-    "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "2b065c7c"
-  },
+  "meetings_today": "Heute",
   "meetings_spoken": {
     "value": "Sprache",
     "_ai": true,
