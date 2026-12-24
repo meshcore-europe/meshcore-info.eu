@@ -5,11 +5,11 @@ description: Cuir do phobal, gléas nó tionscadal leis, déan athbhreithniú ar
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '023909c7'
+  source_hash: 'e52033e3'
   seeded: '2026-12-13'
   fields: {title: '97b0c61b', lead: '676d9d91', description: '3bd97cd2'}
-  sections: ['6e9d4b61', '7b37f7d6', 'd4848d5b', '09da3428', '4b12bb2c', '645c82d3', 'c755b654']
-  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', '2be86888', '3db6cb63', '27956f26', 'a252a0ee', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
+  sections: ['6e9d4b61', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
+  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
 ---
 
 Tá gach rud ar an suíomh seo i [stór GitHub](https://github.com/meshcore-europe/meshcore-info.eu) poiblí. Is trí fhoirm ar GitHub (issue) a dhéantar athruithe beaga. Cuirtear aon rud níos mó isteach mar pull request: athrú molta ar na comhaid a ndéanann cothabhálaí athbhreithniú air. Seiceálann cothabhálaí gach athrú sula bhfoilsítear é.
@@ -29,7 +29,7 @@ Tá sonraíochtaí as doiciméadú na ndéantúsóirí ar an [leathanach gléasa
 
 ## Déan athbhreithniú ar aistriúchán {#translate}
 
-Is meaisínaistriúcháin iad leathanaigh i dteangacha eile ar dtús, agus deir siad é sin ag an mbarr. Tá na haistriúcháin i stór dá gcuid féin, [meshcore-info.eu_i18n](https://github.com/meshcore-europe/meshcore-info.eu_i18n), mar sin ní gá duit baint le cód an tsuímh riamh. Má tá ceann de na teangacha go maith agat, is féidir leat an t-aistriúchán a fheabhsú:
+Is meaisínaistriúcháin iad leathanaigh i dteangacha eile ar dtús, agus deir siad é sin ag an mbarr. Tá na haistriúcháin i stór dá gcuid féin, [meshcore-i18n](https://github.com/meshcore-europe/meshcore-i18n), mar sin ní gá duit baint le cód an tsuímh riamh. Má tá ceann de na teangacha go maith agat, is féidir leat an t-aistriúchán a fheabhsú:
 
 1. Oscail an leathanach agus lean "Cabhraigh leis an aistriúchán seo a fheabhsú". Osclaíonn an nasc sin an comhad ar GitHub, áit ar féidir leat é a chur in eagar i do bhrabhsálaí.
 2. Ceartaigh an fhoclaíocht. Fág naisc, cód, uimhreacha agus ainmneacha ar nós MeshCore díreach mar atá siad.
@@ -40,7 +40,7 @@ Tá téacsanna gearra, mar shampla cur síos ar phobal nó ar thionscadal, in
 Scríobh í mar ghnáth-théacs idir comharthaí athfhriotail.
 
 An bhfuil tú ag obair le gníomhaire AI? Lig dó oibriú sa
-[stór aistriúchán](https://github.com/meshcore-europe/meshcore-info.eu_i18n),
+[stór aistriúchán](https://github.com/meshcore-europe/meshcore-i18n),
 ina bhfuil na céimeanna do ghníomhairí. Aistríonn sé a bhfuil ar iarraidh agus taispeánann sé
 an chuid eile duit le seiceáil. Ní áirítear mar athbhreithnithe ach an méid atá léite agat.
 

@@ -34,7 +34,7 @@ code? Add it with the
 
 Pages in other languages start as machine translations and say so at the
 top. Translations live in their own repository,
-[meshcore-info.eu_i18n](https://github.com/meshcore-europe/meshcore-info.eu_i18n), so
+[meshcore-i18n](https://github.com/meshcore-europe/meshcore-i18n), so
 you never need to touch the site's code. If you speak one of the languages
 well, you can make it better:
 
@@ -50,7 +50,7 @@ Short texts, such as the description of a community or a project, are in
 written as plain text between quotes.
 
 Working with an AI agent? Let it work in the
-[translations repository](https://github.com/meshcore-europe/meshcore-info.eu_i18n),
+[translations repository](https://github.com/meshcore-europe/meshcore-i18n),
 which holds the steps for agents. It translates what is missing and shows
 you the rest to check. Only what you have read counts as reviewed.
 

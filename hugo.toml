@@ -12,7 +12,7 @@ buildFuture = true
   repo = "https://github.com/meshcore-europe/meshcore-info.eu"
   repoBranch = "main"
   # Translations live in their own repository.
-  i18nRepo = "https://github.com/meshcore-europe/meshcore-info.eu_i18n"
+  i18nRepo = "https://github.com/meshcore-europe/meshcore-i18n"
   i18nRepoBranch = "main"
 
 # Plain <pre><code>: the CSP forbids the inline styles Chroma emits.

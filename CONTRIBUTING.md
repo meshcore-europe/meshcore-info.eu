@@ -30,7 +30,7 @@ to the repository where we work on the site, with you as co-author. When the
 change is live, they close your pull request with a link to it.
 
 Translations work differently. Fix them in
-[meshcore-europe/meshcore-info.eu_i18n](https://github.com/meshcore-europe/meshcore-info.eu_i18n):
+[meshcore-europe/meshcore-i18n](https://github.com/meshcore-europe/meshcore-i18n):
 pull requests there are merged. Its README explains how.
 
 ## Where things are

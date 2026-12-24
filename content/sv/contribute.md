@@ -5,11 +5,11 @@ description: Lägg till din grupp, en enhet eller ett projekt, granska en övers
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '023909c7'
+  source_hash: 'e52033e3'
   seeded: '2026-12-12'
   fields: {title: '97b0c61b', lead: '676d9d91', description: '3bd97cd2'}
-  sections: ['6e9d4b61', '7b37f7d6', 'd4848d5b', '09da3428', '4b12bb2c', '645c82d3', 'c755b654']
-  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', '2be86888', '3db6cb63', '27956f26', 'a252a0ee', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
+  sections: ['6e9d4b61', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
+  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
 ---
 
 Allt på den här webbplatsen finns i ett öppet
@@ -42,7 +42,7 @@ Lägg till den med
 
 Sidor på andra språk börjar som maskinöversättningar, och det står högst
 upp på sidan. Översättningarna finns i ett eget repository,
-[meshcore-info.eu_i18n](https://github.com/meshcore-europe/meshcore-info.eu_i18n), så
+[meshcore-i18n](https://github.com/meshcore-europe/meshcore-i18n), så
 du behöver aldrig röra webbplatsens kod. Om du kan något av språken
 bra kan du göra översättningen bättre:
 
@@ -58,7 +58,7 @@ Korta texter, som beskrivningen av en grupp eller ett projekt, finns i
 skriven som vanlig text mellan citattecken.
 
 Arbetar du med en AI-agent? Låt den arbeta i
-[översättningsrepositoryt](https://github.com/meshcore-europe/meshcore-info.eu_i18n),
+[översättningsrepositoryt](https://github.com/meshcore-europe/meshcore-i18n),
 där stegen för agenter finns. Agenten översätter det som saknas och visar
 dig resten så att du kan kontrollera det. Bara det du har läst räknas som granskat.
 
