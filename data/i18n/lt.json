@@ -3,7 +3,7 @@
     "language": "lt",
     "name": "Lietuvių",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-24"
   },
   "site_tagline": {
     "value": "Žinutės be tinklo visoje Europoje",
@@ -443,6 +443,12 @@
     "_seeded": "2026-11-02",
     "_source": "567ed2b0"
   },
+  "home_eyebrow": {
+    "value": "MeshCore Europoje",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "954771d4"
+  },
   "hero_title": {
     "value": "Be tinklo, bet per mesh.",
     "_ai": true,
@@ -450,10 +456,10 @@
     "_source": "43ed56a7"
   },
   "hero_lead": {
-    "value": "MeshCore siunčia žinutes radijo bangomis, be interneto ir be abonemento. Europos mesh tinklai jungiasi į vieną. Čia jų bendruomenės dalijasi tuo, ką išmoko.",
+    "value": "MeshCore siunčia tekstines žinutes radijo bangomis. Suporuoji mažą radiją su telefonu, o radijai ant stogų perduoda tavo žinutę toliau. Veikia be interneto, SIM kortelės ir abonemento.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24",
+    "_source": "bb79e1ec"
   },
   "hero_cta_start": {
     "value": "Pradėk",
@@ -466,6 +472,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "cdecad6f"
+  },
+  "hero_cta_short": {
+    "value": "MeshCore trumpai",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
   },
   "paths_title": {
     "value": "Nuo ko nori pradėti?",
@@ -6162,10 +6174,10 @@
     "_source": "b6669c81"
   },
   "home_town_lead": {
-    "value": "Tavo telefonas ar nešiojamasis kompiuteris per Bluetooth arba USB siunčia žinutę tavo kompanionui. Kompanionas radijo bangomis siunčia ją retransliatoriui ant stogo. Iš ten ji šokuoja nuo stogo prie stogo.",
+    "value": "Tavo telefonas ar nešiojamasis kompiuteris per Bluetooth arba USB siunčia žinutę tavo kompanionui, radijui, kurį nešiojiesi. Kompanionas radijo bangomis siunčia ją retransliatoriui ant stogo. Iš ten ji šokuoja nuo stogo prie stogo.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24",
+    "_source": "bd0e55c6"
   },
   "home_town_tag_phone": {
     "value": "Telefonas ar nešiojamasis kompiuteris",
@@ -8632,5 +8644,83 @@
     "_ai": true,
     "_seeded": "2026-11-10",
     "_source": "cfb32983"
+  },
+  "home_short_title": {
+    "value": "MeshCore trumpai",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
+  },
+  "home_short_what_title": {
+    "value": "Kas tai?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bbff7b98"
+  },
+  "home_short_what_desc": {
+    "value": "Pokalbių programėlė, veikianti radijo bangomis. Siunti trumpas tekstines žinutes vienam žmogui arba kanale, kurį gali skaityti visi.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8d9eba8d"
+  },
+  "home_short_what_link": {
+    "value": "Kas yra MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "2887eb69"
+  },
+  "home_short_need_title": {
+    "value": "Ko tau reikia?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "52c6a4f6"
+  },
+  "home_short_need_desc": {
+    "value": "Mažo radijo ir nemokamos programėlės telefone. Radiją gausi nuo 15 eurų, o geras kainuoja nuo 25 iki 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "df8ebd0e"
+  },
+  "home_short_need_link": {
+    "value": "Pasirink radiją",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "edfacc08"
+  },
+  "home_short_reach_title": {
+    "value": "Ką pasieki?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "c2b4cc4d"
+  },
+  "home_short_reach_desc": {
+    "value": "Žmones savo regione, kurie irgi turi radiją. Retransliatoriai, radijai ant stogų ir stiebų, perduoda tavo žinutę vienas kitam.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "f96f1ef8"
+  },
+  "home_short_reach_link": {
+    "value": "Surask grupę šalia savęs",
+    "_ai": true,
+    "_seeded": "2026-11-10",
+    "_source": "91724719"
+  },
+  "home_short_use_title": {
+    "value": "Kam jis skirtas?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "b5858111"
+  },
+  "home_short_use_desc": {
+    "value": "Kai įprasto tinklo nėra: žygyje, ant vandens, renginyje ar dingus elektrai. Tik tekstas: be balso, nuotraukų ir interneto.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "ea7fd789"
+  },
+  "home_short_use_link": {
+    "value": "Ką jis gali ir ko negali",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8adc58a7"
   }
 }

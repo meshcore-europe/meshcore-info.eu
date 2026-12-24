@@ -3,7 +3,7 @@
     "language": "et",
     "name": "Eesti",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-24"
   },
   "site_tagline": {
     "value": "Võrguväline sõnumside kogu Euroopas",
@@ -443,6 +443,12 @@
     "_seeded": "2026-11-02",
     "_source": "567ed2b0"
   },
+  "home_eyebrow": {
+    "value": "MeshCore Euroopas",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "954771d4"
+  },
   "hero_title": {
     "value": "Tavavõrkudest väljas, mesh-võrgus.",
     "_ai": true,
@@ -450,10 +456,10 @@
     "_source": "43ed56a7"
   },
   "hero_lead": {
-    "value": "MeshCore saadab sõnumeid raadio teel, ilma interneti ja tellimuseta. Euroopa mesh-võrgud ühenduvad üheks. Siin jagavad nende kogukonnad oma kogemusi.",
+    "value": "MeshCore saadab tekstsõnumeid raadio teel. Seod väikese raadio oma telefoniga ja katustel olevad raadiod annavad su sõnumi edasi. See töötab ilma interneti, SIM-kaardi ja tellimuseta.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24",
+    "_source": "bb79e1ec"
   },
   "hero_cta_start": {
     "value": "Alusta",
@@ -466,6 +472,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "cdecad6f"
+  },
+  "hero_cta_short": {
+    "value": "MeshCore lühidalt",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
   },
   "paths_title": {
     "value": "Millest tahad alustada?",
@@ -6162,10 +6174,10 @@
     "_source": "b6669c81"
   },
   "home_town_lead": {
-    "value": "Sinu telefon või sülearvuti saadab sõnumi kaasseadmele Bluetoothi või USB kaudu. Kaasseade saadab selle raadio teel katusel olevale repiiterile. Sealt hüppab see katuselt katusele.",
+    "value": "Sinu telefon või sülearvuti saadab sõnumi kaasseadmele, raadiole, mida kaasas kannad, Bluetoothi või USB kaudu. Kaasseade saadab selle raadio teel katusel olevale repiiterile. Sealt hüppab see katuselt katusele.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24",
+    "_source": "bd0e55c6"
   },
   "home_town_tag_phone": {
     "value": "Telefon või sülearvuti",
@@ -8632,5 +8644,83 @@
     "_ai": true,
     "_seeded": "2026-11-10",
     "_source": "cfb32983"
+  },
+  "home_short_title": {
+    "value": "MeshCore lühidalt",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
+  },
+  "home_short_what_title": {
+    "value": "Mis see on?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bbff7b98"
+  },
+  "home_short_what_desc": {
+    "value": "Vestlusrakendus, mis töötab raadio teel. Saadad lühikesi tekstsõnumeid ühele inimesele või kanalisse, mida kõik saavad lugeda.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8d9eba8d"
+  },
+  "home_short_what_link": {
+    "value": "Mis on MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "2887eb69"
+  },
+  "home_short_need_title": {
+    "value": "Mida sul vaja on?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "52c6a4f6"
+  },
+  "home_short_need_desc": {
+    "value": "Väikest raadiot ja tasuta rakendust telefonis. Raadio saad alates 15 eurost ja hea maksab 25 kuni 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "df8ebd0e"
+  },
+  "home_short_need_link": {
+    "value": "Vali raadio",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "edfacc08"
+  },
+  "home_short_reach_title": {
+    "value": "Kelleni sa jõuad?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "c2b4cc4d"
+  },
+  "home_short_reach_desc": {
+    "value": "Inimesteni sinu piirkonnas, kellel on samuti raadio. Repiiterid, katustel ja mastides olevad raadiod, annavad su sõnumi ühelt teisele edasi.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "f96f1ef8"
+  },
+  "home_short_reach_link": {
+    "value": "Leia rühm enda lähedal",
+    "_ai": true,
+    "_seeded": "2026-11-10",
+    "_source": "91724719"
+  },
+  "home_short_use_title": {
+    "value": "Milleks see on?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "b5858111"
+  },
+  "home_short_use_desc": {
+    "value": "Olukordadeks, kus tavalist võrku pole: matkal, veel, üritusel või elektrikatkestuse ajal. Ainult tekst: ei häält, fotosid ega internetti.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "ea7fd789"
+  },
+  "home_short_use_link": {
+    "value": "Mida see suudab ja mida mitte",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8adc58a7"
   }
 }

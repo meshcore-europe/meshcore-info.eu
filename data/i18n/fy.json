@@ -3,7 +3,7 @@
     "language": "fy",
     "name": "Frysk",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-24"
   },
   "site_tagline": {
     "value": "Berjochten sûnder netwurk, troch hiel Europa",
@@ -443,6 +443,12 @@
     "_seeded": "2026-10-31",
     "_source": "567ed2b0"
   },
+  "home_eyebrow": {
+    "value": "MeshCore yn Europa",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "954771d4"
+  },
   "hero_title": {
     "value": "Los fan it net, op de mesh.",
     "_ai": true,
@@ -450,10 +456,10 @@
     "_source": "43ed56a7"
   },
   "hero_lead": {
-    "value": "MeshCore stjoert berjochten fia de radio, sûnder ynternet of abonnemint. De meshes fan Europa wurde ien gehiel. Hjir diele harren mienskippen wat se leare.",
+    "value": "MeshCore stjoert tekstberjochten fia de radio. Do keppelst in lytse radio oan dyn telefoan, en radio's op dakken jouwe dyn berjocht troch. It wurket sûnder ynternet, SIM-kaart of abonnemint.",
     "_ai": true,
-    "_seeded": "2026-10-31",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24",
+    "_source": "bb79e1ec"
   },
   "hero_cta_start": {
     "value": "Begjinne",
@@ -466,6 +472,12 @@
     "_ai": true,
     "_seeded": "2026-10-31",
     "_source": "cdecad6f"
+  },
+  "hero_cta_short": {
+    "value": "MeshCore yn it koart",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
   },
   "paths_title": {
     "value": "Wêr wolsto begjinne?",
@@ -6162,10 +6174,10 @@
     "_source": "b6669c81"
   },
   "home_town_lead": {
-    "value": "Dyn telefoan of laptop stjoert in berjocht nei dyn companion, fia Bluetooth of USB. De companion stjoert it per radio nei in repeater op it dak. Dêrwei springt it fan dak nei dak.",
+    "value": "Dyn telefoan of laptop stjoert in berjocht nei dyn companion, de radio dy'tst by dy hast, fia Bluetooth of USB. De companion stjoert it per radio nei in repeater op in dak. Dêrwei springt it fan dak nei dak.",
     "_ai": true,
-    "_seeded": "2026-10-31",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24",
+    "_source": "bd0e55c6"
   },
   "home_town_tag_phone": {
     "value": "Telefoan of laptop",
@@ -8632,5 +8644,83 @@
     "_ai": true,
     "_seeded": "2026-11-10",
     "_source": "cfb32983"
+  },
+  "home_short_title": {
+    "value": "MeshCore yn it koart",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
+  },
+  "home_short_what_title": {
+    "value": "Wat is it?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bbff7b98"
+  },
+  "home_short_what_desc": {
+    "value": "In chat-app dy't fia de radio wurket. Do stjoerst koarte tekstberjochten nei ien persoan, of yn in kanaal dat elkenien meilêze kin.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8d9eba8d"
+  },
+  "home_short_what_link": {
+    "value": "Wat MeshCore is",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "2887eb69"
+  },
+  "home_short_need_title": {
+    "value": "Wat hast nedich?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "52c6a4f6"
+  },
+  "home_short_need_desc": {
+    "value": "In lytse radio en de fergese app op dyn telefoan. In radio hast fan 15 euro ôf, in goede kostet 25 oant 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "df8ebd0e"
+  },
+  "home_short_need_link": {
+    "value": "Kies in radio",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "edfacc08"
+  },
+  "home_short_reach_title": {
+    "value": "Wa berikst?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "c2b4cc4d"
+  },
+  "home_short_reach_desc": {
+    "value": "Minsken yn dyn regio dy't ek in radio hawwe. Repeaters, radio's op dakken en mêsten, jouwe dyn berjocht oan inoar troch.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "f96f1ef8"
+  },
+  "home_short_reach_link": {
+    "value": "Fyn de groep by dy yn de buert",
+    "_ai": true,
+    "_seeded": "2026-11-10",
+    "_source": "91724719"
+  },
+  "home_short_use_title": {
+    "value": "Wêr is it foar?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "b5858111"
+  },
+  "home_short_use_desc": {
+    "value": "Foar as it gewoane netwurk der net is: op in kuier, op it wetter, op in evenemint of by in stroomsteuring. Allinnich tekst: gjin spraak, foto's of ynternet.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "ea7fd789"
+  },
+  "home_short_use_link": {
+    "value": "Wat it wol en net kin",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8adc58a7"
   }
 }

@@ -3,7 +3,7 @@
     "language": "pl",
     "name": "Polski",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-24"
   },
   "site_tagline": {
     "value": "Wiadomości poza siecią w całej Europie",
@@ -443,6 +443,12 @@
     "_seeded": "2026-10-21",
     "_source": "567ed2b0"
   },
+  "home_eyebrow": {
+    "value": "MeshCore w Europie",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "954771d4"
+  },
   "hero_title": {
     "value": "Poza zasięgiem, w siatce.",
     "_ai": true,
@@ -450,10 +456,10 @@
     "_source": "43ed56a7"
   },
   "hero_lead": {
-    "value": "MeshCore wysyła wiadomości przez radio, bez internetu i abonamentu. Siatki w Europie łączą się w jedną. Tutaj ich społeczności dzielą się tym, czego się uczą.",
+    "value": "MeshCore wysyła wiadomości tekstowe przez radio. Parujesz małe radio z telefonem, a radia na dachach przekazują twoją wiadomość dalej. Działa bez internetu, karty SIM i abonamentu.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24",
+    "_source": "bb79e1ec"
   },
   "hero_cta_start": {
     "value": "Zacznij",
@@ -466,6 +472,12 @@
     "_ai": true,
     "_seeded": "2026-10-21",
     "_source": "cdecad6f"
+  },
+  "hero_cta_short": {
+    "value": "MeshCore w skrócie",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
   },
   "paths_title": {
     "value": "Od czego chcesz zacząć?",
@@ -6162,10 +6174,10 @@
     "_source": "b6669c81"
   },
   "home_town_lead": {
-    "value": "Twój telefon lub laptop wysyła wiadomość do twojego companiona, przez Bluetooth lub USB. Companion wysyła ją radiem do przekaźnika na dachu. Stamtąd skacze z dachu na dach.",
+    "value": "Twój telefon lub laptop wysyła wiadomość do twojego companiona, czyli radia, które masz przy sobie, przez Bluetooth lub USB. Companion wysyła ją radiem do przekaźnika na dachu. Stamtąd skacze z dachu na dach.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24",
+    "_source": "bd0e55c6"
   },
   "home_town_tag_phone": {
     "value": "Telefon lub laptop",
@@ -8632,5 +8644,83 @@
     "_ai": true,
     "_seeded": "2026-11-10",
     "_source": "cfb32983"
+  },
+  "home_short_title": {
+    "value": "MeshCore w skrócie",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
+  },
+  "home_short_what_title": {
+    "value": "Co to jest?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bbff7b98"
+  },
+  "home_short_what_desc": {
+    "value": "Czat, który działa przez radio. Wysyłasz krótkie wiadomości tekstowe do jednej osoby albo na kanale, który każdy może czytać.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8d9eba8d"
+  },
+  "home_short_what_link": {
+    "value": "Czym jest MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "2887eb69"
+  },
+  "home_short_need_title": {
+    "value": "Czego potrzebujesz?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "52c6a4f6"
+  },
+  "home_short_need_desc": {
+    "value": "Małego radia i darmowej aplikacji w telefonie. Radio kupisz od 15 euro, a dobre kosztuje od 25 do 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "df8ebd0e"
+  },
+  "home_short_need_link": {
+    "value": "Wybierz radio",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "edfacc08"
+  },
+  "home_short_reach_title": {
+    "value": "Do kogo dotrzesz?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "c2b4cc4d"
+  },
+  "home_short_reach_desc": {
+    "value": "Do ludzi w twoim regionie, którzy też mają radio. Przekaźniki, czyli radia na dachach i masztach, podają twoją wiadomość jeden drugiemu.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "f96f1ef8"
+  },
+  "home_short_reach_link": {
+    "value": "Znajdź grupę blisko siebie",
+    "_ai": true,
+    "_seeded": "2026-11-10",
+    "_source": "91724719"
+  },
+  "home_short_use_title": {
+    "value": "Do czego to służy?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "b5858111"
+  },
+  "home_short_use_desc": {
+    "value": "Na chwile, gdy zwykłej sieci nie ma: na szlaku, na wodzie, na imprezie albo przy awarii prądu. Tylko tekst: bez głosu, zdjęć i internetu.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "ea7fd789"
+  },
+  "home_short_use_link": {
+    "value": "Co potrafi, a czego nie",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8adc58a7"
   }
 }

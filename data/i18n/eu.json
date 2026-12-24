@@ -3,7 +3,7 @@
     "language": "eu",
     "name": "Euskara",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-24"
   },
   "site_tagline": {
     "value": "Mezularitza saretik kanpo Europa osoan",
@@ -443,6 +443,12 @@
     "_seeded": "2026-11-02",
     "_source": "567ed2b0"
   },
+  "home_eyebrow": {
+    "value": "MeshCore Europan",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "954771d4"
+  },
   "hero_title": {
     "value": "Saretik kanpo, mesh sarean.",
     "_ai": true,
@@ -450,10 +456,10 @@
     "_source": "43ed56a7"
   },
   "hero_lead": {
-    "value": "MeshCore-k mezuak irratiz bidaltzen ditu, internetik eta harpidetzarik gabe. Europako mesh sareak bakar batean lotzen dira. Hemen, haien komunitateek ikasitakoa partekatzen dute.",
+    "value": "MeshCore-k testu-mezuak irratiz bidaltzen ditu. Irrati txiki bat zure telefonoarekin parekatzen duzu, eta teilatuetako irratiek zure mezua aurrera pasatzen dute. Internetik, SIM txartelik eta harpidetzarik gabe dabil.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24",
+    "_source": "bb79e1ec"
   },
   "hero_cta_start": {
     "value": "Hasi",
@@ -466,6 +472,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "cdecad6f"
+  },
+  "hero_cta_short": {
+    "value": "MeshCore laburrean",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
   },
   "paths_title": {
     "value": "Nondik hasi nahi duzu?",
@@ -6162,10 +6174,10 @@
     "_source": "b6669c81"
   },
   "home_town_lead": {
-    "value": "Zure telefonoak edo ordenagailu eramangarriak mezu bat bidaltzen dio zure companion-ari, Bluetooth edo USB bidez. Companion-ak irratiz bidaltzen dio teilatuko errepikagailu bati. Hortik teilatuz teilatu doa jauzika.",
+    "value": "Zure telefonoak edo ordenagailu eramangarriak mezu bat bidaltzen dio zure companion-ari, aldean daramazun irratiari, Bluetooth edo USB bidez. Companion-ak irratiz bidaltzen dio teilatu bateko errepikagailu bati. Hortik teilatuz teilatu doa jauzika.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24",
+    "_source": "bd0e55c6"
   },
   "home_town_tag_phone": {
     "value": "Telefonoa edo eramangarria",
@@ -8632,5 +8644,83 @@
     "_ai": true,
     "_seeded": "2026-11-10",
     "_source": "cfb32983"
+  },
+  "home_short_title": {
+    "value": "MeshCore laburrean",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
+  },
+  "home_short_what_title": {
+    "value": "Zer da?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bbff7b98"
+  },
+  "home_short_what_desc": {
+    "value": "Irratiz dabilen txat-aplikazio bat. Testu-mezu laburrak bidaltzen dizkiozu pertsona bati, edo edonork irakur dezakeen kanal batean.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8d9eba8d"
+  },
+  "home_short_what_link": {
+    "value": "Zer da MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "2887eb69"
+  },
+  "home_short_need_title": {
+    "value": "Zer behar duzu?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "52c6a4f6"
+  },
+  "home_short_need_desc": {
+    "value": "Irrati txiki bat eta doako aplikazioa zure telefonoan. Irrati bat 15 eurotik aurrera lor dezakezu, eta on batek 25 eta 60 artean balio du.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "df8ebd0e"
+  },
+  "home_short_need_link": {
+    "value": "Aukeratu irrati bat",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "edfacc08"
+  },
+  "home_short_reach_title": {
+    "value": "Norengana iristen zara?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "c2b4cc4d"
+  },
+  "home_short_reach_desc": {
+    "value": "Zure eskualdean irratia duten pertsonengana. Errepikagailuek, teilatuetako eta masta gaineko irratiek, zure mezua batetik bestera pasatzen dute.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "f96f1ef8"
+  },
+  "home_short_reach_link": {
+    "value": "Aurkitu zure inguruko taldea",
+    "_ai": true,
+    "_seeded": "2026-11-10",
+    "_source": "91724719"
+  },
+  "home_short_use_title": {
+    "value": "Zertarako da?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "b5858111"
+  },
+  "home_short_use_desc": {
+    "value": "Ohiko sarea ez dagoenerako: mendian, uretan, ekitaldi batean edo argindarra joaten denean. Testua bakarrik: ez ahotsik, ez argazkirik, ez internetik.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "ea7fd789"
+  },
+  "home_short_use_link": {
+    "value": "Zer egin dezakeen eta zer ez",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8adc58a7"
   }
 }

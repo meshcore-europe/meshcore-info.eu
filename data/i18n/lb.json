@@ -3,7 +3,7 @@
     "language": "lb",
     "name": "Lëtzebuergesch",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-24"
   },
   "site_tagline": {
     "value": "Messagen ouni Netz, uechter Europa",
@@ -443,6 +443,12 @@
     "_seeded": "2026-11-02",
     "_source": "567ed2b0"
   },
+  "home_eyebrow": {
+    "value": "MeshCore an Europa",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "954771d4"
+  },
   "hero_title": {
     "value": "Ouni Netz, am Mesh.",
     "_ai": true,
@@ -450,10 +456,10 @@
     "_source": "43ed56a7"
   },
   "hero_lead": {
-    "value": "MeshCore schéckt Messagen iwwer Radio, ouni Internet an ouni Abonnement. D'Meshen an Europa verbanne sech zu engem eenzegen. Hei deelen hir Communautéiten, wat si léieren.",
+    "value": "MeshCore schéckt Textmessagen iwwer Radio. Du kuppels e klenge Radio mat dengem Telefon, a Radioen op Diech ginn däi Message weider. Et geet ouni Internet, SIM-Kaart oder Abonnement.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24",
+    "_source": "bb79e1ec"
   },
   "hero_cta_start": {
     "value": "Ufänken",
@@ -466,6 +472,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "cdecad6f"
+  },
+  "hero_cta_short": {
+    "value": "MeshCore kuerz erkläert",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
   },
   "paths_title": {
     "value": "Wou wëlls du ufänken?",
@@ -4272,7 +4284,7 @@
     "_source": "6327779b"
   },
   "block.room-server.text": {
-    "value": "E klenge Message-Board op der Mesh. Wann s du dech aloggs, kriss du d'Posts, déi s du ausser Reechwäit verpasst hues, bis zu de leschten 32. E Neistart oder e Stroumausfall läscht se.",
+    "value": "E klenge Message-Board am Mesh. Wann s du dech aloggs, kriss du d'Posts, déi s du ausser Reechwäit verpasst hues, bis zu de leschten 32. E Neistart oder e Stroumausfall läscht se.",
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "98a57348"
@@ -4296,7 +4308,7 @@
     "_source": "e3d2bdb8"
   },
   "block.observer.text": {
-    "value": "En Node, deen och iwwer MQTT mellt, wat en héiert. All Observer weist e bësse méi vun der Mesh op de Kaarten an am Analyser.",
+    "value": "En Node, deen och iwwer MQTT mellt, wat en héiert. All Observer weist e bësse méi vum Mesh op de Kaarten an am Analyser.",
     "_ai": true,
     "_seeded": "2026-11-30",
     "_source": "7a6b44ca"
@@ -6162,10 +6174,10 @@
     "_source": "b6669c81"
   },
   "home_town_lead": {
-    "value": "Däin Telefon oder Laptop schéckt e Message iwwer Bluetooth oder USB un däi Companion. De Companion schéckt en iwwer Radio un e Repeater um Daach. Vun do spréngt e vun Daach zu Daach.",
+    "value": "Däin Telefon oder Laptop schéckt e Message iwwer Bluetooth oder USB un däi Companion, de Radio, deen s du bei dir hues. De Companion schéckt en iwwer Radio un e Repeater op engem Daach. Vun do spréngt e vun Daach zu Daach.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24",
+    "_source": "bd0e55c6"
   },
   "home_town_tag_phone": {
     "value": "Telefon oder Laptop",
@@ -8632,5 +8644,83 @@
     "_ai": true,
     "_seeded": "2026-11-10",
     "_source": "cfb32983"
+  },
+  "home_short_title": {
+    "value": "MeshCore kuerz erkläert",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
+  },
+  "home_short_what_title": {
+    "value": "Wat ass et?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bbff7b98"
+  },
+  "home_short_what_desc": {
+    "value": "Eng Chat-App, déi iwwer Radio funktionéiert. Du schécks kuerz Textmessagen un eng Persoun oder an e Kanal, deen all Mënsch liese kann.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8d9eba8d"
+  },
+  "home_short_what_link": {
+    "value": "Wat MeshCore ass",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "2887eb69"
+  },
+  "home_short_need_title": {
+    "value": "Wat brauchs du?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "52c6a4f6"
+  },
+  "home_short_need_desc": {
+    "value": "E klenge Radio an déi gratis App op dengem Telefon. E Radio kriss du vu 15 Euro un, an e gudde kascht 25 bis 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "df8ebd0e"
+  },
+  "home_short_need_link": {
+    "value": "Wiel e Radio",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "edfacc08"
+  },
+  "home_short_reach_title": {
+    "value": "Wien erreechs du?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "c2b4cc4d"
+  },
+  "home_short_reach_desc": {
+    "value": "Leit an denger Regioun, déi och e Radio hunn. Repeateren, Radioen op Diech a Masten, ginn däi Message vun engem un deen nächste weider.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "f96f1ef8"
+  },
+  "home_short_reach_link": {
+    "value": "Fann d'Grupp bei dir an der Géigend",
+    "_ai": true,
+    "_seeded": "2026-11-10",
+    "_source": "91724719"
+  },
+  "home_short_use_title": {
+    "value": "Fir wat ass et?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "b5858111"
+  },
+  "home_short_use_desc": {
+    "value": "Fir wann dat gewéinlecht Netz net do ass: beim Wanderen, um Waasser, op engem Event oder bei enger Stroumpann. Nëmmen Text: keng Stëmm, keng Fotoen, keen Internet.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "ea7fd789"
+  },
+  "home_short_use_link": {
+    "value": "Wat et kann a wat net",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8adc58a7"
   }
 }

@@ -3,7 +3,7 @@
     "language": "es",
     "name": "Español",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-24"
   },
   "site_tagline": {
     "value": "Mensajería sin red por toda Europa",
@@ -443,6 +443,12 @@
     "_seeded": "2026-10-21",
     "_source": "567ed2b0"
   },
+  "home_eyebrow": {
+    "value": "MeshCore en Europa",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "954771d4"
+  },
   "hero_title": {
     "value": "Sin red, en la malla.",
     "_ai": true,
@@ -450,10 +456,10 @@
     "_source": "43ed56a7"
   },
   "hero_lead": {
-    "value": "MeshCore envía mensajes por radio, sin internet ni suscripción. Las mallas de Europa se conectan en una sola. Aquí, sus comunidades comparten lo que aprenden.",
+    "value": "MeshCore envía mensajes de texto por radio. Emparejas una radio pequeña con tu móvil, y las radios de los tejados pasan tu mensaje. Funciona sin internet, sin tarjeta SIM y sin suscripción.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24",
+    "_source": "bb79e1ec"
   },
   "hero_cta_start": {
     "value": "Empieza",
@@ -466,6 +472,12 @@
     "_ai": true,
     "_seeded": "2026-10-21",
     "_source": "cdecad6f"
+  },
+  "hero_cta_short": {
+    "value": "MeshCore en breve",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
   },
   "paths_title": {
     "value": "¿Por dónde quieres empezar?",
@@ -6162,10 +6174,10 @@
     "_source": "b6669c81"
   },
   "home_town_lead": {
-    "value": "Tu móvil o portátil envía un mensaje a tu companion, por Bluetooth o USB. El companion lo envía por radio a un repetidor en el tejado. Desde allí salta de tejado en tejado.",
+    "value": "Tu móvil o portátil envía un mensaje a tu companion, la radio que llevas contigo, por Bluetooth o USB. El companion lo envía por radio a un repetidor en un tejado. Desde allí salta de tejado en tejado.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24",
+    "_source": "bd0e55c6"
   },
   "home_town_tag_phone": {
     "value": "Móvil o portátil",
@@ -8632,5 +8644,83 @@
     "_ai": true,
     "_seeded": "2026-11-10",
     "_source": "cfb32983"
+  },
+  "home_short_title": {
+    "value": "MeshCore en breve",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
+  },
+  "home_short_what_title": {
+    "value": "¿Qué es?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bbff7b98"
+  },
+  "home_short_what_desc": {
+    "value": "Una app de chat que funciona por radio. Envías mensajes de texto cortos a una persona, o en un canal que cualquiera puede leer.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8d9eba8d"
+  },
+  "home_short_what_link": {
+    "value": "Qué es MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "2887eb69"
+  },
+  "home_short_need_title": {
+    "value": "¿Qué necesitas?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "52c6a4f6"
+  },
+  "home_short_need_desc": {
+    "value": "Una radio pequeña y la app gratuita en tu móvil. Hay radios desde 15 euros, y una buena cuesta de 25 a 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "df8ebd0e"
+  },
+  "home_short_need_link": {
+    "value": "Elige una radio",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "edfacc08"
+  },
+  "home_short_reach_title": {
+    "value": "¿A quién llegas?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "c2b4cc4d"
+  },
+  "home_short_reach_desc": {
+    "value": "A gente de tu región que también tiene una radio. Los repetidores, radios en tejados y mástiles, se pasan tu mensaje de uno a otro.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "f96f1ef8"
+  },
+  "home_short_reach_link": {
+    "value": "Encuentra el grupo más cercano",
+    "_ai": true,
+    "_seeded": "2026-11-10",
+    "_source": "91724719"
+  },
+  "home_short_use_title": {
+    "value": "¿Para qué sirve?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "b5858111"
+  },
+  "home_short_use_desc": {
+    "value": "Para cuando la red habitual no está: de ruta, en el agua, en un evento o en un apagón. Solo envía texto: ni voz, ni fotos, ni internet.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "ea7fd789"
+  },
+  "home_short_use_link": {
+    "value": "Lo que puede y no puede hacer",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8adc58a7"
   }
 }

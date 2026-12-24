@@ -3,7 +3,7 @@
     "language": "fr",
     "name": "Français",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-24"
   },
   "site_tagline": {
     "value": "Messagerie hors réseau à travers l'Europe",
@@ -443,6 +443,12 @@
     "_seeded": "2026-10-21",
     "_source": "567ed2b0"
   },
+  "home_eyebrow": {
+    "value": "MeshCore en Europe",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "954771d4"
+  },
   "hero_title": {
     "value": "Hors réseau, sur le maillage.",
     "_ai": true,
@@ -450,10 +456,10 @@
     "_source": "43ed56a7"
   },
   "hero_lead": {
-    "value": "MeshCore envoie des messages par radio, sans internet ni abonnement. Les maillages d'Europe se relient en un seul. Ici, leurs communautés partagent ce qu'elles apprennent.",
+    "value": "MeshCore envoie des messages texte par radio. Tu appaires une petite radio avec ton téléphone, et des radios sur les toits relaient ton message. Ça marche sans internet, sans carte SIM et sans abonnement.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24",
+    "_source": "bb79e1ec"
   },
   "hero_cta_start": {
     "value": "Commencer",
@@ -466,6 +472,12 @@
     "_ai": true,
     "_seeded": "2026-10-21",
     "_source": "cdecad6f"
+  },
+  "hero_cta_short": {
+    "value": "MeshCore en bref",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
   },
   "paths_title": {
     "value": "Par où veux-tu commencer ?",
@@ -6162,10 +6174,10 @@
     "_source": "b6669c81"
   },
   "home_town_lead": {
-    "value": "Ton téléphone ou ton ordinateur portable envoie un message à ton companion, par Bluetooth ou USB. Le companion l'envoie par radio à un répéteur sur le toit. De là, il saute de toit en toit.",
+    "value": "Ton téléphone ou ton ordinateur portable envoie un message à ton companion, la radio que tu as sur toi, par Bluetooth ou USB. Le companion l'envoie par radio à un répéteur sur un toit. De là, il saute de toit en toit.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24",
+    "_source": "bd0e55c6"
   },
   "home_town_tag_phone": {
     "value": "Téléphone ou ordinateur portable",
@@ -8632,5 +8644,83 @@
     "_ai": true,
     "_seeded": "2026-11-10",
     "_source": "cfb32983"
+  },
+  "home_short_title": {
+    "value": "MeshCore en bref",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
+  },
+  "home_short_what_title": {
+    "value": "Qu'est-ce que c'est ?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bbff7b98"
+  },
+  "home_short_what_desc": {
+    "value": "Une appli de chat qui passe par la radio. Tu envoies de courts messages texte à une personne, ou dans un canal que tout le monde peut lire.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8d9eba8d"
+  },
+  "home_short_what_link": {
+    "value": "Ce qu'est MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "2887eb69"
+  },
+  "home_short_need_title": {
+    "value": "De quoi as-tu besoin ?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "52c6a4f6"
+  },
+  "home_short_need_desc": {
+    "value": "Une petite radio et l'appli gratuite sur ton téléphone. On trouve une radio à partir de 15 euros, et une bonne coûte de 25 à 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "df8ebd0e"
+  },
+  "home_short_need_link": {
+    "value": "Choisir une radio",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "edfacc08"
+  },
+  "home_short_reach_title": {
+    "value": "Qui peux-tu joindre ?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "c2b4cc4d"
+  },
+  "home_short_reach_desc": {
+    "value": "Les gens de ta région qui ont aussi une radio. Les répéteurs, des radios sur les toits et les mâts, se passent ton message de l'un à l'autre.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "f96f1ef8"
+  },
+  "home_short_reach_link": {
+    "value": "Trouve le groupe près de chez toi",
+    "_ai": true,
+    "_seeded": "2026-11-10",
+    "_source": "91724719"
+  },
+  "home_short_use_title": {
+    "value": "À quoi ça sert ?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "b5858111"
+  },
+  "home_short_use_desc": {
+    "value": "Pour quand le réseau habituel n'est pas là : en randonnée, sur l'eau, lors d'un événement ou pendant une coupure de courant. Du texte seulement : ni voix, ni photos, ni internet.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "ea7fd789"
+  },
+  "home_short_use_link": {
+    "value": "Ce qu'il peut faire ou non",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8adc58a7"
   }
 }

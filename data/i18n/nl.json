@@ -3,7 +3,7 @@
     "language": "nl",
     "name": "Nederlands",
     "managed_by": "community",
-    "updated": "2026-12-18"
+    "updated": "2026-12-24"
   },
   "site_tagline": {
     "value": "Berichten zonder netwerk, door heel Europa",
@@ -403,6 +403,12 @@
     "_seeded": "2026-10-21",
     "_source": "567ed2b0"
   },
+  "home_eyebrow": {
+    "value": "MeshCore in Europa",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "954771d4"
+  },
   "hero_title": {
     "value": "Zonder netwerk, op de mesh.",
     "_ai": true,
@@ -410,10 +416,10 @@
     "_source": "43ed56a7"
   },
   "hero_lead": {
-    "value": "MeshCore stuurt berichten via radio, zonder internet of abonnement. De meshes van Europa vormen samen één netwerk. Hier delen hun communities wat ze leren.",
+    "value": "MeshCore stuurt tekstberichten via radio. Je koppelt een klein radiootje aan je telefoon, en radio's op daken geven je bericht door. Het werkt zonder internet, SIM-kaart of abonnement.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24",
+    "_source": "bb79e1ec"
   },
   "hero_cta_start": {
     "value": "Aan de slag",
@@ -426,6 +432,12 @@
     "_ai": true,
     "_seeded": "2026-10-21",
     "_source": "cdecad6f"
+  },
+  "hero_cta_short": {
+    "value": "MeshCore in het kort",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
   },
   "paths_title": {
     "value": "Waar wil je beginnen?",
@@ -5857,10 +5869,10 @@
     "_source": "b6669c81"
   },
   "home_town_lead": {
-    "value": "Je telefoon of laptop stuurt een bericht naar je companion, via Bluetooth of USB. De companion stuurt het per radio naar een repeater op het dak. Vandaar hopt het van dak naar dak.",
+    "value": "Je telefoon of laptop stuurt een bericht naar je companion, het radiootje dat je bij je hebt, via Bluetooth of USB. De companion stuurt het per radio naar een repeater op een dak. Vandaar hopt het van dak naar dak.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24",
+    "_source": "bd0e55c6"
   },
   "home_town_tag_phone": {
     "value": "Telefoon of laptop",
@@ -8072,5 +8084,83 @@
     "_ai": true,
     "_seeded": "2026-11-10",
     "_source": "cfb32983"
+  },
+  "home_short_title": {
+    "value": "MeshCore in het kort",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
+  },
+  "home_short_what_title": {
+    "value": "Wat is het?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bbff7b98"
+  },
+  "home_short_what_desc": {
+    "value": "Een chat-app die via radio werkt. Je stuurt korte tekstberichten naar één persoon, of in een kanaal dat iedereen kan meelezen.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8d9eba8d"
+  },
+  "home_short_what_link": {
+    "value": "Wat MeshCore is",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "2887eb69"
+  },
+  "home_short_need_title": {
+    "value": "Wat heb je nodig?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "52c6a4f6"
+  },
+  "home_short_need_desc": {
+    "value": "Een klein radiootje en de gratis app op je telefoon. Een radio heb je vanaf 15 euro, een goede kost 25 tot 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "df8ebd0e"
+  },
+  "home_short_need_link": {
+    "value": "Kies een radio",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "edfacc08"
+  },
+  "home_short_reach_title": {
+    "value": "Wie bereik je?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "c2b4cc4d"
+  },
+  "home_short_reach_desc": {
+    "value": "Mensen in je regio die ook een radio hebben. Repeaters, radio's op daken en masten, geven je bericht aan elkaar door.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "f96f1ef8"
+  },
+  "home_short_reach_link": {
+    "value": "Zoek de groep bij jou in de buurt",
+    "_ai": true,
+    "_seeded": "2026-11-10",
+    "_source": "91724719"
+  },
+  "home_short_use_title": {
+    "value": "Waar is het voor?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "b5858111"
+  },
+  "home_short_use_desc": {
+    "value": "Voor als het gewone netwerk er niet is: op een wandeling, op het water, op een evenement of bij een stroomstoring. Alleen tekst: geen spraak, foto's of internet.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "ea7fd789"
+  },
+  "home_short_use_link": {
+    "value": "Wat het wel en niet kan",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8adc58a7"
   }
 }

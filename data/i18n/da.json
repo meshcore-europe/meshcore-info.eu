@@ -3,7 +3,7 @@
     "language": "da",
     "name": "Dansk",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-24"
   },
   "site_tagline": {
     "value": "Beskeder uden net i hele Europa",
@@ -443,6 +443,12 @@
     "_seeded": "2026-10-21",
     "_source": "567ed2b0"
   },
+  "home_eyebrow": {
+    "value": "MeshCore i Europa",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "954771d4"
+  },
   "hero_title": {
     "value": "Uden net, på meshet.",
     "_ai": true,
@@ -450,10 +456,10 @@
     "_source": "43ed56a7"
   },
   "hero_lead": {
-    "value": "MeshCore sender beskeder via radio, uden internet eller abonnement. Europas mesh-netværk hænger sammen som ét. Her deler deres fællesskaber det, de lærer.",
+    "value": "MeshCore sender tekstbeskeder via radio. Du parrer en lille radio med din telefon, og radioer på tage sender din besked videre. Det virker uden internet, SIM-kort eller abonnement.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24",
+    "_source": "bb79e1ec"
   },
   "hero_cta_start": {
     "value": "Kom i gang",
@@ -466,6 +472,12 @@
     "_ai": true,
     "_seeded": "2026-10-21",
     "_source": "cdecad6f"
+  },
+  "hero_cta_short": {
+    "value": "MeshCore kort fortalt",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
   },
   "paths_title": {
     "value": "Hvor vil du starte?",
@@ -6162,10 +6174,10 @@
     "_source": "b6669c81"
   },
   "home_town_lead": {
-    "value": "Din telefon eller computer sender en besked til din companion via Bluetooth eller USB. Companion sender den med radio til en repeater på taget. Derfra hopper den fra tag til tag.",
+    "value": "Din telefon eller computer sender en besked til din companion, den radio du har med dig, via Bluetooth eller USB. Companion sender den med radio til en repeater på et tag. Derfra hopper den fra tag til tag.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24",
+    "_source": "bd0e55c6"
   },
   "home_town_tag_phone": {
     "value": "Telefon eller computer",
@@ -8632,5 +8644,83 @@
     "_ai": true,
     "_seeded": "2026-11-10",
     "_source": "cfb32983"
+  },
+  "home_short_title": {
+    "value": "MeshCore kort fortalt",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
+  },
+  "home_short_what_title": {
+    "value": "Hvad er det?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bbff7b98"
+  },
+  "home_short_what_desc": {
+    "value": "En chat-app, der virker via radio. Du sender korte tekstbeskeder til én person eller i en kanal, som alle kan læse.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8d9eba8d"
+  },
+  "home_short_what_link": {
+    "value": "Hvad MeshCore er",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "2887eb69"
+  },
+  "home_short_need_title": {
+    "value": "Hvad skal du bruge?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "52c6a4f6"
+  },
+  "home_short_need_desc": {
+    "value": "En lille radio og den gratis app på din telefon. Du kan få en radio fra 15 euro, og en god koster 25 til 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "df8ebd0e"
+  },
+  "home_short_need_link": {
+    "value": "Vælg en radio",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "edfacc08"
+  },
+  "home_short_reach_title": {
+    "value": "Hvem når du?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "c2b4cc4d"
+  },
+  "home_short_reach_desc": {
+    "value": "Folk i din region, som også har en radio. Repeatere, radioer på tage og master, sender din besked videre fra den ene til den næste.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "f96f1ef8"
+  },
+  "home_short_reach_link": {
+    "value": "Find gruppen nær dig",
+    "_ai": true,
+    "_seeded": "2026-11-10",
+    "_source": "91724719"
+  },
+  "home_short_use_title": {
+    "value": "Hvad er det til?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "b5858111"
+  },
+  "home_short_use_desc": {
+    "value": "Til når det sædvanlige net ikke er der: på vandretur, på vandet, til et arrangement eller under et strømsvigt. Kun tekst: ingen tale, billeder eller internet.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "ea7fd789"
+  },
+  "home_short_use_link": {
+    "value": "Hvad det kan og ikke kan",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8adc58a7"
   }
 }

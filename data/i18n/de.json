@@ -3,7 +3,7 @@
     "language": "de",
     "name": "Deutsch",
     "managed_by": "community",
-    "updated": "2026-12-18"
+    "updated": "2026-12-24"
   },
   "site_tagline": {
     "value": "Nachrichten ohne Netz, in ganz Europa",
@@ -403,6 +403,12 @@
     "_seeded": "2026-10-21",
     "_source": "567ed2b0"
   },
+  "home_eyebrow": {
+    "value": "MeshCore in Europa",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "954771d4"
+  },
   "hero_title": {
     "value": "Ohne Netz, im Mesh.",
     "_ai": true,
@@ -410,10 +416,10 @@
     "_source": "43ed56a7"
   },
   "hero_lead": {
-    "value": "MeshCore sendet Nachrichten per Funk, ohne Internet und ohne Abo. Die Meshes in Europa verbinden sich zu einem. Hier teilen ihre Communities, was sie lernen.",
+    "value": "MeshCore sendet Textnachrichten per Funk. Du koppelst ein kleines Funkgerät mit deinem Handy, und Funkgeräte auf Dächern geben deine Nachricht weiter. Das geht ohne Internet, SIM-Karte oder Abo.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24",
+    "_source": "bb79e1ec"
   },
   "hero_cta_start": {
     "value": "Loslegen",
@@ -426,6 +432,12 @@
     "_ai": true,
     "_seeded": "2026-10-21",
     "_source": "cdecad6f"
+  },
+  "hero_cta_short": {
+    "value": "MeshCore kurz erklärt",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
   },
   "paths_title": {
     "value": "Wo willst du anfangen?",
@@ -5852,10 +5864,10 @@
     "_source": "b6669c81"
   },
   "home_town_lead": {
-    "value": "Dein Handy oder Laptop schickt eine Nachricht an deinen Companion, per Bluetooth oder USB. Der Companion funkt sie an einen Repeater auf dem Dach. Von dort springt sie von Dach zu Dach.",
+    "value": "Dein Handy oder Laptop schickt eine Nachricht an deinen Companion, das Funkgerät, das du dabeihast, per Bluetooth oder USB. Der Companion funkt sie an einen Repeater auf einem Dach. Von dort springt sie von Dach zu Dach.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24",
+    "_source": "bd0e55c6"
   },
   "home_town_tag_phone": {
     "value": "Handy oder Laptop",
@@ -8067,5 +8079,83 @@
     "_ai": true,
     "_seeded": "2026-11-10",
     "_source": "cfb32983"
+  },
+  "home_short_title": {
+    "value": "MeshCore kurz erklärt",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
+  },
+  "home_short_what_title": {
+    "value": "Was ist das?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bbff7b98"
+  },
+  "home_short_what_desc": {
+    "value": "Eine Chat-App, die per Funk arbeitet. Du schickst kurze Textnachrichten an eine Person oder in einen Kanal, den alle mitlesen können.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8d9eba8d"
+  },
+  "home_short_what_link": {
+    "value": "Was MeshCore ist",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "2887eb69"
+  },
+  "home_short_need_title": {
+    "value": "Was brauchst du?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "52c6a4f6"
+  },
+  "home_short_need_desc": {
+    "value": "Ein kleines Funkgerät und die kostenlose App auf deinem Handy. Ein Funkgerät gibt es ab 15 Euro, ein gutes kostet 25 bis 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "df8ebd0e"
+  },
+  "home_short_need_link": {
+    "value": "Funkgerät auswählen",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "edfacc08"
+  },
+  "home_short_reach_title": {
+    "value": "Wen erreichst du?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "c2b4cc4d"
+  },
+  "home_short_reach_desc": {
+    "value": "Leute in deiner Region, die auch ein Funkgerät haben. Repeater, Funkgeräte auf Dächern und Masten, reichen deine Nachricht von einem zum nächsten weiter.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "f96f1ef8"
+  },
+  "home_short_reach_link": {
+    "value": "Gruppe in deiner Nähe finden",
+    "_ai": true,
+    "_seeded": "2026-11-10",
+    "_source": "91724719"
+  },
+  "home_short_use_title": {
+    "value": "Wofür ist es gedacht?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "b5858111"
+  },
+  "home_short_use_desc": {
+    "value": "Für Momente ohne das übliche Netz: beim Wandern, auf dem Wasser, bei einer Veranstaltung oder bei Stromausfall. Nur Text: keine Sprache, keine Fotos, kein Internet.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "ea7fd789"
+  },
+  "home_short_use_link": {
+    "value": "Was es kann und was nicht",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8adc58a7"
   }
 }

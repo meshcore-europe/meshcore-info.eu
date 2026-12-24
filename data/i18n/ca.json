@@ -3,7 +3,7 @@
     "language": "ca",
     "name": "Català",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-24"
   },
   "site_tagline": {
     "value": "Missatges sense xarxa per tot Europa",
@@ -443,6 +443,12 @@
     "_seeded": "2026-11-02",
     "_source": "567ed2b0"
   },
+  "home_eyebrow": {
+    "value": "MeshCore a Europa",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "954771d4"
+  },
   "hero_title": {
     "value": "Fora de la xarxa, dins de la malla.",
     "_ai": true,
@@ -450,10 +456,10 @@
     "_source": "43ed56a7"
   },
   "hero_lead": {
-    "value": "MeshCore envia missatges per ràdio, sense internet ni subscripció. Les malles d'Europa es connecten en una de sola. Aquí, les seves comunitats comparteixen el que aprenen.",
+    "value": "MeshCore envia missatges de text per ràdio. Vincules una ràdio petita amb el teu telèfon, i les ràdios dels terrats passen el teu missatge. Funciona sense internet, sense targeta SIM i sense subscripció.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24",
+    "_source": "bb79e1ec"
   },
   "hero_cta_start": {
     "value": "Comença",
@@ -466,6 +472,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "cdecad6f"
+  },
+  "hero_cta_short": {
+    "value": "MeshCore en breu",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
   },
   "paths_title": {
     "value": "Per on vols començar?",
@@ -6162,10 +6174,10 @@
     "_source": "b6669c81"
   },
   "home_town_lead": {
-    "value": "El teu telèfon o portàtil envia un missatge al teu companion, per Bluetooth o USB. El companion l'envia per ràdio a un repetidor al terrat. D'allà salta de terrat en terrat.",
+    "value": "El teu telèfon o portàtil envia un missatge al teu companion, la ràdio que portes a sobre, per Bluetooth o USB. El companion l'envia per ràdio a un repetidor en un terrat. D'allà salta de terrat en terrat.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24",
+    "_source": "bd0e55c6"
   },
   "home_town_tag_phone": {
     "value": "Telèfon o portàtil",
@@ -8632,5 +8644,83 @@
     "_ai": true,
     "_seeded": "2026-11-10",
     "_source": "cfb32983"
+  },
+  "home_short_title": {
+    "value": "MeshCore en breu",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
+  },
+  "home_short_what_title": {
+    "value": "Què és?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bbff7b98"
+  },
+  "home_short_what_desc": {
+    "value": "Una app de xat que funciona per ràdio. Envies missatges de text curts a una persona, o en un canal que tothom pot llegir.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8d9eba8d"
+  },
+  "home_short_what_link": {
+    "value": "Què és MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "2887eb69"
+  },
+  "home_short_need_title": {
+    "value": "Què necessites?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "52c6a4f6"
+  },
+  "home_short_need_desc": {
+    "value": "Una ràdio petita i l'app gratuïta al teu telèfon. Hi ha ràdios des de 15 euros, i una de bona costa de 25 a 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "df8ebd0e"
+  },
+  "home_short_need_link": {
+    "value": "Tria una ràdio",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "edfacc08"
+  },
+  "home_short_reach_title": {
+    "value": "A qui arribes?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "c2b4cc4d"
+  },
+  "home_short_reach_desc": {
+    "value": "A gent de la teva regió que també té una ràdio. Els repetidors, ràdios en terrats i pals, es passen el teu missatge de l'un a l'altre.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "f96f1ef8"
+  },
+  "home_short_reach_link": {
+    "value": "Troba el grup més proper",
+    "_ai": true,
+    "_seeded": "2026-11-10",
+    "_source": "91724719"
+  },
+  "home_short_use_title": {
+    "value": "Per a què serveix?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "b5858111"
+  },
+  "home_short_use_desc": {
+    "value": "Per a quan la xarxa habitual no hi és: d'excursió, a l'aigua, en un esdeveniment o en una apagada. Només envia text: ni veu, ni fotos, ni internet.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "ea7fd789"
+  },
+  "home_short_use_link": {
+    "value": "Què pot fer i què no",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8adc58a7"
   }
 }

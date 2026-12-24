@@ -3,7 +3,7 @@
     "language": "hu",
     "name": "Magyar",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-24"
   },
   "site_tagline": {
     "value": "Hálózatfüggetlen üzenetküldés Európa-szerte",
@@ -443,6 +443,12 @@
     "_seeded": "2026-10-21",
     "_source": "567ed2b0"
   },
+  "home_eyebrow": {
+    "value": "MeshCore Európában",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "954771d4"
+  },
   "hero_title": {
     "value": "Hálózaton kívül, a meshen belül.",
     "_ai": true,
@@ -450,10 +456,10 @@
     "_source": "43ed56a7"
   },
   "hero_lead": {
-    "value": "A MeshCore rádión küld üzeneteket, internet és előfizetés nélkül. Európa meshei egyetlen hálózattá kapcsolódnak össze. Itt a közösségeik megosztják, amit tanulnak.",
+    "value": "A MeshCore rádión küld szöveges üzeneteket. Egy kis rádiót párosítasz a telefonoddal, a tetőkön lévő rádiók pedig továbbadják az üzenetedet. Internet, SIM-kártya és előfizetés nélkül működik.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24",
+    "_source": "bb79e1ec"
   },
   "hero_cta_start": {
     "value": "Kezdj bele",
@@ -466,6 +472,12 @@
     "_ai": true,
     "_seeded": "2026-10-21",
     "_source": "cdecad6f"
+  },
+  "hero_cta_short": {
+    "value": "A MeshCore röviden",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
   },
   "paths_title": {
     "value": "Hol szeretnél kezdeni?",
@@ -6162,10 +6174,10 @@
     "_source": "b6669c81"
   },
   "home_town_lead": {
-    "value": "A telefonod vagy laptopod Bluetooth-on vagy USB-n elküld egy üzenetet a companionodnak. A companion rádión továbbítja egy tetőn lévő átjátszónak. Onnan tetőről tetőre ugrik tovább.",
+    "value": "A telefonod vagy laptopod Bluetooth-on vagy USB-n elküld egy üzenetet a companionodnak, a nálad lévő rádiónak. A companion rádión továbbítja egy tetőn lévő átjátszónak. Onnan tetőről tetőre ugrik tovább.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24",
+    "_source": "bd0e55c6"
   },
   "home_town_tag_phone": {
     "value": "Telefon vagy laptop",
@@ -8632,5 +8644,83 @@
     "_ai": true,
     "_seeded": "2026-11-10",
     "_source": "cfb32983"
+  },
+  "home_short_title": {
+    "value": "A MeshCore röviden",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
+  },
+  "home_short_what_title": {
+    "value": "Mi ez?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bbff7b98"
+  },
+  "home_short_what_desc": {
+    "value": "Csevegőalkalmazás, amely rádión működik. Rövid szöveges üzeneteket küldesz egy embernek, vagy egy csatornán, amelyet bárki olvashat.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8d9eba8d"
+  },
+  "home_short_what_link": {
+    "value": "Mi a MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "2887eb69"
+  },
+  "home_short_need_title": {
+    "value": "Mire van szükséged?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "52c6a4f6"
+  },
+  "home_short_need_desc": {
+    "value": "Egy kis rádióra és az ingyenes alkalmazásra a telefonodon. Rádiót már 15 eurótól kapsz, egy jó 25 és 60 között van.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "df8ebd0e"
+  },
+  "home_short_need_link": {
+    "value": "Válassz rádiót",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "edfacc08"
+  },
+  "home_short_reach_title": {
+    "value": "Kit érsz el?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "c2b4cc4d"
+  },
+  "home_short_reach_desc": {
+    "value": "A régiódban élőket, akiknek szintén van rádiójuk. Az átjátszók, a tetőkön és tornyokon lévő rádiók, egymásnak adják tovább az üzenetedet.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "f96f1ef8"
+  },
+  "home_short_reach_link": {
+    "value": "Keresd meg a közeledben lévő csoportot",
+    "_ai": true,
+    "_seeded": "2026-11-10",
+    "_source": "91724719"
+  },
+  "home_short_use_title": {
+    "value": "Mire való?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "b5858111"
+  },
+  "home_short_use_desc": {
+    "value": "Arra az esetre, ha nincs meg a megszokott hálózat: túrán, vízen, rendezvényen vagy áramszünetkor. Csak szöveget küld: hangot, fotót és internetet nem.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "ea7fd789"
+  },
+  "home_short_use_link": {
+    "value": "Mire képes és mire nem",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8adc58a7"
   }
 }

@@ -3,7 +3,7 @@
     "language": "uk",
     "name": "Українська",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-24"
   },
   "site_tagline": {
     "value": "Автономний обмін повідомленнями по всій Європі",
@@ -443,6 +443,12 @@
     "_seeded": "2026-11-02",
     "_source": "567ed2b0"
   },
+  "home_eyebrow": {
+    "value": "MeshCore в Європі",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "954771d4"
+  },
   "hero_title": {
     "value": "Поза мережею, у меші.",
     "_ai": true,
@@ -450,10 +456,10 @@
     "_source": "43ed56a7"
   },
   "hero_lead": {
-    "value": "MeshCore надсилає повідомлення радіозв'язком, без інтернету та передплати. Меші Європи з'єднуються в один. Тут їхні спільноти діляться тим, що дізналися.",
+    "value": "MeshCore надсилає текстові повідомлення радіозв'язком. Ти сполучаєш маленьке радіо з телефоном, а радіо на дахах передають твоє повідомлення далі. Працює без інтернету, SIM-картки та передплати.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24",
+    "_source": "bb79e1ec"
   },
   "hero_cta_start": {
     "value": "Почати",
@@ -466,6 +472,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "cdecad6f"
+  },
+  "hero_cta_short": {
+    "value": "MeshCore коротко",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
   },
   "paths_title": {
     "value": "З чого ти хочеш почати?",
@@ -6162,10 +6174,10 @@
     "_source": "b6669c81"
   },
   "home_town_lead": {
-    "value": "Твій телефон або ноутбук надсилає повідомлення на твій companion через Bluetooth або USB. Companion передає його по радіо на repeater на даху. Звідти воно стрибає з даху на дах.",
+    "value": "Твій телефон або ноутбук надсилає повідомлення на твій companion, радіо, яке ти носиш із собою, через Bluetooth або USB. Companion передає його по радіо на repeater на даху. Звідти воно стрибає з даху на дах.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24",
+    "_source": "bd0e55c6"
   },
   "home_town_tag_phone": {
     "value": "Телефон або ноутбук",
@@ -6180,7 +6192,7 @@
     "_source": "1dadb328"
   },
   "home_town_tag_repeater": {
-    "value": "Repeater",
+    "value": "Ретранслятор",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "46e7bee1"
@@ -6210,7 +6222,7 @@
     "_source": "5eba6690"
   },
   "home_town_repeater_title": {
-    "value": "Repeater",
+    "value": "Ретранслятор",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "46e7bee1"
@@ -8632,5 +8644,83 @@
     "_ai": true,
     "_seeded": "2026-11-10",
     "_source": "cfb32983"
+  },
+  "home_short_title": {
+    "value": "MeshCore коротко",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
+  },
+  "home_short_what_title": {
+    "value": "Що це?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bbff7b98"
+  },
+  "home_short_what_desc": {
+    "value": "Чат-застосунок, який працює через радіо. Ти надсилаєш короткі текстові повідомлення одній людині або в канал, який може читати кожен.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8d9eba8d"
+  },
+  "home_short_what_link": {
+    "value": "Що таке MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "2887eb69"
+  },
+  "home_short_need_title": {
+    "value": "Що тобі потрібно?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "52c6a4f6"
+  },
+  "home_short_need_desc": {
+    "value": "Маленьке радіо та безкоштовний застосунок на телефоні. Радіо можна знайти від 15 євро, а добре коштує від 25 до 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "df8ebd0e"
+  },
+  "home_short_need_link": {
+    "value": "Вибери радіо",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "edfacc08"
+  },
+  "home_short_reach_title": {
+    "value": "До кого ти дістаєш?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "c2b4cc4d"
+  },
+  "home_short_reach_desc": {
+    "value": "До людей у твоєму регіоні, які теж мають радіо. Repeater-и, радіо на дахах і щоглах, передають твоє повідомлення один одному.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "f96f1ef8"
+  },
+  "home_short_reach_link": {
+    "value": "Знайди групу поруч із собою",
+    "_ai": true,
+    "_seeded": "2026-11-10",
+    "_source": "91724719"
+  },
+  "home_short_use_title": {
+    "value": "Для чого це?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "b5858111"
+  },
+  "home_short_use_desc": {
+    "value": "Для моментів, коли звичної мережі немає: у поході, на воді, на заході чи під час відключення світла. Лише текст: без голосу, фото та інтернету.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "ea7fd789"
+  },
+  "home_short_use_link": {
+    "value": "Що може і чого не може",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8adc58a7"
   }
 }

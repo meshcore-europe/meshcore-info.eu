@@ -3,7 +3,7 @@
     "language": "ga",
     "name": "Gaeilge",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-24"
   },
   "site_tagline": {
     "value": "Teachtaireachtaí lasmuigh den eangach ar fud na hEorpa",
@@ -443,6 +443,12 @@
     "_seeded": "2026-11-02",
     "_source": "567ed2b0"
   },
+  "home_eyebrow": {
+    "value": "MeshCore san Eoraip",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "954771d4"
+  },
   "hero_title": {
     "value": "Lasmuigh den eangach, ar an mogalra.",
     "_ai": true,
@@ -450,10 +456,10 @@
     "_source": "43ed56a7"
   },
   "hero_lead": {
-    "value": "Seolann MeshCore teachtaireachtaí ar raidió, gan idirlíon ná síntiús. Nascann mogalraí na hEorpa le chéile ina gceann amháin. Anseo, roinneann a bpobail a bhfoghlaimíonn siad.",
+    "value": "Seolann MeshCore teachtaireachtaí téacs ar raidió. Péireálann tú raidió beag le do ghuthán, agus cuireann raidiónna ar dhíonta do theachtaireacht ar aghaidh. Oibríonn sé gan idirlíon, gan chárta SIM agus gan síntiús.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24",
+    "_source": "bb79e1ec"
   },
   "hero_cta_start": {
     "value": "Tosaigh",
@@ -466,6 +472,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "cdecad6f"
+  },
+  "hero_cta_short": {
+    "value": "MeshCore go hachomair",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
   },
   "paths_title": {
     "value": "Cá háit ar mhaith leat tosú?",
@@ -6162,10 +6174,10 @@
     "_source": "b6669c81"
   },
   "home_town_lead": {
-    "value": "Seolann do ghuthán nó do ríomhaire glúine teachtaireacht chuig do chompánach, thar Bluetooth nó USB. Seolann an compánach í ar raidió chuig athsheoltóir ar an díon. Ón áit sin léimeann sí ó dhíon go díon.",
+    "value": "Seolann do ghuthán nó do ríomhaire glúine teachtaireacht chuig do chompánach, an raidió a bhíonn leat, thar Bluetooth nó USB. Seolann an compánach í ar raidió chuig athsheoltóir ar dhíon. Ón áit sin léimeann sí ó dhíon go díon.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24",
+    "_source": "bd0e55c6"
   },
   "home_town_tag_phone": {
     "value": "Guthán nó ríomhaire glúine",
@@ -8632,5 +8644,83 @@
     "_ai": true,
     "_seeded": "2026-11-10",
     "_source": "cfb32983"
+  },
+  "home_short_title": {
+    "value": "MeshCore go hachomair",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
+  },
+  "home_short_what_title": {
+    "value": "Cad é?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bbff7b98"
+  },
+  "home_short_what_desc": {
+    "value": "Aip chomhrá a oibríonn ar raidió. Seolann tú teachtaireachtaí gearra téacs chuig duine amháin, nó i gcainéal is féidir le gach duine a léamh.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8d9eba8d"
+  },
+  "home_short_what_link": {
+    "value": "Cad is MeshCore ann",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "2887eb69"
+  },
+  "home_short_need_title": {
+    "value": "Cad atá uait?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "52c6a4f6"
+  },
+  "home_short_need_desc": {
+    "value": "Raidió beag agus an aip saor in aisce ar do ghuthán. Tá raidió le fáil ó 15 euro, agus cosnaíonn ceann maith idir 25 agus 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "df8ebd0e"
+  },
+  "home_short_need_link": {
+    "value": "Roghnaigh raidió",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "edfacc08"
+  },
+  "home_short_reach_title": {
+    "value": "Cé air a sroicheann tú?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "c2b4cc4d"
+  },
+  "home_short_reach_desc": {
+    "value": "Daoine i do réigiún a bhfuil raidió acu freisin. Cuireann athsheoltóirí, raidiónna ar dhíonta agus ar chrainn, do theachtaireacht ar aghaidh ó cheann go ceann.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "f96f1ef8"
+  },
+  "home_short_reach_link": {
+    "value": "Aimsigh an grúpa in aice leat",
+    "_ai": true,
+    "_seeded": "2026-11-10",
+    "_source": "91724719"
+  },
+  "home_short_use_title": {
+    "value": "Cad chuige é?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "b5858111"
+  },
+  "home_short_use_desc": {
+    "value": "Don uair nach bhfuil an gnáthlíonra ann: ar shiúlóid, ar an uisce, ag imeacht nó le linn gearradh cumhachta. Téacs amháin: gan ghuth, gan ghrianghraif, gan idirlíon.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "ea7fd789"
+  },
+  "home_short_use_link": {
+    "value": "Cad is féidir leis agus nach féidir",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8adc58a7"
   }
 }

@@ -3,7 +3,7 @@
     "language": "cy",
     "name": "Cymraeg",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-24"
   },
   "site_tagline": {
     "value": "Negeseuon oddi ar y grid ledled Ewrop",
@@ -443,6 +443,12 @@
     "_seeded": "2026-11-02",
     "_source": "567ed2b0"
   },
+  "home_eyebrow": {
+    "value": "MeshCore yn Ewrop",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "954771d4"
+  },
   "hero_title": {
     "value": "Oddi ar y grid, ar y rhwyll.",
     "_ai": true,
@@ -450,10 +456,10 @@
     "_source": "43ed56a7"
   },
   "hero_lead": {
-    "value": "Mae MeshCore yn anfon negeseuon dros radio, heb y rhyngrwyd na thanysgrifiad. Mae rhwydweithiau rhwyll Ewrop yn cysylltu'n un. Yma, mae eu cymunedau'n rhannu'r hyn maen nhw'n ei ddysgu.",
+    "value": "Mae MeshCore yn anfon negeseuon testun dros radio. Rwyt ti'n paru radio bach gyda dy ffôn, ac mae radios ar doeau'n pasio dy neges ymlaen. Mae'n gweithio heb y rhyngrwyd, cerdyn SIM na thanysgrifiad.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24",
+    "_source": "bb79e1ec"
   },
   "hero_cta_start": {
     "value": "Dechreua arni",
@@ -466,6 +472,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "cdecad6f"
+  },
+  "hero_cta_short": {
+    "value": "MeshCore yn gryno",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
   },
   "paths_title": {
     "value": "Ble rwyt ti eisiau dechrau?",
@@ -6162,10 +6174,10 @@
     "_source": "b6669c81"
   },
   "home_town_lead": {
-    "value": "Mae dy ffôn neu liniadur yn anfon neges at dy gydymaith, dros Bluetooth neu USB. Mae'r cydymaith yn ei hanfon drwy radio at ailadroddydd ar y to. Oddi yno mae'n neidio o do i do.",
+    "value": "Mae dy ffôn neu liniadur yn anfon neges at dy gydymaith, y radio rwyt ti'n ei gario, dros Bluetooth neu USB. Mae'r cydymaith yn ei hanfon drwy radio at ailadroddydd ar do. Oddi yno mae'n neidio o do i do.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24",
+    "_source": "bd0e55c6"
   },
   "home_town_tag_phone": {
     "value": "Ffôn neu liniadur",
@@ -8632,5 +8644,83 @@
     "_ai": true,
     "_seeded": "2026-11-10",
     "_source": "cfb32983"
+  },
+  "home_short_title": {
+    "value": "MeshCore yn gryno",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
+  },
+  "home_short_what_title": {
+    "value": "Beth yw e?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bbff7b98"
+  },
+  "home_short_what_desc": {
+    "value": "Ap sgwrsio sy'n gweithio dros radio. Rwyt ti'n anfon negeseuon testun byr at un person, neu mewn sianel y gall pawb ei darllen.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8d9eba8d"
+  },
+  "home_short_what_link": {
+    "value": "Beth yw MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "2887eb69"
+  },
+  "home_short_need_title": {
+    "value": "Beth sydd ei angen arnat ti?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "52c6a4f6"
+  },
+  "home_short_need_desc": {
+    "value": "Radio bach a'r ap am ddim ar dy ffôn. Mae radio ar gael o 15 ewro, ac mae un da'n costio 25 i 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "df8ebd0e"
+  },
+  "home_short_need_link": {
+    "value": "Dewisa radio",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "edfacc08"
+  },
+  "home_short_reach_title": {
+    "value": "Pwy wyt ti'n eu cyrraedd?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "c2b4cc4d"
+  },
+  "home_short_reach_desc": {
+    "value": "Pobl yn dy ranbarth sydd â radio hefyd. Mae ailadroddwyr, radios ar doeau a mastiau, yn pasio dy neges o'r naill i'r llall.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "f96f1ef8"
+  },
+  "home_short_reach_link": {
+    "value": "Dod o hyd i'r grŵp yn dy ardal di",
+    "_ai": true,
+    "_seeded": "2026-11-10",
+    "_source": "91724719"
+  },
+  "home_short_use_title": {
+    "value": "Beth yw ei bwrpas?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "b5858111"
+  },
+  "home_short_use_desc": {
+    "value": "Ar gyfer pan nad yw'r rhwydwaith arferol yno: ar daith gerdded, ar y dŵr, mewn digwyddiad neu mewn toriad pŵer. Testun yn unig: dim llais, lluniau na rhyngrwyd.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "ea7fd789"
+  },
+  "home_short_use_link": {
+    "value": "Beth all ac na all ei wneud",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8adc58a7"
   }
 }

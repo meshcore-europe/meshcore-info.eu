@@ -3,7 +3,7 @@
     "language": "fi",
     "name": "Suomi",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-24"
   },
   "site_tagline": {
     "value": "Viestintää ilman verkkoa kautta Euroopan",
@@ -443,6 +443,12 @@
     "_seeded": "2026-10-21",
     "_source": "567ed2b0"
   },
+  "home_eyebrow": {
+    "value": "MeshCore Euroopassa",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "954771d4"
+  },
   "hero_title": {
     "value": "Irti verkosta, mukana meshissä.",
     "_ai": true,
@@ -450,10 +456,10 @@
     "_source": "43ed56a7"
   },
   "hero_lead": {
-    "value": "MeshCore lähettää viestit radiolla, ilman internetiä tai tilausta. Euroopan meshit yhdistyvät yhdeksi. Täällä niiden yhteisöt jakavat oppimaansa.",
+    "value": "MeshCore lähettää tekstiviestejä radiolla. Yhdistät pienen radion puhelimeesi, ja katoilla olevat radiot välittävät viestisi eteenpäin. Se toimii ilman internetiä, SIM-korttia tai tilausta.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24",
+    "_source": "bb79e1ec"
   },
   "hero_cta_start": {
     "value": "Aloita",
@@ -466,6 +472,12 @@
     "_ai": true,
     "_seeded": "2026-10-21",
     "_source": "cdecad6f"
+  },
+  "hero_cta_short": {
+    "value": "MeshCore lyhyesti",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
   },
   "paths_title": {
     "value": "Mistä haluat aloittaa?",
@@ -6162,10 +6174,10 @@
     "_source": "b6669c81"
   },
   "home_town_lead": {
-    "value": "Puhelimesi tai kannettavasi lähettää viestin kumppanilaitteellesi Bluetoothin tai USB:n kautta. Kumppanilaite lähettää sen radiolla katolla olevalle toistimelle. Sieltä se hyppää katolta katolle.",
+    "value": "Puhelimesi tai kannettavasi lähettää viestin kumppanilaitteellesi, mukanasi kulkevalle radiolle, Bluetoothin tai USB:n kautta. Kumppanilaite lähettää sen radiolla katolla olevalle toistimelle. Sieltä se hyppää katolta katolle.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24",
+    "_source": "bd0e55c6"
   },
   "home_town_tag_phone": {
     "value": "Puhelin tai kannettava",
@@ -8632,5 +8644,83 @@
     "_ai": true,
     "_seeded": "2026-11-10",
     "_source": "cfb32983"
+  },
+  "home_short_title": {
+    "value": "MeshCore lyhyesti",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "cb23670b"
+  },
+  "home_short_what_title": {
+    "value": "Mikä se on?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bbff7b98"
+  },
+  "home_short_what_desc": {
+    "value": "Radiolla toimiva keskustelusovellus. Lähetät lyhyitä tekstiviestejä yhdelle ihmiselle tai kanavalle, jota kaikki voivat lukea.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8d9eba8d"
+  },
+  "home_short_what_link": {
+    "value": "Mikä MeshCore on",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "2887eb69"
+  },
+  "home_short_need_title": {
+    "value": "Mitä tarvitset?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "52c6a4f6"
+  },
+  "home_short_need_desc": {
+    "value": "Pienen radion ja ilmaisen sovelluksen puhelimeesi. Radion saa 15 eurosta alkaen, ja hyvä maksaa 25–60.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "df8ebd0e"
+  },
+  "home_short_need_link": {
+    "value": "Valitse radio",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "edfacc08"
+  },
+  "home_short_reach_title": {
+    "value": "Kenet tavoitat?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "c2b4cc4d"
+  },
+  "home_short_reach_desc": {
+    "value": "Alueesi ihmiset, joilla on myös radio. Toistimet, katoilla ja mastoissa olevat radiot, välittävät viestisi yhdeltä toiselle.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "f96f1ef8"
+  },
+  "home_short_reach_link": {
+    "value": "Etsi lähin ryhmäsi",
+    "_ai": true,
+    "_seeded": "2026-11-10",
+    "_source": "91724719"
+  },
+  "home_short_use_title": {
+    "value": "Mihin sitä käytetään?",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "b5858111"
+  },
+  "home_short_use_desc": {
+    "value": "Tilanteisiin, joissa tavallista verkkoa ei ole: vaelluksella, vesillä, tapahtumassa tai sähkökatkossa. Vain tekstiä: ei puhetta, kuvia eikä internetiä.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "ea7fd789"
+  },
+  "home_short_use_link": {
+    "value": "Mitä se voi ja ei voi tehdä",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "8adc58a7"
   }
 }
