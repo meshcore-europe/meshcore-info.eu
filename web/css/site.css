@@ -877,3 +877,12 @@ a.path-card { display: flex; flex-direction: column; gap: 6px; height: 100%; tex
 [dir="rtl"] .path-card h3::after { content: "\2190"; }
 [dir="rtl"] .path-card:hover h3::after { transform: translateX(-3px); }
 [dir="rtl"] .xhero::after { background: linear-gradient(270deg, rgba(10,14,16,.82) 0%, rgba(10,14,16,.62) 42%, rgba(10,14,16,.12) 72%), linear-gradient(0deg, rgba(10,14,16,.55) 0%, rgba(10,14,16,0) 40%), linear-gradient(180deg, rgba(10,14,16,.5) 0, rgba(10,14,16,0) 140px); }
+
+/* The home's short answers: four questions a newcomer asks first. */
+.short-grid { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1023px) { .short-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 539px) { .short-grid { grid-template-columns: 1fr; } }
+.short-grid .card { display: flex; flex-direction: column; gap: 8px; }
+.short-grid h3 { margin: 0; font-size: var(--fs-lg); }
+.short-grid p { margin: 0; line-height: 1.55; }
+.short-grid p:last-child { margin-top: auto; padding-top: 4px; }

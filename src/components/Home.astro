@@ -1,7 +1,7 @@
 ---
 // The home.
-// A film behind the floating glass header, the live strip at its foot, what the local groups share (HomeNear),
-// the street and the ways in. The live strip fills from meshcore-analyzer.eu (web/js/live-strip.js)
+// A film behind the floating glass header, the live strip at its foot, four short answers for a newcomer,
+// the street, what the local groups share (HomeNear) and the ways in. The live strip fills from meshcore-analyzer.eu (web/js/live-strip.js)
 // and stays hidden without JavaScript or when the analyzer does not answer. The film is added by web/js/hero-film.js
 // (by mode, codec and screen width); without it the hero shows the poster of the mode. Coming back to the home
 // from another page in the same visit, web/js/home-skip.js opens it at #content-start, under the film.
@@ -14,12 +14,12 @@ const home = loadData('home');
 <section class="xhero" aria-labelledby="home-title">
   <video class="xhero-video" data-hero-film muted loop playsinline preload="none" aria-hidden="true"></video>
   <div class="xhero-inner">
-    <p class="eyebrow">{t(lang, 'hero_eyebrow')}</p>
+    <p class="eyebrow">{t(lang, 'home_eyebrow')}</p>
     <h1 id="home-title">{t(lang, 'hero_title')}</h1>
     <p class="lead">{t(lang, 'hero_lead')}</p>
     <div class="row hero-actions">
       <a class="btn btn-primary" href={localize('/get-started/')}>{t(lang, 'hero_cta_start')}</a>
-      <a class="btn" href={localize('/about/')}>{t(lang, 'hero_cta_about')}</a>
+      <a class="btn" href="#content-start">{t(lang, 'hero_cta_short')}</a>
     </div>
   </div>
   <div class="credits" data-live-strip hidden>
@@ -33,9 +33,18 @@ const home = loadData('home');
 
 <div class="container home-body" id="content-start">
   <script is:inline src="/js/home-skip.js"></script>
-  <HomeNear lang={lang} news={news} localize={localize} />
+  <section class="section short" aria-labelledby="short-title">
+    <div class="section-head"><h2 id="short-title">{t(lang, 'home_short_title')}</h2></div>
+    <ul class="short-grid">
+      {[['what', '/about/', ''], ['need', '/devices/', ''], ['reach', '/community/', ''], ['use', '/about/', '#not']].map(([k, href, id]) => (
+        <li class="card"><h3>{t(lang, `home_short_${k}_title`)}</h3><p>{t(lang, `home_short_${k}_desc`)}</p><p><a href={localize(href) + id}>{t(lang, `home_short_${k}_link`)}</a></p></li>
+      ))}
+    </ul>
+  </section>
 
   <HomeTown lang={lang} localize={localize} />
+
+  <HomeNear lang={lang} news={news} localize={localize} />
 
   <section class="section" aria-labelledby="paths-title">
     <div class="section-head"><h2 id="paths-title">{t(lang, 'paths_title')}</h2></div>
