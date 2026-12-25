@@ -7,22 +7,20 @@ eyebrow: 868 MHz · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac192638'
-  seeded: '2026-12-13'
+  source_hash: '0adeb699'
+  seeded: '2026-12-25'
   fields: {title: '4ba5121d', lead: '21a9f471', description: 'fb70b834', eyebrow: '90002d20'}
-  sections: ['ac192638']
-  blocks: ['71f8d339', '6e023204', 'c12b3629']
+  sections: ['0adeb699']
+  blocks: ['240bb2bc', 'e919a4b2', 'c7fc15a2', '6e023204', 'c12b3629']
 ---
 
-Escolle aquí unha placa e despois [Comezar](/get-started/) explícache como flasheala e emparellala coa
-app. Para o teu primeiro nodo, escolle un **companion** con batería integrada. Ti lévalo
-contigo e envías mensaxes desde a app do móbil ou do portátil, por Bluetooth ou USB.
-Algúns teñen pantalla e teclado propios e funcionan por si sós. Para un
-**repetidor** (un nodo que reenvía as mensaxes, case sempre con enerxía solar), escolle unha
-placa de baixo consumo co procesador nRF52840. Un **servidor de sala** garda
-mensaxes para que a xente as poida ler máis tarde. Colle a versión de 868 MHz e conecta
-a antena antes de acendela. A [guía de antenas](/guides/antenna/)
-explica que antena, conector e cable precisa un nodo.
+Para o teu primeiro nodo, escolle un **companion** con batería integrada, na versión de 868 MHz. Despois [Primeiros pasos](/get-started/) lévate da caixa á túa primeira mensaxe.
+
+- **Companion:** o nodo que levas contigo e desde o que escribes, coa app no teléfono ou no portátil. Algúns teñen pantalla e teclado propios e funcionan por si sós.
+- **Repetidor:** un nodo que reenvía mensaxes, a miúdo con enerxía solar. Escolle unha placa de baixo consumo co procesador nRF52840.
+- **Servidor de sala:** un nodo que garda mensaxes para que a xente as poida ler máis tarde.
+
+Conecta a antena antes de acender un nodo. A [guía de antenas](/guides/antenna/) explica que antena, conector e cable fan falta.
 
 Cada placa de abaixo ten unha versión oficial de MeshCore para cada función que indica.
 Cada tarxeta enlaza coas especificacións do fabricante e amosa a data da nosa última revisión.

@@ -5,11 +5,11 @@ description: حوّل مكرّر ESP32 إلى مراقب MeshCore باستخدا
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '81677637'
-  seeded: '2026-12-21'
+  source_hash: '451324cf'
+  seeded: '2026-12-25'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
+  sections: ['14989064', '178bccdd', '311cb4be', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '3d849af8', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '07d1bd26', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 المراقب عقدة تبلّغ أيضًا بما تسمعه عبر MQTT، من خلال
@@ -22,7 +22,7 @@ Wi-Fi. يُظهر كل مراقب جزءًا إضافيًا من الشبكة ع
 {{< callout type="warning" >}}
 هذا الدليل مخصّص للبرنامج الثابت **DMC observer firmware**، وهو نسخة المراقب من
 [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore)، المبنية على
-MeshCore 1.18.0. لا يتضمن MeshCore الأصلي MQTT. كل الأوامر أدناه مأخوذة من
+MeshCore 1.19.0. لا يتضمن MeshCore الأصلي MQTT. كل الأوامر أدناه مأخوذة من
 الشيفرة المصدرية للبرنامج الثابت، من النسخة `32dd8ad` بتاريخ 19 أكتوبر 2026.
 {{< /callout >}}
 
@@ -54,9 +54,7 @@ MeshCore 1.18.0. لا يتضمن MeshCore الأصلي MQTT. كل الأوامر
 3. اضبط مكرّرك كالمعتاد: الاسم والإعداد المسبق للراديو وكلمة مرور المشرف، كما
    في [دليل المكرّر](/repeater-guide/#config).
 
-هذا البرنامج الثابت هو نسخة **dev**، ويحدّث نفسه من قناة dev
-عندما تكتب `ota update`. ما زالت قناة stable توفّر الإصدار 1.17.1، لذا ابقَ
-على dev لتتبع هذا الدليل.
+هذا البرنامج الثابت هو إصدار **dev**، ويتحدّث من قناة dev عندما تكتب `ota update`. في قناة stable الإصدار 1.19.0.1. للانتقال إليها اكتب `ota branch stable`.
 
 ## الإعدادات {#settings}
 

@@ -647,6 +647,12 @@
     "_seeded": "2026-11-02",
     "_source": "2890ece6"
   },
+  "home_live_nodes": {
+    "value": "Nodes an de leschte 7 Deeg héieren",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "0e5d5395"
+  },
   "home_live_source": {
     "value": "Zuele vu meshcore-analyzer.eu",
     "_ai": true,
@@ -3671,6 +3677,12 @@
     "_seeded": "2026-12-18",
     "_source": "6931289c"
   },
+  "project.meshcore-crypto-guide.desc": {
+    "value": "Wéi MeshCore privat Messagen, Kanäl a Repeater-Logine verschlësselt, fir Leit, déi Tools bauen: den Opbau vum Pak, d'Schlësselen a Python-Beispiller. Am Januar 2026 fir d'Firmware vun deemools geschriwwen, also kontrolléier d'Detailer mam aktuelle Quellcode.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "183be08c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "E Katalog vum MeshCore-Ökosystem: regional Netzwierker mat hiren Radio-Astellungen, Apparater, Firmware-Builds a Software. Et gëtt och 3D-dréckbar Gehäuser an eng Lëscht vu Repeater-Commanden.",
     "_ai": true,
@@ -5112,10 +5124,10 @@
     "_source": "fc015cac"
   },
   "cmd_erase_desc": {
-    "value": "Läscht de Dateiesystem vum Node, mat Astellungen an Identitéit, nëmmen iwwer serial. Benotz et fir e Factory-Reset, well du et net réckgängeg maache kanns.",
+    "value": "Läscht de Späicher vum Node, och d'Astellungen an d'Identitéit. Geet nëmmen iwwer USB. Benotz et, fir op d'Wierksastellungen zeréckzesetzen, well et kann net réckgängeg gemaach ginn.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25",
+    "_source": "12a7bc44"
   },
   "cmd_room_post_desc": {
     "value": "Publizéiert e Message am Room als de Room Server selwer. Jiddereen am Room kritt e wéi all anere Post.",
@@ -7926,10 +7938,10 @@
     "_source": "e8dc9deb"
   },
   "booklet_a_cost": {
-    "value": "Fir unzefänken, brauchs du nëmmen e Companion (sou nennt MeshCore d'Roll vum Radio um Empfängerenn). Du kriss een ab 15 Euro, an e gudden kascht meeschtens ongeféier 40. Et gëtt keng lafend Käschte wéi en Abonnement, an du muss dech net registréieren.",
+    "value": "Fir unzefänken, geet e Companion duer: de klenge Radio, mat deem s du deng Messagë schécks. Du fënns ee vu 15 Euro un, an e gudde kascht 25 bis 60. Et gëtt keng lafend Käschten, wéi en Abonnement, an du muss dech net umellen.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25",
+    "_source": "6b495f26"
   },
   "booklet_q_join": {
     "value": "Wéi maachen ech mat?",
@@ -8052,10 +8064,10 @@
     "_source": "6e8065fb"
   },
   "booklet_about": {
-    "value": "meshcore-info.eu erkläert MeshCore fir Europa, an 33 Sproochen: d'Astellungen, Uleedungen an Tools, déi déi lokal Meshes deelen. Fräiwëlleger halen d'Säit um Lafen, an Hëllef ass wëllkomm.",
+    "value": "meshcore-info.eu erkläert MeshCore fir Europa, a 34 Sproochen: d'Astellungen, d'Guiden an d'Tools, déi lokal Meshes deelen. Fräiwëlleger halen de Site um Lafen, an all Hëllef ass wëllkomm.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25",
+    "_source": "045421f9"
   },
   "meetings_strip_title": {
     "value": "Nächst 8 Wochen",
@@ -8243,6 +8255,12 @@
     "_seeded": "2026-11-04",
     "_source": "8406d032"
   },
+  "meetings_all_count": {
+    "value": "All {n} Treffen",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "b3506401"
+  },
   "meetings_next": {
     "value": "Nächst Treffen",
     "_ai": true,
@@ -8388,10 +8406,22 @@
     "_source": "65a782e4"
   },
   "meetings_add_open": {
-    "value": "Jidderee ka bei dësem Treffe matmaachen, ouni Invitatioun.",
+    "value": "Jiddereen kann op dëst Treffe kommen, ouni Invitatioun. Sech virdrun umellen ass och an der Rei.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25",
+    "_source": "7b3e4133"
+  },
+  "meetings_add_signup": {
+    "value": "Umeldungssäit, wann ee sech virdrun umelle muss",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "bac7994f"
+  },
+  "meetings_signup": {
+    "value": "Mell dech virdrun un",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "ecf5bcda"
   },
   "meetings_add_open_form": {
     "value": "Formulaire op GitHub opmaachen",
@@ -8434,6 +8464,12 @@
     "_ai": true,
     "_seeded": "2026-11-04",
     "_source": "6d65a445"
+  },
+  "meetings_add_need_signup": {
+    "value": "Setz de komplette Link op d'Umeldungssäit derbäi, dee mat https:// ufänkt.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "5df0395c"
   },
   "meetings_add_need_open": {
     "value": "Mir droen nëmmen Treffen an, bei deenen jidderee ka matmaachen.",
@@ -8634,10 +8670,16 @@
     "_source": "e6c93768"
   },
   "home_near_settings_lead": {
-    "value": "All Géigend hei ënnendrënner huet hir eege Funkastellungen. Wiel deng.",
+    "value": "All Géigend huet hir eege Radio-Astellungen. Wiel deng.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25",
+    "_source": "18bd5f86"
+  },
+  "home_near_meetings_count": {
+    "value": "{n} geplangt",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "cca28cca"
   },
   "home_near_settings_all": {
     "value": "Recommandéiert Astellungen",

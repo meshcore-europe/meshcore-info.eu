@@ -6,14 +6,14 @@ description: 'Léarscáileanna beo MeshCore, léarscáileanna clúdaigh agus ana
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6063c41f'
-  seeded: '2026-12-13'
+  source_hash: 'e0c67ce5'
+  seeded: '2026-12-25'
   fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
-  sections: ['6063c41f']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
+  sections: ['e0c67ce5']
+  blocks: ['e867bc5e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
-Feictear nód ar na léarscáileanna seo nuair a fhoilsíonn a úinéir é, nó nuair a chloiseann *breathnóir* é: nód é sin a sheolann ar aghaidh thar MQTT gach a gcloiseann sé. Mar sin, níl aon léarscáil iomlán. Taispeánann anailíseoirí an trácht a fhaigheann a gcuid breathnóirí: paicéid, bealaí agus gníomhaíocht ar chainéil. Fanann teachtaireachtaí díreacha criptithe, mar sin ní thaispeánann aon anailíseoir a bhfuil iontu.
+Bíonn nód le feiceáil ar na léarscáileanna seo nuair a fhoilsíonn an t-úinéir é nó nuair a chloiseann *breathnóir* é: nód a thuairiscíonn an méid a chloiseann sé thar an idirlíon. Mar sin níl aon léarscáil iomlán. Taispeánann anailíseoirí an trácht a fhaigheann a mbreathnóirí: paicéid, bealaí agus gníomhaíocht cainéal. Fanann teachtaireachtaí díreacha criptithe, mar sin ní thaispeánann aon anailíseoir a bhfuil iontu.
 
 Bíonn nód ar léarscáil san áit ar chuir a úinéir é, agus d'fhéadfadh an áit sin a bheith mícheart nó as dáta. Taistealaíonn teachtaireacht thuile ar roinnt bealaí ag an am céanna. Is é an bealach a fheiceann tú ar léarscáil bealach na cóipe a tháinig ar dtús; ní thaifeadtar na cinn eile.
 

@@ -5,11 +5,11 @@ description: Żid il-komunità tiegħek, apparat jew proġett, irrevedi traduzzj
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e52033e3'
-  seeded: '2026-12-13'
+  source_hash: '112aae38'
+  seeded: '2026-12-25'
   fields: {title: '97b0c61b', lead: '676d9d91', description: '3bd97cd2'}
-  sections: ['6e9d4b61', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
-  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
+  sections: ['6e9d4b61', '8f48f564', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
+  blocks: ['2f9dd6e8', '44167907', '2c974708', '889ecdf5', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
 ---
 
 Dak kollu li hemm fuq dan is-sit jinsab f'[repożitorju pubbliku ta' GitHub](https://github.com/meshcore-europe/meshcore-info.eu). Il-bidliet iż-żgħar
@@ -19,6 +19,10 @@ jiċċekkja kull bidla qabel ma tidher fuq is-sit.
 
 M'għandekx kont ta' GitHub? Għidilna fuq [Discord](https://discord.meshcore-info.eu/): grupp nieqes, fatt żbaljat jew
 traduzzjoni li tinqara b'mod stramb. Voluntier ikompli minn hemm.
+
+## Għaliex nagħmlu dan {#why}
+
+Nagħmlu meshcore-info.eu u [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) għax inħobbu t-teknoloġija: ir-radju, l-antenni u netwerk li tibnih b'idejk stess. U għax mesh li jaħdem tajjeb jgħin lil kull min jużah. Fejn ħafna repeaters ikunu qrib xulxin, in-netwerk jibqa' għaddej meta wieħed jaqa'. Għal dan hemm bżonn nies li jafu liema settings jużaw il-ġirien tagħhom, u li jistgħu jaraw x'qed jagħmel in-node tagħhom. Dan is-sit jispjegah u l-analizzatur jurih. It-tnejn huma b'xejn, mingħajr reklami, links għal ħwienet jew traċċar.
 
 ## Żid il-komunità tiegħek {#community}
 

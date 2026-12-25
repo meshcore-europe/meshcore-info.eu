@@ -5,20 +5,14 @@ description: Spusti meshcoretomqtt na Raspberry Pi alebo inom počítači a posi
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6ea21cd5'
-  seeded: '2026-12-12'
+  source_hash: 'a89b8e16'
+  seeded: '2026-12-25'
   fields: {title: 'fd2dd667', lead: 'fa0c29ce', description: 'ed719ece'}
-  sections: ['b9f2aee4', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
-  blocks: ['b9f2aee4', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
+  sections: ['cb668439', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
+  blocks: ['cb668439', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
 ---
 
-Repeater je uzol, ktorý posiela správy ďalej. Jeho prevádzku chceš mať na MQTT
-brokeri: na vlastnom pre dashboard alebo databázu, alebo na brokeri
-[MeshCore Analyzer](https://meshcore-analyzer.eu/). Alebo tvoj repeater nemá
-vlastnú Wi-Fi, ale vedľa neho stojí Raspberry Pi alebo server.
-[meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), komunitný nástroj,
-je tým mostom: posiela prevádzku z toho počítača. Tvoj repeater ďalej preposiela
-správy, lebo most iba číta to, čo repeater vypisuje do logu cez USB.
+Repeater je uzol, ktorý preposiela správy. To, čo počuje, môžeš posielať na MQTT broker, server, ktorý to prijíma: svoj vlastný, pre prehľadový panel alebo databázu, alebo ten od [MeshCore Analyzer](https://meshcore-analyzer.eu/). Funguje to aj vtedy, keď tvoj repeater nemá vlastnú Wi-Fi, ale vedľa neho je Raspberry Pi alebo server. Komunitný nástroj [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt) je most: posiela prevádzku z toho počítača. Tvoj repeater ďalej opakuje, lebo most iba číta to, čo repeater zapisuje cez USB.
 
 ## Čo potrebuješ {#need}
 

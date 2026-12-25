@@ -6,18 +6,14 @@ description: 'MeshCore karte uživo, karte pokrivenosti i analizatori paketa za 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6063c41f'
-  seeded: '2026-12-12'
+  source_hash: 'e0c67ce5'
+  seeded: '2026-12-25'
   fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
-  sections: ['6063c41f']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
+  sections: ['e0c67ce5']
+  blocks: ['e867bc5e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
-Čvor se pojavljuje na ovim kartama kada ga vlasnik objavi ili kada ga čuje
-*observer*: čvor koji ono što čuje prosljeđuje preko MQTT-a. Zato nijedna karta
-nije potpuna. Analizatori prikazuju promet koji primaju njihovi observeri: pakete,
-rute i aktivnost na kanalima. Izravne poruke ostaju šifrirane, pa nijedan analizator
-ne prikazuje njihov sadržaj.
+Čvor se pojavljuje na ovim kartama kad ga vlasnik objavi ili kad ga čuje *observer*: čvor koji preko interneta javlja što čuje. Zato nijedna karta nije potpuna. Analizatori prikazuju promet koji primaju njihovi observeri: pakete, rute i aktivnost kanala. Izravne poruke ostaju šifrirane, pa nijedan analizator ne prikazuje što u njima piše.
 
 Čvor stoji na karti ondje gdje ga je vlasnik postavio, a to mjesto može biti pogrešno ili
 zastarjelo. Flood poruka putuje kroz više putova odjednom. Ruta na karti put je

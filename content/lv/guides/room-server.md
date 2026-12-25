@@ -5,11 +5,11 @@ description: 'Iestati MeshCore room server: ieraksti programmaparatūru, iestati
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e6b089dc'
-  seeded: '2026-12-13'
+  source_hash: '1a336daa'
+  seeded: '2026-12-25'
   fields: {title: 'f009824a', lead: 'fee6ea65', description: '64bad31d'}
-  sections: ['e445de0c', 'd5a2ba81', 'a2cac539', 'd9f101ec', 'a7e43b6c', '90136e6c']
-  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '7e664843', '8d420aad', '5af18a4f', 'e0312c5c', 'ed7ec5eb', 'ab1e7d03', 'adc42fbc', 'e239d5d7', '3ecc7110', '99c60406', '65274640', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
+  sections: ['e445de0c', '7d2b6306', 'a2cac539', '78f9240f', 'a7e43b6c', '90136e6c']
+  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '1a58570e', '8d420aad', '5af18a4f', 'e0312c5c', 'ed7ec5eb', 'e8cd46fa', 'adc42fbc', 'e239d5d7', '3ecc7110', '99c60406', '65274640', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
 ---
 
 Šī lapa atbilst MeshCore programmaparatūrai 1.19.0.
@@ -21,11 +21,9 @@ piezīmēm.
 
 ## Kas jāzina vispirms {#limits}
 
-- **Ierakstus tas glabā tikai atmiņā.** Restarts vai strāvas pārtraukums tos
-  izdzēš. Pieslēdz to stabilam barošanas avotam.
-- **Tas nepārraida ziņas tālāk.** Šim nolūkam uz atsevišķas plates uzstādi
-  [retranslatoru](/repeater-guide/).
-- **Ierakstā ietilpst līdz 151 baitam**, mazliet mazāk nekā īsziņā.
+- **Ierakstus glabā tikai atmiņā.** Pārstartēšana vai strāvas pārrāvums tos izdzēš. Nodrošini tam stabilu barošanu.
+- **Pēc noklusējuma neretranslē.** Tam liec [retranslatoru](/repeater-guide/) uz atsevišķas plates.
+- **Ierakstā ietilpst līdz 151 baitam**, nedaudz mazāk nekā teksta ziņā.
 
 ## 1. Ieraksti programmaparatūru {#flash}
 
@@ -39,8 +37,7 @@ mikrokontrollera plates.
 
 ## 2. Iestati to ar USB {#setup}
 
-Atstāj plati pieslēgtu USB kabelim. Atver [seriālo konsoli](/firmware/console/)
-pārlūkā Chrome vai Edge un ievadi šīs komandas:
+Atstāj plati pie USB kabeļa. Atver [seriālo konsoli](/firmware/console/) pārlūkā Chrome, Edge vai Opera un ieraksti šīs komandas:
 
 | Ko | Komanda |
 | --- | --- |

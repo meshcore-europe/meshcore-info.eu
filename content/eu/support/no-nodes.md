@@ -5,16 +5,16 @@ description: MeshCore-k ez du nodorik edo kontakturik erakusten? Egiaztatu irrat
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'df4a3078'
-  seeded: '2026-12-13'
+  source_hash: '269e2e62'
+  seeded: '2026-12-25'
   fields: {title: 'f2065b3e', lead: 'c6cf143e', description: '9a6d88cf'}
-  sections: ['83a99ea7', 'b9e83500', '6685312e', 'e5022857', '6c90aa03', 'eb515a45']
-  blocks: ['83a99ea7', 'b94e1928', '581cdc25', 'b48d4393', 'ffb1cdc7', '2b8e3c89', '2290e84b', 'b762c6c1', '51486804', 'c545c4d1', '13154768', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
+  sections: ['83a99ea7', 'c9471222', '2697fe93', 'e7d1fd3c', '0e4e6163', 'eb515a45']
+  blocks: ['83a99ea7', '55d07a06', '581cdc25', 'b48d4393', '7b901d1b', '2b8e3c89', '7b43ed6d', 'cdf7970e', '51486804', 'c545c4d1', 'd8fb9e38', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
 ---
 
 Orri hau MeshCore firmware 1.19.0 bertsioan oinarrituta dago.
 
-## 1. Zure preseta zure eskualdearekin bat dator {#preset}
+## 1. Egiaztatu zure preseta {#preset}
 
 Bi nodok maiztasun, banda-zabalera, hedapen-faktore eta kodetze-tasa
 berak erabiltzen dituztenean bakarrik entzuten dute elkar. Horiek batera
@@ -25,7 +25,7 @@ Begiratu zure eskualdeak zer preset erabiltzen duen [zure eskualdeko ezarpenetan
 eta jarri berbera aplikazioan. Presetaren izena bakarrik ez da nahikoa: egiaztatu
 4 balioak.
 
-## 2. Iragarki bat bidali duzu {#advert}
+## 2. Bidali iragarki bat {#advert}
 
 Iragarkiaren bidez, nodo batek bere izena eta gakoa jakinarazten dizkio mesh sareari.
 Companion-ak, mezuak bidaltzeko erabiltzen duzun nodoak, aplikazioko iragarki-botoia
@@ -33,11 +33,9 @@ sakatzen duzunean bakarrik bidaltzen du iragarkia. Aukeratu flood iragarkia:
 errepikagailuek aurrera bidaltzen dute, beraz urrunago dauden nodoek zure berri izaten dute,
 eta haien erantzunak zuregana iristen dira.
 
-Errepikagailuek beren kabuz bidaltzen dute flood iragarkia, baina lehenespenez 47 orduan behin bakarrik.
-Mesh sare lasai batek hutsik eman dezake, zu sartu eta egun batez. Errepikagailu bat lehenago ikusteko,
-eskatu haren jabeari, edo zure [tokiko taldeari](/community/), iragarki bat bidaltzeko.
+Errepikagailuek beren kabuz bidaltzen dute flood iragarki bat, baina lehenespenez 47 orduro bakarrik, eta jabe batzuek desaktibatu egiten dute. Zure zerrenda hutsik egon daiteke 2 egunez sartu ondoren. Errepikagailu bat lehenago ikusteko, eskatu jabeari edo zure [tokiko taldeari](/community/) iragarki bat bidaltzeko.
 
-## 3. Errepikagailu bat irismenean dago {#reach}
+## 3. Aurkitu errepikagailu bat irismenean {#reach}
 
 Zure companion-ak ez ditu mezuak aurrera bidaltzen. Irismenean errepikagailurik ez badago,
 zuregandik gertu dauden irratiak bakarrik entzuten dituzu. Barruan, hormek irismena murrizten dute.
@@ -48,7 +46,7 @@ zuregandik gertu dauden irratiak bakarrik entzuten dituzu. Barruan, hormek irism
 - Egiaztatu antena torlojututa dagoela. Antenarik gabe bidaltzen duen irrati bat
   honda daiteke.
 
-## 4. Aplikazioak kontaktu berriak gehitzen ditu {#auto-add}
+## 4. Utzi aplikazioari kontaktu berriak gehitzen {#auto-add}
 
 Aplikazioak ezarpen bat du kontaktu berriak bere kabuz gehitzeko. Desaktibatuta badago,
 entzuten dituzun nodoak ez dira zure zerrendan agertzen. Gainera, jauzi-mugaren barruko nodoak bakarrik gehitzen ditu.

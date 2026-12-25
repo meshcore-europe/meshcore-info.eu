@@ -5,11 +5,11 @@ description: 'Nastav si MeshCore room server: nahraj firmvér, nastav predvoľbu
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e6b089dc'
-  seeded: '2026-12-12'
+  source_hash: '1a336daa'
+  seeded: '2026-12-25'
   fields: {title: 'f009824a', lead: 'fee6ea65', description: '64bad31d'}
-  sections: ['e445de0c', 'd5a2ba81', 'a2cac539', 'd9f101ec', 'a7e43b6c', '90136e6c']
-  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '7e664843', '8d420aad', '5af18a4f', 'e0312c5c', 'ed7ec5eb', 'ab1e7d03', 'adc42fbc', 'e239d5d7', '3ecc7110', '99c60406', '65274640', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
+  sections: ['e445de0c', '7d2b6306', 'a2cac539', '78f9240f', 'a7e43b6c', '90136e6c']
+  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '1a58570e', '8d420aad', '5af18a4f', 'e0312c5c', 'ed7ec5eb', 'e8cd46fa', 'adc42fbc', 'e239d5d7', '3ecc7110', '99c60406', '65274640', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
 ---
 
 Táto stránka vychádza z firmvéru MeshCore 1.19.0.
@@ -21,11 +21,9 @@ stretnutí.
 
 ## Čo vedieť vopred {#limits}
 
-- **Príspevky drží len v pamäti.** Reštart alebo výpadok prúdu ich vymaže.
-  Zapoj ho na stabilné napájanie.
-- **Neopakuje správy.** Na to si daj [repeater](/repeater-guide/) na
-  samostatnú dosku.
-- **Príspevok má najviac 151 bajtov**, o niečo menej ako SMS.
+- **Príspevky drží iba v pamäti.** Reštart alebo výpadok prúdu ich zmaže. Zabezpeč mu stabilné napájanie.
+- **Predvolene neopakuje.** Na to daj [repeater](/repeater-guide/) na samostatnú dosku.
+- **Príspevok pojme až 151 bajtov**, o niečo menej ako textová správa.
 
 ## 1. Nahraj firmvér {#flash}
 
@@ -39,8 +37,7 @@ dosku s mikrokontrolérom.
 
 ## 2. Nastav ho cez USB {#setup}
 
-Nechaj dosku pripojenú USB káblom. Otvor [sériovú konzolu](/firmware/console/)
-v Chrome alebo Edge a zadaj tieto príkazy:
+Nechaj dosku na USB kábli. Otvor [sériovú konzolu](/firmware/console/) v prehliadači Chrome, Edge alebo Opera a napíš tieto príkazy:
 
 | Čo | Príkaz |
 | --- | --- |

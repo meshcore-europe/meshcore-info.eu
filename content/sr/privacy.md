@@ -5,11 +5,11 @@ description: Šta meshcore-info.eu čuva o tebi, šta traži od drugih servera i
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '418650f5'
-  seeded: '2026-12-12'
+  source_hash: 'e9508233'
+  seeded: '2026-12-25'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '56802ec6', '98256f33', 'be4643ed', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', '363d1082', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '02f1fe2f', '875afc9c', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Šta ovaj sajt ne radi {#not}
@@ -48,12 +48,7 @@ o jeziku. Da ga ukloniš, obriši podatke sajta u pregledaču.
 
 ## Šta sajt traži od drugih servera {#requests}
 
-Početna stranica i stranica Mreža prikazuju brojke uživo sa
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu), koji vodi ista grupa
-volontera. Stranica Pronađi kanale traži od tog servera kanale za
-zemlju koju izabereš. Svaki zahtev sadrži tvoju IP adresu i ime i verziju tvog pregledača
-(user agent). Na stranici Pronađi kanale sadrži i zemlju koju si izabrao. Nijedna
-druga stranica se ne povezuje sa drugim serverom.
+Početna stranica i stranica Mreža prikazuju brojeve uživo sa [meshcore-analyzer.eu](https://meshcore-analyzer.eu), koji vodi ista grupa volontera. Nekoliko drugih stranica, kao Prvi koraci, ispod naslova prikazuje jedan red tih brojeva. Stranica Pronađi kanale od tog servera traži kanale zemlje koju izabereš. Svaki zahtev nosi tvoju IP adresu, naziv i verziju tvog pregledača (user agent) i, na stranici Pronađi kanale, izabranu zemlju. Stranica bez tih brojeva ne kontaktira nijedan drugi server.
 
 ## Šta vidi naš hosting {#host}
 
@@ -75,6 +70,10 @@ MeshCore izdanja na GitHub-u. GitHub vidi naš server, a ne tebe.
 
 Volonteri koji vode ovaj sajt ne uključuju veb analitiku kompanije Cloudflare i nemaju
 pristup logovima pojedinačnih posetilaca.
+
+## Odakle dolaze podaci {#data}
+
+Pretraga na stranici [lokalnih grupa](/community/) traži mesta u kopiji slobodnih spiskova mesta i poštanskih brojeva sa [GeoNames](https://www.geonames.org/), pod licencom [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Kopija je na ovom sajtu. Tvoja pretraga nikada ne napušta tvoj uređaj i nijedan zahtev ne ide na GeoNames.
 
 ## Linkovi ka drugim sajtovima {#links}
 

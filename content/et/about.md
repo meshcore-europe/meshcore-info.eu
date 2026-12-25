@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6097329d'
-  seeded: '2026-12-18'
+  source_hash: '12801d33'
+  seeded: '2026-12-25'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 MeshCore on tasuta tarkvara väikestele LoRa raadiotele. LoRa on raadiotehnika,
@@ -56,9 +56,9 @@ Kas raadio on sulle uus? Siin on asjad, mida inimesed MeshCore'ilt kõige sageda
 
 Mesh-võrk ei kuulu kellelegi. Iga sõlm ja iga repiiter kuulub kellelegi kogukonnast. Mesh-võrk ulatub nii kaugele kui nende repiiterid.
 
-## Sõlmede 3 liiki {#roles}
+## Sõlmede liigid {#roles}
 
-Sõlme liigi valid siis, kui laed sellele püsivara. Sinu esimene sõlm on companion.
+Sõlme liigi valid siis, kui paigaldad sellele MeshCore'i. Sinu esimene sõlm on companion. Peale allpool toodud 3 on olemas ka andurisõlm, mis mõõdab asju: vaata, [milleks inimesed seda kasutavad](#uses).
 
 **Kaasseade.** Sinu oma raadio. See ühendub sinu telefoni või sülearvuti MeshCore'i rakendusega Bluetoothi või USB kaudu; mõnel on ka oma ekraan ja klaviatuur. Rakenduses loed ja kirjutad sõnumeid. Kaasseade hoiab alles sinu kontaktid ja kanalid ning sõnumid, mis saabusid ajal, kui rakendus polnud ühendatud. Kaasseade ei edasta teiste sõnumeid.
 
@@ -77,21 +77,25 @@ mööda salvestatud teekonda ja edasi saadavad neid ainult selle teekonna repiit
 katkeb, kasutab rakendus uuesti üleujutust. Kummalgi suunal on oma teekond, nii et
 sinu sõnumid ja vastused võivad läbida erinevaid repiitereid.
 
-Vastuvõtja kinnitab iga otsesõnumi. Esimese sõnumi puhul liigub kinnitus koos teekonnaga
-ja levib üleujutusena tagasi. Pärast seda liigub see mööda teekonda tagasi.
-Sinu rakendus märgib sõnumi kohalejõudnuks alles siis, kui kinnitus sinuni jõuab.
-Seega võib teine inimene olla sõnumi juba lugenud, samal ajal kui sinu rakendus veel ootab.
-Sel juhul läks kinnitus kaduma või oli signaal tagasiteel liiga nõrk.
-
-Kuulutused ei osale marsruutimises. Repiiterid edastavad üleujutusi ja järgivad marsruute
-ka siis, kui nad pole kuulnud ühtegi kuulutust. Kuulutus või QR-kood lisab sind ainult
-kellegi kontaktide hulka. Sulle otsesõnumi saatmiseks vajab ta sinu avalikku võtit.
+Saaja kinnitab iga otsesõnumi ja sinu rakendus märgib selle siis kohaletoimetatuks. Mõnikord läheb tagasiteel kaduma ainult kinnitus. Teine inimene on sinu sõnumi juba läbi lugenud, kui sinu rakendus alles ootab.
 
 Kanalisse saadetud sõnumitel pole ühte kindlat aadressi, seega levivad need alati üleujutusena. Keegi ei kinnita neid: sa ei näe, kes sõnumi kätte sai, ja levialast väljas olev sõlm jääb sellest jäädavalt ilma. Postitusi säilitab hilisemaks ainult [room server](#roles).
 
 Repiiterid mäletavad, mida nad hiljuti edasi saatsid, ja viskavad ära koopiad,
 mis saabuvad uuesti mööda teist teed. Sõnum võib läbida kuni 64 repiiterit või 32, kui eelseadistus kasutab 2-baidiseid
 ID-sid.
+
+## Kui kaugele sõnum jõuab {#reach}
+
+Vaatlejad on sõlmed, mis teatavad kuuldust saidile [meshcore-analyzer.eu](https://meshcore-analyzer.eu/). Nende teated näitavad, kui kaugele sõnumid tegelikult jõuavad. Need arvud on seisuga 25. detsember 2026.
+
+Vaatlejad kuulsid 24 tunni jooksul umbes 590 000 erinevat paketti 38 riigist. Ainuüksi kanalis Public kirjutasid inimesed sellele eelnenud nädalal 7500 kuni 9500 sõnumit päevas.
+
+Enamik ühendusi on lühikesed. Üle poole ühendustest 2 sõlme vahel on lühemad kui 20 km ja 9 ühendust 10-st on lühemad kui 100 km. Pikim Hollandist lähtuv ühendus, mis toimib mõlemas suunas, ulatub 149 km kaugusele Saksamaale.
+
+Enamik pakette jõuab kohale mõne hüppega. Hüpe on üks samm ühest repiiterist järgmiseni. Pooled kõigist kuulutustest on kuulda 4 hüppe piires ja 9 kuulutust 10-st 8 hüppe piires.
+
+Nii jõuad oma linna ja piirkonnani ning mõnikord ka naaberriiki. Euroopa teise otsaga sa ei vestle ja see on taotluslik: [piirkonnad](/guides/settings/) hoiavad sõnumid kohalikuna, nii et eetriaega jääb lähedal olevatele inimestele.
 
 ## Krüpteerimine ja privaatsus {#encryption}
 
@@ -111,7 +115,7 @@ Teadaanded on allkirjastatud, kuid krüpteerimata. Sinu sõlme nime ja jagamise 
 
 ## 868 MHz sagedusala Euroopas {#band}
 
-Euroopas kasutab MeshCore väikest osa 868 MHz sagedusalast, mida tohib igaüks kasutada ilma litsentsita. Selle Euroopa raadioeelseadistus EU/UK (Narrow) asub sagedusel 869.618 MHz ja kasutab 62.5 kHz kanalit. See jääb 869.40-869.65 MHz alamsagedusala sisse, kus on lubatud kuni 500 mW e.r.p. Seade tohib seal saata kõige rohkem 10% ajast. Üksikasjad ja piirangud riigiti leiad [repiiteri juhendi õigusjaotisest](/repeater-guide/#legal).
+Euroopas kasutab MeshCore väikest osa 868 MHz sagedusalast, mida igaüks võib kasutada ilma loata. *Eelseadistus* on valmis komplekt raadioväärtusi. Euroopa oma, EU/UK (Narrow), kasutab sagedust 869.618 MHz ja 62.5 kHz laiust kanalit. See asub alamribas 869.40-869.65 MHz, kus on lubatud kuni 500 mW e.r.p. Seade võib seal saata kuni 10% ajast. [Repiiterijuhendi õiguslik osa](/repeater-guide/#legal) annab üksikasjad ja piirangud riikide kaupa.
 
 Kõik ühe piirkonna inimesed kasutavad sama eelseadistust, muidu ei kuule nende raadiod üksteist. Mõned riigid ja piirkonnad kasutavad varianti: sinu [kohalik rühm](/community/) teab, millist.
 
@@ -168,10 +172,3 @@ Mõned ametiasutused ehitavad või katsetavad MeshCore'i põhjal varulahendust. 
   Nad kasutavad eelkõige häälraadiot ja tekstisõnumiteks MeshCore'i teise kihina.
 
 Kas sinu lähedal olev võrk hädaolukorras toimib, seda ei tea keegi.
-
-## Kust andmed pärinevad {#data}
-
-Otsing lehel [kohalikud rühmad](/community/) leiab kohti [GeoNamesi](https://www.geonames.org/) tasuta kohanimede ja postiindeksite loendite koopiast. Loendite litsents on
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Koopia asub
-sellel saidil. Sinu otsing ei lahku kunagi su seadmest ja GeoNamesile ei lähe
-ühtegi päringut.

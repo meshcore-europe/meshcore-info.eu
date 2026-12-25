@@ -647,6 +647,12 @@
     "_seeded": "2026-11-02",
     "_source": "2890ece6"
   },
+  "home_live_nodes": {
+    "value": "nodo entzun dira azken 7 egunetan",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "0e5d5395"
+  },
   "home_live_source": {
     "value": "Zenbakien iturria: meshcore-analyzer.eu",
     "_ai": true,
@@ -3671,6 +3677,12 @@
     "_seeded": "2026-12-18",
     "_source": "6931289c"
   },
+  "project.meshcore-crypto-guide.desc": {
+    "value": "Nola zifratzen dituen MeshCore-k mezu pribatuak, kanalak eta errepikagailuetako saio-hasierak, tresnak egiten dituztenentzat: paketearen egitura, gakoak eta Python adibideak. 2026 urteko urtarrilean idatzia garai hartako firmwarerako, beraz egiaztatu xehetasunak uneko iturburu-kodean.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "183be08c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "MeshCore ekosistemaren katalogoa: eskualdeko sareak beren irrati-ezarpenekin, gailuak, firmware bertsioak eta softwarea. 3Dn inprima daitezkeen kaxak eta errepikagailu-komandoen zerrenda ere baditu.",
     "_ai": true,
@@ -5112,10 +5124,10 @@
     "_source": "fc015cac"
   },
   "cmd_erase_desc": {
-    "value": "Nodoaren fitxategi-sistema ezabatzen du, ezarpenak eta identitatea barne, seriekotik bakarrik. Erabili fabrikako berrezartzerako, ezin baituzu desegin.",
+    "value": "Nodoaren biltegia ezabatzen du, ezarpenak eta identitatea barne. USB bidez bakarrik dabil. Erabili fabrikako ezarpenetara itzultzeko, ezin baita desegin.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25",
+    "_source": "12a7bc44"
   },
   "cmd_room_post_desc": {
     "value": "Mezu bat argitaratzen du gelan, gela-zerbitzaria bera egile dela. Gelako guztiek beste edozein argitalpen bezala jasotzen dute.",
@@ -7926,10 +7938,10 @@
     "_source": "e8dc9deb"
   },
   "booklet_a_cost": {
-    "value": "Hasteko, companion bat behar duzu (MeshCore-k horrela deitzen dio jasotzen duen muturreko irratiaren rolari). 15 eurotik aurrera lor dezakezu, eta on batek 40 inguru balio du normalean. Ez dago harpidetza bezalako gastu finkorik, eta ez duzu izena eman behar.",
+    "value": "Hasteko, nahikoa duzu companion bat: zure mezuak bidaltzeko irrati txikia. 15 eurotik aurrera aurkituko duzu bat, eta on batek 25 eta 60 artean balio du. Ez dago etengabeko kosturik, harpidetzarik adibidez, eta ez duzu izena eman beharrik.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25",
+    "_source": "6b495f26"
   },
   "booklet_q_join": {
     "value": "Nola batu naiteke?",
@@ -8052,10 +8064,10 @@
     "_source": "6e8065fb"
   },
   "booklet_about": {
-    "value": "meshcore-info.eu-k MeshCore azaltzen du Europarako, 33 hizkuntzatan: tokiko mesh sareek partekatzen dituzten ezarpenak, gidak eta tresnak. Boluntarioek mantentzen dute webgunea, eta laguntza ongi etorria da.",
+    "value": "meshcore-info.eu guneak MeshCore azaltzen du Europarako, 34 hizkuntzatan: tokiko mesh sareek partekatzen dituzten ezarpenak, gidak eta tresnak. Boluntarioek mantentzen dute gunea eta laguntza oro ongi etorria da.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25",
+    "_source": "045421f9"
   },
   "meetings_strip_title": {
     "value": "Hurrengo 8 asteak",
@@ -8243,6 +8255,12 @@
     "_seeded": "2026-11-04",
     "_source": "8406d032"
   },
+  "meetings_all_count": {
+    "value": "{n} topaketa guztiak",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "b3506401"
+  },
   "meetings_next": {
     "value": "Hurrengo bilera",
     "_ai": true,
@@ -8388,10 +8406,22 @@
     "_source": "65a782e4"
   },
   "meetings_add_open": {
-    "value": "Edonor bat daiteke bilera honetara, gonbidapenik gabe.",
+    "value": "Edonor etor daiteke topaketa honetara, gonbidapenik gabe. Aurretik izena ematea ere ondo dago.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25",
+    "_source": "7b3e4133"
+  },
+  "meetings_add_signup": {
+    "value": "Izen-emate orria, lehenik izena eman behar bada",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "bac7994f"
+  },
+  "meetings_signup": {
+    "value": "Eman izena lehenik",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "ecf5bcda"
   },
   "meetings_add_open_form": {
     "value": "Ireki inprimakia GitHub-en",
@@ -8434,6 +8464,12 @@
     "_ai": true,
     "_seeded": "2026-11-04",
     "_source": "6d65a445"
+  },
+  "meetings_add_need_signup": {
+    "value": "Gehitu izen-emate orriaren esteka osoa, https:// hasierarekin.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "5df0395c"
   },
   "meetings_add_need_open": {
     "value": "Edonor bat daitekeen bilerak soilik zerrendatzen ditugu.",
@@ -8634,10 +8670,16 @@
     "_source": "e6c93768"
   },
   "home_near_settings_lead": {
-    "value": "Beheko ingurune bakoitzak bere irrati-ezarpenak ditu. Aukeratu zurea.",
+    "value": "Inguru bakoitzak bere irrati-ezarpenak ditu. Aukeratu zureak.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25",
+    "_source": "18bd5f86"
+  },
+  "home_near_meetings_count": {
+    "value": "{n} datozenak",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "cca28cca"
   },
   "home_near_settings_all": {
     "value": "Gomendatutako ezarpenak",

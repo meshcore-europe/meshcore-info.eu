@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6097329d'
-  seeded: '2026-12-18'
+  source_hash: '12801d33'
+  seeded: '2026-12-25'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 MeshCore és programari lliure per a ràdios LoRa petites. LoRa és una tècnica de ràdio
@@ -58,9 +58,9 @@ Una ràdio LoRa arriba a uns quants quilòmetres dins d'una població, i molt m�
 
 La malla no és de ningú. Cada node i cada repetidor és d'algú de la comunitat. La malla arriba fins on arriben els seus repetidors.
 
-## Els 3 tipus de node {#roles}
+## Els tipus de node {#roles}
 
-Tries quin tipus de node serà quan hi instal·les el firmware. El teu primer node és un companion.
+Tries quin tipus de node serà quan hi instal·les MeshCore. El teu primer node és un companion. A més dels 3 de sota també hi ha un node sensor, que mesura coses: mira [per a què el fa servir la gent](#uses).
 
 **Companion.** La teva pròpia ràdio. La connectes a l'app de MeshCore del mòbil o de l'ordinador per Bluetooth o USB; alguns models tenen pantalla i teclat propis. A l'app llegeixes i escrius. El companion guarda els teus contactes i canals, i també els missatges que han arribat mentre l'app no estava connectada. Un companion no retransmet missatges d'altres persones.
 
@@ -79,15 +79,7 @@ segueixen la ruta registrada, i només hi transmeten els repetidors d'aquesta ru
 falla, l'app torna a fer una inundació. Cada direcció té la seva pròpia ruta, de manera que
 els teus missatges i les respostes poden passar per repetidors diferents.
 
-El receptor confirma cada missatge directe. En un primer missatge, la
-confirmació viatja amb la ruta i torna per inundació. Després, segueix
-la ruta de tornada. La teva app marca un missatge com a arribat només quan la confirmació
-t'arriba. Per tant, potser l'altra persona ja l'ha llegit mentre la teva app encara
-espera. En aquest cas, la confirmació s'ha perdut o el senyal de tornada era massa feble.
-
-Els anuncis no tenen cap paper en l'encaminament. Els repetidors reenvien les inundacions i segueixen les rutes
-sense haver sentit cap anunci. Un anunci, o un codi QR, només t'afegeix
-als contactes d'algú. Aquesta persona necessita la teva clau pública per enviar-te un missatge directe.
+El destinatari confirma cada missatge directe i llavors la teva app el marca com a lliurat. De vegades només es perd la confirmació en el camí de tornada. L'altra persona ja ha llegit el teu missatge mentre la teva app encara espera.
 
 Els missatges a un canal no tenen una adreça única, per això sempre van per inundació. Ningú
 no els confirma: no veus qui n'ha rebut un, i un node fora d'abast el perd
@@ -96,6 +88,18 @@ per sempre. Només un [room server](#roles) guarda les publicacions per a més t
 Els repetidors recorden el que han retransmès fa poc i descarten les còpies
 que tornen a arribar per una altra ruta. Un missatge pot travessar fins a 64 repetidors, o 32 si el preset fa servir
 identificadors de 2 bytes.
+
+## Fins on arriba un missatge {#reach}
+
+Els observadors són nodes que informen del que senten a [meshcore-analyzer.eu](https://meshcore-analyzer.eu/). Els seus informes mostren fins on arriben els missatges a la pràctica. Aquestes xifres són del 25 de desembre de 2026.
+
+Els observadors van sentir uns 590.000 paquets diferents en 24 hores, de 38 països. Només al canal Public, la gent va escriure entre 7.500 i 9.500 missatges al dia durant la setmana anterior.
+
+La majoria d'enllaços són curts. Més de la meitat dels enllaços entre 2 nodes fan menys de 20 km, i 9 de cada 10 fan menys de 100 km. L'enllaç més llarg des dels Països Baixos que funciona en tots dos sentits arriba a 149 km, fins a Alemanya.
+
+La majoria de paquets arriben després d'uns quants salts. Un salt és un pas d'un repetidor al següent. La meitat de tots els anuncis se senten dins de 4 salts, i 9 de cada 10 dins de 8.
+
+Així arribes a la teva ciutat i a la teva regió, i de vegades al país del costat. No xateges amb l'altra punta d'Europa, i això és volgut: les [regions](/guides/settings/) mantenen els missatges locals, cosa que deixa temps d'emissió per a la gent de prop.
 
 ## Xifratge i privadesa {#encryption}
 
@@ -115,7 +119,7 @@ Els anuncis van signats, però no xifrats. Tothom qui estigui a l'abast veu el n
 
 ## La banda de 868 MHz a Europa {#band}
 
-A Europa, MeshCore fa servir una petita part de la banda de 868 MHz, que tothom pot utilitzar sense llicència. El seu preajust de ràdio europeu, EU/UK (Narrow), és a 869.618 MHz, en un canal de 62.5 kHz. Aquesta freqüència és dins de la subbanda de 869.40-869.65 MHz, que permet fins a 500 mW e.r.p. Un dispositiu hi pot emetre com a màxim el 10% del temps. A la [secció legal de la guia del repetidor](/repeater-guide/#legal) trobaràs els detalls i els límits per país.
+A Europa, MeshCore fa servir una petita part de la banda de 868 MHz, que tothom pot utilitzar sense llicència. Un *preset* és un conjunt de valors de ràdio ja preparat. L'europeu, EU/UK (Narrow), fa servir 869.618 MHz amb un canal de 62.5 kHz. És dins la subbanda 869.40-869.65 MHz, que permet fins a 500 mW e.r.p. Allà un dispositiu pot transmetre com a màxim un 10% del temps. La [part legal de la guia de repetidors](/repeater-guide/#legal) dona els detalls i els límits per país.
 
 Tothom d'una mateixa zona fa servir el mateix preajust; si no, les ràdios no es poden sentir entre elles. Alguns països i regions fan servir una variant: el teu [grup local](/community/) sap quina.
 
@@ -172,12 +176,3 @@ Algunes autoritats estan construint o provant un sistema de reserva basat en Mes
   Primer fan servir la ràdio de veu i, com a segona capa per al text, MeshCore.
 
 Ningú sap si la malla del teu voltant funciona en una emergència.
-
-## D'on surten les dades {#data}
-
-La cerca de la pàgina de [grups locals](/community/) busca llocs en una còpia de
-les llistes gratuïtes de llocs i codis postals de [GeoNames](https://www.geonames.org/),
-amb llicència
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). La còpia es troba en
-aquest lloc web. La teva cerca no surt mai del teu dispositiu i no s'envia cap
-petició a GeoNames.

@@ -5,11 +5,11 @@ description: Sporočila v MeshCore ne prispejo? Preveri stike na obeh straneh, r
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b9c60bca'
-  seeded: '2026-12-12'
+  source_hash: '8c894a90'
+  seeded: '2026-12-25'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '9557c96c', 'bf9df677']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', '5e02c996', '2aac749f', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', 'f9cb8da3', '3526eddc', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 Ta stran velja za vdelano programsko opremo MeshCore 1.19.0. Najprej preveri,
@@ -43,16 +43,9 @@ poplavljanjem in najde novo pot.
 
 ## Sporočilo v kanalu ne prispe {#channel}
 
-**Uporabljata isti kanal.** Kanal sestavljata ime in ključ. Pri kanalu s
-ključnikom, na primer `#nl`, ključ izhaja iz imena. Isto ime torej da isti
-kanal. Preveri črkovanje, skupaj z `#`. Pri zasebnem kanalu potrebujeta oba
-isti ključ. Na strani [Poišči kanale](/guides/channels/) najdeš kanale, ki se
-slišijo v tvoji državi, skupaj z njihovimi ključi.
+**Preveri, ali je kanal na obeh vozliščih enak.** Kanal je ime in ključ. Pri kanalu z lojtro, kot je `#nl`, ključ izhaja iz imena, zato isto ime da isti kanal. Preveri zapis, skupaj z `#`. Pri zasebnem kanalu potrebuje vsak od obeh isti ključ. [Poišči kanale](/guides/channels/) kaže kanale, slišane v tvoji državi, z njihovimi ključi.
 
-**Repetitorji okoli tebe imajo regijo kanala.** Sporočilo v kanalu vedno
-potuje s poplavljanjem. Če nosi regijo, ga repetitor brez te regije ne
-posreduje, tako kot pri prvem neposrednem sporočilu zgoraj. Brez regije gre
-naprej, razen če repetitor takšna sporočila blokira.
+**Preveri regijo kanala.** Sporočilo v kanalu gre vedno ven kot flood. Ko nosi regijo, ga repetitor, ki te regije nima, ne posreduje, enako kot prvo neposredno sporočilo zgoraj. Brez regije gre skozi, razen če repetitor taka sporočila blokira.
 
 ## Tvoje sporočilo ne pride ven {#reach}
 
@@ -75,16 +68,9 @@ vozlišča, poročajo o antenah, prodanih za 868 MHz, ki so narejene za 915 MHz.
 Glej [vodnik o antenah](/guides/antenna/).
 [Izsledi pot](/support/reach-repeater/#ping) in poglej, kateri skok je šibak.
 
-**Tvoja sporočila ne nosijo regije.** Nov companion nima nastavljene regije.
-Mnoga območja nastavijo svoje repetitorje tako, da sporočilo brez regije
-zavržejo, takoj ali po določenem številu skokov. Tvoje vozlišče prejetih
-sporočil ne filtrira po regiji, zato druge še vedno bereš. Vprašaj svojo
-[lokalno skupino](/community/), katero regijo nastaviti.
+**Preveri, ali tvoja sporočila nosijo regijo.** Nov companion nima nastavljene regije. Na mnogih območjih repetitorji sporočilo brez regije zavržejo, takoj ali po nekaj skokih. Tvoje vozlišče prejetega ne filtrira po regiji, zato druge še naprej bereš. Vprašaj svojo [lokalno skupino](/community/), katero regijo nastaviti.
 
-**Nastavil si daljše zgoščene vrednosti poti.** Repetitorji z vdelano
-programsko opremo 1.13 ali starejšo zavržejo sporočila z zgoščeno vrednostjo
-poti, dolgo 2 ali 3 bajte. V eksperimentalnih nastavitvah aplikacije jo
-vrni na 1 bajt in pošlji znova.
+**Preveri velikost zgoščene vrednosti poti.** Repetitorji z vdelano programsko opremo 1.13 ali starejšo zavržejo sporočila z zgoščeno vrednostjo poti velikosti 2 ali 3 bajte. V eksperimentalnih nastavitvah aplikacije jo nastavi nazaj na 1 bajt in pošlji znova.
 
 **Aplikacija na Heltec V4 kaže 10 dBm.** To je pravilno, zato vrednosti ne
 zvišuj: ojačevalnik na plošči jo poveča na približno 22 dBm.

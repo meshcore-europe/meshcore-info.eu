@@ -5,11 +5,11 @@ description: 'Postavi MeshCore room server: flashaj ga, namjesti preset, ime i l
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e6b089dc'
-  seeded: '2026-12-13'
+  source_hash: '1a336daa'
+  seeded: '2026-12-25'
   fields: {title: 'f009824a', lead: 'fee6ea65', description: '64bad31d'}
-  sections: ['e445de0c', 'd5a2ba81', 'a2cac539', 'd9f101ec', 'a7e43b6c', '90136e6c']
-  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '7e664843', '8d420aad', '5af18a4f', 'e0312c5c', 'ed7ec5eb', 'ab1e7d03', 'adc42fbc', 'e239d5d7', '3ecc7110', '99c60406', '65274640', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
+  sections: ['e445de0c', '7d2b6306', 'a2cac539', '78f9240f', 'a7e43b6c', '90136e6c']
+  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '1a58570e', '8d420aad', '5af18a4f', 'e0312c5c', 'ed7ec5eb', 'e8cd46fa', 'adc42fbc', 'e239d5d7', '3ecc7110', '99c60406', '65274640', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
 ---
 
 Ova stranica opisuje MeshCore firmware 1.19.0.
@@ -20,11 +20,9 @@ zadnje 32. Lokalna grupa ga koristi za obavijesti i bilješke sa sastanaka.
 
 ## Što trebaš znati unaprijed {#limits}
 
-- **Objave čuva samo u memoriji.** Ponovno pokretanje ili nestanak struje ih
-  briše. Spoji ga na stabilno napajanje.
-- **Ne prosljeđuje poruke.** Za to postavi [repetitor](/repeater-guide/) na
-  zasebnu pločicu.
-- **Objava može imati najviše 151 bajt**, nešto manje od SMS poruke.
+- **Objave čuva samo u memoriji.** Ponovno pokretanje ili nestanak struje briše ih. Daj mu stabilno napajanje.
+- **Prema zadanim postavkama ne ponavlja.** Za to stavi [repetitor](/repeater-guide/) na zasebnu pločicu.
+- **Objava može imati do 151 bajt**, nešto manje od tekstne poruke.
 
 ## 1. Flashaj ga {#flash}
 
@@ -38,8 +36,7 @@ pločicu s mikrokontrolerom.
 
 ## 2. Postavi ga preko USB-a {#setup}
 
-Ostavi pločicu spojenu USB kabelom. Otvori [serijsku konzolu](/firmware/console/)
-u Chromeu ili Edgeu i upiši ove naredbe:
+Ostavi pločicu na USB kabelu. Otvori [serijsku konzolu](/firmware/console/) u pregledniku Chrome, Edge ili Opera i upiši ove naredbe:
 
 | Što | Naredba |
 | --- | --- |

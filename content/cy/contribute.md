@@ -5,11 +5,11 @@ description: Ychwanega dy gymuned, dyfais neu brosiect, adolyga gyfieithiad, neu
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e52033e3'
-  seeded: '2026-12-13'
+  source_hash: '112aae38'
+  seeded: '2026-12-25'
   fields: {title: '97b0c61b', lead: '676d9d91', description: '3bd97cd2'}
-  sections: ['6e9d4b61', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
-  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
+  sections: ['6e9d4b61', '8f48f564', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
+  blocks: ['2f9dd6e8', '44167907', '2c974708', '889ecdf5', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
 ---
 
 Mae popeth ar y wefan hon mewn
@@ -21,6 +21,10 @@ cynhaliwr yn gwirio pob newid cyn iddo fynd yn fyw.
 Dim cyfrif GitHub? Dywed wrthon ni ar [Discord](https://discord.meshcore-info.eu/): grŵp
 sydd ar goll, ffaith anghywir neu gyfieithiad sy'n swnio'n od. Bydd gwirfoddolwr
 yn bwrw ymlaen â'r mater wedyn.
+
+## Pam rydyn ni'n gwneud hyn {#why}
+
+Rydyn ni'n gwneud meshcore-info.eu a [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) am ein bod ni'n hoffi'r dechnoleg: radio, antenâu a rhwydwaith rwyt ti'n ei adeiladu â dy ddwylo dy hun. Ac am fod mesh sy'n gweithio'n dda yn helpu pawb sy'n ei ddefnyddio. Lle mae llawer o ailadroddyddion yn agos at ei gilydd, mae'r rhwydwaith yn dal i fynd pan fydd un yn methu. Mae hynny'n gofyn am bobl sy'n gwybod pa osodiadau mae eu cymdogion yn eu defnyddio ac sy'n gallu gweld beth mae eu nod yn ei wneud. Mae'r wefan hon yn ei esbonio ac mae'r dadansoddwr yn ei ddangos. Mae'r ddau am ddim, heb hysbysebion, dolenni siop na thracio.
 
 ## Ychwanega dy gymuned {#community}
 

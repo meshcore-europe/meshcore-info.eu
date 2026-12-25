@@ -6,11 +6,11 @@ description: Rhagosodiad radio MeshCore fesul ardal yn Ewrop, ei rhanbarthau, a'
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7fbb62e6'
-  seeded: '2026-12-18'
+  source_hash: 'f36679de'
+  seeded: '2026-12-25'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', '415afa89', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['c2f5f2aa', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '6b30cb6e', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Mae pob ardal isod yn defnyddio ei rhagosodiad radio ei hun, neu'n newid rhai o
@@ -24,6 +24,8 @@ Mae'r [canllaw ailadroddydd](/repeater-guide/#config) yn dangos sut i gyrraedd l
 dy ailadroddydd. Yn y [consol cyfresol](/firmware/console/) ar y wefan hon, rwyt ti'n
 teipio gorchmynion dy hun. O dan bob ardal, gelli di hefyd anfon ei gosodiadau dros USB,
 a gweld y [terfynau cyfreithiol](/repeater-guide/#legal) ar 868 MHz.
+
+**Dim ond companion sydd gen ti?** Yna mae angen 2 beth arnat ti o'r dudalen hon: y rhagosodiad ar gyfer dy ardal a'i rhanbarth, os yw'n defnyddio un. Mae'r gweddill ar gyfer pobl sy'n rhedeg ailadroddydd.
 
 ## Cadw'r traffig yn isel {#traffic}
 

@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6097329d'
-  seeded: '2026-12-18'
+  source_hash: '12801d33'
+  seeded: '2026-12-25'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 MeshCore huwa software b'xejn għal radjijiet LoRa żgħar. LoRa hija teknika tar-radju
@@ -56,9 +56,9 @@ Radju LoRa wieħed jilħaq ftit kilometri f'belt, u ħafna iktar minn fuq għolj
 
 Il-mesh mhu ta' ħadd. Kull node u kull repeater huma ta' xi ħadd fil-komunità. Il-mesh jasal sa fejn jaslu r-repeaters tagħhom.
 
-## It-3 tipi ta' node {#roles}
+## It-tipi ta' nodes {#roles}
 
-Tagħżel x'tip ta' node se jkun meta tagħmillu flash. L-ewwel node tiegħek huwa companion.
+Tagħżel x'tip ta' node se jkun meta tinstalla MeshCore fuqu. L-ewwel node tiegħek huwa companion. Minbarra t-3 t'hawn taħt hemm ukoll node sensor, li jkejjel l-affarijiet: ara [għal xiex jużawh in-nies](#uses).
 
 **Companion.** Ir-radju tiegħek stess. Tqabbdu mal-app MeshCore fuq il-mowbajl jew il-laptop tiegħek b'Bluetooth jew USB; xi wħud għandhom l-iskrin u t-tastiera tagħhom. Fl-app taqra u tikteb. Il-companion iżomm il-kuntatti u l-kanali tiegħek, u l-messaġġi li waslu meta l-app ma kinitx imqabbda. Companion ma jgħaddix messaġġi għal ħaddieħor.
 
@@ -78,16 +78,7 @@ li jinsabu fuqha. Meta r-rotta tinqata', l-app terġa' tagħmel flood. Kull
 direzzjoni għandha r-rotta tagħha, għalhekk il-messaġġi tiegħek u t-tweġibiet
 jistgħu jgħaddu minn repeaters differenti.
 
-Min jirċievi jikkonferma kull messaġġ dirett. Fl-ewwel messaġġ, il-konferma
-ġġorr ir-rotta magħha u tiġi lura bi flood. Wara dan, issegwi r-rotta lura.
-L-app tiegħek turi li messaġġ wasal biss meta l-konferma tilħqek.
-Għalhekk il-persuna l-oħra setgħet qrat il-messaġġ waqt li l-app tiegħek għadha tistenna.
-F'dak il-każ, il-konferma ntilfet, jew is-sinjal lura kien dgħajjef wisq.
-
-L-adverts ma għandhom l-ebda rwol fir-routing. Ir-repeaters jgħaddu l-floods
-u jsegwu r-rotot mingħajr ma jkunu semgħu advert wieħed. Advert, jew kodiċi
-QR, iżidek biss mal-kuntatti ta' xi ħadd. Dak għandu bżonn iċ-ċavetta pubblika
-tiegħek biex jibgħatlek messaġġ dirett.
+Min jirċievi jikkonferma kull messaġġ dirett, u l-app tiegħek imbagħad timmarkah bħala kkonsenjat. Xi drabi tintilef biss il-konferma fit-triq lura. Il-persuna l-oħra diġà qrat il-messaġġ tiegħek waqt li l-app tiegħek għadha tistenna.
 
 Il-messaġġi f'kanal m'għandhomx indirizz wieħed, għalhekk dejjem jagħmlu flood. Ħadd
 ma jikkonfermahom: ma tarax min irċevih, u node li jkun barra l-medda jitilfu
@@ -95,6 +86,18 @@ għal dejjem. [Room server](#roles) biss iżomm il-messaġġi għal aktar tard.
 
 Ir-repeaters jiftakru x'għaddew dan l-aħħar u jarmu l-kopji li jerġgħu jaslu minn rotta oħra.
 Messaġġ jista' jgħaddi minn sa 64 repeater, jew 32 fejn il-preset juża IDs ta' 2 bytes.
+
+## Kemm jasal 'il bogħod messaġġ {#reach}
+
+L-observers huma nodes li jirrappurtaw dak li jisimgħu lil [meshcore-analyzer.eu](https://meshcore-analyzer.eu/). Ir-rapporti tagħhom juru kemm jaslu 'l bogħod il-messaġġi fil-prattika. Dawn in-numri huma tal-25 ta' Diċembru 2026.
+
+L-observers semgħu madwar 590,000 pakkett differenti f'24 siegħa, minn 38 pajjiż. Fil-kanal Public biss, in-nies kitbu bejn 7,500 u 9,500 messaġġ kuljum fil-ġimgħa ta' qabel.
+
+Il-biċċa l-kbira tal-links huma qosra. Aktar minn nofs il-links bejn 2 nodes huma iqsar minn 20 km, u 9 minn kull 10 huma iqsar minn 100 km. L-itwal link min-Netherlands li jaħdem fiż-żewġ direzzjonijiet jilħaq 149 km, sal-Ġermanja.
+
+Il-biċċa l-kbira tal-pakketti jaslu wara ftit hops. Hop huwa pass wieħed minn repeater għal ieħor. Nofs l-adverts kollha jinstemgħu fi żmien 4 hops, u 9 minn kull 10 fi żmien 8.
+
+Mela tilħaq il-belt tiegħek u r-reġjun tiegħek, u xi drabi l-pajjiż ġar. Ma titkellimx man-naħa l-oħra tal-Ewropa, u dan huwa apposta: ir-[reġjuni](/guides/settings/) iżommu l-messaġġi lokali, u hekk jibqa' ħin fl-arja għan-nies fil-qrib.
 
 ## Kriptaġġ u privatezza {#encryption}
 
@@ -114,7 +117,7 @@ L-adverts huma ffirmati imma mhux kriptati. L-isem tan-node tiegħek, u l-pożiz
 
 ## Il-banda ta' 868 MHz fl-Ewropa {#band}
 
-Fl-Ewropa, MeshCore juża parti żgħira mill-banda ta' 868 MHz, li kulħadd jista' jużaha mingħajr liċenzja. Il-preset Ewropew tar-radju tiegħu, EU/UK (Narrow), jinsab fuq 869.618 MHz, b'kanal ta' 62.5 kHz. Dan jaqa' ġewwa s-sub-banda 869.40-869.65 MHz, li tippermetti sa 500 mW e.r.p. Apparat jista' jibgħat hemm għal mhux aktar minn 10% tal-ħin. It-[taqsima legali tal-gwida tar-repeater](/repeater-guide/#legal) fiha d-dettalji u l-limiti għal kull pajjiż.
+Fl-Ewropa MeshCore juża parti żgħira mill-banda ta' 868 MHz, li kulħadd jista' juża mingħajr liċenzja. *Preset* huwa sett lest ta' valuri tar-radju. Dak Ewropew, EU/UK (Narrow), juża 869.618 MHz b'kanal ta' 62.5 kHz. Jinsab fis-sottobanda 869.40-869.65 MHz, li tippermetti sa 500 mW e.r.p. Apparat jista' jittrasmetti hemm mhux aktar minn 10% tal-ħin. Il-[parti legali tal-gwida tar-repeaters](/repeater-guide/#legal) fiha d-dettalji u l-limiti għal kull pajjiż.
 
 Kulħadd f'żona juża l-istess preset, inkella r-radjijiet tagħhom ma jisimgħux lil xulxin. Xi pajjiżi u reġjuni jużaw varjant: il-[grupp lokali tiegħek](/community/) jaf liema.
 
@@ -172,12 +175,3 @@ dawn l-eżempji f'Novembru 2026.
   L-ewwel jużaw ir-radju tal-vuċi, imbagħad MeshCore bħala t-tieni saff għat-test.
 
 Jekk il-mesh ta' madwarek jaħdimx f'emerġenza, ħadd ma jaf.
-
-## Minn fejn tiġi d-data {#data}
-
-It-tfittxija fil-paġna tal-[gruppi lokali](/community/) tfittex il-postijiet f'kopja
-tal-listi b'xejn tal-postijiet u tal-kodiċijiet postali ta' [GeoNames](https://www.geonames.org/),
-taħt il-liċenzja
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Il-kopja tinsab fuq
-dan is-sit. It-tfittxija tiegħek qatt ma toħroġ mill-apparat tiegħek, u l-ebda talba ma tasal għand
-GeoNames.

@@ -1,61 +1,56 @@
 ---
 title: Dechrau arni
-lead: O fwrdd newydd i'th neges gyntaf ar y mesh. Mae angen bwrdd LoRa arnat ti, cyfrifiadur gyda Chrome neu Edge, a ffôn neu liniadur ar gyfer yr ap.
-description: Fflachia MeshCore o'th borwr, para'r ap, dewisa'r rhagosodiad radio sy'n cael ei ddefnyddio yn dy ardal, anfona dy neges gyntaf ac ymuna â'th sianel leol.
+lead: O radio newydd i dy neges gyntaf ar y mesh. Mae angen radio LoRa bach arnat ti, cyfrifiadur i osod MeshCore ar y radio, a ffôn neu liniadur ar gyfer yr ap.
+description: Gosoda MeshCore ar dy radio o'r porwr, para'r ap, gosoda'r rhagosodiad radio a'r rhanbarth mae dy ardal yn eu defnyddio, ac anfona dy neges gyntaf.
 eyebrow: 6 cham · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '13b8196a'
-  seeded: '2026-12-13'
-  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '5e491269'}
-  sections: ['184d22f8', 'c5d171d2', 'df7a1665', '9031b58d', 'cb5fb72e', 'a1cf8b26', 'b5081d3f', '1890977a']
-  blocks: ['184d22f8', '2a70a7ed', '6f8e6f5f', '16c11d47', '4b1b3466', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', '83302cd7', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '2d51322a', 'f25b16fa', '7c893ae2', '7f5927b4', '237d5276', '39a142cf', 'a786620c', '216897fa', 'c28003fc', 'a9755900', 'f081b357']
+  source_hash: 'eed24d33'
+  seeded: '2026-12-25'
+  fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
+  sections: ['3d3ab557', '3e861e21', '70322ca0', 'dd3db57f', 'e58586cd', '942aa569', 'ee057d85', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', 'f4d94ceb', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', 'a3b346f1', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
-Mae'r camau hyn yn dilyn cadarnwedd MeshCore 1.19.0 a'r offer swyddogol fel yr oedden nhw
-ym mis Hydref 2026. Gall enwau'r dewislenni yn yr ap amrywio ychydig rhwng fersiynau.
+Mae'r camau hyn yn dilyn cadarnwedd MeshCore 1.19.0. Gall enwau'r dewislenni yn yr ap amrywio ychydig rhwng fersiynau.
 
-## 1. Dewis dyfais {#device}
+Mae'r geiriau hyn yn dod yn ôl ym mhob cam:
 
-Mae unrhyw fwrdd ar y [dudalen dyfeisiau](/devices/) sy'n rhestru companion yn
-gweithio. Ar gyfer dy nod cyntaf, dewisa *companion*: y radio rwyt ti'n anfon
-negeseuon ohono. Para fe â dy ffôn neu dy liniadur dros Bluetooth neu USB, neu
-dewisa un â'i sgrin a'i fysellfwrdd ei hun sy'n gweithio ar ei ben ei hun.
+- Y **bwrdd** yw'r radio LoRa bach rwyt ti'n ei brynu. Mae LoRa yn cario negeseuon byr ymhell gydag ychydig o ynni.
+- Y **gadarnwedd** yw'r feddalwedd ar y bwrdd. Ystyr **fflachio** yw ei gosod yno.
+- Bwrdd sy'n rhedeg MeshCore yw **nod**. Mae dy un di'n dod yn **companion**: y nod rwyt ti'n ysgrifennu ohono.
+- Nod sy'n anfon negeseuon pobl eraill ymlaen yw **ailadroddydd**.
 
-Pryna'r fersiwn 868 MHz. Mae'r antena sy'n dod gyda'r ddyfais yn gwneud y tro;
-mae'r [canllaw antenâu](/guides/antenna/) yn dangos sut i wirio un.
+## 1. Dewisa fwrdd {#device}
 
-Ydy dy fwrdd yn rhedeg Meshtastic nawr? Mae fflachio MeshCore yn cymryd ei le, a
-does dim modd i'r ddau siarad â'i gilydd.
+Dewisa fwrdd o'r [dudalen dyfeisiau](/devices/) sy'n rhestru companion. Rwyt ti'n ei baru â dy ffôn neu dy liniadur dros Bluetooth neu USB. Mae gan rai byrddau eu sgrin a'u bysellfwrdd eu hunain ac maen nhw'n gweithio heb ffôn.
+
+Cymer y fersiwn 868 MHz. Mae'r antena yn y blwch yn gwneud y tro.
+
+Ydy dy fwrdd yn rhedeg Meshtastic nawr? Mae MeshCore yn cymryd ei le, a does dim modd i'r 2 hyn siarad â'i gilydd.
 
 {{< callout type="warning" >}}
 Cysyllta'r antena cyn i ti droi'r radio ymlaen. Gall radio LoRa sy'n trawsyrru
 heb antena niweidio ei sglodyn ei hun.
 {{< /callout >}}
 
-## 2. Fflachio'r gadarnwedd {#flash}
+## 2. Gosoda MeshCore arno {#flash}
 
-1. Cysyllta'r ddyfais â dy gyfrifiadur gyda chebl data USB.
-2. Agor y fflachiwr gwe yn [flasher.meshcore.io](https://flasher.meshcore.io)
-   yn Chrome neu Edge. Mae'n defnyddio Web Serial, a does gan borwyr eraill mo hwnnw.
-3. Dewisa dy ddyfais, yna'r gadarnwedd **Companion** ar gyfer **Bluetooth** (neu
-   USB, os mai dim ond gyda chebl cyfrifiadur y byddi di'n ei defnyddio).
-4. Fflachia. Mae rhai byrddau'n mynd i'r modd diweddaru yn gyntaf; mae'r
-   fflachiwr yn dweud wrthot ti sut.
+1. Cysyllta'r bwrdd â dy gyfrifiadur gyda chebl data USB. Dim ond gwefru mae rhai ceblau, ac wedyn dydy'r cyfrifiadur ddim yn gweld y bwrdd.
+2. Agor y [fflachiwr](/firmware/flasher/) yn Chrome, Edge neu Opera.
+3. Dewisa dy fwrdd a **Cydymaith, Bluetooth** fel rôl. Dewisa **Cydymaith, USB** os mai dim ond gyda chebl y byddi di'n ei ddefnyddio.
+4. Dewisa **Gosodiad newydd** ar gyfer bwrdd newydd a phwysa **Cysyllta a fflachia**. Ar rai byrddau rwyt ti'n copïo ffeil i'r bwrdd yn lle hynny; mae'r dudalen yn dangos sut.
 
-Dim ond wrth ddechrau o'r newydd y dylet ti ddefnyddio *erase*: mae dileu yn cael
-gwared ar hunaniaeth y ddyfais a dy gysylltiadau. I ddiweddaru wedyn, fflachia
-heb ddileu. I gadw dy hunaniaeth drwy'r dileu, allforia allwedd breifat dy
-companion o'r ap yn gyntaf a'i mewnforio wedyn.
+Dewisa **Diweddariad** pan fyddi di'n gosod fersiwn newydd yn nes ymlaen. Mae'n cadw dy gysylltiadau a dy allwedd, sef sut mae eraill yn adnabod dy nod. Mae gosodiad newydd yn dileu'r ddau.
+
+Ydy e'n stopio hanner ffordd? Edrycha ar [dydy'r fflachiwr gwe ddim yn gweithio](/support/flasher/).
 
 ## 3. Gosod yr ap {#app}
 
-Mae ap swyddogol MeshCore ar gael ar gyfer Android, iOS, Windows a macOS;
-mae [meshcore.io](https://meshcore.io) yn rhoi dolen i bob fersiwn. Mae ap gwe
-hefyd ar [app.meshcore.nz](https://app.meshcore.nz), ac mae'n rhedeg yn Chrome neu
-Edge ar gyfrifiadur. Mae [apiau MeshCore](/apps/) yn rhestru pob fersiwn a faint
-mae'n ei gostio.
+Mae ap swyddogol MeshCore yn rhedeg ar Android, iOS, Windows, macOS a Linux. Mae [Apiau MeshCore](/apps/) yn rhoi dolen i bob fersiwn ac yn dweud faint mae'n ei gostio. Ar gyfrifiadur gelli di hefyd ddefnyddio [app.meshcore.nz](https://app.meshcore.nz) yn Chrome neu Edge, gyda chebl USB.
+
+Rydyn ni hefyd yn hoffi [KiekR](https://kiekr.app/), ap negeseuon ar gyfer dy ffôn sydd hefyd yn mapio'r signal. Mae mewn beta. Mae'r camau isod yn dilyn yr ap swyddogol.
 
 ## 4. Paru dy nod {#pair}
 
@@ -65,94 +60,37 @@ ap yn gofyn am PIN:
 - mae nod **gyda** sgrin yn dangos PIN; teipia hwnnw;
 - mae nod **heb** sgrin yn defnyddio `123456`.
 
-Os yw'r paru'n methu, tynna'r ddyfais o osodiadau Bluetooth dy ffôn a rho gynnig
-arall arni. Yna rho enw i dy nod. Mae pobl eraill yn gweld yr enw hwn, felly
-paid â defnyddio dy enw llawn na dy gyfeiriad oni bai dy fod ti eisiau.
+Wedyn rho enw i dy nod. Mae pawb ar y mesh yn gallu ei weld, felly paid â rhoi dy enw llawn a dy gyfeiriad os nad wyt ti am eu rhannu.
 
-## 5. Dewis rhagosodiad radio dy ardal {#preset}
+## 5. Gosoda'r rhagosodiad a'r rhanbarth ar gyfer dy ardal {#preset}
 
-Mae pob radio mewn ardal yn defnyddio'r un amledd a'r un gosodiadau, neu allan
-nhw ddim clywed ei gilydd. Yng ngosodiadau radio'r ap, dewisa'r rhagosodiad mae
-dy ardal yn ei ddefnyddio. Y tu allan i'r ardaloedd isod, mae Ewrop yn
-defnyddio **EU/UK (Narrow)**. Mae gan yr Iseldiroedd, Tsiecia, Hwngari,
-Slofacia, Portiwgal a'r Swistir eu rhagosodiad eu hunain, ac mae amrywiad gan
-Limburg yn yr Iseldiroedd:
+**Mae'r rhagosodiad yn orfodol.** Mae'n gosod yr amledd a 3 gwerth radio arall. Gyda gwerthoedd gwahanol i'r nodau o dy gwmpas, dwyt ti'n clywed dim. Yng ngosodiadau radio'r ap, dewisa'r rhagosodiad mae dy ardal yn ei ddefnyddio:
 
 {{< presets >}}
 
-Dydy dy ddyfais ddim yn cynnig rhagosodiad dy ardal? Rho'r 4 gwerth o'r tabl â
-llaw yng ngosodiadau radio'r ap: amledd, lled band, ffactor taenu a chyfradd
-godio. Dydy nod â gwerthoedd eraill ddim yn clywed y mesh.
+Dydy dy wlad ddim yn y tabl? Yna defnyddia **EU/UK (Narrow)**. Dydy dy ragosodiad ddim yn yr ap? Rho'r 4 gwerth o'r tabl i mewn â llaw.
 
-Ddim yn siŵr? Mae dy [grŵp lleol](/community/) yn gwybod pa ragosodiad mae dy
-ardal yn ei ddefnyddio. Mae'r ap yn lawrlwytho'r rhestr hon gan brosiect
-MeshCore, felly does dim angen diweddaru'r ap ar gyfer rhagosodiad newydd.
+**Gosoda'r rhanbarth os yw dy ardal yn defnyddio un.** Cod byr ar gyfer yr ardal mae neges wedi'i bwriadu iddi yw rhanbarth, fel `nl` ar gyfer yr Iseldiroedd. Does gan companion newydd ddim un, ac mewn rhai ardaloedd mae ailadroddyddion yn gollwng neges heb ranbarth. Wedyn rwyt ti'n darllen pobl eraill, ond dydy dy negeseuon di ddim yn mynd drwodd.
+
+1. Chwilia am dy ardal yn y [gosodiadau a argymhellir](/guides/settings/), neu gofynna i dy [grŵp lleol](/community/) pa god i'w ddefnyddio.
+2. Rho fe i mewn fel y rhanbarth diofyn, yng ngosodiadau arbrofol yr ap.
+
+Dydy dy ardal ddim yn defnyddio rhanbarthau? Gad y maes yn wag.
 
 ## 6. Dweud helo {#hello}
 
-1. **Cyhoedda dy hun.** Anfona *advert* o'r ap. Mae advert "gorlif" yn teithio
-   drwy'r ailadroddyddion (nodau sy'n trosglwyddo negeseuon ymlaen), felly gall pawb
-   ar y rhwyll dy ychwanegu di.
-   Dydy cydymeithion byth yn cyhoeddi eu hunain yn awtomatig.
-2. **Chwilia am eraill.** Mae pobl yn ymddangos yn dy gysylltiadau pan fydd eu
-   hadverts yn dy gyrraedd di. Mae ailadroddyddion yn anfon advert gorlif bob 47 awr
-   yn ddiofyn, felly gall dy restr gymryd 2 ddiwrnod i lenwi.
-3. **Anfona neges.** Agor gyswllt ac ysgrifenna. Mae'r neges gyntaf yn gorlifo'r
-   rhwyll. Mae'r derbynnydd yn anfon y llwybr a gymerodd yn ôl atat ti, ac mae
-   negeseuon diweddarach yn dilyn y llwybr hwnnw.
-4. **Ymuna â sianeli.** Mae'r sianel **Public** wedi'i gosod yn barod; mae
-   popeth rwyt ti'n ei ysgrifennu yno'n cyrraedd pawb ar y rhwyll. Ychwanega
-   *sianel hashnod* dy ranbarth (enw sy'n dechrau gyda `#`) drwy deipio ei henw. Bydd
-   dy [grŵp lleol](/community/) yn dweud wrthot ti pa sianeli sy'n weithredol.
-   Eisiau cwrdd â nhw wyneb yn wyneb? Edrych ar y [cyfarfodydd](/meetings/) yn
-   agos atat ti.
+1. **Cyflwyna dy hun.** Pwysa'r botwm advert yn yr ap a dewisa *flood* (gorlif). Neges fer ag enw dy nod yw *advert*. Mae ailadroddyddion yn anfon advert gorlif ymlaen, fel bod pobl ymhellach i ffwrdd yn gallu dy ychwanegu hefyd.
+2. **Ysgrifenna yn Public.** Mae'r sianel hon eisoes yn yr ap a does dim angen cysylltiadau arnat ti i'w defnyddio. Gall unrhyw un sy'n derbyn dy neges ei darllen.
+3. **Rho amser i dy restr cysylltiadau.** Mae rhywun yn ymddangos yno pan fydd ei advert yn dy gyrraedd. Yn ddiofyn mae ailadroddyddion yn anfon advert gorlif bob 47 awr, felly mae rhestr wag ar y diwrnod cyntaf yn normal.
+4. **Ychwanega rywun â llaw.** Does dim rhaid aros am advert: sgania god QR ei nod gyda'r ap. Mae [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) yn dangos un ar dudalen pob nod mae wedi'i glywed.
+5. **Anfona neges breifat.** Agor gyswllt a theipia. Rhaid i'r person arall dy gael di fel cyswllt hefyd.
+6. **Ymuna â dy sianel leol.** Mae dy [grŵp lleol](/community/) yn gwybod pa sianeli sy'n weithredol. Ychwanega sianel drwy deipio ei henw, fel `#nl`.
+
+Eisiau cwrdd â'r lleill wyneb yn wyneb? Edrycha ar y [cyfarfodydd](/meetings/) yn dy ymyl.
 
 ## Pan nad yw rhywbeth yn gweithio {#troubleshooting}
 
-**Dydy'r ap ddim yn dod o hyd i'm dyfais dros Bluetooth.**
-Mae'n debyg dy fod ti wedi fflachio'r companion USB. Fflachia eto a dewisa'r
-fersiwn Bluetooth. Ar yr Heltec V3, mae gan yr antena Bluetooth fach adeiledig
-gyrhaeddiad byr; cadwa'r ffôn yn agos.
-
-**Mae'r paru'n dal i fethu.**
-Tynna'r ddyfais o osodiadau Bluetooth dy ffôn, ailgychwyna Bluetooth, a phara
-eto gyda'r PIN ar y sgrin neu `123456`.
-
-**Does neb yn ymddangos yn fy nghysylltiadau.**
-Gwiria fod dy ragosodiad yn cyfateb i dy ardal. Anfona advert gorlif. Os nad oes
-ailadroddydd o fewn cyrraedd, dim ond radios sy'n agos atat ti fyddi di'n eu
-clywed; mae'r [dudalen map](/map/) yn dangos ble mae'r ailadroddyddion.
-
-**Mae cyswllt yn dangos "last seen" ddyddiau yn ôl er ei fod yn weithgar.**
-Mae'r amser yn anghywir ar un o'r ddau nod. Mae companion yn cymryd yr amser o dy
-ffôn; rhaid i'w perchennog osod yr amser ar ailadroddyddion a room servers (nodau
-sy'n storio negeseuon i grŵp).
-
-**Dydy neges uniongyrchol byth yn cyrraedd.**
-Rhaid i ti gael y person arall yn gyswllt, ac i'r person arall dy gael di. Mae nod yn gollwng
-neges gan rywun nad yw'n ei adnabod, heb ddweud wrth yr anfonwr. Anfona advert
-flood a gofyn i'r person arall anfon un hefyd. Gwiria yn yr ap ei fod yn
-ychwanegu cysylltiadau newydd yn awtomatig; dim ond nodau o fewn ei derfyn hopian
-y mae'n eu hychwanegu.
-
-**Mae hen gysylltiadau'n gweithio, ond dydy rhai newydd byth yn cysylltu.**
-Mae neges gyntaf yn gorlifo'r rhwydwaith, a dim ond os yw'n dal rhanbarth y neges
-y mae ailadroddydd yn ei throsglwyddo ymlaen. Mae negeseuon diweddarach yn dilyn
-llwybr a ddysgwyd, a does dim gwiriad rhanbarth yn atal hwnnw. Gofyn i dy
-[grŵp lleol](/community/) pa ranbarthau mae'r ailadroddyddion o dy gwmpas yn eu
-dal, a gwiria [osodiadau dy ardal](/guides/settings/#traffic).
-
-**Dydy'r ap ddim yn cysylltu â dy gydymaith bellach.**
-Mae gan rai byrddau fotwm defnyddiwr, fel rhai byrddau RAK a'r Heltec T114.
-Dalia'r botwm i lawr o fewn yr 8 eiliad cyntaf ar ôl i'r bwrdd gychwyn. Mae'r cydymaith
-yn agor consol achub dros USB. Yn y consol ar
-[flasher.meshcore.io](https://flasher.meshcore.io), mae `set pin <pin>` yn gosod
-PIN Bluetooth newydd ac mae `erase` yn dileu popeth ar y ddyfais.
-
-**Dydy'r fflachiwr ddim yn gallu agor y porth cyfresol ar Linux.**
-Mae angen mynediad i'r porth ar dy ddefnyddiwr, er enghraifft
-`sudo setfacl -m u:$USER:rw /dev/ttyUSB0`, neu aelodaeth o'r grŵp `dialout`.
-
-**Rhywbeth arall.** Mae
-[Cwestiynau Cyffredin MeshCore](https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md)
-yn trafod llawer mwy o broblemau.
+- **Dydy'r ap ddim yn dod o hyd i dy nod, neu mae'r paru'n methu.** Efallai fod gan y bwrdd y fersiwn USB. Edrycha ar [Bluetooth a pharu](/support/bluetooth/).
+- **Mae dy restr cysylltiadau'n dal yn wag ar ôl 2 ddiwrnod.** Edrycha ar [dim nodau na chysylltiadau](/support/no-nodes/).
+- **Rwyt ti'n darllen pobl eraill, ond does neb yn ateb.** Gwiria dy ranbarth yn gyntaf. Edrycha ar [dydy negeseuon ddim yn cyrraedd](/support/messages/#reach).
+- **Rhywbeth arall.** Mae gan [Help](/support/) dudalen ar gyfer pob problem, ac mae dy [grŵp lleol](/community/) yn adnabod y rhwydwaith o dy gwmpas.

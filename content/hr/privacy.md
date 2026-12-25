@@ -5,11 +5,11 @@ description: Što meshcore-info.eu pohranjuje o tebi, što traži od drugih posl
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '418650f5'
-  seeded: '2026-12-12'
+  source_hash: 'e9508233'
+  seeded: '2026-12-25'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '56802ec6', '98256f33', 'be4643ed', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', '363d1082', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '02f1fe2f', '875afc9c', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Što ova web-stranica ne radi {#not}
@@ -48,12 +48,7 @@ napomene o jeziku. Da ga ukloniš, izbriši podatke web-stranice u pregledniku.
 
 ## Što web-stranica traži od drugih poslužitelja {#requests}
 
-Početna stranica i stranica Mreža prikazuju brojke uživo s
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu), kojim upravlja ista skupina
-volontera. Stranica Pronađi kanale traži od tog poslužitelja kanale za
-zemlju koju odabereš. Svaki zahtjev sadrži tvoju IP adresu, naziv i verziju tvog
-preglednika (user agent) te, na stranici Pronađi kanale, odabranu zemlju. Nijedna
-druga stranica ne spaja se na neki drugi poslužitelj.
+Početna stranica i stranica Mreža prikazuju brojeve uživo s [meshcore-analyzer.eu](https://meshcore-analyzer.eu), koji vodi ista grupa volontera. Nekoliko drugih stranica, poput Prvi koraci, ispod naslova prikazuje jedan redak tih brojeva. Stranica Pronađi kanale od tog poslužitelja traži kanale zemlje koju odabereš. Svaki zahtjev nosi tvoju IP adresu, naziv i verziju tvog preglednika (user agent) te, na stranici Pronađi kanale, odabranu zemlju. Stranica bez tih brojeva ne kontaktira nijedan drugi poslužitelj.
 
 ## Što vidi naš pružatelj hostinga {#host}
 
@@ -74,6 +69,10 @@ Flasher preuzima datoteku firmwarea za tvoju ploču preko ove stranice, iz izdan
 
 Volonteri koji vode ovu web-stranicu ne uključuju Cloudflareovu web analitiku
 i nemaju pristup zapisima o pojedinim posjetiteljima.
+
+## Odakle dolaze podaci {#data}
+
+Pretraga na stranici [lokalnih grupa](/community/) traži mjesta u kopiji slobodnih popisa mjesta i poštanskih brojeva s [GeoNames](https://www.geonames.org/), pod licencom [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Kopija je na ovoj stranici. Tvoja pretraga nikad ne napušta tvoj uređaj i nijedan zahtjev ne ide na GeoNames.
 
 ## Poveznice na druge web-stranice {#links}
 

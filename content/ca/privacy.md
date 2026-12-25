@@ -5,11 +5,11 @@ description: Què desa meshcore-info.eu sobre tu, què demana a altres servidors
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '418650f5'
-  seeded: '2026-12-12'
+  source_hash: 'e9508233'
+  seeded: '2026-12-25'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '56802ec6', '98256f33', 'be4643ed', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', '363d1082', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '02f1fe2f', '875afc9c', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## El que aquest web no fa {#not}
@@ -49,12 +49,7 @@ Per eliminar-lo, esborra les dades de llocs del navegador.
 
 ## El que el web demana a altres servidors {#requests}
 
-La pàgina d'inici i la pàgina Xarxa mostren xifres en directe de
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu), que gestiona el mateix grup de
-voluntaris. La pàgina Troba canals demana a aquest servidor els canals del
-país que tries. Cada petició inclou la teva adreça IP, el nom i la versió
-del teu navegador (l'user agent) i, a Troba canals, el país que has triat. Cap
-altra pàgina es connecta a un altre servidor.
+La pàgina d'inici i la pàgina La xarxa mostren xifres en directe de [meshcore-analyzer.eu](https://meshcore-analyzer.eu), que porta el mateix grup de voluntaris. Unes quantes pàgines més, com Comença, mostren una línia amb aquestes xifres sota el títol. La pàgina Troba canals demana a aquest servidor els canals del país que tries. Cada petició porta la teva adreça IP, el nom i la versió del teu navegador (user agent) i, a Troba canals, el país triat. Una pàgina sense aquestes xifres no contacta amb cap altre servidor.
 
 ## El que veu el nostre allotjament {#host}
 
@@ -75,6 +70,10 @@ El programa de flaix obté el fitxer de firmware de la teva placa a través d'aq
 
 Els voluntaris que gestionen aquest web no activen l'analítica web de Cloudflare
 i no tenen accés a registres de visitants individuals.
+
+## D'on venen les dades {#data}
+
+La cerca de la pàgina de [grups locals](/community/) busca llocs en una còpia de les llistes lliures de llocs i codis postals de [GeoNames](https://www.geonames.org/), amb llicència [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). La còpia és en aquest lloc. La teva cerca no surt mai del teu dispositiu i cap petició no va a GeoNames.
 
 ## Enllaços a altres webs {#links}
 

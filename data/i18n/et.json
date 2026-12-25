@@ -647,6 +647,12 @@
     "_seeded": "2026-11-02",
     "_source": "2890ece6"
   },
+  "home_live_nodes": {
+    "value": "sõlme kuuldud viimase 7 päeva jooksul",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "0e5d5395"
+  },
   "home_live_source": {
     "value": "Andmed saidilt meshcore-analyzer.eu",
     "_ai": true,
@@ -3671,6 +3677,12 @@
     "_seeded": "2026-12-18",
     "_source": "6931289c"
   },
+  "project.meshcore-crypto-guide.desc": {
+    "value": "Kuidas MeshCore krüptib privaatsõnumeid, kanaleid ja repiiteritesse sisselogimist, tööriistade tegijatele: paketi ülesehitus, võtmed ja Pythoni näited. Kirjutatud 2026. aasta jaanuaris tolleaegse püsivara kohta, seega kontrolli üksikasju praegusest lähtekoodist.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "183be08c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "MeshCore'i ökosüsteemi kataloog: piirkondlikud võrgud koos raadioseadetega, seadmed, püsivara versioonid ja tarkvara. Seal on ka 3D-prinditavad korpused ja repiiteri käskude loend.",
     "_ai": true,
@@ -5112,10 +5124,10 @@
     "_source": "fc015cac"
   },
   "cmd_erase_desc": {
-    "value": "Kustutab sõlme failisüsteemi koos seadete ja identiteediga, ainult jadaühenduse kaudu. Kasuta seda tehaseseadete taastamiseks, sest seda ei saa tagasi võtta.",
+    "value": "Kustutab sõlme mälu, sealhulgas seaded ja identiteedi. Töötab ainult USB kaudu. Kasuta seda tehaseseadete taastamiseks, sest seda ei saa tagasi võtta.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25",
+    "_source": "12a7bc44"
   },
   "cmd_room_post_desc": {
     "value": "Postitab jututoas sõnumi jututoa serveri enda nimel. Kõik jututoas saavad selle kätte nagu iga teise postituse.",
@@ -7926,10 +7938,10 @@
     "_source": "e8dc9deb"
   },
   "booklet_a_cost": {
-    "value": "Alustamiseks on sul vaja ainult companion'i (nii nimetab MeshCore vastuvõtva otsa raadio rolli). Selle saad alates 15 eurost, hea maksab tavaliselt umbes 40. Jooksvaid kulusid nagu kuutasu pole ja registreerima ei pea.",
+    "value": "Alustamiseks piisab companion-sõlmest: väikesest raadiost, millega saadad oma sõnumeid. Selle leiad alates 15 eurost ja hea maksab 25 kuni 60. Püsikulusid, näiteks kuutasu, ei ole ja registreeruda ei ole vaja.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25",
+    "_source": "6b495f26"
   },
   "booklet_q_join": {
     "value": "Kuidas liituda?",
@@ -8052,10 +8064,10 @@
     "_source": "6e8065fb"
   },
   "booklet_about": {
-    "value": "meshcore-info.eu tutvustab MeshCore'i Euroopas 33 keeles: seadeid, juhendeid ja tööriistu, mida kohalikud võrgud jagavad. Lehte hoiavad üleval vabatahtlikud ja abi on teretulnud.",
+    "value": "meshcore-info.eu selgitab MeshCore'i Euroopa jaoks, 34 keeles: seaded, juhendid ja tööriistad, mida kohalikud võrgud jagavad. Saiti hoiavad üleval vabatahtlikud ja iga abi on teretulnud.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25",
+    "_source": "045421f9"
   },
   "meetings_strip_title": {
     "value": "Järgmised 8 nädalat",
@@ -8243,6 +8255,12 @@
     "_seeded": "2026-11-04",
     "_source": "8406d032"
   },
+  "meetings_all_count": {
+    "value": "Kõik {n} kohtumist",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "b3506401"
+  },
   "meetings_next": {
     "value": "Järgmine kohtumine",
     "_ai": true,
@@ -8388,10 +8406,22 @@
     "_source": "65a782e4"
   },
   "meetings_add_open": {
-    "value": "Selle kohtumisega saab liituda igaüks, ilma kutseta.",
+    "value": "Sellele kohtumisele võib tulla igaüks, kutset ei ole vaja. Ette registreerumine sobib.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25",
+    "_source": "7b3e4133"
+  },
+  "meetings_add_signup": {
+    "value": "Registreerumisleht, kui enne tuleb registreeruda",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "bac7994f"
+  },
+  "meetings_signup": {
+    "value": "Registreeru enne",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "ecf5bcda"
   },
   "meetings_add_open_form": {
     "value": "Ava vorm GitHubis",
@@ -8434,6 +8464,12 @@
     "_ai": true,
     "_seeded": "2026-11-04",
     "_source": "6d65a445"
+  },
+  "meetings_add_need_signup": {
+    "value": "Lisa registreerumislehe täielik link, mis algab tekstiga https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "5df0395c"
   },
   "meetings_add_need_open": {
     "value": "Me lisame ainult kohtumisi, millega saab liituda igaüks.",
@@ -8634,10 +8670,16 @@
     "_source": "e6c93768"
   },
   "home_near_settings_lead": {
-    "value": "Igal allpool toodud piirkonnal on oma raadioseaded. Vali enda oma.",
+    "value": "Igal kandil on oma raadioseaded. Vali enda omad.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25",
+    "_source": "18bd5f86"
+  },
+  "home_near_meetings_count": {
+    "value": "{n} tulemas",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "cca28cca"
   },
   "home_near_settings_all": {
     "value": "Soovitatud seaded",

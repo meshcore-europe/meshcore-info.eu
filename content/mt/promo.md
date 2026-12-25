@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e4e0e0b8'
+  source_hash: '33e23dbb'
   seeded: '2026-12-25'
   fields: {title: '1305821e', lead: '36919c1d', description: '65340232'}
-  sections: ['e3b0c442', 'f957f451', '8fecb0a2', 'a3664b44', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
-  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', 'd07f399c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
+  sections: ['e3b0c442', 'f957f451', '8fecb0a2', '4a5c9169', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
+  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', '7b037f6c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
 ---
 
 ## Posters {#posters}
@@ -49,16 +49,16 @@ Ikkopja dan it-test għal rivista ta' klabb, newsletter jew il-gazzetta lokali. 
 l-partijiet bejn il-parentesi, qassru jekk ikollok bżonn, u semmi meshcore-info.eu
 bħala s-sors.
 
-> **Messaġġi bir-radju, mingħajr l-internet**
+> **Messaġġi bir-radju, mingħajr internet**
 >
-> Fi [il-belt tiegħek], in-nies jibagħtu messaġġi ta' test lil xulxin b'radjijiet żgħar,
-> mingħajr l-internet jew abbonament. In-netwerk jismu MeshCore.
-> Kull radju jgħaddi l-messaġġ lil dak li jmiss, minn bejt għal bejt, u għalhekk
-> il-messaġġ jista' jasal ħafna kilometri 'l bogħod. Ħafna minn dawn ir-radjijiet jaħdmu bil-pannelli
-> solari u batteriji, u għalhekk in-netwerk jista' jibqa' jaħdem meta n-netwerk tal-mowbajl
-> ikun waqa'. Kulħadd jista' jingħaqad b'radju żgħir ta' madwar 15 sa 40 ewro u
-> app b'xejn fuq il-mowbajl. [Isem il-grupp tiegħek] jgħinek tibda u
-> jiltaqa' [meta u fejn]. Aktar dwar MeshCore, f'34 lingwa, issibu fuq
+> F'[il-post tiegħek] in-nies jibagħtu messaġġi ta' test lil xulxin b'radjijiet żgħar,
+> mingħajr internet jew abbonament. In-netwerk jismu MeshCore.
+> Kull radju jgħaddi l-messaġġ lil ta' warajh, minn bejt għal bejt, għalhekk jista'
+> jivvjaġġa ħafna kilometri. Ħafna minn dawn ir-radjijiet jaħdmu b'pannelli solari u
+> batteriji, għalhekk in-netwerk jista' jibqa' għaddej meta n-netwerk tal-mowbajl
+> jaqa'. Kulħadd jista' jingħaqad b'radju żgħir, minn 15-il ewro, u app
+> b'xejn fuq il-mowbajl. [Isem il-grupp tiegħek] jgħinek tibda u
+> jiltaqa' [meta u fejn]. Aktar dwar MeshCore, f'34 lingwa, fuq
 > meshcore-info.eu.
 
 ## Paġni biex tlewwen {#colouring}

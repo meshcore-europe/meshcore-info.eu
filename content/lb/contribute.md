@@ -5,17 +5,21 @@ description: Setz deng Communautéit, en Apparat oder e Projet derbäi, iwwerpr�
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e52033e3'
-  seeded: '2026-12-13'
+  source_hash: '112aae38'
+  seeded: '2026-12-25'
   fields: {title: '97b0c61b', lead: '676d9d91', description: '3bd97cd2'}
-  sections: ['6e9d4b61', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
-  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
+  sections: ['6e9d4b61', '8f48f564', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
+  blocks: ['2f9dd6e8', '44167907', '2c974708', '889ecdf5', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
 ---
 
 Alles op dësem Site läit an engem ëffentlechen
 [GitHub-Repository](https://github.com/meshcore-europe/meshcore-info.eu). Fir kleng Ännerunge fëlls du e Formulaire op GitHub aus (en Issue). Alles, wat méi grouss ass, kënnt als Pull Request eran: eng proposéiert Ännerung un de Fichieren, déi e Maintainer iwwerpréift. E Maintainer kontrolléiert all Ännerung, ier se online geet.
 
 Keen GitHub-Kont? So eis op [Discord](https://discord.meshcore-info.eu/) Bescheed: e Grupp, dee feelt, e falsche Fakt oder eng Iwwersetzung, déi komesch klénkt. E Fräiwëllege këmmert sech dann drëm.
+
+## Firwat mir dat maachen {#why}
+
+Mir maache meshcore-info.eu an [meshcore-analyzer.eu](https://meshcore-analyzer.eu/), well mir d'Technik gär hunn: Radio, Antennen an en Netz, dat s du mat dengen eegenen Hänn baus. A well e Mesh, dat gutt funktionéiert, jidderengem hëlleft, deen et benotzt. Wou vill Repeater no beienee stinn, leeft d'Netz weider, wann een ausfält. Dofir brauch et Leit, déi wëssen, wéi eng Astellungen hir Nopere benotzen, an déi gesinn, wat hiren Node mécht. Dëse Site erkläert et an den Analyzer weist et. Déi zwee si gratis, ouni Reklamm, Shop-Linken oder Tracking.
 
 ## Deng Communautéit derbäisetzen {#community}
 

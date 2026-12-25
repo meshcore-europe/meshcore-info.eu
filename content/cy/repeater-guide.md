@@ -6,11 +6,11 @@ eyebrow: 868 MHz · hyd at 500 mW · heb drwydded
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '36c23fd2'
-  seeded: '2026-12-18'
+  source_hash: 'dc269d66'
+  seeded: '2026-12-25'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'ec903c7d', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd3af2600', 'efd2aa3c', '1665c889', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '002619f6', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
 Ailadroddyddion sy'n cario'r rhwyll. Dydy cymdeithion, y radios rwyt ti'n anfon negeseuon ohonyn nhw, ddim yn trosglwyddo negeseuon ymlaen. Felly heb ailadroddyddion, dim ond y bobl o fewn ystod uniongyrchol y byddi di'n eu cyrraedd. Mae ailadroddydd yn y lle iawn yn ymestyn y rhwyll i bawb o'i gwmpas. Mae'r canllaw hwn yn dilyn cadarnwedd MeshCore 1.19.0.
@@ -189,9 +189,9 @@ Mae angen gwefrydd wedi'i wneud ar ei gyfer ar banel 12 V, rhwng y panel a'r bat
 
 ## Ei osod {#config}
 
-**Fflachio.** Defnyddia'r [fflachiwr gwe](https://flasher.meshcore.io) a dewisa'r gadarnwedd **Repeater** ar gyfer dy fwrdd. Edrycha ar [Dechrau arni](/get-started/#flash) am y camau fflachio.
+**Fflachia fe.** Defnyddia'r [fflachiwr](/firmware/flasher/) a dewisa **Ailadroddydd** fel rôl dy fwrdd. Edrycha ar [Dechrau arni](/get-started/#flash) am y camau fflachio.
 
-**Ffurfweddu dros USB.** Gyda'r ailadroddydd yn dal wedi'i gysylltu â'th gyfrifiadur, agor [config.meshcore.io](https://config.meshcore.io) neu gonsol y fflachiwr. Gelli di hefyd ddefnyddio unrhyw derfynell gyfresol ar 115200 baud. Y gorchmynion pwysicaf:
+**Gosoda fe dros USB.** Tra bod yr ailadroddydd yn dal wedi'i gysylltu â dy gyfrifiadur, agor y [consol cyfresol](/firmware/console/) ar y wefan hon neu [config.meshcore.io](https://config.meshcore.io). Gelli di hefyd ddefnyddio unrhyw derfynell gyfresol ar 115200 baud. Y gorchmynion pwysicaf:
 
 | Beth | Gorchymyn |
 |---|---|
@@ -199,7 +199,7 @@ Mae angen gwefrydd wedi'i wneud ar ei gyfer ar banel 12 V, rhwng y panel a'r bat
 | Cyfrinair i westeion, sy'n gallu darllen ei statws | `set guest.password <password>` |
 | Cyfrinair i ddarllen ei synwyryddion hefyd, ers 1.19 | `set ro.password <password>` |
 | Rhoi enw iddo | `set name <name>` |
-| Rhagosodiad radio: amledd, lled band, SF, CR (ailgychwyn i'w roi ar waith) | `set radio 869.618,62.5,8,8` |
+| Rhagosodiad radio: amledd, lled band, SF, CR (ailgychwyn i'w roi ar waith) | `set radio <freq>,<bw>,<sf>,<cr>` |
 | Terfyn cylch dyletswydd, fel canran | `set dutycycle 10` |
 | Pŵer trosglwyddo'r sglodyn radio, mewn dBm | `set tx <dBm>` |
 | Lleoliad, er mwyn iddo ymddangos ar fapiau | `set lat <degrees>` a `set lon <degrees>` |
@@ -235,7 +235,7 @@ Os nad oes grŵp, rho'r wlad, y lle ac enw byr ynddo, er enghraifft
 `DE-63477-MUF1`. Felly mae gweithredwyr eraill yn gweld ble mae'r ailadroddydd. Gall enw
 gynnwys hyd at 31 beit, ac mae lle i 23 mewn advert sydd hefyd yn cario lleoliad.
 
-Mae'r enghraifft `set radio` uchod ar gyfer EU/UK (Narrow). Defnyddia werthoedd rhagosodiad dy ardal yn lle hynny: mae [Gosodiadau a argymhellir](/guides/settings/) yn eu rhestru fesul gwlad.
+**Defnyddia'r rhagosodiad ar gyfer dy ardal.** Mae [Gosodiadau a argymhellir](/guides/settings/) yn rhoi'r gwerthoedd `set radio` fesul gwlad. Gyda gwerthoedd eraill dydy dy ailadroddydd ddim yn clywed y mesh. Ar gyfer EU/UK (Narrow) y gorchymyn yw `set radio 869.618,62.5,8,8`.
 
 **Gosoda'r cloc.** Heb fodiwl cloc (RTC), mae ailadroddydd yn colli'r amser bob tro mae'r
 pŵer yn torri, ac mae'n dechrau eto o fis Mai 2024. Tra bo'n rhedeg, mae ei gloc hefyd

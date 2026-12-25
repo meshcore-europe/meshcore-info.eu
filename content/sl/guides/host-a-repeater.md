@@ -5,11 +5,11 @@ description: 'Repetitor MeshCore na tvoji strehi ali drogu: kaj zahteva od tvoje
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2a5cc073'
-  seeded: '2026-12-12'
+  source_hash: 'd74effb6'
+  seeded: '2026-12-25'
   fields: {title: 'c48c0c90', lead: '5c09c7aa', description: 'c5fccc6f'}
-  sections: ['f29b106e', 'ab54b994', '5c95379c', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
-  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', '807f329f', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
+  sections: ['f29b106e', 'ab54b994', 'c8ea6547', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
+  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', 'afed1ca8', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
 ---
 
 Repetitor je majhen radio, ki prek [MeshCore](/about/) posreduje kratka besedilna
@@ -38,11 +38,7 @@ spremeniti, za to potrebuje tvoje pisno soglasje.
 Graditelj te prosi, da mu mesto odstopiš brezplačno. Repetitor ostane njegov: on
 ga plača, namesti in vzdržuje. Z vzdrževanjem nimaš dela.
 
-Ali porablja tvojo elektriko, je odvisno od izvedbe. Na prostem lahko repetitor
-deluje na lastni bateriji in majhnem sončnem panelu. Takrat v stavbo ne vodi noben
-kabel. Lahko deluje tudi prek kabla, zato vprašaj, ali ta potrebuje vtičnico. Za
-posredovanje sporočil ne potrebuje ne Wi-Fi ne interneta. Škatla ne snema in ne
-beleži.
+Ali porablja tvojo elektriko, je odvisno od tega, kako je narejen. Na prostem lahko repetitor deluje na lastno baterijo in majhen sončni panel in takrat v stavbo ne gre noben kabel. Lahko se napaja tudi po kablu, zato vprašaj, ali ta potrebuje vtičnico. Posredovanje sporočil ne potrebuje Wi-Fi ne interneta, škatla pa ne snema slike ne zvoka.
 
 Občasno pa pomeni obisk. Graditelj se vrne zaradi vzdrževanja, na primer zaradi
 nove baterije. Dogovorita se, koliko dni vnaprej te prosi za dostop in na koga

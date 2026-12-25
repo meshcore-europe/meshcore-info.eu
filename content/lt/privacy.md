@@ -5,11 +5,11 @@ description: Ką meshcore-info.eu saugo apie tave, ko klausia kitų serverių ir
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '418650f5'
-  seeded: '2026-12-12'
+  source_hash: 'e9508233'
+  seeded: '2026-12-25'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '56802ec6', '98256f33', 'be4643ed', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', '363d1082', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '02f1fe2f', '875afc9c', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Ko ši svetainė nedaro {#not}
@@ -49,12 +49,7 @@ Kad ją pašalintum, išvalyk naršyklės svetainių duomenis.
 
 ## Ko svetainė klausia kitų serverių {#requests}
 
-Pagrindinis puslapis ir puslapis Tinklas rodo realaus laiko skaičius iš
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu). Tą serverį prižiūri ta pati
-savanorių grupė. Puslapis Rasti kanalus prašo to serverio tavo pasirinktos šalies
-kanalų. Kiekviena užklausa perduoda tavo IP adresą, naršyklės pavadinimą
-ir versiją (user agent), o puslapyje Rasti kanalus ir tavo pasirinktą šalį. Joks
-kitas puslapis nesikreipia į jokį kitą serverį.
+Pradžios puslapis ir puslapis Tinklas rodo tiesioginius skaičius iš [meshcore-analyzer.eu](https://meshcore-analyzer.eu), kurį prižiūri ta pati savanorių grupė. Keli kiti puslapiai, pavyzdžiui, Kaip pradėti, po pavadinimu rodo vieną eilutę su šiais skaičiais. Puslapis Rask kanalus prašo to serverio tavo pasirinktos šalies kanalų. Kiekviena užklausa perduoda tavo IP adresą, naršyklės pavadinimą ir versiją (user agent) ir, puslapyje Rask kanalus, pasirinktą šalį. Puslapis be šių skaičių nesikreipia į jokį kitą serverį.
 
 ## Ką mato mūsų prieglobos teikėjas {#host}
 
@@ -75,6 +70,10 @@ iš MeshCore leidimų GitHub. GitHub mato mūsų serverį, o ne tave.
 
 Šią svetainę valdantys savanoriai neįjungia Cloudflare žiniatinklio analitikos ir neturi
 prieigos prie atskirų lankytojų žurnalų.
+
+## Iš kur duomenys {#data}
+
+Paieška [vietinių grupių](/community/) puslapyje ieško vietovių kopijoje, sudarytoje iš laisvų [GeoNames](https://www.geonames.org/) vietovių ir pašto kodų sąrašų pagal licenciją [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Kopija yra šioje svetainėje. Tavo paieška niekada nepalieka tavo įrenginio, ir jokia užklausa nekeliauja į GeoNames.
 
 ## Nuorodos į kitas svetaines {#links}
 

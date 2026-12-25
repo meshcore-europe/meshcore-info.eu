@@ -5,16 +5,16 @@ description: Aplikácia MeshCore nenájde tvoj uzol cez Bluetooth? Skontroluj na
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e93c08fb'
-  seeded: '2026-12-12'
+  source_hash: '5c5b3b76'
+  seeded: '2026-12-25'
   fields: {title: 'd4a67b3e', lead: 'e3b6e452', description: '3c7b3fee'}
-  sections: ['83a99ea7', 'cf42c0e6', 'afae18be', '880daa37', '72a053ed', 'b7f6a0b4']
-  blocks: ['83a99ea7', '19d3efe7', '58cca6fb', '61aff08f', '00fb3d46', '38b65f16', 'f4ea6602', '8123494f', 'd914bebd', '6c0ec11d', '1e4acc62', 'fbff0da3', 'c7922a2c', '66e8a73f', '9f6efd17']
+  sections: ['83a99ea7', 'abb2114c', 'afae18be', '880daa37', '72a053ed', 'b7f6a0b4']
+  blocks: ['83a99ea7', 'ec5b7508', '58cca6fb', '61aff08f', '00fb3d46', '38b65f16', 'f4ea6602', '8123494f', 'd914bebd', '6c0ec11d', '1e4acc62', 'fbff0da3', 'c7922a2c', '66e8a73f', '9f6efd17']
 ---
 
 Táto stránka vychádza z firmvéru MeshCore 1.19.0.
 
-## 1. Nahral si companion pre Bluetooth {#firmware}
+## 1. Skontroluj, či je na doske Bluetooth companion {#firmware}
 
 S aplikáciou cez Bluetooth komunikuje len firmvér companion pre Bluetooth.
 

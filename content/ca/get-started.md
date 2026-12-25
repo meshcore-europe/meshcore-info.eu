@@ -1,59 +1,56 @@
 ---
 title: Comença
-lead: D'una placa nova al teu primer missatge a la mesh. Necessites una placa LoRa, un ordinador amb Chrome o Edge, i un telèfon o un portàtil per a l'app.
-description: Flasheja MeshCore des del navegador, vincula l'app, tria el preset de ràdio de la teva zona, envia el primer missatge i entra al canal local.
+lead: D'una ràdio nova al teu primer missatge a la malla. Et cal una petita ràdio LoRa, un ordinador per instal·lar-hi MeshCore i un telèfon o un portàtil per a l'app.
+description: Instal·la MeshCore a la teva ràdio des del navegador, vincula l'app, configura el preset de ràdio i la regió que fa servir la teva zona i envia el teu primer missatge.
 eyebrow: 6 passos · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '13b8196a'
-  seeded: '2026-12-12'
-  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '5e491269'}
-  sections: ['184d22f8', 'c5d171d2', 'df7a1665', '9031b58d', 'cb5fb72e', 'a1cf8b26', 'b5081d3f', '1890977a']
-  blocks: ['184d22f8', '2a70a7ed', '6f8e6f5f', '16c11d47', '4b1b3466', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', '83302cd7', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '2d51322a', 'f25b16fa', '7c893ae2', '7f5927b4', '237d5276', '39a142cf', 'a786620c', '216897fa', 'c28003fc', 'a9755900', 'f081b357']
+  source_hash: 'eed24d33'
+  seeded: '2026-12-25'
+  fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
+  sections: ['3d3ab557', '3e861e21', '70322ca0', 'dd3db57f', 'e58586cd', '942aa569', 'ee057d85', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', 'f4d94ceb', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', 'a3b346f1', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
-Aquests passos es basen en el firmware 1.19.0 de MeshCore i en les eines oficials tal com estaven l'octubre de 2026. Els noms dels menús de l'app poden canviar una mica d'una versió a una altra.
+Aquests passos segueixen el firmware 1.19.0 de MeshCore. Els noms dels menús de l'app poden canviar una mica d'una versió a una altra.
 
-## 1. Tria un dispositiu {#device}
+Aquestes paraules tornen a sortir a cada pas:
 
-Et serveix qualsevol placa de la [pàgina de dispositius](/devices/) que indiqui
-companion. Per al teu primer node, tria un *companion*: la ràdio des de la qual
-envies missatges. Vincula'l amb el telèfon o el portàtil per Bluetooth o USB.
-També en pots triar un amb pantalla i teclat propis, que funciona tot sol.
+- La **placa** és la petita ràdio LoRa que compres. LoRa porta missatges curts lluny amb poca energia.
+- El **firmware** és el programari de la placa. **Flashejar** vol dir instal·lar-lo allà.
+- Un **node** és una placa que executa MeshCore. El teu esdevé un **companion**: el node des del qual escrius.
+- Un **repetidor** és un node que reenvia els missatges dels altres.
 
-Agafa la versió de 868 MHz. L'antena inclosa ja fa el fet; a la
-[guia d'antenes](/guides/antenna/) veuràs com comprovar-ne una.
+## 1. Tria una placa {#device}
 
-La teva placa funciona ara amb Meshtastic? Si hi carregues MeshCore, el substitueix, i els dos no es poden comunicar entre si.
+Tria una placa de la [pàgina de dispositius](/devices/) que indiqui companion. La vincules amb el telèfon o el portàtil per Bluetooth o USB. Algunes plaques tenen pantalla i teclat propis i funcionen sense telèfon.
+
+Agafa la versió de 868 MHz. L'antena de la capsa ja serveix.
+
+La teva placa ara executa Meshtastic? MeshCore el substitueix, i aquests 2 no es poden parlar entre ells.
 
 {{< callout type="warning" >}}
 Connecta l'antena abans d'encendre la ràdio. Si una ràdio LoRa transmet sense
 antena, se li pot fer malbé el xip.
 {{< /callout >}}
 
-## 2. Flasheja el firmware {#flash}
+## 2. Instal·la-hi MeshCore {#flash}
 
-1. Connecta el dispositiu a l'ordinador amb un cable USB de dades.
-2. Obre el flasher web a [flasher.meshcore.io](https://flasher.meshcore.io)
-   amb Chrome o Edge. Fa servir Web Serial, que els altres navegadors no tenen.
-3. Tria el dispositiu i després el firmware **Companion** per a **Bluetooth** (o
-   USB, si només el faràs servir amb un cable connectat a l'ordinador).
-4. Flasheja'l. Algunes plaques han d'entrar primer en mode d'actualització; el
-   flasher t'indica com fer-ho.
+1. Connecta la placa a l'ordinador amb un cable USB de dades. Alguns cables només carreguen, i llavors l'ordinador no veu la placa.
+2. Obre el [flasher](/firmware/flasher/) a Chrome, Edge o Opera.
+3. Tria la teva placa i **Companion, Bluetooth** com a rol. Tria **Companion, USB** si només la faràs servir amb cable.
+4. Tria **Instal·lació neta** per a una placa nova i prem **Connecta i flasheja**. En algunes plaques, en lloc d'això copies un fitxer a la placa; la pàgina mostra com.
 
-Fes servir *erase* només per començar de zero: en esborrar, perds la identitat
-del dispositiu i els teus contactes. En les actualitzacions posteriors, flasheja
-sense esborrar. Per conservar la identitat en un esborrat, exporta primer
-la clau privada del companion des de l'app i importa-la després.
+Tria **Actualització** quan més endavant instal·lis una versió més nova. Conserva els teus contactes i la teva clau, amb la qual els altres reconeixen el teu node. Una instal·lació nova esborra totes dues coses.
+
+S'atura a mig camí? Mira [el flasher web no funciona](/support/flasher/).
 
 ## 3. Instal·la l'app {#app}
 
-L'app oficial de MeshCore està disponible per a Android, iOS, Windows i macOS;
-[meshcore.io](https://meshcore.io) enllaça totes les versions. També hi ha una
-app web a [app.meshcore.nz](https://app.meshcore.nz) que funciona amb Chrome o
-Edge en un ordinador. A [Apps de MeshCore](/apps/) trobaràs totes les versions i
-quant costa cadascuna.
+L'app oficial de MeshCore funciona a Android, iOS, Windows, macOS i Linux. [Apps de MeshCore](/apps/) enllaça cada versió i diu què costa. En un ordinador també pots fer servir [app.meshcore.nz](https://app.meshcore.nz) a Chrome o Edge, amb un cable USB.
+
+També ens agrada [KiekR](https://kiekr.app/), una app de missatges per al telèfon que a més cartografia la cobertura. Està en beta. Els passos de sota segueixen l'app oficial.
 
 ## 4. Vincula el node {#pair}
 
@@ -62,91 +59,37 @@ Encén el node, obre l'app i connecta-t'hi per Bluetooth. Quan l'app et demani u
 - un node **amb** pantalla mostra un PIN; escriu-lo;
 - un node **sense** pantalla fa servir `123456`.
 
-Si la vinculació falla, elimina el dispositiu de la configuració de Bluetooth del
-telèfon i torna-ho a provar. Després posa un nom al node. Els altres veuran aquest
-nom, així que no hi posis el teu nom complet ni la teva adreça si no vols.
+Després posa un nom al teu node. El veu tothom a la malla, així que no hi posis el nom complet ni l'adreça si no els vols compartir.
 
-## 5. Tria el preset de ràdio de la teva zona {#preset}
+## 5. Configura el preset i la regió de la teva zona {#preset}
 
-Totes les ràdios d'una zona fan servir la mateixa freqüència i els mateixos
-paràmetres; si no, no se senten entre elles. A la configuració de ràdio de
-l'app, tria el preset de la teva zona. Fora de les zones següents, a Europa es fa
-servir **EU/UK (Narrow)**. Els Països Baixos, Txèquia, Hongria, Eslovàquia, Portugal
-i Suïssa tenen el seu, i Limburg, als Països Baixos, en té una variant:
+**El preset és obligatori.** Fixa la freqüència i 3 valors de ràdio més. Amb valors diferents dels nodes que tens al voltant no sents res. A la configuració de ràdio de l'app, tria el preset que fa servir la teva zona:
 
 {{< presets >}}
 
-El teu dispositiu no ofereix el preset de la teva zona? Introdueix a mà els 4 valors
-de la taula a la configuració de ràdio de l'app: freqüència, amplada de banda,
-spreading factor i coding rate. Un node amb altres valors no sent la mesh.
+El teu país no és a la taula? Llavors fes servir **EU/UK (Narrow)**. El teu preset no és a l'app? Introdueix a mà els 4 valors de la taula.
 
-Tens dubtes? El teu [grup local](/community/) sap quin preset es fa servir a
-la teva zona. L'app baixa aquesta llista del projecte MeshCore, així que un
-preset nou no necessita cap actualització de l'app.
+**Configura la regió si la teva zona en fa servir una.** Una regió és un codi curt per a la zona a la qual va destinat un missatge, com ara `nl` per als Països Baixos. Un companion nou no en té cap, i en algunes zones els repetidors descarten un missatge sense regió. Llavors llegeixes els altres, però els teus missatges no passen.
+
+1. Busca la teva zona a la [configuració recomanada](/guides/settings/), o pregunta al teu [grup local](/community/) quin codi has de fer servir.
+2. Introdueix-lo com a regió per defecte, a la configuració experimental de l'app.
+
+La teva zona no fa servir regions? Deixa el camp buit.
 
 ## 6. Saluda {#hello}
 
-1. **Anuncia't.** Envia un *anunci* des de l'app. Un anunci per "inundació"
-   passa pels repetidors (nodes que retransmeten els missatges), i
-   així tothom de la malla et pot afegir.
-   Els companions no s'anuncien mai automàticament.
-2. **Troba altres persones.** La gent apareix als teus contactes quan els seus
-   anuncis t'arriben. Per defecte, els repetidors envien un anunci per inundació
-   cada 47 hores, així que la teva llista pot trigar 2 dies a omplir-se.
-3. **Envia un missatge.** Obre un contacte i escriu. El primer missatge inunda
-   la malla. El receptor et retorna la ruta que ha fet, i els missatges
-   següents van per aquesta ruta.
-4. **Uneix-te a canals.** El canal **Public** ja està configurat. Tot el que hi
-   escriguis arriba a tothom de la malla. Afegeix el *canal hashtag* de la teva
-   regió (un nom que comença per `#`) escrivint-ne el nom. El teu
-   [grup local](/community/) et dirà quins canals estan actius.
-   Vols conèixer-los en persona? Mira les [trobades](/meetings/) a prop teu.
+1. **Dona't a conèixer.** Prem el botó d'anunci a l'app i tria *flood*. Un *anunci* (advert) és un missatge curt amb el nom del teu node. Els repetidors reenvien un anunci flood, perquè també et pugui afegir la gent de més lluny.
+2. **Escriu a Public.** Aquest canal ja és a l'app i no et calen contactes per fer-lo servir. Tothom qui rep el teu missatge el pot llegir.
+3. **Dona temps a la llista de contactes.** Algú hi apareix quan el seu anunci t'arriba. Per defecte els repetidors envien un anunci flood cada 47 hores, així que una llista buida el primer dia és normal.
+4. **Afegeix algú a mà.** No cal esperar un anunci: escaneja el codi QR del seu node amb l'app. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) en mostra un a la pàgina de cada node que ha sentit.
+5. **Envia un missatge privat.** Obre un contacte i escriu. L'altra persona també t'ha de tenir com a contacte.
+6. **Entra al teu canal local.** El teu [grup local](/community/) sap quins canals estan actius. Afegeix un canal escrivint-ne el nom, com ara `#nl`.
+
+Vols conèixer els altres en persona? Mira les [trobades](/meetings/) a prop teu.
 
 ## Quan alguna cosa no funciona {#troubleshooting}
 
-**L'app no troba el dispositiu per Bluetooth.**
-Probablement has flashejat el companion USB. Torna a flashejar i tria la versió
-Bluetooth. Al Heltec V3, la petita antena Bluetooth integrada té poc abast; mantén
-el telèfon a prop.
-
-**La vinculació falla una vegada i una altra.**
-Elimina el dispositiu de la configuració de Bluetooth del telèfon, reinicia el
-Bluetooth i torna a vincular-lo amb el PIN de la pantalla o amb `123456`.
-
-**No apareix ningú als meus contactes.**
-Comprova que el teu preset coincideix amb el de la teva zona. Envia un anunci per
-inundació. Si no tens cap repetidor a l'abast, només sentiràs les ràdios properes;
-la [pàgina del mapa](/map/) mostra on són els repetidors.
-
-**Un contacte mostra "last seen" de fa dies tot i que està actiu.**
-Un dels dos nodes té l'hora malament. Un companion agafa l'hora del telèfon; als
-repetidors i als room servers (nodes que desen missatges per a un grup), l'ha
-de configurar el propietari.
-
-**Un missatge directe no arriba mai.**
-Cal que cadascú tingui l'altra persona com a contacte. Un node descarta el missatge
-d'algú que no coneix, sense avisar el remitent. Envia un advert flood i demana a
-l'altra persona que també n'enviï un. Comprova a l'app que afegeixi contactes nous
-automàticament; només afegeix nodes dins del seu límit de salts.
-
-**Els contactes antics funcionen, però els nous no es connecten mai.**
-Un primer missatge s'envia per inundació, i un repetidor només el retransmet si té
-la regió del missatge. Els missatges següents segueixen una ruta apresa, i cap
-comprovació de regió no els atura. Pregunta al teu [grup local](/community/) quines
-regions tenen els repetidors del teu voltant, i comprova
-[la configuració de la teva zona](/guides/settings/#traffic).
-
-**L'app ja no es connecta al teu companion.**
-Algunes plaques tenen un botó d'usuari, com ara algunes plaques RAK i la Heltec T114.
-Mantén-lo premut dins dels primers 8 segons després que arrenqui la placa. El
-companion obre una consola de rescat per USB. A la consola de
-[flasher.meshcore.io](https://flasher.meshcore.io), `set pin <pin>` defineix un
-PIN de Bluetooth nou i `erase` esborra el dispositiu.
-
-**El flasher no pot obrir el port sèrie a Linux.**
-El teu usuari necessita accés al port, per exemple amb
-`sudo setfacl -m u:$USER:rw /dev/ttyUSB0`, o bé formar part del grup `dialout`.
-
-**Una altra cosa.** Les
-[FAQ de MeshCore](https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md)
-tracten molts més problemes.
+- **L'app no troba el teu node, o la vinculació falla.** Pot ser que la placa tingui la versió USB. Mira [Bluetooth i vinculació](/support/bluetooth/).
+- **La llista de contactes encara és buida al cap de 2 dies.** Mira [cap node ni contacte](/support/no-nodes/).
+- **Llegeixes els altres, però ningú no respon.** Primer comprova la teva regió. Mira [els missatges no arriben](/support/messages/#reach).
+- **Una altra cosa.** [Ajuda](/support/) té una pàgina per a cada problema, i el teu [grup local](/community/) coneix la xarxa que tens al voltant.

@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6097329d'
-  seeded: '2026-12-18'
+  source_hash: '12801d33'
+  seeded: '2026-12-25'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 Meddalwedd am ddim ar gyfer radios LoRa bach yw MeshCore. Mae LoRa yn dechneg radio
@@ -57,9 +57,9 @@ Mae un radio LoRa yn cyrraedd ychydig gilometrau mewn tref, a llawer ymhellach o
 
 Does neb yn berchen ar y rhwyll. Mae pob nod a phob ailadroddydd yn perthyn i rywun yn y gymuned. Mae'r rhwyll yn cyrraedd cyn belled ag y mae eu hailadroddyddion nhw'n cyrraedd.
 
-## Y 3 math o nod {#roles}
+## Y mathau o nod {#roles}
 
-Ti sy'n dewis pa fath o nod yw e pan fyddi di'n ei fflachio. Cydymaith yw dy nod cyntaf.
+Rwyt ti'n dewis pa fath o nod fydd e pan fyddi di'n gosod MeshCore arno. Companion yw dy nod cyntaf. Heblaw'r 3 isod mae nod synhwyrydd hefyd, sy'n mesur pethau: edrycha [ar gyfer beth mae pobl yn ei ddefnyddio](#uses).
 
 **Cydymaith.** Dy radio dy hun. Mae'n paru â'r ap MeshCore ar dy ffôn neu dy liniadur dros Bluetooth neu USB. Mae gan rai eu sgrin a'u bysellfwrdd eu hunain. Yn yr ap rwyt ti'n darllen ac yn teipio. Mae'r cydymaith yn cadw dy gysylltiadau a'th sianeli, a'r negeseuon a gyrhaeddodd tra nad oedd yr ap wedi'i gysylltu. Dydy cydymaith ddim yn trosglwyddo negeseuon dros bobl eraill.
 
@@ -78,21 +78,25 @@ yn dilyn y llwybr a gofnodwyd, a dim ond yr ailadroddyddion arno sy'n anfon. Pan
 yn torri, mae'r ap yn anfon gorlif eto. Mae gan bob cyfeiriad ei lwybr ei hun, felly
 gall dy negeseuon a'r atebion fynd drwy ailadroddyddion gwahanol.
 
-Mae'r derbynnydd yn cadarnhau pob neges uniongyrchol. Ar y neges gyntaf, mae'r
-cadarnhad yn teithio gyda'r llwybr ac yn mynd yn ôl fel gorlif. Wedi hynny, mae'n dilyn
-y llwybr yn ôl. Dim ond pan fydd y cadarnhad yn dy gyrraedd di y mae dy ap yn nodi
-bod neges wedi cyrraedd. Felly gall y person arall fod wedi'i darllen tra bod dy ap yn dal
-i aros. Yn yr achos hwnnw, aeth y cadarnhad ar goll, neu roedd y signal yn ôl yn rhy wan.
-
-Does gan adverts ddim rhan yn y llwybro. Mae ailadroddyddion yn trosglwyddo gorlifoedd ac yn dilyn llwybrau
-heb glywed yr un advert. Yr unig beth mae advert, neu god QR, yn ei wneud yw dy ychwanegu
-at gysylltiadau rhywun. Mae angen dy allwedd gyhoeddus arnyn nhw i anfon neges uniongyrchol atat ti.
+Mae'r derbynnydd yn cadarnhau pob neges uniongyrchol, ac wedyn mae dy ap yn ei marcio fel un sydd wedi cyrraedd. Weithiau dim ond y cadarnhad sy'n mynd ar goll ar y ffordd yn ôl. Mae'r person arall eisoes wedi darllen dy neges tra bod dy ap yn dal i aros.
 
 Does gan negeseuon at sianel ddim un cyfeiriad, felly maen nhw bob amser yn gorlifo. Does neb
 yn eu cadarnhau: dwyt ti ddim yn gweld pwy gafodd un, ac mae nod y tu hwnt i gyrraedd yn ei
 cholli am byth. Dim ond [gweinydd ystafell](#roles) sy'n cadw negeseuon tan wedyn.
 
 Mae ailadroddyddion yn cofio beth maen nhw wedi'i anfon ymlaen yn ddiweddar. Maen nhw'n gollwng copïau sy'n cyrraedd eto ar hyd llwybr arall. Gall neges groesi hyd at 64 ailadroddydd, neu 32 pan fo'r rhagosodiad yn defnyddio IDs 2 beit.
+
+## Pa mor bell mae neges yn cyrraedd {#reach}
+
+Nodau sy'n adrodd yr hyn maen nhw'n ei glywed i [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) yw arsylwyr. Mae eu hadroddiadau'n dangos pa mor bell mae negeseuon yn cyrraedd yn ymarferol. Mae'r ffigurau hyn o 25 Rhagfyr 2026.
+
+Clywodd yr arsylwyr tua 590,000 o becynnau gwahanol mewn 24 awr, o 38 gwlad. Ar y sianel Public yn unig, ysgrifennodd pobl rhwng 7,500 a 9,500 o negeseuon y dydd yn ystod yr wythnos flaenorol.
+
+Mae'r rhan fwyaf o ddolenni'n fyr. Mae mwy na hanner y dolenni rhwng 2 nod yn fyrrach na 20 km, ac mae 9 o bob 10 yn fyrrach na 100 km. Mae'r ddolen hiraf o'r Iseldiroedd sy'n gweithio i'r ddau gyfeiriad yn cyrraedd 149 km, i mewn i'r Almaen.
+
+Mae'r rhan fwyaf o becynnau'n cyrraedd ar ôl ychydig o neidiau. Un cam o un ailadroddydd i'r nesaf yw naid. Mae hanner yr holl adverts yn cael eu clywed o fewn 4 naid, a 9 o bob 10 o fewn 8.
+
+Felly rwyt ti'n cyrraedd dy dref a dy ranbarth, ac weithiau'r wlad drws nesaf. Dwyt ti ddim yn sgwrsio â phen arall Ewrop, ac mae hynny'n fwriadol: mae [rhanbarthau](/guides/settings/) yn cadw negeseuon yn lleol, sy'n gadael amser ar yr awyr i'r bobl gerllaw.
 
 ## Amgryptio a phreifatrwydd {#encryption}
 
@@ -112,7 +116,7 @@ Mae hysbysebion wedi'u llofnodi ond heb eu hamgryptio. Gall pawb o fewn cyrraedd
 
 ## Y band 868 MHz yn Ewrop {#band}
 
-Yn Ewrop, mae MeshCore yn defnyddio rhan fach o'r band 868 MHz y caiff unrhyw un ei defnyddio heb drwydded. Mae ei ragosodiad radio Ewropeaidd, EU/UK (Narrow), ar 869.618 MHz ar sianel 62.5 kHz. Mae hynny y tu mewn i'r is-fand 869.40-869.65 MHz, sy'n caniatáu hyd at 500 mW e.r.p. Caiff dyfais anfon yno am 10% o'r amser ar y mwyaf. Mae [adran gyfreithiol y canllaw ailadroddyddion](/repeater-guide/#legal) yn rhoi'r manylion a'r cyfyngiadau fesul gwlad.
+Yn Ewrop, mae MeshCore yn defnyddio rhan fach o'r band 868 MHz, y gall unrhyw un ei ddefnyddio heb drwydded. Set barod o werthoedd radio yw *rhagosodiad* (preset). Mae'r un Ewropeaidd, EU/UK (Narrow), yn defnyddio 869.618 MHz gyda sianel 62.5 kHz o led. Mae yn yr is-fand 869.40-869.65 MHz, sy'n caniatáu hyd at 500 mW e.r.p. Yno caiff dyfais drawsyrru am 10% o'r amser ar y mwyaf. Mae [rhan gyfreithiol y canllaw ailadroddyddion](/repeater-guide/#legal) yn rhoi'r manylion a'r terfynau fesul gwlad.
 
 Mae pawb mewn ardal yn defnyddio'r un rhagosodiad, neu ni all eu radios glywed ei gilydd. Mae rhai gwledydd a rhanbarthau yn defnyddio amrywiad: mae dy [grŵp lleol](/community/) yn gwybod pa un.
 
@@ -169,12 +173,3 @@ Mae rhai awdurdodau'n adeiladu neu'n profi system wrth gefn ar MeshCore. Fe wnae
   Maen nhw'n defnyddio radio llais yn gyntaf a MeshCore fel ail haen ar gyfer testun.
 
 Does neb yn gwybod a yw'r rhwyll o dy gwmpas di'n gweithio mewn argyfwng.
-
-## O ble mae'r data'n dod {#data}
-
-Mae'r chwiliad ar y dudalen [grwpiau lleol](/community/) yn edrych am leoedd mewn copi o'r
-rhestrau lleoedd a chodau post am ddim gan [GeoNames](https://www.geonames.org/),
-dan drwydded
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Mae'r copi ar
-y wefan hon. Dyw dy chwiliad byth yn gadael dy ddyfais, a does dim cais yn mynd at
-GeoNames.

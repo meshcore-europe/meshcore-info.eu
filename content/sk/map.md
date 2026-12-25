@@ -6,18 +6,14 @@ description: 'Živé mapy MeshCore, mapy pokrytia a analyzátory paketov pre Eur
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6063c41f'
-  seeded: '2026-12-12'
+  source_hash: 'e0c67ce5'
+  seeded: '2026-12-25'
   fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
-  sections: ['6063c41f']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
+  sections: ['e0c67ce5']
+  blocks: ['e867bc5e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
-Uzol sa na týchto mapách objaví, keď ho zverejní jeho vlastník alebo keď ho
-zachytí *observer*: uzol, ktorý cez MQTT preposiela to, čo zachytí. Preto
-žiadna mapa nie je úplná. Analyzátory zobrazujú prevádzku, ktorú prijímajú ich
-observery: pakety, trasy a aktivitu v kanáloch. Priame správy zostávajú šifrované,
-takže ich obsah žiadny analyzátor nezobrazí.
+Uzol sa na týchto mapách objaví, keď ho majiteľ zverejní alebo keď ho počuje *observer*: uzol, ktorý cez internet hlási, čo počuje. Preto žiadna mapa nie je úplná. Analyzátory ukazujú prevádzku, ktorú prijímajú ich observery: pakety, trasy a aktivitu kanálov. Priame správy ostávajú šifrované, takže žiadny analyzátor neukazuje, čo v nich je.
 
 Uzol je na mape tam, kam ho umiestnil jeho vlastník, a táto poloha môže byť
 nesprávna alebo zastaraná. Správa typu flood putuje naraz viacerými cestami. Trasa

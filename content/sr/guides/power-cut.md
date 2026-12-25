@@ -5,11 +5,11 @@ description: 'Pripremi MeshCore za dug nestanak struje: napuni i testiraj svoj c
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd4600a45'
-  seeded: '2026-12-18'
+  source_hash: '4d7e9406'
+  seeded: '2026-12-25'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
+  sections: ['1aeff80d', 'c0199dfb', 'c0c904d3', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', '34a375cc', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 Companion i repetitor na bateriji nastavljaju da prenose poruke kad nestanu struja i internet. To radi samo ako sve podesiš unapred. Dok nema struje, ne možeš da preuzmeš aplikaciju, potražiš kanal ili kupiš ploču. Ova stranica prati MeshCore firmver 1.19.0.
@@ -43,13 +43,9 @@ repetitora oko tebe, njihovih baterija i saobraćaja.
 
 Repetitor prosleđuje poruke dalje za sve. Ako radi na struju iz mreže, staje kad nestane struje. Da bi nastavio da radi:
 
-- **Daj mu bateriju.** Planiraj najmanje 5 do 7 dana bez sunca.
-  [Vodič za repetitor](/repeater-guide/#power) pokazuje kako da izmeriš
-  potrošnju i odrediš veličinu baterije i panela.
-- **Uključi štednju energije.** Komanda `powersaving on` omogućava repetitoru da spava
-  između paketa.
-- **Neka sat preživi nestanak struje.** Repetitor bez modula za sat gubi tačno vreme pri
-  svakom nestanku struje. Komandom `clock sync` sa telefona ponovo ga podešavaš.
+- **Daj mu bateriju.** Računaj na najmanje 5 do 7 dana bez sunca. [Vodič za repetitore](/repeater-guide/#power) pokazuje kako da izmeriš potrošnju i odabereš veličinu baterije i panela.
+- **Uključi štednju energije.** `powersaving on` pušta repetitor da spava između paketa.
+- **Drži sat tačnim.** Repetitor bez modula sata gubi vreme pri svakom nestanku struje. `clock sync` sa tvog telefona ga ponovo podešava.
 
 ## Dok nema struje {#during}
 

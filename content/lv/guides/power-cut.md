@@ -5,11 +5,11 @@ description: 'Sagatavo MeshCore ilgam elektrības pārtraukumam: uzlādē un pā
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd4600a45'
-  seeded: '2026-12-18'
+  source_hash: '4d7e9406'
+  seeded: '2026-12-25'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
+  sections: ['1aeff80d', 'c0199dfb', 'c0c904d3', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', '34a375cc', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 Companion un retranslators ar akumulatoru turpina pārsūtīt ziņas, kad
@@ -51,14 +51,9 @@ retranslatoriem tev apkārt, to akumulatoriem un datplūsmas.
 Retranslators pārsūta ziņas tālāk visiem. Ja tas darbojas no elektrotīkla,
 tas apstājas, tiklīdz pazūd elektrība. Lai tas turpinātu darboties:
 
-- **Pievieno akumulatoru.** Rēķinies ar vismaz 5 līdz 7 dienām bez saules.
-  [Retranslatoru ceļvedī](/repeater-guide/#power) aprakstīts, kā izmērīt
-  slodzi un izvēlēties akumulatora un paneļa izmēru.
-- **Ieslēdz enerģijas taupīšanu.** Ar `powersaving on` retranslators starp
-  paketēm pāriet miega režīmā.
-- **Parūpējies, lai pulkstenis nepazustu.** Retranslators bez pulksteņa
-  moduļa katrā elektrības pārtraukumā zaudē laiku. Ar `clock sync` no
-  tālruņa tu to iestati no jauna.
+- **Dod tam akumulatoru.** Rēķinies ar vismaz 5 līdz 7 dienām bez saules. [Retranslatoru ceļvedis](/repeater-guide/#power) rāda, kā izmērīt patēriņu un izvēlēties akumulatora un paneļa izmēru.
+- **Ieslēdz enerģijas taupīšanu.** `powersaving on` ļauj retranslatoram gulēt starp paketēm.
+- **Uzturi pulksteni pareizu.** Retranslators bez pulksteņa moduļa zaudē laiku pie katra strāvas pārrāvuma. `clock sync` no tava tālruņa to iestata no jauna.
 
 ## Kamēr elektrības nav {#during}
 

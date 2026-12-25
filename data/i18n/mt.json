@@ -647,6 +647,12 @@
     "_seeded": "2026-11-02",
     "_source": "2890ece6"
   },
+  "home_live_nodes": {
+    "value": "nodes li nstemgħu fl-aħħar 7 ijiem",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "0e5d5395"
+  },
   "home_live_source": {
     "value": "Numri minn meshcore-analyzer.eu",
     "_ai": true,
@@ -3671,6 +3677,12 @@
     "_seeded": "2026-12-18",
     "_source": "6931289c"
   },
+  "project.meshcore-crypto-guide.desc": {
+    "value": "Kif MeshCore jikkripta l-messaġġi privati, il-kanali u l-logins tar-repeaters, għal nies li jibnu għodod: it-tqassim tal-pakkett, iċ-ċwievet u eżempji f'Python. Miktub f'Jannar 2026 għall-firmware ta' dak iż-żmien, għalhekk iċċekkja d-dettalji mal-kodiċi sors attwali.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "183be08c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Katalgu tal-ekosistema ta' MeshCore: netwerks reġjonali bis-settings tar-radju tagħhom, apparati, builds tal-firmware u software. Fih ukoll kaxxi li tista' tipprintja bl-3D u lista ta' kmandi tar-repeater.",
     "_ai": true,
@@ -5112,10 +5124,10 @@
     "_source": "fc015cac"
   },
   "cmd_erase_desc": {
-    "value": "Iħassar is-sistema tal-fajls tan-node, inklużi s-settings u l-identità tiegħu, mis-serjali biss. Użah għal factory reset, għax ma tistax treġġgħu lura.",
+    "value": "Iħassar il-ħażna tan-node, inklużi s-settings u l-identità. Jaħdem biss permezz tal-USB. Użah għal factory reset, għax ma jistax jitreġġa' lura.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25",
+    "_source": "12a7bc44"
   },
   "cmd_room_post_desc": {
     "value": "Jippubblika messaġġ fil-kamra f'isem ir-room server innifsu. Kulħadd fil-kamra jirċevih bħal kull post ieħor.",
@@ -7926,10 +7938,10 @@
     "_source": "e8dc9deb"
   },
   "booklet_a_cost": {
-    "value": "Biex tibda, għandek bżonn companion biss (l-isem li MeshCore jagħti lir-rwol tar-radju fit-tarf li jirċievi). Issib wieħed minn 15-il euro, u wieħed tajjeb normalment jiswa madwar 40. M'hemmx spejjeż kontinwi bħal abbonament, u m'għandekx bżonn tirreġistra.",
+    "value": "Biex tibda, biżżejjed companion: ir-radju żgħir li bih tibgħat il-messaġġi tiegħek. Issib wieħed minn 15-il ewro, u wieħed tajjeb jiswa bejn 25 u 60. M'hemmx spejjeż kontinwi bħal abbonament, u m'għandekx għalfejn tirreġistra.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25",
+    "_source": "6b495f26"
   },
   "booklet_q_join": {
     "value": "Kif ningħaqad?",
@@ -8052,10 +8064,10 @@
     "_source": "6e8065fb"
   },
   "booklet_about": {
-    "value": "meshcore-info.eu jispjega MeshCore għall-Ewropa, f'33 lingwa: is-settings, il-gwidi u l-għodod li jaqsmu l-meshes lokali. Voluntiera jżommu s-sit għaddej, u l-għajnuna hija milqugħa.",
+    "value": "meshcore-info.eu jispjega MeshCore għall-Ewropa, f'34 lingwa: is-settings, il-gwidi u l-għodod li jaqsmu bejniethom il-meshes lokali. Voluntiera jżommu s-sit għaddej u kull għajnuna hija milqugħa.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25",
+    "_source": "045421f9"
   },
   "meetings_strip_title": {
     "value": "Il-ġimgħat 8 li ġejjin",
@@ -8243,6 +8255,12 @@
     "_seeded": "2026-11-04",
     "_source": "8406d032"
   },
+  "meetings_all_count": {
+    "value": "Il-{n} laqgħat kollha",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "b3506401"
+  },
   "meetings_next": {
     "value": "Il-laqgħa li jmiss",
     "_ai": true,
@@ -8388,10 +8406,22 @@
     "_source": "65a782e4"
   },
   "meetings_add_open": {
-    "value": "Kulħadd jista' jissieħeb f'din il-laqgħa, mingħajr stedina.",
+    "value": "Kulħadd jista' jiġi għal din il-laqgħa, mingħajr stedina. Tista' wkoll tirreġistra minn qabel.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25",
+    "_source": "7b3e4133"
+  },
+  "meetings_add_signup": {
+    "value": "Paġna tar-reġistrazzjoni, jekk trid tirreġistra l-ewwel",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "bac7994f"
+  },
+  "meetings_signup": {
+    "value": "Irreġistra l-ewwel",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "ecf5bcda"
   },
   "meetings_add_open_form": {
     "value": "Iftaħ il-formola fuq GitHub",
@@ -8434,6 +8464,12 @@
     "_ai": true,
     "_seeded": "2026-11-04",
     "_source": "6d65a445"
+  },
+  "meetings_add_need_signup": {
+    "value": "Żid il-link sħiħ għall-paġna tar-reġistrazzjoni, li jibda b'https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "5df0395c"
   },
   "meetings_add_need_open": {
     "value": "Aħna nniżżlu biss laqgħat li kulħadd jista' jissieħeb fihom.",
@@ -8634,10 +8670,16 @@
     "_source": "e6c93768"
   },
   "home_near_settings_lead": {
-    "value": "Kull żona hawn taħt għandha s-settings tar-radju tagħha. Agħżel tiegħek.",
+    "value": "Kull żona għandha s-settings tar-radju tagħha. Agħżel tiegħek.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25",
+    "_source": "18bd5f86"
+  },
+  "home_near_meetings_count": {
+    "value": "{n} li ġejjin",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "cca28cca"
   },
   "home_near_settings_all": {
     "value": "Settings rakkomandati",

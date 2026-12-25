@@ -5,20 +5,14 @@ description: Стартирай meshcoretomqtt на Raspberry Pi или друг
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6ea21cd5'
-  seeded: '2026-12-13'
+  source_hash: 'a89b8e16'
+  seeded: '2026-12-25'
   fields: {title: 'fd2dd667', lead: 'fa0c29ce', description: 'ed719ece'}
-  sections: ['b9f2aee4', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
-  blocks: ['b9f2aee4', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
+  sections: ['cb668439', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
+  blocks: ['cb668439', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
 ---
 
-Ретрансляторът е възел, който препраща съобщенията нататък. Искаш трафикът му да стига до MQTT
-брокер: твой собствен за табло или база данни, или брокера на
-[MeshCore Analyzer](https://meshcore-analyzer.eu/). Или ретрансляторът ти няма
-собствен Wi-Fi, но до него има Raspberry Pi или сървър.
-[meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), инструмент от общността,
-е мостът: той изпраща трафика от този компютър. Ретрансляторът ти продължава да
-препраща, защото мостът само чете това, което ретрансляторът записва в лога през USB.
+Ретранслаторът е възел, който препраща съобщения. Можеш да изпращаш това, което чува, към MQTT брокер, тоест сървъра, който го приема: твой собствен, за табло или база данни, или този на [MeshCore Analyzer](https://meshcore-analyzer.eu/). Това работи и когато ретранслаторът ти няма собствен Wi-Fi, но до него има Raspberry Pi или сървър. [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), инструмент на общността, е мостът: той изпраща трафика от този компютър. Ретранслаторът ти продължава да препраща, защото мостът само чете това, което той записва през USB.
 
 ## Какво ти трябва {#need}
 

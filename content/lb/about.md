@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6097329d'
-  seeded: '2026-12-18'
+  source_hash: '12801d33'
+  seeded: '2026-12-25'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 MeshCore ass gratis Software fir kleng LoRa-Radioen. LoRa ass eng Radiotechnik,
@@ -57,9 +57,9 @@ E LoRa-Radio erreecht an enger Stad e puer Kilometer, a vun engem Hiwwel oder Da
 
 Kengem gehéiert de Mesh. All Node an all Repeater gehéiert engem aus der Communautéit. De Mesh geet sou wäit wéi hir Repeateren.
 
-## Déi 3 Zorte vun Noden {#roles}
+## D'Zorte vun Nodes {#roles}
 
-Du wiels, wat fir eng Zort Node et ass, wann s du en flashs. Däin éischten Node ass e Companion.
+Du wiels, wat fir en Node et gëtt, wann s du MeshCore drop installéiers. Däin éischten Node ass e Companion. Nieft den 3 hei drënner gëtt et och e Sensor-Node, dee Saache moosst: kuck, [fir wat d'Leit e benotzen](#uses).
 
 **Companion.** Däin eegene Radio. Du verbënns en iwwer Bluetooth oder USB mat der MeshCore-App op dengem Telefon oder Laptop; verschiddener hunn en eegene Bildschierm an eng eegen Tastatur. An der App liess a schreifs du. De Companion späichert deng Kontakter a Kanäl, an och d'Messagen, déi ukomm sinn, wärend d'App net verbonnen war. E Companion gëtt keng Message fir anerer weider.
 
@@ -78,16 +78,7 @@ dem gespäicherte Wee, an nëmmen d'Repeateren op deem Wee senden. Wann de Wee
 ofbrécht, mécht d'App nees e Flood. All Richtung huet hiren eegene Wee, dofir
 kënnen deng Messagen an d'Äntwerten iwwer aner Repeateren goen.
 
-Den Empfänger bestätegt all Direktmessage. Beim éischte Message reest d'Bestätegung
-mam Wee mat a geet als Flood zréck. Duerno follegt se dem Wee zréck. Deng App
-markéiert e Message eréischt als ukomm, wann d'Bestätegung bei dir ukënnt. Et
-ka also sinn, datt déi aner Persoun e scho gelies huet, wärend deng App nach
-waart. An deem Fall ass d'Bestätegung verluer gaangen, oder d'Signal zréck war
-ze schwaach.
-
-Adverts spillen beim Routing keng Roll. Repeateren ginn Flooden weider a follegen
-Routen, ouni och nëmmen een Advert héieren ze hunn. En Advert oder e QR-Code setzt dech
-nëmmen an d'Kontakter vun enger anerer Persoun. Déi brauch däin ëffentleche Schlëssel, fir dir eng Direktmessage ze schécken.
+Den Empfänger bestätegt all Direktmessage, an deng App markéiert en dann als ugekomm. Heiansdo geet nëmmen d'Bestätegung um Réckwee verluer. Déi aner Persoun huet däi Message scho gelies, während deng App nach waart.
 
 Messagen un e Kanal hunn keng eenzeg Adress, dofir ginn se ëmmer als Flood eraus. Keen
 bestätegt se: du gesäis net, wien eng kritt huet, an en Node ausser Reechwäit verpasst
@@ -96,6 +87,18 @@ se fir ëmmer. Nëmmen e [Room Server](#roles) behält Posts fir spéider.
 Repeateren erënnere sech un dat, wat se viru Kuerzem weiderginn hunn, a verwerfe Kopien, déi
 nach eng Kéier iwwer en anere Wee ukommen. E Message ka bis zu 64 Repeateren passéieren, oder 32, wann de Preset 2-Byte-IDe
 benotzt.
+
+## Wéi wäit e Message kënnt {#reach}
+
+Observer sinn Nodes, déi dat, wat se héieren, un [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) mellen. Hir Meldunge weisen, wéi wäit Messagen an der Praxis kommen. Dës Zuele si vum 25. Dezember 2026.
+
+D'Observer hunn a 24 Stonne ronn 590.000 verschidde Pakete héieren, aus 38 Länner. Eleng um Kanal Public hunn d'Leit an der Woch dovir tëscht 7.500 an 9.500 Messagen den Dag geschriwwen.
+
+Déi meescht Verbindunge si kuerz. Méi wéi d'Hallschent vun de Verbindungen tëscht 2 Nodes ass méi kuerz wéi 20 km, an 9 vun 10 si méi kuerz wéi 100 km. Déi längst Verbindung aus Holland, déi a béid Richtunge funktionéiert, geet 149 km wäit, bis an Däitschland.
+
+Déi meescht Pakete kommen no e puer Hops un. En Hop ass ee Schrëtt vun engem Repeater bei deen nächsten. D'Hallschent vun allen Adverts gëtt bannent 4 Hops héieren, an 9 vun 10 bannent 8.
+
+Du erreechs also deng Stad an deng Regioun, an heiansdo d'Nopeschland. Du chatts net mam aneren Enn vun Europa, an dat ass gewollt: [Regiounen](/guides/settings/) halen d'Messagë lokal, sou bleift Sendezäit fir d'Leit an der Géigend.
 
 ## Verschlësselung a Privatsphär {#encryption}
 
@@ -115,8 +118,7 @@ Adverte si signéiert, awer net verschlësselt. Den Numm vun dengem Node, a seng
 
 ## De Band vun 868 MHz an Europa {#band}
 
-An Europa benotzt MeshCore e klengen Deel vum Band vun 868 MHz, deen jiddereen ouni Lizenz benotze dierf. Säi europäesche Radio-Preset, EU/UK (Narrow), läit op 869.618 MHz op engem Kanal vu 62.5 kHz. Dat ass am Ënnerband 869.40-869.65 MHz, deen bis zu 500 mW e.r.p. erlaabt. En Apparat dierf do héchstens 10% vun der Zäit schécken. An der
-[juristescher Sektioun vum Repeater-Guide](/repeater-guide/#legal) stinn d'Detailer an d'Limitte pro Land.
+An Europa benotzt MeshCore e klengen Deel vum 868 MHz-Band, dat jiddereen ouni Lizenz benotze kann. E *Preset* ass e fäerdege Saz vu Radio-Wäerter. Deen europäeschen, EU/UK (Narrow), benotzt 869.618 MHz mat engem 62.5 kHz breede Kanal. E läit am Ënnerband 869.40-869.65 MHz, dat bis zu 500 mW e.r.p. erlaabt. Do däerf en Apparat héchstens 10% vun der Zäit senden. De [legalen Deel vum Repeater-Guide](/repeater-guide/#legal) gëtt d'Detailer an d'Limitte pro Land.
 
 Jiddereen an enger Regioun benotzt de selwechte Preset, soss kënnen d'Radioe sech net héieren. Verschidde Länner a Regioune benotzen eng Variant: deng
 [lokal Grupp](/community/) weess, wéi eng.
@@ -175,12 +177,3 @@ Beispiller am November 2026 nogekuckt.
   Si setzen an éischter Linn op Sprechfunk a benotzen MeshCore als zweet Schicht fir Text.
 
 Ob de Mesh bei dir an engem Noutfall funktionéiert, weess keen.
-
-## Wou d'Donnéeën hierkommen {#data}
-
-D'Sich op der Säit [lokal Gruppen](/community/) sicht Uertschaften an enger Kopie
-vun de gratis Lëschte mat Uertschaften a Postleitzuelen vu [GeoNames](https://www.geonames.org/),
-ënner der Lizenz
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). D'Kopie läit op
-dësem Site. Deng Sich verléisst ni däin Apparat, a keng Ufro geet un
-GeoNames.

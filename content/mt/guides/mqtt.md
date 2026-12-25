@@ -5,17 +5,17 @@ description: Ibdel repeater ESP32 f'observer ta' MeshCore bil-firmware DMC obser
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '81677637'
-  seeded: '2026-12-13'
+  source_hash: '451324cf'
+  seeded: '2026-12-25'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
+  sections: ['14989064', '178bccdd', '311cb4be', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '3d849af8', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '07d1bd26', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Observer huwa node li jirrapporta wkoll dak li jisma' fuq MQTT, permezz tal-Wi-Fi. Kull observer juri ftit iktar mill-mesh fuq il-[MeshCore Analyzer](https://meshcore-analyzer.eu/) u fuq il-[mapep tal-kopertura](/map/). B'din il-gwida tibdel repeater (node li jgħaddi l-messaġġi) f'observer. Ir-repeater ikompli jgħaddi l-messaġġi, u r-rapport imur f'direzzjoni waħda: xejn ma jerġa' lura fuq il-mesh.
 
 {{< callout type="warning" >}}
-Din il-gwida hija għall-**firmware DMC observer**, il-build observer ta' [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore), ibbażat fuq MeshCore 1.18.0. MeshCore standard m'għandux MQTT. Qrajna kull kmand hawn taħt mis-sors tal-firmware, fil-build `32dd8ad` tad-19 ta' Ottubru 2026.
+Din il-gwida hija għall-**firmware DMC observer**, il-build observer ta' [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore), ibbażat fuq MeshCore 1.19.0. MeshCore standard m'għandux MQTT. Qrajna kull kmand hawn taħt mis-sors tal-firmware, fil-build `32dd8ad` tad-19 ta' Ottubru 2026.
 {{< /callout >}}
 
 ## X'għandek bżonn {#need}
@@ -36,7 +36,7 @@ Il-[flasher](/firmware/flasher/) fuq dan is-sit fih MeshCore standard biss. Il-f
 2. Agħżel **Full flash** l-ewwel darba: dan jibdel kollox fuq il-bord, inkluża t-tabella tal-partizzjonijiet. L-app update iżomm dak li hemm u huwa għall-aġġornamenti ta' wara.
 3. Ikkonfigura r-repeater tiegħek bħas-soltu: l-isem, il-preset tar-radju u l-password tal-admin, kif tgħid il-[gwida tar-repeater](/repeater-guide/#config).
 
-Dan il-firmware huwa l-build **dev** u jaġġorna lilu nnifsu mill-kanal dev meta tikteb `ota update`. Il-kanal stable għadu fuq 1.17.1, għalhekk ibqa' fuq dev għal din il-gwida.
+Dan il-firmware huwa l-verżjoni **dev**, u jaġġorna mill-kanal dev meta tittajpja `ota update`. Il-kanal stable għandu 1.19.0.1. Biex taqleb għalih, ittajpja `ota branch stable`.
 
 ## Is-settings {#settings}
 

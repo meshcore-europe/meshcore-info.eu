@@ -7,22 +7,20 @@ eyebrow: 868 MHz · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac192638'
-  seeded: '2026-12-12'
+  source_hash: '0adeb699'
+  seeded: '2026-12-25'
   fields: {title: '4ba5121d', lead: '21a9f471', description: 'fb70b834', eyebrow: '90002d20'}
-  sections: ['ac192638']
-  blocks: ['71f8d339', '6e023204', 'c12b3629']
+  sections: ['0adeb699']
+  blocks: ['240bb2bc', 'e919a4b2', 'c7fc15a2', '6e023204', 'c12b3629']
 ---
 
-Vali siit plaat, seejärel näitab [Alusta](/get-started/), kuidas püsivara peale laadida ja
-rakendus siduda. Esimeseks sõlmeks vali sisseehitatud akuga **companion**. Kannad
-seda kaasas ja saadad sõnumeid telefoni või sülearvuti rakendusest, Bluetoothi või USB kaudu.
-Mõnel on oma ekraan ja klaviatuur ning need töötavad iseseisvalt. **Repiiteri**
-(sõlm, mis sõnumeid edasi saadab, enamasti päikeseenergial) jaoks vali
-nRF52840 protsessoriga väikese voolutarbega plaat. **Room server** salvestab
-sõnumeid, et inimesed saaksid neid hiljem lugeda. Võta 868 MHz versioon ja ühenda
-antenn enne, kui seadme sisse lülitad. [Antennijuhend](/guides/antenna/)
-selgitab, millist antenni, pistikut ja kaablit sõlm vajab.
+Esimeseks sõlmeks vali sisseehitatud akuga **companion**, 868 MHz versioon. [Alustamine](/get-started/) juhatab sind seejärel karbist esimese sõnumini.
+
+- **Companion:** sõlm, mida kannad kaasas ja millelt kirjutad, rakendusega telefonis või sülearvutis. Mõnel on oma ekraan ja klaviatuur ning need töötavad iseseisvalt.
+- **Repiiter:** sõlm, mis edastab sõnumeid, enamasti päikeseenergial. Vali väikese voolutarbega plaat, millel on protsessor nRF52840.
+- **Room server:** sõlm, mis salvestab sõnumeid, et inimesed saaksid neid hiljem lugeda.
+
+Ühenda antenn enne, kui sõlme sisse lülitad. [Antennijuhend](/guides/antenna/) selgitab, millist antenni, pistikut ja kaablit on vaja.
 
 Iga allpool oleva plaadi juures on märgitud rollid, millest igaühe jaoks on olemas ametlik MeshCore'i püsivara.
 Iga kaart viitab tootja tehnilistele andmetele ja näitab kuupäeva, mil me neid viimati kontrollisime.

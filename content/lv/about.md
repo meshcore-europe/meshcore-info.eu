@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6097329d'
-  seeded: '2026-12-18'
+  source_hash: '12801d33'
+  seeded: '2026-12-25'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 MeshCore ir bezmaksas programmatūra maziem LoRa radio. LoRa ir radiotehnoloģija,
@@ -56,9 +56,9 @@ Viena LoRa radioierīce pilsētā aizsniedz dažus kilometrus, bet no pakalna va
 
 Mesh tīkls nepieder nevienam. Katrs mezgls un katrs retranslators pieder kādam kopienas dalībniekam. Mesh tīkls sniedzas tik tālu, cik tālu sniedzas viņu retranslatori.
 
-## 3 mezglu veidi {#roles}
+## Mezglu veidi {#roles}
 
-Mezgla veidu tu izvēlies, kad ieraksti tajā programmaparatūru. Tavs pirmais mezgls ir companion.
+Mezgla veidu izvēlies, kad instalē tajā MeshCore. Tavs pirmais mezgls ir companion. Bez 3 tālāk minētajiem ir arī sensora mezgls, kas mēra dažādas lietas: skati, [kam cilvēki to izmanto](#uses).
 
 **Companion.** Tava personīgā radioierīce. Tu to savieno ar MeshCore lietotni telefonā vai klēpjdatorā pa Bluetooth vai USB. Dažām ierīcēm ir savs ekrāns un tastatūra. Lietotnē tu lasi un raksti. Companion mezgls glabā tavus kontaktus un kanālus, kā arī ziņas, kas pienāca, kamēr lietotne nebija savienota. Companion mezgls citu ziņas tālāk nenodod.
 
@@ -77,21 +77,25 @@ iet pa saglabāto ceļu, un sūta tikai tie retranslatori, kas ir šajā ceļā.
 pārtrūkst, lietotne atkal sūta flood. Katram virzienam ir savs ceļš, tāpēc
 tavas ziņas un atbildes var iet caur dažādiem retranslatoriem.
 
-Saņēmējs apstiprina katru tiešo ziņu. Pirmajai ziņai apstiprinājums nes līdzi ceļu
-un atgriežas ar flood. Pēc tam tas atgriežas pa šo ceļu. Tava lietotne
-atzīmē ziņu kā pienākušu tikai tad, kad apstiprinājums nonāk pie tevis. Tāpēc otrs
-cilvēks, iespējams, jau ir izlasījis ziņu, kamēr tava lietotne vēl gaida. Tādā gadījumā
-apstiprinājums ir pazudis vai signāls atpakaļ bija par vāju.
-
-Adverti maršrutēšanā nepiedalās. Retranslatori pārsūta flood ziņas un seko ceļiem,
-pat ja nav dzirdējuši nevienu advert. Advert vai QR kods tikai pievieno tevi
-kāda cilvēka kontaktiem. Lai sūtītu tev tiešo ziņu, viņam vajadzīga tava publiskā atslēga.
+Saņēmējs apstiprina katru tiešo ziņu, un tava lietotne tad atzīmē to kā piegādātu. Dažreiz atpakaļceļā pazūd tikai apstiprinājums. Otrs cilvēks tavu ziņu jau ir izlasījis, kamēr tava lietotne vēl gaida.
 
 Ziņām kanālā nav vienas adreses, tāpēc tās vienmēr izplatās kā flood. Tās neviens
 neapstiprina: tu neredzi, kas ziņu saņēma, un mezgls ārpus uztveršanas zonas
 to vairs nekad nesaņem. Ierakstus vēlākam saglabā tikai [room server](#roles).
 
 Retranslatori atceras, ko nesen pārsūtīja, un atmet kopijas, kas atkal pienāk pa citu ceļu. Ziņa var iziet cauri līdz 64 retranslatoriem vai līdz 32, ja priekšiestatījums izmanto 2 baitu ID.
+
+## Cik tālu ziņa aiziet {#reach}
+
+Novērotāji ir mezgli, kas ziņo [meshcore-analyzer.eu](https://meshcore-analyzer.eu/), ko tie dzird. To ziņojumi rāda, cik tālu ziņas aiziet praksē. Šie skaitļi ir no 2026. gada 25. decembra.
+
+Novērotāji 24 stundās dzirdēja aptuveni 590 000 dažādu pakešu no 38 valstīm. Kanālā Public vien cilvēki iepriekšējā nedēļā rakstīja 7500 līdz 9500 ziņu dienā.
+
+Lielākā daļa savienojumu ir īsi. Vairāk nekā puse savienojumu starp 2 mezgliem ir īsāki par 20 km, un 9 no 10 ir īsāki par 100 km. Garākais savienojums no Nīderlandes, kas darbojas abos virzienos, sniedzas 149 km līdz Vācijai.
+
+Lielākā daļa pakešu pienāk pēc dažiem lēcieniem. Lēciens ir viens solis no viena retranslatora līdz nākamajam. Puse no visiem advert ir dzirdami 4 lēcienu robežās, un 9 no 10 ir dzirdami 8 lēcienu robežās.
+
+Tātad tu sasniedz savu pilsētu un savu reģionu, dažreiz arī kaimiņvalsti. Ar Eiropas otru galu tu netērzē, un tā ir ar nolūku: [reģioni](/guides/settings/) notur ziņas lokāli, un tā ētera laiks paliek tuvumā esošajiem cilvēkiem.
 
 ## Šifrēšana un privātums {#encryption}
 
@@ -111,7 +115,7 @@ Adverti ir parakstīti, bet nav šifrēti. Tava mezgla nosaukumu un atrašanās 
 
 ## 868 MHz josla Eiropā {#band}
 
-Eiropā MeshCore izmanto nelielu 868 MHz joslas daļu, ko jebkurš drīkst lietot bez licences. Eiropas radio iestatījumu komplekts EU/UK (Narrow) darbojas uz 869.618 MHz ar 62.5 kHz kanālu. Tas ietilpst 869.40-869.65 MHz apakšjoslā, kur atļauts līdz 500 mW e.r.p. Ierīce tur drīkst raidīt ne vairāk kā 10% laika. Sīkāka informācija un ierobežojumi pa valstīm ir [retranslatoru ceļveža juridiskajā sadaļā](/repeater-guide/#legal).
+Eiropā MeshCore izmanto nelielu daļu no 868 MHz joslas, ko ikviens drīkst lietot bez licences. *Priekšiestatījums* ir gatavs radio vērtību komplekts. Eiropas priekšiestatījums, EU/UK (Narrow), izmanto 869.618 MHz ar 62.5 kHz kanālu. Tas atrodas apakšjoslā 869.40-869.65 MHz, kurā atļauts līdz 500 mW e.r.p. Ierīce tur drīkst raidīt ne vairāk kā 10% laika. [Retranslatoru ceļveža juridiskajā sadaļā](/repeater-guide/#legal) ir sīkāka informācija un ierobežojumi pa valstīm.
 
 Visi vienā apvidū izmanto vienu un to pašu iestatījumu komplektu, citādi viņu radioierīces cita citu nedzird. Dažas valstis un reģioni izmanto citu variantu: kuru tieši, zina tava [vietējā grupa](/community/).
 
@@ -168,12 +172,3 @@ Dažas iestādes veido vai testē rezerves sakarus uz MeshCore bāzes. Šos piem
   Vispirms viņi izmanto balss radio, un MeshCore ir otrais slānis teksta ziņām.
 
 Vai mesh tīkls tavā apkārtnē darbosies ārkārtas situācijā, neviens nezina.
-
-## No kurienes nāk dati {#data}
-
-Meklēšana lapā [vietējās grupas](/community/) atrod vietas bezmaksas vietu un
-pasta indeksu sarakstu kopijā, kas ņemta no [GeoNames](https://www.geonames.org/).
-Šie saraksti ir pieejami ar licenci
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Kopija glabājas
-šajā vietnē. Tavs meklējums nekad nepamet tavu ierīci, un uz GeoNames neaiziet
-neviens pieprasījums.

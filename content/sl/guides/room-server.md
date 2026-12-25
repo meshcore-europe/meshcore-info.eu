@@ -5,11 +5,11 @@ description: 'Postavi sobni strežnik za MeshCore: naloži vdelano programsko op
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e6b089dc'
-  seeded: '2026-12-12'
+  source_hash: '1a336daa'
+  seeded: '2026-12-25'
   fields: {title: 'f009824a', lead: 'fee6ea65', description: '64bad31d'}
-  sections: ['e445de0c', 'd5a2ba81', 'a2cac539', 'd9f101ec', 'a7e43b6c', '90136e6c']
-  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '7e664843', '8d420aad', '5af18a4f', 'e0312c5c', 'ed7ec5eb', 'ab1e7d03', 'adc42fbc', 'e239d5d7', '3ecc7110', '99c60406', '65274640', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
+  sections: ['e445de0c', '7d2b6306', 'a2cac539', '78f9240f', 'a7e43b6c', '90136e6c']
+  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '1a58570e', '8d420aad', '5af18a4f', 'e0312c5c', 'ed7ec5eb', 'e8cd46fa', 'adc42fbc', 'e239d5d7', '3ecc7110', '99c60406', '65274640', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
 ---
 
 Ta stran velja za vdelano programsko opremo MeshCore 1.19.0.
@@ -20,11 +20,9 @@ do zadnjih 32. Lokalna skupina ga uporablja za obvestila in zapiske s srečanj.
 
 ## Kaj moraš vedeti najprej {#limits}
 
-- **Objave hrani samo v pomnilniku.** Ponovni zagon ali izpad elektrike jih
-  izbriše. Priklopi ga na stabilno napajanje.
-- **Sporočil ne posreduje naprej.** Za to postavi [repetitor](/repeater-guide/)
-  na ločeni plošči.
-- **Objava ima lahko največ 151 bajtov**, malo manj kot SMS.
+- **Objave hrani samo v pomnilniku.** Ponovni zagon ali izpad elektrike jih izbriše. Zagotovi mu stabilno napajanje.
+- **Privzeto ne ponavlja.** Za to daj [repetitor](/repeater-guide/) na ločeno ploščo.
+- **Objava sprejme do 151 bajtov**, nekoliko manj kot besedilno sporočilo.
 
 ## 1. Naloži vdelano programsko opremo {#flash}
 
@@ -38,8 +36,7 @@ Pi Pico W, majhno ploščo z mikrokrmilnikom.
 
 ## 2. Nastavi ga prek USB {#setup}
 
-Ploščo pusti na kablu USB. Odpri [serijsko konzolo](/firmware/console/)
-v Chromu ali Edgeu in vnesi te ukaze:
+Ploščo pusti na kablu USB. Odpri [serijsko konzolo](/firmware/console/) v brskalniku Chrome, Edge ali Opera in vnesi te ukaze:
 
 | Kaj | Ukaz |
 | --- | --- |

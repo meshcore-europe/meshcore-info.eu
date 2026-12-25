@@ -7,22 +7,20 @@ eyebrow: 868 MHz · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac192638'
-  seeded: '2026-12-12'
+  source_hash: '0adeb699'
+  seeded: '2026-12-25'
   fields: {title: '4ba5121d', lead: '21a9f471', description: 'fb70b834', eyebrow: '90002d20'}
-  sections: ['ac192638']
-  blocks: ['71f8d339', '6e023204', 'c12b3629']
+  sections: ['0adeb699']
+  blocks: ['240bb2bc', 'e919a4b2', 'c7fc15a2', '6e023204', 'c12b3629']
 ---
 
-Ovdje odaberi ploču, a [Prvi koraci](/get-started/) pokazuju kako je flashati i upariti
-s aplikacijom. Za prvi čvor odaberi **companion** s ugrađenom baterijom. Nosiš
-ga sa sobom i šalješ poruke iz aplikacije na mobitelu ili laptopu, preko Bluetootha ili USB-a.
-Neki imaju vlastiti zaslon i tipkovnicu i rade samostalno. Za
-**repetitor** (čvor koji prosljeđuje poruke, uglavnom na solarni pogon) odaberi
-štedljivu ploču s procesorom nRF52840. **Room server** sprema
-poruke da ih ljudi mogu kasnije pročitati. Uzmi verziju za 868 MHz i spoji
-antenu prije nego što uključiš čvor. [Vodič za antene](/guides/antenna/)
-objašnjava koja antena, konektor i kabel trebaju čvoru.
+Za prvi čvor odaberi **companion** s ugrađenom baterijom, u verziji za 868 MHz. [Prvi koraci](/get-started/) te zatim vodi od kutije do prve poruke.
+
+- **Companion:** čvor koji nosiš sa sobom i s kojeg pišeš, uz aplikaciju na mobitelu ili prijenosniku. Neki imaju vlastiti zaslon i tipkovnicu i rade samostalno.
+- **Repetitor:** čvor koji prosljeđuje poruke, najčešće na solarno napajanje. Odaberi pločicu male potrošnje s procesorom nRF52840.
+- **Room server:** čvor koji sprema poruke kako bi ih ljudi mogli pročitati kasnije.
+
+Spoji antenu prije nego što uključiš čvor. [Vodič za antene](/guides/antenna/) objašnjava koja antena, koji konektor i koji kabel trebaju.
 
 Svaka ploča u nastavku ima službeni MeshCore build za svaku ulogu koju navodi.
 Svaka kartica vodi na specifikacije proizvođača i pokazuje datum kad smo ih zadnji put provjerili.

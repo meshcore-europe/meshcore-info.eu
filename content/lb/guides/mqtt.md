@@ -5,11 +5,11 @@ description: Maach aus engem ESP32-Repeater e MeshCore-Observer mat der DMC-Obse
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '81677637'
-  seeded: '2026-12-13'
+  source_hash: '451324cf'
+  seeded: '2026-12-25'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
+  sections: ['14989064', '178bccdd', '311cb4be', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '3d849af8', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '07d1bd26', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 En Observer ass e Knuet, deen och mellt, wat en héiert, an dat iwwer MQTT, via
@@ -22,7 +22,7 @@ de Rapport geet nëmmen an eng Richtung: näischt kënnt zréck op de Mesh.
 {{< callout type="warning" >}}
 Dëse Guide ass fir d'**DMC observer firmware**, d'Observer-Versioun vu
 [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore), op Basis vu
-MeshCore 1.18.0. D'Standard-MeshCore huet kee MQTT. All Kommando hei drënner ass
+MeshCore 1.19.0. D'Standard-MeshCore huet kee MQTT. All Kommando hei drënner ass
 aus dem Quellcode vun der Firmware erausgelies, Build `32dd8ad` vum 19. Oktober 2026.
 {{< /callout >}}
 
@@ -53,9 +53,7 @@ D'Observer-Firmware kriss du iwwer de Flasher an der
 3. Riicht däi Repeater wéi gewinnt an: Numm, Radio-Preset an Admin-Passwuert, wéi
    am [Repeater-Guide](/repeater-guide/#config).
 
-Dës Firmware ass de **dev**-Build an aktualiséiert sech vum dev-Kanal, wann s du
-`ota update` tipps. De stabile Kanal huet nach ëmmer 1.17.1, also bleif fir dëse
-Guide op dev.
+Dës Firmware ass d'**dev**-Versioun, a si aktualiséiert sech aus dem dev-Kanal, wann s du `ota update` tipps. De stable-Kanal huet 1.19.0.1. Fir dohin ze wiesselen, tipp `ota branch stable`.
 
 ## Astellungen {#settings}
 

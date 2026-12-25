@@ -6,16 +6,18 @@ description: Il-preset tar-radju ta' MeshCore għal kull żona fl-Ewropa, ir-re�
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7fbb62e6'
-  seeded: '2026-12-18'
+  source_hash: 'f36679de'
+  seeded: '2026-12-25'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', '415afa89', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['c2f5f2aa', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '6b30cb6e', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Kull żona t'hawn taħt tuża l-preset tar-radju tagħha, jew tbiddel ftit mis-settings default ta' MeshCore. Kull ma mhuwiex imniżżel jibqa' fuq id-default. Għalhekk tibdel biss dak li biddlet iż-żona tiegħek. Repeater jgħaddi l-messaġġi għal kulħadd. Companion huwa n-node li minnu tibgħat il-messaġġi tiegħek. Tqabbdu mat-telefon jew mal-laptop tiegħek bil-Bluetooth jew bl-USB, jew ikollu skrin tiegħu.
 
 Il-[gwida tar-repeater](/repeater-guide/#config) turik kif tasal għall-command line tar-repeater tiegħek. Fil-[console serjali](/firmware/console/) ta' dan is-sit, tikteb il-kmandi int stess. Taħt kull żona tista' wkoll tibgħat is-settings tagħha permezz tal-USB. Ara wkoll il-[limiti legali](/repeater-guide/#legal) fuq 868 MHz.
+
+**Għandek companion biss?** Mela għandek bżonn 2 affarijiet minn din il-paġna: il-preset taż-żona tiegħek u r-reġjun tagħha, jekk tuża wieħed. Il-bqija huwa għan-nies li jmexxu repeater.
 
 ## Żomm it-traffiku baxx {#traffic}
 

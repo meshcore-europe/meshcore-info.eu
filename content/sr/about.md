@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6097329d'
-  seeded: '2026-12-18'
+  source_hash: '12801d33'
+  seeded: '2026-12-25'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 MeshCore je besplatan softver za male LoRa radio-uređaje. LoRa je radio-tehnika koja šalje male količine podataka na velike daljine, uz vrlo malo energije. Radio-uređaj sa MeshCore-om zove se *čvor*. Uparen sa aplikacijom na tvom telefonu ili laptopu, ili preko sopstvenog ekrana i tastature, šalje tekst ljudima kilometrima daleko. Između nema tornja, rutera ni provajdera.
@@ -59,9 +59,9 @@ repetitor čuje poruku, ponovo je šalje, pa ona može da pređe ceo region.
 Mesh nema vlasnika. Svaki čvor i svaki repetitor pripada nekom iz
 zajednice. Mesh dopire dokle dopiru njihovi repetitori.
 
-## 3 vrste čvorova {#roles}
+## Vrste čvorova {#roles}
 
-Vrstu čvora biraš kada na njega instaliraš firmver. Tvoj prvi čvor je companion.
+Vrstu čvora biraš kada na njega instaliraš MeshCore. Tvoj prvi čvor je companion. Pored 3 ispod postoji i senzorski čvor, koji meri razne stvari: pogledaj [za šta ga ljudi koriste](#uses).
 
 **Companion.** Tvoj lični radio. Uparuješ ga sa MeshCore aplikacijom na telefonu ili
 laptopu preko Bluetooth veze ili USB kabla, a neki imaju sopstveni ekran i tastaturu. U aplikaciji
@@ -93,17 +93,25 @@ idu zabeleženom putanjom i šalju ih samo repetitori na njoj. Kada se putanja
 prekine, aplikacija ponovo šalje flood. Svaki smer ima sopstvenu putanju, pa
 tvoje poruke i odgovori mogu da prođu preko različitih repetitora.
 
-Primalac potvrđuje svaku direktnu poruku. Kod prve poruke potvrda putuje zajedno sa putanjom i vraća se kao flood. Posle toga potvrda prati putanju nazad. Tvoja aplikacija označava poruku kao stiglu tek kada potvrda stigne do tebe. Zato je druga osoba možda već pročitala poruku dok tvoja aplikacija još čeka. U tom slučaju se potvrda izgubila ili je povratni signal bio preslab.
-
-Adverti nemaju nikakvu ulogu u rutiranju. Repetitori prenose floodove i prate putanje
-a da nisu čuli nijedan advert. Advert, ili QR kôd, samo te dodaje
-u nečije kontakte. Toj osobi treba tvoj javni ključ da bi ti poslala direktnu poruku.
+Primalac potvrđuje svaku direktnu poruku i tvoja aplikacija je tada označi kao isporučenu. Ponekad se u povratku izgubi samo potvrda. Druga osoba je već pročitala tvoju poruku dok tvoja aplikacija još čeka.
 
 Poruke u kanalu nemaju jednu adresu, pa se uvek šalju kao flood. Niko
 ih ne potvrđuje: ne vidiš ko je poruku primio, a čvor van dometa je
 zauvek propušta. Samo [room server](#roles) čuva objave za kasnije.
 
 Repetitori pamte šta su nedavno prosledili i odbacuju kopije koje ponovo stignu drugim putem. Poruka može da pređe najviše 64 repetitora, ili 32 kada preset koristi ID-ove od 2 bajta.
+
+## Koliko daleko stiže poruka {#reach}
+
+Observeri su čvorovi koji javljaju šta čuju sajtu [meshcore-analyzer.eu](https://meshcore-analyzer.eu/). Njihovi izveštaji pokazuju koliko daleko poruke stižu u praksi. Ovi brojevi su od 25. decembra 2026.
+
+Observeri su čuli oko 590.000 različitih paketa za 24 sata, iz 38 zemalja. Samo na kanalu Public ljudi su u nedelji pre toga pisali 7.500 do 9.500 poruka dnevno.
+
+Većina veza je kratka. Više od polovine veza između 2 čvora kraće je od 20 km, a 9 od 10 kraće je od 100 km. Najduža veza iz Holandije koja radi u oba smera doseže 149 km, do Nemačke.
+
+Većina paketa stigne posle nekoliko hopova. Hop je jedan korak od jednog repetitora do sledećeg. Polovina svih adverta čuje se u okviru 4 hopa, a 9 od 10 u okviru 8.
+
+Tako dosežeš svoj grad i svoj region, a ponekad i susednu zemlju. Ne dopisuješ se sa drugim krajem Evrope, i to je namerno: [regioni](/guides/settings/) zadržavaju poruke lokalno, pa ostaje vremena za emitovanje ljudima u blizini.
 
 ## Šifrovanje i privatnost {#encryption}
 
@@ -130,13 +138,7 @@ nego što želiš.
 
 ## Opseg 868 MHz u Evropi {#band}
 
-U Evropi MeshCore koristi mali deo opsega 868 MHz koji svako sme da koristi
-bez licence. Njegov evropski radio-preset, EU/UK (Narrow), nalazi se na
-869.618 MHz, na kanalu širine 62.5 kHz. To je unutar podopsega 869.40-869.65 MHz,
-koji dozvoljava do 500 mW e.r.p. Uređaj tamo sme da emituje najviše 10%
-vremena. U
-[pravnom odeljku vodiča za repetitore](/repeater-guide/#legal) naći ćeš detalje
-i ograničenja po zemljama.
+U Evropi MeshCore koristi mali deo opsega 868 MHz koji svako sme da koristi bez dozvole. *Preset* je gotov skup radio vrednosti. Evropski, EU/UK (Narrow), koristi 869.618 MHz sa kanalom od 62.5 kHz. Nalazi se u podopsegu 869.40-869.65 MHz, koji dozvoljava do 500 mW e.r.p. Uređaj tamo sme da emituje najviše 10% vremena. [Pravni deo vodiča za repetitore](/repeater-guide/#legal) donosi detalje i ograničenja po zemljama.
 
 Svi na jednom području koriste isti preset, inače se njihovi radio-uređaji ne čuju
 međusobno. Neke zemlje i regioni koriste varijantu: tvoja
@@ -196,12 +198,3 @@ u novembru 2026.
   Prvo koriste govornu radio-vezu, a MeshCore kao drugi sloj za tekst.
 
 Da li mesh u tvojoj blizini radi u hitnom slučaju, to niko ne zna.
-
-## Odakle potiču podaci {#data}
-
-Pretraga na stranici [lokalne grupe](/community/) traži mesta u kopiji
-besplatnih spiskova mesta i poštanskih brojeva sa sajta [GeoNames](https://www.geonames.org/),
-pod licencom
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Kopija se nalazi na
-ovom sajtu. Tvoja pretraga nikad ne napušta tvoj uređaj i nijedan zahtev ne odlazi
-na GeoNames.

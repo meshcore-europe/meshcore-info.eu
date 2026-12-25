@@ -6,18 +6,14 @@ description: 'Live MeshCore-kaarten, dekkingskaarten en pakketanalysers foar Eur
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6063c41f'
-  seeded: '2026-12-12'
+  source_hash: 'e0c67ce5'
+  seeded: '2026-12-25'
   fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
-  sections: ['6063c41f']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
+  sections: ['e0c67ce5']
+  blocks: ['e867bc5e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
-In node komt op dizze kaarten as de eigener him publisearret, of as in
-*observer* him heart: in node dy't wat er heart fia MQTT trochstjoert. Gjin
-inkelde kaart is dus kompleet. Analyzers litte it ferkear sjen dat harren observers
-ûntfange: pakketten, rûtes en aktiviteit yn kanalen. Direkte berjochten bliuwe
-fersifere, dus gjin analyzer lit sjen wat dêryn stiet.
+In node ferskynt op dizze kaarten as de eigener him publisearret, of as in *observer* him heart: in node dy't oer ynternet meldt wat er heart. Dêrom is gjin kaart kompleet. Analyzers litte it ferkear sjen dat harren observers ûntfange: pakketten, rûtes en kanaalaktiviteit. Direkte berjochten bliuwe fersifere, dus gjin analyzer lit sjen wat deryn stiet.
 
 In node stiet op in kaart wêr't de eigener him delset hat. Dat kin ferkeard of
 ferâldere wêze. In floodberjocht reizget tagelyk oer ferskate paden. In rûte op

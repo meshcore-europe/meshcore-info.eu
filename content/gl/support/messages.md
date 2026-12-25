@@ -5,11 +5,11 @@ description: As mensaxes de MeshCore non chegan? Revisa os contactos nos dous la
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b9c60bca'
-  seeded: '2026-12-13'
+  source_hash: '8c894a90'
+  seeded: '2026-12-25'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '9557c96c', 'bf9df677']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', '5e02c996', '2aac749f', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', 'f9cb8da3', '3526eddc', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 Esta páxina segue o firmware 1.19.0 de MeshCore. Comproba primeiro que o teu
@@ -45,16 +45,9 @@ mensaxe vai por inundación e atopa unha ruta nova.
 
 ## Non chega unha mensaxe de canle {#channel}
 
-**Os dous usan a mesma canle.** Unha canle é un nome e unha chave. Nunha canle
-hashtag como `#nl`, a chave sae do nome, así que o mesmo nome dá a mesma canle.
-Revisa como está escrito, co `#`. Nunha canle privada, os dous necesitan a
-mesma chave. En [Atopar canles](/guides/channels/) ves as canles que se oen no
-teu país, coas súas chaves.
+**Comproba que a canle é a mesma nos dous nodos.** Unha canle é un nome e unha clave. Nunha canle con hashtag como `#nl`, a clave sae do nome, así que o mesmo nome dá a mesma canle. Comproba como está escrito, co `#` incluído. Nunha canle privada, cada un dos dous necesita a mesma clave. [Atopar canles](/guides/channels/) amosa as canles que se escoitan no teu país, coas súas claves.
 
-**Os repetidores da túa zona teñen a rexión da canle.** Unha mensaxe de canle
-vai sempre por inundación. Se leva unha rexión, un repetidor que non a ten non
-a reenvía, como coa primeira mensaxe directa de arriba. Sen rexión pasa, agás
-que o repetidor bloquee esas mensaxes.
+**Comproba a rexión da canle.** Unha mensaxe de canle sempre sae como flood. Cando leva unha rexión, un repetidor que non ten esa rexión non a reenvía, igual que pasa cunha primeira mensaxe directa máis arriba. Sen rexión pasa, a non ser que o repetidor bloquee esas mensaxes.
 
 ## A túa mensaxe non sae {#reach}
 
@@ -76,15 +69,9 @@ construtores que informan de antenas vendidas para 868 MHz que están feitas
 para 915 MHz. Consulta a [guía de antenas](/guides/antenna/).
 [Traza a ruta](/support/reach-repeater/#ping) para ver que salto é feble.
 
-**As túas mensaxes non levan rexión.** Un companion novo non ten ningunha
-rexión configurada. En moitas zonas configuran os repetidores para descartar as
-mensaxes sen rexión, de inmediato ou despois dun número de saltos. O teu nodo
-non filtra por rexión o que recibe, así que segues lendo os demais. Pregúntalle
-ao teu [grupo local](/community/) que rexión configurar.
+**Comproba se as túas mensaxes levan unha rexión.** Un companion novo non ten ningunha rexión configurada. En moitas zonas os repetidores descartan unha mensaxe sen rexión, de contado ou despois duns poucos saltos. O teu nodo non filtra por rexión o que recibe, así que segues lendo os demais. Pregunta ao teu [grupo local](/community/) que rexión configurar.
 
-**Configuraches hashes de ruta máis longos.** Os repetidores con firmware 1.13
-ou anterior descartan as mensaxes cun hash de ruta de 2 ou 3 bytes. Volve
-poñelo en 1 byte na configuración experimental da app e envía de novo.
+**Comproba o tamaño do hash de ruta.** Os repetidores con firmware 1.13 ou anterior descartan as mensaxes cun hash de ruta de 2 ou 3 bytes. Vólveo poñer a 1 byte nos axustes experimentais da app e envía de novo.
 
 **A app mostra 10 dBm nun Heltec V4.** É correcto, así que non o subas: o
 amplificador da placa convérteo en arredor de 22 dBm.

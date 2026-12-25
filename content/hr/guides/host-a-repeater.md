@@ -5,11 +5,11 @@ description: 'MeshCore repetitor na tvom krovu ili jarbolu: što traži od tvoje
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2a5cc073'
-  seeded: '2026-12-12'
+  source_hash: 'd74effb6'
+  seeded: '2026-12-25'
   fields: {title: 'c48c0c90', lead: '5c09c7aa', description: 'c5fccc6f'}
-  sections: ['f29b106e', 'ab54b994', '5c95379c', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
-  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', '807f329f', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
+  sections: ['f29b106e', 'ab54b994', 'c8ea6547', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
+  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', 'afed1ca8', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
 ---
 
 Repetitor je mali radiouređaj koji preko [MeshCore](/about/) mreže prosljeđuje
@@ -38,11 +38,7 @@ način mijenjati zgradu, za to mu treba tvoj pisani pristanak.
 Graditelj od tebe traži mjesto, besplatno. Repetitor ostaje njegov: on ga
 plaća, postavlja i održava. Ti ne moraš ništa održavati.
 
-Hoće li trošiti tvoju struju, ovisi o tome kako je izrađen. Na otvorenom
-repetitor može raditi na vlastitoj bateriji i malom solarnom panelu. Tada u zgradu
-ne ulazi nikakav kabel. Može se napajati i kabelom, pa pitaj treba li ovome
-utičnica. Za prosljeđivanje poruka ne trebaju Wi-Fi ni internet. Kutija ne
-snima ni video ni zvuk.
+Troši li tvoju struju, ovisi o tome kako je izrađen. Na otvorenom repetitor može raditi na vlastitu bateriju i mali solarni panel i tada nijedan kabel ne ulazi u zgradu. Može se napajati i kabelom, pa pitaj treba li ovaj utičnicu. Prosljeđivanje poruka ne treba Wi-Fi ni internet, a kutija ne snima sliku ni zvuk.
 
 Ipak, s vremena na vrijeme dolazi ti posjetitelj. Graditelj se vraća radi održavanja,
 primjerice zbog nove baterije. Dogovori koliko dana unaprijed traži pristup i

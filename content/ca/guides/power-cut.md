@@ -5,11 +5,11 @@ description: 'Prepara MeshCore per a un tall de corrent llarg: carrega i prova e
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd4600a45'
-  seeded: '2026-12-18'
+  source_hash: '4d7e9406'
+  seeded: '2026-12-25'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
+  sections: ['1aeff80d', 'c0199dfb', 'c0c904d3', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', '34a375cc', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 Un companion i un repetidor amb bateria continuen transmetent missatges quan
@@ -48,14 +48,9 @@ repetidors del teu voltant, de les seves bateries i del trànsit.
 Un repetidor reenvia els missatges per a tothom. Si va connectat a la xarxa
 elèctrica, s'atura quan marxa el corrent. Perquè continuï funcionant:
 
-- **Posa-hi una bateria.** Preveu com a mínim de 5 a 7 dies sense sol. La
-  [guia del repetidor](/repeater-guide/#power) explica com mesurar el consum
-  i dimensionar la bateria i el panell.
-- **Activa l'estalvi d'energia.** Amb `powersaving on`, el repetidor dorm
-  entre paquets.
-- **Fes que el rellotge aguanti.** Un repetidor sense mòdul de rellotge perd
-  l'hora a cada tall de corrent. Amb `clock sync` des del mòbil, la tornes a
-  ajustar.
+- **Dona-li una bateria.** Compta amb almenys 5 a 7 dies sense sol. La [guia de repetidors](/repeater-guide/#power) mostra com mesurar el consum i dimensionar la bateria i el panell.
+- **Activa l'estalvi d'energia.** `powersaving on` deixa dormir el repetidor entre paquets.
+- **Mantén el rellotge a l'hora.** Un repetidor sense mòdul de rellotge perd l'hora a cada tall de corrent. `clock sync` des del teu telèfon el torna a posar a l'hora.
 
 ## Mentre no hi ha corrent {#during}
 

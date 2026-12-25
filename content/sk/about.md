@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6097329d'
-  seeded: '2026-12-18'
+  source_hash: '12801d33'
+  seeded: '2026-12-25'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 MeshCore je bezplatný softvér pre malé LoRa rádiá. LoRa je rádiová technológia, ktorá posiela malé množstvá dát na veľké vzdialenosti pri veľmi nízkej spotrebe. Rádio s MeshCore sa volá *uzol*. Spáruješ ho s aplikáciou v telefóne alebo notebooku, alebo použiješ jeho vlastnú obrazovku a klávesnicu. Potom ním posielaš text ľuďom, ktorí sú kilometre ďaleko. Medzi vami nie je žiadny vysielač, router ani poskytovateľ.
@@ -53,9 +53,9 @@ Jedno LoRa rádio dosiahne v meste niekoľko kilometrov, z kopca alebo strechy o
 
 Sieť nikto nevlastní. Každý uzol a každý repeater patrí niekomu z komunity. Sieť siaha tak ďaleko, kam dosiahnu ich repeatery.
 
-## 3 druhy uzlov {#roles}
+## Druhy uzlov {#roles}
 
-Druh uzla si zvolíš pri nahrávaní firmvéru. Tvoj prvý uzol je companion.
+Druh uzla si vyberáš, keď naň inštaluješ MeshCore. Tvoj prvý uzol je companion. Okrem 3 nižšie existuje aj senzorový uzol, ktorý meria rôzne veci: pozri, [na čo ho ľudia používajú](#uses).
 
 **Companion.** Tvoje vlastné rádio. Cez Bluetooth alebo USB ho spáruješ s aplikáciou MeshCore v telefóne alebo notebooku. Niektoré majú vlastný displej a klávesnicu. V aplikácii čítaš a píšeš. Companion uchováva tvoje kontakty a kanály a tiež správy, ktoré prišli, kým aplikácia nebola pripojená. Správy pre ostatných companion neodovzdáva.
 
@@ -74,21 +74,25 @@ zaznamenanou cestou a vysielajú len repeatery na nej. Keď sa cesta
 preruší, aplikácia znova pošle flood. Každý smer má vlastnú cestu, takže
 tvoje správy a odpovede môžu prechádzať cez rôzne repeatery.
 
-Príjemca potvrdí každú priamu správu. Pri prvej správe putuje potvrdenie
-spolu s cestou a vracia sa ako flood. Potom sa vracia po ceste späť.
-Tvoja aplikácia označí správu ako doručenú, až keď k tebe dorazí potvrdenie.
-Druhá strana ju teda už mohla prečítať, kým tvoja aplikácia ešte čaká.
-V takom prípade sa potvrdenie stratilo alebo bol spätný signál príliš slabý.
-
-Adverty pri smerovaní nehrajú žiadnu úlohu. Repeatery preposielajú floody a riadia sa
-cestami, aj keď nezachytili ani jeden advert. Advert alebo QR kód ťa iba pridá
-do kontaktov niekoho iného. Ten potrebuje tvoj verejný kľúč, aby ti mohol poslať priamu správu.
+Príjemca potvrdí každú priamu správu a tvoja aplikácia ju potom označí ako doručenú. Niekedy sa cestou späť stratí len potvrdenie. Druhý človek už tvoju správu prečítal, kým tvoja aplikácia ešte čaká.
 
 Správy do kanála nemajú jednu adresu, preto vždy idú ako flood. Nikto
 ich nepotvrdzuje: nevidíš, kto správu dostal, a uzol mimo dosahu o ňu
 príde natrvalo. Príspevky na neskôr uchováva len [room server](#roles).
 
 Repeatery si pamätajú, čo nedávno poslali ďalej, a kópie, ktoré prídu znova inou trasou, zahodia. Správa môže prejsť cez najviac 64 repeaterov. Ak predvoľba používa 2-bajtové ID, je to najviac 32.
+
+## Ako ďaleko sa správa dostane {#reach}
+
+Observery sú uzly, ktoré hlásia, čo počujú, na [meshcore-analyzer.eu](https://meshcore-analyzer.eu/). Ich hlásenia ukazujú, ako ďaleko sa správy dostanú v praxi. Tieto čísla sú z 25. decembra 2026.
+
+Observery počuli za 24 hodín približne 590 000 rôznych paketov z 38 krajín. Len v kanáli Public písali ľudia v týždni predtým 7500 až 9500 správ denne.
+
+Väčšina spojení je krátka. Viac ako polovica spojení medzi 2 uzlami je kratšia ako 20 km a 9 z 10 je kratších ako 100 km. Najdlhšie spojenie z Holandska, ktoré funguje oboma smermi, siaha 149 km až do Nemecka.
+
+Väčšina paketov dorazí po niekoľkých hopoch. Hop je jeden krok od jedného repeatera k ďalšiemu. Polovicu všetkých advertov počuť do 4 hopov a 9 z 10 do 8.
+
+Dosiahneš teda svoje mesto a svoj región a niekedy aj susednú krajinu. S druhým koncom Európy si nepíšeš a je to zámer: [regióny](/guides/settings/) držia správy lokálne, takže vysielací čas ostáva ľuďom nablízku.
 
 ## Šifrovanie a súkromie {#encryption}
 
@@ -108,7 +112,7 @@ Adverty sú podpísané, ale nie šifrované. Názov tvojho uzla a jeho polohu, 
 
 ## Pásmo 868 MHz v Európe {#band}
 
-V Európe MeshCore používa malú časť pásma 868 MHz, ktorú smie každý využívať bez licencie. Jeho európska rádiová predvoľba EU/UK (Narrow) leží na 869.618 MHz s kanálom 62.5 kHz. To je v podpásme 869.40-869.65 MHz, ktoré povoľuje najviac 500 mW e.r.p. Zariadenie tam smie vysielať najviac 10% času. Podrobnosti a limity pre jednotlivé krajiny nájdeš v [právnej časti príručky k repeateru](/repeater-guide/#legal).
+V Európe používa MeshCore malú časť pásma 868 MHz, ktorú môže každý používať bez licencie. *Predvoľba* je hotová sada rádiových hodnôt. Európska, EU/UK (Narrow), používa 869.618 MHz s kanálom 62.5 kHz. Leží v podpásme 869.40-869.65 MHz, ktoré povoľuje až 500 mW e.r.p. Zariadenie tam smie vysielať najviac 10% času. [Právna časť návodu k repeaterom](/repeater-guide/#legal) uvádza podrobnosti a limity podľa krajín.
 
 Všetci v oblasti používajú rovnakú predvoľbu, inak sa ich rádiá navzájom nepočujú. Niektoré krajiny a regióny používajú variant: tvoja [miestna skupina](/community/) vie, ktorý.
 
@@ -165,12 +169,3 @@ v novembri 2026.
   Na prvom mieste používajú hlasové rádio a MeshCore ako druhú vrstvu na text.
 
 Či mesh v tvojom okolí funguje v núdzi, nevie nikto.
-
-## Odkiaľ pochádzajú dáta {#data}
-
-Vyhľadávanie na stránke [miestne skupiny](/community/) hľadá miesta v kópii
-bezplatných zoznamov miest a PSČ od [GeoNames](https://www.geonames.org/),
-ktoré sú pod licenciou
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Kópia je uložená
-na tejto stránke. Tvoje vyhľadávanie nikdy neopustí tvoje zariadenie a do
-GeoNames neodchádza žiadna požiadavka.

@@ -5,11 +5,11 @@ description: MeshCore žinutės nepasiekia gavėjo? Patikrink kontaktus abiejose
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b9c60bca'
-  seeded: '2026-12-12'
+  source_hash: '8c894a90'
+  seeded: '2026-12-25'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '9557c96c', 'bf9df677']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', '5e02c996', '2aac749f', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', 'f9cb8da3', '3526eddc', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 Šis puslapis aprašo MeshCore programinę įrangą 1.19.0. Pirmiausia patikrink,
@@ -44,17 +44,9 @@ pasimeta. Programėlėje iš naujo nustatyk maršrutą iki to kontakto. Tada kit
 
 ## Kanalo žinutė nepasiekia gavėjo {#channel}
 
-**Naudojate tą patį kanalą.** Kanalas yra pavadinimas ir raktas. Grotažymės
-kanalo, pavyzdžiui, `#nl`, raktas išvedamas iš pavadinimo. Todėl tas pats
-pavadinimas reiškia tą patį kanalą. Patikrink rašybą kartu su `#`. Privačiam
-kanalui tau ir kitam žmogui reikia to paties rakto. Puslapyje
-[Rask kanalus](/guides/channels/) matysi savo šalyje girdimus kanalus su jų
-raktais.
+**Patikrink, ar kanalas abiejuose mazguose yra tas pats.** Kanalas yra pavadinimas ir raktas. Grotažymės kanalo, pavyzdžiui, `#nl`, raktas gaunamas iš pavadinimo, todėl tas pats pavadinimas duoda tą patį kanalą. Patikrink rašybą, kartu su `#`. Privačiam kanalui kiekvienam iš dviejų reikia to paties rakto. [Rask kanalus](/guides/channels/) rodo tavo šalyje girdimus kanalus su jų raktais.
 
-**Aplinkiniai retransliatoriai turi kanalo regioną.** Kanalo žinutė visada
-siunčiama flood būdu. Jei joje nurodytas regionas, retransliatorius be to
-regiono jos neperduoda, kaip ir pirmosios tiesioginės žinutės atveju aukščiau.
-Be regiono ji praeina, nebent retransliatorius tokias blokuoja.
+**Patikrink kanalo regioną.** Kanalo žinutė visada išsiunčiama kaip flood. Kai ji turi regioną, retransliatorius, kuris to regiono neturi, jos nepersiunčia, kaip ir pirmosios tiesioginės žinutės aukščiau. Be regiono ji praeina, nebent retransliatorius tokias žinutes blokuoja.
 
 ## Tavo žinutė neišeina {#reach}
 
@@ -77,15 +69,9 @@ antena prisukta. Įrenginių surinkėjai praneša apie antenas, parduodamas kaip
 868 MHz, nors jos skirtos 915 MHz. Žr. [antenų vadovą](/guides/antenna/).
 [Atsek maršrutą](/support/reach-repeater/#ping) ir pamatysi, kuris šuolis silpnas.
 
-**Tavo žinutės neturi regiono.** Naujas kompanionas neturi nustatyto regiono.
-Daug kur retransliatoriai nustatyti išmesti žinutes be regiono, iš karto arba po
-tam tikro šuolių skaičiaus. Tavo mazgas gaunamų žinučių pagal regioną nefiltruoja,
-todėl kitų žinutes ir toliau skaitai. Paklausk savo [vietinės grupės](/community/),
-kokį regioną nustatyti.
+**Patikrink, ar tavo žinutės turi regioną.** Naujam kompanionui regionas nenustatytas. Daug kur retransliatoriai atmeta žinutę be regiono, iškart arba po kelių šuolių. Tavo mazgas to, ką gauna, pagal regioną nefiltruoja, todėl kitus vis tiek skaitai. Paklausk savo [vietinės grupės](/community/), kurį regioną nustatyti.
 
-**Nustatei ilgesnes maršruto maišos reikšmes.** Retransliatoriai su programine
-įranga 1.13 ar senesne išmeta žinutes, kurių maršruto maiša yra 2 arba 3 baitai.
-Programėlės eksperimentiniuose nustatymuose grąžink 1 baitą ir siųsk iš naujo.
+**Patikrink maršruto maišos dydį.** Retransliatoriai su 1.13 ar senesne programine įranga atmeta žinutes su 2 arba 3 baitų maršruto maiša. Programėlės eksperimentiniuose nustatymuose grąžink 1 baitą ir išsiųsk dar kartą.
 
 **Heltec V4 plokštėje programėlė rodo 10 dBm.** Taip ir turi būti, todėl
 nedidink: plokštės stiprintuvas padidina galią iki maždaug 22 dBm.

@@ -5,11 +5,11 @@ description: 'Ailadroddydd MeshCore ar dy do neu dy fast: beth mae''n ei ofyn ga
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2a5cc073'
-  seeded: '2026-12-13'
+  source_hash: 'd74effb6'
+  seeded: '2026-12-25'
   fields: {title: 'c48c0c90', lead: '5c09c7aa', description: 'c5fccc6f'}
-  sections: ['f29b106e', 'ab54b994', '5c95379c', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
-  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', '807f329f', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
+  sections: ['f29b106e', 'ab54b994', 'c8ea6547', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
+  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', 'afed1ca8', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
 ---
 
 Mae ailadroddydd yn radio bach sy'n trosglwyddo negeseuon testun byr i bobl
@@ -40,11 +40,7 @@ Mae'r adeiladwr yn gofyn i ti am y lle, heb dâl. Mae'r ailadroddydd yn aros
 yn eiddo i'r adeiladwr. Mae'r adeiladwr yn talu amdano, yn ei godi ac yn ei
 gynnal. Does gen ti ddim gwaith cynnal.
 
-Mae'n dibynnu ar sut mae wedi'i adeiladu a ydy'n defnyddio dy drydan di. Yn yr
-awyr agored, gall ailadroddydd redeg ar ei fatri ei hun a phanel solar bach.
-Wedyn does dim cebl yn mynd i mewn i'r adeilad. Gall redeg ar gebl hefyd, felly
-gofynna a oes angen soced ar hwn. Does dim angen Wi-Fi na'r rhyngrwyd i drosglwyddo
-negeseuon. Dydy'r blwch ddim yn ffilmio nac yn recordio.
+Mae a yw'n defnyddio dy drydan yn dibynnu ar sut mae wedi'i adeiladu. Yn yr awyr agored gall ailadroddydd redeg ar ei fatri ei hun a phanel solar bach, ac wedyn does dim cebl yn mynd i mewn i'r adeilad. Gall hefyd gael ei bweru drwy gebl, felly gofynna a oes angen soced ar yr un yma. Does dim angen Wi-Fi na'r rhyngrwyd i anfon negeseuon ymlaen, a dydy'r blwch ddim yn ffilmio nac yn recordio.
 
 Mae'n dod ag ymwelydd o bryd i'w gilydd. Mae'r adeiladwr yn dod yn ôl i'w
 gynnal, er enghraifft i osod batri newydd. Cytuna faint o ddyddiau ymlaen llaw

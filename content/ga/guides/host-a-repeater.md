@@ -5,11 +5,11 @@ description: 'Athsheoltóir MeshCore ar do dhíon nó ar do chrann: cad a iarran
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2a5cc073'
-  seeded: '2026-12-13'
+  source_hash: 'd74effb6'
+  seeded: '2026-12-25'
   fields: {title: 'c48c0c90', lead: '5c09c7aa', description: 'c5fccc6f'}
-  sections: ['f29b106e', 'ab54b994', '5c95379c', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
-  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', '807f329f', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
+  sections: ['f29b106e', 'ab54b994', 'c8ea6547', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
+  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', 'afed1ca8', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
 ---
 
 Raidió beag is ea athsheoltóir. Seachadann sé teachtaireachtaí gearra téacs do
@@ -42,12 +42,7 @@ Iarrann an tógálaí an láthair ort, saor in aisce. Is leis an tógálaí an
 t-athsheoltóir i gcónaí: íocann sé as, cuireann sé suas é agus coinníonn sé i
 gcóir é. Níl aon chothabháil le déanamh agatsa.
 
-Braitheann sé ar conas a tógadh é an úsáideann sé do leictreachas. Amuigh faoin
-aer, is féidir le hathsheoltóir rith ar a cheallra féin agus ar phainéal gréine
-beag, agus ansin ní théann aon chábla isteach san fhoirgneamh. Is féidir leis
-rith ar chábla freisin, mar sin fiafraigh an gá soicéad don cheann seo. Ní gá
-Wi-Fi ná idirlíon chun teachtaireachtaí a sheachadadh, agus ní dhéanann an
-bosca scannánú ná taifeadadh.
+Braitheann sé ar an gcaoi a bhfuil sé tógtha an úsáideann sé do chuid leictreachais. Lasmuigh, is féidir le hathsheoltóir rith ar a cheallra féin agus ar phainéal beag gréine, agus ansin ní théann aon chábla isteach san fhoirgneamh. Is féidir é a chumhachtú le cábla freisin, mar sin fiafraigh an dteastaíonn soicéad ón gceann seo. Ní theastaíonn Wi-Fi ná idirlíon chun teachtaireachtaí a chur ar aghaidh, agus ní dhéanann an bosca scannánú ná taifeadadh.
 
 Ach tagann cuairteoir chugat anois is arís. Filleann an tógálaí le haghaidh
 cothabhála, mar shampla ceallra nua. Socraigh cé mhéad lá roimh ré a iarrann

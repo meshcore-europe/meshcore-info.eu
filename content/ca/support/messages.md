@@ -5,11 +5,11 @@ description: Els missatges de MeshCore no arriben? Revisa els contactes de les d
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b9c60bca'
-  seeded: '2026-12-12'
+  source_hash: '8c894a90'
+  seeded: '2026-12-25'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '9557c96c', 'bf9df677']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', '5e02c996', '2aac749f', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', 'f9cb8da3', '3526eddc', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 Aquesta pàgina segueix el firmware 1.19.0 de MeshCore. Primer comprova que el
@@ -46,17 +46,9 @@ missatge següent s'envia per inundació i troba una ruta nova.
 
 ## Un missatge de canal no arriba {#channel}
 
-**Fas servir el mateix canal que l'altra persona.** Un canal és un nom i una
-clau. En un canal amb etiqueta com `#nl`, la clau es deriva del nom, de manera
-que el mateix nom dona el mateix canal. Revisa l'ortografia, amb el `#`. En un
-canal privat, necessites la mateixa clau que l'altra persona.
-A [Troba canals](/guides/channels/) hi ha els canals que se senten al teu país,
-amb les seves claus.
+**Comprova que el canal és el mateix als dos nodes.** Un canal és un nom i una clau. En un canal amb hashtag com `#nl`, la clau surt del nom, de manera que el mateix nom dona el mateix canal. Comprova com està escrit, amb el `#` inclòs. En un canal privat, cadascun dels dos necessita la mateixa clau. [Troba canals](/guides/channels/) mostra els canals que se senten al teu país, amb les seves claus.
 
-**Els repetidors del teu voltant tenen la regió del canal.** Un missatge de
-canal sempre s'envia per inundació. Si porta una regió, un repetidor que no té
-aquesta regió no el reenvia, igual que amb un primer missatge directe. Sense
-regió passa, tret que el repetidor bloquegi aquests missatges.
+**Comprova la regió del canal.** Un missatge de canal sempre surt com a flood. Quan porta una regió, un repetidor que no té aquesta regió no el reenvia, igual que passa amb un primer missatge directe més amunt. Sense regió passa, tret que el repetidor bloquegi aquests missatges.
 
 ## El teu missatge no surt {#reach}
 
@@ -80,16 +72,9 @@ antenes venudes per a 868 MHz estan fetes per a 915 MHz. Consulta la
 [guia d'antenes](/guides/antenna/).
 [Traça la ruta](/support/reach-repeater/#ping) per veure quin salt és feble.
 
-**Els teus missatges no porten cap regió.** Un companion nou no té cap regió
-configurada. En moltes zones, els repetidors descarten els missatges sense
-regió, de seguida o després d'uns quants salts. El teu node no filtra per regió
-el que rep, i per això continues llegint els altres. Pregunta al teu
-[grup local](/community/) quina regió has de configurar.
+**Comprova si els teus missatges porten una regió.** Un companion nou no té cap regió configurada. En moltes zones els repetidors descarten un missatge sense regió, de seguida o al cap d'uns quants salts. El teu node no filtra per regió el que rep, de manera que continues llegint els altres. Pregunta al teu [grup local](/community/) quina regió has de configurar.
 
-**Has configurat hashes de ruta més llargs.** Els repetidors amb firmware 1.13
-o anterior descarten els missatges amb un hash de ruta de 2 o 3 bytes. Torna'l
-a posar a 1 byte a la configuració experimental de l'app i torna a enviar el
-missatge.
+**Comprova la mida del hash de ruta.** Els repetidors amb firmware 1.13 o anterior descarten els missatges amb un hash de ruta de 2 o 3 bytes. Torna'l a posar a 1 byte a la configuració experimental de l'app i envia de nou.
 
 **L'app mostra 10 dBm en un Heltec V4.** És correcte, així que no l'augmentis:
 l'amplificador de la placa l'eleva fins a uns 22 dBm.

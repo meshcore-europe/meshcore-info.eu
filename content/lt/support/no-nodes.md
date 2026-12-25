@@ -5,16 +5,16 @@ description: MeshCore nerodo jokių mazgų ar kontaktų? Patikrink radijo profil
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'df4a3078'
-  seeded: '2026-12-12'
+  source_hash: '269e2e62'
+  seeded: '2026-12-25'
   fields: {title: 'f2065b3e', lead: 'c6cf143e', description: '9a6d88cf'}
-  sections: ['83a99ea7', 'b9e83500', '6685312e', 'e5022857', '6c90aa03', 'eb515a45']
-  blocks: ['83a99ea7', 'b94e1928', '581cdc25', 'b48d4393', 'ffb1cdc7', '2b8e3c89', '2290e84b', 'b762c6c1', '51486804', 'c545c4d1', '13154768', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
+  sections: ['83a99ea7', 'c9471222', '2697fe93', 'e7d1fd3c', '0e4e6163', 'eb515a45']
+  blocks: ['83a99ea7', '55d07a06', '581cdc25', 'b48d4393', '7b901d1b', '2b8e3c89', '7b43ed6d', 'cdf7970e', '51486804', 'c545c4d1', 'd8fb9e38', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
 ---
 
 Šis puslapis parašytas pagal MeshCore programinės įrangos 1.19.0 versiją.
 
-## 1. Tavo profilis atitinka tavo vietovę {#preset}
+## 1. Patikrink savo profilį {#preset}
 
 Du mazgai girdi vienas kitą tik tada, kai naudoja tą patį dažnį, juostos plotį,
 sklaidos faktorių ir kodavimo santykį. Visi kartu jie sudaro radijo profilį. Jei
@@ -24,19 +24,16 @@ Pažiūrėk [tavo vietovės nustatymuose](/guides/settings/), kokį profilį nau
 ir nustatyk tą patį programėlėje. Vien profilio pavadinimo neužtenka: patikrink
 visas 4 reikšmes.
 
-## 2. Išsiuntei skelbimą {#advert}
+## 2. Išsiųsk skelbimą {#advert}
 
 Skelbimu mazgas praneša mesh tinklui savo vardą ir raktą. Kompanionas yra mazgas,
 iš kurio rašai žinutes. Jis siunčia skelbimą tik tada, kai programėlėje paspaudi
 skelbimo mygtuką. Rinkis flood skelbimą: retransliatoriai jį perduoda toliau.
 Taip apie tave sužino ir tolimesni mazgai, o jų atsakymai grįžta pas tave.
 
-Retransliatoriai flood skelbimą siunčia patys, bet pagal numatytuosius nustatymus tik kas 47 valandas.
-Ramus mesh tinklas po prisijungimo gali visą parą atrodyti tuščias. Jei nori
-retransliatorių pamatyti greičiau, paprašyk jo savininko arba savo
-[vietinės grupės](/community/) išsiųsti skelbimą.
+Retransliatoriai patys siunčia flood skelbimą, bet pagal numatytuosius nustatymus tik kas 47 valandas, o kai kurie savininkai tai išjungia. Tavo sąrašas gali likti tuščias 2 dienas po prisijungimo. Kad retransliatorių pamatytum anksčiau, paprašyk savininko arba savo [vietinės grupės](/community/) išsiųsti skelbimą.
 
-## 3. Retransliatorius pasiekiamas {#reach}
+## 3. Rask pasiekiamą retransliatorių {#reach}
 
 Tavo kompanionas žinučių toliau neperduoda. Be pasiekiamo retransliatoriaus girdi
 tik arti esančius radijo įrenginius. Patalpose sienos sumažina veikimo nuotolį.
@@ -47,7 +44,7 @@ tik arti esančius radijo įrenginius. Patalpose sienos sumažina veikimo nuotol
 - Patikrink, ar antena prisukta. Radijas, siunčiantis be antenos, gali
   sugesti.
 
-## 4. Programėlė prideda naujus kontaktus {#auto-add}
+## 4. Leisk programėlei pridėti naujus kontaktus {#auto-add}
 
 Programėlėje yra nustatymas, leidžiantis jai pačiai pridėti naujus kontaktus. Jei jis išjungtas,
 girdimi mazgai į tavo sąrašą nepatenka. Be to, programėlė prideda tik mazgus, neviršijančius

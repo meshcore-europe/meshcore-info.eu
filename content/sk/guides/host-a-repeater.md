@@ -5,11 +5,11 @@ description: 'MeshCore repeater na tvojej streche alebo stožiari: čo vyžaduje
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2a5cc073'
-  seeded: '2026-12-12'
+  source_hash: 'd74effb6'
+  seeded: '2026-12-25'
   fields: {title: 'c48c0c90', lead: '5c09c7aa', description: 'c5fccc6f'}
-  sections: ['f29b106e', 'ab54b994', '5c95379c', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
-  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', '807f329f', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
+  sections: ['f29b106e', 'ab54b994', 'c8ea6547', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
+  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', 'afed1ca8', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
 ---
 
 Repeater je malé rádio, ktoré cez [MeshCore](/about/) posúva krátke textové
@@ -38,11 +38,7 @@ inak upraviť, počká na tvoj písomný súhlas.
 Staviteľ ťa žiada o miesto, a to bezplatne. Repeater zostáva jeho: zaplatí ho,
 namontuje a udržiava. Ty sa o nič starať nemusíš.
 
-Či bude odoberať tvoju elektrinu, závisí od toho, ako je postavený. Vonku môže
-repeater bežať na vlastnú batériu a malý solárny panel. Vtedy do budovy nevedie
-žiadny kábel. Môže bežať aj z kábla, preto sa opýtaj, či tento potrebuje
-zásuvku. Na posúvanie správ netreba WiFi ani internet. Skrinka nič nenatáča ani
-nezaznamenáva.
+Či používa tvoju elektrinu, závisí od toho, ako je postavený. Vonku môže repeater bežať na vlastnú batériu a malý solárny panel a do budovy potom nevedie žiadny kábel. Môže byť napájaný aj káblom, takže sa opýtaj, či tento potrebuje zásuvku. Preposielanie správ nepotrebuje Wi-Fi ani internet a krabica nefilmuje ani nenahráva.
 
 Občas to však znamená návštevu. Staviteľ sa vráti kvôli údržbe, napríklad pre
 novú batériu. Dohodni sa s ním, koľko dní vopred požiada o prístup a koho

@@ -5,16 +5,16 @@ description: MeshCore ne prikazuje čvorove ni kontakte? Provjeri radijski prese
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'df4a3078'
-  seeded: '2026-12-12'
+  source_hash: '269e2e62'
+  seeded: '2026-12-25'
   fields: {title: 'f2065b3e', lead: 'c6cf143e', description: '9a6d88cf'}
-  sections: ['83a99ea7', 'b9e83500', '6685312e', 'e5022857', '6c90aa03', 'eb515a45']
-  blocks: ['83a99ea7', 'b94e1928', '581cdc25', 'b48d4393', 'ffb1cdc7', '2b8e3c89', '2290e84b', 'b762c6c1', '51486804', 'c545c4d1', '13154768', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
+  sections: ['83a99ea7', 'c9471222', '2697fe93', 'e7d1fd3c', '0e4e6163', 'eb515a45']
+  blocks: ['83a99ea7', '55d07a06', '581cdc25', 'b48d4393', '7b901d1b', '2b8e3c89', '7b43ed6d', 'cdf7970e', '51486804', 'c545c4d1', 'd8fb9e38', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
 ---
 
 Ova stranica odnosi se na MeshCore firmware 1.19.0.
 
-## 1. Tvoj preset odgovara tvom području {#preset}
+## 1. Provjeri svoj preset {#preset}
 
 Dva čvora čuju jedan drugoga samo ako koriste istu frekvenciju, širinu pojasa,
 spreading factor i coding rate. Zajedno te vrijednosti čine radijski preset.
@@ -24,18 +24,16 @@ U [postavkama za tvoje područje](/guides/settings/) potraži preset koji se ond
 koristi i postavi isti u aplikaciji. Sam naziv preseta nije dovoljan: provjeri
 sve 4 vrijednosti.
 
-## 2. Poslao si advert {#advert}
+## 2. Pošalji advert {#advert}
 
 Advertom čvor javlja meshu svoje ime i ključ. Companion je čvor s kojeg
 šalješ poruke. On šalje advert samo kad u aplikaciji pritisneš gumb za advert.
 Odaberi flood advert: repetitori ga prosljeđuju, pa za tebe saznaju i udaljeniji
 čvorovi, a njihovi odgovori stižu natrag do tebe.
 
-Repetitori sami šalju flood advert, ali zadano samo svakih 47 sati. Kad se tek
-priključiš, tihi mesh može dan izgledati prazan. Ako želiš ranije vidjeti
-repetitor, zamoli njegova vlasnika ili svoju [lokalnu grupu](/community/) da pošalje advert.
+Repetitori sami šalju flood advert, ali prema zadanim postavkama samo svakih 47 sati, a neki vlasnici to isključe. Tvoj popis može ostati prazan 2 dana nakon što se pridružiš. Da repetitor vidiš ranije, zamoli vlasnika ili svoju [lokalnu grupu](/community/) da pošalje advert.
 
-## 3. Repetitor je u dometu {#reach}
+## 3. Pronađi repetitor u dometu {#reach}
 
 Tvoj companion ne prosljeđuje poruke. Bez repetitora u dometu čuješ samo radio
 uređaje u svojoj blizini. U zatvorenom prostoru zidovi smanjuju domet.
@@ -45,7 +43,7 @@ uređaje u svojoj blizini. U zatvorenom prostoru zidovi smanjuju domet.
   [lokalnu grupu](/community/) gdje je najbliži repetitor.
 - Provjeri je li antena dobro zavijena. Radio koji odašilje bez antene može se pokvariti.
 
-## 4. Aplikacija dodaje nove kontakte {#auto-add}
+## 4. Pusti aplikaciju da dodaje nove kontakte {#auto-add}
 
 Aplikacija ima postavku za samostalno dodavanje novih kontakata. Ako je isključena,
 čvorovi koje čuješ ne završavaju na tvom popisu. Osim toga, aplikacija dodaje samo

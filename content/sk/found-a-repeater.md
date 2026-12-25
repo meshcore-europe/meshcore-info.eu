@@ -5,11 +5,11 @@ description: Našiel si malú skrinku s anténou na streche, stĺpe alebo na str
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '018ea943'
-  seeded: '2026-12-12'
+  source_hash: 'f368db5f'
+  seeded: '2026-12-25'
   fields: {title: '8633b4b9', lead: '12b404e8', description: 'a3b7646d'}
-  sections: ['e3b0c442', '6306b5b8', '2662151f', 'd0e9a95d']
-  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', '324858b3', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
+  sections: ['e3b0c442', '7a033bc9', '2662151f', 'd0e9a95d']
+  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', 'd3fcdf44', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
 ---
 
 ## Čo tá skrinka robí {#what}
@@ -19,10 +19,7 @@ Repeater tieto krátke správy prijíma a posiela ďalej. Z vysokého miesta dos
 ďalej, preto tieto skrinky nájdeš na strechách, na stĺpoch a na stromoch.
 Dobrovoľníci ich osadzujú a starajú sa o ne.
 
-Skrinka nerobí nič iné, len posiela správy ďalej. Nefilmuje ani nenahráva a funguje
-bez WiFi aj bez internetu. Vonku môže fungovať na vlastnú batériu a malý solárny
-panel. Môže byť napájaná aj káblom. Ak zo skrinky vedie kábel do tvojej budovy, opýtaj
-sa človeka, ktorý sa o skrinku stará, na čo ten kábel je.
+Krabica iba preposiela správy a nič iné. Nefilmuje ani nenahráva a funguje bez Wi-Fi a internetu. Vonku môže bežať na vlastnú batériu a malý solárny panel. Môže byť napájaná aj káblom. Ak z krabice vedie kábel do tvojej budovy, opýtaj sa človeka, ktorý sa o krabicu stará, na čo slúži.
 
 Zákon obmedzuje, aký silný môže byť jej rádiový signál a koľko času smie vysielať.
 Stránka pre vlastníka budovy [uvádza tieto čísla](/guides/host-a-repeater/#radio)

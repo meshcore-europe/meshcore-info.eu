@@ -1,60 +1,56 @@
 ---
 title: Éischt Schrëtt
-lead: Vun engem neie Board bis zu denger éischter Noriicht am Mesh. Du brauchs e LoRa-Board, e Computer mat Chrome oder Edge, an en Telefon oder Laptop fir d'App.
-description: Flash MeshCore aus dengem Browser, verbann d'App, wiel de Radio-Preset vun denger Géigend, schéck deng éischt Noriicht a komm an däi lokale Kanal.
+lead: Vun engem neie Radio bis bei däin éischte Message am Mesh. Du brauchs e klenge LoRa-Radio, e Computer, fir MeshCore op de Radio z'installéieren, an en Telefon oder Laptop fir d'App.
+description: Installéier MeshCore aus dem Browser op dengem Radio, koppel d'App, stell de Radio-Preset an d'Regioun vun denger Géigend an, a schéck däin éischte Message.
 eyebrow: 6 Schrëtt · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '13b8196a'
-  seeded: '2026-12-13'
-  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '5e491269'}
-  sections: ['184d22f8', 'c5d171d2', 'df7a1665', '9031b58d', 'cb5fb72e', 'a1cf8b26', 'b5081d3f', '1890977a']
-  blocks: ['184d22f8', '2a70a7ed', '6f8e6f5f', '16c11d47', '4b1b3466', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', '83302cd7', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '2d51322a', 'f25b16fa', '7c893ae2', '7f5927b4', '237d5276', '39a142cf', 'a786620c', '216897fa', 'c28003fc', 'a9755900', 'f081b357']
+  source_hash: 'eed24d33'
+  seeded: '2026-12-25'
+  fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
+  sections: ['3d3ab557', '3e861e21', '70322ca0', 'dd3db57f', 'e58586cd', '942aa569', 'ee057d85', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', 'f4d94ceb', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', 'a3b346f1', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
-Dës Schrëtt riichte sech no der MeshCore Firmware 1.19.0 an den offiziellen Tools, wéi se am Oktober 2026 waren. D'Nimm vun de Menüen an der App kënnen tëscht de Versiounen e bësse variéieren.
+Dës Schrëtt riichte sech no der MeshCore-Firmware 1.19.0. D'Nimm vun de Menüen an der App kënne vu Versioun zu Versioun e bëssen ënnerschiddlech sinn.
 
-## 1. Wiel en Apparat {#device}
+Dës Wierder kommen an all Schrëtt erëm:
 
-All Board op der [Apparater-Säit](/devices/), bei deem companion steet, funktionéiert.
-Fir däin éischten Node huel e *companion*: de Radio, vun deem aus du Noriichte
-schécks. Verbann en iwwer Bluetooth oder USB mat dengem Telefon oder Laptop, oder
-huel ee mat eegenem Schierm an eegener Tastatur, deen eleng funktionéiert.
+- D'**Board** ass de klenge LoRa-Radio, deen s du keefs. LoRa dréit kuerz Messagë wäit mat wéineg Energie.
+- D'**Firmware** ass d'Software um Board. **Flashen** heescht, se dohin z'installéieren.
+- En **Node** ass e Board, op deem MeshCore leeft. Däin Node gëtt e **Companion**: den Node, vun deem aus du schreifs.
+- E **Repeater** ass en Node, deen d'Messagë vun anere weidergëtt.
 
-Huel d'Versioun fir 868 MHz. D'Antenn, déi dobäi ass, geet duer; am
-[Antennen-Guide](/guides/antenna/) gesäis du, wéi s du eng iwwerpréifs.
+## 1. Wiel e Board {#device}
 
-Leeft op dengem Board elo Meshtastic? Wann s de MeshCore flashs, ersetz de et,
-an déi zwee kënnen net matenee schwätzen.
+Wiel e Board vun der [Apparater-Säit](/devices/), bei deem Companion steet. Du koppels et iwwer Bluetooth oder USB mat dengem Telefon oder Laptop. E puer Boards hunn en eegene Schierm an eng eegen Tastatur a funktionéieren ouni Telefon.
+
+Huel d'Versioun fir 868 MHz. D'Antenn aus der Këscht geet duer.
+
+Leeft op dengem Board elo Meshtastic? MeshCore ersetzt et, an déi 2 kënnen net matenee schwätzen.
 
 {{< callout type="warning" >}}
 Schléiss d'Antenn un, ier s du de Radio aschalts. E LoRa-Radio, deen ouni Antenn
 sent, kann säin eegenen Chip beschiedegen.
 {{< /callout >}}
 
-## 2. Flash d'Firmware {#flash}
+## 2. Installéier MeshCore drop {#flash}
 
-1. Verbann den Apparat mat engem USB-Datekabel mat dengem Computer.
-2. Maach de Web-Flasher op [flasher.meshcore.io](https://flasher.meshcore.io)
-   an Chrome oder Edge op. Hie benotzt Web Serial, an dat hunn aner Browser net.
-3. Wiel däin Apparat, dann d'**Companion**-Firmware fir **Bluetooth** (oder
-   USB, wann s du en nëmme mat engem Computerkabel benotz).
-4. Flash. Verschidde Boards musse fir d'éischt an den Update-Modus; de Flasher
-   seet dir, wéi dat geet.
+1. Schléiss d'Board mat engem USB-Datekabel un de Computer un. E puer Kabele luede just, an da gesäit de Computer d'Board net.
+2. Maach de [Flasher](/firmware/flasher/) a Chrome, Edge oder Opera op.
+3. Wiel däi Board an **Companion, Bluetooth** als Roll. Wiel **Companion, USB**, wann s du et nëmme mam Kabel benotz.
+4. Wiel **Nei Installatioun** fir en neit Board an dréck op **Verbannen a flashen**. Bei e puer Boards kopéiers du amplaz e Fichier op d'Board; d'Säit weist, wéi dat geet.
 
-Benotz *erase* nëmme fir en Neiufank: dat läscht d'Identitéit vum Apparat an deng
-Kontakter. Bei spéideren Updates flashs du ouni ze läschen. Wann s du deng
-Identitéit no engem Erase behale wëlls, exportéier virdrun de private Schlëssel
-vun dengem Companion aus der App an importéier en duerno.
+Wiel **Update**, wann s du méi spéit eng méi nei Versioun installéiers. Dat behält deng Kontakter an däi Schlëssel, un deem déi aner däin Node erkennen. Eng nei Installatioun läscht béides.
+
+Bleift et ënnerwee hänken? Kuck [de Web-Flasher funktionéiert net](/support/flasher/).
 
 ## 3. Installéier d'App {#app}
 
-D'offiziell MeshCore-App gëtt et fir Android, iOS, Windows a macOS;
-[meshcore.io](https://meshcore.io) verlinkt op all Versiounen. Et gëtt och eng
-Web-App op [app.meshcore.nz](https://app.meshcore.nz), déi op engem Computer an
-Chrome oder Edge leeft. Op [MeshCore-Apps](/apps/) fënns du all Versiounen a
-wat se kaschten.
+Déi offiziell MeshCore-App leeft op Android, iOS, Windows, macOS a Linux. [MeshCore-Appen](/apps/) verlinkt op all Versioun a seet, wat se kascht. Op engem Computer kanns du och [app.meshcore.nz](https://app.meshcore.nz) a Chrome oder Edge benotzen, mat engem USB-Kabel.
+
+Mir hunn och [KiekR](https://kiekr.app/) gär, eng Messaging-App fir den Telefon, déi och d'Ofdeckung kartéiert. Si ass an der Beta. D'Schrëtt hei drënner riichte sech no der offizieller App.
 
 ## 4. Verbann däin Node {#pair}
 
@@ -64,95 +60,37 @@ d'App no engem PIN freet:
 - en Node **mat** Schierm weist e PIN; gëff deen an;
 - en Node **ouni** Schierm benotzt `123456`.
 
-Wann d'Verbindung net klappt, läsch den Apparat an de Bluetooth-Astellunge vun
-dengem Telefon a probéier et nach eng Kéier. Gëff dengem Node duerno en Numm.
-Anerer gesinn dësen Numm, also benotz däi ganzen Numm oder deng Adress nëmmen,
-wann s du dat wëlls.
+Gëff dengem Node duerno en Numm. Jiddereen am Mesh gesäit en, also schreif net däi ganzen Numm an deng Adress dran, wann s du se net deele wëlls.
 
-## 5. Wiel de Radio-Preset vun denger Géigend {#preset}
+## 5. Stell de Preset an d'Regioun vun denger Géigend an {#preset}
 
-All Radio an enger Géigend benotzt déi selwecht Frequenz an déi selwecht
-Astellungen, soss héiere si sech net. An de Radio-Astellunge vun der App
-wiels du de Preset, deen deng Géigend benotzt. Ausserhalb vun de Géigenden hei
-ënnendrënner benotzt Europa **EU/UK (Narrow)**. D'Nidderlanden, Tschechien, Ungarn,
-d'Slowakei, Portugal an d'Schwäiz hunn en eegene Preset, a Limburg an den
-Nidderlanden huet eng Variant:
+**De Preset ass obligatoresch.** E leet d'Frequenz an 3 weider Radio-Wäerter fest. Mat anere Wäerter wéi d'Nodes ronderëm dech héiers du näischt. Wiel an de Radio-Astellunge vun der App de Preset, deen deng Géigend benotzt:
 
 {{< presets >}}
 
-Bitt däin Apparat de Preset vun denger Géigend net un? Da gëff déi 4 Wäerter aus
-der Tabell vun Hand an de Radio-Astellunge vun der App an: Frequenz, Bandbreet,
-Spreading Factor a Coding Rate. En Node mat anere Wäerter héiert de Mesh net.
+Däi Land steet net an der Tabell? Da benotz **EU/UK (Narrow)**. Däi Preset ass net an der App? Gëff déi 4 Wäerter aus der Tabell mat der Hand an.
 
-Net sécher? Deng [lokal Grupp](/community/) weess, wat fir e Preset deng Géigend
-benotzt. D'App lued dës Lëscht vum MeshCore-Projet erof, also brauch en neie
-Preset keen App-Update.
+**Stell d'Regioun an, wann deng Géigend eng benotzt.** Eng Regioun ass e kuerze Code fir d'Géigend, fir déi e Message geduecht ass, wéi `nl` fir Holland. En neie Companion huet keng, an a verschiddene Géigende verwerfen d'Repeater e Message ouni Regioun. Da lies du déi aner, mä deng Messagë kommen net duerch.
+
+1. Sich deng Géigend an de [recommandéierten Astellungen](/guides/settings/), oder fro deng [lokal Grupp](/community/), wéi ee Code s du huele solls.
+2. Gëff en als Standard-Regioun an, an den experimentellen Astellunge vun der App.
+
+Deng Géigend benotzt keng Regiounen? Looss d'Feld eidel.
 
 ## 6. So Moien {#hello}
 
-1. **Mell dech un.** Schéck en *Advert* aus der App. En "Flood"-Advert
-   geet duerch d'Repeater (Nodes, déi Noriichte weiderginn), sou datt jiddereen
-   um Mesh dech derbäisetze kann.
-   Companions mellen sech ni automatesch un.
-2. **Fann anerer.** Leit erschéngen an denge Kontakter, soubal hir Adverts
-   bei dech ukommen. Repeater schécken standardméisseg all 47 Stonnen e
-   Flood-Advert, also kann et 2 Deeg daueren, bis deng Lëscht voll ass.
-3. **Schéck eng Noriicht.** Maach e Kontakt op a schreif. Déi éischt Noriicht
-   gëtt als Flood duerch de Mesh geschéckt. Den Empfänger mellt de Wee zréck,
-   dee se geholl huet, a spéider Noriichte huelen dee Wee.
-4. **Tritt Kanäl bäi.** De **Public**-Kanal ass schonn ageriicht; alles, wat s du
-   do schreifs, erreecht jiddereen um Mesh. Setz den *Hashtag-Kanal* vun denger
-   Regioun derbäi (en Numm, deen mat `#` ufänkt), andeems du säin Numm agëss.
-   Deng [lokal Grupp](/community/) seet dir, wéi eng Kanäl aktiv sinn.
-   Wëlls du se perséinlech kennenléieren? Kuck d'[Treffen](/meetings/) no bei dir.
+1. **Mell dech.** Dréck op den Advert-Knäppchen an der App a wiel *flood*. En *Advert* ass e kuerze Message mam Numm vun dengem Node. Repeater ginn e Flood-Advert weider, sou datt och Leit méi wäit ewech dech derbäisetze kënnen.
+2. **Schreif op Public.** Dëse Kanal ass schonn an der App, an du brauchs keng Kontakter dofir. Jiddereen, deen däi Message kritt, kann e liesen.
+3. **Gëff denger Kontaktlëscht Zäit.** Een erschéngt do, wann säin Advert bei dech kënnt. Repeater schécke standardméisseg all 47 Stonnen e Flood-Advert, also ass eng eidel Lëscht um éischten Dag normal.
+4. **Setz ee mat der Hand derbäi.** Du muss net op en Advert waarden: scann de QR-Code vu sengem Node mat der App. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) weist een op der Säit vun all Node, deen e héieren huet.
+5. **Schéck e private Message.** Maach e Kontakt op a schreif. Déi aner Persoun muss dech och als Kontakt hunn.
+6. **Komm an däi lokale Kanal.** Deng [lokal Grupp](/community/) weess, wéi eng Kanäl aktiv sinn. Setz e Kanal derbäi, andeems du säin Numm tipps, wéi `#nl`.
+
+Wëlls du déi aner perséinlech treffen? Kuck no [Treffen](/meetings/) an denger Géigend.
 
 ## Wann eppes net funktionéiert {#troubleshooting}
 
-**D'App fënnt mäin Apparat net iwwer Bluetooth.**
-Wahrscheinlech hues du de USB-Companion geflasht. Flash nach eng Kéier a wiel
-d'Bluetooth-Versioun. Beim Heltec V3 huet déi kleng agebaute Bluetooth-Antenn eng
-kuerz Reechwäit; halt den Telefon no derbäi.
-
-**D'Verbindung klappt ëmmer erëm net.**
-Läsch den Apparat an de Bluetooth-Astellunge vun dengem Telefon, start Bluetooth
-nei a verbann dech nach eng Kéier mam PIN um Schierm oder mat `123456`.
-
-**Keen erschéngt a menge Kontakter.**
-Kuck, ob däi Preset zu denger Géigend passt. Schéck e Flood-Advert. Wann
-kee Repeater a Reechwäit ass, héiers du nëmme Radioen no bei dir; op
-der [Kaartesäit](/map/) gesäis du, wou Repeater sinn.
-
-**E Kontakt weist "last seen" virun e puer Deeg, obwuel déi Persoun aktiv ass.**
-Ee vun den zwee Noden huet déi falsch Zäit. E Companion hëlt d'Zäit vun dengem
-Telefon; bei Repeateren a room serveren (Noden, déi Noriichte fir eng Grupp
-späicheren) muss de Besëtzer d'Zäit astellen.
-
-**Eng direkt Noriicht kënnt ni un.**
-Du muss déi aner Persoun als Kontakt hunn, an déi aner Persoun dech. En Node verwerft
-eng Noriicht vun engem, deen en net kennt, an de Sender erfiert dovunner näischt.
-Schéck e flood-Advert a fro déi aner Persoun, ob se och ee schéckt. Kontrolléier an
-der App, ob se nei Kontakter automatesch derbäisetzt; si setzt nëmmen Noden
-bannent hirem Hop-Limit derbäi.
-
-**Al Kontakter funktionéieren, nei verbanne sech ni.**
-Eng éischt Noriicht geet als flood duerch d'Netz, an e Repeater gëtt se nëmme
-weider, wann en d'Regioun vun der Noriicht huet. Spéider Noriichte huelen e
-geléierte Wee, an deen hält keng Regiounskontroll op. Fro deng
-[lokal Grupp](/community/), wéi eng Regiounen d'Repeateren ronderëm dech hunn, a
-kuck [d'Astellunge fir deng Géigend](/guides/settings/#traffic).
-
-**D'App verbënnt sech net méi mat dengem Companion.**
-Verschidde Boards hunn e Benotzer-Knäppchen, zum Beispill e puer RAK-Boards an
-den Heltec T114. Hal en an den éischten 8 Sekonnen gedréckt, nodeems de Board
-gestart ass. De Companion mécht dann eng Rettungskonsol iwwer USB op. An der Konsol
-op [flasher.meshcore.io](https://flasher.meshcore.io) setzt `set pin <pin>` en
-neie Bluetooth-PIN, an `erase` läscht den Apparat.
-
-**De Flasher kann de serielle Port op Linux net opmaachen.**
-Däi Benotzer brauch Zougrëff op de Port, zum Beispill mat
-`sudo setfacl -m u:$USER:rw /dev/ttyUSB0`, oder muss Member vun der Grupp `dialout`
-sinn.
-
-**Eppes anescht.** An der
-[MeshCore FAQ](https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md)
-geet et ëm nach vill aner Problemer.
+- **D'App fënnt däin Node net, oder d'Koppele klappt net.** D'Board huet vläicht d'USB-Versioun. Kuck [Bluetooth a Koppelen](/support/bluetooth/).
+- **Deng Kontaktlëscht ass no 2 Deeg nach ëmmer eidel.** Kuck [keng Nodes oder Kontakter](/support/no-nodes/).
+- **Du lies déi aner, mä keen äntwert.** Kontrolléier fir d'éischt deng Regioun. Kuck [Messagë kommen net un](/support/messages/#reach).
+- **Eppes anescht.** [Hëllef](/support/) huet eng Säit fir all Problem, an deng [lokal Grupp](/community/) kennt d'Netz ronderëm dech.

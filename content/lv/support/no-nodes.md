@@ -5,16 +5,16 @@ description: MeshCore nerāda nevienu mezglu vai kontaktu? Pārbaudi radio priek
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'df4a3078'
-  seeded: '2026-12-13'
+  source_hash: '269e2e62'
+  seeded: '2026-12-25'
   fields: {title: 'f2065b3e', lead: 'c6cf143e', description: '9a6d88cf'}
-  sections: ['83a99ea7', 'b9e83500', '6685312e', 'e5022857', '6c90aa03', 'eb515a45']
-  blocks: ['83a99ea7', 'b94e1928', '581cdc25', 'b48d4393', 'ffb1cdc7', '2b8e3c89', '2290e84b', 'b762c6c1', '51486804', 'c545c4d1', '13154768', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
+  sections: ['83a99ea7', 'c9471222', '2697fe93', 'e7d1fd3c', '0e4e6163', 'eb515a45']
+  blocks: ['83a99ea7', '55d07a06', '581cdc25', 'b48d4393', '7b901d1b', '2b8e3c89', '7b43ed6d', 'cdf7970e', '51486804', 'c545c4d1', 'd8fb9e38', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
 ---
 
 Šī lapa atbilst MeshCore programmaparatūrai 1.19.0.
 
-## 1. Tavs priekšiestatījums atbilst tavam reģionam {#preset}
+## 1. Pārbaudi savu priekšiestatījumu {#preset}
 
 Divi mezgli dzird viens otru tikai tad, ja tiem ir vienāda frekvence, joslas platums,
 izkliedes koeficients un kodēšanas ātrums. Kopā tie veido radio priekšiestatījumu.
@@ -24,19 +24,16 @@ Atrodi sava reģiona priekšiestatījumu sadaļā [iestatījumi tavam reģionam]
 un iestati lietotnē to pašu. Ar priekšiestatījuma nosaukumu vien nepietiek: pārbaudi
 visas 4 vērtības.
 
-## 2. Tu nosūtīji advert {#advert}
+## 2. Nosūti advert {#advert}
 
 Ar advert mezgls paziņo mesh tīklam savu nosaukumu un atslēgu. Companion ir mezgls,
 no kura tu sūti ziņas. Tas nosūta advert tikai tad, kad tu lietotnē nospied advert pogu.
 Izvēlies flood advert: retranslatori to pārsūta tālāk, tāpēc par tevi uzzina arī
 attālāki mezgli, un to atbildes nonāk atpakaļ pie tevis.
 
-Retranslatori paši sūta flood advert, bet pēc noklusējuma tikai reizi 47 stundās.
-Kluss mesh tīkls var izskatīties tukšs vēl dienu pēc tam, kad tu pievienojies. Lai
-retranslatoru ieraudzītu ātrāk, palūdz tā īpašniekam vai savai [vietējai grupai](/community/)
-nosūtīt advert.
+Retranslatori paši sūta flood advert, bet pēc noklusējuma tikai ik pēc 47 stundām, un daži īpašnieki to izslēdz. Tavs saraksts var palikt tukšs 2 dienas pēc pievienošanās. Lai retranslatoru ieraudzītu ātrāk, palūdz īpašniekam vai savai [vietējai grupai](/community/) nosūtīt advert.
 
-## 3. Retranslators ir sasniedzams {#reach}
+## 3. Atrodi retranslatoru sasniedzamības zonā {#reach}
 
 Tavs companion ziņas tālāk nepārsūta. Ja darbības zonā nav retranslatora, tu dzirdi tikai
 radio sev tuvumā. Telpās sienas samazina darbības attālumu.
@@ -46,7 +43,7 @@ radio sev tuvumā. Telpās sienas samazina darbības attālumu.
   [vietējai grupai](/community/), kur ir tuvākais retranslators.
 - Pārbaudi, vai antena ir pieskrūvēta. Radio var sabojāties, ja tas raida bez antenas.
 
-## 4. Lietotne pievieno jaunus kontaktus {#auto-add}
+## 4. Ļauj lietotnei pievienot jaunus kontaktus {#auto-add}
 
 Lietotnē ir iestatījums, ar kuru tā pati pievieno jaunus kontaktus. Ja tas ir izslēgts,
 mezgli, kurus tu dzirdi, tavā sarakstā nenonāk. Turklāt lietotne pievieno tikai mezglus

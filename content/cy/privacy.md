@@ -5,11 +5,11 @@ description: Beth mae meshcore-info.eu yn ei gadw amdanat ti, beth mae'n ei ofyn
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '418650f5'
-  seeded: '2026-12-13'
+  source_hash: 'e9508233'
+  seeded: '2026-12-25'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '56802ec6', '98256f33', 'be4643ed', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', '363d1082', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '02f1fe2f', '875afc9c', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Yr hyn nad yw'r wefan hon yn ei wneud {#not}
@@ -34,12 +34,7 @@ Mae'r dudalen flaen yn darllen ieithoedd dewisol dy borwr ac yn agor fersiwn y w
 
 ## Yr hyn mae'r wefan yn ei ofyn i weinyddion eraill {#requests}
 
-Mae'r hafan a'r dudalen Rhwydwaith yn dangos rhifau byw o
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu). Yr un grŵp o wirfoddolwyr
-sy'n rhedeg y gweinydd hwnnw. Mae'r dudalen Dod o hyd i sianeli yn gofyn i'r
-gweinydd hwnnw am sianeli'r wlad rwyt ti'n ei dewis. Mae pob cais yn cynnwys dy
-gyfeiriad IP, enw a fersiwn dy borwr (yr user agent) ac, ar y dudalen Dod o hyd
-i sianeli, y wlad a ddewisaist ti. Does dim tudalen arall yn cysylltu â gweinydd arall.
+Mae'r dudalen gartref a'r dudalen Y rhwydwaith yn dangos ffigurau byw o [meshcore-analyzer.eu](https://meshcore-analyzer.eu), sy'n cael ei redeg gan yr un grŵp o wirfoddolwyr. Mae ychydig o dudalennau eraill, fel Dechrau arni, yn dangos un llinell o'r ffigurau hynny o dan y teitl. Mae'r dudalen Dod o hyd i sianeli yn gofyn i'r gweinydd hwnnw am sianeli'r wlad rwyt ti'n ei dewis. Mae pob cais yn cario dy gyfeiriad IP, enw a fersiwn dy borwr (user agent) ac, ar Dod o hyd i sianeli, y wlad a ddewiswyd. Dydy tudalen heb y ffigurau hynny ddim yn cysylltu ag unrhyw weinydd arall.
 
 ## Yr hyn mae ein gwesteiwr yn ei weld {#host}
 
@@ -61,6 +56,10 @@ o ryddhadau MeshCore ar GitHub. Mae GitHub yn gweld ein gweinydd ni, nid ti.
 
 Nid yw'r gwirfoddolwyr sy'n rhedeg y wefan hon yn troi dadansoddeg gwe Cloudflare ymlaen,
 ac nid oes ganddyn nhw fynediad at logiau ymwelwyr unigol.
+
+## O ble mae'r data'n dod {#data}
+
+Mae'r chwiliad ar y dudalen [grwpiau lleol](/community/) yn chwilio am leoedd mewn copi o restrau rhydd o leoedd a chodau post [GeoNames](https://www.geonames.org/), o dan drwydded [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Mae'r copi ar y wefan hon. Dydy dy chwiliad byth yn gadael dy ddyfais a does dim cais yn mynd at GeoNames.
 
 ## Dolenni i wefannau eraill {#links}
 

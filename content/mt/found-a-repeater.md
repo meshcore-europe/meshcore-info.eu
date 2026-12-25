@@ -5,11 +5,11 @@ description: Sibt kaxxa żgħira b'antenna fuq saqaf, fuq arblu jew f'siġra. X'
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '018ea943'
-  seeded: '2026-12-13'
+  source_hash: 'f368db5f'
+  seeded: '2026-12-25'
   fields: {title: '8633b4b9', lead: '12b404e8', description: 'a3b7646d'}
-  sections: ['e3b0c442', '6306b5b8', '2662151f', 'd0e9a95d']
-  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', '324858b3', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
+  sections: ['e3b0c442', '7a033bc9', '2662151f', 'd0e9a95d']
+  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', 'd3fcdf44', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
 ---
 
 ## X'tagħmel il-kaxxa {#what}
@@ -19,11 +19,7 @@ abbonament. Repeater jirċievi dawk il-messaġġi qosra u jgħaddihom 'il quddie
 Jasal iktar 'il bogħod minn post għoli. Għalhekk issib dawn il-kaxxi fuq il-bjut,
 fuq arbli u fis-siġar. Voluntiera jtellgħuhom u jieħdu ħsiebhom.
 
-Il-kaxxa tagħmel ħaġa waħda biss: tgħaddi l-messaġġi 'l quddiem. Ma tiffilmjax u
-ma tirreġistrax, u taħdem mingħajr Wi-Fi jew internet. Barra tista' taħdem
-b'batterija tagħha stess u pannell solari żgħir. Tista' taħdem ukoll b'kejbil. Jekk
-ikun hemm kejbil li joħroġ mill-kaxxa u jidħol fil-bini tiegħek, staqsi lill-persuna
-li tieħu ħsieb il-kaxxa għal xiex hu.
+Il-kaxxa tgħaddi l-messaġġi biss u xejn aktar. La tiffilmja u lanqas tirrekordja, u taħdem mingħajr Wi-Fi jew internet. Barra, tista' taħdem bil-batterija tagħha u b'pannell solari żgħir. Tista' wkoll tieħu l-enerġija minn kejbil. Jekk kejbil imur mill-kaxxa għall-bini tiegħek, staqsi lill-persuna li tieħu ħsieb il-kaxxa għal xiex inhu.
 
 Il-liġi tillimita kemm jista' jkun qawwi s-sinjal tar-radju tagħha. Tillimita wkoll
 kemm mill-ħin tista' tibgħat. Il-paġna għas-sid ta' bini

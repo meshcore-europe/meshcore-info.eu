@@ -5,11 +5,11 @@ description: 'Ullmhaigh MeshCore do ghearradh fada cumhachta: luchtaigh agus tá
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd4600a45'
-  seeded: '2026-12-18'
+  source_hash: '4d7e9406'
+  seeded: '2026-12-25'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
+  sections: ['1aeff80d', 'c0199dfb', 'c0c904d3', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', '34a375cc', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 Leanann compánach agus athsheoltóir ar cheallra ar aghaidh ag iompar
@@ -55,14 +55,9 @@ Cuireann athsheoltóir teachtaireachtaí ar aghaidh do chách. Má bhíonn sé
 ar chumhacht an phríomhlíonra, stopann sé nuair a stopann an chumhacht.
 Chun é a choinneáil ag obair:
 
-- **Tabhair ceallra dó.** Pleanáil do 5 go 7 lá ar a laghad gan ghrian.
-  Taispeánann an [treoir athsheoltóra](/repeater-guide/#power) conas an
-  t-ualach a thomhas agus méid an cheallra agus an phainéil a oibriú amach.
-- **Cuir coigilt cumhachta ar siúl.** Le `powersaving on` codlaíonn an
-  t-athsheoltóir idir paicéid.
-- **Socraigh an clog arís.** Cailleann athsheoltóir gan mhodúl cloig an t-am
-  ag gach gearradh cumhachta. Socraíonn tú arís é ó do ghuthán le
-  `clock sync`.
+- **Tabhair ceallra dó.** Pleanáil do 5 go 7 lá ar a laghad gan ghrian. Taispeánann an [treoir athsheoltóra](/repeater-guide/#power) conas an tarraingt chumhachta a thomhas agus méid an cheallra agus an phainéil a roghnú.
+- **Cuir an sábháil chumhachta ar siúl.** Ligeann `powersaving on` don athsheoltóir codladh idir paicéid.
+- **Coinnigh an clog ceart.** Cailleann athsheoltóir gan modúl cloig an t-am le gach cliseadh cumhachta. Socraíonn `clock sync` ó d'fhón arís é.
 
 ## Le linn an ghearrtha {#during}
 

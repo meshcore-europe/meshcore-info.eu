@@ -6,18 +6,14 @@ description: 'Mapas de MeshCore en directo, mapas de cobertura e analizadores de
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6063c41f'
-  seeded: '2026-12-13'
+  source_hash: 'e0c67ce5'
+  seeded: '2026-12-25'
   fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
-  sections: ['6063c41f']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
+  sections: ['e0c67ce5']
+  blocks: ['e867bc5e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
-Un nodo aparece nestes mapas cando o seu dono o publica ou cando o escoita un
-*observador*: un nodo que reenvía por MQTT o que escoita. Por iso ningún mapa
-está completo. Os analizadores mostran o tráfico que reciben os seus observadores:
-paquetes, rutas e actividade das canles. As mensaxes directas seguen cifradas,
-así que ningún analizador mostra o que din.
+Un nodo aparece nestes mapas cando o propietario o publica ou cando o escoita un *observador*: un nodo que informa por internet do que escoita. Por iso ningún mapa está completo. Os analizadores amosan o tráfico que reciben os seus observadores: paquetes, rutas e actividade das canles. As mensaxes directas seguen cifradas, así que ningún analizador amosa o que din.
 
 Un nodo figura no mapa onde o puxo o seu dono, e esa posición pode estar errada
 ou desactualizada. Unha mensaxe por inundación (flood) percorre varios camiños á vez. Unha ruta

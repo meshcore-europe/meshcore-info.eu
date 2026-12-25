@@ -5,11 +5,11 @@ description: Bihurtu ESP32 errepikagailu bat MeshCore behatzaile DMC observer fi
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '81677637'
-  seeded: '2026-12-13'
+  source_hash: '451324cf'
+  seeded: '2026-12-25'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
+  sections: ['14989064', '178bccdd', '311cb4be', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '3d849af8', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '07d1bd26', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Behatzailea (observer) entzuten duena MQTT bidez ere jakinarazten duen nodoa da, Wi-Fi erabilita.
@@ -22,7 +22,7 @@ ez da ezer itzultzen mesh sarera.
 {{< callout type="warning" >}}
 Gida hau **DMC observer firmwarerako** da, hau da,
 [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore) proiektuaren behatzaile-bertsiorako,
-MeshCore 1.18.0 oinarri duena. MeshCore estandarrak ez du MQTT-rik. Beheko komando guztiak
+MeshCore 1.19.0 oinarri duena. MeshCore estandarrak ez du MQTT-rik. Beheko komando guztiak
 firmwarearen iturburu-kodetik hartu ditugu, 2026ko urriaren 19ko `32dd8ad` konpilaziotik.
 {{< /callout >}}
 
@@ -54,8 +54,7 @@ Behatzaile-firmwarea
 3. Konfiguratu errepikagailua ohi bezala: izena, irrati-aurrezarpena eta administratzaile-pasahitza,
    [errepikagailuaren gidan](/repeater-guide/#config) azaltzen den moduan.
 
-Firmware hau **dev** konpilazioa da, eta `ota update` idazten duzunean dev kanaletik
-eguneratzen da. Kanal egonkorrak 1.17.1 dakar oraindik, beraz, gida honetarako jarraitu dev kanalean.
+Firmware hau **dev** bertsioa da, eta dev kanaletik eguneratzen da `ota update` idazten duzunean. stable kanalak 1.19.0.1 du. Hartara aldatzeko, idatzi `ota branch stable`.
 
 ## Ezarpenak {#settings}
 

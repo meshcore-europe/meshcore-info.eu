@@ -6,14 +6,14 @@ description: 'MeshCore mapa zuzenak, estaldura-mapak eta pakete-analizatzaileak 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6063c41f'
-  seeded: '2026-12-13'
+  source_hash: 'e0c67ce5'
+  seeded: '2026-12-25'
   fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
-  sections: ['6063c41f']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
+  sections: ['e0c67ce5']
+  blocks: ['e867bc5e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
-Nodo bat mapa hauetan agertzen da jabeak argitaratzen duenean, edo *observer* batek entzuten duenean. Observer-a entzuten duena MQTT bidez birbidaltzen duen nodoa da. Beraz, ez dago mapa osorik. Analizatzaileek beren observer-ek jasotzen duten trafikoa erakusten dute: paketeak, ibilbideak eta kanalen jarduera. Mezu zuzenak zifratuta daude, beraz analizatzaile batek ere ez du erakusten zer dioten.
+Nodo bat mapa hauetan agertzen da jabeak argitaratzen duenean edo *behatzaile* batek entzuten duenean: entzuten duenaren berri internet bidez ematen duen nodo bat. Horregatik, ez dago mapa osorik. Analizatzaileek beren behatzaileek jasotzen duten trafikoa erakusten dute: paketeak, bideak eta kanalen jarduera. Mezu zuzenak zifratuta gelditzen dira, beraz analizatzaile batek ere ez du erakusten haietan zer dioen.
 
 Nodo bat jabeak jarri duen tokian ageri da mapan, eta toki hori okerra edo zaharkitua izan daiteke. Flood mezu batek hainbat bide egiten ditu aldi berean. Mapako ibilbidea lehenengo iritsi den kopiaren bidea da; besteen bideak ez dira erregistratzen.
 

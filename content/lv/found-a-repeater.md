@@ -5,11 +5,11 @@ description: Tu atradi nelielu kastīti ar antenu uz jumta, staba vai kokā. Ko 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '018ea943'
-  seeded: '2026-12-13'
+  source_hash: 'f368db5f'
+  seeded: '2026-12-25'
   fields: {title: '8633b4b9', lead: '12b404e8', description: 'a3b7646d'}
-  sections: ['e3b0c442', '6306b5b8', '2662151f', 'd0e9a95d']
-  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', '324858b3', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
+  sections: ['e3b0c442', '7a033bc9', '2662151f', 'd0e9a95d']
+  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', 'd3fcdf44', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
 ---
 
 ## Ko šī kaste dara {#what}
@@ -19,10 +19,7 @@ Retranslators saņem šīs īsās ziņas un nodod tās tālāk. No augstas vieta
 aizsniedz tālāk, tāpēc tādas kastes tu atradīsi uz jumtiem, stabiem un kokos.
 Brīvprātīgie tās uzstāda un par tām rūpējas.
 
-Šī kaste tikai nodod ziņas tālāk. Tā nefilmē un neieraksta, un tā darbojas
-bez WiFi vai interneta. Ārā tā var darboties ar savu akumulatoru un nelielu
-saules paneli. Tā var darboties arī ar kabeli. Ja kabelis no kastes ved uz
-tavu ēku, pajautā cilvēkam, kurš par kasti rūpējas, kam tas paredzēts.
+Kaste tikai pārsūta ziņas un neko citu nedara. Tā nefilmē un neieraksta, un darbojas bez Wi-Fi un interneta. Ārā tā var darboties ar savu akumulatoru un nelielu saules paneli. To var barot arī pa kabeli. Ja no kastes uz tavu ēku iet kabelis, pajautā cilvēkam, kas rūpējas par kasti, kam tas domāts.
 
 Likums ierobežo, cik spēcīgs drīkst būt tās radio signāls un cik lielu daļu
 laika tā drīkst raidīt. Lapā ēkas īpašniekam

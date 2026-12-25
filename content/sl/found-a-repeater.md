@@ -5,11 +5,11 @@ description: Na strehi, drogu ali drevesu si našel majhno škatlo z anteno. Kaj
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '018ea943'
-  seeded: '2026-12-12'
+  source_hash: 'f368db5f'
+  seeded: '2026-12-25'
   fields: {title: '8633b4b9', lead: '12b404e8', description: 'a3b7646d'}
-  sections: ['e3b0c442', '6306b5b8', '2662151f', 'd0e9a95d']
-  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', '324858b3', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
+  sections: ['e3b0c442', '7a033bc9', '2662151f', 'd0e9a95d']
+  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', 'd3fcdf44', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
 ---
 
 ## Kaj počne ta naprava {#what}
@@ -19,10 +19,7 @@ Repetitor sprejme ta kratka sporočila in jih posreduje naprej. Z visokega mesta
 seže dlje, zato te naprave najdeš na strehah, drogovih in drevesih. Postavijo
 in vzdržujejo jih prostovoljci.
 
-Naprava ne počne drugega, kot da posreduje sporočila. Ne snema slike ali zvoka
-in deluje brez Wi-Fi ali interneta. Na prostem lahko deluje na lastno baterijo in
-majhen sončni panel. Lahko jo napaja tudi kabel. Če kabel teče od naprave v tvojo
-stavbo, vprašaj osebo, ki skrbi za napravo, čemu je namenjen.
+Škatla samo posreduje sporočila in nič drugega. Ne snema slike ne zvoka in deluje brez Wi-Fi in interneta. Na prostem lahko deluje na lastno baterijo in majhen sončni panel. Lahko se napaja tudi po kablu. Če gre kabel od škatle do tvoje stavbe, vprašaj osebo, ki skrbi za škatlo, čemu služi.
 
 Zakon omejuje, kako močan sme biti njen radijski signal in kolikšen del časa sme
 oddajati. Stran za lastnika stavbe

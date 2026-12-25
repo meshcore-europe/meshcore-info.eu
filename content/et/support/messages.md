@@ -5,11 +5,11 @@ description: MeshCore'i sõnumid ei jõua kohale? Kontrolli kontakte mõlemal po
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b9c60bca'
-  seeded: '2026-12-12'
+  source_hash: '8c894a90'
+  seeded: '2026-12-25'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '9557c96c', 'bf9df677']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', '5e02c996', '2aac749f', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', 'f9cb8da3', '3526eddc', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 See leht lähtub MeshCore'i püsivarast 1.19.0. Kõigepealt kontrolli, kas su sõlm
@@ -44,16 +44,9 @@ sõnum üleujutusega ja leiab uue marsruudi.
 
 ## Kanalisõnum ei jõua kohale {#channel}
 
-**Mõlemad kasutavad sama kanalit.** Kanal koosneb nimest ja võtmest. Räsimärgiga
-kanali, näiteks `#nl`, võti tuleneb nimest, nii et sama nimi annab sama kanali.
-Kontrolli kirjapilti koos märgiga `#`. Privaatse kanali puhul vajavad mõlemad
-sama võtit. Lehel [Leia kanaleid](/guides/channels/) on näha sinu riigis
-kuuldud kanalid koos võtmetega.
+**Kontrolli, kas kanal on mõlemas sõlmes sama.** Kanal on nimi ja võti. Teemaviitega kanali puhul, nagu `#nl`, tuleb võti nimest, nii et sama nimi annab sama kanali. Kontrolli kirjapilti, koos märgiga `#`. Privaatse kanali puhul vajab kumbki sama võtit. [Leia kanalid](/guides/channels/) näitab sinu riigis kuuldud kanaleid koos võtmetega.
 
-**Su ümbruse repiiteritel on kanali piirkond olemas.** Kanalisõnum levib alati
-üleujutusega. Kui sõnumil on piirkond, ei edasta repiiter, millel seda
-piirkonda pole, sõnumit edasi, nagu eespool esimese otsesõnumi puhul.
-Piirkonnata sõnum läheb läbi, kui repiiter selliseid ei blokeeri.
+**Kontrolli kanali piirkonda.** Kanalisõnum läheb alati välja floodina. Kui see kannab piirkonda, ei edasta seda repiiter, millel seda piirkonda ei ole, täpselt nagu esimese otsesõnumi puhul eespool. Ilma piirkonnata läheb see läbi, kui repiiter selliseid sõnumeid ei blokeeri.
 
 ## Su sõnum ei pääse välja {#reach}
 
@@ -75,15 +68,9 @@ juurde ja kontrolli, et antenn oleks kinni keeratud. Ehitajad on leidnud
 Vaata [antennijuhendit](/guides/antenna/).
 [Jälgi marsruuti](/support/reach-repeater/#ping), et näha, milline hüpe on nõrk.
 
-**Su sõnumitel pole piirkonda.** Uuel companion-seadmel pole piirkonda
-määratud. Paljudes kohtades on repiiterid seatud piirkonnata sõnumit ära
-viskama, kas kohe või teatud arvu hüpete järel. Su sõlm ei filtreeri vastuvõetut
-piirkonna järgi, nii et teiste sõnumeid loed sa edasi. Küsi oma
-[kohalikult grupilt](/community/), millise piirkonna peaksid määrama.
+**Kontrolli, kas sinu sõnumid kannavad piirkonda.** Uuel companion-sõlmel ei ole piirkonda määratud. Paljudes kantides viskavad repiiterid piirkonnata sõnumi ära, kohe või mõne hüppe järel. Sinu sõlm ei filtreeri vastuvõetut piirkonna järgi, nii et loed teisi endiselt. Küsi oma [kohalikult grupilt](/community/), milline piirkond määrata.
 
-**Sa määrasid pikemad teekonna räsid.** Püsivara 1.13 või vanemaga repiiterid
-viskavad ära sõnumid, mille teekonna räsi on 2 või 3 baiti. Sea see äpi
-eksperimentaalsetes seadetes tagasi 1 baidile ja saada uuesti.
+**Kontrolli teekonna räsi suurust.** Repiiterid, mille püsivara on 1.13 või vanem, viskavad ära sõnumid, mille teekonna räsi on 2 või 3 baiti. Sea see rakenduse eksperimentaalsetes seadetes tagasi 1 baidile ja saada uuesti.
 
 **Äpp näitab Heltec V4 puhul 10 dBm.** See on õige, nii et ära seda tõsta:
 plaadil olev võimendi teeb sellest umbes 22 dBm.

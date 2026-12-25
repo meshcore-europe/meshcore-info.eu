@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6097329d'
-  seeded: '2026-12-18'
+  source_hash: '12801d33'
+  seeded: '2026-12-25'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 MeshCore is fergese software foar lytse LoRa-radio's. LoRa is in radiotechnyk
@@ -64,9 +64,9 @@ kin it berjocht in hiele regio oerstekke.
 Nimmen is eigner fan de mesh. Elke node en elke repeater heart by ien út de
 mienskip. De mesh rikt sa fier as harren repeaters.
 
-## De 3 soarten node {#roles}
+## De soarten nodes {#roles}
 
-Do kiest wat foar node it is, as do him flashest. Dyn earste node is in companion.
+Do kiest hokker soarte node it wurdt asto der MeshCore op ynstallearrest. Dyn earste node is in companion. Njonken de 3 hjirûnder is der de sensornode, dy't dingen mjit: sjoch [wêr't minsken him foar brûke](#uses).
 
 **Companion.** Dyn eigen radio. Do koppelst him oer Bluetooth of USB oan de
 MeshCore-app op dyn telefoan of laptop; guon hawwe in eigen skerm en
@@ -93,21 +93,25 @@ berikt hat, of as do syn QR-koade scanst. Yn de app sit in knop om dyn eigen adv
 
 Dyn earste berjocht oan in kontakt giet der as *flood* út. Elke repeater dy't it heart, jout it ien kear troch en foeget ûnderweis syn eigen koarte ID ta. It antwurd bringt dy list mei ID's werom. Fan dan ôf folgje dyn berjochten oan dat kontakt it fêstleine paad, en allinnich de repeaters dêrop stjoere. Brekt it paad, dan stjoert de app wer in flood. Elke rjochting hat in eigen paad, dus dyn berjochten en de antwurden kinne lâns oare repeaters gean.
 
-De ûntfanger befêstiget elk direkt berjocht. By in earste berjocht reizget de
-befêstiging mei it paad en giet as flood werom. Dêrnei folget se it paad werom.
-Dyn app markearret in berjocht pas as oankommen as de befêstiging dy berikt.
-Sa kin de oare it al lêzen hawwe, wylst dyn app noch wachtet. Dan is de
-befêstiging kwyt rekke, of wie it sinjaal werom te swak.
-
-Adverts spylje gjin rol by de routing. Repeaters jouwe floods troch en folgje rûtes
-sûnder ek mar ien advert heard te hawwen. In advert, of in QR-koade, set dy allinnich
-by immen yn de kontakten. Dy persoan hat dyn publike kaai nedich om dy in direkt berjocht te stjoeren.
+De ûntfanger befêstiget elk direkt berjocht, en dyn app markearret it dan as oankommen. Soms giet allinnich de befêstiging ferlern op de weromwei. De oar hat dyn berjocht al lêzen wylst dyn app noch wachtet.
 
 Berjochten oan in kanaal hawwe gjin inkeld adres, dus se geane altyd as flood. Nimmen
 befêstiget se: do sjochst net wa't it ûntfongen hat, en in node bûten berik mist
 it foargoed. Allinnich in [room server](#roles) bewarret berjochten foar letter.
 
 Repeaters ûnthâlde wat se koartlyn trochjûn hawwe en smite kopyen fuort dy't oer in oare rûte wer oankomme. In berjocht kin oer maksimaal 64 repeaters gean, of 32 as de preset 2-byte-ID's brûkt.
+
+## Hoe fier komt in berjocht {#reach}
+
+Observers binne nodes dy't melde wat se hearre oan [meshcore-analyzer.eu](https://meshcore-analyzer.eu/). Harren meldingen litte sjen hoe fier berjochten yn de praktyk komme. Dizze sifers binne fan 25 desimber 2026.
+
+Observers hearden likernôch 590.000 ferskillende pakketten yn 24 oeren, út 38 lannen. Allinnich al yn it kanaal Public skreaunen minsken yn de wike dêrfoar 7.500 oant 9.500 berjochten deis.
+
+De measte ferbiningen binne koart. Mear as de helte fan de ferbiningen tusken 2 nodes is koarter as 20 km, en 9 fan de 10 binne koarter as 100 km. De langste ferbining út Nederlân wei dy't beide kanten op wurket, komt 149 km fier, oant yn Dútslân.
+
+De measte pakketten komme nei in pear hops oan. In hop is ien stap fan de iene repeater nei de folgjende. De helte fan alle adverts wurdt binnen 4 hops heard, en 9 fan de 10 binnen 8.
+
+Do berikst dus dyn stêd en dyn regio, en soms it buorlân. Do chatst net mei de oare kant fan Europa, en dat is mei opsetsin: [regio's](/guides/settings/) hâlde berjochten lokaal, en dat lit stjoertiid oer foar minsken yn de buert.
 
 ## Fersifering en privacy {#encryption}
 
@@ -133,13 +137,7 @@ mear seit as do wolst.
 
 ## De 868 MHz-bân yn Europa {#band}
 
-Yn Europa brûkt MeshCore in lyts stik fan de 868 MHz-bân. Dat stik mei
-elkenien sûnder lisinsje brûke. De Europeeske radiopreset, EU/UK (Narrow),
-leit op 869.618 MHz mei in kanaal fan 62.5 kHz. Dat falt binnen de
-sub-bân fan 869.40-869.65 MHz, dy't maksimaal 500 mW e.r.p. talit. In apparaat
-mei dêr op syn heechst 10% fan de tiid stjoere. Yn it
-[juridyske diel fan de repeater-hantlieding](/repeater-guide/#legal) steane
-de details en de grinzen per lân.
+Yn Europa brûkt MeshCore in lyts part fan de 868 MHz-bân dat elkenien sûnder fergunning brûke mei. In *preset* is in klearmakke set radiowearden. De Europeeske, EU/UK (Narrow), brûkt 869.618 MHz mei in kanaal fan 62.5 kHz. Dy leit yn de subbân 869.40-869.65 MHz, dy't oant 500 mW e.r.p. talit. In apparaat mei dêr op syn heechst 10% fan de tiid stjoere. It [juridyske part fan de repeatergids](/repeater-guide/#legal) hat de details en de grinzen per lân.
 
 Elkenien yn in gebiet brûkt deselde preset, oars kinne de radio's elkoar net
 hearre. Guon lannen en regio's brûke in fariant: dyn
@@ -199,12 +197,3 @@ foarbylden yn novimber 2026 kontrolearre.
   Se brûke earst spraakradio en MeshCore as twadde laach foar tekst.
 
 Oft de mesh by dy yn 'e buert yn in needgefal wurket, dat wit nimmen.
-
-## Wêr't de gegevens weikomme {#data}
-
-De sykfunksje op de side mei [pleatslike groepen](/community/) siket plakken op yn in kopy fan
-de fergese listen mei plakken en postkoaden fan [GeoNames](https://www.geonames.org/),
-ûnder de lisinsje
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). De kopy stiet op
-dizze side. Wat do sikest, ferlit dyn apparaat nea, en der giet gjin fersyk nei
-GeoNames.

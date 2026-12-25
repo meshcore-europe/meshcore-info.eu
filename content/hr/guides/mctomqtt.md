@@ -5,20 +5,14 @@ description: Pokreni meshcoretomqtt na Raspberry Piju ili drugom računalu i ša
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6ea21cd5'
-  seeded: '2026-12-12'
+  source_hash: 'a89b8e16'
+  seeded: '2026-12-25'
   fields: {title: 'fd2dd667', lead: 'fa0c29ce', description: 'ed719ece'}
-  sections: ['b9f2aee4', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
-  blocks: ['b9f2aee4', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
+  sections: ['cb668439', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
+  blocks: ['cb668439', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
 ---
 
-Repetitor je čvor koji prosljeđuje poruke. Želiš da njegov promet stiže na MQTT
-broker: na tvoj vlastiti, za dashboard ili bazu podataka, ili na broker
-[MeshCore Analyzera](https://meshcore-analyzer.eu/). Ili tvoj repetitor nema
-vlastiti Wi-Fi, ali pokraj njega stoji Raspberry Pi ili poslužitelj.
-Most je [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), alat zajednice:
-on šalje promet s tog računala. Tvoj repetitor i dalje prosljeđuje
-poruke, jer most samo čita ono što repetitor bilježi preko USB-a.
+Repetitor je čvor koji prosljeđuje poruke. Ono što čuje možeš slati MQTT brokeru, poslužitelju koji to prima: svom vlastitom, za nadzornu ploču ili bazu podataka, ili onom od [MeshCore Analyzer](https://meshcore-analyzer.eu/). To radi i kad tvoj repetitor nema vlastiti Wi-Fi, ali je pokraj njega Raspberry Pi ili poslužitelj. [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), alat zajednice, jest most: šalje promet s tog računala. Tvoj repetitor nastavlja ponavljati jer most samo čita ono što repetitor zapisuje preko USB-a.
 
 ## Što ti treba {#need}
 

@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e4e0e0b8'
+  source_hash: '33e23dbb'
   seeded: '2026-12-25'
   fields: {title: '1305821e', lead: '36919c1d', description: '65340232'}
-  sections: ['e3b0c442', 'f957f451', '8fecb0a2', 'a3664b44', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
-  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', 'd07f399c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
+  sections: ['e3b0c442', 'f957f451', '8fecb0a2', '4a5c9169', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
+  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', '7b037f6c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
 ---
 
 ## Plakatid {#posters}
@@ -51,14 +51,14 @@ meshcore-info.eu.
 
 > **Sõnumid raadio teel, ilma internetita**
 >
-> [Sinu linnas] saadavad inimesed üksteisele tekstisõnumeid väikeste raadiotega.
-> Selleks pole vaja internetti ega lepingut. Võrgu nimi on MeshCore.
-> Iga raadio annab sõnumi edasi järgmisele, katuselt katusele. Nii võib sõnum
-> liikuda mitu kilomeetrit. Paljud neist raadiotest töötavad päikesepaneelide ja
-> akudega. Seetõttu võib võrk töötada ka siis, kui mobiilsidevõrk on maas.
-> Liituda saab igaüks: vaja on väikest raadiot hinnaga umbes 15 kuni 40 eurot
-> ja tasuta äppi telefonis. [Sinu grupi nimi] aitab sul alustada ja kohtub
-> [millal ja kus]. Rohkem MeshCore'i kohta leiad 34 keeles aadressilt
+> Kohas [sinu koht] saadavad inimesed üksteisele tekstisõnumeid väikeste raadiotega,
+> ilma interneti ja liitumislepinguta. Võrgu nimi on MeshCore.
+> Iga raadio annab sõnumi edasi järgmisele, katuselt katusele, nii et see võib
+> läbida palju kilomeetreid. Paljud neist raadiotest töötavad päikesepaneelide ja
+> akudega, nii et võrk võib töötada edasi ka siis, kui mobiilivõrk
+> maas on. Igaüks saab liituda väikese raadioga, alates 15 eurost, ja tasuta
+> rakendusega telefonis. [Sinu grupi nimi] aitab sul alustada ja
+> saab kokku [millal ja kus]. Rohkem MeshCore kohta, 34 keeles, saidil
 > meshcore-info.eu.
 
 ## Värvimislehed {#colouring}

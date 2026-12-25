@@ -6,11 +6,11 @@ description: Prednastavitev MeshCore radia za vsako območje v Evropi, njegove r
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7fbb62e6'
-  seeded: '2026-12-18'
+  source_hash: 'f36679de'
+  seeded: '2026-12-25'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', '415afa89', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['c2f5f2aa', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '6b30cb6e', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Vsako od spodnjih območij uporablja svojo radijsko prednastavitev ali spremeni nekaj privzetih nastavitev MeshCore. Vse, česar ni na seznamu, ostane privzeto, zato spremeniš le tisto, kar je spremenilo tvoje območje. Repetitor posreduje sporočila vseh naprej. Companion je vozlišče, s katerega pošiljaš sporočila: seznanjeno je s tvojim telefonom ali prenosnikom prek povezave Bluetooth ali USB, ali pa ima svoj zaslon.
@@ -19,6 +19,8 @@ Vsako od spodnjih območij uporablja svojo radijsko prednastavitev ali spremeni 
 svojega repetitorja. V [serijsko konzolo](/firmware/console/) na tem spletnem mestu
 ukaze vpisuješ sam. Pod vsakim področjem lahko njegove nastavitve pošlješ tudi prek USB.
 Oglej si še [zakonske omejitve](/repeater-guide/#legal) na 868 MHz.
+
+**Imaš samo companion?** Potem s te strani potrebuješ 2 stvari: prednastavitev svojega območja in njegovo regijo, če jo uporablja. Ostalo je za ljudi, ki skrbijo za repetitor.
 
 ## Omeji promet {#traffic}
 

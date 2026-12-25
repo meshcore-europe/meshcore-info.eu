@@ -5,16 +5,16 @@ description: MeshCore weist keng Noden a keng Kontakter? Préif de Radio-Preset,
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'df4a3078'
-  seeded: '2026-12-13'
+  source_hash: '269e2e62'
+  seeded: '2026-12-25'
   fields: {title: 'f2065b3e', lead: 'c6cf143e', description: '9a6d88cf'}
-  sections: ['83a99ea7', 'b9e83500', '6685312e', 'e5022857', '6c90aa03', 'eb515a45']
-  blocks: ['83a99ea7', 'b94e1928', '581cdc25', 'b48d4393', 'ffb1cdc7', '2b8e3c89', '2290e84b', 'b762c6c1', '51486804', 'c545c4d1', '13154768', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
+  sections: ['83a99ea7', 'c9471222', '2697fe93', 'e7d1fd3c', '0e4e6163', 'eb515a45']
+  blocks: ['83a99ea7', '55d07a06', '581cdc25', 'b48d4393', '7b901d1b', '2b8e3c89', '7b43ed6d', 'cdf7970e', '51486804', 'c545c4d1', 'd8fb9e38', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
 ---
 
 Dës Säit baséiert op der MeshCore-Firmware 1.19.0.
 
-## 1. Däi Preset passt zu denger Regioun {#preset}
+## 1. Kontrolléier däi Preset {#preset}
 
 Zwee Noden héieren sech nëmmen, wa se déiselwecht Frequenz, Bandbreet,
 Spreading Factor a Coding Rate benotzen. Zesumme sinn dat de Radio-Preset. Wann
@@ -25,7 +25,7 @@ Kuck an den [Astellunge fir deng Regioun](/guides/settings/) no, wéi ee Preset
 deng Regioun benotzt, a stell dee selwechten an der App an. Den Numm vum Preset
 eleng geet net duer: préif déi 4 Wäerter.
 
-## 2. Du hues en Advert geschéckt {#advert}
+## 2. Schéck en Advert {#advert}
 
 Mat engem Advert deelt en Node dem Mesh säin Numm a säi Schlëssel mat. E
 Companion ass den Node, vun deem aus du Messagë schécks. Hie schéckt nëmmen en
@@ -33,12 +33,9 @@ Advert, wann s du an der App op den Advert-Knäppchen drécks. Wiel de
 Flood-Advert: Repeater ginn e weider, sou datt Noden, déi méi wäit ewech sinn,
 vun dir erfueren, an hir Äntwerte kommen zu dir zréck.
 
-Repeater schécken eegestänneg e Flood-Advert, mee standardméisseg nëmmen all
-47 Stonnen. E rouegt Mesh kann een Dag laang eidel ausgesinn, nodeems s du
-bäigetruede bass. Fir e Repeater méi séier ze gesinn, fro säi Besëtzer oder deng
-[lokal Grupp](/community/), en Advert ze schécken.
+Repeater schécken e Flood-Advert vum selwen, mä standardméisseg nëmmen all 47 Stonnen, an e puer Besëtzer schalten dat aus. Deng Lëscht kann 2 Deeg eidel bleiwen, nodeems du ugefaangen hues. Fir e Repeater méi séier ze gesinn, fro de Besëtzer oder deng [lokal Grupp](/community/), en Advert ze schécken.
 
-## 3. E Repeater ass a Reechwäit {#reach}
+## 3. Fann e Repeater a Reechwäit {#reach}
 
 Däi Companion gëtt keng Messagë weider. Ouni Repeater a Reechwäit héiers du
 nëmmen d'Radioen no bei dir. Dobanne reduzéiere Mauere d'Reechwäit.
@@ -50,7 +47,7 @@ nëmmen d'Radioen no bei dir. Dobanne reduzéiere Mauere d'Reechwäit.
 - Préif, ob d'Antenn ugeschrauft ass. E Radio, deen ouni Antenn sendt, ka
   futti goen.
 
-## 4. D'App setzt nei Kontakter derbäi {#auto-add}
+## 4. Looss d'App nei Kontakter derbäisetzen {#auto-add}
 
 An der App gëtt et eng Astellung, mat där se nei Kontakter eleng derbäisetzt.
 Ass se aus, da landen d'Noden, déi s du héiers, net an denger Lëscht. D'App

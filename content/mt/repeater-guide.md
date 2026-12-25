@@ -6,11 +6,11 @@ eyebrow: 868 MHz · sa 500 mW · mingħajr liċenzja
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '36c23fd2'
-  seeded: '2026-12-18'
+  source_hash: 'dc269d66'
+  seeded: '2026-12-25'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'ec903c7d', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd3af2600', 'efd2aa3c', '1665c889', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '002619f6', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
 Ir-repeaters iżommu l-mesh għaddej. Il-companions, ir-radjijiet li minnhom tibgħat il-messaġġi, ma jibagħtux il-messaġġi 'l quddiem. Għalhekk, mingħajr repeaters, tilħaq biss lin-nies fil-medda diretta tiegħek. Repeater fil-post it-tajjeb iwessa' l-mesh għal kulħadd madwaru. Din il-gwida timxi mal-firmware MeshCore 1.19.0.
@@ -155,9 +155,9 @@ Pannell ta' 12 V għandu bżonn charger magħmul apposta għalih, bejn il-pannel
 
 ## Ikkonfigurah {#config}
 
-**Installa l-firmware.** Uża l-[web flasher](https://flasher.meshcore.io) u agħżel il-firmware **Repeater** għall-bord tiegħek. Il-passi tal-installazzjoni tal-firmware tinsabhom f'[Ibda](/get-started/#flash).
+**Agħmillu flash.** Uża l-[flasher](/firmware/flasher/) u agħżel **Repeater** bħala r-rwol tal-bord tiegħek. Ara [Ibda](/get-started/#flash) għall-passi tal-flash.
 
-**Ikkonfigurah bl-USB.** Waqt li r-ripetitur għadu mqabbad mal-kompjuter, iftaħ [config.meshcore.io](https://config.meshcore.io) jew il-console tal-flasher. Tista' tuża wkoll kwalunkwe terminal serjali fuq 115200 baud. Dawn huma l-aktar kmandi importanti:
+**Issettjah permezz tal-USB.** Waqt li r-repeater ikun għadu mqabbad mal-kompjuter, iftaħ il-[console serjali](/firmware/console/) ta' dan is-sit jew [config.meshcore.io](https://config.meshcore.io). Tista' tuża wkoll kwalunkwe terminal serjali b'115200 baud. L-aktar kmandi importanti:
 
 | X'inhu | Kmand |
 |---|---|
@@ -165,7 +165,7 @@ Pannell ta' 12 V għandu bżonn charger magħmul apposta għalih, bejn il-pannel
 | Password għall-mistednin, li jistgħu jaqraw l-istatus tiegħu | `set guest.password <password>` |
 | Password biex taqra s-sensuri tiegħu wkoll, mill-verżjoni 1.19 | `set ro.password <password>` |
 | Agħtih isem | `set name <name>` |
-| Preset tar-radju: frekwenza, bandwidth, SF, CR (agħmel reboot biex jidħol fis-seħħ) | `set radio 869.618,62.5,8,8` |
+| Preset tar-radju: frekwenza, bandwidth, SF, CR (agħmel reboot biex jidħol fis-seħħ) | `set radio <freq>,<bw>,<sf>,<cr>` |
 | Limitu tad-duty cycle, f'perċentwal | `set dutycycle 10` |
 | Qawwa tat-trażmissjoni taċ-ċippa tar-radju, f'dBm | `set tx <dBm>` |
 | Il-pożizzjoni, biex jidher fuq il-mapep | `set lat <degrees>` u `set lon <degrees>` |
@@ -201,7 +201,7 @@ Jekk m'intix f'grupp, poġġi fih il-pajjiż, il-post u isem qasir, bħal
 `DE-63477-MUF1`. Hekk operaturi oħra jaraw fejn jinsab ir-repeater. Isem jieħu
 sa 31 byte, u 23 jidħlu f'advert li jġorr ukoll pożizzjoni.
 
-L-eżempju ta' `set radio` hawn fuq huwa EU/UK (Narrow). Minflok, uża l-valuri tal-preset taż-żona tiegħek: [Is-settings rakkomandati](/guides/settings/) jelenkawhom skont il-pajjiż.
+**Uża l-preset taż-żona tiegħek.** [Is-settings irrakkomandati](/guides/settings/) telenka l-valuri għal `set radio` għal kull pajjiż. B'valuri oħra r-repeater tiegħek ma jismax il-mesh. Għal EU/UK (Narrow) il-kmand huwa `set radio 869.618,62.5,8,8`.
 
 **Issettja l-arloġġ.** Mingħajr modulu tal-arloġġ (RTC), repeater jitlef il-ħin ma' kull qtugħ
 tad-dawl u jerġa' jibda minn Mejju 2024. Waqt li jaħdem, l-arloġġ tiegħu jitbiegħed ukoll mill-ħin:

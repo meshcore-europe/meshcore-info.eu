@@ -7,22 +7,20 @@ eyebrow: 868 MHz · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac192638'
-  seeded: '2026-12-12'
+  source_hash: '0adeb699'
+  seeded: '2026-12-25'
   fields: {title: '4ba5121d', lead: '21a9f471', description: 'fb70b834', eyebrow: '90002d20'}
-  sections: ['ac192638']
-  blocks: ['71f8d339', '6e023204', 'c12b3629']
+  sections: ['0adeb699']
+  blocks: ['240bb2bc', 'e919a4b2', 'c7fc15a2', '6e023204', 'c12b3629']
 ---
 
-Ovde izaberi ploču, a [Kreni](/get-started/) pokazuje kako da je flešuješ i upariš sa
-aplikacijom. Za svoj prvi čvor izaberi **companion** sa ugrađenom baterijom. Nosiš
-ga sa sobom i šalješ poruke iz aplikacije na telefonu ili laptopu, preko Bluetooth-a ili USB-a.
-Neki imaju sopstveni ekran i tastaturu i rade samostalno. Za
-**repetitor** (čvor koji prosleđuje poruke dalje, uglavnom na solarno napajanje) izaberi
-ploču male potrošnje sa nRF52840 procesorom. **Room server** čuva
-poruke da bi ljudi mogli kasnije da ih pročitaju. Uzmi verziju za 868 MHz i priključi
-antenu pre nego što ga uključiš. [Vodič za antene](/guides/antenna/)
-objašnjava koja antena, konektor i kabl su čvoru potrebni.
+Za prvi čvor izaberi **companion** sa ugrađenom baterijom, u verziji za 868 MHz. [Prvi koraci](/get-started/) te zatim vodi od kutije do prve poruke.
+
+- **Companion:** čvor koji nosiš sa sobom i sa kog pišeš, uz aplikaciju na telefonu ili laptopu. Neki imaju sopstveni ekran i tastaturu i rade samostalno.
+- **Repetitor:** čvor koji prosleđuje poruke, najčešće na solarno napajanje. Izaberi pločicu male potrošnje sa procesorom nRF52840.
+- **Room server:** čvor koji čuva poruke da bi ljudi mogli da ih pročitaju kasnije.
+
+Poveži antenu pre nego što uključiš čvor. [Vodič za antene](/guides/antenna/) objašnjava koja antena, konektor i kabl su potrebni.
 
 Svaka ploča u nastavku ima zvanični MeshCore build za svaku ulogu koja je navedena uz nju.
 Svaka kartica vodi do specifikacija proizvođača i prikazuje datum kada smo ih poslednji put proverili.

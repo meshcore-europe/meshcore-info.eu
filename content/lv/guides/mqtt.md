@@ -5,11 +5,11 @@ description: Pārvērt ESP32 retranslatoru par MeshCore novērotāju ar DMC nov�
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '81677637'
-  seeded: '2026-12-13'
+  source_hash: '451324cf'
+  seeded: '2026-12-25'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
+  sections: ['14989064', '178bccdd', '311cb4be', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '3d849af8', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '07d1bd26', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Novērotājs ir mezgls, kas par dzirdēto ziņo arī pa MQTT, izmantojot Wi-Fi. Ar katru novērotāju
@@ -20,7 +20,7 @@ un dati plūst vienā virzienā: mesh tīklā nekas neatgriežas.
 {{< callout type="warning" >}}
 Šī pamācība attiecas uz **DMC novērotāja programmaparatūru**, proti,
 [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore) novērotāja būvējumu,
-kura pamatā ir MeshCore 1.18.0. Standarta MeshCore nav MQTT. Visas komandas tālāk
+kura pamatā ir MeshCore 1.19.0. Standarta MeshCore nav MQTT. Visas komandas tālāk
 ir ņemtas no programmaparatūras pirmkoda, 2026. gada 19. oktobra būvējuma `32dd8ad`.
 {{< /callout >}}
 
@@ -52,9 +52,7 @@ Novērotāja programmaparatūru tu atradīsi ierakstīšanas rīkā, kas ir
 3. Iestati retranslatoru kā parasti: nosaukumu, radio iestatījumu komplektu un
    administratora paroli, kā aprakstīts [retranslatora pamācībā](/repeater-guide/#config).
 
-Šī programmaparatūra ir **dev** būvējums, un, kad ievadi `ota update`, tā
-atjauninās no dev kanāla. Stabilajā kanālā joprojām ir 1.17.1, tāpēc, sekojot šai
-pamācībai, paliec dev kanālā.
+Šī programmaparatūra ir **dev** versija un atjaunojas no kanāla dev, kad ieraksti `ota update`. Kanālā stable ir 1.19.0.1. Lai pārietu uz to, ieraksti `ota branch stable`.
 
 ## Iestatījumi {#settings}
 

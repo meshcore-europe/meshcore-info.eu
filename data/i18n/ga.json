@@ -647,6 +647,12 @@
     "_seeded": "2026-11-02",
     "_source": "2890ece6"
   },
+  "home_live_nodes": {
+    "value": "nód cloiste le 7 lá anuas",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "0e5d5395"
+  },
   "home_live_source": {
     "value": "Uimhreacha ó meshcore-analyzer.eu",
     "_ai": true,
@@ -3671,6 +3677,12 @@
     "_seeded": "2026-12-18",
     "_source": "6931289c"
   },
+  "project.meshcore-crypto-guide.desc": {
+    "value": "Conas a chriptíonn MeshCore teachtaireachtaí príobháideacha, cainéil agus logáil isteach in athsheoltóirí, do dhaoine a thógann uirlisí: leagan amach an phaicéid, na heochracha agus samplaí Python. Scríobhadh é in Eanáir 2026 do dhochtearraí na linne sin, mar sin seiceáil na sonraí sa chód foinseach reatha.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "183be08c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Catalóg d'éiceachóras MeshCore: líonraí réigiúnacha lena socruithe raidió, gléasanna, leaganacha dochtearraí agus bogearraí. Tá cásanna inphriontáilte 3D ann freisin agus liosta d'orduithe athsheoltóra.",
     "_ai": true,
@@ -5112,10 +5124,10 @@
     "_source": "fc015cac"
   },
   "cmd_erase_desc": {
-    "value": "Glanann sé córas comhad an nóid, a shocruithe agus a chéannacht san áireamh, ón gconsól sraitheach amháin. Úsáid é le haghaidh athshocrú monarchan, mar ní féidir leat é a chealú.",
+    "value": "Scriosann sé stóras an nóid, na socruithe agus an fhéiniúlacht san áireamh. Ní oibríonn sé ach thar USB. Úsáid é chun athshocrú monarchan a dhéanamh, mar ní féidir é a chealú.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25",
+    "_source": "12a7bc44"
   },
   "cmd_room_post_desc": {
     "value": "Postálann sé teachtaireacht sa seomra mar an freastalaí seomra féin. Faigheann gach duine sa seomra í cosúil le haon phost eile.",
@@ -7926,10 +7938,10 @@
     "_source": "e8dc9deb"
   },
   "booklet_a_cost": {
-    "value": "Le tosú, níl ag teastáil uait ach compánach (ainm MeshCore ar ról an raidió ag an taobh glactha). Is féidir leat ceann a fháil ó 15 euro, agus cosnaíonn ceann maith thart ar 40 de ghnáth. Níl costais reatha ann, mar shíntiús, agus ní gá duit clárú.",
+    "value": "Chun tosú, is leor compánach: an raidió beag lena seolann tú do theachtaireachtaí. Gheobhaidh tú ceann ó 15 euro, agus cosnaíonn ceann maith 25 go 60. Níl aon chostais leanúnacha ann, ar nós síntiúis, agus ní gá duit clárú.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25",
+    "_source": "6b495f26"
   },
   "booklet_q_join": {
     "value": "Conas a ghlacaim páirt?",
@@ -8052,10 +8064,10 @@
     "_source": "6e8065fb"
   },
   "booklet_about": {
-    "value": "Míníonn meshcore-info.eu MeshCore don Eoraip, i 33 teanga: na socruithe, na treoracha agus na huirlisí a roinneann na mogalraí áitiúla. Coinníonn oibrithe deonacha an suíomh ar siúl, agus tá fáilte roimh chabhair.",
+    "value": "Míníonn meshcore-info.eu MeshCore don Eoraip, i 34 teanga: na socruithe, na treoracha agus na huirlisí a roinneann líonraí áitiúla. Coinníonn oibrithe deonacha an suíomh ar bun agus tá fáilte roimh gach cúnamh.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25",
+    "_source": "045421f9"
   },
   "meetings_strip_title": {
     "value": "Na 8 seachtaine eile",
@@ -8243,6 +8255,12 @@
     "_seeded": "2026-11-04",
     "_source": "8406d032"
   },
+  "meetings_all_count": {
+    "value": "Gach ceann de na {n} cruinniú",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "b3506401"
+  },
   "meetings_next": {
     "value": "An chéad chruinniú eile",
     "_ai": true,
@@ -8388,10 +8406,22 @@
     "_source": "65a782e4"
   },
   "meetings_add_open": {
-    "value": "Is féidir le duine ar bith páirt a ghlacadh sa chruinniú seo, gan chuireadh.",
+    "value": "Is féidir le duine ar bith teacht chuig an gcruinniú seo, gan chuireadh. Is féidir clárú roimh ré freisin.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25",
+    "_source": "7b3e4133"
+  },
+  "meetings_add_signup": {
+    "value": "Leathanach clárúcháin, más gá clárú ar dtús",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "bac7994f"
+  },
+  "meetings_signup": {
+    "value": "Cláraigh ar dtús",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "ecf5bcda"
   },
   "meetings_add_open_form": {
     "value": "Oscail an fhoirm ar GitHub",
@@ -8434,6 +8464,12 @@
     "_ai": true,
     "_seeded": "2026-11-04",
     "_source": "6d65a445"
+  },
+  "meetings_add_need_signup": {
+    "value": "Cuir isteach an nasc iomlán chuig an leathanach clárúcháin, ag tosú le https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "5df0395c"
   },
   "meetings_add_need_open": {
     "value": "Ní liostaímid ach cruinnithe ar féidir le duine ar bith páirt a ghlacadh iontu.",
@@ -8634,10 +8670,16 @@
     "_source": "e6c93768"
   },
   "home_near_settings_lead": {
-    "value": "Tá a shocruithe raidió féin ag gach ceantar thíos. Roghnaigh do cheantar féin.",
+    "value": "Tá a socruithe raidió féin ag gach ceantar. Roghnaigh do cheann féin.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25",
+    "_source": "18bd5f86"
+  },
+  "home_near_meetings_count": {
+    "value": "{n} le teacht",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "cca28cca"
   },
   "home_near_settings_all": {
     "value": "Socruithe molta",

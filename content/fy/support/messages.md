@@ -5,11 +5,11 @@ description: Komme MeshCore-berjochten net oan? Kontrolearje de kontakten oan be
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b9c60bca'
-  seeded: '2026-12-12'
+  source_hash: '8c894a90'
+  seeded: '2026-12-25'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '9557c96c', 'bf9df677']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', '5e02c996', '2aac749f', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', 'f9cb8da3', '3526eddc', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 Dizze side giet út fan MeshCore-firmware 1.19.0. Sjoch earst oft dyn node
@@ -44,16 +44,9 @@ folgjende berjocht as flood en fynt it in nij paad.
 
 ## In kanaalberjocht komt net oan {#channel}
 
-**Do en de oare brûke itselde kanaal.** In kanaal is in namme mei in kaai. By in
-hashtag-kanaal lykas `#nl` komt de kaai út de namme fuort. Deselde namme jout
-dus itselde kanaal. Kontrolearje de stavering, mei de `#`. By in privee kanaal
-moatte do en de oare deselde kaai hawwe. Op [Kanalen fine](/guides/channels/)
-sjochst de kanalen dy't yn dyn lân heard wurde, mei harren kaaien.
+**Sjoch nei oft it kanaal op beide nodes itselde is.** In kanaal is in namme en in kaai. By in hashtagkanaal lykas `#nl` komt de kaai út de namme, dus deselde namme jout itselde kanaal. Sjoch de stavering nei, mei de `#`. By in priveekanaal hat elk fan de twa deselde kaai nedich. [Kanalen fine](/guides/channels/) lit de kanalen sjen dy't yn dyn lân heard wurde, mei harren kaaien.
 
-**De repeaters om dy hinne hawwe de regio fan it kanaal.** In kanaalberjocht
-giet altyd as flood. Hat it in regio, dan stjoert in repeater sûnder dy regio it
-net troch, krekt as by in earste direkt berjocht hjirboppe. Sûnder regio giet it
-troch, útsein as de repeater dy blokkearret.
+**Sjoch de regio fan it kanaal nei.** In kanaalberjocht giet altyd as flood. As it in regio meidraacht, jout in repeater dy't dy regio net hat it net troch, krekt as by in earste direkt berjocht hjirboppe. Sûnder regio komt it troch, of de repeater moat sokke berjochten blokkearje.
 
 ## Dyn berjocht komt net fuort {#reach}
 
@@ -75,15 +68,9 @@ melde antennes dy't foar 868 MHz ferkocht wurde, mar foar 915 MHz makke binne;
 sjoch de [antennegids](/guides/antenna/).
 [Folgje it paad](/support/reach-repeater/#ping) om te sjen hokker hop swak is.
 
-**Dyn berjochten hawwe gjin regio.** In nije companion hat gjin regio ynsteld.
-Yn in protte gebieten smite de repeaters in berjocht sûnder regio fuort, daliks
-of nei in tal hops. Dyn node filteret wat er ûntfangt net op regio. Dêrom lêst
-do de oaren fierder. Freegje dyn [lokale groep](/community/) hokker regio
-asto ynstelle moatst.
+**Sjoch nei oft dyn berjochten in regio meidrage.** In nije companion hat gjin regio ynsteld. Yn in soad gebieten smite repeaters in berjocht sûnder regio fuort, daliks of nei in tal hops. Dyn node filteret wat er ûntfangt net op regio, dus do bliuwst oaren lêzen. Freegje dyn [lokale groep](/community/) hokker regio yn te stellen.
 
-**Do hast langere path hashes ynsteld.** Repeaters mei firmware 1.13 of âlder
-smite berjochten mei in path hash fan 2 of 3 bytes fuort. Set it yn de
-eksperimintele ynstellingen fan de app werom op 1 byte en stjoer opnij.
+**Sjoch de grutte fan de paad-hash nei.** Repeaters mei firmware 1.13 of âlder smite berjochten mei in paad-hash fan 2 of 3 bytes fuort. Set him werom op 1 byte yn de eksperimintele ynstellings fan de app en stjoer opnij.
 
 **De app lit 10 dBm sjen op in Heltec V4.** Dat klopt, set it dus net heger: de
 fersterker op it boerd makket der sawat 22 dBm fan.

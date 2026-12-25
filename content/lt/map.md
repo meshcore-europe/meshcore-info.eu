@@ -6,18 +6,14 @@ description: 'Tiesioginiai MeshCore žemėlapiai, aprėpties žemėlapiai ir pak
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6063c41f'
-  seeded: '2026-12-12'
+  source_hash: 'e0c67ce5'
+  seeded: '2026-12-25'
   fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
-  sections: ['6063c41f']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
+  sections: ['e0c67ce5']
+  blocks: ['e867bc5e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
-Mazgas atsiranda šiuose žemėlapiuose, kai jį paskelbia savininkas arba kai jį išgirsta
-*observer*: mazgas, kuris per MQTT persiunčia tai, ką girdi. Todėl nė vienas žemėlapis
-nėra išsamus. Analizatoriai rodo srautą, kurį gauna jų observer mazgai: paketus,
-maršrutus ir kanalų aktyvumą. Tiesioginės žinutės lieka užšifruotos, todėl jų turinio
-nerodo joks analizatorius.
+Mazgas atsiranda šiuose žemėlapiuose, kai savininkas jį paskelbia arba kai jį išgirsta *stebėtojas*: mazgas, kuris internetu praneša, ką girdi. Todėl nė vienas žemėlapis nėra pilnas. Analizatoriai rodo srautą, kurį gauna jų stebėtojai: paketus, maršrutus ir kanalų aktyvumą. Tiesioginės žinutės lieka užšifruotos, todėl joks analizatorius nerodo, kas jose parašyta.
 
 Mazgas žemėlapyje yra toje vietoje, kurią nurodė jo savininkas, o ši gali būti klaidinga arba
 pasenusi. Flood žinutė vienu metu keliauja keliais maršrutais. Žemėlapyje matomas maršrutas yra

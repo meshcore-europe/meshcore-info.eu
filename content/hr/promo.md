@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e4e0e0b8'
+  source_hash: '33e23dbb'
   seeded: '2026-12-25'
   fields: {title: '1305821e', lead: '36919c1d', description: '65340232'}
-  sections: ['e3b0c442', 'f957f451', '8fecb0a2', 'a3664b44', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
-  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', 'd07f399c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
+  sections: ['e3b0c442', 'f957f451', '8fecb0a2', '4a5c9169', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
+  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', '7b037f6c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
 ---
 
 ## Plakati {#posters}
@@ -49,16 +49,16 @@ Kopiraj ovaj tekst za klupski časopis, newsletter ili lokalne novine. Popuni
 dijelove u zagradama, skrati ga ako treba i navedi meshcore-info.eu
 kao izvor.
 
-> **Poruke radiom, bez interneta**
+> **Poruke preko radija, bez interneta**
 >
-> U [tvom gradu] ljudi jedni drugima šalju tekstualne poruke malim radio uređajima,
-> bez interneta i bez pretplate. Mreža se zove MeshCore.
-> Svaki uređaj prosljeđuje poruku sljedećem, s krova na krov, pa ona može
-> prijeći mnogo kilometara. Mnogi od tih uređaja rade na solarne panele i
-> baterije, pa mreža može raditi i kad mobilna mreža padne.
-> Svatko se može uključiti s malim radio uređajem od oko 15 do 40 eura i
-> besplatnom aplikacijom na mobitelu. [Naziv tvoje grupe] pomaže ti da kreneš i
-> sastaje se [kada i gdje]. Više o MeshCoreu, na 34 jezika, ima na
+> U [tvoje mjesto] ljudi si šalju tekstne poruke malim radijima,
+> bez interneta i pretplate. Mreža se zove MeshCore.
+> Svaki radio predaje poruku sljedećem, s krova na krov, pa ona može
+> prijeći mnogo kilometara. Mnogi od tih radija rade na solarne panele i
+> baterije, pa mreža može nastaviti raditi kad mobilna mreža
+> padne. Svatko se može pridružiti s malim radijem, od 15 eura, i besplatnom
+> aplikacijom na mobitelu. [Naziv tvoje grupe] pomaže ti da počneš i
+> sastaje se [kada i gdje]. Više o mreži MeshCore, na 34 jezika, na
 > meshcore-info.eu.
 
 ## Bojanke {#colouring}

@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e4e0e0b8'
+  source_hash: '33e23dbb'
   seeded: '2026-12-25'
   fields: {title: '1305821e', lead: '36919c1d', description: '65340232'}
-  sections: ['e3b0c442', 'f957f451', '8fecb0a2', 'a3664b44', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
-  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', 'd07f399c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
+  sections: ['e3b0c442', 'f957f451', '8fecb0a2', '4a5c9169', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
+  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', '7b037f6c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
 ---
 
 ## Plakāti {#posters}
@@ -51,14 +51,14 @@ avotu.
 
 > **Ziņas pa radio, bez interneta**
 >
-> [Tavā pilsētā] cilvēki sūta cits citam īsziņas ar maziem radioaparātiem,
+> Vietā [tava vieta] cilvēki sūta cits citam teksta ziņas ar maziem radio,
 > bez interneta un abonementa. Tīklu sauc MeshCore.
-> Katrs radio nodod ziņu tālāk nākamajam, no jumta uz jumtu. Tā ziņa var
-> nonākt daudzu kilometru attālumā. Daudzi no šiem radio darbojas ar saules
-> paneļiem un akumulatoriem. Tāpēc tīkls var darboties arī tad, kad mobilais
-> tīkls nedarbojas. Pievienoties var ikviens ar mazu radio par aptuveni 15 līdz
-> 40 eiro un bezmaksas lietotni tālrunī. [Tavas grupas nosaukums] palīdz tev
-> sākt un tiekas [kad un kur]. Vairāk par MeshCore 34 valodās atradīsi vietnē
+> Katrs radio nodod ziņu nākamajam, no jumta uz jumtu, tāpēc tā var
+> noiet daudzus kilometrus. Daudzi no šiem radio darbojas ar saules paneļiem un
+> akumulatoriem, tāpēc tīkls var turpināt darboties, kad mobilais tīkls
+> nedarbojas. Ikviens var pievienoties ar mazu radio, sākot no 15 eiro, un bezmaksas
+> lietotni tālrunī. [Tavas grupas nosaukums] palīdz tev sākt un
+> tiekas [kad un kur]. Vairāk par MeshCore, 34 valodās, vietnē
 > meshcore-info.eu.
 
 ## Krāsojamās lapas {#colouring}

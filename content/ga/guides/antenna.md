@@ -6,11 +6,11 @@ eyebrow: Compánach agus athsheoltóir · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '77fb6a83'
-  seeded: '2026-12-13'
+  source_hash: '6adc2971'
+  seeded: '2026-12-25'
   fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
-  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  sections: ['908e2678', 'c335dc15', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', '3247629e', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 Tugann airde, aeróg thiúnta agus cábla gearr níos mó raoin duit ná aon mhilleavata breise. Tosaíonn an treoir seo leis an gcompánach, an raidió óna seolann tú teachtaireachtaí. Ansin pléann sí an aeróg ar athsheoltóir, nód a chuireann teachtaireachtaí ar aghaidh ó dhíon nó ó chrann.
@@ -25,7 +25,7 @@ Is leor an aeróg a tháinig le do chlár. Ceangail í, coinnigh an nód ina she
 
 Ná ceannaigh aeróg fuipe ar leith ach amháin má tá an ceann a tháinig leis an gclár briste nó ar iarraidh. Níl gach aeróg fuipe a dhíoltar do 868 MHz tiúnta don mhinicíocht sin. [Seiceáil í le NanoVNA](#nanovna), anailíseoir aeróige póca, sula gcuireann tú muinín inti, nó faigh ceann ar iasacht ó chlár a oibríonn.
 
-Cloiseann nód in aice le tarchuradóir láidir níos lú ná mar ba chóir dó. Coinníonn [scagaire beag SAW (tonn fuaime dromchla)](#filters) idir an raidió agus an aeróg an tarchuradóir sin amach as an nglacadóir. Seiceáil a bhileog sonraí ar dtús:
+Ní theastaíonn aon rud eile ó fhormhór na gcompánach. Ní chloiseann ach nód in aice le tarchuradóir láidir níos lú ná mar ba cheart. Coinníonn [scagaire SAW (tonn fuaimiúil dromchla)](#filters) beag idir an raidió agus an t-aeróg an tarchuradóir sin amach as an nglacadóir. Seiceáil a bhileog sonraí ar dtús:
 
 - **Uaschumhacht ionchuir.** Tá an scagaire ar chonair do tharchurtha féin freisin. Má tharchuireann clár 22 dBm (160 mW) isteach i scagaire atá rátaithe do 15 dBm, briseann sé an scagaire.
 - **Pasbhanda.** Caithfidh minicíocht do réamhshocraithe a bheith ann. Ní ligeann scagaire do 868.65 go 869.25 MHz an cainéal EU/UK (Narrow) ar 869.618 MHz tríd.

@@ -5,11 +5,11 @@ description: Pretvori ESP32 repetitor u MeshCore observer pomoću DMC observer f
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '81677637'
-  seeded: '2026-12-12'
+  source_hash: '451324cf'
+  seeded: '2026-12-25'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
+  sections: ['14989064', '178bccdd', '311cb4be', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '3d849af8', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '07d1bd26', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Observer je čvor koji uz to javlja šta čuje, preko MQTT-a i Wi-Fi mreže. Svaki
@@ -22,7 +22,7 @@ idu samo u jednom smeru: ništa se ne vraća u mrežu.
 {{< callout type="warning" >}}
 Ovo uputstvo važi za **DMC observer firmver**, observer verziju
 [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore) firmvera, zasnovanu
-na MeshCore 1.18.0. Standardni MeshCore nema MQTT. Sve komande u nastavku
+na MeshCore 1.19.0. Standardni MeshCore nema MQTT. Sve komande u nastavku
 potiču iz izvornog koda firmvera, build `32dd8ad` od 19. oktobra 2026.
 {{< /callout >}}
 
@@ -54,9 +54,7 @@ Observer firmver dobijaš preko fleš alata iz
 3. Podesi repetitor kao i obično: ime, radio profil i administratorsku lozinku,
    kao u [uputstvu za repetitor](/repeater-guide/#config).
 
-Ovaj firmver je **dev** verzija. Kada otkucaš `ota update`, sam se ažurira sa
-dev kanala. Na stabilnom kanalu je još uvek 1.17.1, zato za ovo uputstvo ostani
-na dev kanalu.
+Ovaj firmver je **dev** izdanje i ažurira se sa kanala dev kada ukucaš `ota update`. Kanal stable ima 1.19.0.1. Za prelazak na njega ukucaj `ota branch stable`.
 
 ## Podešavanja {#settings}
 

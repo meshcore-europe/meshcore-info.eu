@@ -6,11 +6,11 @@ eyebrow: 868 MHz · oant 500 mW · sûnder fergunning
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '36c23fd2'
-  seeded: '2026-12-18'
+  source_hash: 'dc269d66'
+  seeded: '2026-12-25'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'ec903c7d', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd3af2600', 'efd2aa3c', '1665c889', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '002619f6', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
 Repeaters drage de mesh. Companions, de radio's dêr'tsto berjochten mei stjoerst, jouwe gjin berjochten troch. Sûnder repeaters berikst dus allinnich de minsken yn dyn direkte berik. In repeater op it goede plak wreidet de mesh út foar elkenien yn de omkriten. Dizze gids giet út fan MeshCore firmware 1.19.0.
@@ -188,14 +188,9 @@ In paniel fan 12 V hat tusken it paniel en de batterij in lader nedich dy't dêr
 
 ## Ynstelle {#config}
 
-**Flashe.** Brûk de [webflasher](https://flasher.meshcore.io) en kies de
-**Repeater**-firmware foar dyn board. Sjoch
-[Begjinne](/get-started/#flash) foar de stappen fan it flashen.
+**Flash him.** Brûk de [flasher](/firmware/flasher/) en kies **Repeater** as rol foar dyn board. Sjoch [Begjinne](/get-started/#flash) foar de flashstappen.
 
-**Ynstelle oer USB.** Iepenje, wylst de repeater noch oan dyn kompjûter sit,
-[config.meshcore.io](https://config.meshcore.io) of de konsole fan de flasher. Do kinst ek
-elke seriële terminal brûke op 115200 baud. De wichtichste
-kommando's:
+**Stel yn oer USB.** Wylst de repeater noch oan de kompjûter sit, iepenje de [seriële konsole](/firmware/console/) op dizze side, of [config.meshcore.io](https://config.meshcore.io). Do kinst ek elke seriële terminal op 115200 baud brûke. De wichtichste kommando's:
 
 | Wat | Kommando |
 |---|---|
@@ -203,7 +198,7 @@ kommando's:
 | Wachtwurd foar gasten, dy't de status lêze kinne | `set guest.password <password>` |
 | Wachtwurd om ek de sensoren te lêzen, sûnt 1.19 | `set ro.password <password>` |
 | Jou him in namme | `set name <name>` |
-| Radio-preset: frekwinsje, bânbreedte, SF, CR (jildt nei in herstart) | `set radio 869.618,62.5,8,8` |
+| Radio-preset: frekwinsje, bânbreedte, SF, CR (jildt nei in herstart) | `set radio <freq>,<bw>,<sf>,<cr>` |
 | Duty-cycle-limyt, yn prosint | `set dutycycle 10` |
 | Stjoerkrêft fan de radiochip, yn dBm | `set tx <dBm>` |
 | Posysje, sadat er op kaarten stiet | `set lat <degrees>` en `set lon <degrees>` |
@@ -239,9 +234,7 @@ Sûnder groep setsto it lân, it plak en in koarte namme deryn, lykas
 `DE-63477-MUF1`. Oare behearders sjogge dan wêr't de repeater stiet. In namme
 kin maksimaal 31 bytes lang wêze, en 23 passe yn in advert dat ek in posysje befettet.
 
-It `set radio`-foarbyld hjirboppe is EU/UK (Narrow). Brûk ynstee de wearden fan de preset fan
-dyn gebiet: [Oanrekommandearre ynstellings](/guides/settings/) jout se
-per lân.
+**Brûk de preset fan dyn omkriten.** [Oanrikkemandearre ynstellingen](/guides/settings/) jout de wearden foar `set radio` per lân. Mei oare wearden heart dyn repeater it mesh net. Foar EU/UK (Narrow) is it kommando `set radio 869.618,62.5,8,8`.
 
 **De klok ynstelle.** Sûnder klokmodule (RTC) ferliest in repeater de tiid by
 elke stroomûnderbrekking en begjint er wer by maaie 2024. Wylst er rint, ferrint

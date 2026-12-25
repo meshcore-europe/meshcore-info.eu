@@ -5,11 +5,11 @@ description: Wat meshcore-info.eu iwwer dech späichert, wat de Site bei anere S
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '418650f5'
-  seeded: '2026-12-13'
+  source_hash: 'e9508233'
+  seeded: '2026-12-25'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '56802ec6', '98256f33', 'be4643ed', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', '363d1082', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '02f1fe2f', '875afc9c', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Wat dës Säit net mécht {#not}
@@ -43,12 +43,7 @@ Läsch d'Säitendaten an dengem Browser, fir se ewechzehuelen.
 
 ## Wat d'Säit aner Servere freet {#requests}
 
-D'Haaptsäit an d'Säit „Netzwierk“ weisen aktuell Zuelen vun
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu). Déi selwecht Grupp vu Fräiwëllege
-bedreift dee Server. D'Säit „Kanäl fannen“ freet dee Server no de Kanäl vum
-Land, dat s du auswiels. All Ufro schéckt deng IP-Adress mat, den Numm an d'Versioun
-vun dengem Browser (den User-Agent) an, op „Kanäl fannen“, d'Land, dat s du gewielt hues. Keng
-aner Säit verbënnt sech mat engem anere Server.
+D'Startsäit an d'Säit D'Netz weise Live-Zuele vu [meshcore-analyzer.eu](https://meshcore-analyzer.eu), dee vun der selwechter Grupp vu Fräiwëllege bedriwwe gëtt. E puer aner Säiten, wéi Éischt Schrëtt, weisen eng Zeil mat dësen Zuelen ënner dem Titel. D'Säit Kanäl fannen freet dee Server no de Kanäl vum Land, dat s du wiels. All Ufro dréit deng IP-Adress, den Numm an d'Versioun vun dengem Browser (User Agent) an, op Kanäl fannen, dat gewielte Land. Eng Säit ouni dës Zuele kontaktéiert kee weidere Server.
 
 ## Wat eise Host gesäit {#host}
 
@@ -69,6 +64,10 @@ MeshCore op GitHub. GitHub gesäit eise Host, net dech.
 
 D'Fräiwëlleger, déi dës Säit bedreiwen, schalten d'Webanalyse vu Cloudflare net un a
 hu keen Zougrëff op Logbicher vun eenzele Besucher.
+
+## Wou d'Date hierkommen {#data}
+
+D'Sich op der Säit [lokal Gruppen](/community/) sicht Plazen an enger Kopie vun de fräie Lëschte vu Plazen a Postleitzuele vu [GeoNames](https://www.geonames.org/), ënner der Lizenz [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). D'Kopie läit op dësem Site. Deng Sich verléisst ni däin Apparat, a keng Ufro geet u GeoNames.
 
 ## Linken op aner Säiten {#links}
 

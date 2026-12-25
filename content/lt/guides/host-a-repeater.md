@@ -5,11 +5,11 @@ description: 'MeshCore retransliatorius ant tavo stogo ar stiebo: ko jis reikala
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2a5cc073'
-  seeded: '2026-12-12'
+  source_hash: 'd74effb6'
+  seeded: '2026-12-25'
   fields: {title: 'c48c0c90', lead: '5c09c7aa', description: 'c5fccc6f'}
-  sections: ['f29b106e', 'ab54b994', '5c95379c', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
-  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', '807f329f', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
+  sections: ['f29b106e', 'ab54b994', 'c8ea6547', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
+  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', 'afed1ca8', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
 ---
 
 Retransliatorius yra mažas radijo įrenginys. Jis per [MeshCore](/about/)
@@ -41,11 +41,7 @@ sutikimą.
 Statytojas prašo, kad vietą jam suteiktum nemokamai. Retransliatorius lieka
 jo: jis už jį moka, jį įrengia ir prižiūri. Tau nieko prižiūrėti nereikia.
 
-Ar jis naudos tavo elektrą, priklauso nuo konstrukcijos. Lauke
-retransliatorius gali veikti iš savo baterijos ir nedidelės saulės plokštės.
-Tada į pastatą nevedamas joks kabelis. Jis gali būti maitinamas ir kabeliu,
-tad paklausk, ar šiam reikia elektros lizdo. Žinutėms perduoti nereikia nei
-WiFi, nei interneto. Dėžutė nefilmuoja ir nieko neįrašo.
+Ar jis naudoja tavo elektrą, priklauso nuo to, kaip jis sukonstruotas. Lauke retransliatorius gali veikti su savo baterija ir nedideliu saulės moduliu, ir tada į pastatą neina joks kabelis. Jį galima maitinti ir kabeliu, todėl paklausk, ar šiam reikia elektros lizdo. Žinutėms persiųsti nereikia nei Wi-Fi, nei interneto, o dėžutė nefilmuoja ir neįrašinėja.
 
 Vis dėlto kartais užsuks lankytojas. Statytojas grįžta prižiūrėti įrenginio,
 pavyzdžiui, pakeisti baterijos. Susitarkite, prieš kiek dienų jis prašo

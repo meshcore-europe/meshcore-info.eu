@@ -5,17 +5,17 @@ description: Converteix un repetidor ESP32 en un observador de MeshCore amb el f
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '81677637'
-  seeded: '2026-12-12'
+  source_hash: '451324cf'
+  seeded: '2026-12-25'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
+  sections: ['14989064', '178bccdd', '311cb4be', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '3d849af8', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '07d1bd26', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Un observador és un node que, a més, informa per MQTT, a través de la Wi-Fi, del que sent. Cada observador mostra una mica més de la xarxa mesh al [MeshCore Analyzer](https://meshcore-analyzer.eu/) i als [mapes de cobertura](/map/). Amb aquesta guia convertiràs un repetidor (un node que retransmet missatges) en un observador. El node continua repetint, i els informes van en un sol sentit: res no torna a la xarxa mesh.
 
 {{< callout type="warning" >}}
-Aquesta guia és per al **firmware d'observador DMC**, la versió per a observadors de [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore), basada en MeshCore 1.18.0. El MeshCore estàndard no té MQTT. Totes les ordres d'aquesta guia surten del codi font del firmware, a la compilació `32dd8ad` del 19 d'octubre de 2026.
+Aquesta guia és per al **firmware d'observador DMC**, la versió per a observadors de [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore), basada en MeshCore 1.19.0. El MeshCore estàndard no té MQTT. Totes les ordres d'aquesta guia surten del codi font del firmware, a la compilació `32dd8ad` del 19 d'octubre de 2026.
 {{< /callout >}}
 
 ## Què necessites {#need}
@@ -41,7 +41,7 @@ El [flasher](/firmware/flasher/) d'aquest lloc només porta el MeshCore estànda
 2. La primera vegada, tria **Full flash**: substitueix tot el que hi ha a la placa, inclosa la taula de particions. L'actualització de l'aplicació conserva el que hi ha i serveix per a les actualitzacions posteriors.
 3. Configura el repetidor com sempre: nom, preajust de ràdio i contrasenya d'administrador, tal com explica la [guia del repetidor](/repeater-guide/#config).
 
-Aquest firmware és la versió **dev** i s'actualitza des del canal dev quan escrius `ota update`. El canal estable encara porta la 1.17.1, així que queda't al canal dev per seguir aquesta guia.
+Aquest firmware és la versió **dev**, i s'actualitza des del canal dev quan escrius `ota update`. El canal stable té la 1.19.0.1. Per passar-hi, escriu `ota branch stable`.
 
 ## Configuració {#settings}
 

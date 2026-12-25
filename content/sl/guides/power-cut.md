@@ -5,11 +5,11 @@ description: 'Pripravi MeshCore na daljši izpad elektrike: napolni in preizkusi
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd4600a45'
-  seeded: '2026-12-18'
+  source_hash: '4d7e9406'
+  seeded: '2026-12-25'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
+  sections: ['1aeff80d', 'c0199dfb', 'c0c904d3', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', '34a375cc', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 Companion in repetitor na bateriji še naprej prenašata sporočila, ko zmanjka elektrike in interneta. To deluje le, če vse nastaviš vnaprej. Med izpadom elektrike ne moreš prenesti aplikacije, poiskati kanala ali kupiti plošče. Ta stran velja za vdelano programsko opremo MeshCore 1.19.0.
@@ -43,13 +43,9 @@ repetitorjev okoli tebe, njihovih baterij in prometa.
 
 Repetitor posreduje sporočila za vse. Če ga napaja električno omrežje, se ustavi, ko zmanjka elektrike. Da bo deloval naprej:
 
-- **Daj mu baterijo.** Računaj z vsaj 5 do 7 dnevi brez sonca. V
-  [vodniku za repetitor](/repeater-guide/#power) piše, kako izmeriš porabo
-  ter določiš velikost baterije in sončnega panela.
-- **Vklopi varčevanje z energijo.** Ukaz `powersaving on` repetitorju omogoči,
-  da med paketi spi.
-- **Poskrbi, da ura preživi.** Repetitor brez modula za uro ob vsakem izpadu
-  napajanja izgubi čas. Z ukazom `clock sync` ga s telefonom ponovno nastaviš.
+- **Daj mu baterijo.** Računaj na vsaj 5 do 7 dni brez sonca. [Vodnik za repetitorje](/repeater-guide/#power) pokaže, kako izmeriš porabo ter izbereš velikost baterije in panela.
+- **Vklopi varčevanje z energijo.** `powersaving on` pusti repetitorju spati med paketi.
+- **Ohranjaj uro točno.** Repetitor brez modula ure izgubi čas ob vsakem izpadu elektrike. `clock sync` iz tvojega telefona jo znova nastavi.
 
 ## Med izpadom elektrike {#during}
 

@@ -5,11 +5,11 @@ description: 'MeshCore retranslators uz tava jumta vai masta: ko tas prasa no ta
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2a5cc073'
-  seeded: '2026-12-13'
+  source_hash: 'd74effb6'
+  seeded: '2026-12-25'
   fields: {title: 'c48c0c90', lead: '5c09c7aa', description: 'c5fccc6f'}
-  sections: ['f29b106e', 'ab54b994', '5c95379c', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
-  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', '807f329f', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
+  sections: ['f29b106e', 'ab54b994', 'c8ea6547', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
+  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', 'afed1ca8', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
 ---
 
 Retranslators ir neliels radioaparāts, kas ar [MeshCore](/about/) palīdzību pārsūta
@@ -39,11 +39,7 @@ esoša masta vai margām, urbt nevajag. Ja būvētājam jāurbj vai kā citādi 
 Būvētājs lūdz tevi bez maksas atvēlēt vietu. Retranslators paliek viņa
 īpašumā: viņš to apmaksā, uzstāda un uztur. Tev par to nav jārūpējas.
 
-Vai tas patērē tavu elektrību, ir atkarīgs no tā uzbūves. Ārā retranslators
-var darboties ar savu akumulatoru un nelielu saules paneli, un tad ēkā netiek
-ievilkts neviens kabelis. Tas var darboties arī ar kabeli, tāpēc pajautā, vai
-šim vajag kontaktligzdu. Ziņu pārsūtīšanai nevajag ne WiFi, ne internetu, un
-kaste neko nefilmē un neieraksta.
+Vai tas lieto tavu elektrību, ir atkarīgs no tā, kā tas uzbūvēts. Ārā retranslators var darboties ar savu akumulatoru un nelielu saules paneli, un tad ēkā neienāk neviens kabelis. To var barot arī pa kabeli, tāpēc pajautā, vai šim vajag rozeti. Ziņu pārsūtīšanai nevajag ne Wi-Fi, ne internetu, un kaste nefilmē un neieraksta.
 
 Taču laiku pa laikam ieradīsies apmeklētājs. Būvētājs atgriežas veikt apkopi,
 piemēram, nomainīt akumulatoru. Vienojieties, cik dienas iepriekš viņš lūdz

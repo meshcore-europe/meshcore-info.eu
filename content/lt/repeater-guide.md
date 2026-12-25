@@ -6,11 +6,11 @@ eyebrow: 868 MHz · iki 500 mW · be licencijos
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '36c23fd2'
-  seeded: '2026-12-18'
+  source_hash: 'dc269d66'
+  seeded: '2026-12-25'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'ec903c7d', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd3af2600', 'efd2aa3c', '1665c889', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '002619f6', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
 Retransliatoriai palaiko mesh tinklą. Kompanionai, t. y. radijo stotelės, iš kurių siunti žinutes, žinučių toliau neperduoda. Todėl be retransliatorių pasieki tik tuos žmones, kurie yra tiesioginio ryšio zonoje. Gerai parinktoje vietoje retransliatorius išplečia mesh tinklą visiems aplinkiniams. Šis vadovas parašytas pagal MeshCore programinę įrangą 1.19.0.
@@ -164,9 +164,9 @@ Per didelė įtampa gali sugadinti plokštės saulės įėjimą. Prieš pirkdama
 
 ## Sukonfigūruok {#config}
 
-**Įrašyk programinę įrangą.** Atidaryk [internetinį įrašymo įrankį](https://flasher.meshcore.io) ir pasirink savo plokštei skirtą **Repeater** programinę įrangą. Įrašymo žingsnius rasi puslapyje [Pradžia](/get-started/#flash).
+**Įrašyk programinę įrangą.** Naudok [įrašymo įrankį](/firmware/flasher/) ir pasirink **Retransliatorius** kaip savo plokštės vaidmenį. Įrašymo žingsnius rasi puslapyje [Kaip pradėti](/get-started/#flash).
 
-**Konfigūruok per USB.** Kol kartotuvas dar prijungtas prie kompiuterio, atidaryk [config.meshcore.io](https://config.meshcore.io) arba įrašymo įrankio konsolę. Taip pat gali naudoti bet kurį nuoseklųjį terminalą 115200 bodų greičiu. Svarbiausios komandos:
+**Nustatyk per USB.** Kol retransliatorius dar prijungtas prie kompiuterio, atidaryk šios svetainės [nuosekliąją konsolę](/firmware/console/) arba [config.meshcore.io](https://config.meshcore.io). Taip pat gali naudoti bet kurį nuoseklųjį terminalą 115200 bodų sparta. Svarbiausios komandos:
 
 | Ką | Komanda |
 |---|---|
@@ -174,7 +174,7 @@ Per didelė įtampa gali sugadinti plokštės saulės įėjimą. Prieš pirkdama
 | Slaptažodis svečiams, kurie gali skaityti jo būseną | `set guest.password <password>` |
 | Slaptažodis, kuriuo galima skaityti ir jo jutiklius (nuo 1.19) | `set ro.password <password>` |
 | Suteik jam pavadinimą | `set name <name>` |
-| Radijo profilis: dažnis, juostos plotis, SF, CR (įsigalioja paleidus iš naujo) | `set radio 869.618,62.5,8,8` |
+| Radijo profilis: dažnis, juostos plotis, SF, CR (įsigalioja paleidus iš naujo) | `set radio <freq>,<bw>,<sf>,<cr>` |
 | Darbo ciklo riba procentais | `set dutycycle 10` |
 | Radijo lusto siuntimo galia dBm | `set tx <dBm>` |
 | Vieta, kad jis būtų rodomas žemėlapiuose | `set lat <degrees>` ir `set lon <degrees>` |
@@ -199,7 +199,7 @@ Jei grupės nėra, įrašyk šalį, vietovę ir trumpą pavadinimą, pavyzdžiui
 `DE-63477-MUF1`. Taip kiti operatoriai matys, kur yra retransliatorius. Pavadinime
 telpa iki 31 baito, o skelbime, kuriame yra ir padėtis, telpa 23.
 
-Aukščiau pateiktas `set radio` pavyzdys skirtas EU/UK (Narrow). Vietoj šių verčių naudok savo vietovės nustatymų rinkinio vertes: puslapyje [Rekomenduojami nustatymai](/guides/settings/) jos išvardytos pagal šalis.
+**Naudok savo apylinkės profilį.** [Rekomenduojami nustatymai](/guides/settings/) pateikia `set radio` reikšmes pagal šalis. Su kitomis reikšmėmis tavo retransliatorius tinklo negirdi. EU/UK (Narrow) komanda yra `set radio 869.618,62.5,8,8`.
 
 **Nustatyk laikrodį.** Be laikrodžio modulio (RTC) retransliatorius kaskart dingus elektrai
 praranda laiką ir vėl pradeda skaičiuoti nuo 2024 m. gegužės. Kol jis veikia, jo laikrodis dar ir

@@ -6,18 +6,14 @@ description: 'Mapep live ta'' MeshCore, mapep tal-kopertura u analizzaturi tal-p
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6063c41f'
-  seeded: '2026-12-13'
+  source_hash: 'e0c67ce5'
+  seeded: '2026-12-25'
   fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
-  sections: ['6063c41f']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
+  sections: ['e0c67ce5']
+  blocks: ['e867bc5e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
-Node jidher fuq dawn il-mapep meta sidu jippubblikah, jew meta *observer* jismgħu:
-node li jgħaddi dak li jisma' permezz ta' MQTT. Għalhekk l-ebda mappa ma hi kompluta.
-L-analizzaturi juru t-traffiku li jirċievu l-observers tagħhom: pakketti, rotot u
-attività fuq il-kanali. Il-messaġġi diretti jibqgħu kriptati, għalhekk l-ebda
-analizzatur ma juri x'jgħidu.
+Node jidher fuq dawn il-mapep meta s-sid jippubblikah jew meta jisimgħu *observer*: node li jirrapporta dak li jisma' permezz tal-internet. Għalhekk l-ebda mappa mhi kompluta. L-analizzaturi juru t-traffiku li jirċievu l-observers tagħhom: pakketti, rotot u attività tal-kanali. Il-messaġġi diretti jibqgħu kriptati, għalhekk l-ebda analizzatur ma juri x'hemm fihom.
 
 Node jidher fuq mappa fejn poġġieh sidu, u din il-pożizzjoni tista' tkun ħażina
 jew mhux aġġornata. Messaġġ flood jimxi minn diversi mogħdijiet fl-istess ħin.

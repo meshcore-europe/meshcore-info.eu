@@ -7,23 +7,20 @@ eyebrow: 868 MHz · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac192638'
-  seeded: '2026-12-13'
+  source_hash: '0adeb699'
+  seeded: '2026-12-25'
   fields: {title: '4ba5121d', lead: '21a9f471', description: 'fb70b834', eyebrow: '90002d20'}
-  sections: ['ac192638']
-  blocks: ['71f8d339', '6e023204', 'c12b3629']
+  sections: ['0adeb699']
+  blocks: ['240bb2bc', 'e919a4b2', 'c7fc15a2', '6e023204', 'c12b3629']
 ---
 
-Roghnaigh bord anseo, agus ansin taispeánann [Tosaigh anseo](/get-started/) duit conas é a fhlaiseáil
-agus an aip a phéireáil. Do do chéad nód, roghnaigh **compánach** a bhfuil ceallra ionsuite ann.
-Iompraíonn tú é agus seolann tú teachtaireachtaí ón aip ar d'fhón nó ar do ríomhaire glúine,
-thar Bluetooth nó USB. Tá a scáileán agus a méarchlár féin ag cuid acu, agus oibríonn siad
-astu féin. Le haghaidh **athsheoltóra** (nód a sheolann teachtaireachtaí ar aghaidh, ar
-chumhacht ghréine den chuid is mó), roghnaigh bord ísealchumhachta leis an bpróiseálaí
-nRF52840. Stórálann **freastalaí seomra** teachtaireachtaí ionas gur féidir le daoine iad a
-léamh níos déanaí. Faigh an leagan 868 MHz, agus ceangail an aeróg sula gcasann tú air é.
-Míníonn an [treoir aeróige](/guides/antenna/) cén aeróg, cén nascóir agus cén cábla a
-theastaíonn ó nód.
+Do do chéad nód, roghnaigh **compánach** le ceallra ionsuite, sa leagan 868 MHz. Ansin tugann [Cuir tús leis](/get-started/) ón mbosca go dtí do chéad teachtaireacht thú.
+
+- **Compánach:** an nód a iompraíonn tú leat agus a scríobhann tú uaidh, leis an aip ar d'fhón nó ar do ríomhaire glúine. Tá scáileán agus méarchlár dá gcuid féin ag cuid acu agus oibríonn siad astu féin.
+- **Athsheoltóir:** nód a chuireann teachtaireachtaí ar aghaidh, ar chumhacht gréine den chuid is mó. Roghnaigh bord ísealchumhachta leis an bpróiseálaí nRF52840.
+- **Freastalaí seomra:** nód a stórálann teachtaireachtaí ionas gur féidir le daoine iad a léamh níos déanaí.
+
+Ceangail an t-aeróg sula gcuireann tú cumhacht ar nód. Míníonn an [treoir aeróg](/guides/antenna/) cén t-aeróg, cónascaire agus cábla atá ag teastáil.
 
 Tá leagan oifigiúil de MeshCore ag gach bord thíos do gach ról a thaispeántar air.
 Nascann gach cárta le sonraíochtaí an déantóra agus taispeánann sé an dáta a sheiceálamar iad go deireanach.

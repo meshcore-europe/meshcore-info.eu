@@ -5,11 +5,11 @@ description: Pridaj svoju komunitu, zariadenie alebo projekt, skontroluj preklad
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e52033e3'
-  seeded: '2026-12-12'
+  source_hash: '112aae38'
+  seeded: '2026-12-25'
   fields: {title: '97b0c61b', lead: '676d9d91', description: '3bd97cd2'}
-  sections: ['6e9d4b61', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
-  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
+  sections: ['6e9d4b61', '8f48f564', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
+  blocks: ['2f9dd6e8', '44167907', '2c974708', '889ecdf5', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
 ---
 
 Celý obsah tohto webu je vo verejnom
@@ -21,6 +21,10 @@ každú zmenu pred zverejnením.
 Nemáš účet na GitHube? Napíš nám na [Discord](https://discord.meshcore-info.eu/), ak chýba
 nejaká skupina, nesedí nejaký fakt alebo preklad znie zvláštne. Ďalej sa o to
 postará dobrovoľník.
+
+## Prečo to robíme {#why}
+
+Robíme meshcore-info.eu a [meshcore-analyzer.eu](https://meshcore-analyzer.eu/), lebo máme radi techniku: rádio, antény a sieť, ktorú staviaš vlastnými rukami. A preto, že mesh, ktorý dobre funguje, pomáha každému, kto ho používa. Kde je veľa repeaterov blízko seba, sieť beží ďalej, keď jeden vypadne. Na to treba ľudí, ktorí vedia, aké nastavenia používajú ich susedia, a ktorí vidia, čo robí ich uzol. Táto stránka to vysvetľuje a analyzátor to ukazuje. Oboje je zadarmo, bez reklám, odkazov na obchody a sledovania.
 
 ## Pridaj svoju komunitu {#community}
 

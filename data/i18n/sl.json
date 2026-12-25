@@ -647,6 +647,12 @@
     "_seeded": "2026-11-02",
     "_source": "2890ece6"
   },
+  "home_live_nodes": {
+    "value": "vozlišč, slišanih v zadnjih 7 dneh",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "0e5d5395"
+  },
   "home_live_source": {
     "value": "Številke z meshcore-analyzer.eu",
     "_ai": true,
@@ -3671,6 +3677,12 @@
     "_seeded": "2026-12-18",
     "_source": "6931289c"
   },
+  "project.meshcore-crypto-guide.desc": {
+    "value": "Kako MeshCore šifrira zasebna sporočila, kanale in prijave v repetitorje, za ljudi, ki izdelujejo orodja: zgradba paketa, ključi in primeri v Pythonu. Napisano januarja 2026 za takratno vdelano programsko opremo, zato podrobnosti preveri v trenutni izvorni kodi.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "183be08c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Katalog ekosistema MeshCore: regionalna omrežja z radijskimi nastavitvami, naprave, različice vdelane programske opreme in programska oprema. Vsebuje tudi ohišja za 3D-tisk in seznam ukazov za repetitor.",
     "_ai": true,
@@ -5112,10 +5124,10 @@
     "_source": "fc015cac"
   },
   "cmd_erase_desc": {
-    "value": "Izbriše datotečni sistem vozlišča, skupaj z nastavitvami in identiteto, samo prek serijske povezave. Uporabi ga za tovarniško ponastavitev, ker tega ne moreš razveljaviti.",
+    "value": "Izbriše shrambo vozlišča, vključno z nastavitvami in identiteto. Deluje samo prek USB. Uporabi ga za ponastavitev na tovarniške nastavitve, saj ga ni mogoče razveljaviti.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25",
+    "_source": "12a7bc44"
   },
   "cmd_room_post_desc": {
     "value": "Objavi sporočilo v sobi v imenu samega strežnika sobe. Vsi v sobi ga prejmejo kot vsako drugo objavo.",
@@ -7926,10 +7938,10 @@
     "_source": "e8dc9deb"
   },
   "booklet_a_cost": {
-    "value": "Za začetek potrebuješ le companion (tako MeshCore imenuje vlogo radia na sprejemni strani). Dobiš ga že od 15 evrov, dober pa običajno stane okoli 40. Ni tekočih stroškov, kot je naročnina, in registracija ni potrebna.",
+    "value": "Za začetek zadostuje companion: majhen radio, s katerim pošiljaš sporočila. Dobiš ga od 15 evrov naprej, dober pa stane od 25 do 60. Ni stalnih stroškov, kot je naročnina, in ni se ti treba registrirati.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25",
+    "_source": "6b495f26"
   },
   "booklet_q_join": {
     "value": "Kako se pridružim?",
@@ -8052,10 +8064,10 @@
     "_source": "6e8065fb"
   },
   "booklet_about": {
-    "value": "meshcore-info.eu razlaga MeshCore za Evropo v 33 jezikih: nastavitve, vodnike in orodja, ki si jih delijo lokalne mreže. Stran vzdržujejo prostovoljci, pomoč je dobrodošla.",
+    "value": "meshcore-info.eu razlaga MeshCore za Evropo, v 34 jezikih: nastavitve, vodnike in orodja, ki si jih delijo lokalne mreže. Stran vzdržujejo prostovoljci in vsaka pomoč je dobrodošla.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25",
+    "_source": "045421f9"
   },
   "meetings_strip_title": {
     "value": "Naslednjih 8 tednov",
@@ -8243,6 +8255,12 @@
     "_seeded": "2026-11-04",
     "_source": "8406d032"
   },
+  "meetings_all_count": {
+    "value": "Vsa srečanja ({n})",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "b3506401"
+  },
   "meetings_next": {
     "value": "Naslednje srečanje",
     "_ai": true,
@@ -8388,10 +8406,22 @@
     "_source": "65a782e4"
   },
   "meetings_add_open": {
-    "value": "Temu srečanju se lahko pridruži vsak, brez povabila.",
+    "value": "Na to srečanje lahko pride vsak, brez vabila. Lahko se tudi prijaviš vnaprej.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25",
+    "_source": "7b3e4133"
+  },
+  "meetings_add_signup": {
+    "value": "Stran za prijavo, če se je treba najprej prijaviti",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "bac7994f"
+  },
+  "meetings_signup": {
+    "value": "Najprej se prijavi",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "ecf5bcda"
   },
   "meetings_add_open_form": {
     "value": "Odpri obrazec na GitHub",
@@ -8434,6 +8464,12 @@
     "_ai": true,
     "_seeded": "2026-11-04",
     "_source": "6d65a445"
+  },
+  "meetings_add_need_signup": {
+    "value": "Dodaj celotno povezavo do strani za prijavo, ki se začne s https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "5df0395c"
   },
   "meetings_add_need_open": {
     "value": "Objavljamo samo srečanja, ki se jim lahko pridruži vsak.",
@@ -8634,10 +8670,16 @@
     "_source": "e6c93768"
   },
   "home_near_settings_lead": {
-    "value": "Vsako spodnje območje ima svoje radijske nastavitve. Izberi svoje.",
+    "value": "Vsako območje ima svoje radijske nastavitve. Izberi svoje.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25",
+    "_source": "18bd5f86"
+  },
+  "home_near_meetings_count": {
+    "value": "{n} prihajajočih",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "cca28cca"
   },
   "home_near_settings_all": {
     "value": "Priporočene nastavitve",

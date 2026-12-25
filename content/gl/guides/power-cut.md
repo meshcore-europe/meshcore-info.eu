@@ -5,11 +5,11 @@ description: 'Prepara MeshCore para un corte de luz longo: carga e proba o teu c
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd4600a45'
-  seeded: '2026-12-18'
+  source_hash: '4d7e9406'
+  seeded: '2026-12-25'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
+  sections: ['1aeff80d', 'c0199dfb', 'c0c904d3', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', '34a375cc', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 Un companion e un repetidor con batería seguen pasando mensaxes cando non hai
@@ -47,13 +47,9 @@ depende dos repetidores que teñas arredor, das súas baterías e do tráfico.
 Un repetidor reenvía as mensaxes de todos. Se vai conectado á rede eléctrica, apágase cando
 se vai a corrente. Para que siga funcionando:
 
-- **Ponlle unha batería.** Conta con polo menos 5 a 7 días sen sol. A
-  [guía do repetidor](/repeater-guide/#power) explica como medir o consumo
-  e dimensionar a batería e o panel.
-- **Activa o aforro de enerxía.** Con `powersaving on`, o repetidor dorme
-  entre paquetes.
-- **Prepara o reloxo para os cortes.** Un repetidor sen módulo de reloxo perde a
-  hora en cada corte de corrente. Volves poñela con `clock sync` desde o teu móbil.
+- **Dálle unha batería.** Conta con polo menos 5 a 7 días sen sol. A [guía de repetidores](/repeater-guide/#power) amosa como medir o consumo e dimensionar a batería e o panel.
+- **Activa o aforro de enerxía.** `powersaving on` deixa durmir o repetidor entre paquetes.
+- **Mantén o reloxo en hora.** Un repetidor sen módulo de reloxo perde a hora en cada corte de corrente. `clock sync` desde o teu teléfono vólveo poñer en hora.
 
 ## Mentres non hai corrente {#during}
 

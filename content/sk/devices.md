@@ -7,22 +7,20 @@ eyebrow: 868 MHz · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac192638'
-  seeded: '2026-12-12'
+  source_hash: '0adeb699'
+  seeded: '2026-12-25'
   fields: {title: '4ba5121d', lead: '21a9f471', description: 'fb70b834', eyebrow: '90002d20'}
-  sections: ['ac192638']
-  blocks: ['71f8d339', '6e023204', 'c12b3629']
+  sections: ['0adeb699']
+  blocks: ['240bb2bc', 'e919a4b2', 'c7fc15a2', '6e023204', 'c12b3629']
 ---
 
-Tu si vyber dosku a [Začíname](/get-started/) ukáže, ako do nej nahrať firmvér a spárovať
-aplikáciu. Ako prvý uzol si vyber **companion** so vstavanou batériou. Nosíš
-ho pri sebe a správy píšeš v aplikácii v telefóne alebo notebooku, cez Bluetooth alebo USB.
-Niektoré majú vlastnú obrazovku a klávesnicu a fungujú samostatne. Na
-**repeater** (uzol, ktorý posiela správy ďalej, väčšinou na solárnu energiu) si vyber
-úspornú dosku s procesorom nRF52840. **Room server** ukladá
-správy, aby si ich ľudia mohli prečítať neskôr. Kúp si verziu na 868 MHz a anténu
-pripoj skôr, než uzol zapneš. [Sprievodca anténami](/guides/antenna/)
-vysvetľuje, akú anténu, konektor a kábel uzol potrebuje.
+Ako prvý uzol si vyber **companion** so vstavanou batériou, vo verzii na 868 MHz. [Začíname](/get-started/) ťa potom prevedie od krabice po prvú správu.
+
+- **Companion:** uzol, ktorý nosíš so sebou a z ktorého píšeš, s aplikáciou v telefóne alebo notebooku. Niektoré majú vlastnú obrazovku a klávesnicu a fungujú samostatne.
+- **Repeater:** uzol, ktorý preposiela správy, najčastejšie na solárne napájanie. Vyber si dosku s nízkou spotrebou a procesorom nRF52840.
+- **Room server:** uzol, ktorý ukladá správy, aby si ich ľudia mohli prečítať neskôr.
+
+Anténu pripoj skôr, ako uzol zapneš. [Návod k anténam](/guides/antenna/) vysvetľuje, akú anténu, konektor a kábel treba.
 
 Každá doska nižšie má oficiálny build MeshCore pre každú uvedenú rolu.
 Každá karta odkazuje na špecifikácie výrobcu a uvádza dátum, kedy sme ich naposledy overili.

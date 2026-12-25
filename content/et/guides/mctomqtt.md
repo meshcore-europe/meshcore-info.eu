@@ -5,20 +5,14 @@ description: Käita meshcoretomqtt-i Raspberry Pi-s või muus arvutis ja saada s
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6ea21cd5'
-  seeded: '2026-12-12'
+  source_hash: 'a89b8e16'
+  seeded: '2026-12-25'
   fields: {title: 'fd2dd667', lead: 'fa0c29ce', description: 'ed719ece'}
-  sections: ['b9f2aee4', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
-  blocks: ['b9f2aee4', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
+  sections: ['cb668439', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
+  blocks: ['cb668439', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
 ---
 
-Repiiter on sõlm, mis annab sõnumid edasi. Tahad selle liiklust saata MQTT
-brokerisse: enda omasse armatuurlaua või andmebaasi jaoks või
-[MeshCore Analyzeri](https://meshcore-analyzer.eu/) omasse. Või pole su repiiteril
-oma WiFi-t, aga selle kõrval on Raspberry Pi või server.
-[meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt) on kogukonna tööriist,
-mis on sillaks: see saadab liikluse sellest arvutist. Su repiiter jätkab
-edastamist, sest sild ainult loeb, mida repiiter USB kaudu logib.
+Repiiter on sõlm, mis edastab sõnumeid. Seda, mida see kuuleb, saad saata MQTT brokerile, serverile, mis selle vastu võtab: enda omale, näiteks töölaua või andmebaasi jaoks, või [MeshCore Analyzer](https://meshcore-analyzer.eu/) omale. See toimib ka siis, kui sinu repiiteril oma Wi-Fi puudub, aga selle kõrval on Raspberry Pi või server. Kogukonna tööriist [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt) on sild: see saadab liikluse sellest arvutist. Sinu repiiter jätkab edastamist, sest sild ainult loeb seda, mida repiiter USB kaudu kirjutab.
 
 ## Mida sul vaja on {#need}
 

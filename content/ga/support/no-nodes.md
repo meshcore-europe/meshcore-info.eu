@@ -5,16 +5,16 @@ description: An bhfuil MeshCore gan aon nóid ná teagmhálaithe a thaispeáint?
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'df4a3078'
-  seeded: '2026-12-13'
+  source_hash: '269e2e62'
+  seeded: '2026-12-25'
   fields: {title: 'f2065b3e', lead: 'c6cf143e', description: '9a6d88cf'}
-  sections: ['83a99ea7', 'b9e83500', '6685312e', 'e5022857', '6c90aa03', 'eb515a45']
-  blocks: ['83a99ea7', 'b94e1928', '581cdc25', 'b48d4393', 'ffb1cdc7', '2b8e3c89', '2290e84b', 'b762c6c1', '51486804', 'c545c4d1', '13154768', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
+  sections: ['83a99ea7', 'c9471222', '2697fe93', 'e7d1fd3c', '0e4e6163', 'eb515a45']
+  blocks: ['83a99ea7', '55d07a06', '581cdc25', 'b48d4393', '7b901d1b', '2b8e3c89', '7b43ed6d', 'cdf7970e', '51486804', 'c545c4d1', 'd8fb9e38', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
 ---
 
 Tá an leathanach seo bunaithe ar dhochtearraí MeshCore 1.19.0.
 
-## 1. Oireann do réamhshocrú do do cheantar {#preset}
+## 1. Seiceáil do réamhshocrú {#preset}
 
 Ní chloiseann dhá nód a chéile ach nuair a úsáideann siad an mhinicíocht chéanna,
 an leithead banda céanna, an fachtóir scaipthe céanna agus an ráta códaithe céanna.
@@ -25,7 +25,7 @@ Lorg an réamhshocrú a úsáidtear i do cheantar sna [socruithe do do cheantar]
 agus socraigh an ceann céanna san aip. Ní leor ainm an réamhshocraithe: seiceáil na
 4 luach.
 
-## 2. Sheol tú fógra {#advert}
+## 2. Seol fógra {#advert}
 
 Is trí fhógra a insíonn nód a ainm agus a eochair don mhogalra. Is é an
 compánach an nód óna seolann tú teachtaireachtaí. Ní sheolann sé fógra ach
@@ -33,12 +33,9 @@ nuair a bhrúnn tú an cnaipe fógra san aip. Roghnaigh an fógra tuile: cuirean
 hathsheoltóirí ar aghaidh é. Ar an gcaoi sin, cloiseann nóid níos faide i gcéin
 fút, agus tagann a bhfreagraí ar ais chugat.
 
-Seolann athsheoltóirí fógra tuile uathu féin, ach de réir réamhshocraithe ní dhéanann siad é ach gach 47 uair an chloig.
-D'fhéadfadh cuma fholamh a bheith ar mhogalra ciúin ar feadh lae tar éis duit dul isteach ann.
-Más mian leat athsheoltóir a fheiceáil níos luaithe, iarr ar a úinéir, nó ar do
-[ghrúpa áitiúil](/community/), fógra a sheoladh.
+Seolann athsheoltóirí fógra flood astu féin, ach de réir réamhshocraithe ní dhéanann siad sin ach gach 47 uair an chloig, agus múchann úinéirí áirithe é. Féadfaidh do liosta fanacht folamh ar feadh 2 lá tar éis duit páirt a ghlacadh. Chun athsheoltóir a fheiceáil níos luaithe, iarr ar an úinéir nó ar do [ghrúpa áitiúil](/community/) fógra a sheoladh.
 
-## 3. Tá athsheoltóir i raon {#reach}
+## 3. Aimsigh athsheoltóir laistigh de raon {#reach}
 
 Ní chuireann do chompánach teachtaireachtaí ar aghaidh. Gan athsheoltóir i raon,
 ní chloiseann tú ach na raidiónna atá gar duit. Taobh istigh, laghdaíonn na ballaí an raon.
@@ -49,7 +46,7 @@ ní chloiseann tú ach na raidiónna atá gar duit. Taobh istigh, laghdaíonn na
 - Seiceáil go bhfuil an aeróg scriúáilte isteach. Féadfaidh raidió briseadh
   má sheolann sé gan a aeróg.
 
-## 4. Cuireann an aip teagmhálaithe nua leis {#auto-add}
+## 4. Lig don aip teagmhálaithe nua a chur leis {#auto-add}
 
 Tá socrú san aip a chuireann teagmhálaithe nua leis uaithi féin. Má tá sé múchta,
 ní thagann na nóid a chloiseann tú isteach i do liosta. Freisin, ní chuireann sé leis ach

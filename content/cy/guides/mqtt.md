@@ -5,11 +5,11 @@ description: Tro ailadroddydd ESP32 yn arsyllwr MeshCore gyda chadarnwedd arsyll
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '81677637'
-  seeded: '2026-12-13'
+  source_hash: '451324cf'
+  seeded: '2026-12-25'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
+  sections: ['14989064', '178bccdd', '311cb4be', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '3d849af8', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '07d1bd26', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Nod sydd hefyd yn adrodd yr hyn mae'n ei glywed dros MQTT, drwy Wi-Fi, yw arsyllwr. Mae pob arsyllwr yn dangos ychydig mwy o'r rhwyll ar y
@@ -19,7 +19,7 @@ Nod sydd hefyd yn adrodd yr hyn mae'n ei glywed dros MQTT, drwy Wi-Fi, yw arsyll
 {{< callout type="warning" >}}
 Mae'r canllaw hwn ar gyfer **cadarnwedd arsyllwr DMC**, sef fersiwn arsyllwr
 [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore), wedi'i seilio ar
-MeshCore 1.18.0. Does gan MeshCore safonol ddim MQTT. Daw pob gorchymyn isod o god ffynhonnell y gadarnwedd, yn adeiliad `32dd8ad` o 19 Hydref 2026.
+MeshCore 1.19.0. Does gan MeshCore safonol ddim MQTT. Daw pob gorchymyn isod o god ffynhonnell y gadarnwedd, yn adeiliad `32dd8ad` o 19 Hydref 2026.
 {{< /callout >}}
 
 ## Beth sydd ei angen arnat ti {#need}
@@ -47,7 +47,7 @@ Daw cadarnwedd yr arsyllwr o'r fflachiwr yn y
 2. Dewisa **Full flash** y tro cyntaf: mae'n disodli popeth ar y bwrdd, gan gynnwys y tabl rhaniadau. Mae diweddariad yr ap yn cadw'r hyn sydd yno, ac mae ar gyfer diweddariadau yn nes ymlaen.
 3. Gosoda dy ailadroddydd fel arfer: enw, rhagosodiad radio a chyfrinair gweinyddwr, fel yn y [canllaw ailadroddydd](/repeater-guide/#config).
 
-Y fersiwn **dev** yw'r gadarnwedd hon, ac mae'n ei diweddaru ei hun o'r sianel dev pan fyddi di'n teipio `ota update`. Mae'r sianel sefydlog yn dal i gynnig 1.17.1, felly arhosa ar dev ar gyfer y canllaw hwn.
+Y fersiwn **dev** yw'r gadarnwedd hon, ac mae'n diweddaru o'r sianel dev pan fyddi di'n teipio `ota update`. Mae gan y sianel stable 1.19.0.1. I newid iddi, teipia `ota branch stable`.
 
 ## Gosodiadau {#settings}
 

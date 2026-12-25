@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6097329d'
-  seeded: '2026-12-18'
+  source_hash: '12801d33'
+  seeded: '2026-12-25'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 MeshCore LoRa irrati txikietarako software librea da. LoRa datu kopuru txikiak distantzia luzeetara
@@ -38,9 +38,9 @@ LoRa irrati bat kilometro gutxi batzuetara iristen da herri batean, eta askoz ur
 
 Mesh sarea ez da inorena. Nodo eta errepikagailu bakoitza komunitateko norbaitena da. Mesh sarea haien errepikagailuak iristen diren lekuraino iristen da.
 
-## 3 nodo motak {#roles}
+## Nodo motak {#roles}
 
-Nodoa flasheatzean aukeratzen duzu zer nodo mota izango den. Zure lehen nodoa companion bat da.
+Nodo mota aukeratzen duzu bertan MeshCore instalatzean. Zure lehen nodoa companion bat da. Beheko 3 motez gain, sentsore-nodo bat ere badago, gauzak neurtzen dituena: ikusi [jendeak zertarako erabiltzen duen](#uses).
 
 **Companion.** Zeure irratia. Telefonoko edo eramangarriko MeshCore aplikazioarekin parekatzen duzu, Bluetooth edo USB bidez; batzuek beren pantaila eta teklatua dituzte. Aplikazioan irakurtzen eta idazten duzu. Companionak zure kontaktuak eta kanalak gordetzen ditu, baita aplikazioa konektatu gabe zegoela iritsitako mezuak ere. Companion batek ez ditu besteen mezuak pasatzen.
 
@@ -58,21 +58,25 @@ gordetako bideari jarraitzen diote, eta bide horretako errepikagailuek bakarrik 
 hausten denean, aplikazioak flood bat egiten du berriro. Norabide bakoitzak bere bidea du, beraz
 zure mezuak eta erantzunak errepikagailu desberdinetatik igaro daitezke.
 
-Hartzaileak mezu zuzen bakoitza berresten du. Lehen mezuan, berrespenak bidea
-darama berarekin eta flood moduan itzultzen da. Hortik aurrera, bide beretik
-itzultzen da. Zure aplikazioak berrespena zuregana iristen denean bakarrik markatzen du mezua iritsitzat.
-Beraz, baliteke beste pertsonak mezua irakurri izana, zure aplikazioa oraindik zain dagoen bitartean. Kasu
-horretan, berrespena galdu egin da, edo itzulerako seinalea ahulegia izan da.
-
-Iragarkiek ez dute inolako zereginik bideratzean. Errepikagailuek floodak birbidaltzen dituzte eta bideei jarraitzen diete
-iragarki bakar bat ere entzun gabe. Iragarki batek edo QR kode batek norbaiten kontaktuetan gehitzen zaitu,
-ez besterik. Pertsona horrek zure gako publikoa behar du zuri mezu zuzen bat bidaltzeko.
+Hartzaileak mezu zuzen bakoitza berresten du, eta orduan zure aplikazioak entregatutzat markatzen du. Batzuetan berrespena bakarrik galtzen da itzulerako bidean. Beste pertsonak zure mezua irakurri du dagoeneko, zure aplikazioa oraindik zain dagoen bitartean.
 
 Kanal batera bidalitako mezuek ez dute helbide bakarra, beraz beti flood moduan zabaltzen dira. Inork
 ez ditu berresten: ez duzu ikusten nork jaso duen mezua, eta irismenetik kanpo dagoen nodo batek
 betiko galtzen du. [Room server](#roles) batek bakarrik gordetzen ditu argitalpenak gerorako.
 
 Errepikagailuek berriki birbidali dutena gogoratzen dute, eta beste bide batetik berriro iristen diren kopiak baztertzen dituzte. Mezu bat gehienez 64 errepikagailutik pasa daiteke, edo 32tik, presetak 2 byteko IDak erabiltzen baditu.
+
+## Noraino iristen da mezu bat {#reach}
+
+Behatzaileak entzuten dutenaren berri [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) guneari ematen dioten nodoak dira. Haien txostenek erakusten dute mezuak noraino iristen diren praktikan. Zenbaki hauek 2026ko abenduaren 25ekoak dira.
+
+Behatzaileek 590.000 pakete desberdin inguru entzun zituzten 24 ordutan, 38 herrialdetatik. Public kanalean bakarrik, jendeak 7.500 eta 9.500 mezu artean idatzi zituen egunean aurreko astean.
+
+Lotura gehienak laburrak dira. 2 nodoren arteko loturen erdiak baino gehiago 20 km baino laburragoak dira, eta 10 loturatik 9 ez dira 100 km-ra iristen. Bi noranzkoetan dabilen Herbehereetako loturarik luzeena 149 km-ra iristen da, Alemaniaraino.
+
+Pakete gehienak jauzi gutxi batzuen ondoren iristen dira. Jauzi bat errepikagailu batetik hurrengorako urrats bat da. Iragarki guztien erdia 4 jauziren barruan entzuten da, eta 10 iragarkitik 9 entzuten dira 8 jauziren barruan.
+
+Beraz, zure hirira eta zure eskualdera iristen zara, eta batzuetan ondoko herrialdera. Ez duzu Europako beste muturrarekin txateatzen, eta nahita da hori: [eskualdeek](/guides/settings/) mezuak tokian mantentzen dituzte, eta horrela aire-denbora gertuko jendearentzat gelditzen da.
 
 ## Zifratzea eta pribatutasuna {#encryption}
 
@@ -92,7 +96,7 @@ Iragarkiak sinatuta daude, baina ez zifratuta. Irismen barruan dagoen edonork ik
 
 ## 868 MHz-eko banda Europan {#band}
 
-Europan, MeshCore-k 868 MHz-eko bandaren zati txiki bat erabiltzen du, edonork lizentziarik gabe erabil dezakeena. Haren Europako irrati-aurrezarpena, EU/UK (Narrow), 869.618 MHz-etan dago, 62.5 kHz-eko kanal batean. Hori 869.40-869.65 MHz azpibandaren barruan dago, eta azpibanda horrek gehienez 500 mW e.r.p. onartzen ditu. Gailu batek denboraren % 10ean igor dezake gehienez han. [Errepikagailuen gidako lege-atalean](/repeater-guide/#legal) dituzu xehetasunak eta herrialde bakoitzeko mugak.
+Europan, MeshCore-k 868 MHz bandaren zati txiki bat erabiltzen du, edonork lizentziarik gabe erabil dezakeena. *Preset* bat irrati-balioen multzo prestatu bat da. Europakoak, EU/UK (Narrow), 869.618 MHz erabiltzen du 62.5 kHz zabalerako kanal batekin. 869.40-869.65 MHz azpibandan dago, eta horrek 500 mW e.r.p. arte onartzen du. Gailu batek denboraren 10% bakarrik transmiti dezake han, gehienez. [Errepikagailuen gidaren lege-atalak](/repeater-guide/#legal) xehetasunak eta herrialdekako mugak ematen ditu.
 
 Eremu bateko guztiek aurrezarpen bera erabiltzen dute, bestela irratiek ezin dute elkar entzun. Herrialde eta eskualde batzuek aldaera bat erabiltzen dute: zure [tokiko taldeak](/community/) badaki zein.
 
@@ -147,11 +151,3 @@ Agintari batzuk MeshCore-n oinarritutako ordezko sistema bat eraikitzen edo prob
   Lehenik ahots-irratia erabiltzen dute, eta MeshCore testurako bigarren geruza gisa.
 
 Zure inguruko mesh sareak larrialdi batean funtzionatzen duen, inork ez daki.
-
-## Nondik datozen datuak {#data}
-
-[Tokiko taldeen](/community/) orriko bilatzaileak lekuak bilatzen ditu
-[GeoNames](https://www.geonames.org/) zerbitzuaren leku- eta posta-kode zerrenda libreen kopia batean,
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-lizentziapean. Kopia webgune honetan dago. Zure bilaketa ez da inoiz zure gailutik ateratzen,
-eta GeoNamesera ez da eskaerarik bidaltzen.

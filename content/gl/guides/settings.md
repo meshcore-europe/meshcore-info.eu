@@ -6,11 +6,11 @@ description: O preset de radio de MeshCore para cada zona de Europa, as súas re
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7fbb62e6'
-  seeded: '2026-12-18'
+  source_hash: 'f36679de'
+  seeded: '2026-12-25'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', '415afa89', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['c2f5f2aa', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '6b30cb6e', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Cada zona que aparece a continuación usa o seu propio preset de radio, ou cambia algúns valores predeterminados de MeshCore. Todo o que non figura aquí mantén o valor predeterminado, así que só cambias o que cambiou a túa zona. Un repetidor reenvía as mensaxes de todos. Un companion é o nodo desde o que envías mensaxes: vai emparellado co teu móbil ou portátil por Bluetooth ou USB, ou ten pantalla propia.
@@ -20,6 +20,8 @@ comandos do teu repetidor. Na [consola serie](/firmware/console/) deste sitio
 escribes ti mesmo os comandos. En cada apartado tamén podes enviar os seus
 axustes por USB e consultar os [límites legais](/repeater-guide/#legal)
 en 868 MHz.
+
+**Só tes un companion?** Entón desta páxina necesitas 2 cousas: o preset da túa zona e a súa rexión, se usa unha. O resto é para a xente que leva un repetidor.
 
 ## Reduce o tráfico {#traffic}
 

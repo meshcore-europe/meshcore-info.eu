@@ -647,6 +647,12 @@
     "_seeded": "2026-11-02",
     "_source": "2890ece6"
   },
+  "home_live_nodes": {
+    "value": "nodes sentits els últims 7 dies",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "0e5d5395"
+  },
   "home_live_source": {
     "value": "Xifres de meshcore-analyzer.eu",
     "_ai": true,
@@ -3671,6 +3677,12 @@
     "_seeded": "2026-12-18",
     "_source": "6931289c"
   },
+  "project.meshcore-crypto-guide.desc": {
+    "value": "Com xifra MeshCore els missatges privats, els canals i els inicis de sessió als repetidors, per a qui construeix eines: l'estructura del paquet, les claus i exemples en Python. Escrit el gener de 2026 per al firmware d'aleshores, així que comprova els detalls amb el codi font actual.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "183be08c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Un catàleg de l'ecosistema MeshCore: xarxes regionals amb la seva configuració de ràdio, dispositius, compilacions de firmware i programari. També té caixes per imprimir en 3D i una llista d'ordres de repetidor.",
     "_ai": true,
@@ -5112,10 +5124,10 @@
     "_source": "fc015cac"
   },
   "cmd_erase_desc": {
-    "value": "Esborra el sistema de fitxers del node, amb els paràmetres i la identitat, només per sèrie. Fes-lo servir per a un restabliment de fàbrica, perquè no el pots desfer.",
+    "value": "Esborra l'emmagatzematge del node, incloses la configuració i la identitat. Només funciona per USB. Fes-la servir per restablir els valors de fàbrica, perquè no es pot desfer.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25",
+    "_source": "12a7bc44"
   },
   "cmd_room_post_desc": {
     "value": "Publica un missatge a la sala en nom del mateix room server. Tothom a la sala el rep com qualsevol altra publicació.",
@@ -7926,10 +7938,10 @@
     "_source": "e8dc9deb"
   },
   "booklet_a_cost": {
-    "value": "Per començar, només necessites un companion (el nom que MeshCore dona al paper de la ràdio a l'extrem receptor). En trobes des de 15 euros, i un de bo sol costar uns 40. No hi ha costos fixos com una subscripció, i no t'has de registrar.",
+    "value": "Per començar en tens prou amb un companion: la petita ràdio amb què envies els teus missatges. En trobes des de 15 euros, i un de bo costa entre 25 i 60. No hi ha costos recurrents, com ara una subscripció, i no cal que et registris.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25",
+    "_source": "6b495f26"
   },
   "booklet_q_join": {
     "value": "Com m'hi uneixo?",
@@ -8052,10 +8064,10 @@
     "_source": "6e8065fb"
   },
   "booklet_about": {
-    "value": "meshcore-info.eu explica MeshCore per a Europa, en 33 idiomes: la configuració, les guies i les eines que comparteixen les malles locals. Uns voluntaris mantenen la web, i tota ajuda és benvinguda.",
+    "value": "meshcore-info.eu explica MeshCore per a Europa, en 34 llengües: la configuració, les guies i les eines que comparteixen les malles locals. Voluntaris mantenen el lloc i tota ajuda és benvinguda.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25",
+    "_source": "045421f9"
   },
   "meetings_strip_title": {
     "value": "Properes 8 setmanes",
@@ -8243,6 +8255,12 @@
     "_seeded": "2026-11-04",
     "_source": "8406d032"
   },
+  "meetings_all_count": {
+    "value": "Totes les {n} trobades",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "b3506401"
+  },
   "meetings_next": {
     "value": "Propera trobada",
     "_ai": true,
@@ -8388,10 +8406,22 @@
     "_source": "65a782e4"
   },
   "meetings_add_open": {
-    "value": "Qualsevol persona pot unir-se a aquesta trobada, sense invitació.",
+    "value": "Tothom pot venir a aquesta trobada, sense invitació. També t'hi pots apuntar abans.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25",
+    "_source": "7b3e4133"
+  },
+  "meetings_add_signup": {
+    "value": "Pàgina d'inscripció, si cal apuntar-s'hi abans",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "bac7994f"
+  },
+  "meetings_signup": {
+    "value": "Apunta-t'hi abans",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "ecf5bcda"
   },
   "meetings_add_open_form": {
     "value": "Obre el formulari a GitHub",
@@ -8434,6 +8464,12 @@
     "_ai": true,
     "_seeded": "2026-11-04",
     "_source": "6d65a445"
+  },
+  "meetings_add_need_signup": {
+    "value": "Afegeix l'enllaç complet a la pàgina d'inscripció, que comenci per https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "5df0395c"
   },
   "meetings_add_need_open": {
     "value": "Només publiquem trobades obertes a tothom.",
@@ -8634,10 +8670,16 @@
     "_source": "e6c93768"
   },
   "home_near_settings_lead": {
-    "value": "Cada zona d'aquí sota té la seva pròpia configuració de ràdio. Tria la teva.",
+    "value": "Cada zona té la seva configuració de ràdio. Tria la teva.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25",
+    "_source": "18bd5f86"
+  },
+  "home_near_meetings_count": {
+    "value": "{n} properes",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "cca28cca"
   },
   "home_near_settings_all": {
     "value": "Configuració recomanada",

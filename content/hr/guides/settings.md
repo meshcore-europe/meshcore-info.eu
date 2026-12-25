@@ -6,11 +6,11 @@ description: MeshCore radio preset po području u Europi, njegove regije te post
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7fbb62e6'
-  seeded: '2026-12-18'
+  source_hash: 'f36679de'
+  seeded: '2026-12-25'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', '415afa89', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['c2f5f2aa', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '6b30cb6e', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Svako područje u nastavku koristi vlastiti radijski preset ili mijenja nekoliko zadanih
@@ -23,6 +23,8 @@ preko Bluetootha ili USB-a, ili ima vlastiti zaslon.
 tvog repetitora. U [serijskoj konzoli](/firmware/console/) na ovoj stranici sam upisuješ
 naredbe. Pod svakim područjem možeš i poslati njegove postavke preko USB-a. Pogledaj i
 [zakonska ograničenja](/repeater-guide/#legal) na 868 MHz.
+
+**Imaš samo companion?** Tada s ove stranice trebaš 2 stvari: preset svog područja i njegovu regiju ako je koristi. Ostalo je za ljude koji vode repetitor.
 
 ## Smanji promet {#traffic}
 

@@ -1,47 +1,55 @@
 ---
 title: Alustamine
-lead: Uuest plaadist esimese sõnumini võrgus. Sul on vaja LoRa plaati, Chrome'i või Edge'iga arvutit ning rakenduse jaoks telefoni või sülearvutit.
-description: Laadi MeshCore brauseris seadmesse, seo rakendus seadmega, vali oma piirkonna raadio eelseadistus, saada esimene sõnum ja liitu kohaliku kanaliga.
+lead: Uuest raadiost esimese sõnumini võrgus. Vaja on väikest LoRa raadiot, arvutit, millega sellele MeshCore paigaldada, ja telefoni või sülearvutit rakenduse jaoks.
+description: Paigalda MeshCore oma raadiole brauserist, seo rakendus, määra oma kandis kasutatav raadio eelseadistus ja piirkond ning saada esimene sõnum.
 eyebrow: 6 sammu · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '13b8196a'
-  seeded: '2026-12-13'
-  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '5e491269'}
-  sections: ['184d22f8', 'c5d171d2', 'df7a1665', '9031b58d', 'cb5fb72e', 'a1cf8b26', 'b5081d3f', '1890977a']
-  blocks: ['184d22f8', '2a70a7ed', '6f8e6f5f', '16c11d47', '4b1b3466', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', '83302cd7', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '2d51322a', 'f25b16fa', '7c893ae2', '7f5927b4', '237d5276', '39a142cf', 'a786620c', '216897fa', 'c28003fc', 'a9755900', 'f081b357']
+  source_hash: 'eed24d33'
+  seeded: '2026-12-25'
+  fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
+  sections: ['3d3ab557', '3e861e21', '70322ca0', 'dd3db57f', 'e58586cd', '942aa569', 'ee057d85', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', 'f4d94ceb', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', 'a3b346f1', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
-Need sammud järgivad MeshCore püsivara 1.19.0 ja ametlikke tööriistu 2026. aasta oktoobri seisuga. Menüünimed rakenduses võivad versioonide vahel veidi erineda.
+Need sammud järgivad MeshCore'i püsivara 1.19.0. Rakenduse menüüde nimed võivad versiooniti veidi erineda.
 
-## 1. Vali seade {#device}
+Need sõnad korduvad igas sammus:
 
-Sobib iga plaat, mille juures [seadmete lehel](/devices/) on märgitud companion. Esimeseks sõlmeks vali *companion*: raadio, millelt sõnumeid saadad. Seo see Bluetoothi või USB kaudu oma telefoni või sülearvutiga. Teine võimalus on valida oma ekraani ja klaviatuuriga seade, mis töötab iseseisvalt.
+- **Plaat** on väike LoRa raadio, mille ostad. LoRa kannab lühikesi sõnumeid kaugele vähese energiaga.
+- **Püsivara** on plaadil olev tarkvara. **Flashimine** tähendab selle sinna paigaldamist.
+- **Sõlm** on plaat, millel töötab MeshCore. Sinu omast saab **companion**: sõlm, millelt kirjutad.
+- **Repiiter** on sõlm, mis edastab teiste sõnumeid.
 
-Võta 868 MHz versioon. Kaasasolev antenn sobib. [Antennijuhendist](/guides/antenna/) näed, kuidas antenni kontrollida.
+## 1. Vali plaat {#device}
 
-Kas sinu plaadil töötab praegu Meshtastic? Kui laed plaadile MeshCore'i, asendab see Meshtasticu ja need kaks ei saa omavahel suhelda.
+Vali [seadmete lehelt](/devices/) plaat, mille juures on kirjas companion. Seod selle telefoni või sülearvutiga Bluetooth või USB kaudu. Mõnel plaadil on oma ekraan ja klaviatuur ning see töötab ilma telefonita.
+
+Võta 868 MHz versioon. Karbis olev antenn sobib.
+
+Sinu plaadil töötab praegu Meshtastic? MeshCore asendab selle ja need 2 ei saa omavahel suhelda.
 
 {{< callout type="warning" >}}
 Ühenda antenn enne raadio sisselülitamist. LoRa-raadio võib ilma antennita saates oma kiipi kahjustada.
 {{< /callout >}}
 
-## 2. Laadi püsivara seadmesse {#flash}
+## 2. Paigalda sellele MeshCore {#flash}
 
-1. Ühenda seade arvutiga USB-andmekaabliga.
-2. Ava püsivara veebilaadija [flasher.meshcore.io](https://flasher.meshcore.io) Chrome'is või Edge'is. Laadija kasutab Web Serialit, mida teistel brauseritel pole.
-3. Vali oma seade ja seejärel **Companion**-püsivara **Bluetoothi** jaoks (või USB jaoks, kui kasutad seadet ainult arvutiga kaabli kaudu).
-4. Käivita laadimine. Mõni plaat tuleb esmalt viia uuendusrežiimi. Laadija ütleb, kuidas.
+1. Ühenda plaat arvutiga USB andmekaabli abil. Mõni kaabel ainult laeb ja siis arvuti plaati ei näe.
+2. Ava [flasher](/firmware/flasher/) brauseris Chrome, Edge või Opera.
+3. Vali oma plaat ja rolliks **Kaasseade, Bluetooth**. Vali **Kaasseade, USB**, kui kasutad seda ainult kaabliga.
+4. Uue plaadi puhul vali **Uus paigaldus** ja vajuta **Ühenda ja kirjuta**. Mõne plaadi puhul kopeerid selle asemel faili plaadile; leht näitab, kuidas.
 
-Kasuta valikut *erase* ainult siis, kui tahad alustada puhtalt lehelt: kustutamine eemaldab seadme identiteedi ja sinu kontaktid. Hiljem uuendades laadi püsivara ilma kustutamata. Kui tahad identiteedi alles hoida, ekspordi enne kustutamist rakendusest oma companioni privaatvõti ja impordi see pärast tagasi.
+Vali **Uuendus**, kui paigaldad hiljem uuema versiooni. See säilitab sinu kontaktid ja võtme, mille järgi teised sinu sõlme ära tunnevad. Uus paigaldus kustutab mõlemad.
+
+Jääb poole peal seisma? Vaata [veebiflasher ei tööta](/support/flasher/).
 
 ## 3. Paigalda rakendus {#app}
 
-Ametlik MeshCore'i rakendus on saadaval Androidile, iOS-ile, Windowsile ja macOS-ile.
-Lehelt [meshcore.io](https://meshcore.io) leiad lingid kõigile versioonidele. Olemas on ka
-veebirakendus [app.meshcore.nz](https://app.meshcore.nz), mis töötab arvutis Chrome'is
-või Edge'is. Lehel [MeshCore'i rakendused](/apps/) on kirjas kõik versioonid ja nende hinnad.
+Ametlik MeshCore'i rakendus töötab süsteemides Android, iOS, Windows, macOS ja Linux. [MeshCore'i rakendused](/apps/) lingib igale versioonile ja ütleb, mis see maksab. Arvutis saad kasutada ka aadressi [app.meshcore.nz](https://app.meshcore.nz) brauseris Chrome või Edge, USB kaabliga.
+
+Meile meeldib ka [KiekR](https://kiekr.app/), telefoni sõnumirakendus, mis kaardistab ka leviala. See on beetaversioonis. Allpool olevad sammud järgivad ametlikku rakendust.
 
 ## 4. Seo sõlm rakendusega {#pair}
 
@@ -50,66 +58,37 @@ Lülita sõlm sisse, ava rakendus ja ühendu sõlmega Bluetoothi kaudu. Kui rake
 - **ekraaniga** sõlm näitab PIN-koodi, sisesta see;
 - **ekraanita** sõlm kasutab koodi `123456`.
 
-Kui sidumine ebaõnnestub, eemalda seade telefoni Bluetoothi seadetest ja proovi uuesti. Seejärel anna sõlmele nimi. Teised näevad seda nime, nii et ära kasuta oma täisnime ega aadressi, kui sa seda ise ei soovi.
+Seejärel anna oma sõlmele nimi. Seda näevad kõik võrgus olijad, nii et jäta oma täisnimi ja aadress välja, kui sa ei taha neid jagada.
 
-## 5. Vali oma piirkonna raadio eelseadistus {#preset}
+## 5. Määra oma kandi eelseadistus ja piirkond {#preset}
 
-Kõik ühe piirkonna raadiod kasutavad sama sagedust ja samu seadeid, muidu nad üksteist ei kuule. Vali rakenduse raadioseadetes eelseadistus, mida sinu piirkonnas kasutatakse. Väljaspool allolevaid piirkondi kasutatakse Euroopas eelseadistust **EU/UK (Narrow)**. Madalmaadel, Tšehhil, Ungaril, Slovakkial, Portugalil ja Šveitsil on oma eelseadistused ning Madalmaade Limburgil on oma variant:
+**Eelseadistus on kohustuslik.** See määrab sageduse ja veel 3 raadioväärtust. Kui väärtused erinevad ümbritsevate sõlmede omadest, ei kuule sa midagi. Vali rakenduse raadioseadetes eelseadistus, mida sinu kandis kasutatakse:
 
 {{< presets >}}
 
-Kas sinu seade ei paku sinu piirkonna eelseadistust? Sisesta tabeli 4 väärtust käsitsi rakenduse raadioseadetesse: sagedus, ribalaius, levitustegur (spreading factor) ja kodeerimismäär (coding rate). Teiste väärtustega sõlm ei kuule võrku.
+Sinu riiki ei ole tabelis? Kasuta siis **EU/UK (Narrow)**. Sinu eelseadistust ei ole rakenduses? Sisesta tabelist 4 väärtust käsitsi.
 
-Sa pole kindel? Sinu [kohalik grupp](/community/) teab, millist eelseadistust sinu piirkonnas kasutatakse. Rakendus laadib selle loendi alla MeshCore'i projektilt, seega ei vaja uus eelseadistus rakenduse uuendust.
+**Määra piirkond, kui sinu kandis seda kasutatakse.** Piirkond on lühike kood ala kohta, kuhu sõnum on mõeldud, näiteks `nl` Hollandi jaoks. Uuel companion-sõlmel piirkonda ei ole ja mõnes kandis viskavad repiiterid piirkonnata sõnumi ära. Siis loed teisi, aga sinu sõnumid läbi ei lähe.
+
+1. Otsi oma kant üles [soovitatud seadetest](/guides/settings/) või küsi oma [kohalikult grupilt](/community/), millist koodi kasutada.
+2. Sisesta see vaikepiirkonnaks rakenduse eksperimentaalsetes seadetes.
+
+Sinu kandis piirkondi ei kasutata? Jäta väli tühjaks.
 
 ## 6. Ütle tere {#hello}
 
-1. **Anna endast teada.** Saada rakendusest *kuulutus*. Üleujutusega ("flood") kuulutus
-   liigub läbi repiitrite (sõlmed, mis sõnumeid edasi saadavad), nii et kõik
-   võrgus olijad saavad sind lisada.
-   Companionid ei anna endast kunagi ise teada.
-2. **Leia teisi.** Inimesed ilmuvad sinu kontaktidesse, kui nende kuulutused
-   sinuni jõuavad. Repiitrid saadavad vaikimisi üleujutusega kuulutuse iga 47 tunni järel, seega
-   võib loendi täitumiseks kuluda 2 päeva.
-3. **Saada sõnum.** Ava kontakt ja kirjuta. Esimene sõnum levib üleujutusena
-   üle võrgu. Saaja saadab tagasi teekonna, mida mööda sõnum liikus. Järgmised
-   sõnumid liiguvad sama teekonda mööda.
-4. **Liitu kanalitega.** Kanal **Public** on juba seadistatud. Kõik, mida sinna
-   kirjutad, jõuab kõigini, kes on võrgus. Oma piirkonna *hashtag-kanali* (nimi algab
-   märgiga `#`) lisamiseks sisesta selle nimi. Sinu
-   [kohalik grupp](/community/) ütleb sulle, millised kanalid on aktiivsed.
-   Tahad nendega silmast silma kohtuda? Vaata oma lähedal toimuvaid [kohtumisi](/meetings/).
+1. **Anna endast teada.** Vajuta rakenduses kuulutuse nuppu ja vali *flood*. *Kuulutus* (advert) on lühike sõnum sinu sõlme nimega. Repiiterid edastavad flood-kuulutuse edasi, et ka kaugemal olevad inimesed saaksid sind lisada.
+2. **Kirjuta kanalis Public.** See kanal on rakenduses juba olemas ja selle kasutamiseks ei ole kontakte vaja. Igaüks, kes sinu sõnumi kätte saab, saab seda lugeda.
+3. **Anna kontaktide loendile aega.** Keegi ilmub sinna siis, kui tema kuulutus sinuni jõuab. Repiiterid saadavad vaikimisi flood-kuulutuse iga 47 tunni järel, nii et tühi loend esimesel päeval on tavaline.
+4. **Lisa keegi käsitsi.** Kuulutust ei pea ootama: skanni rakendusega tema sõlme QR-kood. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) näitab seda iga kuuldud sõlme lehel.
+5. **Saada privaatsõnum.** Ava kontakt ja kirjuta. Ka teisel inimesel peab sind kontaktina olema.
+6. **Liitu oma kohaliku kanaliga.** Sinu [kohalik grupp](/community/) teab, millised kanalid on aktiivsed. Lisa kanal, sisestades selle nime, näiteks `#nl`.
+
+Tahad teistega päriselt kohtuda? Vaata enda lähedal toimuvaid [kohtumisi](/meetings/).
 
 ## Kui miski ei tööta {#troubleshooting}
 
-**Rakendus ei leia minu seadet Bluetoothi kaudu.**
-Tõenäoliselt laadisid seadmesse USB-companioni. Laadi püsivara uuesti ja vali Bluetoothi versioon. Heltec V3 väikese sisseehitatud Bluetoothi antenni levi on lühike, seega hoia telefon lähedal.
-
-**Sidumine ebaõnnestub korduvalt.**
-Eemalda seade telefoni Bluetoothi seadetest, taaskäivita Bluetooth ja seo uuesti ekraanil oleva PIN-koodiga või koodiga `123456`.
-
-**Minu kontaktides pole kedagi.**
-Kontrolli, et su eelseadistus sobiks su piirkonda. Saada üleujutusega kuulutus. Kui levialas pole ühtegi
-repiitrit, kuuled ainult lähedal olevaid raadioid.
-[Kaardileht](/map/) näitab, kus repiitrid asuvad.
-
-**Kontakti juures on „last seen“ mitme päeva tagune, kuigi ta on aktiivne.**
-Ühel kahest sõlmest on vale kellaaeg. Companion võtab kellaaja sinu telefonist. Repeateritel ja room serveritel (sõlmedel, mis hoiavad sõnumeid grupi jaoks) peab kellaaja seadistama nende omanik.
-
-**Otsesõnum ei jõua kunagi kohale.**
-Mõlemal peab teine olema kontaktina lisatud. Sõlm viskab tundmatult saatjalt tulnud sõnumi ära ega teata sellest saatjale. Saada flood-advert ja palu teisel inimesel samuti advert saata. Kontrolli rakenduses, et rakendus lisab uued kontaktid automaatselt. Rakendus lisab ainult need sõlmed, mis jäävad selle hüpete piiri sisse.
-
-**Vanad kontaktid töötavad, uued ei ühendu kunagi.**
-Esimene sõnum levib üle võrgu ja repeater edastab selle ainult siis, kui tal on sõnumi piirkond olemas. Hilisemad sõnumid liiguvad mööda õpitud teekonda ja seda ei peata ükski piirkonnakontroll. Küsi oma [kohalikust grupist](/community/), milliseid piirkondi sinu ümbruse repeaterid hoiavad, ja kontrolli [oma piirkonna seadeid](/guides/settings/#traffic).
-
-**Rakendus ei loo enam ühendust sinu companioniga.**
-Mõnel plaadil on kasutajanupp, näiteks mõnel RAK-plaadil ja Heltec T114-l.
-Hoia seda all esimese 8 sekundi jooksul pärast plaadi käivitumist. Companion avab
-USB kaudu päästekonsooli. Lehe
-[flasher.meshcore.io](https://flasher.meshcore.io) konsoolis määrab `set pin <pin>`
-uue Bluetoothi PIN-koodi ja `erase` tühjendab seadme.
-
-**Laadija ei saa Linuxis jadaporti avada.**
-Sinu kasutaja vajab pordile juurdepääsu, näiteks `sudo setfacl -m u:$USER:rw /dev/ttyUSB0`, või peab kuuluma gruppi `dialout`.
-
-**Midagi muud.** [MeshCore'i KKK](https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md) käsitleb veel paljusid probleeme.
+- **Rakendus ei leia sinu sõlme või sidumine ebaõnnestub.** Plaadil võib olla USB-versioon. Vaata [Bluetooth ja sidumine](/support/bluetooth/).
+- **Kontaktide loend on tühi ka 2 päeva pärast.** Vaata [sõlmi ega kontakte ei ole](/support/no-nodes/).
+- **Loed teisi, aga keegi ei vasta.** Kontrolli kõigepealt oma piirkonda. Vaata [sõnumid ei jõua kohale](/support/messages/#reach).
+- **Midagi muud.** [Abi](/support/) sisaldab lehte iga probleemi kohta ja sinu [kohalik grupp](/community/) tunneb sinu ümbruse võrku.

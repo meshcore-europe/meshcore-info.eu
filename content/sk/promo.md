@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e4e0e0b8'
+  source_hash: '33e23dbb'
   seeded: '2026-12-25'
   fields: {title: '1305821e', lead: '36919c1d', description: '65340232'}
-  sections: ['e3b0c442', 'f957f451', '8fecb0a2', 'a3664b44', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
-  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', 'd07f399c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
+  sections: ['e3b0c442', 'f957f451', '8fecb0a2', '4a5c9169', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
+  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', '7b037f6c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
 ---
 
 ## Plagáty {#posters}
@@ -51,14 +51,14 @@ meshcore-info.eu.
 
 > **Správy cez rádio, bez internetu**
 >
-> V [tvojom meste] si ľudia posielajú textové správy cez malé rádiá,
-> bez internetu a bez predplatného. Táto sieť sa volá MeshCore.
-> Každé rádio odovzdá správu ďalšiemu, zo strechy na strechu.
-> Správa tak môže prejsť mnoho kilometrov. Mnohé z týchto rádií bežia na solárne
-> panely a batérie. Sieť preto môže fungovať, aj keď mobilná sieť
-> vypadne. Pridať sa môže každý s malým rádiom za približne 15 až 40 eur a
-> bezplatnou aplikáciou v telefóne. [Názov tvojej skupiny] ti pomôže začať a
-> stretáva sa [kedy a kde]. Viac o MeshCore v 34 jazykoch nájdeš na
+> V [tvoja obec] si ľudia posielajú textové správy malými rádiami,
+> bez internetu a predplatného. Sieť sa volá MeshCore.
+> Každé rádio odovzdá správu ďalšiemu, zo strechy na strechu, takže môže
+> prejsť mnoho kilometrov. Veľa týchto rádií beží na solárne panely a
+> batérie, takže sieť môže fungovať ďalej, keď mobilná sieť
+> vypadne. Pridať sa môže každý s malým rádiom, od 15 eur, a bezplatnou
+> aplikáciou v telefóne. [Názov tvojej skupiny] ti pomôže začať a
+> stretáva sa [kedy a kde]. Viac o MeshCore, v 34 jazykoch, na
 > meshcore-info.eu.
 
 ## Omaľovánky {#colouring}

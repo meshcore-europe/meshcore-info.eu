@@ -5,11 +5,11 @@ description: Wat meshcore-info.eu oer dy bewarret, wat de side oan oare servers 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '418650f5'
-  seeded: '2026-12-12'
+  source_hash: 'e9508233'
+  seeded: '2026-12-25'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '56802ec6', '98256f33', 'be4643ed', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', '363d1082', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '02f1fe2f', '875afc9c', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Wat dizze side net docht {#not}
@@ -50,12 +50,7 @@ om him fuort te heljen.
 
 ## Wat de side oare servers freget {#requests}
 
-De startside en de side Netwurk litte live sifers sjen fan
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu), in server fan deselde groep
-frijwilligers. De side Kanalen fine freget dy server om de kanalen fan it
-lân datst kiest. By elk fersyk giet dyn IP-adres mei, de namme en ferzje fan
-dyn browser (de user agent) en, by Kanalen fine, it lân datst keazen hast. Gjin
-oare side makket ferbining mei in oare server.
+De startside en de side It netwurk litte live sifers sjen fan [meshcore-analyzer.eu](https://meshcore-analyzer.eu), dat troch deselde groep frijwilligers beheard wurdt. In pear oare siden, lykas Begjinne, litte ien rigel fan dy sifers ûnder de titel sjen. De side Kanalen fine freget dy server om de kanalen fan it lân datsto kiest. Elk fersyk befettet dyn IP-adres, de namme en ferzje fan dyn browser (de user agent) en, op Kanalen fine, it keazen lân. In side sûnder dizze sifers nimt mei gjin oare server kontakt op.
 
 ## Wat ús host sjocht {#host}
 
@@ -77,6 +72,10 @@ releases fan MeshCore op GitHub. GitHub sjocht ús host, net dy.
 
 De frijwilligers dy't dizze side draaie, sette de webanalytics fan Cloudflare
 net oan. Se hawwe gjin tagong ta logs fan yndividuele besikers.
+
+## Wêr't de gegevens weikomme {#data}
+
+It sykjen op de side fan de [lokale groepen](/community/) siket plakken op yn in kopy fan de frije listen mei plakken en postkoaden fan [GeoNames](https://www.geonames.org/), ûnder de lisinsje [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). De kopy stiet op dizze side. Dyn sykopdracht ferlit dyn apparaat nea, en der giet gjin fersyk nei GeoNames.
 
 ## Keppelings nei oare siden {#links}
 

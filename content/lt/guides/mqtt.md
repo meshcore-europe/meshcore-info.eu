@@ -5,11 +5,11 @@ description: Paversk ESP32 retransliatorių MeshCore stebėtoju su DMC observer 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '81677637'
-  seeded: '2026-12-12'
+  source_hash: '451324cf'
+  seeded: '2026-12-25'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
+  sections: ['14989064', '178bccdd', '311cb4be', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '3d849af8', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '07d1bd26', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Stebėtojas (observer) yra mazgas, kuris per Wi-Fi ir MQTT dar praneša, ką girdi.
@@ -21,7 +21,7 @@ pranešimai keliauja tik viena kryptimi: į tinklą niekas negrįžta.
 {{< callout type="warning" >}}
 Šis vadovas skirtas **DMC observer programinei įrangai**. Tai
 [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore) stebėtojo versija,
-sukurta MeshCore 1.18.0 pagrindu. Standartinis MeshCore neturi MQTT. Visas
+sukurta MeshCore 1.19.0 pagrindu. Standartinis MeshCore neturi MQTT. Visas
 toliau pateiktas komandas paėmėme iš programinės įrangos šaltinio kodo (versija
 `32dd8ad`, 2026 m. spalio 19 d.).
 {{< /callout >}}
@@ -54,8 +54,7 @@ Stebėtojo programinę įrangą rasi
 3. Retransliatorių nustatyk kaip įprasta: pavadinimą, radijo profilį ir
    administratoriaus slaptažodį, kaip aprašyta [retransliatoriaus vadove](/repeater-guide/#config).
 
-Tai **dev** versija. Kai įvedi `ota update`, ji atsinaujina iš dev kanalo.
-Stabiliame kanale vis dar yra 1.17.1, todėl šiam vadovui lik dev kanale.
+Ši programinė įranga yra **dev** versija ir atsinaujina iš kanalo dev, kai įvedi `ota update`. Kanale stable yra 1.19.0.1. Norint pereiti prie jo, įvesk `ota branch stable`.
 
 ## Nustatymai {#settings}
 

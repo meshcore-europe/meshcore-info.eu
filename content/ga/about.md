@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6097329d'
-  seeded: '2026-12-18'
+  source_hash: '12801d33'
+  seeded: '2026-12-25'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 Is bogearraí saor in aisce é MeshCore do raidiónna beaga LoRa. Is teicníc raidió é LoRa
@@ -38,9 +38,9 @@ Sroicheann raidió LoRa amháin cúpla ciliméadar i mbaile, agus i bhfad níos 
 
 Ní le haon duine an mogalra. Is le duine éigin sa phobal gach nód agus gach athsheoltóir. Sroicheann an mogalra chomh fada agus a shroicheann a gcuid athsheoltóirí.
 
-## Na 3 chineál nóid {#roles}
+## Na cineálacha nód {#roles}
 
-Roghnaíonn tú cén cineál nóid atá ann nuair a chuireann tú na dochtearraí air. Is compánach é do chéad nód.
+Roghnaíonn tú cén cineál nóid a bheidh ann nuair a shuiteálann tú MeshCore air. Is compánach é do chéad nód. Seachas na 3 cinn thíos, tá nód braiteora ann freisin, a thomhaiseann rudaí: féach [cad chuige a n-úsáideann daoine é](#uses).
 
 **Compánach.** Do raidió féin. Nascann tú é leis an aip MeshCore ar do ghuthán nó ar do ríomhaire glúine trí Bluetooth nó USB; tá a scáileán agus a mhéarchlár féin ag cuid acu. San aip a léann agus a chlóscríobhann tú. Coinníonn an compánach do theagmhálaithe agus do chainéil, agus na teachtaireachtaí a tháinig nuair nach raibh an aip nasctha. Ní chuireann compánach teachtaireachtaí daoine eile ar aghaidh.
 
@@ -54,15 +54,23 @@ Tá eochair rúnda agus eochair phoiblí ag gach nód. Is í an eochair phoiblí
 
 Téann do chéad teachtaireacht chuig teagmhálaí amach mar *thuile*. Gach athsheoltóir a chloiseann í, cuireann sé ar aghaidh í uair amháin. Cuireann sé a ID gearr féin léi ar an mbealach. Tugann an freagra an liosta sin d'IDanna ar ais. Ón am sin ar aghaidh, leanann do theachtaireachtaí chuig an teagmhálaí sin an chonair a taifeadadh. Ní sheolann ach na hathsheoltóirí atá uirthi. Nuair a bhristear an chonair, seolann an aip tuile arís. Tá a chonair féin ag gach treo. Mar sin is féidir le do theachtaireachtaí agus leis na freagraí dul trí athsheoltóirí éagsúla.
 
-Deimhníonn an glacadóir gach teachtaireacht dhíreach. Le chéad teachtaireacht, taistealaíonn an deimhniú leis an gconair agus téann sé ar ais mar thuile. Ina dhiaidh sin, leanann sé an chonair ar ais. Ní mharcálann d'aip go bhfuil teachtaireacht tagtha ach nuair a shroicheann an deimhniú thú. Mar sin, b'fhéidir go bhfuil sí léite ag an duine eile agus d'aip fós ag fanacht. Sa chás sin, cailleadh an deimhniú, nó bhí an comhartha ar an mbealach ar ais rólag.
-
-Níl baint ag fógraí leis an ródú. Cuireann athsheoltóirí tuilte ar aghaidh agus leanann siad conairí
-gan fiú fógra amháin a chloisteáil. Ní dhéanann fógra, nó cód QR, ach thú a chur
-le teagmhálaithe duine éigin. Teastaíonn d'eochair phoiblí uathu chun teachtaireacht dhíreach a sheoladh chugat.
+Deimhníonn an faighteoir gach teachtaireacht dhíreach, agus marcálann d'aip ansin í mar sheachadta. Uaireanta ní chailltear ach an deimhniú ar an mbealach ar ais. Tá do theachtaireacht léite ag an duine eile cheana féin agus d'aip fós ag fanacht.
 
 Níl seoladh aonair ag teachtaireachtaí chuig cainéal, mar sin téann siad amach mar thuile i gcónaí. Ní dheimhníonn aon duine iad: ní fheiceann tú cé a fuair teachtaireacht, agus cailleann nód atá as raon í go deo. Ní choinníonn ach [freastalaí seomra](#roles) postálacha le haghaidh ar ball.
 
 Cuimhníonn athsheoltóirí ar an méid a chuir siad ar aghaidh le déanaí. Caitheann siad uathu cóipeanna a thagann arís ar bhealach eile. Is féidir le teachtaireacht dul trí suas le 64 athsheoltóir, nó 32 nuair a úsáideann an réamhshocrú IDanna 2 bheart.
+
+## Cé chomh fada a théann teachtaireacht {#reach}
+
+Is nóid iad breathnóirí a thuairiscíonn an méid a chloiseann siad do [meshcore-analyzer.eu](https://meshcore-analyzer.eu/). Léiríonn a dtuairiscí cé chomh fada a théann teachtaireachtaí i ndáiríre. Is ón 25 Nollaig 2026 na huimhreacha seo.
+
+Chuala na breathnóirí thart ar 590,000 paicéad éagsúil in 24 uair an chloig, ó 38 tír. Ar an gcainéal Public amháin, scríobh daoine 7,500 go 9,500 teachtaireacht in aghaidh an lae an tseachtain roimhe sin.
+
+Tá formhór na nasc gearr. Tá níos mó ná leath de na naisc idir 2 nód níos giorra ná 20 km, agus tá 9 as 10 níos giorra ná 100 km. Sroicheann an nasc is faide ón Ísiltír a oibríonn sa dá threo 149 km, isteach sa Ghearmáin.
+
+Tagann formhór na bpaicéad tar éis cúpla léim. Is céim amháin í léim ó athsheoltóir amháin go dtí an chéad cheann eile. Cloistear leath de na fógraí ar fad laistigh de 4 léim, agus 9 as 10 laistigh de 8.
+
+Mar sin sroicheann tú do bhaile féin agus do réigiún féin, agus uaireanta an tír béal dorais. Ní dhéanann tú comhrá leis an taobh eile den Eoraip, agus is d'aon ghnó é sin: coinníonn [réigiúin](/guides/settings/) teachtaireachtaí áitiúil, rud a fhágann am craolta ag na daoine in aice láimhe.
 
 ## Criptiú agus príobháideacht {#encryption}
 
@@ -82,7 +90,7 @@ Tá fógraí sínithe ach níl siad criptithe. Feiceann gach duine laistigh de r
 
 ## An banda 868 MHz san Eoraip {#band}
 
-San Eoraip, úsáideann MeshCore cuid bheag den bhanda 868 MHz atá ar fáil do chách gan cheadúnas. Tá a réamhshocrú raidió Eorpach, EU/UK (Narrow), ar 869.618 MHz ar chainéal 62.5 kHz. Tá sé sin laistigh den fhobhanda 869.40-869.65 MHz, a cheadaíonn suas le 500 mW e.r.p. Ní fhéadann gléas seoladh ansin ach ar feadh 10% den am ar a mhéad. Tá na sonraí agus na teorainneacha in aghaidh na tíre sa [chuid dhlíthiúil den treoir athsheoltóra](/repeater-guide/#legal).
+San Eoraip úsáideann MeshCore cuid bheag den bhanda 868 MHz, ar féidir le duine ar bith é a úsáid gan cheadúnas. Is éard is *réamhshocrú* ann tacar réidh de luachanna raidió. Úsáideann an ceann Eorpach, EU/UK (Narrow), 869.618 MHz le cainéal 62.5 kHz. Tá sé san fhobhanda 869.40-869.65 MHz, a cheadaíonn suas le 500 mW e.r.p. Ní féidir le gléas craoladh ann ach 10% den am ar a mhéad. Tá na sonraí agus na teorainneacha de réir tíre i [gcuid dhlíthiúil an treoraí athsheoltóra](/repeater-guide/#legal).
 
 Úsáideann gach duine i gceantar an réamhshocrú céanna, nó ní chloiseann a gcuid raidiónna a chéile. Úsáideann roinnt tíortha agus réigiún leagan eile: tá a fhios ag do [ghrúpa áitiúil](/community/) cén ceann.
 
@@ -140,12 +148,3 @@ na samplaí seo i mí na Samhna 2026.
   Úsáideann siad raidió gutha ar dtús agus MeshCore mar dhara ciseal don téacs.
 
 Níl a fhios ag aon duine an oibreoidh an mogalra in aice leat in éigeandáil.
-
-## Cá as a dtagann na sonraí {#data}
-
-Lorgaíonn an cuardach ar an leathanach [grúpaí áitiúla](/community/) áiteanna i gcóip de
-na liostaí saor in aisce d'áiteanna agus de chóid phoist ó [GeoNames](https://www.geonames.org/),
-faoin gceadúnas
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Tá an chóip ar
-an suíomh seo. Ní fhágann do chuardach do ghléas riamh, agus ní théann aon iarratas chuig
-GeoNames.

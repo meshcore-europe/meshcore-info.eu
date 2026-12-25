@@ -6,18 +6,14 @@ description: 'Mapes de MeshCore en directe, mapes de cobertura i analitzadors de
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6063c41f'
-  seeded: '2026-12-12'
+  source_hash: 'e0c67ce5'
+  seeded: '2026-12-25'
   fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
-  sections: ['6063c41f']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
+  sections: ['e0c67ce5']
+  blocks: ['e867bc5e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
-Un node apareix en aquests mapes quan el propietari el publica o quan
-l'escolta un *observador*: un node que reenvia per MQTT tot el que escolta. Per
-això cap mapa és complet. Els analitzadors mostren el trànsit que reben els seus
-observadors: paquets, rutes i activitat dels canals. Els missatges directes
-continuen xifrats, i per això cap analitzador en mostra el contingut.
+Un node apareix en aquests mapes quan el propietari el publica o quan el sent un *observador*: un node que informa per internet del que sent. Per això cap mapa no és complet. Els analitzadors mostren el trànsit que reben els seus observadors: paquets, rutes i activitat dels canals. Els missatges directes continuen xifrats, de manera que cap analitzador no mostra què hi diu.
 
 Cada node surt al mapa on l'ha posat el propietari, i aquesta posició pot
 ser errònia o estar desactualitzada. Un missatge per inundació (flood) viatja per

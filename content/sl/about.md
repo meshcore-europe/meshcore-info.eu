@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6097329d'
-  seeded: '2026-12-18'
+  source_hash: '12801d33'
+  seeded: '2026-12-25'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 MeshCore je brezplačna programska oprema za majhne radijske naprave LoRa. LoRa je radijska tehnika, ki z zelo malo energije pošilja majhne količine podatkov na velike razdalje. Radijski napravi z MeshCore pravimo *vozlišče*. Seznaniš ga z aplikacijo na telefonu ali prenosniku ali pa uporabiš njegov lasten zaslon in tipkovnico. Tako pošiljaš besedilo ljudem, ki so kilometre daleč. Vmes ni nobene bazne postaje, usmerjevalnika ali ponudnika.
@@ -58,9 +58,9 @@ sliši sporočilo, ga pošlje naprej, zato lahko sporočilo prečka celo regijo.
 Mreža ni nikogaršnja last. Vsako vozlišče in vsak repetitor je last nekoga iz
 skupnosti. Mreža seže tako daleč, kot sežejo njihovi repetitorji.
 
-## 3 vrste vozlišč {#roles}
+## Vrste vozlišč {#roles}
 
-Vrsto vozlišča izbereš, ko nanj naložiš vdelano programsko opremo. Tvoje prvo vozlišče je companion.
+Vrsto vozlišča izbereš, ko nanj namestiš MeshCore. Tvoje prvo vozlišče je companion. Poleg 3 spodaj obstaja še senzorsko vozlišče, ki meri različne stvari: poglej, [za kaj ga ljudje uporabljajo](#uses).
 
 **Spremljevalec.** Tvoj lastni radio. Z aplikacijo MeshCore na telefonu ali
 prenosniku ga povežeš prek povezave Bluetooth ali USB, nekateri pa imajo svoj zaslon in
@@ -92,15 +92,7 @@ zapisani poti in oddajajo le repetitorji na njej. Ko se pot prekine, aplikacija
 spet uporabi poplavljanje. Vsaka smer ima svojo pot, zato lahko tvoja sporočila
 in odgovori potujejo prek različnih repetitorjev.
 
-Prejemnik potrdi vsako neposredno sporočilo. Pri prvem sporočilu potrdilo potuje
-skupaj s potjo in se vrne s poplavljanjem. Pozneje se vrne po tej poti. Tvoja
-aplikacija označi sporočilo kot prispelo šele, ko potrdilo pride do tebe. Sogovornik
-ga je torej morda že prebral, tvoja aplikacija pa še čaka. V tem primeru
-se je potrdilo izgubilo ali pa je bil signal v povratni smeri prešibek.
-
-Najave pri usmerjanju nimajo nobene vloge. Repetitorji posredujejo poplavljanje in sledijo potem,
-čeprav niso slišali niti ene najave. Najava ali koda QR te le doda
-med stike druge osebe. Ta potrebuje tvoj javni ključ, da ti lahko pošlje neposredno sporočilo.
+Prejemnik potrdi vsako neposredno sporočilo in tvoja aplikacija ga nato označi kot dostavljeno. Včasih se na poti nazaj izgubi samo potrditev. Druga oseba je tvoje sporočilo že prebrala, tvoja aplikacija pa še čaka.
 
 Sporočila v kanal nimajo enega naslova, zato vedno potujejo s poplavljanjem. Nihče
 jih ne potrdi: ne vidiš, kdo je sporočilo prejel, vozlišče zunaj dosega pa ga
@@ -109,6 +101,18 @@ zamudi za vedno. Objave za pozneje hrani le [sobni strežnik](#roles).
 Repetitorji si zapomnijo, kaj so nedavno posredovali, in zavržejo kopije, ki
 ponovno prispejo po drugi poti. Sporočilo lahko prečka največ 64 repetitorjev oziroma 32, če prednastavitev uporablja 2-bajtne
 ID-je.
+
+## Kako daleč pride sporočilo {#reach}
+
+Opazovalci so vozlišča, ki strani [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) poročajo, kaj slišijo. Njihova poročila kažejo, kako daleč sporočila pridejo v praksi. Te številke so z dne 25. decembra 2026.
+
+Opazovalci so v 24 urah slišali približno 590.000 različnih paketov iz 38 držav. Samo v kanalu Public so ljudje teden prej pisali 7.500 do 9.500 sporočil na dan.
+
+Večina povezav je kratkih. Več kot polovica povezav med 2 vozliščema je krajših od 20 km, 9 od 10 pa je krajših od 100 km. Najdaljša povezava iz Nizozemske, ki deluje v obe smeri, sega 149 km daleč, vse do Nemčije.
+
+Večina paketov prispe po nekaj skokih. Skok je en korak od enega repetitorja do naslednjega. Polovico vseh najav je slišati v 4 skokih, 9 od 10 pa v 8.
+
+Tako dosežeš svoje mesto in svojo regijo, včasih pa tudi sosednjo državo. Z drugim koncem Evrope ne klepetaš in to je namerno: [regije](/guides/settings/) ohranjajo sporočila lokalna, zato ostane oddajni čas ljudem v bližini.
 
 ## Šifriranje in zasebnost {#encryption}
 
@@ -133,12 +137,7 @@ Oznanila so podpisana, niso pa šifrirana. Ime tvojega vozlišča in njegov polo
 
 ## Pas 868 MHz v Evropi {#band}
 
-V Evropi MeshCore uporablja majhen del pasu 868 MHz, ki ga sme vsak uporabljati
-brez licence. Njegova evropska radijska prednastavitev, EU/UK (Narrow), je na
-869.618 MHz na kanalu širine 62.5 kHz. To je znotraj podpasa 869.40-869.65 MHz,
-ki dovoljuje do 500 mW e.r.p. Naprava sme tam oddajati največ 10%
-časa. Podrobnosti in omejitve po državah najdeš v
-[pravnem razdelku vodnika za repetitorje](/repeater-guide/#legal).
+V Evropi MeshCore uporablja majhen del pasu 868 MHz, ki ga sme vsakdo uporabljati brez dovoljenja. *Prednastavitev* je pripravljen nabor radijskih vrednosti. Evropska, EU/UK (Narrow), uporablja 869.618 MHz s kanalom 62.5 kHz. Leži v podpasu 869.40-869.65 MHz, ki dovoljuje do 500 mW e.r.p. Naprava sme tam oddajati največ 10% časa. [Pravni del vodnika za repetitorje](/repeater-guide/#legal) navaja podrobnosti in omejitve po državah.
 
 Vsi na istem območju uporabljajo isto prednastavitev, sicer se njihovi radii med seboj ne
 slišijo. Nekatere države in regije uporabljajo različico: katero, ve tvoja
@@ -197,12 +196,3 @@ Nekatere oblasti gradijo ali preizkušajo rezervni sistem na osnovi MeshCore. Te
   Najprej uporabljajo govorne radijske zveze, MeshCore pa kot drugo plast za besedilo.
 
 Nihče ne ve, ali mreža v tvoji bližini deluje v sili.
-
-## Od kod so podatki {#data}
-
-Iskanje na strani [lokalne skupine](/community/) išče kraje v kopiji
-prostih seznamov krajev in poštnih številk iz [GeoNames](https://www.geonames.org/),
-ki so na voljo pod licenco
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Kopija je shranjena na
-tej spletni strani. Tvoje iskanje nikoli ne zapusti tvoje naprave in GeoNames ne prejme nobene
-zahteve.

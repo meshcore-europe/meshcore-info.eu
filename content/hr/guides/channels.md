@@ -6,19 +6,15 @@ description: 'MeshCore kanali koji se čuju u tvojoj državi, prema podacima iz 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6082f689'
-  seeded: '2026-11-02'
-  fields: {title: '9905513b', lead: '2ec9282c', description: '2eb1658c'}
-  sections: ['6082f689']
-  blocks: ['35d65281', 'dfcd0f46']
+  source_hash: 'fcde370a'
+  seeded: '2026-12-25'
+  fields: {title: '9905513b', lead: '2ec9282c', description: '1d0dcd37'}
+  sections: ['fcde370a']
+  blocks: ['35d65281', '5241f446']
 ---
 
 Kanal je grupni razgovor na mreži. Kanal čije ime počinje znakom # dobiva ključ
 iz tog imena. U aplikaciji MeshCore dodaj hashtag kanal i upiši njegovo ime,
 zajedno sa znakom #. Kanal Public već je postavljen.
 
-Popis u nastavku dolazi iz [MeshCore Analyzera](https://meshcore-analyzer.eu/).
-Analyzer dekodira kanale koje njegovi promatrači čuju diljem Europe. Promatrač je čvor
-koji preko MQTT-a prosljeđuje ono što čuje. Na popisu su samo kanali čiji ključ
-svatko može znati: #kanali i Public. Na stranici vidiš koliko je kanal aktivan,
-ali ne i njegove poruke.
+Popis u nastavku dolazi s [MeshCore Analyzer](https://meshcore-analyzer.eu/). On dekodira kanale koje njegovi observeri čuju diljem Europe. Observer je čvor koji preko interneta javlja što čuje. Navedeni su samo kanali čiji ključ može znati svatko: #kanali i Public. Stranica pokazuje koliko je kanal aktivan, a ne njegove poruke.

@@ -5,11 +5,11 @@ description: MeshCore ziņas nepienāk? Pārbaudi kontaktus abās pusēs, reģio
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b9c60bca'
-  seeded: '2026-12-13'
+  source_hash: '8c894a90'
+  seeded: '2026-12-25'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '9557c96c', 'bf9df677']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', '5e02c996', '2aac749f', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', 'f9cb8da3', '3526eddc', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 Šī lapa atbilst MeshCore programmaparatūrai 1.19.0. Vispirms pārbaudi, vai tavs
@@ -43,17 +43,9 @@ flood un atradīs jaunu maršrutu.
 
 ## Kanāla ziņa nepienāk {#channel}
 
-**Abiem jābūt vienam un tam pašam kanālam.** Kanāls ir nosaukums un atslēga.
-Hashtag kanālam, piemēram, `#nl`, atslēgu nosaka nosaukums, tāpēc vienāds
-nosaukums dod vienu un to pašu kanālu. Pārbaudi rakstību kopā ar `#`. Privātam
-kanālam abiem vajag vienu un to pašu atslēgu. Lapā
-[Atrodi kanālus](/guides/channels/) redzami tavā valstī dzirdētie kanāli kopā ar
-to atslēgām.
+**Pārbaudi, vai kanāls abos mezglos ir vienāds.** Kanāls ir nosaukums un atslēga. Tēmtura kanālam, piemēram, `#nl`, atslēga rodas no nosaukuma, tāpēc tas pats nosaukums dod to pašu kanālu. Pārbaudi rakstību, ieskaitot `#`. Privātam kanālam katram no abiem vajag to pašu atslēgu. [Atrod kanālus](/guides/channels/) rāda tavā valstī dzirdētos kanālus ar to atslēgām.
 
-**Tavas apkārtnes retranslatoriem ir kanāla reģions.** Kanāla ziņa vienmēr tiek
-sūtīta ar flood. Ja tai ir reģions, retranslators bez šī reģiona to tālāk
-nepārsūta, tāpat kā pirmo tiešo ziņu iepriekš. Ziņu bez reģiona retranslators
-pārsūta, ja vien tas tādas nebloķē.
+**Pārbaudi kanāla reģionu.** Kanāla ziņa vienmēr tiek sūtīta kā flood. Ja tai ir reģions, retranslators, kuram šī reģiona nav, to nepārsūta, tāpat kā pirmo tiešo ziņu iepriekš. Bez reģiona tā tiek cauri, ja vien retranslators šādas ziņas nebloķē.
 
 ## Tava ziņa netiek ārā {#reach}
 
@@ -76,14 +68,9 @@ par antenām, ko pārdod kā 868 MHz, lai gan tās paredzētas 915 MHz. Skaties
 [Izseko maršrutu](/support/reach-repeater/#ping), lai redzētu, kurš lēciens ir
 vājš.
 
-**Tavām ziņām nav reģiona.** Jaunam companion reģions nav iestatīts. Daudzos
-apgabalos retranslatori ziņu bez reģiona izmet uzreiz vai pēc noteikta lēcienu
-skaita. Tavs mezgls saņemto pēc reģiona nefiltrē, tāpēc tu citu ziņas joprojām
-lasi. Pajautā savai [vietējai grupai](/community/), kuru reģionu iestatīt.
+**Pārbaudi, vai tavām ziņām ir reģions.** Jaunam companion reģions nav iestatīts. Daudzviet retranslatori atmet ziņu bez reģiona, uzreiz vai pēc dažiem lēcieniem. Tavs mezgls saņemto pēc reģiona nefiltrē, tāpēc tu joprojām lasi citus. Pajautā savai [vietējai grupai](/community/), kuru reģionu iestatīt.
 
-**Tu iestatīji garākus ceļa hešus.** Retranslatori ar programmaparatūru 1.13 vai
-vecāku izmet ziņas, kuru ceļa hešs ir 2 vai 3 baiti. Lietotnes
-eksperimentālajos iestatījumos atgriez to uz 1 baitu un sūti vēlreiz.
+**Pārbaudi ceļa jaucējkoda izmēru.** Retranslatori ar programmaparatūru 1.13 vai vecāku atmet ziņas ar 2 vai 3 baitu ceļa jaucējkodu. Lietotnes eksperimentālajos iestatījumos iestati to atpakaļ uz 1 baitu un nosūti vēlreiz.
 
 **Lietotne Heltec V4 ierīcei rāda 10 dBm.** Tas ir pareizi, tāpēc nepalielini to:
 plates pastiprinātājs to pārvērš aptuveni 22 dBm.

@@ -5,11 +5,11 @@ description: Pievieno savu kopienu, ierīci vai projektu, pārskati tulkojumu va
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e52033e3'
-  seeded: '2026-12-13'
+  source_hash: '112aae38'
+  seeded: '2026-12-25'
   fields: {title: '97b0c61b', lead: '676d9d91', description: '3bd97cd2'}
-  sections: ['6e9d4b61', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
-  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
+  sections: ['6e9d4b61', '8f48f564', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
+  blocks: ['2f9dd6e8', '44167907', '2c974708', '889ecdf5', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
 ---
 
 Viss šīs vietnes saturs atrodas publiskā
@@ -21,6 +21,10 @@ pārbauda visas izmaiņas, pirms tās parādās vietnē.
 Nav GitHub konta? Pastāsti mums [Discord](https://discord.meshcore-info.eu/) par
 trūkstošu grupu, kļūdainu faktu vai tulkojumu, kas skan dīvaini. Tālāk par to
 parūpēsies kāds brīvprātīgais.
+
+## Kāpēc mēs to darām {#why}
+
+Mēs veidojam meshcore-info.eu un [meshcore-analyzer.eu](https://meshcore-analyzer.eu/), jo mums patīk tehnika: radio, antenas un tīkls, ko uzbūvē savām rokām. Un tāpēc, ka mesh tīkls, kas darbojas labi, palīdz ikvienam, kas to lieto. Kur daudz retranslatoru atrodas tuvu cits citam, tīkls turpina darboties, kad viens izkrīt. Tam vajadzīgi cilvēki, kas zina, kādus iestatījumus lieto kaimiņi, un kas var redzēt, ko dara viņu mezgls. Šī vietne to izskaidro, un analizators to parāda. Abi ir bez maksas, bez reklāmām, veikalu saitēm un izsekošanas.
 
 ## Pievieno savu kopienu {#community}
 

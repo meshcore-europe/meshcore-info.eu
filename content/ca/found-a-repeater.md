@@ -5,11 +5,11 @@ description: Has trobat una caixa petita amb una antena en un terrat, un pal o u
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '018ea943'
-  seeded: '2026-12-12'
+  source_hash: 'f368db5f'
+  seeded: '2026-12-25'
   fields: {title: '8633b4b9', lead: '12b404e8', description: 'a3b7646d'}
-  sections: ['e3b0c442', '6306b5b8', '2662151f', 'd0e9a95d']
-  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', '324858b3', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
+  sections: ['e3b0c442', '7a033bc9', '2662151f', 'd0e9a95d']
+  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', 'd3fcdf44', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
 ---
 
 ## Què fa la caixa {#what}
@@ -19,10 +19,7 @@ subscripció. Un repetidor rep aquests missatges curts i els reenvia. Arriba
 més lluny des d'un lloc alt, per això trobes aquestes caixes a teulades, pals
 i arbres. Uns voluntaris les instal·len i se n'ocupen.
 
-La caixa només reenvia missatges. No filma ni enregistra res, i
-funciona sense WiFi ni internet. A l'exterior pot funcionar amb la seva pròpia
-bateria i un petit panell solar. També pot funcionar amb un cable. Si en va un
-de la caixa al teu edifici, pregunta per a què serveix a la persona que se n'ocupa.
+La capsa només reenvia missatges i res més. No filma ni enregistra, i funciona sense Wi-Fi ni internet. A l'exterior pot funcionar amb la seva pròpia bateria i un petit panell solar. També es pot alimentar amb un cable. Si un cable va de la capsa al teu edifici, pregunta a la persona que cuida la capsa per a què serveix.
 
 La llei limita la potència del seu senyal de ràdio i el temps que pot emetre.
 La pàgina per als propietaris d'edificis

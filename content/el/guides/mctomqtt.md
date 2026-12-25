@@ -5,20 +5,14 @@ description: Τρέξε το meshcoretomqtt σε ένα Raspberry Pi ή σε ά�
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6ea21cd5'
-  seeded: '2026-12-13'
+  source_hash: 'a89b8e16'
+  seeded: '2026-12-25'
   fields: {title: 'fd2dd667', lead: 'fa0c29ce', description: 'ed719ece'}
-  sections: ['b9f2aee4', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
-  blocks: ['b9f2aee4', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
+  sections: ['cb668439', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
+  blocks: ['cb668439', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
 ---
 
-Ο αναμεταδότης είναι ένας κόμβος που προωθεί μηνύματα. Θέλεις η κίνησή του να φτάνει σε έναν MQTT
-broker: στον δικό σου για ένα dashboard ή μια βάση δεδομένων, ή στον broker του
-[MeshCore Analyzer](https://meshcore-analyzer.eu/). Ή ο αναμεταδότης σου δεν έχει
-δικό του Wi-Fi, αλλά δίπλα του υπάρχει ένα Raspberry Pi ή ένας server.
-Το [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), ένα εργαλείο της κοινότητας,
-είναι η γέφυρα: στέλνει την κίνηση από αυτόν τον υπολογιστή. Ο αναμεταδότης σου συνεχίζει
-να αναμεταδίδει, γιατί η γέφυρα διαβάζει μόνο όσα καταγράφει εκείνος μέσω USB.
+Ένας αναμεταδότης είναι ένας κόμβος που προωθεί μηνύματα. Μπορείς να στέλνεις ό,τι ακούει σε έναν MQTT broker, τον διακομιστή που το λαμβάνει: τον δικό σου, για έναν πίνακα ελέγχου ή μια βάση δεδομένων, ή αυτόν του [MeshCore Analyzer](https://meshcore-analyzer.eu/). Αυτό δουλεύει και όταν ο αναμεταδότης σου δεν έχει δικό του Wi-Fi, αλλά έχει δίπλα του ένα Raspberry Pi ή έναν διακομιστή. Το [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), ένα εργαλείο της κοινότητας, είναι η γέφυρα: στέλνει την κίνηση από εκείνον τον υπολογιστή. Ο αναμεταδότης σου συνεχίζει να αναμεταδίδει, επειδή η γέφυρα μόνο διαβάζει ό,τι καταγράφει αυτός μέσω USB.
 
 ## Τι χρειάζεσαι {#need}
 

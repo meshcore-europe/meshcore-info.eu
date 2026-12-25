@@ -5,11 +5,11 @@ description: 'Paruošk MeshCore ilgam elektros dingimui: įkrauk ir išbandyk ko
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd4600a45'
-  seeded: '2026-12-18'
+  source_hash: '4d7e9406'
+  seeded: '2026-12-25'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
+  sections: ['1aeff80d', 'c0199dfb', 'c0c904d3', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', '34a375cc', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 Kompanionas ir retransliatorius su baterija toliau perduoda žinutes, kai
@@ -50,14 +50,9 @@ priklauso nuo aplinkinių retransliatorių, jų baterijų ir srauto.
 Retransliatorius perduoda žinutes toliau visiems. Jei jis maitinamas iš
 elektros tinklo, dingus elektrai jis išsijungia. Kad jis veiktų toliau:
 
-- **Aprūpink jį baterija.** Planuok bent 5–7 dienas be saulės.
-  [Retransliatoriaus vadove](/repeater-guide/#power) rasi, kaip išmatuoti
-  apkrovą ir parinkti baterijos bei saulės skydelio dydį.
-- **Įjunk energijos taupymą.** Su `powersaving on` retransliatorius miega
-  tarp paketų.
-- **Pasirūpink laikrodžiu.** Retransliatorius be laikrodžio modulio
-  kaskart dingus elektrai praranda laiką. Komanda `clock sync` jį vėl
-  nustatysi iš telefono.
+- **Duok jam bateriją.** Planuok bent nuo 5 iki 7 dienų be saulės. [Retransliatorių vadovas](/repeater-guide/#power) rodo, kaip išmatuoti sąnaudas ir parinkti baterijos bei modulio dydį.
+- **Įjunk energijos taupymą.** `powersaving on` leidžia retransliatoriui miegoti tarp paketų.
+- **Palaikyk teisingą laikrodį.** Retransliatorius be laikrodžio modulio praranda laiką po kiekvieno elektros dingimo. `clock sync` iš tavo telefono nustato jį iš naujo.
 
 ## Kai elektros nėra {#during}
 

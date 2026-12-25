@@ -5,11 +5,11 @@ description: Fe ddest ti o hyd i flwch bach gydag antena ar do, ar bolyn neu mew
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '018ea943'
-  seeded: '2026-12-13'
+  source_hash: 'f368db5f'
+  seeded: '2026-12-25'
   fields: {title: '8633b4b9', lead: '12b404e8', description: 'a3b7646d'}
-  sections: ['e3b0c442', '6306b5b8', '2662151f', 'd0e9a95d']
-  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', '324858b3', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
+  sections: ['e3b0c442', '7a033bc9', '2662151f', 'd0e9a95d']
+  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', 'd3fcdf44', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
 ---
 
 ## Beth mae'r blwch yn ei wneud {#what}
@@ -20,11 +20,7 @@ ymlaen. Mae'n cyrraedd ymhellach o le uchel, felly fe weli di'r blychau hyn
 ar doeau, ar bolion ac mewn coed. Gwirfoddolwyr sy'n eu gosod ac yn gofalu
 amdanyn nhw.
 
-Pasio negeseuon ymlaen yw'r unig beth mae'r blwch yn ei wneud. Dydy e ddim yn
-ffilmio nac yn recordio, ac mae'n gweithio heb Wi-Fi na rhyngrwyd. Yn yr awyr
-agored, gall redeg ar ei fatri ei hun a phanel solar bach. Gall hefyd redeg ar
-gebl. Os oes cebl yn rhedeg o'r blwch i mewn i dy adeilad, gofynna i'r person
-sy'n gofalu am y blwch beth yw ei bwrpas.
+Dim ond anfon negeseuon ymlaen mae'r blwch, a dim byd arall. Dydy e ddim yn ffilmio nac yn recordio, ac mae'n gweithio heb Wi-Fi na'r rhyngrwyd. Yn yr awyr agored gall redeg ar ei fatri ei hun a phanel solar bach. Gall hefyd gael ei bweru drwy gebl. Os oes cebl yn mynd o'r blwch i dy adeilad, gofynna i'r person sy'n gofalu am y blwch beth yw ei bwrpas.
 
 Mae'r gyfraith yn cyfyngu ar ba mor gryf y gall ei signal radio fod, ac am faint
 o'r amser y gall anfon. Mae'r dudalen ar gyfer perchennog adeilad

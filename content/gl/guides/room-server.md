@@ -5,11 +5,11 @@ description: 'Configura un servidor de sala de MeshCore: instala o firmware, axu
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e6b089dc'
-  seeded: '2026-12-13'
+  source_hash: '1a336daa'
+  seeded: '2026-12-25'
   fields: {title: 'f009824a', lead: 'fee6ea65', description: '64bad31d'}
-  sections: ['e445de0c', 'd5a2ba81', 'a2cac539', 'd9f101ec', 'a7e43b6c', '90136e6c']
-  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '7e664843', '8d420aad', '5af18a4f', 'e0312c5c', 'ed7ec5eb', 'ab1e7d03', 'adc42fbc', 'e239d5d7', '3ecc7110', '99c60406', '65274640', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
+  sections: ['e445de0c', '7d2b6306', 'a2cac539', '78f9240f', 'a7e43b6c', '90136e6c']
+  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '1a58570e', '8d420aad', '5af18a4f', 'e0312c5c', 'ed7ec5eb', 'e8cd46fa', 'adc42fbc', 'e239d5d7', '3ecc7110', '99c60406', '65274640', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
 ---
 
 Esta páxina segue o firmware 1.19.0 de MeshCore.
@@ -21,12 +21,9 @@ reunións.
 
 ## Que debes saber antes {#limits}
 
-- **Só garda as publicacións na memoria.** Un reinicio ou un corte de luz
-  bórraas. Conéctao a unha alimentación estable.
-- **Non repite mensaxes.** Para iso, pon un [repetidor](/repeater-guide/)
-  noutra placa.
-- **Unha publicación ten como máximo 151 bytes**, algo menos ca unha mensaxe
-  de texto.
+- **Só garda as publicacións na memoria.** Un reinicio ou un corte de corrente bórraas. Dálle unha alimentación estable.
+- **Por defecto non repite.** Para iso, pon un [repetidor](/repeater-guide/) nunha placa á parte.
+- **Unha publicación admite ata 151 bytes**, un pouco menos ca unha mensaxe de texto.
 
 ## 1. Instala o firmware {#flash}
 
@@ -40,8 +37,7 @@ Pi Pico W, unha pequena placa con microcontrolador.
 
 ## 2. Configúrao por USB {#setup}
 
-Deixa a placa conectada co cable USB. Abre a [consola serie](/firmware/console/)
-en Chrome ou Edge e escribe estes comandos:
+Deixa a placa conectada ao cable USB. Abre a [consola serie](/firmware/console/) en Chrome, Edge ou Opera e escribe estes comandos:
 
 | Que | Comando |
 | --- | --- |

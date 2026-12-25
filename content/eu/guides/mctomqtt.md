@@ -5,14 +5,14 @@ description: Exekutatu meshcoretomqtt Raspberry Pi batean edo beste ordenagailu 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6ea21cd5'
-  seeded: '2026-12-13'
+  source_hash: 'a89b8e16'
+  seeded: '2026-12-25'
   fields: {title: 'fd2dd667', lead: 'fa0c29ce', description: 'ed719ece'}
-  sections: ['b9f2aee4', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
-  blocks: ['b9f2aee4', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
+  sections: ['cb668439', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
+  blocks: ['cb668439', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
 ---
 
-Errepikagailua mezuak aurrera bidaltzen dituen nodoa da. Haren trafikoa MQTT broker batean izan nahi duzu: zurean, aginte-panel edo datu-base baterako, edo [MeshCore Analyzer](https://meshcore-analyzer.eu/)-enean. Edo zure errepikagailuak ez du Wi-Fi propiorik, baina ondoan Raspberry Pi bat edo zerbitzari bat dago. [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt) komunitateko tresna bat da, eta hura da zubia: ordenagailu horretatik bidaltzen du trafikoa. Zure errepikagailuak errepikatzen jarraitzen du, zubiak errepikagailuak USB bidez erregistratzen duena baino ez baitu irakurtzen.
+Errepikagailu bat mezuak birbidaltzen dituen nodo bat da. Entzuten duena MQTT broker batera bidal dezakezu, hau da, hori jasotzen duen zerbitzarira: zurera, aginte-panel edo datu-base baterako, edo [MeshCore Analyzer](https://meshcore-analyzer.eu/) tresnarenera. Horrek zure errepikagailuak Wi-Fi propiorik ez duenean ere balio du, ondoan Raspberry Pi bat edo zerbitzari bat badu. [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), komunitatearen tresna bat, zubia da: trafikoa ordenagailu horretatik bidaltzen du. Zure errepikagailuak errepikatzen jarraitzen du, zubiak USB bidez idazten duena irakurri besterik ez duelako egiten.
 
 ## Zer behar duzun {#need}
 

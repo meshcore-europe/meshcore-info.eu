@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6097329d'
-  seeded: '2026-12-18'
+  source_hash: '12801d33'
+  seeded: '2026-12-25'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 MeshCore é software libre para pequenas radios LoRa. LoRa é unha técnica de radio
@@ -63,9 +63,9 @@ repetidor escoita unha mensaxe, envíaa de novo, e así a mensaxe pode cruzar to
 A malla non ten dono. Cada nodo e cada repetidor pertence a alguén da
 comunidade. A malla chega ata onde chegan os seus repetidores.
 
-## Os 3 tipos de nodo {#roles}
+## Os tipos de nodo {#roles}
 
-Escolles que tipo de nodo é cando lle instalas o firmware. O teu primeiro nodo é un companion.
+Escolles que tipo de nodo vai ser cando instalas MeshCore nel. O teu primeiro nodo é un companion. Ademais dos 3 de abaixo hai tamén un nodo sensor, que mide cousas: mira [para que o usa a xente](#uses).
 
 **Compañeiro.** A túa propia radio. Conéctala á aplicación MeshCore do teu móbil ou
 portátil por Bluetooth ou USB; algunhas teñen pantalla e teclado propios. Na aplicación
@@ -97,19 +97,23 @@ seguen a ruta gardada, e só emiten os repetidores que hai nela. Cando a ruta
 se rompe, a aplicación volve enviar por inundación. Cada sentido ten a súa propia ruta, así que
 as túas mensaxes e as respostas poden pasar por repetidores distintos.
 
-O receptor confirma cada mensaxe directa. Na primeira mensaxe, a
-confirmación viaxa coa ruta e volve por inundación. Despois, segue
-a ruta de volta. A túa aplicación só marca unha mensaxe como chegada cando
-recibes a confirmación. Por iso, a outra persoa pode que xa a lese mentres a túa aplicación
-aínda agarda. Nese caso perdeuse a confirmación, ou o sinal de volta era demasiado débil.
-
-Os anuncios non interveñen no enrutamento. Os repetidores reenvían as inundacións e seguen as rutas
-sen ter oído nin un só anuncio. Un anuncio, ou un código QR, só te engade
-aos contactos de alguén. Esa persoa necesita a túa chave pública para enviarche unha mensaxe directa.
+O destinatario confirma cada mensaxe directa, e a túa app márcaa entón como entregada. Ás veces só se perde a confirmación no camiño de volta. A outra persoa xa leu a túa mensaxe mentres a túa app aínda agarda.
 
 As mensaxes a unha canle non teñen un único destinatario, así que sempre saen por inundación. Ninguén as confirma: non ves quen a recibiu, e un nodo fóra de alcance pérdea para sempre. Só un [servidor de sala](#roles) garda as publicacións para máis tarde.
 
 Os repetidores lembran o que reenviaron hai pouco e descartan as copias que volven chegar por outra ruta. Unha mensaxe pode cruzar ata 64 repetidores, ou 32 se o preset usa IDs de 2 bytes.
+
+## Ata onde chega unha mensaxe {#reach}
+
+Os observadores son nodos que informan do que escoitan a [meshcore-analyzer.eu](https://meshcore-analyzer.eu/). Os seus informes amosan ata onde chegan as mensaxes na práctica. Estas cifras son do 25 de decembro de 2026.
+
+Os observadores escoitaron uns 590.000 paquetes distintos en 24 horas, de 38 países. Só na canle Public, a xente escribiu entre 7.500 e 9.500 mensaxes ao día durante a semana anterior.
+
+A maioría dos enlaces son curtos. Máis da metade dos enlaces entre 2 nodos miden menos de 20 km, e 9 de cada 10 miden menos de 100 km. O enlace máis longo desde os Países Baixos que funciona nos dous sentidos chega a 149 km, ata Alemaña.
+
+A maioría dos paquetes chegan despois duns poucos saltos. Un salto é un paso dun repetidor ao seguinte. A metade de todos os anuncios escóitanse dentro de 4 saltos, e 9 de cada 10 dentro de 8.
+
+Así chegas á túa cidade e á túa rexión, e ás veces ao país do lado. Non falas co outro extremo de Europa, e iso é á mantenta: as [rexións](/guides/settings/) manteñen as mensaxes locais, o que deixa tempo de emisión para a xente de preto.
 
 ## Cifrado e privacidade {#encryption}
 
@@ -134,13 +138,7 @@ que queres.
 
 ## A banda de 868 MHz en Europa {#band}
 
-En Europa, MeshCore usa unha pequena parte da banda de 868 MHz que calquera pode usar
-sen licenza. A súa predefinición de radio europea, EU/UK (Narrow), está en
-869.618 MHz, nunha canle de 62.5 kHz. Iso queda dentro da subbanda de 869.40-869.65 MHz,
-que permite ata 500 mW e.r.p. Un dispositivo pode emitir nela como máximo o 10%
-do tempo. A
-[sección legal da guía de repetidores](/repeater-guide/#legal) ten os detalles
-e os límites de cada país.
+En Europa, MeshCore usa unha pequena parte da banda de 868 MHz, que calquera pode usar sen licenza. Un *preset* é un conxunto de valores de radio xa preparado. O europeo, EU/UK (Narrow), usa 869.618 MHz cunha canle de 62.5 kHz. Está na subbanda 869.40-869.65 MHz, que permite ata 500 mW e.r.p. Alí un dispositivo pode transmitir como máximo o 10% do tempo. A [parte legal da guía de repetidores](/repeater-guide/#legal) dá os detalles e os límites por país.
 
 Todas as persoas dunha zona usan a mesma predefinición porque, se non, as súas radios non se poden escoitar
 entre si. Algúns países e rexións usan unha variante: o teu
@@ -200,12 +198,3 @@ estes exemplos en novembro de 2026.
   Usan a radio de voz en primeiro lugar e MeshCore como segunda capa para o texto.
 
 Ninguén sabe se a malla preto de ti funciona nunha emerxencia.
-
-## De onde veñen os datos {#data}
-
-A busca da páxina de [grupos locais](/community/) busca os lugares nunha copia
-das listas libres de lugares e códigos postais de [GeoNames](https://www.geonames.org/),
-coa licenza
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). A copia está neste
-sitio. A túa busca nunca sae do teu dispositivo, e non vai ningunha petición a
-GeoNames.

@@ -5,11 +5,11 @@ description: X'jaħżen meshcore-info.eu dwarek, x'jitlob minn servers oħra u x
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '418650f5'
-  seeded: '2026-12-13'
+  source_hash: 'e9508233'
+  seeded: '2026-12-25'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '56802ec6', '98256f33', 'be4643ed', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', '363d1082', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '02f1fe2f', '875afc9c', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## X'ma jagħmilx dan is-sit {#not}
@@ -41,11 +41,7 @@ Biex tneħħiha, ħassar id-data tas-sit mill-browser tiegħek.
 
 ## X'jitlob is-sit minn servers oħra {#requests}
 
-Il-paġna ewlenija u l-paġna Network juru numri live minn
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu). Dan is-server iħaddmu l-istess grupp ta'
-voluntiera. Il-paġna Find channels titlob lil dak is-server il-kanali tal-pajjiż li tagħżel.
-Kull talba ġġorr l-indirizz IP tiegħek u l-isem u l-verżjoni tal-browser tiegħek (il-user agent).
-F'Find channels, iġġorr ukoll il-pajjiż li għażilt. L-ebda paġna oħra ma tikkuntattja server ieħor.
+Il-paġna ewlenija u l-paġna In-netwerk juru numri live minn [meshcore-analyzer.eu](https://meshcore-analyzer.eu), immexxi mill-istess grupp ta' voluntiera. Ftit paġni oħra, bħal Ibda, juru linja waħda b'dawk in-numri taħt it-titlu. Il-paġna Sib il-kanali titlob lil dak is-server il-kanali tal-pajjiż li tagħżel. Kull talba ġġorr l-indirizz IP tiegħek, l-isem u l-verżjoni tal-browser tiegħek (user agent) u, fuq Sib il-kanali, il-pajjiż magħżul. Paġna mingħajr dawk in-numri ma tikkuntattja l-ebda server ieħor.
 
 ## X'jara l-host tagħna {#host}
 
@@ -61,6 +57,10 @@ Il-flasher iġib il-fajl tal-firmware għall-board tiegħek permezz ta' dan is-s
 MeshCore fuq GitHub. GitHub jara l-host tagħna, mhux lilek.
 
 Il-voluntiera li jħaddmu dan is-sit ma jixegħlux il-web analytics ta' Cloudflare u m'għandhom l-ebda aċċess għal-logs ta' viżitaturi individwali.
+
+## Minn fejn tiġi d-dejta {#data}
+
+It-tfittxija fil-paġna tal-[gruppi lokali](/community/) tfittex postijiet f'kopja tal-listi ħielsa ta' postijiet u kodiċijiet postali ta' [GeoNames](https://www.geonames.org/), liċenzjati taħt [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Il-kopja tinsab fuq dan is-sit. It-tfittxija tiegħek qatt ma titlaq mill-apparat tiegħek u l-ebda talba ma tmur għand GeoNames.
 
 ## Links għal siti oħra {#links}
 

@@ -647,6 +647,12 @@
     "_seeded": "2026-11-02",
     "_source": "2890ece6"
   },
+  "home_live_nodes": {
+    "value": "nod wedi'u clywed yn y 7 diwrnod diwethaf",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "0e5d5395"
+  },
   "home_live_source": {
     "value": "Ffigurau o meshcore-analyzer.eu",
     "_ai": true,
@@ -3671,6 +3677,12 @@
     "_seeded": "2026-12-18",
     "_source": "6931289c"
   },
+  "project.meshcore-crypto-guide.desc": {
+    "value": "Sut mae MeshCore yn amgryptio negeseuon preifat, sianeli a mewngofnodi i ailadroddyddion, i bobl sy'n adeiladu offer: strwythur y pecyn, yr allweddi ac enghreifftiau Python. Ysgrifennwyd ym mis Ionawr 2026 ar gyfer cadarnwedd y cyfnod hwnnw, felly gwiria'r manylion yn erbyn y cod ffynhonnell presennol.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "183be08c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Catalog o ecosystem MeshCore: rhwydweithiau rhanbarthol gyda'u gosodiadau radio, dyfeisiau, adeiladau cadarnwedd a meddalwedd. Mae ganddo hefyd gasys i'w hargraffu 3D a rhestr o orchmynion ailadroddydd.",
     "_ai": true,
@@ -5112,10 +5124,10 @@
     "_source": "fc015cac"
   },
   "cmd_erase_desc": {
-    "value": "Mae'n dileu system ffeiliau'r nod, gan gynnwys ei osodiadau a'i hunaniaeth, dros y cysylltiad cyfresol yn unig. Defnyddia hwn i ailosod i osodiadau'r ffatri, oherwydd ni elli di ei ddadwneud.",
+    "value": "Yn dileu storfa'r nod, gan gynnwys y gosodiadau a'r hunaniaeth. Dim ond dros USB mae'n gweithio. Defnyddia fe i ailosod i osodiadau'r ffatri, gan nad oes modd ei ddadwneud.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25",
+    "_source": "12a7bc44"
   },
   "cmd_room_post_desc": {
     "value": "Mae'n postio neges yn yr ystafell yn enw'r gweinydd ystafell ei hun. Mae pawb yn yr ystafell yn ei derbyn fel unrhyw bost arall.",
@@ -7926,10 +7938,10 @@
     "_source": "e8dc9deb"
   },
   "booklet_a_cost": {
-    "value": "I ddechrau, y cyfan sydd ei angen arnat ti yw cydymaith (enw MeshCore ar rôl y radio ym mhen derbyn y neges). Gelli di gael un o 15 ewro, ac mae un da fel arfer yn costio tua 40. Does dim costau parhaus fel tanysgrifiad, a does dim rhaid i ti gofrestru.",
+    "value": "I ddechrau, mae companion yn ddigon: y radio bach rwyt ti'n anfon dy negeseuon ohono. Mae un ar gael o 15 ewro, ac mae un da yn costio 25 i 60. Does dim costau parhaus, fel tanysgrifiad, a does dim rhaid i ti gofrestru.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25",
+    "_source": "6b495f26"
   },
   "booklet_q_join": {
     "value": "Sut ydw i'n ymuno?",
@@ -8052,10 +8064,10 @@
     "_source": "6e8065fb"
   },
   "booklet_about": {
-    "value": "Mae meshcore-info.eu yn esbonio MeshCore ar gyfer Ewrop, mewn 33 iaith: y gosodiadau, y canllawiau a'r offer y mae'r rhwyllau lleol yn eu rhannu. Gwirfoddolwyr sy'n cynnal y wefan, ac mae croeso i help.",
+    "value": "Mae meshcore-info.eu yn esbonio MeshCore ar gyfer Ewrop, mewn 34 iaith: y gosodiadau, y canllawiau a'r offer mae rhwydweithiau mesh lleol yn eu rhannu. Gwirfoddolwyr sy'n cynnal y wefan ac mae croeso i bob cymorth.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25",
+    "_source": "045421f9"
   },
   "meetings_strip_title": {
     "value": "Yr 8 wythnos nesaf",
@@ -8243,6 +8255,12 @@
     "_seeded": "2026-11-04",
     "_source": "8406d032"
   },
+  "meetings_all_count": {
+    "value": "Pob un o'r {n} cyfarfod",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "b3506401"
+  },
   "meetings_next": {
     "value": "Y cyfarfod nesaf",
     "_ai": true,
@@ -8388,10 +8406,22 @@
     "_source": "65a782e4"
   },
   "meetings_add_open": {
-    "value": "Gall unrhyw un ymuno â'r cyfarfod hwn, heb wahoddiad.",
+    "value": "Gall unrhyw un ddod i'r cyfarfod hwn, heb wahoddiad. Mae cofrestru ymlaen llaw yn iawn hefyd.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25",
+    "_source": "7b3e4133"
+  },
+  "meetings_add_signup": {
+    "value": "Tudalen gofrestru, os oes rhaid cofrestru yn gyntaf",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "bac7994f"
+  },
+  "meetings_signup": {
+    "value": "Cofrestra yn gyntaf",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "ecf5bcda"
   },
   "meetings_add_open_form": {
     "value": "Agor y ffurflen ar GitHub",
@@ -8434,6 +8464,12 @@
     "_ai": true,
     "_seeded": "2026-11-04",
     "_source": "6d65a445"
+  },
+  "meetings_add_need_signup": {
+    "value": "Ychwanega'r ddolen lawn i'r dudalen gofrestru, gan ddechrau gyda https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "5df0395c"
   },
   "meetings_add_need_open": {
     "value": "Dim ond cyfarfodydd y gall unrhyw un ymuno â nhw rydyn ni'n eu rhestru.",
@@ -8634,10 +8670,16 @@
     "_source": "e6c93768"
   },
   "home_near_settings_lead": {
-    "value": "Mae gan bob ardal isod ei gosodiadau radio ei hun. Dewisa dy un di.",
+    "value": "Mae gan bob ardal ei gosodiadau radio ei hun. Dewisa dy rai di.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25",
+    "_source": "18bd5f86"
+  },
+  "home_near_meetings_count": {
+    "value": "{n} ar y gweill",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "cca28cca"
   },
   "home_near_settings_all": {
     "value": "Gosodiadau a argymhellir",

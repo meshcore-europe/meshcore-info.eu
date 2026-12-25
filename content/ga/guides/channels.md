@@ -6,15 +6,14 @@ description: 'Na cainéil MeshCore a chloistear i do thír, ón MeshCore Analyze
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6082f689'
-  seeded: '2026-11-02'
-  fields: {title: '9905513b', lead: '2ec9282c', description: '2eb1658c'}
-  sections: ['6082f689']
-  blocks: ['35d65281', 'dfcd0f46']
+  source_hash: 'fcde370a'
+  seeded: '2026-12-25'
+  fields: {title: '9905513b', lead: '2ec9282c', description: '1d0dcd37'}
+  sections: ['fcde370a']
+  blocks: ['35d65281', '5241f446']
 ---
 
 Is comhrá grúpa ar an mesh é cainéal. Má thosaíonn ainm cainéil le #, tagann a eochair ón ainm sin.
 San aip MeshCore, cuir cainéal hashtag leis agus clóscríobh a ainm, an # san áireamh. Tá an cainéal Public socraithe cheana féin.
 
-Tagann an liosta thíos ón [MeshCore Analyzer](https://meshcore-analyzer.eu/).
-Díchódaíonn sé na cainéil a chloiseann a chuid breathnóirí ar fud na hEorpa. Is éard is breathnóir ann ná nód a chuireann an méid a chloiseann sé ar aghaidh thar MQTT. Ní liostaítear ach cainéil ar féidir le duine ar bith a n-eochair a fháil amach: na #channels agus Public. Taispeánann an leathanach cé chomh gníomhach is atá cainéal, ach ní thaispeánann sé a chuid teachtaireachtaí.
+Tagann an liosta thíos ón [MeshCore Analyzer](https://meshcore-analyzer.eu/). Díchódaíonn sé na cainéil a chloiseann a bhreathnóirí ar fud na hEorpa. Is éard is breathnóir ann nód a thuairiscíonn an méid a chloiseann sé thar an idirlíon. Ní liostaítear ach cainéil ar féidir le duine ar bith a n-eochair a bheith ar eolas aige: #cainéil agus Public. Taispeánann an leathanach cé chomh gníomhach is atá cainéal, ní a theachtaireachtaí.

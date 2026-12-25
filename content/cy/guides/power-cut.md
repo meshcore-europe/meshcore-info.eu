@@ -5,11 +5,11 @@ description: 'Paratoa MeshCore ar gyfer toriad pŵer hir: gwefra a phrofa dy gyd
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd4600a45'
-  seeded: '2026-12-18'
+  source_hash: '4d7e9406'
+  seeded: '2026-12-25'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
+  sections: ['1aeff80d', 'c0199dfb', 'c0c904d3', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', '34a375cc', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 Mae cydymaith ac ailadroddydd ar fatri yn dal i drosglwyddo negeseuon pan fydd y
@@ -49,13 +49,9 @@ dibynnu ar yr ailadroddwyr o dy gwmpas, eu batris a'r traffig.
 Mae ailadroddydd yn trosglwyddo negeseuon ymlaen i bawb. Ar y prif gyflenwad,
 mae'n stopio pan fydd y trydan yn torri. I'w gadw ar waith:
 
-- **Rho fatri iddo.** Cynllunia ar gyfer o leiaf 5 i 7 diwrnod heb haul. Mae'r
-  [canllaw ailadroddydd](/repeater-guide/#power) yn dangos sut i fesur y llwyth
-  a dewis maint y batri a'r panel.
-- **Tro'r modd arbed pŵer ymlaen.** Mae `powersaving on` yn gadael i'r ailadroddydd
-  gysgu rhwng pecynnau.
-- **Gwna'n siŵr bod y cloc yn goroesi.** Mae ailadroddydd heb fodiwl cloc yn colli'r amser
-  gyda phob toriad pŵer. Rwyt ti'n ei osod eto gyda `clock sync` o dy ffôn.
+- **Rho fatri iddo.** Cynllunia ar gyfer o leiaf 5 i 7 diwrnod heb haul. Mae'r [canllaw ailadroddyddion](/repeater-guide/#power) yn dangos sut i fesur y defnydd a dewis maint y batri a'r panel.
+- **Tro'r arbed ynni ymlaen.** Mae `powersaving on` yn gadael i'r ailadroddydd gysgu rhwng pecynnau.
+- **Cadwa'r cloc yn gywir.** Mae ailadroddydd heb fodiwl cloc yn colli'r amser bob tro mae'r pŵer yn torri. Mae `clock sync` o dy ffôn yn ei osod eto.
 
 ## Tra bo'r trydan i ffwrdd {#during}
 

@@ -5,11 +5,11 @@ description: 'Riicht e MeshCore Room Server an: flash en, setz säi Preset, säi
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e6b089dc'
-  seeded: '2026-12-13'
+  source_hash: '1a336daa'
+  seeded: '2026-12-25'
   fields: {title: 'f009824a', lead: 'fee6ea65', description: '64bad31d'}
-  sections: ['e445de0c', 'd5a2ba81', 'a2cac539', 'd9f101ec', 'a7e43b6c', '90136e6c']
-  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '7e664843', '8d420aad', '5af18a4f', 'e0312c5c', 'ed7ec5eb', 'ab1e7d03', 'adc42fbc', 'e239d5d7', '3ecc7110', '99c60406', '65274640', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
+  sections: ['e445de0c', '7d2b6306', 'a2cac539', '78f9240f', 'a7e43b6c', '90136e6c']
+  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '1a58570e', '8d420aad', '5af18a4f', 'e0312c5c', 'ed7ec5eb', 'e8cd46fa', 'adc42fbc', 'e239d5d7', '3ecc7110', '99c60406', '65274640', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
 ---
 
 Dës Säit baséiert op der MeshCore Firmware 1.19.0.
@@ -21,11 +21,9 @@ a Notize vu Versammlungen.
 
 ## Wat s du als éischt wësse solls {#limits}
 
-- **Hie behält d'Posts nëmmen am Aarbechtsspäicher.** En Neistart oder e Stroumausfall
-  läscht se. Schléiss en un eng stabil Stroumversuergung un.
-- **Hie widderhëlt näischt.** Dofir setz e [Repeater](/repeater-guide/) op e
-  separat Board.
-- **E Post huet bis zu 151 Bytes**, e bësse manner wéi eng SMS.
+- **E späichert d'Posts nëmmen am Aarbechtsspäicher.** En Neistart oder e Stroumausfall läscht se. Gëff em eng stabil Stroumversuergung.
+- **Standardméisseg repetéiert en net.** Dofir setz e [Repeater](/repeater-guide/) op en eegent Board.
+- **E Post huet Plaz fir bis zu 151 Bytes**, e bësse manner wéi en Textmessage.
 
 ## 1. Flashen {#flash}
 
@@ -39,8 +37,7 @@ Mikrocontroller-Board.
 
 ## 2. Iwwer USB ariichten {#setup}
 
-Looss d'Board um USB-Kabel. Maach d'[serial Konsol](/firmware/console/)
-a Chrome oder Edge op, an tipp dës Befeeler:
+Looss d'Board um USB-Kabel. Maach d'[Seriell Konsol](/firmware/console/) a Chrome, Edge oder Opera op an tipp dës Kommandoen:
 
 | Wat | Befeel |
 | --- | --- |

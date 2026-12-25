@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e4e0e0b8'
+  source_hash: '33e23dbb'
   seeded: '2026-12-25'
   fields: {title: '1305821e', lead: '36919c1d', description: '65340232'}
-  sections: ['e3b0c442', 'f957f451', '8fecb0a2', 'a3664b44', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
-  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', 'd07f399c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
+  sections: ['e3b0c442', 'f957f451', '8fecb0a2', '4a5c9169', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
+  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', '7b037f6c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
 ---
 
 ## Posters {#posters}
@@ -49,17 +49,17 @@ Kopiearje dizze tekst foar in klubblêd, in nijsbrief of de pleatslike krante.
 Folje de dielen tusken heakjes yn, meitsje him koarter as dat nedich is, en
 neam meshcore-info.eu as boarne.
 
-> **Berjochten fia de radio, sûnder ynternet**
+> **Berjochten oer de radio, sûnder ynternet**
 >
-> Yn [dyn plak] stjoere minsken elkoar tekstberjochten mei lytse radio's,
+> Yn [dyn plak] stjoere minsken inoar tekstberjochten mei lytse radio's,
 > sûnder ynternet of abonnemint. It netwurk hjit MeshCore.
-> Elke radio jout in berjocht troch oan de folgjende, fan dak nei dak. Sa kin
-> it in protte kilometers fier komme. In protte fan dizze radio's rinne op
-> sinnepanielen en batterijen. Sa kin it netwurk trochwurkje as it mobile
-> netwurk plat leit. Elkenien kin meidwaan mei in lytse radio fan sa'n 15
-> oant 40 euro en in fergese app op har tillefoan. [Namme fan dyn groep] helpt
-> dy op gong en komt gear [wannear en wêr]. Mear oer MeshCore, yn 34 talen,
-> stiet op meshcore-info.eu.
+> Elke radio jout in berjocht troch oan de folgjende, fan dak nei dak, sadat it
+> in soad kilometers ôflizze kin. In protte fan dizze radio's rinne op sinnepanielen en
+> batterijen, sadat it netwurk trochwurkje kin as it mobile netwurk
+> útfalt. Elkenien kin meidwaan mei in lytse radio, fan 15 euro ôf, en in fergese
+> app op de tillefoan. [Namme fan dyn groep] helpt dy op wei en
+> komt byinoar [wannear en wêr]. Mear oer MeshCore, yn 34 talen, op
+> meshcore-info.eu.
 
 ## Kleurplaten {#colouring}
 

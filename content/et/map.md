@@ -6,14 +6,14 @@ description: 'MeshCore''i reaalajas kaardid, levikaardid ja pakettide analüsaat
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6063c41f'
-  seeded: '2026-12-13'
+  source_hash: 'e0c67ce5'
+  seeded: '2026-12-25'
   fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
-  sections: ['6063c41f']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
+  sections: ['e0c67ce5']
+  blocks: ['e867bc5e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
-Sõlm ilmub neile kaartidele siis, kui omanik selle avaldab või kui *observer* seda kuuleb. Observer on sõlm, mis edastab kuuldu MQTT kaudu. Seetõttu ei ole ükski kaart täielik. Analüsaatorid näitavad liiklust, mille nende observerid vastu võtavad: pakette, marsruute ja kanalite tegevust. Otsesõnumid jäävad krüpteerituks, seega ei näita ükski analüsaator nende sisu.
+Sõlm ilmub neile kaartidele siis, kui omanik selle avaldab või kui seda kuuleb *vaatleja*: sõlm, mis teatab kuuldust interneti kaudu. Seepärast ei ole ükski kaart täielik. Analüsaatorid näitavad liiklust, mida nende vaatlejad vastu võtavad: pakette, teekondi ja kanalite aktiivsust. Otsesõnumid jäävad krüptituks, nii et ükski analüsaator ei näita, mis neis kirjas on.
 
 Sõlm asub kaardil seal, kuhu omanik selle paigutas, ja see koht võib olla vale või aegunud. Flood-sõnum liigub korraga mitut teed pidi. Kaardil näidatud marsruut on selle koopia tee, mis jõudis kohale esimesena. Muid marsruute ei salvestata.
 

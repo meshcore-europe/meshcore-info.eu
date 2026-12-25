@@ -6,11 +6,11 @@ description: MeshCore radijo profilis pagal sritį Europoje, jos regionai ir ret
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7fbb62e6'
-  seeded: '2026-12-18'
+  source_hash: 'f36679de'
+  seeded: '2026-12-25'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', '415afa89', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['c2f5f2aa', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '6b30cb6e', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Kiekviena toliau nurodyta vietovė naudoja savo radijo profilį arba keičia kelis numatytuosius MeshCore nustatymus. Visa, kas nenurodyta, lieka kaip numatyta, tad keiti tik tai, ką pakeitė tavo vietovė. Retransliatorius perduoda žinutes toliau visiems. Kompanionas yra mazgas, iš kurio siunti žinutes: jis susietas su tavo telefonu ar nešiojamuoju kompiuteriu per Bluetooth arba USB arba turi savo ekraną.
@@ -19,6 +19,8 @@ Kiekviena toliau nurodyta vietovė naudoja savo radijo profilį arba keičia kel
 retransliatoriaus komandų eilutę. Šios svetainės [nuosekliojoje konsolėje](/firmware/console/)
 komandas įvedi pats. Prie kiekvienos srities jos nustatymus taip pat gali nusiųsti per USB.
 Ten pat rasi [teisinius apribojimus](/repeater-guide/#legal) 868 MHz dažnyje.
+
+**Turi tik kompanioną?** Tada iš šio puslapio tau reikia 2 dalykų: savo apylinkės profilio ir jos regiono, jei ji jį naudoja. Visa kita skirta žmonėms, kurie prižiūri retransliatorių.
 
 ## Mažink radijo srautą {#traffic}
 

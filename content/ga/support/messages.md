@@ -5,11 +5,11 @@ description: Nach sroicheann teachtaireachtaí MeshCore an taobh eile? Seiceáil
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b9c60bca'
-  seeded: '2026-12-13'
+  source_hash: '8c894a90'
+  seeded: '2026-12-25'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '9557c96c', 'bf9df677']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', '5e02c996', '2aac749f', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', 'f9cb8da3', '3526eddc', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 Baineann an leathanach seo le dochtearraí MeshCore 1.19.0. Ar dtús, seiceáil an
@@ -50,18 +50,9 @@ tuile agus aimseoidh sí bealach nua.
 
 ## Ní shroicheann teachtaireacht chainéil an taobh eile {#channel}
 
-**Úsáideann tú an cainéal céanna leis an duine eile.** Is ainm agus eochair é
-cainéal. I gcás cainéal haischlibe ar nós `#nl`, tagann an eochair ón ainm. Mar
-sin tugann an t-ainm céanna an cainéal céanna. Seiceáil an litriú, leis an `#`.
-I gcás cainéal príobháideach, caithfidh an eochair chéanna a bheith agat féin
-agus ag an duine eile. Taispeánann [Aimsigh cainéil](/guides/channels/) na
-cainéil a chloistear i do thír, mar aon lena n-eochracha.
+**Seiceáil go bhfuil an cainéal mar an gcéanna ar an dá nód.** Is éard is cainéal ann ainm agus eochair. I gcás cainéal haischlibe ar nós `#nl`, tagann an eochair ón ainm, mar sin tugann an t-ainm céanna an cainéal céanna. Seiceáil an litriú, an `#` san áireamh. I gcás cainéal príobháideach, teastaíonn an eochair chéanna ó gach duine den bheirt. Taispeánann [Aimsigh cainéil](/guides/channels/) na cainéil a chloistear i do thír, lena n-eochracha.
 
-**Tá réigiún an chainéil ag na hathsheoltóirí timpeall ort.** Déanann
-teachtaireacht chainéil tuile i gcónaí. Má tá réigiún aici, ní chuireann
-athsheoltóir nach bhfuil an réigiún sin aige ar aghaidh í. Is mar an gcéanna é
-leis an gcéad teachtaireacht dhíreach thuas. Gan réigiún téann sí ar aghaidh,
-mura gcuireann an t-athsheoltóir bac ar a leithéid.
+**Seiceáil réigiún an chainéil.** Imíonn teachtaireacht chainéil amach mar flood i gcónaí. Nuair a iompraíonn sí réigiún, ní chuireann athsheoltóir nach bhfuil an réigiún sin aige ar aghaidh í, díreach mar a tharlaíonn le chéad teachtaireacht dhíreach thuas. Gan réigiún téann sí tríd, mura mbacann an t-athsheoltóir a leithéid de theachtaireachtaí.
 
 ## Ní théann do theachtaireacht amach {#reach}
 
@@ -85,17 +76,9 @@ an aeróg scriúáilte isteach. Tuairiscíonn tógálaithe aeróga a dhíoltar l
 [Rianaigh an bealach](/support/reach-repeater/#ping) le feiceáil cén léim atá
 lag.
 
-**Níl réigiún ar bith ar do theachtaireachtaí.** Níl réigiún socraithe ar
-chompánach nua. I go leor ceantar, socraíonn daoine a n-athsheoltóirí chun
-teachtaireacht gan réigiún a chaitheamh uathu. Déanann siad é sin láithreach nó
-tar éis roinnt léimeanna. Ní scagann do nód a bhfaigheann sé de réir réigiúin.
-Mar sin leanann tú ort ag léamh na ndaoine eile. Fiafraigh de do
-[ghrúpa áitiúil](/community/) cén réigiún ba chóir duit a shocrú.
+**Seiceáil an iompraíonn do theachtaireachtaí réigiún.** Níl aon réigiún socraithe ag compánach nua. I go leor ceantar caitheann athsheoltóirí teachtaireacht gan réigiún i leataobh, láithreach nó tar éis cúpla léim. Ní scagann do nód de réir réigiúin an méid a fhaigheann sé, mar sin léann tú daoine eile i gcónaí. Fiafraigh de do [ghrúpa áitiúil](/community/) cén réigiún ba cheart a shocrú.
 
-**Shocraigh tú haiseanna conaire níos faide.** Caitheann athsheoltóirí ar
-dhochtearraí 1.13 nó níos sine uathu teachtaireachtaí a bhfuil hais conaire de
-2 nó 3 bheart iontu. Socraigh ar ais é go 1 bheart i socruithe turgnamhacha na
-haipe, agus seol arís.
+**Seiceáil méid haise na conaire.** Caitheann athsheoltóirí ar dhochtearraí 1.13 nó níos sine teachtaireachtaí le hais chonaire 2 nó 3 bheart i leataobh. Socraigh ar ais go 1 bheart é i socruithe turgnamhacha na haipe agus seol arís.
 
 **Taispeánann an aip 10 dBm ar Heltec V4.** Tá sé sin ceart, mar sin ná hardaigh
 é: déanann an aimplitheoir ar an gclár thart ar 22 dBm de.

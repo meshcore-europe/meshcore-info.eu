@@ -5,11 +5,11 @@ description: Que garda meshcore-info.eu sobre ti, que lles pide a outros servido
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '418650f5'
-  seeded: '2026-12-13'
+  source_hash: 'e9508233'
+  seeded: '2026-12-25'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '56802ec6', '98256f33', 'be4643ed', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', '363d1082', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '02f1fe2f', '875afc9c', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## O que non fai este sitio {#not}
@@ -49,12 +49,7 @@ sitio no teu navegador para eliminalo.
 
 ## O que lle pide o sitio a outros servidores {#requests}
 
-A páxina de inicio e a páxina Rede mostran cifras en directo de
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu), que xestiona o mesmo grupo
-de voluntarios. A páxina Atopar canles pídelle a ese servidor as canles do
-país que escolles. Cada petición leva o teu enderezo IP, o nome e a versión
-do teu navegador (o user agent) e, en Atopar canles, o país que escolliches.
-Ningunha outra páxina contacta con outro servidor.
+A páxina de inicio e a páxina A rede amosan cifras en directo de [meshcore-analyzer.eu](https://meshcore-analyzer.eu), que leva o mesmo grupo de voluntarios. Unhas poucas páxinas máis, como Primeiros pasos, amosan unha liña con esas cifras baixo o título. A páxina Atopar canles pídelle a ese servidor as canles do país que escolles. Cada petición leva o teu enderezo IP, o nome e a versión do teu navegador (user agent) e, en Atopar canles, o país escollido. Unha páxina sen esas cifras non contacta con ningún outro servidor.
 
 ## O que ve o noso provedor de aloxamento {#host}
 
@@ -76,6 +71,10 @@ as versións de MeshCore en GitHub. GitHub ve o noso servidor, non a ti.
 
 Os voluntarios que xestionan este sitio non activan a analítica web de Cloudflare
 e non teñen acceso a rexistros de visitantes individuais.
+
+## De onde veñen os datos {#data}
+
+A busca da páxina de [grupos locais](/community/) busca lugares nunha copia das listas libres de lugares e códigos postais de [GeoNames](https://www.geonames.org/), con licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). A copia está neste sitio. A túa busca nunca sae do teu dispositivo e ningunha petición vai a GeoNames.
 
 ## Ligazóns a outros sitios {#links}
 

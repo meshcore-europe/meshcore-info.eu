@@ -5,11 +5,11 @@ description: MeshCore mezuak ez dira iristen? Egiaztatu kontaktuak bi aldeetan, 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b9c60bca'
-  seeded: '2026-12-13'
+  source_hash: '8c894a90'
+  seeded: '2026-12-25'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '9557c96c', 'bf9df677']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', '5e02c996', '2aac749f', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', 'f9cb8da3', '3526eddc', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 Orri honek MeshCore 1.19.0 firmwarea hartzen du oinarri. Lehenik, egiaztatu zure
@@ -47,16 +47,9 @@ aurkituko du.
 
 ## Kanal bateko mezu bat ez da iristen {#channel}
 
-**Besteak duen kanal bera erabiltzen duzu.** Kanal bat izen bat eta gako bat da. `#nl`
-bezalako traola-kanal batean, gakoa izenetik ateratzen da. Beraz, izen berak
-kanal bera ematen du. Egiaztatu idazkera, `#` barne. Kanal pribatu batean, besteak
-duen gako bera behar duzu. [Kanalak aurkitu](/guides/channels/) orrian zure
-herrialdean entzuten diren kanalak ikusiko dituzu, beren gakoekin.
+**Egiaztatu kanala berdina dela bi nodoetan.** Kanal bat izen bat eta gako bat da. `#nl` bezalako traola-kanal batean, gakoa izenetik dator, beraz izen berak kanal bera ematen du. Egiaztatu nola idatzita dagoen, `#` barne. Kanal pribatu batean, bietako bakoitzak gako bera behar du. [Bilatu kanalak](/guides/channels/) orriak zure herrialdean entzundako kanalak erakusten ditu, beren gakoekin.
 
-**Zure inguruko errepikagailuek kanalaren eskualdea dute.** Kanal bateko mezua
-beti flood moduan zabaltzen da. Eskualde bat badarama, eskualde hori ez duen
-errepikagailu batek ez du aurrera bidaltzen, goiko lehen mezu zuzenean bezala.
-Eskualderik gabe pasatzen da, errepikagailuak horiek blokeatzen ez baditu.
+**Egiaztatu kanalaren eskualdea.** Kanaleko mezu bat beti flood gisa ateratzen da. Eskualde bat daramanean, eskualde hori ez duen errepikagailu batek ez du birbidaltzen, goiko lehen mezu zuzenarekin gertatzen den bezala. Eskualderik gabe pasatzen da, errepikagailuak horrelako mezuak blokeatzen ez baditu.
 
 ## Zure mezua ez da irteten {#reach}
 
@@ -80,16 +73,9 @@ saltzen diren antena batzuk 915 MHz-erako eginda daude. Ikusi
 [antena-gida](/guides/antenna/).
 [Egin bidearen trazaketa](/support/reach-repeater/#ping) zein jauzi den ahula ikusteko.
 
-**Zure mezuek ez dute eskualderik.** Companion berri batek ez du eskualderik
-ezarrita. Eremu askotan, errepikagailuak eskualderik gabeko mezuak baztertzeko
-ezartzen dituzte, berehala edo jauzi kopuru baten ondoren. Zure nodoak ez ditu
-jasotzen dituenak eskualdearen arabera iragazten, eta beraz besteenak irakurtzen
-jarraitzen duzu. Galdetu zure [tokiko taldeari](/community/) zer eskualde ezarri.
+**Egiaztatu zure mezuek eskualde bat daramaten.** Companion berri batek ez du eskualderik ezarrita. Inguru askotan errepikagailuek eskualderik gabeko mezua baztertzen dute, berehala edo jauzi gutxi batzuen ondoren. Zure nodoak ez du jasotzen duena eskualdearen arabera iragazten, beraz besteen mezuak irakurtzen jarraitzen duzu. Galdetu zure [tokiko taldeari](/community/) zein eskualde ezarri.
 
-**Bide-hash luzeagoak ezarri dituzu.** 1.13 edo zaharragoa den firmwarea duten
-errepikagailuek 2 edo 3 byteko bide-hasha duten mezuak baztertzen dituzte.
-Ezarri berriro 1 bytera aplikazioaren ezarpen esperimentaletan, eta bidali
-berriro.
+**Egiaztatu bidearen hasharen tamaina.** 1.13 edo zaharragoa den firmwarea duten errepikagailuek 2 edo 3 byteko bide-hasha duten mezuak baztertzen dituzte. Jarri berriro 1 byte aplikazioaren ezarpen esperimentaletan eta bidali berriro.
 
 **Aplikazioak 10 dBm erakusten ditu Heltec V4 batean.** Hori zuzena da, beraz ez
 igo: plakako anplifikadoreak 22 dBm ingurura eramaten du.

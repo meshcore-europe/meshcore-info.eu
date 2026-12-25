@@ -6,11 +6,11 @@ description: Europako eremu bakoitzeko MeshCore irrati-preset-a, bere eskualdeak
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7fbb62e6'
-  seeded: '2026-12-18'
+  source_hash: 'f36679de'
+  seeded: '2026-12-25'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', '415afa89', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['c2f5f2aa', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '6b30cb6e', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Behean dagoen eremu bakoitzak bere irrati preseta erabiltzen du, edo MeshCore-ren
@@ -21,6 +21,8 @@ nodoa da: zure telefonoarekin edo ordenagailu eramangarriarekin parekatzen duzu,
 Bluetooth edo USB bidez, edo bere pantaila propioa du.
 
 [Errepikagailuen gidak](/repeater-guide/#config) zure errepikagailuaren komando-lerrora nola iritsi erakusten du. Webgune honetako [serieko kontsolan](/firmware/console/) komandoak zuk zeuk idazten dituzu. Eremu bakoitzaren azpian, haren ezarpenak USB bidez ere bidal ditzakezu. 868 MHz-eko [lege-mugak](/repeater-guide/#legal) ere ikus ditzakezu.
+
+**Companion bat bakarrik duzu?** Orduan 2 gauza behar dituzu orri honetatik: zure inguruko preseta eta haren eskualdea, bat erabiltzen badu. Gainerakoa errepikagailu bat kudeatzen dutenentzat da.
 
 ## Murriztu trafikoa {#traffic}
 

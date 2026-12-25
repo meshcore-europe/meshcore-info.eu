@@ -5,11 +5,11 @@ description: Negeseuon MeshCore ddim yn cyrraedd? Gwiria'r cysylltiadau ar y ddw
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b9c60bca'
-  seeded: '2026-12-13'
+  source_hash: '8c894a90'
+  seeded: '2026-12-25'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '9557c96c', 'bf9df677']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', '5e02c996', '2aac749f', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', 'f9cb8da3', '3526eddc', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 Mae'r dudalen hon yn dilyn cadarnwedd MeshCore 1.19.0. Gwiria'n gyntaf fod dy nod yn
@@ -43,16 +43,9 @@ ac yn dod o hyd i lwybr newydd.
 
 ## Dydy neges sianel ddim yn cyrraedd {#channel}
 
-**Mae'r ddau ohonoch yn defnyddio'r un sianel.** Enw ac allwedd ydy sianel. Ar gyfer sianel hashnod
-fel `#nl`, mae'r allwedd yn dod o'r enw, felly mae'r un enw'n rhoi'r un
-sianel. Gwiria'r sillafu, gyda'r `#`. Ar gyfer sianel breifat, mae angen yr un allwedd ar y
-ddau ohonoch. Mae [Dod o hyd i sianeli](/guides/channels/) yn dangos y sianeli
-a glywir yn dy wlad, gyda'u hallweddi.
+**Gwiria fod y sianel yr un fath ar y ddau nod.** Enw ac allwedd yw sianel. Ar sianel hashnod fel `#nl`, mae'r allwedd yn dod o'r enw, felly mae'r un enw yn rhoi'r un sianel. Gwiria'r sillafu, gan gynnwys y `#`. Ar sianel breifat, mae angen yr un allwedd ar bob un o'r ddau. Mae [Dod o hyd i sianeli](/guides/channels/) yn dangos y sianeli sy'n cael eu clywed yn dy wlad, gyda'u hallweddi.
 
-**Mae'r ailadroddyddion o dy gwmpas yn dal rhanbarth y sianel.** Mae neges sianel
-bob amser yn mynd ar orlif. Pan mae hi'n cario rhanbarth, dydy ailadroddydd sydd ddim yn dal y
-rhanbarth hwnnw ddim yn ei hanfon ymlaen, fel gyda neges uniongyrchol gyntaf uchod. Heb
-ranbarth mae hi'n mynd drwodd, oni bai fod yr ailadroddydd yn rhwystro'r rheini.
+**Gwiria ranbarth y sianel.** Mae neges sianel bob amser yn mynd allan ar orlif. Pan mae'n cario rhanbarth, dydy ailadroddydd heb y rhanbarth hwnnw ddim yn ei hanfon ymlaen, yn union fel gyda neges uniongyrchol gyntaf uchod. Heb ranbarth mae'n mynd drwodd, oni bai fod yr ailadroddydd yn rhwystro negeseuon felly.
 
 ## Dydy dy neges ddim yn mynd allan {#reach}
 
@@ -73,15 +66,9 @@ fod yr antena wedi'i sgriwio ymlaen. Mae adeiladwyr yn sôn am antenâu a werthi
 wedi'u gwneud ar gyfer 915 MHz. Edrych ar y [canllaw antena](/guides/antenna/).
 [Olrheinia'r llwybr](/support/reach-repeater/#ping) i weld pa naid sy'n wan.
 
-**Dydy dy negeseuon ddim yn cario rhanbarth.** Does dim rhanbarth wedi'i osod ar gydymaith newydd. Mae llawer
-o ardaloedd yn gosod eu hailadroddyddion i daflu neges heb ranbarth, ar unwaith neu ar ôl nifer o
-neidiau. Dydy dy nod ddim yn hidlo'r hyn mae'n ei dderbyn yn ôl rhanbarth, felly rwyt ti'n
-dal i ddarllen y lleill. Gofynna i dy [grŵp lleol](/community/) pa ranbarth i'w
-osod.
+**Gwiria a yw dy negeseuon yn cario rhanbarth.** Does gan companion newydd ddim rhanbarth wedi'i osod. Mewn llawer o ardaloedd mae ailadroddyddion yn gollwng neges heb ranbarth, ar unwaith neu ar ôl ychydig o neidiau. Dydy dy nod ddim yn hidlo'r hyn mae'n ei dderbyn yn ôl rhanbarth, felly rwyt ti'n dal i ddarllen pobl eraill. Gofynna i dy [grŵp lleol](/community/) pa ranbarth i'w osod.
 
-**Gosodaist ti hashiau llwybr hirach.** Mae ailadroddyddion ar gadarnwedd 1.13 neu hŷn yn taflu
-negeseuon gyda hash llwybr o 2 neu 3 beit. Gosoda fe'n ôl i 1 beit yng ngosodiadau
-arbrofol yr ap ac anfona eto.
+**Gwiria faint hash y llwybr.** Mae ailadroddyddion â chadarnwedd 1.13 neu hŷn yn gollwng negeseuon â hash llwybr o 2 neu 3 beit. Gosoda fe'n ôl i 1 beit yng ngosodiadau arbrofol yr ap ac anfona eto.
 
 **Mae'r ap yn dangos 10 dBm ar Heltec V4.** Mae hynny'n gywir, felly paid â'i godi: mae'r
 mwyhadur ar y bwrdd yn ei droi'n tua 22 dBm.

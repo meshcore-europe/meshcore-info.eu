@@ -5,11 +5,11 @@ description: 'Pripremi MeshCore za dugi nestanak struje: napuni i isprobaj svoj 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd4600a45'
-  seeded: '2026-12-18'
+  source_hash: '4d7e9406'
+  seeded: '2026-12-25'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
+  sections: ['1aeff80d', 'c0199dfb', 'c0c904d3', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', '34a375cc', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 Companion i repetitor na bateriji prenose poruke i kad nestane struje i
@@ -47,14 +47,9 @@ tebe, njihovim baterijama i prometu.
 Repetitor prosljeđuje poruke za sve. Ako radi na struji iz mreže, ugasi se
 kad nestane struje. Da bi nastavio raditi:
 
-- **Daj mu bateriju.** Planiraj barem 5 do 7 dana bez sunca. U
-  [vodiču za repetitor](/repeater-guide/#power) piše kako izmjeriti
-  potrošnju i odrediti veličinu baterije i panela.
-- **Uključi štednju energije.** Uz `powersaving on` repetitor spava između
-  paketa.
-- **Pobrini se da sat preživi.** Repetitor bez modula sata gubi vrijeme pri
-  svakom nestanku struje. Naredbom `clock sync` s mobitela ponovno ga
-  namjestiš.
+- **Daj mu bateriju.** Računaj s najmanje 5 do 7 dana bez sunca. [Vodič za repetitore](/repeater-guide/#power) pokazuje kako izmjeriti potrošnju i odabrati veličinu baterije i panela.
+- **Uključi štednju energije.** `powersaving on` pušta repetitor da spava između paketa.
+- **Drži sat točnim.** Repetitor bez modula sata gubi vrijeme pri svakom nestanku struje. `clock sync` s mobitela ponovno ga postavlja.
 
 ## Dok struje nema {#during}
 

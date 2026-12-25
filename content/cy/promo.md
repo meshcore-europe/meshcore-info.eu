@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e4e0e0b8'
+  source_hash: '33e23dbb'
   seeded: '2026-12-25'
   fields: {title: '1305821e', lead: '36919c1d', description: '65340232'}
-  sections: ['e3b0c442', 'f957f451', '8fecb0a2', 'a3664b44', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
-  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', 'd07f399c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
+  sections: ['e3b0c442', 'f957f451', '8fecb0a2', '4a5c9169', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
+  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', '7b037f6c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
 ---
 
 ## Posteri {#posters}
@@ -49,16 +49,16 @@ Copïa'r testun hwn ar gyfer cylchgrawn clwb, cylchlythyr neu'r papur lleol. Lle
 rhannau mewn cromfachau, byrha ef os oes angen, a noda meshcore-info.eu
 fel y ffynhonnell.
 
-> **Negeseuon drwy radio, heb y rhyngrwyd**
+> **Negeseuon dros y radio, heb y rhyngrwyd**
 >
-> Yn [dy dref], mae pobl yn anfon negeseuon testun at ei gilydd gyda radios bach,
+> Yn [dy dref] mae pobl yn anfon negeseuon testun at ei gilydd gyda radios bach,
 > heb y rhyngrwyd na thanysgrifiad. MeshCore yw enw'r rhwydwaith.
-> Mae pob radio'n trosglwyddo neges i'r nesaf, o do i do, felly gall hi
+> Mae pob radio yn pasio'r neges i'r nesaf, o do i do, felly gall
 > deithio llawer o gilometrau. Mae llawer o'r radios hyn yn rhedeg ar baneli solar a
-> batrïau, felly gall y rhwydwaith ddal i weithio pan fydd y rhwydwaith symudol
-> i lawr. Gall unrhyw un ymuno gyda radio bach sy'n costio tua 15 i 40 ewro ac
-> ap am ddim ar eu ffôn. Mae [enw dy grŵp] yn dy helpu i ddechrau ac
-> yn cyfarfod [pryd a ble]. Mae mwy am MeshCore, mewn 34 iaith, ar
+> batris, felly gall y rhwydwaith ddal i fynd pan fydd y rhwydwaith symudol
+> i lawr. Gall unrhyw un ymuno gyda radio bach, o 15 ewro, ac ap am ddim
+> ar y ffôn. Mae [enw dy grŵp] yn dy helpu i ddechrau ac
+> yn cwrdd [pryd a ble]. Mwy am MeshCore, mewn 34 iaith, ar
 > meshcore-info.eu.
 
 ## Tudalennau lliwio {#colouring}

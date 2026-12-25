@@ -7,22 +7,20 @@ eyebrow: 868 MHz · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac192638'
-  seeded: '2026-12-12'
+  source_hash: '0adeb699'
+  seeded: '2026-12-25'
   fields: {title: '4ba5121d', lead: '21a9f471', description: 'fb70b834', eyebrow: '90002d20'}
-  sections: ['ac192638']
-  blocks: ['71f8d339', '6e023204', 'c12b3629']
+  sections: ['0adeb699']
+  blocks: ['240bb2bc', 'e919a4b2', 'c7fc15a2', '6e023204', 'c12b3629']
 ---
 
-Pasirink plokštę čia, o skiltyje [Pradžia](/get-started/) rasi, kaip įrašyti programinę įrangą ir susieti
-ją su programėle. Pirmam mazgui rinkis **kompanioną** su įmontuota baterija. Jį nešiojiesi su savimi
-ir rašai žinutes programėle telefone ar nešiojamajame kompiuteryje, prisijungęs per Bluetooth ar USB.
-Kai kurie turi savo ekraną ir klaviatūrą ir veikia savarankiškai.
-**Retransliatoriui** (mazgui, kuris perduoda žinutes toliau ir dažniausiai veikia saulės energija) rinkis
-mažai energijos naudojančią plokštę su nRF52840 procesoriumi. **Kambario serveris** saugo
-žinutes, kad žmonės galėtų jas perskaityti vėliau. Imk 868 MHz versiją ir prijunk
-anteną prieš įjungdamas įrenginį. [Antenų vadove](/guides/antenna/)
-rasi, kokios antenos, jungties ir kabelio reikia mazgui.
+Pirmajam mazgui rinkis **kompanioną** su įmontuota baterija, 868 MHz versiją. Tada [Kaip pradėti](/get-started/) veda tave nuo dėžutės iki pirmosios žinutės.
+
+- **Kompanionas:** mazgas, kurį nešiojiesi ir iš kurio rašai, su programėle telefone ar nešiojamajame kompiuteryje. Kai kurie turi savo ekraną ir klaviatūrą ir veikia savarankiškai.
+- **Retransliatorius:** mazgas, kuris persiunčia žinutes, dažniausiai maitinamas saulės energija. Rinkis mažai energijos naudojančią plokštę su procesoriumi nRF52840.
+- **Kambario serveris:** mazgas, kuris saugo žinutes, kad žmonės galėtų jas perskaityti vėliau.
+
+Prijunk anteną prieš įjungiant mazgą. [Antenų vadovas](/guides/antenna/) paaiškina, kokios antenos, jungties ir kabelio reikia.
 
 Kiekvienai toliau pateiktai plokštei yra oficiali MeshCore versija kiekvienam joje nurodytam vaidmeniui.
 Kiekvienoje kortelėje yra nuoroda į gamintojo specifikacijas ir data, kada jas paskutinį kartą tikrinome.

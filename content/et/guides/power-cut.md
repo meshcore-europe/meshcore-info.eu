@@ -5,11 +5,11 @@ description: 'Valmista MeshCore pikaks voolukatkestuseks ette: lae ja testi oma 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd4600a45'
-  seeded: '2026-12-18'
+  source_hash: '4d7e9406'
+  seeded: '2026-12-25'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
+  sections: ['1aeff80d', 'c0199dfb', 'c0c904d3', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', '34a375cc', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 Kui companion ja repiiter töötavad akuga, edastavad need sõnumeid ka siis,
@@ -49,14 +49,9 @@ olevatest repiiteritest, nende akudest ja liiklusest.
 Repiiter edastab sõnumeid kõigi jaoks. Kui see on vooluvõrgus, jääb see
 voolukatkestusega seisma. Et see edasi töötaks:
 
-- **Anna sellele aku.** Arvesta vähemalt 5 kuni 7 päevaga ilma päikeseta.
-  [Repiiteri juhendist](/repeater-guide/#power) leiad, kuidas koormust mõõta
-  ning aku ja paneeli suurust valida.
-- **Lülita energiasääst sisse.** Käsk `powersaving on` laseb repiiteril
-  pakettide vahel magada.
-- **Hoolitse, et kell taastuks.** Kellamoodulita repiiter kaotab iga
-  voolukatkestusega aja. Käsuga `clock sync` seadistad sa kella telefonist
-  uuesti.
+- **Anna sellele aku.** Arvesta vähemalt 5 kuni 7 päikeseta päevaga. [Repiiterijuhend](/repeater-guide/#power) näitab, kuidas mõõta voolutarvet ning valida aku ja paneeli suurus.
+- **Lülita energiasääst sisse.** `powersaving on` laseb repiiteril pakettide vahel magada.
+- **Hoia kell õige.** Kellamoodulita repiiter kaotab aja iga voolukatkestusega. `clock sync` sinu telefonist seab selle uuesti.
 
 ## Voolukatkestuse ajal {#during}
 

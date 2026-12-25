@@ -5,16 +5,16 @@ description: MeshCore lietotne neatrod tavu mezglu caur Bluetooth? Pārbaudi ier
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e93c08fb'
-  seeded: '2026-12-13'
+  source_hash: '5c5b3b76'
+  seeded: '2026-12-25'
   fields: {title: 'd4a67b3e', lead: 'e3b6e452', description: '3c7b3fee'}
-  sections: ['83a99ea7', 'cf42c0e6', 'afae18be', '880daa37', '72a053ed', 'b7f6a0b4']
-  blocks: ['83a99ea7', '19d3efe7', '58cca6fb', '61aff08f', '00fb3d46', '38b65f16', 'f4ea6602', '8123494f', 'd914bebd', '6c0ec11d', '1e4acc62', 'fbff0da3', 'c7922a2c', '66e8a73f', '9f6efd17']
+  sections: ['83a99ea7', 'abb2114c', 'afae18be', '880daa37', '72a053ed', 'b7f6a0b4']
+  blocks: ['83a99ea7', 'ec5b7508', '58cca6fb', '61aff08f', '00fb3d46', '38b65f16', 'f4ea6602', '8123494f', 'd914bebd', '6c0ec11d', '1e4acc62', 'fbff0da3', 'c7922a2c', '66e8a73f', '9f6efd17']
 ---
 
 Šī lapa atbilst MeshCore programmaparatūrai 1.19.0.
 
-## 1. Tu ierakstīji Bluetooth companion {#firmware}
+## 1. Pārbaudi, vai platē ir Bluetooth companion {#firmware}
 
 Ar lietotni caur Bluetooth sazinās tikai Bluetooth companion programmaparatūra.
 

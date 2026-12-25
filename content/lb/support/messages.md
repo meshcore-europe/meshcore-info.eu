@@ -5,11 +5,11 @@ description: MeshCore-Messagen kommen net un? Kuck d'Kontakter op béide Säiten
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b9c60bca'
-  seeded: '2026-12-13'
+  source_hash: '8c894a90'
+  seeded: '2026-12-25'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '9557c96c', 'bf9df677']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', '5e02c996', '2aac749f', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', 'f9cb8da3', '3526eddc', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 Dës Säit baséiert op der MeshCore-Firmware 1.19.0. Kuck fir d'éischt, ob däin Node
@@ -46,17 +46,9 @@ zeréck. Da gëtt deen nächste Message als Flood verschéckt a fënnt en neie W
 
 ## E Kanalmessage kënnt net un {#channel}
 
-**Allen zwee benotzt dir dee selwechte Kanal.** E Kanal ass en Numm an e Schlëssel. Bei
-engem Hashtag-Kanal wéi `#nl` gëtt de Schlëssel aus dem Numm ofgeleet. Dee selwechten
-Numm gëtt also dee selwechte Kanal. Kuck d'Schreifweis, mam `#`. Bei engem
-private Kanal braucht dir allen zwee dee selwechte Schlëssel.
-[Kanäl fannen](/guides/channels/) weist d'Kanäl, déi an dengem Land ze héiere
-sinn, mat hire Schlësselen.
+**Kontrolléier, datt de Kanal op béiden Nodes dee selwechten ass.** E Kanal ass en Numm an e Schlëssel. Bei engem Hashtag-Kanal wéi `#nl` kënnt de Schlëssel aus dem Numm, also gëtt dee selwechten Numm dee selwechte Kanal. Kontrolléier d'Schreifweis, och den `#`. Bei engem private Kanal brauch jidderee vun deenen zwee dee selwechte Schlëssel. [Kanäl fannen](/guides/channels/) weist d'Kanäl, déi an dengem Land héieren ginn, mat hire Schlësselen.
 
-**D'Repeater ronderëm dech hunn d'Regioun vum Kanal.** E Kanalmessage gëtt
-ëmmer als Flood verschéckt. Wann en eng Regioun dréit, gëtt e Repeater ouni déi
-Regioun en net weider, wéi beim éischten Direktmessage uewendriwwer. Ouni
-Regioun geet en duerch, ausser de Repeater blockéiert där.
+**Kontrolléier d'Regioun vum Kanal.** E Kanalmessage geet ëmmer als Flood eraus. Wann en eng Regioun dréit, gëtt e Repeater ouni déi Regioun en net weider, genee wéi bei engem éischten Direktmessage hei uewen. Ouni Regioun geet en duerch, ausser de Repeater blockéiert esou Messagen.
 
 ## Däi Message kënnt net eraus {#reach}
 
@@ -80,16 +72,9 @@ verkaf ginn, mee fir 915 MHz gemaach sinn. Kuck dofir den
 [Verfolleg de Wee](/support/reach-repeater/#ping), fir ze gesinn, wéi een Hop
 schwaach ass.
 
-**Deng Messagen droen keng Regioun.** En neie Companion huet keng Regioun
-agestallt. Vill Géigende stellen hir Repeater esou an, datt se e Message ouni
-Regioun verwerfen, direkt oder no enger Zuel vun Hops. Däin Node filtert dat,
-wat en empfänkt, net no Regioun. Dofir liess du d'Messagen vun deenen aneren
-weider. Fro deng [lokal Grupp](/community/), wéi eng Regioun s du astelle solls.
+**Kontrolléier, ob deng Messagen eng Regioun droen.** En neie Companion huet keng Regioun agestallt. A ville Géigende verwerfen d'Repeater e Message ouni Regioun, direkt oder no e puer Hops. Däin Node filtert dat, wat e kritt, net no Regioun, also lies du déi aner weider. Fro deng [lokal Grupp](/community/), wéi eng Regioun s du astelle solls.
 
-**Du hues méi laang Path-Hashen agestallt.** Repeater mat der Firmware 1.13
-oder méi al verwerfen Messagen mat engem Path-Hash vun 2 oder 3 Bytes. Setz en
-an den experimentellen Astellunge vun der App zeréck op 1 Byte a schéck nach
-eng Kéier.
+**Kontrolléier d'Gréisst vum Path-Hash.** Repeater mat Firmware 1.13 oder méi al verwerfe Messagë mat engem Path-Hash vun 2 oder 3 Bytes. Stell en an den experimentellen Astellunge vun der App zeréck op 1 Byte a schéck nach eng Kéier.
 
 **D'App weist 10 dBm op engem Heltec V4.** Dat ass richteg, also setz et net
 erop: de Verstärker um Board mécht ongeféier 22 dBm draus.

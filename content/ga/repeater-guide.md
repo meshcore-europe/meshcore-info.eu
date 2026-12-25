@@ -6,11 +6,11 @@ eyebrow: 868 MHz · suas le 500 mW · gan cheadúnas
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '36c23fd2'
-  seeded: '2026-12-18'
+  source_hash: 'dc269d66'
+  seeded: '2026-12-25'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'ec903c7d', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd3af2600', 'efd2aa3c', '1665c889', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '002619f6', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
 Is iad na hathsheoltóirí a iompraíonn an mogalra. Ní sheolann compánaigh, na raidiónna óna gcuireann tú teachtaireachtaí, teachtaireachtaí ar aghaidh. Gan athsheoltóirí, ní shroicheann tú ach na daoine atá i do raon díreach. Leathnaíonn athsheoltóir san áit cheart an mogalra do gach duine timpeall air. Tá an treoir seo bunaithe ar dhochtearraí MeshCore 1.19.0.
@@ -202,13 +202,9 @@ Teastaíonn luchtaire atá ceaptha dó ó phainéal 12 V, idir an painéal agus 
 
 ## Cuir ar bun é {#config}
 
-**Splancáil.** Úsáid an [splancálaí gréasáin](https://flasher.meshcore.io) agus roghnaigh na dochtearraí
-**Repeater** do do bhord. Féach
-[Tosaigh](/get-started/#flash) le haghaidh na gcéimeanna splancála.
+**Flaiseáil é.** Úsáid an [flaiseálaí](/firmware/flasher/) agus roghnaigh **Athsheoltóir** mar ról do bhoird. Féach [Cuir tús leis](/get-started/#flash) le haghaidh chéimeanna na flaiseála.
 
-**Cumraigh thar USB.** Agus an t-athsheoltóir fós ceangailte le do ríomhaire, oscail
-[config.meshcore.io](https://config.meshcore.io) nó consól an splancálaí. Is féidir leat aon
-teirminéal sraitheach ag 115200 baud a úsáid freisin. Na horduithe is tábhachtaí:
+**Socraigh thar USB é.** Fad atá an t-athsheoltóir fós ceangailte le do ríomhaire, oscail [consól sraitheach](/firmware/console/) an tsuímh seo nó [config.meshcore.io](https://config.meshcore.io). Is féidir leat aon teirminéal sraitheach ag 115200 bád a úsáid freisin. Na horduithe is tábhachtaí:
 
 | Cad | Ordú |
 |---|---|
@@ -216,7 +212,7 @@ teirminéal sraitheach ag 115200 baud a úsáid freisin. Na horduithe is tábhac
 | Pasfhocal d'aíonna, ar féidir leo a stádas a léamh | `set guest.password <password>` |
 | Pasfhocal chun a bhraiteoirí a léamh freisin, ó leagan 1.19 | `set ro.password <password>` |
 | Tabhair ainm air | `set name <name>` |
-| Réamhshocrú raidió: minicíocht, bandaleithead, SF, CR (atosaigh chun é a chur i bhfeidhm) | `set radio 869.618,62.5,8,8` |
+| Réamhshocrú raidió: minicíocht, bandaleithead, SF, CR (atosaigh chun é a chur i bhfeidhm) | `set radio <freq>,<bw>,<sf>,<cr>` |
 | Teorainn an timthrialla oibre, mar chéatadán | `set dutycycle 10` |
 | Cumhacht tarchuir na slise raidió, in dBm | `set tx <dBm>` |
 | Suíomh, ionas go mbeidh sé le feiceáil ar léarscáileanna | `set lat <degrees>` agus `set lon <degrees>` |
@@ -249,8 +245,7 @@ Mura bhfuil grúpa agat, cuir an tír, an áit agus ainm gearr isteach ann, mar 
 `DE-63477-MUF1`. Feiceann oibreoirí eile ansin cá bhfuil an t-athsheoltóir. Is féidir
 suas le 31 beart a bheith in ainm, agus téann 23 díobh i bhfógra ina bhfuil suíomh freisin.
 
-Is é EU/UK (Narrow) an sampla `set radio` thuas. Úsáid luachanna réamhshocrú do cheantair ina áit:
-tá siad liostaithe de réir tíre in [Socruithe molta](/guides/settings/).
+**Úsáid réamhshocrú do cheantair.** Liostaíonn [Socruithe molta](/guides/settings/) na luachanna do `set radio` de réir tíre. Le luachanna eile ní chloiseann d'athsheoltóir an mogalra. Do EU/UK (Narrow) is é an t-ordú `set radio 869.618,62.5,8,8`.
 
 **Socraigh an clog.** Gan modúl cloig (RTC), cailleann athsheoltóir an t-am le gach
 gearradh cumhachta agus tosaíonn sé arís ó Bhealtaine 2024. Fad is a ritheann sé, sleamhnaíonn

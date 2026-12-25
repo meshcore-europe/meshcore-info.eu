@@ -5,11 +5,11 @@ description: Meitsje fan in ESP32-repeater in MeshCore-observer mei de DMC-obser
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '81677637'
-  seeded: '2026-12-12'
+  source_hash: '451324cf'
+  seeded: '2026-12-25'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
+  sections: ['14989064', '178bccdd', '311cb4be', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '3d849af8', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '07d1bd26', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 In observer is in node dy't fia Wi-Fi ek oer MQTT trochjout wat er heart.
@@ -22,7 +22,7 @@ komt neat werom op it mesh.
 {{< callout type="warning" >}}
 Dizze hantlieding is foar de **DMC-observerfirmware**, de observerbou fan
 [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore), basearre op
-MeshCore 1.18.0. Standert MeshCore hat gjin MQTT. Elk kommando hjirûnder
+MeshCore 1.19.0. Standert MeshCore hat gjin MQTT. Elk kommando hjirûnder
 komt út de boarnekoade fan de firmware, bou `32dd8ad` fan 19 oktober 2026.
 {{< /callout >}}
 
@@ -53,9 +53,7 @@ De observerfirmware hellest do út de flasher yn de
 3. Stel dyn repeater yn lykas altyd: namme, radiopreset en adminwachtwurd, as
    yn de [repeaterhantlieding](/repeater-guide/#config).
 
-Dizze firmware is de **dev**-bou. Hy fernijt himsels út it dev-kanaal as
-do `ota update` typest. It stabile kanaal hat noch 1.17.1, dus bliuw foar
-dizze hantlieding op dev.
+Dizze firmware is de **dev**-build en wurket by fan it dev-kanaal asto `ota update` typst. It stable-kanaal hat 1.19.0.1. Typ `ota branch stable` om dêrop oer te stappen.
 
 ## Ynstellingen {#settings}
 

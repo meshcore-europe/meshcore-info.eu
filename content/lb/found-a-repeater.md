@@ -5,11 +5,11 @@ description: Du hues eng kleng Këscht mat enger Antenne op engem Daach, un enge
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '018ea943'
-  seeded: '2026-12-13'
+  source_hash: 'f368db5f'
+  seeded: '2026-12-25'
   fields: {title: '8633b4b9', lead: '12b404e8', description: 'a3b7646d'}
-  sections: ['e3b0c442', '6306b5b8', '2662151f', 'd0e9a95d']
-  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', '324858b3', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
+  sections: ['e3b0c442', '7a033bc9', '2662151f', 'd0e9a95d']
+  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', 'd3fcdf44', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
 ---
 
 ## Wat d'Këscht mécht {#what}
@@ -19,11 +19,7 @@ Abonnement. E Repeater kritt dës kuerz Messagen a gëtt se weider. Vun enger
 héijer Plaz reecht e méi wäit. Dofir fënns du dës Këschten op Diech, op
 Mäster an a Beem. Fräiwëlleger installéieren se a këmmere sech drëm.
 
-D'Këscht mécht näischt anescht wéi Message weiderzeginn. Si filmt näischt an
-hëlt näischt op. Si funktionéiert ouni Wi-Fi an ouni Internet. Dobaussen ka si
-mat hirer eegener Batterie an engem klenge Solarpanneau lafen. Si ka och iwwer
-e Kabel lafen. Wann e Kabel vun der Këscht an däi Gebai leeft, da fro déi
-Persoun, déi sech ëm d'Këscht këmmert, firwat e do ass.
+D'Këscht gëtt nëmme Messagë weider, soss näischt. Si filmt net an hëlt näischt op, a si funktionéiert ouni Wi-Fi an ouni Internet. Dobausse ka se mat hirer eegener Batterie an engem klenge Solarpanneau lafen. Si kann och iwwer e Kabel Stroum kréien. Wann e Kabel vun der Këscht an däi Gebai geet, fro d'Persoun, déi sech ëm d'Këscht këmmert, fir wat en do ass.
 
 D'Gesetz limitéiert, wéi staark hire Funksignal dierf sinn. Et limitéiert och,
 wéi een Deel vun der Zäit si schécke dierf. D'Säit fir de Besëtzer vun engem Gebai

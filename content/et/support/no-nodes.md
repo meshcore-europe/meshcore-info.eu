@@ -5,16 +5,16 @@ description: MeshCore ei näita ühtegi sõlme ega kontakti? Kontrolli raadio ee
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'df4a3078'
-  seeded: '2026-12-12'
+  source_hash: '269e2e62'
+  seeded: '2026-12-25'
   fields: {title: 'f2065b3e', lead: 'c6cf143e', description: '9a6d88cf'}
-  sections: ['83a99ea7', 'b9e83500', '6685312e', 'e5022857', '6c90aa03', 'eb515a45']
-  blocks: ['83a99ea7', 'b94e1928', '581cdc25', 'b48d4393', 'ffb1cdc7', '2b8e3c89', '2290e84b', 'b762c6c1', '51486804', 'c545c4d1', '13154768', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
+  sections: ['83a99ea7', 'c9471222', '2697fe93', 'e7d1fd3c', '0e4e6163', 'eb515a45']
+  blocks: ['83a99ea7', '55d07a06', '581cdc25', 'b48d4393', '7b901d1b', '2b8e3c89', '7b43ed6d', 'cdf7970e', '51486804', 'c545c4d1', 'd8fb9e38', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
 ---
 
 See leht vastab MeshCore'i püsivara versioonile 1.19.0.
 
-## 1. Sinu eelseadistus vastab sinu piirkonnale {#preset}
+## 1. Kontrolli oma eelseadistust {#preset}
 
 Kaks sõlme kuulevad teineteist ainult siis, kui neil on sama sagedus, ribalaius,
 laotustegur ja kodeerimiskiirus. Koos moodustavad need raadio eelseadistuse.
@@ -25,19 +25,16 @@ Vaata [oma piirkonna seadetest](/guides/settings/), millist eelseadistust sinu
 piirkonnas kasutatakse. Seejärel sea rakenduses sama. Eelseadistuse nimest
 üksi ei piisa: kontrolli kõiki 4 väärtust.
 
-## 2. Sa saatsid kuulutuse {#advert}
+## 2. Saada kuulutus {#advert}
 
 Kuulutusega teatab sõlm võrgule oma nime ja võtme. Companion on sõlm, millelt
 sa sõnumeid saadad. See saadab kuulutuse ainult siis, kui vajutad rakenduses
 kuulutuse nuppu. Vali üleujutusega kuulutus. Repiitrid saadavad selle edasi,
 nii saavad kaugemad sõlmed sinust teada ja nende vastused jõuavad sinuni.
 
-Repiitrid saadavad üleujutusega kuulutuse ise, kuid vaikimisi ainult iga 47 tunni
-järel. Vaikne võrk võib pärast sinu liitumist terve päeva tühi tunduda. Kui tahad
-repiitrit varem näha, palu selle omanikul või oma [kohalikul grupil](/community/)
-kuulutus saata.
+Repiiterid saadavad flood-kuulutuse ise, aga vaikimisi ainult iga 47 tunni järel ja mõni omanik lülitab selle välja. Sinu loend võib pärast liitumist jääda tühjaks 2 päevaks. Et repiiterit varem näha, palu omanikul või oma [kohalikul grupil](/community/) kuulutus saata.
 
-## 3. Repiiter on levialas {#reach}
+## 3. Leia levialas olev repiiter {#reach}
 
 Sinu companion ei saada sõnumeid edasi. Kui levialas pole repiitrit, kuuled
 ainult lähedal olevaid raadioid. Siseruumides vähendavad seinad leviala.
@@ -48,7 +45,7 @@ ainult lähedal olevaid raadioid. Siseruumides vähendavad seinad leviala.
 - Kontrolli, et antenn oleks kinni keeratud. Raadio, mis saadab ilma antennita,
   võib rikki minna.
 
-## 4. Rakendus lisab uued kontaktid {#auto-add}
+## 4. Lase rakendusel uusi kontakte lisada {#auto-add}
 
 Rakenduses on seade uute kontaktide automaatseks lisamiseks. Kui seade on väljas,
 ei jõua kuuldud sõlmed sinu loendisse. Samuti lisab rakendus ainult sõlmi,

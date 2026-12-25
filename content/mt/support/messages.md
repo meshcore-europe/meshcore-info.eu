@@ -5,11 +5,11 @@ description: Il-messaġġi ta' MeshCore ma jaslux? Iċċekkja l-kuntatti fuq iż
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b9c60bca'
-  seeded: '2026-12-13'
+  source_hash: '8c894a90'
+  seeded: '2026-12-25'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '9557c96c', 'bf9df677']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', '5e02c996', '2aac749f', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', 'f9cb8da3', '3526eddc', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 Din il-paġna hija bbażata fuq il-firmware 1.19.0 ta' MeshCore. L-ewwel iċċekkja
@@ -45,16 +45,9 @@ jmiss imur bi flood u jsib rotta ġdida.
 
 ## Messaġġ tal-kanal ma jasalx {#channel}
 
-**Tuża l-istess kanal tal-oħrajn.** Kanal huwa isem u ċavetta. F'kanal hashtag
-bħal `#nl`, iċ-ċavetta toħroġ mill-isem, għalhekk l-istess isem jagħti l-istess
-kanal. Iċċekkja kif ktibtu, inkluż il-`#`. F'kanal privat, għandek bżonn
-l-istess ċavetta tal-oħrajn. [Sib kanali](/guides/channels/) juri l-kanali
-li jinstemgħu f'pajjiżek, flimkien maċ-ċwievet tagħhom.
+**Iċċekkja li l-kanal huwa l-istess fuq iż-żewġ nodes.** Kanal huwa isem u ċavetta. Għal kanal bil-hashtag bħal `#nl`, iċ-ċavetta tiġi mill-isem, għalhekk l-istess isem jagħti l-istess kanal. Iċċekkja kif inhu miktub, flimkien mal-`#`. Għal kanal privat, kull wieħed mit-tnejn għandu bżonn l-istess ċavetta. [Sib il-kanali](/guides/channels/) turi l-kanali li jinstemgħu f'pajjiżek, biċ-ċwievet tagħhom.
 
-**Ir-repeaters ta' madwarek għandhom ir-reġjun tal-kanal.** Messaġġ tal-kanal
-dejjem imur bi flood. Meta jkollu reġjun, repeater li m'għandux dak ir-reġjun
-ma jgħaddihx, bħal fl-ewwel messaġġ dirett hawn fuq. Mingħajr reġjun jgħaddi,
-sakemm ir-repeater ma jimblokkax dawk.
+**Iċċekkja r-reġjun tal-kanal.** Messaġġ ta' kanal dejjem joħroġ bħala flood. Meta jġorr reġjun, repeater li m'għandux dak ir-reġjun ma jgħaddihx, l-istess bħal fl-ewwel messaġġ dirett hawn fuq. Mingħajr reġjun jgħaddi, sakemm ir-repeater ma jimblukkax messaġġi bħal dawn.
 
 ## Il-messaġġ tiegħek ma joħroġx {#reach}
 
@@ -76,15 +69,9 @@ jirrappurtaw antenni mibjugħa għal 868 MHz li huma magħmula għal 915 MHz. Ar
 l-[gwida tal-antenni](/guides/antenna/).
 [Segwi r-rotta](/support/reach-repeater/#ping) biex tara liema hop huwa dgħajjef.
 
-**Il-messaġġi tiegħek m'għandhom l-ebda reġjun.** Companion ġdid m'għandux
-reġjun issettjat. Ħafna żoni jissettjaw ir-repeaters tagħhom biex jarmu messaġġ
-mingħajr reġjun, mill-ewwel jew wara ċertu numru ta' hops. In-node tiegħek ma
-jiffiltrax dak li jirċievi skont ir-reġjun, għalhekk tibqa' taqra lill-oħrajn.
-Staqsi lill-[grupp lokali tiegħek](/community/) liema reġjun tissettja.
+**Iċċekkja jekk il-messaġġi tiegħek iġorrux reġjun.** Companion ġdid m'għandu l-ebda reġjun issettjat. F'ħafna żoni r-repeaters jarmu messaġġ mingħajr reġjun, minnufih jew wara ftit hops. In-node tiegħek ma jiffiltrax dak li jirċievi skont ir-reġjun, għalhekk tibqa' taqra lill-oħrajn. Staqsi lill-[grupp lokali tiegħek](/community/) liema reġjun għandek tissettja.
 
-**Issettjajt path hashes itwal.** Repeaters fuq firmware 1.13 jew eqdem jarmu
-messaġġi b'path hash ta' 2 jew 3 bytes. Erġa' ssettjah għal 1 byte
-fis-settings sperimentali tal-app u erġa' ibgħat.
+**Iċċekkja d-daqs tal-hash tal-path.** Repeaters b'firmware 1.13 jew eqdem jarmu messaġġi b'hash tal-path ta' 2 jew 3 bytes. Reġġgħu lura għal 1 byte fis-settings sperimentali tal-app u erġa' ibgħat.
 
 **L-app turi 10 dBm fuq Heltec V4.** Dan huwa korrett, għalhekk tgħollihx:
 l-amplifikatur fuq il-bord ibiddlu f'madwar 22 dBm.

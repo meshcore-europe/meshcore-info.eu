@@ -5,11 +5,11 @@ description: Dodaj svojo skupnost, napravo ali projekt, preglej prevod ali izbol
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e52033e3'
-  seeded: '2026-12-12'
+  source_hash: '112aae38'
+  seeded: '2026-12-25'
   fields: {title: '97b0c61b', lead: '676d9d91', description: '3bd97cd2'}
-  sections: ['6e9d4b61', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
-  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
+  sections: ['6e9d4b61', '8f48f564', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
+  blocks: ['2f9dd6e8', '44167907', '2c974708', '889ecdf5', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
 ---
 
 Vsa vsebina tega spletnega mesta je v javnem
@@ -21,6 +21,10 @@ vsako spremembo preveri pred objavo.
 Nimaš računa GitHub? Povej nam na [Discordu](https://discord.meshcore-info.eu/), če
 manjka kakšna skupina, če je podatek napačen ali če prevod zveni čudno. Zadevo
 nato prevzame prostovoljec.
+
+## Zakaj to delamo {#why}
+
+meshcore-info.eu in [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) delamo, ker imamo radi tehniko: radio, antene in omrežje, ki ga gradiš z lastnimi rokami. In ker mreža, ki dobro deluje, pomaga vsem, ki jo uporabljajo. Kjer je veliko repetitorjev blizu skupaj, omrežje deluje naprej, ko eden izpade. Za to so potrebni ljudje, ki vedo, katere nastavitve uporabljajo njihovi sosedje, in ki lahko vidijo, kaj počne njihovo vozlišče. Ta stran to razloži, analizator pa to pokaže. Oboje je brezplačno, brez oglasov, povezav do trgovin in sledenja.
 
 ## Dodaj svojo skupnost {#community}
 

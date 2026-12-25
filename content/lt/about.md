@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6097329d'
-  seeded: '2026-12-18'
+  source_hash: '12801d33'
+  seeded: '2026-12-25'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 MeshCore yra nemokama programinė įranga mažiems LoRa radijo įrenginiams. LoRa yra radijo technologija,
@@ -56,9 +56,9 @@ Vienas LoRa radijo įrenginys mieste pasiekia kelis kilometrus, o nuo kalvos ar 
 
 Mesh tinklas niekam nepriklauso. Kiekvienas mazgas ir kiekvienas retransliatorius priklauso kuriam nors bendruomenės nariui. Tinklas siekia tiek, kiek siekia jų retransliatoriai.
 
-## 3 mazgų rūšys {#roles}
+## Mazgų rūšys {#roles}
 
-Kokio tipo bus mazgas, pasirenki įrašydamas į jį programinę įrangą. Tavo pirmasis mazgas yra kompanionas.
+Mazgo rūšį pasirenki, kai įdiegi jame MeshCore. Tavo pirmasis mazgas yra kompanionas. Be 3 žemiau išvardytų, yra ir jutiklio mazgas, kuris matuoja įvairius dalykus: žiūrėk, [kam žmonės jį naudoja](#uses).
 
 **Kompanionas.** Tai tavo asmeninis radijo įrenginys. Su MeshCore programėle telefone ar nešiojamajame kompiuteryje jį susieji per Bluetooth arba USB, o kai kurie kompanionai turi savo ekraną ir klaviatūrą. Programėlėje skaitai ir rašai žinutes. Kompanionas saugo tavo kontaktus ir kanalus, taip pat žinutes, atėjusias, kol programėlė nebuvo prijungta. Kitų žinučių kompanionas neperduoda.
 
@@ -77,15 +77,7 @@ keliauja įrašytu maršrutu ir jas siunčia tik tame maršrute esantys retransl
 nutrūksta, programėlė vėl siunčia flood. Kiekviena kryptis turi savo maršrutą, todėl
 tavo žinutės ir atsakymai gali eiti per skirtingus retransliatorius.
 
-Gavėjas patvirtina kiekvieną tiesioginę žinutę. Per pirmąją žinutę patvirtinimas
-keliauja kartu su maršrutu ir grįžta flood būdu. Vėliau jis grįžta
-tuo pačiu maršrutu. Tavo programėlė pažymi, kad žinutė pristatyta, tik kai patvirtinimas
-pasiekia tave. Todėl kitas žmogus gali būti jau perskaitęs žinutę, o tavo programėlė vis dar
-laukia. Tokiu atveju patvirtinimas pasimetė arba grįžtantis signalas buvo per silpnas.
-
-Skelbimai maršrutizavime nedalyvauja. Retransliatoriai persiunčia flood paketus ir laikosi maršrutų,
-net neišgirdę nė vieno skelbimo. Skelbimas arba QR kodas tik įtraukia tave
-į kieno nors kontaktus. Tam žmogui reikia tavo viešojo rakto, kad galėtų atsiųsti tau tiesioginę žinutę.
+Gavėjas patvirtina kiekvieną tiesioginę žinutę, ir tavo programėlė tada pažymi ją kaip pristatytą. Kartais grįžtant pasimeta tik patvirtinimas. Kitas žmogus tavo žinutę jau perskaitė, o tavo programėlė dar laukia.
 
 Žinutės kanalui neturi vieno adresato, todėl jos visada siunčiamos flood būdu. Niekas
 jų nepatvirtina: nematai, kas žinutę gavo, o mazgas už ryšio zonos ribų
@@ -94,6 +86,18 @@ jos niekada nebegaus. Įrašus vėlesniam laikui saugo tik [kambario serveris](#
 Retransliatoriai įsimena, ką neseniai persiuntė, ir atmeta kopijas, kurios vėl atkeliauja kitu
 maršrutu. Žinutė gali pereiti per daugiausia 64 retransliatorius arba per 32, jei profilis naudoja 2 baitų
 ID.
+
+## Kaip toli nukeliauja žinutė {#reach}
+
+Stebėtojai yra mazgai, kurie praneša [meshcore-analyzer.eu](https://meshcore-analyzer.eu/), ką girdi. Jų pranešimai rodo, kaip toli žinutės nukeliauja iš tikrųjų. Šie skaičiai yra 2026 m. gruodžio 25 d.
+
+Stebėtojai per 24 valandas išgirdo apie 590 000 skirtingų paketų iš 38 šalių. Vien kanale Public žmonės ankstesnę savaitę rašė nuo 7500 iki 9500 žinučių per dieną.
+
+Dauguma ryšių yra trumpi. Daugiau nei pusė ryšių tarp 2 mazgų yra trumpesni nei 20 km, o 9 iš 10 yra trumpesni nei 100 km. Ilgiausias ryšys iš Nyderlandų, veikiantis abiem kryptimis, siekia 149 km, iki Vokietijos.
+
+Dauguma paketų atkeliauja po kelių šuolių. Šuolis yra vienas žingsnis nuo vieno retransliatoriaus iki kito. Pusė visų skelbimų girdimi per 4 šuolius, o 9 iš 10 per 8.
+
+Taigi pasieki savo miestą ir savo regioną, o kartais ir kaimyninę šalį. Su kitu Europos kraštu nesusirašinėji, ir taip yra tyčia: [regionai](/guides/settings/) išlaiko žinutes vietoje, todėl eterio laiko lieka šalia esantiems žmonėms.
 
 ## Šifravimas ir privatumas {#encryption}
 
@@ -113,7 +117,7 @@ Skelbimai pasirašomi, bet nešifruojami. Tavo mazgo pavadinimą ir vietą, jei 
 
 ## 868 MHz juosta Europoje {#band}
 
-Europoje MeshCore naudoja nedidelę 868 MHz juostos dalį, kurią kiekvienas gali naudoti be licencijos. Europos radijo profilis EU/UK (Narrow) veikia 869.618 MHz dažniu, 62.5 kHz pločio kanale. Tai patenka į 869.40-869.65 MHz pajuostę, kurioje leidžiama iki 500 mW e.r.p. Įrenginys joje gali siųsti ne daugiau kaip 10% laiko. Išsamiau apie tai ir apie kiekvienos šalies ribas rasi [retransliatoriaus vadovo teisiniame skyriuje](/repeater-guide/#legal).
+Europoje MeshCore naudoja nedidelę 868 MHz juostos dalį, kuria kiekvienas gali naudotis be licencijos. *Profilis* yra paruoštas radijo reikšmių rinkinys. Europos profilis, EU/UK (Narrow), naudoja 869.618 MHz su 62.5 kHz kanalu. Jis yra pojuostėje 869.40-869.65 MHz, kurioje leidžiama iki 500 mW e.r.p. Įrenginys ten gali siųsti ne daugiau kaip 10% laiko. [Retransliatorių vadovo teisinėje dalyje](/repeater-guide/#legal) rasi detales ir apribojimus pagal šalis.
 
 Visi vienos vietovės žmonės naudoja tą patį profilį, kitaip jų radijo įrenginiai vienas kito negirdi. Kai kurios šalys ir regionai naudoja kitą variantą: kurį, žino tavo [vietos grupė](/community/).
 
@@ -169,11 +173,3 @@ Kai kurios valdžios institucijos kuria arba bando atsarginį ryšį MeshCore pa
   Pirmiausia jie naudoja balso radijo ryšį, o MeshCore yra antrasis sluoksnis tekstinėms žinutėms.
 
 Ar mesh tinklas tavo apylinkėse veiks ekstremalioje situacijoje, niekas nežino.
-
-## Iš kur gaunami duomenys {#data}
-
-Paieška [vietos grupių](/community/) puslapyje vietovių ieško nemokamų vietovių ir pašto kodų sąrašų kopijoje iš [GeoNames](https://www.geonames.org/).
-Šie sąrašai platinami pagal licenciją
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Kopija saugoma
-šioje svetainėje. Tavo paieška niekada nepalieka tavo įrenginio, ir jokia užklausa nesiunčiama į
-GeoNames.

@@ -5,11 +5,11 @@ description: Zer gordetzen duen meshcore-info.eu webguneak zuri buruz, zer galde
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '418650f5'
-  seeded: '2026-12-13'
+  source_hash: 'e9508233'
+  seeded: '2026-12-25'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '56802ec6', '98256f33', 'be4643ed', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', '363d1082', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '02f1fe2f', '875afc9c', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Gune honek egiten ez duena {#not}
@@ -34,11 +34,7 @@ Hasiera-orriak zure nabigatzailearen hizkuntza hobetsiak irakurtzen ditu eta gun
 
 ## Guneak beste zerbitzariei eskatzen diena {#requests}
 
-Hasierako orriak eta Sarea orriak zuzeneko zenbakiak erakusten dituzte
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu) zerbitzaritik. Boluntario talde berak kudeatzen du zerbitzari hori.
-Kanalak bilatu orriak zuk hautatutako herrialdeko kanalak eskatzen dizkio zerbitzari horri.
-Eskaera bakoitzak zure IP helbidea eta nabigatzailearen izena eta bertsioa (user agent-a) daramatza.
-Kanalak bilatu orrian, hautatu duzun herrialdea ere badarama. Beste orririk ez da beste zerbitzaririk kontaktatzen.
+Hasierako orriak eta Sarea orriak zuzeneko zenbakiak erakusten dituzte [meshcore-analyzer.eu](https://meshcore-analyzer.eu) gunetik, boluntario talde berak kudeatzen duena. Beste orri batzuek, Lehen urratsak adibidez, zenbaki horien lerro bat erakusten dute izenburuaren azpian. Bilatu kanalak orriak zerbitzari horri eskatzen dizkio aukeratzen duzun herrialdeko kanalak. Eskaera bakoitzak zure IP helbidea, zure nabigatzailearen izena eta bertsioa (user agent) eta, Bilatu kanalak orrian, aukeratutako herrialdea daramatza. Zenbaki horiek ez dituen orri batek ez du beste zerbitzaririk kontaktatzen.
 
 ## Gure ostalariak ikusten duena {#host}
 
@@ -54,6 +50,10 @@ Flasherrak zure plakarako firmware fitxategia gune honen bidez lortzen du,
 MeshCore-k GitHub-en argitaratzen dituen bertsioetatik. GitHub-ek gure ostalaria ikusten du, ez zu.
 
 Gune hau kudeatzen duten boluntarioek ez dute Cloudflareren web-analitika aktibatzen. Ez dute bisitari bakoitzaren erregistroetarako sarbiderik ere.
+
+## Nondik datozen datuak {#data}
+
+[Tokiko taldeen](/community/) orriko bilaketak lekuak bilatzen ditu [GeoNames](https://www.geonames.org/) guneko leku eta posta-kodeen zerrenda libreen kopia batean, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) lizentziapean. Kopia gune honetan dago. Zure bilaketa ez da inoiz zure gailutik ateratzen eta ez da eskaerarik joaten GeoNames gunera.
 
 ## Beste guneetarako estekak {#links}
 

@@ -647,6 +647,12 @@
     "_seeded": "2026-11-02",
     "_source": "2890ece6"
   },
+  "home_live_nodes": {
+    "value": "mezgli dzirdēti pēdējās 7 dienās",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "0e5d5395"
+  },
   "home_live_source": {
     "value": "Skaitļi no meshcore-analyzer.eu",
     "_ai": true,
@@ -3671,6 +3677,12 @@
     "_seeded": "2026-12-18",
     "_source": "6931289c"
   },
+  "project.meshcore-crypto-guide.desc": {
+    "value": "Kā MeshCore šifrē privātās ziņas, kanālus un pieteikšanos retranslatoros, cilvēkiem, kas veido rīkus: paketes uzbūve, atslēgas un Python piemēri. Rakstīts 2026. gada janvārī tā laika programmaparatūrai, tāpēc pārbaudi detaļas pašreizējā pirmkodā.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "183be08c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "MeshCore ekosistēmas katalogs: reģionālie tīkli ar to radio iestatījumiem, ierīces, programmaparatūras būvējumi un programmatūra. Tajā ir arī 3D drukājami korpusi un retranslatora komandu saraksts.",
     "_ai": true,
@@ -5112,10 +5124,10 @@
     "_source": "fc015cac"
   },
   "cmd_erase_desc": {
-    "value": "Izdzēš mezgla failu sistēmu, arī iestatījumus un identitāti, un darbojas tikai pa seriālo savienojumu. Izmanto to rūpnīcas atiestatei, jo atsaukt to tu nevari.",
+    "value": "Izdzēš mezgla krātuvi, ieskaitot iestatījumus un identitāti. Darbojas tikai pa USB. Lieto to rūpnīcas iestatījumu atjaunošanai, jo to nevar atsaukt.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25",
+    "_source": "12a7bc44"
   },
   "cmd_room_post_desc": {
     "value": "Publicē ziņu istabā paša istabas servera vārdā. Visi istabā to saņem tāpat kā jebkuru citu ziņu.",
@@ -7926,10 +7938,10 @@
     "_source": "e8dc9deb"
   },
   "booklet_a_cost": {
-    "value": "Lai sāktu, tev vajag tikai companion (tā MeshCore sauc radio lomu saņēmēja pusē). Tādu var dabūt no 15 eiro, un labs parasti maksā ap 40. Nav pastāvīgu izmaksu, piemēram, abonementa, un tev nav jāreģistrējas.",
+    "value": "Sākumam pietiek ar companion: mazo radio, ar ko sūti savas ziņas. Tādu var atrast, sākot no 15 eiro, un labs maksā 25 līdz 60. Nav pastāvīgu izmaksu, piemēram, abonementa, un nav jāreģistrējas.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25",
+    "_source": "6b495f26"
   },
   "booklet_q_join": {
     "value": "Kā pievienoties?",
@@ -8052,10 +8064,10 @@
     "_source": "6e8065fb"
   },
   "booklet_about": {
-    "value": "meshcore-info.eu skaidro MeshCore Eiropai 33 valodās: iestatījumus, ceļvežus un rīkus, ko izmanto vietējie mesh tīkli. Vietni uztur brīvprātīgie, un palīdzība ir gaidīta.",
+    "value": "meshcore-info.eu izskaidro MeshCore Eiropai, 34 valodās: iestatījumus, ceļvežus un rīkus, ko kopīgo vietējie mesh tīkli. Vietni uztur brīvprātīgie, un jebkura palīdzība ir gaidīta.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25",
+    "_source": "045421f9"
   },
   "meetings_strip_title": {
     "value": "Nākamās 8 nedēļas",
@@ -8243,6 +8255,12 @@
     "_seeded": "2026-11-04",
     "_source": "8406d032"
   },
+  "meetings_all_count": {
+    "value": "Visas {n} tikšanās",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "b3506401"
+  },
   "meetings_next": {
     "value": "Nākamā tikšanās",
     "_ai": true,
@@ -8388,10 +8406,22 @@
     "_source": "65a782e4"
   },
   "meetings_add_open": {
-    "value": "Šai tikšanās var pievienoties ikviens, bez ielūguma.",
+    "value": "Uz šo tikšanos var nākt ikviens, bez ielūguma. Var arī pieteikties iepriekš.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25",
+    "_source": "7b3e4133"
+  },
+  "meetings_add_signup": {
+    "value": "Pieteikšanās lapa, ja vispirms jāpiesakās",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "bac7994f"
+  },
+  "meetings_signup": {
+    "value": "Vispirms piesakies",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "ecf5bcda"
   },
   "meetings_add_open_form": {
     "value": "Atvērt veidlapu GitHub",
@@ -8434,6 +8464,12 @@
     "_ai": true,
     "_seeded": "2026-11-04",
     "_source": "6d65a445"
+  },
+  "meetings_add_need_signup": {
+    "value": "Pievieno pilnu saiti uz pieteikšanās lapu, kas sākas ar https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "5df0395c"
   },
   "meetings_add_need_open": {
     "value": "Mēs pievienojam tikai tikšanās, kurām var pievienoties ikviens.",
@@ -8634,10 +8670,16 @@
     "_source": "e6c93768"
   },
   "home_near_settings_lead": {
-    "value": "Katram zemāk redzamajam apvidum ir savi radio iestatījumi. Izvēlies savējo.",
+    "value": "Katrai apkārtnei ir savi radio iestatījumi. Izvēlies savējos.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25",
+    "_source": "18bd5f86"
+  },
+  "home_near_meetings_count": {
+    "value": "{n} gaidāmas",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "cca28cca"
   },
   "home_near_settings_all": {
     "value": "Ieteicamie iestatījumi",

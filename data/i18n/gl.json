@@ -647,6 +647,12 @@
     "_seeded": "2026-11-02",
     "_source": "2890ece6"
   },
+  "home_live_nodes": {
+    "value": "nodos escoitados nos últimos 7 días",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "0e5d5395"
+  },
   "home_live_source": {
     "value": "Cifras de meshcore-analyzer.eu",
     "_ai": true,
@@ -3671,6 +3677,12 @@
     "_seeded": "2026-12-18",
     "_source": "6931289c"
   },
+  "project.meshcore-crypto-guide.desc": {
+    "value": "Como cifra MeshCore as mensaxes privadas, as canles e os inicios de sesión nos repetidores, para quen constrúe ferramentas: a estrutura do paquete, as claves e exemplos en Python. Escrito en xaneiro de 2026 para o firmware daquela, así que comproba os detalles co código fonte actual.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "183be08c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Un catálogo do ecosistema MeshCore: redes rexionais cos seus axustes de radio, dispositivos, compilacións de firmware e software. Tamén ten caixas para imprimir en 3D e unha lista de comandos de repetidor.",
     "_ai": true,
@@ -5112,10 +5124,10 @@
     "_source": "fc015cac"
   },
   "cmd_erase_desc": {
-    "value": "Borra o sistema de ficheiros do nodo, cos seus axustes e identidade, só desde a consola serie. Úsao para un restablecemento de fábrica, porque non podes desfacelo.",
+    "value": "Borra o almacenamento do nodo, incluídos os axustes e a identidade. Só funciona por USB. Úsao para restablecer os valores de fábrica, porque non se pode desfacer.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25",
+    "_source": "12a7bc44"
   },
   "cmd_room_post_desc": {
     "value": "Publica unha mensaxe na sala en nome do propio servidor de sala. Todas as persoas da sala recíbena como calquera outra publicación.",
@@ -7926,10 +7938,10 @@
     "_source": "e8dc9deb"
   },
   "booklet_a_cost": {
-    "value": "Para comezar só precisas un companion (o nome que MeshCore lle dá ao papel da radio no extremo receptor). Podes conseguir un desde 15 euros, e un bo adoita custar uns 40. Non hai custos fixos como unha subscrición, e non tes que rexistrarte.",
+    "value": "Para comezar abóndache un companion: a pequena radio coa que envías as túas mensaxes. Atopas un desde 15 euros, e un bo custa entre 25 e 60. Non hai custos recorrentes, como unha subscrición, e non tes que rexistrarte.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25",
+    "_source": "6b495f26"
   },
   "booklet_q_join": {
     "value": "Como me uno?",
@@ -8052,10 +8064,10 @@
     "_source": "6e8065fb"
   },
   "booklet_about": {
-    "value": "meshcore-info.eu explica MeshCore para Europa en 33 linguas: os axustes, as guías e as ferramentas que comparten as mallas locais. Os voluntarios manteñen a web, e a axuda é benvida.",
+    "value": "meshcore-info.eu explica MeshCore para Europa, en 34 linguas: os axustes, as guías e as ferramentas que comparten as mallas locais. Voluntarios manteñen o sitio e toda axuda é benvida.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25",
+    "_source": "045421f9"
   },
   "meetings_strip_title": {
     "value": "Próximas 8 semanas",
@@ -8243,6 +8255,12 @@
     "_seeded": "2026-11-04",
     "_source": "8406d032"
   },
+  "meetings_all_count": {
+    "value": "Todos os {n} encontros",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "b3506401"
+  },
   "meetings_next": {
     "value": "Próxima xuntanza",
     "_ai": true,
@@ -8388,10 +8406,22 @@
     "_source": "65a782e4"
   },
   "meetings_add_open": {
-    "value": "Calquera pode unirse a esta xuntanza, sen invitación.",
+    "value": "Calquera pode vir a este encontro, sen invitación. Tamén te podes apuntar antes.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25",
+    "_source": "7b3e4133"
+  },
+  "meetings_add_signup": {
+    "value": "Páxina de inscrición, se hai que apuntarse antes",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "bac7994f"
+  },
+  "meetings_signup": {
+    "value": "Apúntate antes",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "ecf5bcda"
   },
   "meetings_add_open_form": {
     "value": "Abrir o formulario en GitHub",
@@ -8434,6 +8464,12 @@
     "_ai": true,
     "_seeded": "2026-11-04",
     "_source": "6d65a445"
+  },
+  "meetings_add_need_signup": {
+    "value": "Engade a ligazón completa á páxina de inscrición, que comece por https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "5df0395c"
   },
   "meetings_add_need_open": {
     "value": "Só listamos xuntanzas ás que calquera pode unirse.",
@@ -8634,10 +8670,16 @@
     "_source": "e6c93768"
   },
   "home_near_settings_lead": {
-    "value": "Cada zona de abaixo ten os seus propios axustes de radio. Escolle a túa.",
+    "value": "Cada zona ten os seus axustes de radio. Escolle os teus.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25",
+    "_source": "18bd5f86"
+  },
+  "home_near_meetings_count": {
+    "value": "{n} próximos",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "cca28cca"
   },
   "home_near_settings_all": {
     "value": "Axustes recomendados",

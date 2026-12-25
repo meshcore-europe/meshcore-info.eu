@@ -5,11 +5,11 @@ description: 'Preparéier MeshCore fir e laange Stroumausfall: lued an test däi
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd4600a45'
-  seeded: '2026-12-18'
+  source_hash: '4d7e9406'
+  seeded: '2026-12-25'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
+  sections: ['1aeff80d', 'c0199dfb', 'c0c904d3', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', '34a375cc', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 En Companion an e Repeater op enger Batterie ginn d'Messagen weider, wann de
@@ -47,14 +47,9 @@ Repeateren ronderëm dech of, vun hire Batterien an vum Traffic.
 E Repeater gëtt Messagen fir jiddereen weider. Um Stroumnetz hält en op,
 wann de Stroum ausfält. Fir datt e weiderleeft:
 
-- **Gëff him eng Batterie.** Plang op d'mannst 5 bis 7 Deeg ouni Sonn an. De
-  [Repeater-Guide](/repeater-guide/#power) weist, wéi s du de Verbrauch moss
-  an d'Batterie an de Panneau dimensionéiers.
-- **Schalt de Stroumspuermodus an.** Mat `powersaving on` schléift de Repeater
-  tëscht de Paketen.
-- **Suerg dofir, datt d'Auer e Stroumausfall iwwersteet.** E Repeater ouni Auermodul
-  verléiert bei all Stroumausfall d'Zäit. Mat `clock sync` vun dengem Handy aus
-  stells du se nees.
+- **Gëff em eng Batterie.** Plang mat op d'mannst 5 bis 7 Deeg ouni Sonn. De [Repeater-Guide](/repeater-guide/#power) weist, wéi s du de Verbrauch moosst an d'Gréisst vu Batterie a Panneau wiels.
+- **Schalt d'Stroumspueren an.** `powersaving on` léisst de Repeater tëscht de Pakete schlofen.
+- **Hal d'Auer richteg.** E Repeater ouni Auer-Modul verléiert d'Zäit bei all Stroumausfall. `clock sync` vun dengem Telefon stellt se nees an.
 
 ## Wärend de Stroum fort ass {#during}
 

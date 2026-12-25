@@ -7,22 +7,20 @@ eyebrow: 868 MHz · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac192638'
-  seeded: '2026-12-12'
+  source_hash: '0adeb699'
+  seeded: '2026-12-25'
   fields: {title: '4ba5121d', lead: '21a9f471', description: 'fb70b834', eyebrow: '90002d20'}
-  sections: ['ac192638']
-  blocks: ['71f8d339', '6e023204', 'c12b3629']
+  sections: ['0adeb699']
+  blocks: ['240bb2bc', 'e919a4b2', 'c7fc15a2', '6e023204', 'c12b3629']
 ---
 
-Tukaj izberi ploščo, nato ti [Začni](/get-started/) pokaže, kako nanjo naložiš vdelano programsko opremo in jo seznaniš z
-aplikacijo. Za prvo vozlišče izberi **companion** z vgrajeno baterijo. Nosiš
-ga s sabo in pišeš sporočila iz aplikacije na telefonu ali prenosniku, prek povezave Bluetooth ali USB.
-Nekateri imajo svoj zaslon in tipkovnico ter delujejo samostojno. Za
-**repetitor** (vozlišče, ki posreduje sporočila naprej, večinoma na sončno energijo) izberi
-varčno ploščo s procesorjem nRF52840. **Sobni strežnik** shranjuje
-sporočila, da jih ljudje lahko preberejo pozneje. Izberi različico za 868 MHz in priključi
-anteno, preden napravo vklopiš. [Vodnik po antenah](/guides/antenna/)
-opisuje, katero anteno, priključek in kabel vozlišče potrebuje.
+Za prvo vozlišče izberi **companion** z vgrajeno baterijo, v različici za 868 MHz. [Prvi koraki](/get-started/) te nato vodi od škatle do prvega sporočila.
+
+- **Companion:** vozlišče, ki ga nosiš s seboj in s katerega pišeš, z aplikacijo v telefonu ali prenosniku. Nekatera imajo svoj zaslon in tipkovnico ter delujejo samostojno.
+- **Repetitor:** vozlišče, ki posreduje sporočila, največkrat na sončno energijo. Izberi ploščo z majhno porabo in procesorjem nRF52840.
+- **Sobni strežnik:** vozlišče, ki shranjuje sporočila, da jih ljudje lahko preberejo pozneje.
+
+Anteno priključi, preden vozlišče vklopiš. [Vodnik za antene](/guides/antenna/) razloži, katero anteno, priključek in kabel potrebuješ.
 
 Vsaka spodaj navedena plošča ima uradno različico MeshCore za vsako vlogo, ki je pri njej prikazana.
 Vsaka kartica vodi do specifikacij proizvajalca in kaže datum, ko smo jih nazadnje preverili.

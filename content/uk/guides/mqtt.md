@@ -5,11 +5,11 @@ description: Перетвори ретранслятор на ESP32 на спо�
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '81677637'
-  seeded: '2026-12-12'
+  source_hash: '451324cf'
+  seeded: '2026-12-25'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
+  sections: ['14989064', '178bccdd', '311cb4be', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '3d849af8', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '07d1bd26', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Спостерігач (observer) це вузол, який ще й передає почуте через MQTT по Wi-Fi. Кожен спостерігач показує трохи більше mesh-мережі в
@@ -18,7 +18,7 @@ translation:
 
 {{< callout type="warning" >}}
 Цей посібник стосується **прошивки DMC observer**. Це збірка
-[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore) для спостерігачів на основі MeshCore 1.18.0. У стандартному MeshCore немає MQTT. Усі команди нижче взято з вихідного коду прошивки, збірка `32dd8ad` від 19 жовтня 2026 року.
+[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore) для спостерігачів на основі MeshCore 1.19.0. У стандартному MeshCore немає MQTT. Усі команди нижче взято з вихідного коду прошивки, збірка `32dd8ad` від 19 жовтня 2026 року.
 {{< /callout >}}
 
 ## Що тобі потрібно {#need}
@@ -46,7 +46,7 @@ translation:
 2. Першого разу вибери **Full flash**: цей режим замінює все на платі, зокрема таблицю розділів. Оновлення застосунку зберігає вміст плати й годиться для наступних оновлень.
 3. Налаштуй ретранслятор як завжди: назву, радіопресет і пароль адміністратора, як описано в [посібнику з ретранслятора](/repeater-guide/#config).
 
-Це збірка **dev**. Коли ти вводиш `ota update`, вона оновлюється з каналу dev. У стабільному каналі досі версія 1.17.1, тому для цього посібника залишайся на dev.
+Ця прошивка є **dev** версією і оновлюється з каналу dev, коли ти вводиш `ota update`. Канал stable має 1.19.0.1. Щоб перейти на нього, введи `ota branch stable`.
 
 ## Налаштування {#settings}
 

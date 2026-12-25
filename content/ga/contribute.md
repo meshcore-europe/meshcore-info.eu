@@ -5,16 +5,20 @@ description: Cuir do phobal, gléas nó tionscadal leis, déan athbhreithniú ar
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e52033e3'
-  seeded: '2026-12-13'
+  source_hash: '112aae38'
+  seeded: '2026-12-25'
   fields: {title: '97b0c61b', lead: '676d9d91', description: '3bd97cd2'}
-  sections: ['6e9d4b61', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
-  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
+  sections: ['6e9d4b61', '8f48f564', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
+  blocks: ['2f9dd6e8', '44167907', '2c974708', '889ecdf5', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
 ---
 
 Tá gach rud ar an suíomh seo i [stór GitHub](https://github.com/meshcore-europe/meshcore-info.eu) poiblí. Is trí fhoirm ar GitHub (issue) a dhéantar athruithe beaga. Cuirtear aon rud níos mó isteach mar pull request: athrú molta ar na comhaid a ndéanann cothabhálaí athbhreithniú air. Seiceálann cothabhálaí gach athrú sula bhfoilsítear é.
 
 Níl cuntas GitHub agat? Inis dúinn ar [Discord](https://discord.meshcore-info.eu/): grúpa atá ar iarraidh, fíric mhícheart nó aistriúchán a bhfuil blas aisteach air. Tabharfaidh oibrí deonach faoi as sin.
+
+## Cén fáth a ndéanaimid é seo {#why}
+
+Déanaimid meshcore-info.eu agus [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) mar is breá linn an teicneolaíocht: raidió, aeróga agus líonra a thógann tú le do lámha féin. Agus mar go gcabhraíonn mogalra a oibríonn go maith le gach duine a úsáideann é. San áit a bhfuil go leor athsheoltóirí gar dá chéile, leanann an líonra ar aghaidh nuair a thiteann ceann amháin as. Teastaíonn daoine chuige sin a bhfuil a fhios acu cé na socruithe a úsáideann a gcomharsana, agus atá in ann a fheiceáil cad atá á dhéanamh ag a nód. Míníonn an suíomh seo é sin agus taispeánann an anailíseoir é. Tá an dá cheann saor in aisce, gan fógraí, naisc siopa ná rianú.
 
 ## Cuir do phobal leis {#community}
 

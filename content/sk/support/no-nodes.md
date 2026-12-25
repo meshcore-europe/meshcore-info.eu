@@ -5,16 +5,16 @@ description: MeshCore nezobrazuje žiadne uzly ani kontakty? Skontroluj predvoľ
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'df4a3078'
-  seeded: '2026-12-12'
+  source_hash: '269e2e62'
+  seeded: '2026-12-25'
   fields: {title: 'f2065b3e', lead: 'c6cf143e', description: '9a6d88cf'}
-  sections: ['83a99ea7', 'b9e83500', '6685312e', 'e5022857', '6c90aa03', 'eb515a45']
-  blocks: ['83a99ea7', 'b94e1928', '581cdc25', 'b48d4393', 'ffb1cdc7', '2b8e3c89', '2290e84b', 'b762c6c1', '51486804', 'c545c4d1', '13154768', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
+  sections: ['83a99ea7', 'c9471222', '2697fe93', 'e7d1fd3c', '0e4e6163', 'eb515a45']
+  blocks: ['83a99ea7', '55d07a06', '581cdc25', 'b48d4393', '7b901d1b', '2b8e3c89', '7b43ed6d', 'cdf7970e', '51486804', 'c545c4d1', 'd8fb9e38', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
 ---
 
 Táto stránka vychádza z firmvéru MeshCore 1.19.0.
 
-## 1. Tvoja predvoľba zodpovedá tvojej oblasti {#preset}
+## 1. Skontroluj svoju predvoľbu {#preset}
 
 Dva uzly sa navzájom počujú, len keď majú rovnakú frekvenciu, šírku pásma,
 spreading factor a coding rate. Tieto hodnoty spolu tvoria predvoľbu rádia.
@@ -24,18 +24,16 @@ V [nastaveniach pre tvoju oblasť](/guides/settings/) si vyhľadaj predvoľbu, k
 tam používajú, a nastav rovnakú v aplikácii. Samotný názov predvoľby nestačí:
 skontroluj všetky 4 hodnoty.
 
-## 2. Poslal si advert {#advert}
+## 2. Pošli advert {#advert}
 
 Advertom uzol oznamuje meshu svoje meno a kľúč. Companion, teda uzol, z ktorého
 píšeš správy, pošle advert len vtedy, keď v aplikácii stlačíš tlačidlo advert.
 Vyber flood advert: repeatery ho posúvajú ďalej, takže sa o tebe dozvedia
 aj vzdialenejšie uzly a ich odpovede sa vrátia k tebe.
 
-Repeatery posielajú flood advert samy, no predvolene len každých 47 hodín.
-Tichý mesh môže deň po pripojení vyzerať prázdny. Ak chceš repeater vidieť
-skôr, požiadaj jeho majiteľa alebo svoju [miestnu skupinu](/community/), aby poslali advert.
+Repeatery posielajú flood advert samy, ale predvolene len každých 47 hodín a niektorí majitelia to vypínajú. Tvoj zoznam môže po pripojení ostať prázdny 2 dni. Ak chceš repeater vidieť skôr, požiadaj majiteľa alebo svoju [miestnu skupinu](/community/), aby poslali advert.
 
-## 3. V dosahu je repeater {#reach}
+## 3. Nájdi repeater v dosahu {#reach}
 
 Tvoj companion správy ďalej neposúva. Bez repeatera v dosahu počuješ len
 rádiá vo svojej blízkosti. V budove steny skracujú dosah.
@@ -46,7 +44,7 @@ rádiá vo svojej blízkosti. V budove steny skracujú dosah.
 - Skontroluj, či je anténa priskrutkovaná. Rádio, ktoré vysiela bez antény,
   sa môže pokaziť.
 
-## 4. Aplikácia pridáva nové kontakty {#auto-add}
+## 4. Nechaj aplikáciu pridávať nové kontakty {#auto-add}
 
 Aplikácia má nastavenie na automatické pridávanie nových kontaktov. Keď je vypnuté,
 uzly, ktoré počuješ, sa do tvojho zoznamu nedostanú. Aplikácia navyše pridáva

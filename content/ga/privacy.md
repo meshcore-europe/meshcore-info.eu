@@ -5,11 +5,11 @@ description: Na rudaí a stórálann meshcore-info.eu fút, na rudaí a iarrann 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '418650f5'
-  seeded: '2026-12-13'
+  source_hash: 'e9508233'
+  seeded: '2026-12-25'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '56802ec6', '98256f33', 'be4643ed', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', '363d1082', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '02f1fe2f', '875afc9c', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Rudaí nach ndéanann an suíomh seo {#not}
@@ -34,13 +34,7 @@ Léann an leathanach tosaigh teangacha roghnaithe do bhrabhsálaí agus osclaío
 
 ## Rudaí a iarrann an suíomh ar fhreastalaithe eile {#requests}
 
-Taispeánann an leathanach baile agus an leathanach Líonra uimhreacha beo ó
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu). Is é an grúpa céanna
-oibrithe deonacha a ritheann an freastalaí sin. Iarrann an leathanach Aimsigh
-cainéil ar an bhfreastalaí sin cainéil na tíre a roghnaíonn tú. Bíonn i ngach
-iarratas do sheoladh IP, ainm agus leagan do bhrabhsálaí (an gníomhaire
-úsáideora) agus, ar an leathanach Aimsigh cainéil, an tír a roghnaigh tú. Ní
-dhéanann aon leathanach eile teagmháil le freastalaí eile.
+Taispeánann an leathanach baile agus an leathanach An líonra uimhreacha beo ó [meshcore-analyzer.eu](https://meshcore-analyzer.eu), atá á reáchtáil ag an ngrúpa céanna oibrithe deonacha. Taispeánann cúpla leathanach eile, ar nós Cuir tús leis, líne amháin de na huimhreacha sin faoin teideal. Iarrann an leathanach Aimsigh cainéil ar an bhfreastalaí sin cainéil na tíre a roghnaíonn tú. Iompraíonn gach iarratas do sheoladh IP, ainm agus leagan do bhrabhsálaí (user agent) agus, ar Aimsigh cainéil, an tír a roghnaigh tú. Ní dhéanann leathanach gan na huimhreacha sin teagmháil le haon fhreastalaí eile.
 
 ## Rudaí a fheiceann ár n-óstach {#host}
 
@@ -56,6 +50,10 @@ Faigheann an flasher an comhad dochtearraí do do bhord tríd an suíomh seo, ó
 eisiúintí MeshCore ar GitHub. Feiceann GitHub ár n-óstach, ní tusa.
 
 Ní chuireann na hoibrithe deonacha a ritheann an suíomh seo anailís ghréasáin Cloudflare ar siúl, agus níl rochtain acu ar logaí cuairteoirí aonair.
+
+## Cad as a dtagann na sonraí {#data}
+
+Cuardaíonn an cuardach ar leathanach na [ngrúpaí áitiúla](/community/) áiteanna i gcóip de liostaí saora áiteanna agus cód poist [GeoNames](https://www.geonames.org/), faoin gceadúnas [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Tá an chóip ar an suíomh seo. Ní fhágann do chuardach do ghléas choíche agus ní théann aon iarratas chuig GeoNames.
 
 ## Naisc chuig suíomhanna eile {#links}
 

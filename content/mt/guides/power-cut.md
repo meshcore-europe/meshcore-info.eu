@@ -5,11 +5,11 @@ description: 'Ipprepara MeshCore għal qtugħ twil tad-dawl: iċċarġja u ittes
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd4600a45'
-  seeded: '2026-12-18'
+  source_hash: '4d7e9406'
+  seeded: '2026-12-25'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
+  sections: ['1aeff80d', 'c0199dfb', 'c0c904d3', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', '34a375cc', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 Companion u repeater fuq batterija jibqgħu jgħaddu l-messaġġi meta
@@ -49,14 +49,9 @@ jiddependi mir-repeaters ta' madwarek, mill-batteriji tagħhom u mit-traffiku.
 Repeater jgħaddi l-messaġġi 'il quddiem għal kulħadd. Fuq il-mejns,
 jieqaf meta jintefa d-dawl. Biex iżżommu jaħdem:
 
-- **Agħtih batterija.** Ippjana għal mill-inqas 5 sa 7 ijiem mingħajr
-  xemx. Il-[gwida tar-repeater](/repeater-guide/#power) turik kif tkejjel
-  il-konsum u kif tagħżel id-daqs tal-batterija u tal-pannell.
-- **Ixgħel l-iffrankar tal-enerġija.** Bil-kmand `powersaving on`,
-  ir-repeater jorqod bejn pakkett u ieħor.
-- **Ħejji l-arloġġ għall-qtugħ.** Repeater mingħajr modulu tal-arloġġ
-  jitlef il-ħin f'kull qtugħ tad-dawl. Bil-kmand `clock sync` mit-telefon
-  tiegħek, terġa' tissettjah.
+- **Agħtih batterija.** Ippjana għal mill-inqas 5 sa 7 ijiem mingħajr xemx. Il-[gwida tar-repeaters](/repeater-guide/#power) turi kif tkejjel il-konsum u tagħżel id-daqs tal-batterija u tal-pannell.
+- **Ixgħel l-iffrankar tal-enerġija.** `powersaving on` iħalli lir-repeater jorqod bejn pakkett u ieħor.
+- **Żomm l-arloġġ tajjeb.** Repeater mingħajr modulu tal-arloġġ jitlef il-ħin ma' kull qtugħ tad-dawl. `clock sync` mill-mowbajl tiegħek jerġa' jissettjah.
 
 ## Waqt li d-dawl ikun mitfi {#during}
 

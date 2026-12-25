@@ -7,23 +7,20 @@ eyebrow: 868 MHz · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac192638'
-  seeded: '2026-12-13'
+  source_hash: '0adeb699'
+  seeded: '2026-12-25'
   fields: {title: '4ba5121d', lead: '21a9f471', description: 'fb70b834', eyebrow: '90002d20'}
-  sections: ['ac192638']
-  blocks: ['71f8d339', '6e023204', 'c12b3629']
+  sections: ['0adeb699']
+  blocks: ['240bb2bc', 'e919a4b2', 'c7fc15a2', '6e023204', 'c12b3629']
 ---
 
-Wiel hei e Board, duerno weist [Get started](/get-started/) dir, wéi s de en
-flashs an d'App koppels. Fir däin éischten Node wiel e **Companion** mat
-agebauter Batterie. Du dréis en mat dir a schreifs Messagen aus der App op dengem
-Handy oder Laptop, iwwer Bluetooth oder USB. Verschiddener hunn en eegenen
-Ecran an eng eege Tastatur a funktionéieren eleng. Fir e **Repeater** (en Node,
-deen Messagen weidergëtt, meeschtens mat Solarstroum) wiel e Board mat wéineg
-Stroumverbrauch an dem nRF52840-Prozessor. E **Room Server** späichert Messagen,
-sou datt d'Leit se méi spéit liese kënnen. Huel d'868 MHz-Versioun, a maach
-d'Antenn drun, ier s de en aschalts. Den [Antennen-Guide](/guides/antenna/)
-erkläert, wéi eng Antenn, wéi e Stecker a wéi e Kabel en Node brauch.
+Fir däin éischten Node huel e **Companion** mat agebauter Batterie, an der Versioun fir 868 MHz. Duerno bréngt [Éischt Schrëtt](/get-started/) dech vun der Këscht bis bei däin éischte Message.
+
+- **Companion:** den Node, deen s du mathëls a vun deem aus du schreifs, mat der App um Telefon oder Laptop. E puer hunn en eegene Schierm an eng eegen Tastatur a funktionéieren eleng.
+- **Repeater:** en Node, dee Messagë weidergëtt, dacks mat Solarstroum. Huel e spuersaamt Board mam Prozessor nRF52840.
+- **Room Server:** en Node, dee Messagë späichert, fir datt d'Leit se méi spéit liese kënnen.
+
+Schléiss d'Antenn un, ier s du en Node aschalts. Den [Antennen-Guide](/guides/antenna/) erkläert, wéi eng Antenn, wéi ee Stecker a wéi ee Kabel et brauch.
 
 All Board hei ënnen huet en offizielle MeshCore-Build fir all Roll, déi et weist.
 All Kaart verlinkt op d'Spezifikatioune vum Hiersteller a weist, wéini mir se fir d'lescht gepréift hunn.

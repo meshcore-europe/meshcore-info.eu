@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e4e0e0b8'
+  source_hash: '33e23dbb'
   seeded: '2026-12-25'
   fields: {title: '1305821e', lead: '36919c1d', description: '65340232'}
-  sections: ['e3b0c442', 'f957f451', '8fecb0a2', 'a3664b44', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
-  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', 'd07f399c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
+  sections: ['e3b0c442', 'f957f451', '8fecb0a2', '4a5c9169', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
+  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', '7b037f6c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
 ---
 
 ## Kartelak {#posters}
@@ -49,17 +49,17 @@ Kopiatu testu hau klub-aldizkari, buletin edo tokiko egunkari baterako. Bete
 kortxete arteko zatiak, laburtu testua behar baduzu, eta aipatu meshcore-info.eu
 iturri gisa.
 
-> **Mezuak irratiz, internet gabe**
+> **Mezuak irrati bidez, internetik gabe**
 >
-> [Zure herrian], jendeak elkarri testu-mezuak bidaltzen dizkio irrati txikiekin,
-> internet eta harpidetzarik gabe. Sareak MeshCore du izena.
-> Irrati bakoitzak mezua hurrengoari pasatzen dio, teilatuz teilatu. Horrela
-> mezuak kilometro asko egin ditzake. Irrati hauetako asko eguzki-panelekin eta
-> bateriekin dabiltza. Horri esker, sareak lanean jarrai dezake sare mugikorra
-> erorita dagoenean. Edonor batu daiteke 15 eta 40 euro inguruko irrati txiki
-> batekin eta telefonoan doako aplikazio batekin. [Zure taldearen izena]
-> taldeak hasten laguntzen dizu, eta [noiz eta non] biltzen da. MeshCore-ri
-> buruzko informazio gehiago, 34 hizkuntzatan, meshcore-info.eu webgunean duzu.
+> [zure herria] herrian jendeak testu-mezuak bidaltzen dizkio elkarri irrati txikiekin,
+> internetik eta harpidetzarik gabe. Sareak MeshCore du izena.
+> Irrati bakoitzak mezua hurrengoari pasatzen dio, teilatutik teilatura, eta horrela
+> kilometro asko egin ditzake. Irrati horietako asko eguzki-panelekin eta
+> bateriekin dabiltza, beraz sareak aurrera jarrai dezake sare mugikorra
+> erortzen denean. Edonork har dezake parte irrati txiki batekin, 15 eurotik aurrera, eta doako
+> aplikazio batekin telefonoan. [Zure taldearen izena] taldeak hasten laguntzen dizu eta
+> [noiz eta non] biltzen da. MeshCore sareari buruz gehiago, 34 hizkuntzatan,
+> meshcore-info.eu gunean.
 
 ## Margotzeko orriak {#colouring}
 

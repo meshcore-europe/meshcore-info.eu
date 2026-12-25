@@ -6,18 +6,14 @@ description: 'MeshCore tiešsaistes kartes, pārklājuma kartes un pakešu anali
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6063c41f'
-  seeded: '2026-12-13'
+  source_hash: 'e0c67ce5'
+  seeded: '2026-12-25'
   fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
-  sections: ['6063c41f']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
+  sections: ['e0c67ce5']
+  blocks: ['e867bc5e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
-Mezgls parādās šajās kartēs, kad to publisko tā īpašnieks vai kad to uztver
-*novērotājs*: mezgls, kas visu uztverto pārsūta pa MQTT. Tāpēc neviena karte
-nav pilnīga. Analizatori rāda datplūsmu, ko saņem to novērotāji: paketes,
-maršrutus un kanālu aktivitāti. Tiešās ziņas paliek šifrētas, tāpēc neviens
-analizators nerāda to saturu.
+Mezgls parādās šajās kartēs, kad īpašnieks to publicē vai kad to dzird *novērotājs*: mezgls, kas internetā ziņo, ko dzird. Tāpēc neviena karte nav pilnīga. Analizatori rāda datplūsmu, ko saņem to novērotāji: paketes, maršrutus un kanālu aktivitāti. Tiešās ziņas paliek šifrētas, tāpēc neviens analizators nerāda, kas tajās rakstīts.
 
 Kartē mezgls atrodas tur, kur to novietojis īpašnieks, un šī vieta var būt
 nepareiza vai novecojusi. Flood ziņa izplatās pa vairākiem ceļiem vienlaikus. Kartē redzamais maršruts ir

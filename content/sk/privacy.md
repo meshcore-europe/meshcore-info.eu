@@ -5,11 +5,11 @@ description: Čo meshcore-info.eu o tebe ukladá, na čo sa pýta iných servero
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '418650f5'
-  seeded: '2026-12-12'
+  source_hash: 'e9508233'
+  seeded: '2026-12-25'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '56802ec6', '98256f33', 'be4643ed', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', '363d1082', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '02f1fe2f', '875afc9c', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Čo tento web nerobí {#not}
@@ -47,12 +47,7 @@ Ak ho chceš odstrániť, vymaž v prehliadači údaje webu.
 
 ## Čo web žiada od iných serverov {#requests}
 
-Domovská stránka a stránka Sieť zobrazujú živé čísla z
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu), ktorý prevádzkuje tá istá skupina
-dobrovoľníkov. Stránka Nájdi kanály si od tohto servera vyžiada kanály
-krajiny, ktorú vyberieš. Každá požiadavka obsahuje tvoju IP adresu, názov a verziu
-tvojho prehliadača (user agent) a na stránke Nájdi kanály aj zvolenú krajinu.
-Žiadna iná stránka sa nepripája k inému serveru.
+Domovská stránka a stránka Sieť ukazujú živé čísla z [meshcore-analyzer.eu](https://meshcore-analyzer.eu), ktorý prevádzkuje tá istá skupina dobrovoľníkov. Niekoľko ďalších stránok, napríklad Začíname, ukazuje pod nadpisom jeden riadok s týmito číslami. Stránka Nájdi kanály žiada od tohto servera kanály krajiny, ktorú vyberieš. Každá požiadavka nesie tvoju IP adresu, názov a verziu tvojho prehliadača (user agent) a na stránke Nájdi kanály aj vybranú krajinu. Stránka bez týchto čísel nekontaktuje žiadny iný server.
 
 ## Čo vidí náš poskytovateľ hostingu {#host}
 
@@ -74,6 +69,10 @@ MeshCore na GitHube. GitHub vidí nášho poskytovateľa hostingu, nie teba.
 
 Dobrovoľníci, ktorí prevádzkujú tento web, nezapínajú webovú analytiku Cloudflare
 a nemajú prístup k záznamom o jednotlivých návštevníkoch.
+
+## Odkiaľ pochádzajú údaje {#data}
+
+Vyhľadávanie na stránke [miestnych skupín](/community/) hľadá miesta v kópii voľných zoznamov miest a poštových smerovacích čísel z [GeoNames](https://www.geonames.org/) pod licenciou [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Kópia je na tejto stránke. Tvoje vyhľadávanie nikdy neopustí tvoje zariadenie a na GeoNames nejde žiadna požiadavka.
 
 ## Odkazy na iné weby {#links}
 

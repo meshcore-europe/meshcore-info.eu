@@ -6,18 +6,14 @@ description: 'Live-Kaarte vu MeshCore, Ofdeckungskaarten a Paketanalysatoren fir
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6063c41f'
-  seeded: '2026-12-13'
+  source_hash: 'e0c67ce5'
+  seeded: '2026-12-25'
   fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
-  sections: ['6063c41f']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
+  sections: ['e0c67ce5']
+  blocks: ['e867bc5e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
-En Node erschéngt op dëse Kaarten, wann säin Eegentëmer en publizéiert oder wann en
-*Observer* en héiert: en Node, deen dat, wat en héiert, iwwer MQTT weiderschéckt. Dofir ass keng Kaart
-komplett. Analyser weisen de Verkéier, deen hir Observer kréien: Paketen,
-Routen an d'Aktivitéit op de Kanäl. Direkt Noriichte bleiwe verschlësselt, dofir weist keen Analyser,
-wat dra steet.
+En Node erschéngt op dëse Kaarten, wann de Besëtzer e verëffentlecht oder wann en *Observer* en héiert: en Node, deen iwwer Internet mellt, wat en héiert. Dofir ass keng Kaart komplett. Analyzere weisen den Traffic, deen hir Observer empfänken: Paketen, Weeër a Kanalaktivitéit. Direktmessage bleiwe verschlësselt, also weist keen Analyzer, wat dra steet.
 
 En Node steet op enger Kaart do, wou säin Eegentëmer en higesat huet, an dat kann falsch oder net méi
 aktuell sinn. Eng Flood-Noriicht reest gläichzäiteg iwwer e puer Weeër. Eng Route op enger Kaart ass de Wee

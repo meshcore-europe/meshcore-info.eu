@@ -5,11 +5,11 @@ description: Engade a túa comunidade, un dispositivo ou un proxecto, revisa unh
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e52033e3'
-  seeded: '2026-12-13'
+  source_hash: '112aae38'
+  seeded: '2026-12-25'
   fields: {title: '97b0c61b', lead: '676d9d91', description: '3bd97cd2'}
-  sections: ['6e9d4b61', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
-  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
+  sections: ['6e9d4b61', '8f48f564', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
+  blocks: ['2f9dd6e8', '44167907', '2c974708', '889ecdf5', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
 ---
 
 Todo o contido deste sitio está nun
@@ -21,6 +21,10 @@ mantedor comproba cada cambio antes de que se publique.
 Non tes conta de GitHub? Cóntanolo en [Discord](https://discord.meshcore-info.eu/): un
 grupo que falta, un dato incorrecto ou unha tradución que soa rara. Un voluntario
 encárgase do resto.
+
+## Por que facemos isto {#why}
+
+Facemos meshcore-info.eu e [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) porque nos gusta a técnica: a radio, as antenas e unha rede que constrúes coas túas mans. E porque unha malla que funciona ben axuda a todos os que a usan. Onde hai moitos repetidores preto uns dos outros, a rede segue funcionando cando un cae. Para iso fan falta persoas que saiban que axustes usan os seus veciños e que poidan ver que fai o seu nodo. Este sitio explícao e o analizador amósao. Os dous son de balde, sen anuncios, ligazóns a tendas nin rastrexo.
 
 ## Engade a túa comunidade {#community}
 

@@ -5,18 +5,18 @@ description: Antena duen kutxa txiki bat aurkitu duzu teilatu batean, zutoin bat
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '018ea943'
-  seeded: '2026-12-13'
+  source_hash: 'f368db5f'
+  seeded: '2026-12-25'
   fields: {title: '8633b4b9', lead: '12b404e8', description: 'a3b7646d'}
-  sections: ['e3b0c442', '6306b5b8', '2662151f', 'd0e9a95d']
-  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', '324858b3', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
+  sections: ['e3b0c442', '7a033bc9', '2662151f', 'd0e9a95d']
+  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', 'd3fcdf44', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
 ---
 
 ## Kutxak egiten duena {#what}
 
 [MeshCore](/about/) sistemak testu-mezuak irratiz bidaltzen ditu, internetik eta harpidetzarik gabe. Errepikagailu batek mezu labur horiek jaso eta aurrera bidaltzen ditu. Leku altu batetik urrunago iristen da. Horregatik aurkituko dituzu kutxa hauek teilatuetan, zutoinetan eta zuhaitzetan. Boluntarioek jartzen eta zaintzen dituzte.
 
-Mezuak aurrera bidaltzea da kutxak egiten duen gauza bakarra. Ez du filmatzen eta ez du grabatzen. Wi-Fi edo internetik gabe dabil. Kanpoan bere bateriarekin eta eguzki-panel txiki batekin ibil daiteke. Kable batekin ere ibil daiteke. Kutxatik kable bat badoa zure eraikinera, galdetu kutxa zaintzen duenari zertarako den.
+Kutxak mezuak birbidali besterik ez du egiten. Ez du filmatzen ez grabatzen, eta Wi-Fi edo internetik gabe dabil. Kanpoan, bere bateriarekin eta eguzki-panel txiki batekin ibil daiteke. Kable bidez ere elika daiteke. Kutxatik zure eraikinera kable bat badoa, galdetu kutxa zaintzen duen pertsonari zertarako den.
 
 Legeak mugatzen du zenbateko indarra izan dezakeen haren irrati-seinaleak. Denboraren zer zatitan bidal dezakeen ere mugatzen du. Eraikinaren jabearentzako orriak [zenbaki horiek ematen ditu](/guides/host-a-repeater/#radio). Haien ondoan, antena baten ondoan dagoen jendearentzako nazioarteko muga dago.
 

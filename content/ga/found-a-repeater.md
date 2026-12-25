@@ -5,11 +5,11 @@ description: Fuair tú bosca beag a bhfuil aeróg air ar dhíon, ar chuaille nó
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '018ea943'
-  seeded: '2026-12-13'
+  source_hash: 'f368db5f'
+  seeded: '2026-12-25'
   fields: {title: '8633b4b9', lead: '12b404e8', description: 'a3b7646d'}
-  sections: ['e3b0c442', '6306b5b8', '2662151f', 'd0e9a95d']
-  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', '324858b3', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
+  sections: ['e3b0c442', '7a033bc9', '2662151f', 'd0e9a95d']
+  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', 'd3fcdf44', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
 ---
 
 ## Cad a dhéanann an bosca {#what}
@@ -19,11 +19,7 @@ Faigheann athsheoltóir na teachtaireachtaí gearra sin agus cuireann sé ar agh
 Sroicheann sé níos faide ó áit ard. Mar sin, feiceann tú na boscaí seo ar dhíonta,
 ar chuaillí agus i gcrainn. Cuireann oibrithe deonacha suas iad agus tugann siad aire dóibh.
 
-Ní dhéanann an bosca aon rud eile ach teachtaireachtaí a chur ar aghaidh. Ní dhéanann sé
-scannánú ná taifeadadh, agus oibríonn sé gan WiFi ná idirlíon. Amuigh faoin aer, is féidir
-leis rith ar a cheallra féin agus ar phainéal gréine beag. Is féidir leis rith ar chábla
-freisin. Má ritheann cábla ón mbosca isteach i d'fhoirgneamh, fiafraigh den duine a
-thugann aire don bhosca cad chuige é.
+Ní dhéanann an bosca ach teachtaireachtaí a chur ar aghaidh agus sin an méid. Ní dhéanann sé scannánú ná taifeadadh, agus oibríonn sé gan Wi-Fi ná idirlíon. Lasmuigh, is féidir leis rith ar a cheallra féin agus ar phainéal beag gréine. Is féidir é a chumhachtú le cábla freisin. Má théann cábla ón mbosca go dtí d'fhoirgneamh, fiafraigh den duine a thugann aire don bhosca cad chuige é.
 
 Cuireann an dlí teorainn le neart a chomhartha raidió. Cuireann an dlí teorainn freisin leis an
 méid ama a cheadaítear dó a bheith ag seoladh. Ar an leathanach d'úinéir foirgnimh,

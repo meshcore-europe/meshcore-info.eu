@@ -6,11 +6,11 @@ eyebrow: 868 MHz · do 500 mW · bez licence
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '36c23fd2'
-  seeded: '2026-12-18'
+  source_hash: 'dc269d66'
+  seeded: '2026-12-25'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'ec903c7d', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd3af2600', 'efd2aa3c', '1665c889', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '002619f6', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
 Mesh počiva na repetitorima. Companioni, radiouređaji s kojih šalješ poruke, ne prosljeđuju poruke dalje. Bez repetitora zato dosežeš samo ljude u izravnom dometu. Repetitor na pravom mjestu proširuje mesh za sve oko sebe. Ovaj vodič prati MeshCore firmware 1.19.0.
@@ -172,9 +172,9 @@ Solarnom panelu od 12 V treba odgovarajući punjač između panela i baterije.
 
 ## Postavljanje {#config}
 
-**Flashanje.** Otvori [web flasher](https://flasher.meshcore.io) i odaberi firmware **Repeater** za svoju pločicu. Korake flashanja naći ćeš na stranici [Prvi koraci](/get-started/#flash).
+**Flashaj ga.** Koristi [flasher](/firmware/flasher/) i odaberi **Repetitor** kao ulogu svoje pločice. Korake flashanja pogledaj u [Prvi koraci](/get-started/#flash).
 
-**Podešavanje preko USB-a.** Dok je repetitor još spojen na računalo, otvori [config.meshcore.io](https://config.meshcore.io) ili konzolu flashera. Možeš koristiti i bilo koji serijski terminal na 115200 bauda. Najvažnije naredbe:
+**Postavi preko USB-a.** Dok je repetitor još spojen na računalo, otvori [serijsku konzolu](/firmware/console/) ove stranice ili [config.meshcore.io](https://config.meshcore.io). Možeš koristiti i bilo koji serijski terminal na 115200 bauda. Najvažnije naredbe:
 
 | Što | Naredba |
 |---|---|
@@ -182,7 +182,7 @@ Solarnom panelu od 12 V treba odgovarajući punjač između panela i baterije.
 | Lozinka za goste, koji mogu očitati njegov status | `set guest.password <password>` |
 | Lozinka koja omogućuje i očitavanje senzora, od verzije 1.19 | `set ro.password <password>` |
 | Daj mu ime | `set name <name>` |
-| Radijski preset: frekvencija, širina pojasa, SF, CR (ponovno ga pokreni da se primijeni) | `set radio 869.618,62.5,8,8` |
+| Radijski preset: frekvencija, širina pojasa, SF, CR (ponovno ga pokreni da se primijeni) | `set radio <freq>,<bw>,<sf>,<cr>` |
 | Ograničenje radnog ciklusa, u postocima | `set dutycycle 10` |
 | Snaga odašiljanja radijskog čipa, u dBm | `set tx <dBm>` |
 | Položaj, da se vidi na kartama | `set lat <degrees>` i `set lon <degrees>` |
@@ -216,7 +216,7 @@ Ako nemaš grupu, u ime stavi državu, mjesto i kratki naziv, na primjer
 `DE-63477-MUF1`. Drugi operateri tada vide gdje je repetitor. Ime
 može imati do 31 bajt, a u advert koji nosi i položaj stane ih 23.
 
-Gornji primjer za `set radio` vrijedi za EU/UK (Narrow). Umjesto njega upiši vrijednosti preseta za svoje područje: stranica [Preporučene postavke](/guides/settings/) navodi ih po državama.
+**Koristi preset svog područja.** [Preporučene postavke](/guides/settings/) navodi vrijednosti za `set radio` po zemljama. S drugim vrijednostima tvoj repetitor ne čuje mrežu. Za EU/UK (Narrow) naredba je `set radio 869.618,62.5,8,8`.
 
 **Namjesti sat.** Bez modula sata (RTC) repetitor gubi vrijeme pri svakom nestanku struje i ponovno kreće od svibnja 2024. Dok radi, sat mu također odstupa: sve više žuri ili kasni. Zato povremeno namjesti sat: daljinski se prijavi iz aplikacije i upotrijebi `clock sync` ili namjesti vrijeme preko USB-a. S RTC modulom to rijetko trebaš: modul čuva vrijeme i tijekom nestanka struje i puno manje odstupa. Firmware sam pronalazi modul DS3231, RV3028, PCF8563 ili RX8130.
 

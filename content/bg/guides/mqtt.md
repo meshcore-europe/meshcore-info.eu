@@ -5,11 +5,11 @@ description: Превърни ESP32 ретранслатор в наблюдат
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '81677637'
-  seeded: '2026-12-13'
+  source_hash: '451324cf'
+  seeded: '2026-12-25'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
+  sections: ['14989064', '178bccdd', '311cb4be', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '3d849af8', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '07d1bd26', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Наблюдателят (observer) е възел, който също съобщава какво чува по MQTT, през Wi-Fi.
@@ -22,7 +22,7 @@ translation:
 {{< callout type="warning" >}}
 Това ръководство е за **фърмуера DMC observer**, версията за наблюдатели на
 [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore), базирана на
-MeshCore 1.18.0. Стандартният MeshCore няма MQTT. Всички команди по-долу са взети от
+MeshCore 1.19.0. Стандартният MeshCore няма MQTT. Всички команди по-долу са взети от
 изходния код на фърмуера, компилация `32dd8ad` от 19 октомври 2026 г.
 {{< /callout >}}
 
@@ -54,9 +54,7 @@ MeshCore 1.18.0. Стандартният MeshCore няма MQTT. Всички �
 3. Настрой ретранслатора си както обикновено: име, радиопрофил и администраторска парола,
    както е описано в [ръководството за ретранслатори](/repeater-guide/#config).
 
-Този фърмуер е компилацията **dev** и се обновява сам от канала dev,
-когато напишеш `ota update`. В стабилния канал все още е версия 1.17.1, така че
-за това ръководство остани на dev.
+Този фърмуер е **dev** версията и се обновява от канала dev, когато въведеш `ota update`. Каналът stable има 1.19.0.1. За да преминеш към него, въведи `ota branch stable`.
 
 ## Настройки {#settings}
 

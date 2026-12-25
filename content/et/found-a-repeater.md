@@ -5,18 +5,18 @@ description: Leidsid katuselt, postilt või puu otsast väikese antenniga karbi.
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '018ea943'
-  seeded: '2026-12-12'
+  source_hash: 'f368db5f'
+  seeded: '2026-12-25'
   fields: {title: '8633b4b9', lead: '12b404e8', description: 'a3b7646d'}
-  sections: ['e3b0c442', '6306b5b8', '2662151f', 'd0e9a95d']
-  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', '324858b3', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
+  sections: ['e3b0c442', '7a033bc9', '2662151f', 'd0e9a95d']
+  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', 'd3fcdf44', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
 ---
 
 ## Mida see kast teeb {#what}
 
 [MeshCore](/about/) saadab tekstisõnumeid raadio teel, ilma interneti ja lepinguta. Repiiter võtab need lühikesed sõnumid vastu ja saadab need edasi. Kõrgel asudes ulatub see kaugemale. Seepärast leiad neid kaste katustelt, postidelt ja puudelt. Vabatahtlikud panevad need üles ja hoolitsevad nende eest.
 
-Kast ainult saadab sõnumeid edasi. See ei filmi ega salvesta midagi. See töötab ilma WiFi ja internetita. Õues saab see töötada oma aku ja väikese päikesepaneeli toel. Toidet võib see saada ka kaabli kaudu. Kui kastist läheb kaabel sinu hoonesse, küsi kasti hooldajalt, milleks see on.
+Karp ainult edastab sõnumeid ja ei tee midagi muud. See ei filmi ega salvesta ning töötab ilma Wi-Fi ja internetita. Õues võib see töötada oma aku ja väikese päikesepaneeliga. Seda võib toita ka kaabli kaudu. Kui karbist läheb kaabel sinu hoonesse, küsi karbi eest hoolitsejalt, milleks see on.
 
 Seadus piirab, kui tugev võib olla selle raadiosignaal. Seadus piirab ka, kui suure osa ajast see tohib saata. Hoone omanikule mõeldud leht [toob need arvud ära](/guides/host-a-repeater/#radio). Seal on ka rahvusvaheline piirmäär inimestele, kes seisavad antenni lähedal.
 

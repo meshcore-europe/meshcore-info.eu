@@ -5,11 +5,11 @@ description: Našao si malu kutiju sa antenom na krovu, stubu ili drvetu. Šta r
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '018ea943'
-  seeded: '2026-12-12'
+  source_hash: 'f368db5f'
+  seeded: '2026-12-25'
   fields: {title: '8633b4b9', lead: '12b404e8', description: 'a3b7646d'}
-  sections: ['e3b0c442', '6306b5b8', '2662151f', 'd0e9a95d']
-  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', '324858b3', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
+  sections: ['e3b0c442', '7a033bc9', '2662151f', 'd0e9a95d']
+  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', 'd3fcdf44', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
 ---
 
 ## Šta ova kutija radi {#what}
@@ -19,10 +19,7 @@ Repetitor prima te kratke poruke i prosleđuje ih dalje. Sa visokog mesta
 ima veći domet, pa ove kutije nalaziš na krovovima, stubovima i u drveću.
 Volonteri ih postavljaju i održavaju.
 
-Kutija radi samo jedno: prosleđuje poruke. Ne snima sliku ni zvuk i
-radi bez Wi-Fi mreže i interneta. Napolju može da radi na sopstvenu bateriju i
-mali solarni panel. Može da radi i preko kabla. Ako kabl ide od kutije do tvoje
-zgrade, pitaj osobu koja održava kutiju čemu taj kabl služi.
+Kutija samo prosleđuje poruke i ništa drugo. Ne snima sliku ni zvuk i radi bez Wi-Fi mreže i interneta. Napolju može da radi na sopstvenu bateriju i mali solarni panel. Može da se napaja i kablom. Ako kabl ide od kutije do tvoje zgrade, pitaj osobu koja brine o kutiji čemu služi.
 
 Zakon ograničava koliko jak sme da bude njen radio signal i koliko dugo
 sme da emituje. Stranica za vlasnika zgrade

@@ -5,11 +5,11 @@ description: Poruke u MeshCore mreži ne stižu? Proveri kontakte na obe strane,
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b9c60bca'
-  seeded: '2026-12-12'
+  source_hash: '8c894a90'
+  seeded: '2026-12-25'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '9557c96c', 'bf9df677']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', '5e02c996', '2aac749f', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', 'f9cb8da3', '3526eddc', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 Ova stranica prati MeshCore firmver 1.19.0. Prvo proveri da li tvoj čvor uopšte
@@ -43,16 +43,9 @@ i pronalazi novu rutu.
 
 ## Poruka u kanalu ne stiže {#channel}
 
-**Koristite isti kanal.** Kanal čine ime i ključ. Kod hashtag kanala kao što je
-`#nl` ključ proizlazi iz imena, pa isto ime daje isti kanal. Proveri kako je
-ime napisano, zajedno sa `#`. Za privatni kanal oboje morate imati isti ključ.
-Na stranici [Pronađi kanale](/guides/channels/) vidiš kanale koji se čuju u
-tvojoj zemlji, zajedno sa njihovim ključevima.
+**Proveri da li je kanal isti na oba čvora.** Kanal je naziv i ključ. Kod hešteg kanala kao što je `#nl` ključ proizlazi iz naziva, pa isti naziv daje isti kanal. Proveri kako je napisan, zajedno sa `#`. Kod privatnog kanala svakom od dvoje treba isti ključ. [Pronađi kanale](/guides/channels/) prikazuje kanale koji se čuju u tvojoj zemlji, sa njihovim ključevima.
 
-**Repetitori oko tebe imaju region kanala.** Poruka u kanalu uvek ide kao flood.
-Kada nosi region, repetitor koji nema taj region je ne prosleđuje, kao kod prve
-direktne poruke iznad. Bez regiona poruka prolazi, osim ako repetitor takve
-poruke blokira.
+**Proveri region kanala.** Poruka na kanalu uvek ide kao flood. Kada nosi region, repetitor koji nema taj region je ne prosleđuje, baš kao kod prve direktne poruke iznad. Bez regiona prolazi, osim ako repetitor blokira takve poruke.
 
 ## Tvoja poruka ne izlazi {#reach}
 
@@ -74,15 +67,9 @@ se prodaju kao 868 MHz, a napravljene su za 915 MHz. Pogledaj
 [vodič za antene](/guides/antenna/).
 [Isprati rutu](/support/reach-repeater/#ping) da vidiš koji hop je slab.
 
-**Tvoje poruke nemaju region.** Novi companion nema podešen region. Mnoga
-područja podešavaju svoje repetitore da odbace poruku bez regiona, odmah ili
-posle određenog broja hopova. Tvoj čvor ne filtrira primljene poruke po regionu,
-pa ti i dalje čitaš druge. Pitaj svoju [lokalnu grupu](/community/) koji region
-da podesiš.
+**Proveri da li tvoje poruke nose region.** Novi companion nema podešen region. U mnogim krajevima repetitori odbacuju poruku bez regiona, odmah ili posle nekoliko hopova. Tvoj čvor ne filtrira po regionu ono što prima, pa i dalje čitaš druge. Pitaj svoju [lokalnu grupu](/community/) koji region da podesiš.
 
-**Podesio si duže path hash vrednosti.** Repetitori na firmveru 1.13 ili
-starijem odbacuju poruke sa path hash vrednošću od 2 ili 3 bajta. Vrati je na
-1 bajt u eksperimentalnim podešavanjima aplikacije i pošalji ponovo.
+**Proveri veličinu heša putanje.** Repetitori sa firmverom 1.13 ili starijim odbacuju poruke sa hešom putanje od 2 ili 3 bajta. Vrati ga na 1 bajt u eksperimentalnim podešavanjima aplikacije i pošalji ponovo.
 
 **Aplikacija pokazuje 10 dBm na Heltec V4.** To je ispravno, zato ne povećavaj
 vrednost: pojačavač na ploči to pretvara u oko 22 dBm.

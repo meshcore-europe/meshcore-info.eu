@@ -6,11 +6,11 @@ eyebrow: Cydymaith ac ailadroddydd · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '77fb6a83'
-  seeded: '2026-12-13'
+  source_hash: '6adc2971'
+  seeded: '2026-12-25'
   fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
-  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  sections: ['908e2678', 'c335dc15', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', '3247629e', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 Mae uchder, antena wedi'i diwnio a chebl byr yn rhoi mwy o gyrhaeddiad nag
@@ -34,10 +34,7 @@ torri neu ar goll. Dydy pob chwip sydd ar werth ar gyfer 868 MHz ddim wedi'i
 diwnio i'r amledd hwnnw. [Gwiria fe gyda NanoVNA](#nanovna), dadansoddwr antena
 poced, cyn i ti ymddiried ynddo, neu benthyca un oddi ar fwrdd sy'n gweithio.
 
-Mae nod wrth ymyl trosglwyddydd cryf yn clywed llai nag y dylai. Mae
-[hidlydd SAW (tonnau acwstig arwyneb)](#filters) bach rhwng y radio a'r antena
-yn cadw'r trosglwyddydd hwnnw allan o'r derbynnydd. Gwiria ei daflen ddata yn
-gyntaf:
+Does dim angen dim byd arall ar y rhan fwyaf o companions. Dim ond nod wrth ymyl trosglwyddydd cryf sy'n clywed llai nag y dylai. Mae [hidlydd SAW (ton acwstig arwyneb)](#filters) bach rhwng y radio a'r antena yn cadw'r trosglwyddydd hwnnw allan o'r derbynnydd. Gwiria ei daflen ddata yn gyntaf:
 
 - **Uchafswm pŵer mewnbwn.** Mae'r hidlydd hefyd ar lwybr dy drosglwyddiad dy
   hun. Mae bwrdd sy'n trosglwyddo 22 dBm (160 mW) i hidlydd wedi'i raddio ar
