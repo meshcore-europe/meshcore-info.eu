@@ -5,8 +5,8 @@ lead: "Type commands to your repeater from your browser, over USB."
 description: "Configure a MeshCore repeater, room server or sensor over USB from Chrome, Edge or Opera, with a serial console in the browser and nothing to install."
 ---
 
-A repeater (it passes messages on), a room server (it stores posts for a
-group) or a sensor (it reports readings) has no app, so you set it up by typing
+A repeater passes messages on, a room server stores posts for a group and a
+sensor reports readings. They have no app, so you set them up by typing
 commands over USB. Plug your node into your computer, open this page in
 Chrome, Edge or Opera on a computer, and pick your node's port. The console
 first sends `get role` and `ver`, so it knows what your node is. Both only

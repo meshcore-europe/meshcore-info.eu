@@ -5,18 +5,18 @@ description: Na střeše, sloupu nebo stromě jsi našel malou krabičku s anté
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '018ea943'
-  seeded: '2026-12-12'
+  source_hash: 'f368db5f'
+  seeded: '2026-12-25'
   fields: {title: '8633b4b9', lead: '12b404e8', description: 'a3b7646d'}
-  sections: ['e3b0c442', '6306b5b8', '2662151f', 'd0e9a95d']
-  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', '324858b3', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
+  sections: ['e3b0c442', '7a033bc9', '2662151f', 'd0e9a95d']
+  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', 'd3fcdf44', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
 ---
 
 ## Co ta krabička dělá {#what}
 
 [MeshCore](/about/) posílá textové zprávy rádiem, bez internetu a bez předplatného. Repeater ty krátké zprávy přijímá a posílá dál. Z vysokého místa má větší dosah. Proto tyhle krabičky najdeš na střechách, na sloupech a na stromech. Dobrovolníci je umisťují a starají se o ně.
 
-Krabička nedělá nic jiného, než že posílá zprávy dál. Nenatáčí ani nenahrává a funguje bez WiFi i internetu. Venku může fungovat na vlastní baterii a malý solární panel. Může být napájená i kabelem. Pokud z krabičky vede kabel do tvé budovy, zeptej se člověka, který se o krabičku stará, k čemu ten kabel je.
+Předávání zpráv je všechno, co krabička dělá. Nefilmuje ani nenahrává a funguje bez Wi-Fi a internetu. Venku může běžet na vlastní baterii a malý solární panel. Může být také napájena kabelem. Pokud vede kabel z krabičky do tvé budovy, zeptej se člověka, který se o krabičku stará, k čemu slouží.
 
 Zákon omezuje, jak silný smí být její rádiový signál. Omezuje také, jak velkou část času smí vysílat. Stránka pro majitele budovy [uvádí tato čísla](/guides/host-a-repeater/#radio) a vedle nich i mezinárodní limit pro lidi, kteří stojí blízko antény.
 

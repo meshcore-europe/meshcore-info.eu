@@ -647,6 +647,12 @@
     "_seeded": "2026-10-21",
     "_source": "2890ece6"
   },
+  "home_live_nodes": {
+    "value": "uzlů slyšených za posledních 7 dní",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "0e5d5395"
+  },
   "home_live_source": {
     "value": "Čísla z meshcore-analyzer.eu",
     "_ai": true,
@@ -3671,6 +3677,12 @@
     "_seeded": "2026-12-18",
     "_source": "6931289c"
   },
+  "project.meshcore-crypto-guide.desc": {
+    "value": "Jak MeshCore šifruje soukromé zprávy, kanály a přihlášení k repeaterům, pro lidi, kteří vytvářejí nástroje: stavba paketu, klíče a příklady v Pythonu. Napsáno v lednu 2026 pro tehdejší firmware, takže si podrobnosti ověř v aktuálním zdrojovém kódu.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "183be08c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Katalog ekosystému MeshCore: regionální sítě s nastavením rádia, zařízení, sestavení firmwaru a software. Obsahuje také krabičky k 3D tisku a seznam příkazů repeateru.",
     "_ai": true,
@@ -5112,10 +5124,10 @@
     "_source": "fc015cac"
   },
   "cmd_erase_desc": {
-    "value": "Smaže souborový systém uzlu včetně nastavení a identity, jen ze sériové konzole. Použij ho k továrnímu resetu, protože ho nejde vrátit.",
+    "value": "Smaže úložiště uzlu včetně nastavení a identity. Funguje jen přes USB. Použij pro obnovení továrního nastavení, protože to nejde vrátit zpět.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25",
+    "_source": "12a7bc44"
   },
   "cmd_room_post_desc": {
     "value": "Zveřejní zprávu v místnosti jako samotný room server. Všichni v místnosti ji dostanou jako každý jiný příspěvek.",
@@ -7926,10 +7938,10 @@
     "_source": "e8dc9deb"
   },
   "booklet_a_cost": {
-    "value": "Na začátek potřebuješ jen companion (tak MeshCore nazývá roli rádia na straně příjemce). Pořídíš ho od 15 eur, dobrý obvykle stojí kolem 40. Nemáš žádné průběžné náklady, třeba předplatné, a nemusíš se registrovat.",
+    "value": "Na začátek ti stačí companion: malé rádio, kterým posíláš zprávy. Seženeš ho od 15 eur a dobrý stojí 25 až 60. Nejsou tu žádné pravidelné poplatky jako předplatné a nemusíš se registrovat.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25",
+    "_source": "6b495f26"
   },
   "booklet_q_join": {
     "value": "Jak se zapojím?",
@@ -8052,10 +8064,10 @@
     "_source": "6e8065fb"
   },
   "booklet_about": {
-    "value": "meshcore-info.eu vysvětluje MeshCore pro Evropu, ve 33 jazycích: nastavení, návody a nástroje, které místní mesh sítě sdílejí. Web provozují dobrovolníci a pomoc je vítaná.",
+    "value": "meshcore-info.eu vysvětluje MeshCore pro Evropu, ve 34 jazycích: nastavení, návody a nástroje, které místní meshe sdílejí. Web udržují dobrovolníci a pomoc je vítána.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25",
+    "_source": "045421f9"
   },
   "meetings_strip_title": {
     "value": "Příštích 8 týdnů",
@@ -8243,6 +8255,12 @@
     "_seeded": "2026-11-04",
     "_source": "8406d032"
   },
+  "meetings_all_count": {
+    "value": "Všechna setkání ({n})",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "b3506401"
+  },
   "meetings_next": {
     "value": "Příští setkání",
     "_ai": true,
@@ -8388,10 +8406,22 @@
     "_source": "65a782e4"
   },
   "meetings_add_open": {
-    "value": "K tomuto setkání se může připojit kdokoli, bez pozvánky.",
+    "value": "Na toto setkání může přijít kdokoli, bez pozvánky. Přihlásit se předem je v pořádku.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25",
+    "_source": "7b3e4133"
+  },
+  "meetings_add_signup": {
+    "value": "Stránka pro přihlášení, pokud je potřeba se předem přihlásit",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "bac7994f"
+  },
+  "meetings_signup": {
+    "value": "Nejdřív se přihlas",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "ecf5bcda"
   },
   "meetings_add_open_form": {
     "value": "Otevřít formulář na GitHub",
@@ -8434,6 +8464,12 @@
     "_ai": true,
     "_seeded": "2026-11-04",
     "_source": "6d65a445"
+  },
+  "meetings_add_need_signup": {
+    "value": "Přidej celý odkaz na stránku pro přihlášení, začínající https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "5df0395c"
   },
   "meetings_add_need_open": {
     "value": "Uvádíme jen setkání, ke kterým se může připojit kdokoli.",
@@ -8634,10 +8670,16 @@
     "_source": "e6c93768"
   },
   "home_near_settings_lead": {
-    "value": "Každá oblast níže má vlastní nastavení rádia. Vyber si tu svou.",
+    "value": "Každá oblast má vlastní nastavení rádia. Vyber si to své.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25",
+    "_source": "18bd5f86"
+  },
+  "home_near_meetings_count": {
+    "value": "{n} naplánováno",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "cca28cca"
   },
   "home_near_settings_all": {
     "value": "Doporučená nastavení",

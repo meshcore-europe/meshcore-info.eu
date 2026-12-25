@@ -35,13 +35,13 @@ floods and finds a new route.
 
 ## A channel message does not arrive {#channel}
 
-**You use the same channel.** A channel is a name and a key. For a hashtag
+**Check that you both use the same channel.** A channel is a name and a key. For a hashtag
 channel such as `#nl`, the key follows from the name, so the same name gives the
 same channel. Check the spelling, with the `#`. For a private channel, both of
 you need the same key. [Find channels](/guides/channels/) shows the channels
 heard in your country, with their keys.
 
-**The repeaters around you hold the region of the channel.** A channel message
+**Check the region of the channel.** A channel message
 always floods. When it carries a region, a repeater that does not hold that
 region does not pass it on, as with a first direct message above. Without a
 region it passes, unless the repeater blocks those.
@@ -65,13 +65,13 @@ the antenna is screwed on. Builders report antennas sold for 868 MHz that are
 made for 915 MHz; see the [antenna guide](/guides/antenna/).
 [Trace the route](/support/reach-repeater/#ping) to see which hop is weak.
 
-**Your messages carry no region.** A new companion has no region set. Many
+**Check that your messages carry a region.** A new companion has no region set. Many
 areas set their repeaters to drop a message without one, at once or after a
 number of hops. Your node does not filter what it receives by region, so you
 keep reading the others. Ask your [local group](/community/) which region to
 set.
 
-**You set longer path hashes.** Repeaters on firmware 1.13 or older drop
+**Check the path hash size.** Repeaters on firmware 1.13 or older drop
 messages with a path hash of 2 or 3 bytes. Set it back to 1 byte in the app's
 experimental settings and send again.
 

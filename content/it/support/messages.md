@@ -5,11 +5,11 @@ description: I messaggi MeshCore non arrivano? Controlla i contatti da entrambe 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b9c60bca'
-  seeded: '2026-12-12'
+  source_hash: '8c894a90'
+  seeded: '2026-12-25'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '9557c96c', 'bf9df677']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', '5e02c996', '2aac749f', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', 'f9cb8da3', '3526eddc', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 Questa pagina segue il firmware MeshCore 1.19.0. Prima di tutto verifica che il tuo
@@ -45,16 +45,9 @@ così il messaggio successivo va in flood e trova un nuovo percorso.
 
 ## Un messaggio sul canale non arriva {#channel}
 
-**Usate lo stesso canale.** Un canale è un nome più una chiave. Per un canale
-hashtag come `#nl` la chiave deriva dal nome, quindi lo stesso nome dà lo
-stesso canale. Controlla come è scritto, `#` compreso. Per un canale privato vi
-serve la stessa chiave. In [Trova canali](/guides/channels/) vedi i canali
-sentiti nel tuo paese, con le loro chiavi.
+**Controlla che il canale sia lo stesso sui due nodi.** Un canale è un nome e una chiave. Per un canale hashtag come `#nl`, la chiave deriva dal nome, quindi lo stesso nome dà lo stesso canale. Controlla l'ortografia, con il `#`. Per un canale privato, a ciascuno dei due serve la stessa chiave. [Trova i canali](/guides/channels/) mostra i canali sentiti nel tuo paese, con le loro chiavi.
 
-**I ripetitori della tua zona hanno la regione del canale.** Un messaggio sul
-canale va sempre in flood. Se porta una regione, un ripetitore che non ha quella
-regione non lo inoltra, come per il primo messaggio diretto visto sopra. Senza
-regione passa, a meno che il ripetitore blocchi quelli senza.
+**Controlla la regione del canale.** Un messaggio di canale parte sempre in flood. Quando porta una regione, un ripetitore che non ha quella regione non lo inoltra, come per un primo messaggio diretto qui sopra. Senza regione passa, a meno che il ripetitore non blocchi quei messaggi.
 
 ## Il tuo messaggio non esce {#reach}
 
@@ -78,15 +71,9 @@ la [guida alle antenne](/guides/antenna/).
 [Traccia il percorso](/support/reach-repeater/#ping) per vedere quale hop è
 debole.
 
-**I tuoi messaggi non portano una regione.** Un companion nuovo non ha nessuna
-regione impostata. In molte zone i ripetitori scartano i messaggi senza regione,
-subito o dopo un certo numero di hop. Il tuo nodo non filtra per regione quello
-che riceve, quindi continui a leggere gli altri. Chiedi al tuo
-[gruppo locale](/community/) quale regione impostare.
+**Controlla che i tuoi messaggi portino una regione.** Un companion nuovo non ha nessuna regione impostata. In molte zone i ripetitori scartano un messaggio senza regione, subito o dopo un certo numero di hop. Il tuo nodo non filtra per regione ciò che riceve, quindi continui a leggere gli altri. Chiedi al tuo [gruppo locale](/community/) quale regione impostare.
 
-**Hai impostato hash del percorso più lunghi.** I ripetitori con firmware 1.13
-o precedente scartano i messaggi con un hash del percorso di 2 o 3 byte.
-Riportalo a 1 byte nelle impostazioni sperimentali dell'app e invia di nuovo.
+**Controlla la dimensione dell'hash del percorso.** I ripetitori con firmware 1.13 o precedente scartano i messaggi con un hash del percorso di 2 o 3 byte. Riportalo a 1 byte nelle impostazioni sperimentali dell'app e invia di nuovo.
 
 **L'app mostra 10 dBm su un Heltec V4.** È corretto, quindi non alzarlo:
 l'amplificatore sulla scheda lo porta a circa 22 dBm.

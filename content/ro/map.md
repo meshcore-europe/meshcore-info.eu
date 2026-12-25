@@ -6,18 +6,14 @@ description: 'Hărți MeshCore live, hărți de acoperire și analizoare de pach
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6063c41f'
-  seeded: '2026-12-13'
+  source_hash: 'e0c67ce5'
+  seeded: '2026-12-25'
   fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
-  sections: ['6063c41f']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
+  sections: ['e0c67ce5']
+  blocks: ['e867bc5e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
-Un nod apare pe aceste hărți când proprietarul lui îl publică sau când îl aude un
-*observer*: un nod care trimite mai departe prin MQTT ce aude. De aceea, nicio hartă
-nu e completă. Analizoarele arată traficul primit de observerii lor: pachete,
-rute și activitatea pe canale. Mesajele directe rămân criptate, deci niciun analizor
-nu le arată conținutul.
+Un nod apare pe aceste hărți când proprietarul îl publică sau când îl aude un *observator*: un nod care raportează prin internet ce aude. De aceea nicio hartă nu este completă. Analizoarele arată traficul pe care îl primesc observatorii lor: pachete, rute și activitatea canalelor. Mesajele directe rămân criptate, așa că niciun analizor nu arată ce spun.
 
 Pe hartă, un nod stă unde l-a pus proprietarul. Poziția poate fi greșită sau
 depășită. Un mesaj flood circulă pe mai multe rute în același timp. Ruta de pe hartă e cea

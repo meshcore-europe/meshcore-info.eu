@@ -43,10 +43,11 @@ Clear your browser's site data to remove it.
 
 The home page and the Network page show live numbers from
 [meshcore-analyzer.eu](https://meshcore-analyzer.eu), run by the same group of
-volunteers. The Find channels page asks that server for the channels of the
-country you pick. Each request carries your IP address, your browser's name
-and version (the user agent) and, on Find channels, the country you chose. No
-other page contacts another server.
+volunteers. Some other pages, such as Get started, show one line of those
+numbers under their title. The Find channels page asks that server for the
+channels of the country you pick. Each request carries your IP address, your
+browser's name and version (the user agent) and, on Find channels, the
+country you chose. A page without these numbers contacts no other server.
 
 ## What our host sees {#host}
 
@@ -68,6 +69,15 @@ MeshCore's releases on GitHub. GitHub sees our host, not you.
 
 The volunteers who run this site do not switch on Cloudflare's web analytics
 and have no access to logs of individual visitors.
+
+## Where the data comes from {#data}
+
+The search on the [local groups](/community/) page looks up places in a copy of
+the free place and postcode lists from [GeoNames](https://www.geonames.org/),
+licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The copy lives on
+this site. Your search never leaves your device, and no request goes to
+GeoNames.
 
 ## Links to other sites {#links}
 

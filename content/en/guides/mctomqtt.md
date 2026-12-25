@@ -4,10 +4,11 @@ lead: "Send what your repeater hears to any MQTT broker: your own, or the Analyz
 description: "Run meshcoretomqtt on a Raspberry Pi or another computer to send what a MeshCore repeater hears over USB to your own MQTT broker, the MeshCore Analyzer, or both."
 ---
 
-A repeater is a node that passes messages on. You want its traffic on an MQTT
-broker: your own for a dashboard or a database, or the
-[MeshCore Analyzer](https://meshcore-analyzer.eu/)'s. Or your repeater has no
-Wi-Fi of its own, but a Raspberry Pi or a server sits next to it.
+A repeater is a node that passes messages on. You can send what it hears to an
+MQTT broker, the server that receives it: your own, for a dashboard or a
+database, or that of the [MeshCore Analyzer](https://meshcore-analyzer.eu/).
+This also works when your repeater has no Wi-Fi of its own, but a Raspberry Pi
+or a server sits next to it.
 [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), a community tool,
 is the bridge: it sends the traffic from that computer. Your repeater keeps
 repeating, because the bridge only reads what it logs over USB.

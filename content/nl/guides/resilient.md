@@ -17,7 +17,7 @@ is er een flood: meer verkeer dan de mesh aankan, per ongeluk of met opzet
 verstuurd. Zoek in de tabellen hieronder op wat je ziet. Elke rij noemt de
 instelling die het stopt. Zet die aan op je repeater, de node die berichten
 doorgeeft. Laat het daarna je [lokale groep](/community/) weten, zodat de
-repeaters om je heen hetzelfde doen. Elke repeater die een flood laat vallen,
+repeaters om je heen hetzelfde doen. Elke repeater die een flood weggooit,
 houdt zendtijd vrij voor alle anderen.
 
 ## Floods per ongeluk {#mistake}
@@ -102,13 +102,13 @@ Dus `filter sender` en `filter path` houden een afzender alleen tegen tot hij
 zijn naam of route verandert. Blijft een deel van de naam of de tekst gelijk,
 dan blijft een regel op dat deel werken: zie
 [Een afzender die van naam wisselt](/guides/filter/#changing-name). Een [routeblokkade](/guides/filter/#path) houdt ook het
-echte verkeer tegen van de repeater met de ID die erin staat. Snelheidslimieten, hoplimieten, de
-controles op leeftijd en misvormde pakketten, kanaalblokkades, regio's en de duty cycle blijven
-werken.
+echte verkeer tegen van de repeater met de ID die erin staat. De limieten op
+snelheid en hops blijven wel werken. Dat geldt ook voor de controles op oude en
+beschadigde pakketten, kanaalblokkades, regio's en de duty cycle.
 
 ## Instellingen voor elke flood {#always}
 
-Deze instellingen helpen alles wat via flood door de mesh gaat:
+Deze instellingen helpen bij alles wat als flood door de mesh gaat:
 
 - **Duty cycle op 10%.** Je repeater zendt dan nooit meer dan de wet toestaat,
   wat er ook binnenkomt. De [repeatergids](/repeater-guide/#duty-cycle) legt
@@ -120,7 +120,7 @@ Deze instellingen helpen alles wat via flood door de mesh gaat:
 - **Het pakketfilter voor een drukke repeater.** De
   [kant-en-klare instellingen](/guides/filter/#busy) halveren groepsberichten
   en adverts. Probeer ze eerst in [dry-run](/guides/filter/#dryrun): dan
-  telt het filter alleen wat het zou laten vallen.
+  telt het filter alleen wat het zou weggooien.
 - **Het companionfilter, in de DMC-firmware.** Je companion, de node waarmee
   je berichten stuurt, houdt rommel uit je app. Hij verbergt kapotte en oude
   berichten, en berichten van een repeater, een afzender of een woord dat je
@@ -143,7 +143,7 @@ get dc.gate.status
 
 {{< dc-gate >}}
 
-Wat hij laat vallen, zie je niet in `filter stats`. Is de repeater weer rustig,
+Wat hij weggooit, zie je niet in `filter stats`. Is de repeater weer rustig,
 dan komen de regio's terug, de binnenste eerst. Dat begint onder 25%: de
 drempel van 35% min een marge van 10. Je verandert ze met `set dc.gate.thresh`
 en `set dc.gate.hyst`. Houd de marge onder de drempel, anders komen de regio's

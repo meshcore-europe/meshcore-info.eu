@@ -6,18 +6,14 @@ description: 'Live MeshCore-kort, dækningskort og pakkeanalysatorer for Europa 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6063c41f'
-  seeded: '2026-12-12'
+  source_hash: 'e0c67ce5'
+  seeded: '2026-12-25'
   fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
-  sections: ['6063c41f']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
+  sections: ['e0c67ce5']
+  blocks: ['e867bc5e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
-En node kommer på disse kort, når ejeren offentliggør den, eller når en
-*observer* hører den: en node, der sender det, den hører, videre over MQTT. Derfor
-er intet kort komplet. Analysatorer viser den trafik, som deres observers modtager:
-pakker, ruter og aktivitet på kanaler. Direkte beskeder forbliver krypterede, så
-ingen analysator viser, hvad der står i dem.
+En node vises på disse kort, når ejeren offentliggør den, eller når en *observer* hører den: en node, der rapporterer, hvad den hører, over internettet. Derfor er intet kort komplet. Analysatorer viser den trafik, deres observere modtager: pakker, ruter og kanalaktivitet. Direkte beskeder forbliver krypterede, så ingen analysator viser, hvad der står i dem.
 
 En node står på kortet der, hvor ejeren har placeret den. Placeringen kan være
 forkert eller forældet. En flood-besked bevæger sig ad flere stier på én gang. En

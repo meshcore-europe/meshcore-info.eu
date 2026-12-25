@@ -5,11 +5,11 @@ description: 'Sæt en MeshCore room server op: flash den, indstil forudindstilli
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e6b089dc'
-  seeded: '2026-12-12'
+  source_hash: '1a336daa'
+  seeded: '2026-12-25'
   fields: {title: 'f009824a', lead: 'fee6ea65', description: '64bad31d'}
-  sections: ['e445de0c', 'd5a2ba81', 'a2cac539', 'd9f101ec', 'a7e43b6c', '90136e6c']
-  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '7e664843', '8d420aad', '5af18a4f', 'e0312c5c', 'ed7ec5eb', 'ab1e7d03', 'adc42fbc', 'e239d5d7', '3ecc7110', '99c60406', '65274640', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
+  sections: ['e445de0c', '7d2b6306', 'a2cac539', '78f9240f', 'a7e43b6c', '90136e6c']
+  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '1a58570e', '8d420aad', '5af18a4f', 'e0312c5c', 'ed7ec5eb', 'e8cd46fa', 'adc42fbc', 'e239d5d7', '3ecc7110', '99c60406', '65274640', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
 ---
 
 Denne side følger MeshCore-firmware 1.19.0.
@@ -21,11 +21,9 @@ mødereferater.
 
 ## Det skal du vide først {#limits}
 
-- **Den gemmer kun opslag i hukommelsen.** En genstart eller et strømsvigt
-  sletter dem. Giv den en stabil strømforsyning.
-- **Den videresender ikke.** Til det sætter du en [repeater](/repeater-guide/)
-  op på et separat board.
-- **Et opslag rummer op til 151 bytes**, lidt mindre end en sms.
+- **Den gemmer kun indlæg i hukommelsen.** En genstart eller en strømafbrydelse sletter dem. Giv den stabil strøm.
+- **Den repeterer ikke som standard.** Til det skal du sætte en [repeater](/repeater-guide/) på et separat board.
+- **Et indlæg rummer op til 151 bytes**, lidt mindre end en tekstbesked.
 
 ## 1. Flash den {#flash}
 
@@ -38,8 +36,7 @@ microcontroller-board.
 
 ## 2. Sæt den op via USB {#setup}
 
-Lad boardet sidde i USB-kablet. Åbn [seriel konsol](/firmware/console/)
-i Chrome eller Edge, og skriv disse kommandoer:
+Lad boardet sidde på USB-kablet. Åbn [seriekonsollen](/firmware/console/) i Chrome, Edge eller Opera, og skriv disse kommandoer:
 
 | Hvad | Kommando |
 | --- | --- |

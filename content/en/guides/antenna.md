@@ -26,7 +26,8 @@ every whip sold for 868 MHz is tuned for it. [Check it with a
 NanoVNA](#nanovna), a pocket antenna analyser, before you trust it, or borrow one from a board that
 works.
 
-A node next to a strong transmitter hears less than it should. A small
+Most companions need nothing more. Only a node next to a strong transmitter
+hears less than it should. A small
 [SAW (surface acoustic wave) filter](#filters) between the radio and the
 antenna keeps that transmitter out of the receiver. Check its datasheet
 first:

@@ -5,11 +5,11 @@ description: Convierte un repetidor ESP32 en un observador de MeshCore con el fi
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '81677637'
-  seeded: '2026-12-12'
+  source_hash: '451324cf'
+  seeded: '2026-12-25'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
+  sections: ['14989064', '178bccdd', '311cb4be', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '3d849af8', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '07d1bd26', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Un observador es un nodo que además informa por MQTT de lo que oye, a través
@@ -22,7 +22,7 @@ un solo sentido: nada vuelve a la malla.
 {{< callout type="warning" >}}
 Esta guía es para el **firmware DMC observer**, la versión de observador de
 [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore), basada en
-MeshCore 1.18.0. MeshCore estándar no tiene MQTT. Hemos sacado cada comando
+MeshCore 1.19.0. MeshCore estándar no tiene MQTT. Hemos sacado cada comando
 de esta guía del código fuente del firmware, versión `32dd8ad` del 19 de
 octubre de 2026.
 {{< /callout >}}
@@ -55,9 +55,7 @@ El firmware de observador lo encuentras en el flasher de la
 3. Configura tu repetidor como siempre: nombre, preset de radio y contraseña
    de administrador, como en la [guía del repetidor](/repeater-guide/#config).
 
-Este firmware es la versión **dev**. Se actualiza desde el canal dev cuando
-escribes `ota update`. El canal estable sigue en 1.17.1, así que quédate en
-dev para esta guía.
+Este firmware es la compilación **dev** y se actualiza desde el canal dev cuando tecleas `ota update`. El canal stable lleva la 1.19.0.1. Para cambiarte a él, teclea `ota branch stable`.
 
 ## Ajustes {#settings}
 

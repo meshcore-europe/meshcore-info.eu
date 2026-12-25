@@ -5,11 +5,11 @@ description: Hvad meshcore-info.eu gemmer om dig, hvad sitet spørger andre serv
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '418650f5'
-  seeded: '2026-12-12'
+  source_hash: 'e9508233'
+  seeded: '2026-12-25'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '56802ec6', '98256f33', 'be4643ed', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', '363d1082', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '02f1fe2f', '875afc9c', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Det gør siden ikke {#not}
@@ -48,12 +48,7 @@ sproget. Ryd din browsers webstedsdata for at fjerne det.
 
 ## Det spørger siden andre servere om {#requests}
 
-Forsiden og siden Netværk viser tal i realtid fra
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu), som den samme gruppe
-frivillige driver. Siden Find kanaler spørger den server om kanalerne i det
-land, du vælger. Hver forespørgsel indeholder din IP-adresse og din browsers navn
-og version (user agent). På Find kanaler indeholder den også det land, du valgte. Ingen
-anden side kontakter en anden server.
+Forsiden og siden Netværket viser livetal fra [meshcore-analyzer.eu](https://meshcore-analyzer.eu), som drives af den samme gruppe frivillige. Nogle få andre sider, som Kom i gang, viser en linje med de tal under titlen. Siden Find kanaler spørger den server om kanalerne i det land, du vælger. Hver forespørgsel indeholder din IP-adresse, din browsers navn og version (user agent) og, på Find kanaler, det valgte land. En side uden disse tal kontakter ingen anden server.
 
 ## Det ser vores host {#host}
 
@@ -75,6 +70,10 @@ MeshCores udgivelser på GitHub. GitHub ser vores server, ikke dig.
 
 De frivillige, der driver denne side, slår ikke Cloudflares webanalyse til.
 De har heller ingen adgang til logs over enkelte besøgende.
+
+## Hvor dataene kommer fra {#data}
+
+Søgningen på siden med [lokale grupper](/community/) slår steder op i en kopi af de frie lister over steder og postnumre fra [GeoNames](https://www.geonames.org/), licenseret under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Kopien ligger på dette site. Din søgning forlader aldrig din enhed, og ingen forespørgsel går til GeoNames.
 
 ## Links til andre sider {#links}
 

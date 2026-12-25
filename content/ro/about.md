@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6097329d'
-  seeded: '2026-12-18'
+  source_hash: '12801d33'
+  seeded: '2026-12-25'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 MeshCore este software gratuit pentru radiouri LoRa mici. LoRa este o tehnică radio
@@ -64,9 +64,9 @@ trimite din nou, așa că mesajul poate traversa o regiune întreagă.
 Mesh-ul nu aparține nimănui. Fiecare nod și fiecare repetor aparține cuiva din
 comunitate. Mesh-ul ajunge până unde ajung repetoarele lor.
 
-## Cele 3 tipuri de nod {#roles}
+## Tipurile de noduri {#roles}
 
-Alegi tipul nodului atunci când instalezi firmware-ul pe el. Primul tău nod este un companion.
+Alegi ce tip de nod este atunci când instalezi MeshCore pe el. Primul tău nod este un companion. Pe lângă cele 3 de mai jos există nodul senzor, care măsoară lucruri: vezi [la ce îl folosesc oamenii](#uses).
 
 **Companion.** Radioul tău personal. Îl asociezi cu aplicația MeshCore de pe
 telefon sau laptop prin Bluetooth sau USB. Unele au propriul ecran și propria
@@ -98,21 +98,25 @@ urmează ruta înregistrată și transmit doar repetoarele de pe ea. Când ruta
 se întrerupe, aplicația trimite din nou prin flood. Fiecare sens are propria rută, așa că
 mesajele tale și răspunsurile pot trece prin repetoare diferite.
 
-Destinatarul confirmă fiecare mesaj direct. La un prim mesaj, confirmarea
-duce ruta cu ea și se întoarce prin flood. După aceea, confirmarea urmează
-ruta înapoi. Aplicația ta marchează un mesaj ca ajuns doar când confirmarea
-ajunge la tine. Așa că celălalt poate să-l fi citit deja, în timp ce aplicația ta încă
-așteaptă. În acest caz, confirmarea s-a pierdut sau semnalul la întoarcere a fost prea slab.
-
-Anunțurile nu joacă niciun rol în rutare. Repetoarele retransmit flood-urile și urmează rutele
-fără să fi auzit măcar un anunț. Un anunț, sau un cod QR, doar te adaugă
-la contactele cuiva. Persoana respectivă are nevoie de cheia ta publică ca să-ți trimită un mesaj direct.
+Destinatarul confirmă fiecare mesaj direct, iar aplicația ta îl marchează atunci ca livrat. Uneori doar confirmarea se pierde pe drumul de întoarcere. Cealaltă persoană ți-a citit deja mesajul, în timp ce aplicația ta încă așteaptă.
 
 Mesajele către un canal nu au o singură adresă, așa că se transmit mereu prin flood. Nimeni nu le confirmă: nu vezi cine a primit un mesaj, iar un nod aflat în afara razei îl pierde definitiv. Doar un [room server](#roles) păstrează postările pentru mai târziu.
 
 Repetoarele țin minte ce au retransmis recent și elimină copiile care sosesc
 din nou pe altă rută. Un mesaj poate trece prin cel mult 64 de repetoare, sau prin 32 acolo unde presetarea folosește ID-uri
 de 2 octeți.
+
+## Cât de departe ajunge un mesaj {#reach}
+
+Observatorii sunt noduri care raportează ce aud către [meshcore-analyzer.eu](https://meshcore-analyzer.eu/). Rapoartele lor arată cât de departe ajung mesajele în practică. Aceste cifre sunt din 25 decembrie 2026.
+
+Observatorii au auzit aproximativ 590 000 de pachete diferite în 24 de ore, din 38 de țări. Doar pe canalul Public, oamenii au scris între 7 500 și 9 500 de mesaje pe zi în săptămâna dinainte.
+
+Majoritatea legăturilor sunt scurte. Mai mult de jumătate dintre legăturile dintre 2 noduri sunt mai scurte de 20 km, iar 9 din 10 sunt mai scurte de 100 km. Cea mai lungă legătură din Țările de Jos care funcționează în ambele sensuri ajunge la 149 km, până în Germania.
+
+Majoritatea pachetelor ajung după câteva salturi. Un salt este un pas de la un repetor la următorul. Jumătate din toate anunțurile sunt auzite în cel mult 4 salturi, iar 9 din 10 în cel mult 8.
+
+Așadar ajungi în orașul tău și în regiunea ta, uneori și în țara vecină. Nu vorbești cu celălalt capăt al Europei, iar asta e intenționat: [regiunile](/guides/settings/) țin mesajele locale, ceea ce lasă timp de emisie pentru oamenii din apropiere.
 
 ## Criptare și confidențialitate {#encryption}
 
@@ -139,13 +143,7 @@ nu spune mai mult decât vrei.
 
 ## Banda de 868 MHz în Europa {#band}
 
-În Europa, MeshCore folosește o mică parte din banda de 868 MHz, pe care o
-poate folosi oricine fără licență. Presetarea radio europeană, EU/UK (Narrow),
-este pe 869.618 MHz, pe un canal de 62.5 kHz. Aceasta se află în sub-banda
-869.40-869.65 MHz, care permite până la 500 mW e.r.p. Acolo, un dispozitiv
-poate emite cel mult 10% din timp.
-[Secțiunea juridică din ghidul pentru repetoare](/repeater-guide/#legal) are
-detaliile și limitele pentru fiecare țară.
+În Europa, MeshCore folosește o mică parte din banda de 868 MHz pe care oricine o poate folosi fără licență. O *presetare* este un set gata făcut de valori radio. Cea europeană, EU/UK (Narrow), folosește 869.618 MHz cu un canal de 62.5 kHz. Se află în subbanda 869.40-869.65 MHz, care permite până la 500 mW e.r.p. Un dispozitiv poate emite acolo cel mult 10% din timp. [Secțiunea legală a ghidului pentru repetoare](/repeater-guide/#legal) are detaliile și limitele pe țări.
 
 Toți cei dintr-o zonă folosesc aceeași presetare, altfel radiourile lor nu se
 aud între ele. Unele țări și regiuni folosesc o variantă: [grupul tău
@@ -205,12 +203,3 @@ aceste exemple în noiembrie 2026.
   Folosesc în primul rând radioul de voce, iar MeshCore e un al doilea nivel, pentru text.
 
 Dacă mesh-ul din jurul tău funcționează în caz de urgență, nu știe nimeni.
-
-## De unde provin datele {#data}
-
-Căutarea de pe pagina [grupurilor locale](/community/) găsește localitățile într-o copie
-a listelor gratuite de localități și coduri poștale de la [GeoNames](https://www.geonames.org/),
-publicate sub licența
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Copia se află pe
-acest site. Ce cauți nu pleacă niciodată de pe dispozitivul tău și nicio cerere nu ajunge la
-GeoNames.

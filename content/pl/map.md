@@ -6,18 +6,14 @@ description: 'Mapy MeshCore na żywo, mapy zasięgu i analizatory pakietów dla 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6063c41f'
-  seeded: '2026-12-12'
+  source_hash: 'e0c67ce5'
+  seeded: '2026-12-25'
   fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
-  sections: ['6063c41f']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
+  sections: ['e0c67ce5']
+  blocks: ['e867bc5e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
-Węzeł pojawia się na tych mapach, gdy opublikuje go właściciel albo gdy usłyszy go
-*obserwator*: węzeł, który przekazuje to, co słyszy, przez MQTT. Dlatego żadna mapa
-nie jest kompletna. Analizatory pokazują ruch, który odbierają ich obserwatorzy: pakiety,
-trasy i aktywność na kanałach. Wiadomości prywatne pozostają zaszyfrowane, więc żaden analizator
-nie pokazuje ich treści.
+Węzeł pojawia się na tych mapach, gdy właściciel go opublikuje albo gdy usłyszy go *obserwator*: węzeł, który zgłasza przez internet to, co słyszy. Dlatego żadna mapa nie jest kompletna. Analizatory pokazują ruch, który odbierają ich obserwatorzy: pakiety, trasy i aktywność kanałów. Wiadomości prywatne pozostają zaszyfrowane, więc żaden analizator nie pokazuje ich treści.
 
 Węzeł widnieje na mapie tam, gdzie umieścił go właściciel. To miejsce może być błędne
 albo nieaktualne. Wiadomość flood wędruje naraz kilkoma ścieżkami. Trasa na mapie to ścieżka

@@ -6,11 +6,11 @@ description: A predefinição de rádio MeshCore por zona da Europa, as suas reg
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7fbb62e6'
-  seeded: '2026-12-18'
+  source_hash: 'f36679de'
+  seeded: '2026-12-25'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', '415afa89', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['c2f5f2aa', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '6b30cb6e', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Cada área abaixo usa a sua própria predefinição de rádio, ou altera alguns
@@ -25,6 +25,8 @@ comandos do teu repetidor. A [consola série](/firmware/console/) deste site é
 onde escreves tu os comandos. Em cada área também podes enviar as respetivas
 definições por USB e consultar os [limites legais](/repeater-guide/#legal) nos
 868 MHz.
+
+**Só tens um companion?** Então precisas de 2 coisas desta página: a predefinição da tua zona, e a região dela se usar uma. O resto é para quem gere um repetidor.
 
 ## Reduz o tráfego {#traffic}
 

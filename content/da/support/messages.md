@@ -5,11 +5,11 @@ description: Kommer dine MeshCore-beskeder ikke frem? Tjek kontakter i begge end
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b9c60bca'
-  seeded: '2026-12-12'
+  source_hash: '8c894a90'
+  seeded: '2026-12-25'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '9557c96c', 'bf9df677']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', '5e02c996', '2aac749f', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', 'f9cb8da3', '3526eddc', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 Denne side følger MeshCore firmware 1.19.0. Tjek først, at din node overhovedet
@@ -44,16 +44,9 @@ flood og finder en ny rute.
 
 ## En kanalbesked kommer ikke frem {#channel}
 
-**I bruger samme kanal.** En kanal er et navn og en nøgle. For en
-hashtag-kanal som `#nl` udledes nøglen af navnet, så samme navn giver samme
-kanal. Tjek stavemåden, med `#`. For en privat kanal skal I begge have samme
-nøgle. [Find kanaler](/guides/channels/) viser de kanaler, der høres i dit land,
-med deres nøgler.
+**Tjek, at kanalen er den samme på begge noder.** En kanal er et navn og en nøgle. For en hashtagkanal som `#nl` kommer nøglen fra navnet, så samme navn giver samme kanal. Tjek stavningen, med `#`. For en privat kanal skal hver af de to have den samme nøgle. [Find kanaler](/guides/channels/) viser de kanaler, der høres i dit land, med deres nøgler.
 
-**Repeaterne omkring dig har kanalens region.** En kanalbesked sendes altid
-som flood. Har den en region, videresender en repeater uden den region den ikke,
-ligesom med en første direkte besked ovenfor. Uden region kommer den igennem,
-medmindre repeateren blokerer beskeder uden region.
+**Tjek kanalens region.** En kanalbesked går altid som flood. Når den bærer en region, sender en repeater, der ikke har den region, den ikke videre, ligesom med en første direkte besked ovenfor. Uden region går den igennem, medmindre repeateren blokerer den slags beskeder.
 
 ## Din besked kommer ikke ud {#reach}
 
@@ -74,15 +67,9 @@ højt vindue, og tjek, at antennen er skruet på. Byggere melder om antenner, de
 sælges til 868 MHz, men er lavet til 915 MHz. Se [antenneguiden](/guides/antenna/).
 [Spor ruten](/support/reach-repeater/#ping) for at se, hvilket hop der er svagt.
 
-**Dine beskeder har ingen region.** En ny companion har ingen region indstillet.
-Mange områder indstiller deres repeatere til at smide beskeder uden region væk,
-med det samme eller efter et antal hop. Din node filtrerer ikke det, den
-modtager, efter region. Derfor kan du stadig læse de andre. Spørg din
-[lokale gruppe](/community/), hvilken region du skal vælge.
+**Tjek, at dine beskeder bærer en region.** En ny companion har ingen region indstillet. I mange områder kasserer repeatere en besked uden region, med det samme eller efter et antal hop. Din node filtrerer ikke det, den modtager, efter region, så du bliver ved med at læse andre. Spørg din [lokale gruppe](/community/), hvilken region du skal indstille.
 
-**Du har valgt længere sti-hashes.** Repeatere på firmware 1.13 eller ældre
-smider beskeder med en sti-hash på 2 eller 3 bytes væk. Sæt den tilbage til
-1 byte i appens eksperimentelle indstillinger, og send igen.
+**Tjek størrelsen på sti-hashen.** Repeatere med firmware 1.13 eller ældre kasserer beskeder med en sti-hash på 2 eller 3 bytes. Sæt den tilbage til 1 byte i appens eksperimentelle indstillinger, og send igen.
 
 **Appen viser 10 dBm på en Heltec V4.** Det er korrekt, så skru ikke op for den:
 forstærkeren på kortet gør det til cirka 22 dBm.

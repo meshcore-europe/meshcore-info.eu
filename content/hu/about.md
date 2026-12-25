@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6097329d'
-  seeded: '2026-12-18'
+  source_hash: '12801d33'
+  seeded: '2026-12-25'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 A MeshCore ingyenes szoftver kis LoRa rádiókhoz. A LoRa egy rádiós technika:
@@ -63,9 +63,9 @@ a *mesh*. A MeshCore-ban ezt az *átjátszóknak* nevezett rádiók végzik. Ha 
 A mesh senkié. Minden csomópont és minden átjátszó a közösség valamelyik tagjáé.
 A mesh addig ér, ameddig az ő átjátszóik.
 
-## A csomópontok 3 fajtája {#roles}
+## A csomópontok típusai {#roles}
 
-A csomópont típusát akkor választod ki, amikor feltöltöd rá a firmware-t. Az első csomópontod egy companion.
+Azt, hogy milyen típusú lesz a csomópont, akkor választod ki, amikor a MeshCore-t telepíted rá. Az első csomópontod egy companion. Az alábbi 3 mellett létezik még a szenzorcsomópont, amely mér dolgokat: nézd meg, [mire használják az emberek](#uses).
 
 **Companion.** A saját rádiód. Bluetooth-on vagy USB-n párosítod a telefonodon
 vagy laptopodon futó MeshCore appal; némelyiknek saját kijelzője és billentyűzete van.
@@ -96,16 +96,7 @@ a rögzített útvonalat követik, és csak az útvonalon lévő átjátszók ad
 megszakad, az app újra floodot küld. Mindkét iránynak saját útvonala van, így az
 üzeneteid és a válaszok különböző átjátszókon is áthaladhatnak.
 
-A címzett minden közvetlen üzenetet visszaigazol. Első üzenetnél a
-visszaigazolás az útvonallal együtt, floodként jön vissza. Ezután az útvonalon
-halad vissza. Az appod csak akkor jelöli meg megérkezettként az üzenetet, amikor a
-visszaigazolás eljut hozzád. Ezért előfordulhat, hogy a másik fél már olvasta, miközben az appod
-még vár. Ilyenkor a visszaigazolás elveszett, vagy a visszafelé tartó jel túl gyenge volt.
-
-Az advertek nem játszanak szerepet az útválasztásban. Az átjátszók akkor is továbbadják
-a floodokat és követik az útvonalakat, ha egyetlen advertet sem hallottak. Egy advert
-vagy egy QR-kód csak felvesz valakinek a kapcsolatai közé. A nyilvános kulcsodra
-van szüksége ahhoz, hogy közvetlen üzenetet küldhessen neked.
+A címzett minden közvetlen üzenetet visszaigazol, és az alkalmazásod ekkor kézbesítettnek jelöli. Néha csak a visszaigazolás vész el visszafelé. A másik ember már elolvasta az üzenetedet, miközben az alkalmazásod még vár.
 
 A csatornára küldött üzeneteknek nincs egyetlen címzettjük, ezért mindig flooddal terjednek. Senki
 sem igazolja vissza őket: nem látod, ki kapta meg őket, és a hatótávon kívüli csomópont
@@ -114,6 +105,18 @@ végleg lemarad róluk. Csak egy [room server](#roles) tárolja el a bejegyzése
 Az átjátszók megjegyzik, mit továbbítottak nemrég, és eldobják azokat a másolatokat, amelyek
 másik úton újra beérkeznek. Egy üzenet legfeljebb 64 átjátszón haladhat át, vagy 32-n, ha az előbeállítás 2 bájtos
 azonosítókat használ.
+
+## Milyen messzire jut el egy üzenet {#reach}
+
+A megfigyelők olyan csomópontok, amelyek jelentik a [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) oldalnak, amit hallanak. A jelentéseik megmutatják, milyen messzire jutnak el az üzenetek a gyakorlatban. Ezek a számok 2026. december 25-i adatok.
+
+A megfigyelők körülbelül 590 000 különböző csomagot hallottak 24 óra alatt, 38 országból. Csak a Public csatornán napi 7500–9500 üzenetet írtak az emberek az azt megelőző héten.
+
+A legtöbb összeköttetés rövid. A 2 csomópont közötti összeköttetések több mint fele rövidebb 20 km-nél, és 10-ből 9 rövidebb 100 km-nél. A leghosszabb Hollandiából induló, mindkét irányban működő összeköttetés 149 km-re ér el, Németországba.
+
+A legtöbb csomag néhány ugrás után megérkezik. Egy ugrás egy lépés az egyik átjátszótól a következőig. Az összes advert felét 4 ugráson belül hallják, 10-ből 9-et pedig 8 ugráson belül.
+
+Eléred tehát a városodat és a régiódat, néha a szomszédos országot is. Európa másik végével nem csevegsz, és ez szándékos: a [régiók](/guides/settings/) helyben tartják az üzeneteket, így marad adásidő a közelben lévőknek.
 
 ## Titkosítás és adatvédelem {#encryption}
 
@@ -140,12 +143,7 @@ amely nem árul el többet, mint amennyit szeretnél.
 
 ## A 868 MHz-es sáv Európában {#band}
 
-Európában a MeshCore a 868 MHz-es sáv egy kis részét használja, amelyet bárki
-licenc nélkül használhat. Az európai rádiós preset, az EU/UK (Narrow),
-869.618 MHz-en, 62.5 kHz-es csatornán működik. Ez a 869.40-869.65 MHz-es
-alsávon belül van, ahol legfeljebb 500 mW e.r.p. megengedett. Egy eszköz ott az
-idő legfeljebb 10%-ában adhat. A részleteket és az országonkénti korlátokat az
-[átjátszó-útmutató jogi részében](/repeater-guide/#legal) találod.
+Európában a MeshCore a 868 MHz-es sáv egy kis részét használja, amelyet bárki engedély nélkül használhat. Az *előbeállítás* rádióértékek kész készlete. Az európai, az EU/UK (Narrow), 869.618 MHz-et használ 62.5 kHz-es csatornával. A 869.40-869.65 MHz alsávban van, amely legfeljebb 500 mW e.r.p. teljesítményt enged meg. Egy eszköz ott legfeljebb az idő 10%-ában adhat. [Az átjátszó-útmutató jogi része](/repeater-guide/#legal) tartalmazza a részleteket és az országonkénti határértékeket.
 
 Egy környéken mindenki ugyanazt a presetet használja, különben a rádiók nem hallják
 egymást. Néhány ország és régió egy változatot használ: a
@@ -206,8 +204,3 @@ Néhány hatóság MeshCore-alapú tartalékrendszert épít vagy tesztel. Ezeke
   Elsősorban hangrádiót használnak, a MeshCore-t pedig második rétegként használják a szöveges üzenetekhez.
 
 Senki sem tudja, hogy a közeledben lévő mesh működik-e vészhelyzetben.
-
-## Honnan származnak az adatok {#data}
-
-A [helyi csoportok](/community/) oldal keresője a [GeoNames](https://www.geonames.org/) ingyenes hely- és irányítószám-listáinak egy másolatában keresi a helyeket. Ezek a listák
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licencűek. A másolat ezen az oldalon található. A keresésed nem hagyja el az eszközödet, és a GeoNames felé egyetlen kérés sem megy.

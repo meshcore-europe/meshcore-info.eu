@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e4e0e0b8'
+  source_hash: '33e23dbb'
   seeded: '2026-12-25'
   fields: {title: '1305821e', lead: '36919c1d', description: '65340232'}
-  sections: ['e3b0c442', 'f957f451', '8fecb0a2', 'a3664b44', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
-  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', 'd07f399c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
+  sections: ['e3b0c442', 'f957f451', '8fecb0a2', '4a5c9169', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
+  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', '7b037f6c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
 ---
 
 ## Poster {#posters}
@@ -51,15 +51,15 @@ meshcore-info.eu come fonte.
 
 > **Messaggi via radio, senza internet**
 >
-> A [la tua città], le persone si mandano messaggi di testo con piccole radio,
-> senza internet e senza abbonamento. La rete si chiama MeshCore.
-> Ogni radio passa il messaggio alla successiva, da tetto a tetto. Così il
-> messaggio può percorrere molti chilometri. Molte di queste radio funzionano
-> con pannelli solari e batterie. Così la rete può continuare a funzionare
-> quando la rete mobile è fuori servizio. Chiunque può partecipare con una piccola radio
-> da circa 15 a 40 euro e un'app gratuita sul telefono. [Nome del tuo gruppo]
-> ti aiuta a iniziare e si incontra [quando e dove]. Su meshcore-info.eu trovi
-> altre informazioni su MeshCore, in 34 lingue.
+> A [la tua città], le persone si scambiano messaggi di testo con piccole radio,
+> senza internet né abbonamento. La rete si chiama MeshCore.
+> Ogni radio passa un messaggio alla successiva, di tetto in tetto, così può
+> percorrere molti chilometri. Molte di queste radio funzionano con pannelli solari e
+> batterie, così la rete può continuare a funzionare quando la rete mobile
+> non va. Chiunque può partecipare con una piccola radio, da 15 euro, e un'app
+> gratuita sul telefono. [Nome del tuo gruppo] ti aiuta a iniziare e
+> si incontra [quando e dove]. Altre informazioni su MeshCore, in 34 lingue, su
+> meshcore-info.eu.
 
 ## Disegni da colorare {#colouring}
 

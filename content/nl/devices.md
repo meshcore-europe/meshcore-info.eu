@@ -7,22 +7,20 @@ eyebrow: 868 MHz · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac192638'
-  seeded: '2026-12-12'
+  source_hash: '0adeb699'
+  seeded: '2026-12-25'
   fields: {title: '4ba5121d', lead: '21a9f471', description: 'fb70b834', eyebrow: '90002d20'}
-  sections: ['ac192638']
-  blocks: ['71f8d339', '6e023204', 'c12b3629']
+  sections: ['0adeb699']
+  blocks: ['240bb2bc', 'e919a4b2', 'c7fc15a2', '6e023204', 'c12b3629']
 ---
 
-Kies hier een board, daarna laat [Aan de slag](/get-started/) zien hoe je het flasht en de
-app koppelt. Kies voor je eerste node een **companion** met ingebouwde accu. Die draag
-je bij je, en je stuurt berichten vanuit de app op je telefoon of laptop, via Bluetooth of USB.
-Sommige hebben een eigen scherm en toetsenbord en werken zelfstandig. Kies voor een
-**repeater** (een node die berichten doorgeeft, meestal op zonne-energie) een
-zuinig board met de nRF52840-processor. Een **room server** bewaart
-berichten, zodat mensen ze later kunnen lezen. Neem de 868 MHz-versie en sluit
-de antenne aan voordat je het apparaat aanzet. De [antennegids](/guides/antenna/)
-legt uit welke antenne, connector en kabel een node nodig heeft.
+Kies voor je eerste node een **companion** met ingebouwde accu, in de 868 MHz-versie. [Aan de slag](/get-started/) brengt je daarna van de doos tot je eerste bericht.
+
+- **Companion:** de node die je bij je hebt en waarmee je berichten stuurt, met de app op je telefoon of laptop. Sommige hebben een eigen scherm en toetsenbord en werken op zichzelf.
+- **Repeater:** een node die berichten doorgeeft, meestal op zonne-energie. Kies een zuinig board met de nRF52840-processor.
+- **Room server:** een node die berichten bewaart, zodat mensen ze later kunnen lezen.
+
+Sluit de antenne aan voordat je een node aanzet. In de [antennegids](/guides/antenna/) lees je welke antenne, connector en kabel erbij horen.
 
 Elk board hieronder heeft een officiële MeshCore-build voor elke rol die het toont.
 Elke kaart linkt naar de specificaties van de maker en toont wanneer we die het laatst controleerden.

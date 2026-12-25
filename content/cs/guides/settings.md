@@ -6,16 +6,18 @@ description: Rádiová předvolba MeshCore pro každou oblast v Evropě, její r
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7fbb62e6'
-  seeded: '2026-12-18'
+  source_hash: 'f36679de'
+  seeded: '2026-12-25'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', '415afa89', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['c2f5f2aa', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '6b30cb6e', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Každá z oblastí níže používá vlastní rádiovou předvolbu, nebo mění několik výchozích hodnot MeshCore. Vše, co tu není uvedené, zůstává na výchozí hodnotě. Měníš tedy jen to, co změnila tvoje oblast. Repeater předává zprávy dál pro všechny. Companion je uzel, ze kterého posíláš zprávy: je spárovaný s tvým telefonem nebo notebookem přes Bluetooth nebo USB, nebo má vlastní obrazovku.
 
 [Návod k repeateru](/repeater-guide/#config) ukazuje, jak se dostaneš do příkazové řádky svého repeateru. V [sériové konzoli](/firmware/console/) na tomto webu zadáváš příkazy sám. U každé oblasti můžeš také poslat její nastavení přes USB. Uvidíš tam i [zákonné limity](/repeater-guide/#legal) pro 868 MHz.
+
+**Máš jen companion?** Pak z této stránky potřebuješ 2 věci: předvolbu svého okolí a jeho region, pokud ho používá. Zbytek je pro lidi, kteří provozují repeater.
 
 ## Omez provoz {#traffic}
 

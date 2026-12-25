@@ -5,14 +5,14 @@ description: Mit meshcoretomqtt auf einem Raspberry Pi oder einem anderen Comput
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6ea21cd5'
-  seeded: '2026-12-12'
+  source_hash: 'a89b8e16'
+  seeded: '2026-12-25'
   fields: {title: 'fd2dd667', lead: 'fa0c29ce', description: 'ed719ece'}
-  sections: ['b9f2aee4', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
-  blocks: ['b9f2aee4', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
+  sections: ['cb668439', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
+  blocks: ['cb668439', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
 ---
 
-Ein Repeater ist ein Knoten, der Nachrichten weitergibt. Du willst seinen Datenverkehr auf einem MQTT-Broker haben: auf deinem eigenen für ein Dashboard oder eine Datenbank oder auf dem des [MeshCore Analyzer](https://meshcore-analyzer.eu/). Oder dein Repeater hat kein eigenes WiFi, aber neben ihm steht ein Raspberry Pi oder ein Server. [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), ein Tool aus der Community, ist die Brücke: Es sendet den Datenverkehr von diesem Computer aus. Dein Repeater gibt weiter Nachrichten weiter, denn die Brücke liest nur, was er über USB protokolliert.
+Ein Repeater ist ein Knoten, der Nachrichten weitergibt. Du kannst das, was er hört, an einen MQTT-Broker senden, den Server, der es empfängt: deinen eigenen, für ein Dashboard oder eine Datenbank, oder den des [MeshCore Analyzer](https://meshcore-analyzer.eu/). Das geht auch, wenn dein Repeater kein eigenes Wi-Fi hat, aber ein Raspberry Pi oder ein Server daneben steht. [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), ein Tool aus der Community, ist die Brücke: Es sendet den Verkehr von diesem Computer aus. Dein Repeater gibt weiter wie bisher, denn die Brücke liest nur, was er über USB protokolliert.
 
 ## Was du brauchst {#need}
 

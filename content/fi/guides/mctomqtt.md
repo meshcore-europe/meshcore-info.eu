@@ -5,16 +5,14 @@ description: Aja meshcoretomqtt-työkalua Raspberry Pi:llä tai muulla tietokone
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6ea21cd5'
-  seeded: '2026-12-13'
+  source_hash: 'a89b8e16'
+  seeded: '2026-12-25'
   fields: {title: 'fd2dd667', lead: 'fa0c29ce', description: 'ed719ece'}
-  sections: ['b9f2aee4', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
-  blocks: ['b9f2aee4', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
+  sections: ['cb668439', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
+  blocks: ['cb668439', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
 ---
 
-Toistin on solmu, joka välittää viestejä eteenpäin. Haluat viedä sen liikenteen MQTT-välittäjälle: omallesi koontinäkymää tai tietokantaa varten tai
-[MeshCore Analyzer](https://meshcore-analyzer.eu/)-palvelun välittäjälle. Tai toistimellasi ei ole omaa WiFi-yhteyttä, mutta sen vieressä on Raspberry Pi tai palvelin.
-Siltana on yhteisön työkalu [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt): se lähettää liikenteen tuolta tietokoneelta. Toistimesi toistaa edelleen viestejä, koska silta vain lukee, mitä toistin kirjaa lokiin USB:n kautta.
+Toistin on solmu, joka välittää viestejä eteenpäin. Voit lähettää sen kuuleman MQTT-välittäjälle eli palvelimelle, joka ottaa sen vastaan: omallesi, kojelautaa tai tietokantaa varten, tai [MeshCore Analyzer](https://meshcore-analyzer.eu/) -palvelun välittäjälle. Tämä toimii myös silloin, kun toistimellasi ei ole omaa Wi-Fiä mutta sen vieressä on Raspberry Pi tai palvelin. Yhteisön työkalu [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt) on silta: se lähettää liikenteen siltä tietokoneelta. Toistimesi jatkaa toistamista, koska silta vain lukee sen, mitä toistin kirjaa USB:n kautta.
 
 ## Mitä tarvitset {#need}
 

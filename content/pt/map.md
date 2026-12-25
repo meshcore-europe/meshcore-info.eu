@@ -6,18 +6,14 @@ description: 'Mapas MeshCore em direto, mapas de cobertura e analisadores de pac
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6063c41f'
-  seeded: '2026-12-12'
+  source_hash: 'e0c67ce5'
+  seeded: '2026-12-25'
   fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
-  sections: ['6063c41f']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
+  sections: ['e0c67ce5']
+  blocks: ['e867bc5e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
-Um nó aparece nestes mapas quando o dono o publica, ou quando um
-*observer* o ouve: um nó que reencaminha o que ouve por MQTT. Por isso,
-nenhum mapa está completo. Os analisadores mostram o tráfego que os seus
-observers recebem: pacotes, rotas e atividade nos canais. As mensagens diretas
-continuam cifradas, por isso nenhum analisador mostra o seu conteúdo.
+Um nó aparece nestes mapas quando o dono o publica, ou quando um *observador* o ouve: um nó que comunica pela internet o que ouve. Por isso nenhum mapa está completo. Os analisadores mostram o tráfego que os seus observadores recebem: pacotes, rotas e atividade dos canais. As mensagens diretas continuam cifradas, por isso nenhum analisador mostra o que dizem.
 
 Um nó fica no mapa no sítio onde o dono o colocou. Essa posição pode estar
 errada ou desatualizada. Uma mensagem flood segue vários caminhos ao mesmo tempo.

@@ -5,11 +5,11 @@ description: Tilføj dit fællesskab, en enhed eller et projekt, gennemgå en ov
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e52033e3'
-  seeded: '2026-12-12'
+  source_hash: '112aae38'
+  seeded: '2026-12-25'
   fields: {title: '97b0c61b', lead: '676d9d91', description: '3bd97cd2'}
-  sections: ['6e9d4b61', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
-  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
+  sections: ['6e9d4b61', '8f48f564', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
+  blocks: ['2f9dd6e8', '44167907', '2c974708', '889ecdf5', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
 ---
 
 Alt på dette site ligger i et offentligt
@@ -21,6 +21,10 @@ maintainer kontrollerer hver ændring, før den går live.
 Har du ingen GitHub-konto? Fortæl os det på [Discord](https://discord.meshcore-info.eu/): en
 manglende gruppe, en forkert oplysning eller en oversættelse, der lyder mærkelig. En frivillig
 tager sig af resten.
+
+## Hvorfor vi laver det her {#why}
+
+Vi laver meshcore-info.eu og [meshcore-analyzer.eu](https://meshcore-analyzer.eu/), fordi vi holder af teknikken: radio, antenner og et net, du selv bygger. Og fordi en mesh, der virker godt, hjælper alle, der bruger den. Hvor mange repeatere står tæt på hinanden, bliver meshen ved med at virke, når en falder ud. Det kræver folk, der ved, hvilke indstillinger naboerne bruger, og som kan se, hvad deres node laver. Dette site forklarer, og analysatoren viser. Begge er gratis, uden reklamer, butikslinks eller sporing.
 
 ## Tilføj dit fællesskab {#community}
 

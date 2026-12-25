@@ -647,6 +647,12 @@
     "_seeded": "2026-10-21",
     "_source": "2890ece6"
   },
+  "home_live_nodes": {
+    "value": "solmua kuultu viimeisten 7 päivän aikana",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "0e5d5395"
+  },
   "home_live_source": {
     "value": "Luvut sivustolta meshcore-analyzer.eu",
     "_ai": true,
@@ -3671,6 +3677,12 @@
     "_seeded": "2026-12-18",
     "_source": "6931289c"
   },
+  "project.meshcore-crypto-guide.desc": {
+    "value": "Miten MeshCore salaa yksityisviestit, kanavat ja toistimiin kirjautumiset, työkaluja rakentaville: paketin rakenne, avaimet ja esimerkkejä Pythonilla. Kirjoitettu tammikuussa 2026 silloiselle laiteohjelmistolle, joten tarkista yksityiskohdat nykyisestä lähdekoodista.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "183be08c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Luettelo MeshCore-ekosysteemistä: alueelliset verkot radioasetuksineen, laitteet, laiteohjelmistoversiot ja ohjelmistot. Siinä on myös 3D-tulostettavia koteloita ja luettelo toistinkomennoista.",
     "_ai": true,
@@ -5112,10 +5124,10 @@
     "_source": "fc015cac"
   },
   "cmd_erase_desc": {
-    "value": "Tyhjentää solmun tiedostojärjestelmän, mukaan lukien asetukset ja identiteetin, vain sarjaportin kautta. Käytä sitä tehdasasetusten palautukseen, koska sitä ei voi perua.",
+    "value": "Tyhjentää solmun tallennustilan, myös asetukset ja identiteetin. Toimii vain USB:n kautta. Käytä tehdasasetusten palautukseen, koska sitä ei voi perua.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25",
+    "_source": "12a7bc44"
   },
   "cmd_room_post_desc": {
     "value": "Lähettää huoneeseen viestin huonepalvelimen itsensä nimissä. Kaikki huoneessa olevat vastaanottavat sen kuten minkä tahansa muun viestin.",
@@ -7926,10 +7938,10 @@
     "_source": "e8dc9deb"
   },
   "booklet_a_cost": {
-    "value": "Aloittamiseen tarvitset vain companionin (MeshCoren nimi vastaanottavan pään radion roolille). Saat sellaisen 15 eurosta, ja hyvä maksaa yleensä noin 40. Juoksevia kuluja, kuten liittymää, ei ole, eikä sinun tarvitse rekisteröityä.",
+    "value": "Alkuun pääset pelkällä companionilla: pienellä radiolla, jolla lähetät viestisi. Sellaisen saa 15 eurosta alkaen, ja hyvä maksaa 25–60. Jatkuvia kuluja, kuten liittymää, ei ole, eikä sinun tarvitse rekisteröityä.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25",
+    "_source": "6b495f26"
   },
   "booklet_q_join": {
     "value": "Miten pääsen mukaan?",
@@ -8052,10 +8064,10 @@
     "_source": "6e8065fb"
   },
   "booklet_about": {
-    "value": "meshcore-info.eu esittelee MeshCoren Euroopassa 33 kielellä: paikallisten meshien yhteiset asetukset, oppaat ja työkalut. Vapaaehtoiset ylläpitävät sivustoa, ja apu on tervetullutta.",
+    "value": "meshcore-info.eu selittää MeshCoren Euroopalle 34 kielellä: asetukset, oppaat ja työkalut, joita paikalliset meshit jakavat. Vapaaehtoiset pitävät sivustoa yllä, ja apu on tervetullutta.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25",
+    "_source": "045421f9"
   },
   "meetings_strip_title": {
     "value": "Seuraavat 8 viikkoa",
@@ -8243,6 +8255,12 @@
     "_seeded": "2026-11-04",
     "_source": "8406d032"
   },
+  "meetings_all_count": {
+    "value": "Kaikki {n} tapaamista",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "b3506401"
+  },
   "meetings_next": {
     "value": "Seuraava tapaaminen",
     "_ai": true,
@@ -8388,10 +8406,22 @@
     "_source": "65a782e4"
   },
   "meetings_add_open": {
-    "value": "Kuka tahansa voi osallistua tähän tapaamiseen ilman kutsua.",
+    "value": "Kuka tahansa saa tulla tähän tapaamiseen ilman kutsua. Ilmoittautua saa etukäteen.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25",
+    "_source": "7b3e4133"
+  },
+  "meetings_add_signup": {
+    "value": "Ilmoittautumissivu, jos ensin pitää ilmoittautua",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "bac7994f"
+  },
+  "meetings_signup": {
+    "value": "Ilmoittaudu ensin",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "ecf5bcda"
   },
   "meetings_add_open_form": {
     "value": "Avaa lomake GitHubissa",
@@ -8434,6 +8464,12 @@
     "_ai": true,
     "_seeded": "2026-11-04",
     "_source": "6d65a445"
+  },
+  "meetings_add_need_signup": {
+    "value": "Lisää koko linkki ilmoittautumissivulle, alkaen https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "5df0395c"
   },
   "meetings_add_need_open": {
     "value": "Listaamme vain tapaamiset, joihin kuka tahansa voi osallistua.",
@@ -8634,10 +8670,16 @@
     "_source": "e6c93768"
   },
   "home_near_settings_lead": {
-    "value": "Jokaisella alla olevalla alueella on omat radioasetuksensa. Valitse omasi.",
+    "value": "Jokaisella seudulla on omat radioasetuksensa. Valitse omasi.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25",
+    "_source": "18bd5f86"
+  },
+  "home_near_meetings_count": {
+    "value": "{n} tulossa",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "cca28cca"
   },
   "home_near_settings_all": {
     "value": "Suositellut asetukset",

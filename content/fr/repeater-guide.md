@@ -6,11 +6,11 @@ eyebrow: 868 MHz · jusqu'à 500 mW · sans licence
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '36c23fd2'
-  seeded: '2026-12-18'
+  source_hash: 'dc269d66'
+  seeded: '2026-12-25'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'ec903c7d', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd3af2600', 'efd2aa3c', '1665c889', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '002619f6', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
 Les répéteurs portent le maillage. Les companions, les radios depuis lesquelles tu envoies tes messages, ne relaient pas les messages. Sans répéteurs, tu n'atteins que les personnes à portée directe. Un répéteur bien placé étend le maillage pour tout le monde autour de lui. Ce guide se base sur le micrologiciel MeshCore 1.19.0.
@@ -163,9 +163,9 @@ Un panneau de 12 V demande un chargeur prévu pour lui, placé entre le panneau 
 
 ## Le configurer {#config}
 
-**Flashe.** Utilise le [flasheur web](https://flasher.meshcore.io) et choisis le micrologiciel **Repeater** pour ta carte. Les étapes de flashage se trouvent dans [Bien démarrer](/get-started/#flash).
+**Flasher.** Utilise le [flasher](/firmware/flasher/) et choisis **Répéteur** comme rôle de ta carte. Vois [Bien démarrer](/get-started/#flash) pour les étapes du flashage.
 
-**Configure par USB.** Laisse le répéteur branché à ton ordinateur, puis ouvre [config.meshcore.io](https://config.meshcore.io) ou la console du flasheur. Tu peux aussi utiliser n'importe quel terminal série à 115200 bauds. Les commandes les plus importantes :
+**Configurer par USB.** Avec le répéteur toujours relié à ton ordinateur, ouvre la [console série](/firmware/console/) de ce site, ou [config.meshcore.io](https://config.meshcore.io). Tu peux aussi utiliser n'importe quel terminal série à 115200 bauds. Les commandes les plus importantes :
 
 | Quoi | Commande |
 |---|---|
@@ -173,7 +173,7 @@ Un panneau de 12 V demande un chargeur prévu pour lui, placé entre le panneau 
 | Mot de passe des invités, qui peuvent lire son état | `set guest.password <password>` |
 | Mot de passe pour lire aussi ses capteurs, depuis la version 1.19 | `set ro.password <password>` |
 | Le nommer | `set name <name>` |
-| Préréglage radio : fréquence, bande passante, SF, CR (redémarre pour l'appliquer) | `set radio 869.618,62.5,8,8` |
+| Préréglage radio : fréquence, bande passante, SF, CR (redémarre pour l'appliquer) | `set radio <freq>,<bw>,<sf>,<cr>` |
 | Limite du rapport cyclique, en pourcentage | `set dutycycle 10` |
 | Puissance d'émission de la puce radio, en dBm | `set tx <dBm>` |
 | Position, pour qu'il apparaisse sur les cartes | `set lat <degrees>` et `set lon <degrees>` |
@@ -195,7 +195,7 @@ Sans groupe, indiques-y le pays, le lieu et un nom court, par exemple
 `DE-63477-MUF1`. Les autres opérateurs voient alors où se trouve le répéteur. Un nom
 fait jusqu'à 31 octets, et 23 tiennent dans une annonce qui contient aussi une position.
 
-L'exemple `set radio` ci-dessus correspond à EU/UK (Narrow). Utilise plutôt les valeurs du préréglage de ta zone : la page [Réglages recommandés](/guides/settings/) les indique par pays.
+**Utilise le préréglage de ta zone.** [Réglages recommandés](/guides/settings/) donne les valeurs de `set radio` par pays. Avec d'autres valeurs, ton répéteur n'entend pas le maillage. Pour EU/UK (Narrow), la commande est `set radio 869.618,62.5,8,8`.
 
 **Règle l'horloge.** Sans module d'horloge (RTC), un répéteur perd l'heure à
 chaque coupure de courant et repart de mai 2024. Pendant qu'il tourne, son horloge

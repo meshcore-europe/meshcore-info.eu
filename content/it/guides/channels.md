@@ -6,18 +6,15 @@ description: 'I canali MeshCore ricevuti nel tuo paese, dal MeshCore Analyzer, c
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6082f689'
-  seeded: '2026-10-31'
-  fields: {title: '9905513b', lead: '2ec9282c', description: '2eb1658c'}
-  sections: ['6082f689']
-  blocks: ['35d65281', 'dfcd0f46']
+  source_hash: 'fcde370a'
+  seeded: '2026-12-25'
+  fields: {title: '9905513b', lead: '2ec9282c', description: '1d0dcd37'}
+  sections: ['fcde370a']
+  blocks: ['35d65281', '5241f446']
 ---
 
 Un canale è una chat di gruppo sulla mesh. Se il nome di un canale inizia con #,
 la sua chiave deriva da quel nome. Nell'app MeshCore aggiungi un canale hashtag e
 scrivi il suo nome, con il #. Il canale Public è già configurato.
 
-L'elenco qui sotto viene dal [MeshCore Analyzer](https://meshcore-analyzer.eu/).
-L'Analyzer decodifica i canali che i suoi observer ricevono in tutta Europa. Un observer è un nodo
-che inoltra via MQTT ciò che riceve. Compaiono solo i canali con una chiave che chiunque può conoscere:
-i #canali e Public. La pagina mostra quanto è attivo un canale, non i suoi messaggi.
+L'elenco qui sotto viene dal [MeshCore Analyzer](https://meshcore-analyzer.eu/). Decodifica i canali che i suoi observer sentono in tutta Europa. Un observer è un nodo che riferisce via internet ciò che sente. Sono elencati solo i canali di cui chiunque può conoscere la chiave: i #canali e Public. La pagina mostra quanto è attivo un canale, non i suoi messaggi.

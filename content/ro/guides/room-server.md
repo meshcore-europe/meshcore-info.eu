@@ -5,11 +5,11 @@ description: 'Configurează un room server MeshCore: instalezi firmware-ul, sete
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e6b089dc'
-  seeded: '2026-12-13'
+  source_hash: '1a336daa'
+  seeded: '2026-12-25'
   fields: {title: 'f009824a', lead: 'fee6ea65', description: '64bad31d'}
-  sections: ['e445de0c', 'd5a2ba81', 'a2cac539', 'd9f101ec', 'a7e43b6c', '90136e6c']
-  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '7e664843', '8d420aad', '5af18a4f', 'e0312c5c', 'ed7ec5eb', 'ab1e7d03', 'adc42fbc', 'e239d5d7', '3ecc7110', '99c60406', '65274640', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
+  sections: ['e445de0c', '7d2b6306', 'a2cac539', '78f9240f', 'a7e43b6c', '90136e6c']
+  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '1a58570e', '8d420aad', '5af18a4f', 'e0312c5c', 'ed7ec5eb', 'e8cd46fa', 'adc42fbc', 'e239d5d7', '3ecc7110', '99c60406', '65274640', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
 ---
 
 Pagina aceasta urmează firmware-ul MeshCore 1.19.0.
@@ -21,11 +21,9 @@ la întâlniri.
 
 ## Ce trebuie să știi mai întâi {#limits}
 
-- **Păstrează postările doar în memorie.** O repornire sau o pană de curent
-  le șterge. Alimentează-l de la o sursă stabilă.
-- **Nu retransmite.** Pentru asta, pune un [repetor](/repeater-guide/) pe o
-  placă separată.
-- **O postare are cel mult 151 de octeți**, ceva mai puțin decât un SMS.
+- **Păstrează postările doar în memorie.** O repornire sau o pană de curent le șterge. Dă-i o alimentare stabilă.
+- **Implicit nu repetă.** Pentru asta, pune un [repetor](/repeater-guide/) pe o placă separată.
+- **O postare are cel mult 151 de octeți**, puțin mai puțin decât un mesaj text.
 
 ## 1. Instalează firmware-ul {#flash}
 
@@ -39,8 +37,7 @@ placă mică cu microcontroler.
 
 ## 2. Configurează-l prin USB {#setup}
 
-Lasă placa conectată la cablul USB. Deschide [consola serială](/firmware/console/)
-în Chrome sau Edge și scrie aceste comenzi:
+Ține placa pe cablul USB. Deschide [consola serială](/firmware/console/) în Chrome, Edge sau Opera și tastează aceste comenzi:
 
 | Ce | Comandă |
 | --- | --- |

@@ -32,7 +32,7 @@ they pay for it, put it up and maintain it. You have no upkeep.
 
 Whether it takes your power depends on how it is built. Outdoors a repeater can
 run on its own battery and a small solar panel, and then no cable goes into the
-building. It can also run on a cable, so ask whether this one needs a socket.
+building. It can also get power through a cable, so ask whether this one needs a socket.
 Passing messages on takes no Wi-Fi or internet, and the box does not film or
 record.
 

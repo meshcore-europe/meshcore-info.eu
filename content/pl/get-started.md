@@ -1,60 +1,56 @@
 ---
 title: Pierwsze kroki
-lead: Od nowej płytki do pierwszej wiadomości w siatce. Potrzebujesz płytki LoRa, komputera z Chrome lub Edge oraz telefonu albo laptopa do aplikacji.
-description: Wgraj MeshCore z przeglądarki, sparuj aplikację, wybierz preset radiowy swojej okolicy, wyślij pierwszą wiadomość i dołącz do lokalnego kanału.
+lead: Od nowego radia do pierwszej wiadomości w siatce. Potrzebujesz małego radia LoRa, komputera, żeby zainstalować na nim MeshCore, oraz telefonu lub laptopa do aplikacji.
+description: Zainstaluj MeshCore na swoim radiu z przeglądarki, sparuj aplikację, ustaw preset radiowy i region używane w twojej okolicy i wyślij pierwszą wiadomość.
 eyebrow: 6 kroków · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '13b8196a'
-  seeded: '2026-12-12'
-  fields: {title: '61e8d44a', lead: '45b0e5c3', description: 'cf031b18', eyebrow: '5e491269'}
-  sections: ['184d22f8', 'c5d171d2', 'df7a1665', '9031b58d', 'cb5fb72e', 'a1cf8b26', 'b5081d3f', '1890977a']
-  blocks: ['184d22f8', '2a70a7ed', '6f8e6f5f', '16c11d47', '4b1b3466', '081db416', 'd5e7fd0b', '6d28c323', 'eb2ea361', 'de50125c', '83302cd7', 'abd42710', 'c08a865a', '7d1eb0b9', '263e0c96', '0903299f', 'eba20370', '5cdc20cf', '7f542f82', '802ca5a8', '1a854187', '2d51322a', 'f25b16fa', '7c893ae2', '7f5927b4', '237d5276', '39a142cf', 'a786620c', '216897fa', 'c28003fc', 'a9755900', 'f081b357']
+  source_hash: 'eed24d33'
+  seeded: '2026-12-25'
+  fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
+  sections: ['3d3ab557', '3e861e21', '70322ca0', 'dd3db57f', 'e58586cd', '942aa569', 'ee057d85', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', 'f4d94ceb', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', 'a3b346f1', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
-Te kroki opisują firmware MeshCore 1.19.0 i oficjalne narzędzia z października 2026. Nazwy menu w aplikacji mogą się nieco różnić między wersjami.
+Te kroki opisują firmware MeshCore 1.19.0. Nazwy menu w aplikacji mogą się nieco różnić między wersjami.
 
-## 1. Wybierz urządzenie {#device}
+Te słowa wracają w każdym kroku:
 
-Nada się każda płytka ze [strony urządzeń](/devices/), przy której widnieje companion.
-Na pierwszy węzeł wybierz *companion*: radio, z którego wysyłasz wiadomości.
-Parujesz je z telefonem lub laptopem przez Bluetooth albo USB. Możesz też
-wybrać model z własnym ekranem i klawiaturą, który działa samodzielnie.
+- **Płytka** to małe radio LoRa, które kupujesz. LoRa przenosi krótkie wiadomości na duże odległości przy małym zużyciu energii.
+- **Firmware** to oprogramowanie na płytce. **Flashowanie** to instalowanie go na niej.
+- **Węzeł** to płytka, na której działa MeshCore. Twój staje się węzłem typu **companion**: węzłem, z którego piszesz.
+- **Przekaźnik** to węzeł, który przekazuje dalej wiadomości innych.
 
-Kup wersję na 868 MHz. Antena z zestawu wystarczy. Z
-[poradnika o antenach](/guides/antenna/) dowiesz się, jak ją sprawdzić.
+## 1. Wybierz płytkę {#device}
 
-Czy na twojej płytce działa teraz Meshtastic? Wgranie MeshCore go zastąpi,
-a te dwa systemy nie mogą się ze sobą komunikować.
+Wybierz na [stronie urządzeń](/devices/) płytkę z oznaczeniem companion. Parujesz ją z telefonem lub laptopem przez Bluetooth lub USB. Niektóre płytki mają własny ekran i klawiaturę i działają bez telefonu.
+
+Weź wersję 868 MHz. Antena z pudełka wystarczy.
+
+Na twojej płytce działa teraz Meshtastic? MeshCore go zastępuje, a te 2 systemy nie mogą ze sobą rozmawiać.
 
 {{< callout type="warning" >}}
 Podłącz antenę, zanim włączysz radio. Radio LoRa, które nadaje bez anteny,
 może uszkodzić własny układ.
 {{< /callout >}}
 
-## 2. Wgraj firmware {#flash}
+## 2. Zainstaluj na niej MeshCore {#flash}
 
-1. Podłącz urządzenie do komputera kablem USB do transmisji danych.
-2. Otwórz webowy flasher pod adresem [flasher.meshcore.io](https://flasher.meshcore.io)
-   w Chrome lub Edge. Flasher korzysta z Web Serial, którego inne przeglądarki nie mają.
-3. Wybierz swoje urządzenie, a potem firmware **Companion** dla **Bluetooth** (albo
-   USB, jeśli będziesz go używać tylko z kablem do komputera).
-4. Wgraj firmware. Niektóre płytki muszą najpierw przejść w tryb aktualizacji. Flasher
-   podpowie ci, jak to zrobić.
+1. Podłącz płytkę do komputera kablem USB do transmisji danych. Niektóre kable tylko ładują i wtedy komputer nie widzi płytki.
+2. Otwórz [flasher](/firmware/flasher/) w przeglądarce Chrome, Edge lub Opera.
+3. Wybierz swoją płytkę i **Companion, Bluetooth** jako rolę. Wybierz **Companion, USB**, jeśli będziesz jej używać tylko z kablem.
+4. Wybierz **Świeża instalacja** dla nowej płytki i naciśnij **Połącz i wgraj**. W przypadku niektórych płytek zamiast tego kopiujesz plik na płytkę; strona pokazuje, jak to zrobić.
 
-Używaj opcji *erase* tylko wtedy, gdy chcesz zacząć od zera. Kasowanie usuwa tożsamość
-urządzenia i twoje kontakty. Przy kolejnych aktualizacjach wgrywaj firmware bez kasowania.
-Jeśli chcesz zachować tożsamość mimo kasowania, najpierw wyeksportuj w aplikacji klucz
-prywatny companiona. Po kasowaniu zaimportuj go z powrotem.
+Wybierz **Aktualizacja**, gdy później będziesz instalować nowszą wersję. Zachowuje twoje kontakty i twój klucz, po którym inni rozpoznają twój węzeł. Nowa instalacja kasuje jedno i drugie.
+
+Zatrzymuje się w połowie? Zobacz [flasher w przeglądarce nie działa](/support/flasher/).
 
 ## 3. Zainstaluj aplikację {#app}
 
-Oficjalna aplikacja MeshCore jest dostępna na Androida, iOS, Windows i macOS;
-na [meshcore.io](https://meshcore.io) znajdziesz linki do wszystkich wersji. Jest też
-aplikacja webowa [app.meshcore.nz](https://app.meshcore.nz), która działa w Chrome lub
-Edge na komputerze. Na stronie [Aplikacje MeshCore](/apps/) znajdziesz wszystkie wersje i ich
-ceny.
+Oficjalna aplikacja MeshCore działa na systemach Android, iOS, Windows, macOS i Linux. [Aplikacje MeshCore](/apps/) zawiera linki do każdej wersji i podaje, ile kosztuje. Na komputerze możesz też użyć [app.meshcore.nz](https://app.meshcore.nz) w Chrome lub Edge, z kablem USB.
+
+Lubimy też [KiekR](https://kiekr.app/), aplikację na telefon do pisania wiadomości, która również mapuje zasięg. Jest w wersji beta. Poniższe kroki opisują oficjalną aplikację.
 
 ## 4. Sparuj swój węzeł {#pair}
 
@@ -64,91 +60,37 @@ zapyta o PIN:
 - węzeł **z** ekranem wyświetla PIN, wpisz właśnie ten;
 - węzeł **bez** ekranu używa `123456`.
 
-Jeśli parowanie się nie uda, usuń urządzenie z ustawień Bluetooth w telefonie i
-spróbuj ponownie. Potem nadaj węzłowi nazwę. Inni ją widzą, więc nie podawaj
-pełnego imienia i nazwiska ani adresu, chyba że tego chcesz.
+Następnie nadaj węzłowi nazwę. Widzi ją każdy w siatce, więc nie podawaj pełnego imienia i nazwiska ani adresu, chyba że chcesz je udostępnić.
 
-## 5. Wybierz preset radiowy swojej okolicy {#preset}
+## 5. Ustaw preset i region swojej okolicy {#preset}
 
-Wszystkie radia w okolicy muszą używać tej samej częstotliwości i ustawień. Inaczej
-się nie słyszą. W ustawieniach radia w aplikacji wybierz preset swojej okolicy.
-Poza obszarami wymienionymi niżej Europa używa **EU/UK (Narrow)**. Holandia,
-Czechy, Węgry, Słowacja, Portugalia i Szwajcaria mają własne presety, a
-holenderska Limburgia ma swój wariant:
+**Preset jest wymagany.** Ustawia częstotliwość i 3 inne wartości radiowe. Przy wartościach innych niż w węzłach wokół ciebie nie słyszysz nic. W ustawieniach radia w aplikacji wybierz preset używany w twojej okolicy:
 
 {{< presets >}}
 
-Twoje urządzenie nie ma presetu twojej okolicy? Wpisz ręcznie 4 wartości z
-tabeli w ustawieniach radia w aplikacji: częstotliwość, szerokość pasma, spreading
-factor i coding rate. Węzeł z innymi wartościami nie słyszy siatki.
+Twojego kraju nie ma w tabeli? Użyj wtedy **EU/UK (Narrow)**. Twojego presetu nie ma w aplikacji? Wpisz ręcznie 4 wartości z tabeli.
 
-Nie masz pewności? Twoja [lokalna grupa](/community/) wie, jakiego presetu używa twoja okolica.
-Aplikacja pobiera tę listę z projektu MeshCore, więc nowy preset nie wymaga
-aktualizacji aplikacji.
+**Ustaw region, jeśli twoja okolica go używa.** Region to krótki kod obszaru, dla którego przeznaczona jest wiadomość, na przykład `nl` dla Holandii. Nowy companion nie ma żadnego, a w niektórych okolicach przekaźniki odrzucają wiadomość bez regionu. Wtedy czytasz innych, ale twoje wiadomości nie przechodzą.
+
+1. Znajdź swoją okolicę w [zalecanych ustawieniach](/guides/settings/) albo zapytaj swoją [lokalną grupę](/community/), jakiego kodu użyć.
+2. Wpisz go jako region domyślny w ustawieniach eksperymentalnych aplikacji.
+
+Twoja okolica nie używa regionów? Zostaw pole puste.
 
 ## 6. Przywitaj się {#hello}
 
-1. **Ogłoś się.** Wyślij *ogłoszenie* z aplikacji. Ogłoszenie typu „flood”
-   przechodzi przez przekaźniki (węzły, które przekazują wiadomości dalej), więc
-   każdy w siatce może cię dodać.
-   Companiony nigdy nie ogłaszają się automatycznie.
-2. **Znajdź innych.** Ludzie pojawiają się w twoich kontaktach, gdy dotrą do
-   ciebie ich ogłoszenia. Przekaźniki domyślnie wysyłają ogłoszenie flood co 47
-   godzin. Dlatego twoja lista może się zapełnić dopiero po 2 dniach.
-3. **Wyślij wiadomość.** Otwórz kontakt i napisz. Pierwsza wiadomość rozchodzi się
-   po siatce jako flood. Odbiorca odsyła trasę, którą przebyła, a kolejne
-   wiadomości idą tą trasą.
-4. **Dołącz do kanałów.** Kanał **Public** jest już skonfigurowany. Wszystko, co
-   tam napiszesz, trafia do każdego w siatce. Dodaj *kanał hashtagowy* swojego
-   regionu (kanał o nazwie zaczynającej się od `#`), wpisując jego nazwę. Twoja
-   [lokalna grupa](/community/) powie ci, które kanały są aktywne.
-   Chcesz poznać jej członków osobiście? Zajrzyj na [spotkania](/meetings/) w swojej okolicy.
+1. **Ogłoś się.** Naciśnij w aplikacji przycisk ogłoszenia i wybierz *flood*. *Ogłoszenie* (advert) to krótka wiadomość z nazwą twojego węzła. Przekaźniki przekazują ogłoszenie flood dalej, żeby osoby mieszkające dalej też mogły cię dodać.
+2. **Napisz na kanale Public.** Ten kanał jest już w aplikacji i nie potrzebujesz kontaktów, żeby z niego korzystać. Każdy, kto odbierze twoją wiadomość, może ją przeczytać.
+3. **Daj liście kontaktów trochę czasu.** Ktoś pojawia się na niej, gdy dotrze do ciebie jego ogłoszenie. Przekaźniki domyślnie wysyłają ogłoszenie flood co 47 godzin, więc pusta lista pierwszego dnia jest normalna.
+4. **Dodaj kogoś ręcznie.** Nie musisz czekać na ogłoszenie: zeskanuj aplikacją kod QR jego węzła. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) pokazuje taki kod na stronie każdego węzła, który usłyszał.
+5. **Wyślij wiadomość prywatną.** Otwórz kontakt i napisz. Druga osoba też musi mieć cię w kontaktach.
+6. **Dołącz do lokalnego kanału.** Twoja [lokalna grupa](/community/) wie, które kanały są aktywne. Dodaj kanał, wpisując jego nazwę, na przykład `#nl`.
+
+Chcesz poznać innych osobiście? Zobacz [spotkania](/meetings/) w pobliżu.
 
 ## Gdy coś nie działa {#troubleshooting}
 
-**Aplikacja nie znajduje mojego urządzenia przez Bluetooth.**
-Prawdopodobnie wgrałeś companiona na USB. Wgraj firmware jeszcze raz i wybierz
-wersję na Bluetooth. W Heltec V3 mała wbudowana antena Bluetooth ma krótki
-zasięg, więc trzymaj telefon blisko.
-
-**Parowanie ciągle się nie udaje.**
-Usuń urządzenie z ustawień Bluetooth w telefonie, uruchom Bluetooth ponownie
-i sparuj jeszcze raz z PIN-em z ekranu albo `123456`.
-
-**Nikt nie pojawia się w moich kontaktach.**
-Sprawdź, czy preset pasuje do twojej okolicy. Wyślij ogłoszenie flood. Jeśli w
-zasięgu nie ma przekaźnika, usłyszysz tylko pobliskie radia. Na
-[stronie z mapą](/map/) zobaczysz, gdzie są przekaźniki.
-
-**Kontakt pokazuje „ostatnio widziany” kilka dni temu, choć jest aktywny.**
-Jeden z dwóch węzłów ma źle ustawiony czas. Companion pobiera czas z twojego
-telefonu. W przekaźnikach i room serverach (węzłach, które przechowują wiadomości
-dla grupy) czas musi ustawić ich właściciel.
-
-**Wiadomość prywatna nigdy nie dociera.**
-Musicie mieć się nawzajem w kontaktach. Węzeł odrzuca wiadomość od kogoś,
-kogo nie zna, i nie informuje o tym nadawcy. Wyślij ogłoszenie flood i poproś
-drugą osobę, żeby też je wysłała. Sprawdź, czy aplikacja automatycznie dodaje nowe
-kontakty. Dodaje tylko węzły w granicach swojego limitu skoków.
-
-**Stare kontakty działają, nowe nigdy się nie łączą.**
-Pierwsza wiadomość idzie metodą flood, a przekaźnik przekazuje ją dalej tylko wtedy,
-gdy obsługuje region tej wiadomości. Kolejne wiadomości idą poznaną trasą, której
-sprawdzanie regionu nie blokuje. Zapytaj swoją [lokalną grupę](/community/), jakie regiony
-obsługują przekaźniki wokół ciebie, i sprawdź [ustawienia dla twojej okolicy](/guides/settings/#traffic).
-
-**Aplikacja nie łączy się już z twoim companionem.**
-Niektóre płytki mają przycisk użytkownika, na przykład część płytek RAK i Heltec T114.
-Przytrzymaj go w ciągu pierwszych 8 sekund po uruchomieniu płytki. Companion otwiera
-konsolę ratunkową przez USB. W konsoli na
-[flasher.meshcore.io](https://flasher.meshcore.io) polecenie `set pin <pin>` ustawia
-nowy PIN Bluetooth, a `erase` kasuje urządzenie.
-
-**Flasher nie może otworzyć portu szeregowego w Linuksie.**
-Twoje konto użytkownika potrzebuje dostępu do portu, na przykład przez
-`sudo setfacl -m u:$USER:rw /dev/ttyUSB0`, albo członkostwa w grupie
-`dialout`.
-
-**Coś innego.** W
-[MeshCore FAQ](https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md)
-znajdziesz opisy wielu innych problemów.
+- **Aplikacja nie znajduje twojego węzła albo parowanie się nie udaje.** Na płytce może być wersja USB. Zobacz [Bluetooth i parowanie](/support/bluetooth/).
+- **Lista kontaktów jest pusta po 2 dniach.** Zobacz [brak węzłów i kontaktów](/support/no-nodes/).
+- **Czytasz innych, a nikt nie odpowiada.** Najpierw sprawdź swój region. Zobacz [wiadomości nie docierają](/support/messages/#reach).
+- **Coś innego.** [Pomoc](/support/) ma osobną stronę dla każdego problemu, a twoja [lokalna grupa](/community/) zna siatkę wokół ciebie.

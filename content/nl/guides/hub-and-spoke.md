@@ -1,6 +1,6 @@
 ---
 title: 'Hub and spoke: een backbone voor de mesh?'
-lead: Een paar hoge repeaters als backbone, met kleine cellen van companions eromheen. Wat dat zou oplossen, waarom MeshCore het nu niet kan, en wat je vandaag al het grootste deel van de weg brengt.
+lead: Een paar hoge repeaters als backbone, met kleine cellen van companions eromheen. Wat dat zou oplossen, waarom MeshCore het nu niet kan, en wat je vandaag al het meeste ervan geeft.
 description: 'Hub and spoke voor MeshCore: een backbone op een eigen frequentie of op 2.4 GHz, met lokale cellen. Wat het zou oplossen, wat het tegenhoudt in firmware 1.19.0, en wat vandaag werkt.'
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
@@ -13,8 +13,8 @@ translation:
 ---
 
 Het idee komt op zodra een lokale mesh volloopt. MeshCore kan het nu niet.
-Regio's, minder repeaters en meer companions geven je het meeste van wat
-het belooft, met de firmware die je al draait. Deze pagina gaat uit van
+Met regio's, minder repeaters en meer companions krijg je het meeste van wat
+het idee belooft, met de firmware die je al gebruikt. Deze pagina gaat uit van
 MeshCore-firmware 1.19.0.
 
 ## Het idee {#idea}
@@ -104,7 +104,7 @@ firmware 1.19.0:
 - **Hoge plekken, in overleg.** Plan de paar repeaters die gebieden met elkaar
   verbinden samen met je [lokale groep](/community/): waar ze staan, welke
   regio's ze hebben en met hoeveel vermogen ze zenden.
-- **Houd floods buiten.** [Maak de mesh robuust](/guides/resilient/) laat zien
+- **Houd floods buiten.** [Maak de mesh weerbaar](/guides/resilient/) laat zien
   hoe je een flood herkent en welke instelling hem stopt.
 
 ## Bronnen {#sources}

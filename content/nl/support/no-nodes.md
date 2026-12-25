@@ -5,16 +5,16 @@ description: Zie je in MeshCore geen nodes of contacten? Controleer de radiopres
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'df4a3078'
-  seeded: '2026-12-12'
+  source_hash: '269e2e62'
+  seeded: '2026-12-25'
   fields: {title: 'f2065b3e', lead: 'c6cf143e', description: '9a6d88cf'}
-  sections: ['83a99ea7', 'b9e83500', '6685312e', 'e5022857', '6c90aa03', 'eb515a45']
-  blocks: ['83a99ea7', 'b94e1928', '581cdc25', 'b48d4393', 'ffb1cdc7', '2b8e3c89', '2290e84b', 'b762c6c1', '51486804', 'c545c4d1', '13154768', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
+  sections: ['83a99ea7', 'c9471222', '2697fe93', 'e7d1fd3c', '0e4e6163', 'eb515a45']
+  blocks: ['83a99ea7', '55d07a06', '581cdc25', 'b48d4393', '7b901d1b', '2b8e3c89', '7b43ed6d', 'cdf7970e', '51486804', 'c545c4d1', 'd8fb9e38', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
 ---
 
 Deze pagina gaat uit van MeshCore-firmware 1.19.0.
 
-## 1. Je preset past bij je omgeving {#preset}
+## 1. Controleer je preset {#preset}
 
 Twee nodes horen elkaar alleen als ze dezelfde frequentie, bandbreedte,
 spreading factor en coding rate gebruiken. Samen heet dat de radiopreset. Wijkt
@@ -24,7 +24,7 @@ Zoek in de [instellingen voor je omgeving](/guides/settings/) op welke preset je
 omgeving gebruikt. Stel in de app dezelfde preset in. Alleen de naam van de preset
 is niet genoeg: controleer de 4 waarden.
 
-## 2. Je hebt een advert gestuurd {#advert}
+## 2. Stuur een advert {#advert}
 
 Met een advert laat een node de mesh weten wat zijn naam en sleutel zijn.
 Een companion is de node waarmee je berichten verstuurt. Die stuurt alleen een
@@ -32,12 +32,9 @@ advert als jij in de app op de advert-knop drukt. Kies de flood-advert:
 repeaters geven die door, zodat nodes verder weg je leren kennen. Hun
 antwoorden komen dan bij jou terug.
 
-Repeaters sturen uit zichzelf een flood-advert, maar standaard slechts één keer per 47 uur.
-Een rustige mesh kan er na je aansluiten een dag lang leeg uitzien. Om een
-repeater eerder te zien, vraag je de eigenaar of je [lokale groep](/community/)
-om een advert te sturen.
+Repeaters sturen zelf een flood-advert, maar standaard maar elke 47 uur, en sommige eigenaren zetten dat uit. Je lijst kan dus 2 dagen leeg blijven nadat je bent begonnen. Wil je een repeater eerder zien, vraag dan de eigenaar of je [lokale groep](/community/) om een advert te sturen.
 
-## 3. Er is een repeater binnen bereik {#reach}
+## 3. Zoek een repeater binnen bereik {#reach}
 
 Je companion geeft geen berichten door. Zonder repeater binnen bereik hoor je
 alleen de radio's vlak bij je. Binnenshuis verkleinen muren het bereik.
@@ -49,7 +46,7 @@ alleen de radio's vlak bij je. Binnenshuis verkleinen muren het bereik.
 - Controleer of de antenne vastgeschroefd zit. Een radio die zonder antenne
   zendt, kan kapotgaan.
 
-## 4. De app voegt nieuwe contacten toe {#auto-add}
+## 4. Laat de app nieuwe contacten toevoegen {#auto-add}
 
 In de app kun je instellen dat hij nieuwe contacten zelf toevoegt. Staat die
 instelling uit, dan komen nodes die je hoort niet in je lijst. De app voegt ook

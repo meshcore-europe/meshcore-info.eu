@@ -70,7 +70,7 @@ Binnen het kanaal is een naam geen bewijs. Iedereen met de sleutel kan onder
 elke naam schrijven, dus gebruik voor iets dat maar één persoon mag zeggen een
 [privébericht](/support/private-message/).
 
-Een kanaalbericht floodt altijd, dus het neemt zendtijd in het hele gebied.
+Een kanaalbericht floodt altijd, dus het kost zendtijd in het hele gebied.
 Houd berichten kort.
 
 Verder: [een repeater bereiken](/support/reach-repeater/).

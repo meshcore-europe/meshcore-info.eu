@@ -5,11 +5,11 @@ description: Ai găsit o cutie mică cu antenă pe un acoperiș, pe un stâlp sa
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '018ea943'
-  seeded: '2026-12-13'
+  source_hash: 'f368db5f'
+  seeded: '2026-12-25'
   fields: {title: '8633b4b9', lead: '12b404e8', description: 'a3b7646d'}
-  sections: ['e3b0c442', '6306b5b8', '2662151f', 'd0e9a95d']
-  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', '324858b3', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
+  sections: ['e3b0c442', '7a033bc9', '2662151f', 'd0e9a95d']
+  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', 'd3fcdf44', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
 ---
 
 ## Ce face cutia {#what}
@@ -19,11 +19,7 @@ Un repetor primește aceste mesaje scurte și le transmite mai departe. De la
 înălțime ajunge mai departe, așa că găsești aceste cutii pe acoperișuri, pe
 stâlpi și în copaci. Voluntarii le montează și au grijă de ele.
 
-Cutia face un singur lucru: transmite mesajele mai departe. Nu filmează, nu
-înregistrează și funcționează fără Wi-Fi sau internet. Afară poate funcționa
-cu propria baterie și un panou solar mic. Poate fi alimentată și prin cablu.
-Dacă un cablu merge de la cutie în clădirea ta, întreabă persoana care are grijă
-de cutie la ce folosește.
+Transmiterea mesajelor mai departe este tot ce face cutia. Nu filmează și nu înregistrează și funcționează fără Wi-Fi sau internet. Afară poate funcționa cu propria baterie și un mic panou solar. Poate primi curent și printr-un cablu. Dacă un cablu merge de la cutie spre clădirea ta, întreabă persoana care are grijă de cutie la ce folosește.
 
 Legea limitează cât de puternic poate fi semnalul ei radio și cât din timp
 poate emite. Pagina pentru proprietarul unei clădiri

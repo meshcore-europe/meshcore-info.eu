@@ -6,18 +6,14 @@ description: 'Live-Karten, Abdeckungskarten und Paketanalysen für MeshCore in E
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6063c41f'
-  seeded: '2026-12-12'
+  source_hash: 'e0c67ce5'
+  seeded: '2026-12-25'
   fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
-  sections: ['6063c41f']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
+  sections: ['e0c67ce5']
+  blocks: ['e867bc5e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
-Ein Knoten erscheint auf diesen Karten, wenn sein Besitzer ihn veröffentlicht oder wenn
-ein *Observer* ihn hört: ein Knoten, der alles Gehörte per MQTT weitergibt. Deshalb ist
-keine Karte vollständig. Analysatoren zeigen den Verkehr, den ihre Observer empfangen: Pakete,
-Routen und Kanalaktivität. Direktnachrichten bleiben verschlüsselt. Ihren Inhalt zeigt
-deshalb kein Analysator.
+Ein Knoten erscheint auf diesen Karten, wenn sein Besitzer ihn veröffentlicht, oder wenn ein *Observer* ihn hört: ein Knoten, der über das Internet meldet, was er hört. Keine Karte ist also vollständig. Analyzer zeigen den Verkehr, den ihre Observer empfangen: Pakete, Routen und Kanalaktivität. Direktnachrichten bleiben verschlüsselt, also zeigt kein Analyzer, was darin steht.
 
 Ein Knoten steht dort auf der Karte, wo sein Besitzer ihn eingetragen hat. Diese Angabe kann falsch
 oder veraltet sein. Eine Flood-Nachricht läuft über mehrere Pfade gleichzeitig. Die Route auf einer Karte ist der Pfad

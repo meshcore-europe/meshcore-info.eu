@@ -5,11 +5,11 @@ description: 'Um repetidor MeshCore no teu telhado ou mastro: o que pede ao teu 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2a5cc073'
-  seeded: '2026-12-12'
+  source_hash: 'd74effb6'
+  seeded: '2026-12-25'
   fields: {title: 'c48c0c90', lead: '5c09c7aa', description: 'c5fccc6f'}
-  sections: ['f29b106e', 'ab54b994', '5c95379c', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
-  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', '807f329f', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
+  sections: ['f29b106e', 'ab54b994', 'c8ea6547', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
+  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', 'afed1ca8', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
 ---
 
 Um repetidor é um pequeno rádio que reencaminha mensagens de texto curtas
@@ -42,11 +42,7 @@ O instalador pede-te o lugar, sem custos. O repetidor continua a ser dele: é
 ele que o paga, o instala e faz a manutenção. Não tens qualquer manutenção a
 fazer.
 
-Gastar ou não a tua eletricidade depende de como foi montado. No exterior, um
-repetidor pode funcionar com a sua própria bateria e um pequeno painel solar, e
-então nenhum cabo entra no edifício. Também pode funcionar com cabo, por isso
-pergunta se este precisa de uma tomada. Para reencaminhar mensagens não precisa
-de WiFi nem de internet, e a caixa não filma nem grava.
+Se gasta a tua eletricidade depende de como foi construído. No exterior um repetidor pode funcionar com a sua própria bateria e um pequeno painel solar, e então nenhum cabo entra no edifício. Também pode receber energia por um cabo, por isso pergunta se este precisa de uma tomada. Reencaminhar mensagens não precisa de Wi-Fi nem de internet, e a caixa não filma nem grava.
 
 Implica, sim, uma visita de vez em quando. O instalador volta para fazer
 manutenção, como trocar a bateria. Combinem com quantos dias de antecedência ele

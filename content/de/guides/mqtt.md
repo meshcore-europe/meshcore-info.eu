@@ -5,11 +5,11 @@ description: Mach aus einem ESP32-Repeater einen MeshCore-Observer mit der DMC-O
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '81677637'
-  seeded: '2026-12-12'
+  source_hash: '451324cf'
+  seeded: '2026-12-25'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
+  sections: ['14989064', '178bccdd', '311cb4be', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '3d849af8', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '07d1bd26', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Ein Observer ist ein Knoten, der zusätzlich per MQTT über WLAN meldet, was er
@@ -23,7 +23,7 @@ zurück ins Mesh.
 {{< callout type="warning" >}}
 Diese Anleitung gilt für die **DMC-Observer-Firmware**, den Observer-Build von
 [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore) auf Basis von
-MeshCore 1.18.0. Das Standard-MeshCore hat kein MQTT. Alle Befehle unten
+MeshCore 1.19.0. Das Standard-MeshCore hat kein MQTT. Alle Befehle unten
 stammen aus dem Quellcode der Firmware, Build `32dd8ad` vom 19. Oktober 2026.
 {{< /callout >}}
 
@@ -55,9 +55,7 @@ Standard-MeshCore. Die Observer-Firmware bekommst du über den Flasher in der
 3. Richte deinen Repeater wie gewohnt ein: Name, Funk-Preset und
    Admin-Passwort, wie im [Repeater-Leitfaden](/repeater-guide/#config).
 
-Diese Firmware ist der **dev**-Build. Wenn du `ota update` eingibst, holt sie
-das Update aus dem dev-Kanal. Im stable-Kanal liegt noch 1.17.1, also bleib
-für diese Anleitung bei dev.
+Diese Firmware ist der **dev**-Build und aktualisiert sich aus dem dev-Kanal, wenn du `ota update` eintippst. Der stable-Kanal hat 1.19.0.1. Um dorthin zu wechseln, tippe `ota branch stable`.
 
 ## Einstellungen {#settings}
 

@@ -5,14 +5,14 @@ description: Rulează meshcoretomqtt pe un Raspberry Pi sau pe alt computer. Aș
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6ea21cd5'
-  seeded: '2026-12-13'
+  source_hash: 'a89b8e16'
+  seeded: '2026-12-25'
   fields: {title: 'fd2dd667', lead: 'fa0c29ce', description: 'ed719ece'}
-  sections: ['b9f2aee4', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
-  blocks: ['b9f2aee4', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
+  sections: ['cb668439', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
+  blocks: ['cb668439', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
 ---
 
-Un repetor este un nod care transmite mesajele mai departe. Vrei ca traficul lui să ajungă pe un broker MQTT: al tău, pentru un dashboard sau o bază de date, ori cel al [MeshCore Analyzer](https://meshcore-analyzer.eu/). Sau repetorul tău nu are WiFi propriu, dar lângă el se află un Raspberry Pi sau un server. [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), un instrument făcut de comunitate, este puntea: trimite traficul de pe acel calculator. Repetorul tău continuă să repete, pentru că puntea citește doar ce scrie el în log prin USB.
+Un repetor este un nod care transmite mesajele mai departe. Poți trimite ce aude către un broker MQTT, serverul care le primește: al tău, pentru un tablou de bord sau o bază de date, sau cel al [MeshCore Analyzer](https://meshcore-analyzer.eu/). Asta funcționează și când repetorul tău nu are Wi-Fi propriu, dar are lângă el un Raspberry Pi sau un server. [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), un instrument al comunității, este puntea: trimite traficul de pe acel computer. Repetorul tău continuă să repete, pentru că puntea doar citește ce înregistrează el prin USB.
 
 ## De ce ai nevoie {#need}
 

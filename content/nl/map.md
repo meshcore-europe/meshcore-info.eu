@@ -6,18 +6,14 @@ description: 'Live MeshCore-kaarten, dekkingskaarten en pakketanalysers voor Eur
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6063c41f'
-  seeded: '2026-12-12'
+  source_hash: 'e0c67ce5'
+  seeded: '2026-12-25'
   fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
-  sections: ['6063c41f']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
+  sections: ['e0c67ce5']
+  blocks: ['e867bc5e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
-Een node verschijnt op deze kaarten als de eigenaar hem publiceert, of als een
-*observer* hem hoort: een node die wat hij hoort via MQTT doorstuurt. Geen enkele kaart
-is dus compleet. Analysers tonen het verkeer dat hun observers ontvangen: pakketten,
-routes en kanaalactiviteit. Directe berichten blijven versleuteld. Geen analyser
-laat dus zien wat erin staat.
+Een node staat op deze kaarten als de eigenaar hem publiceert, of als een *observer* hem hoort: een node die via internet doorgeeft wat hij hoort. Geen kaart is dus compleet. Analyzers tonen het verkeer dat hun observers ontvangen: pakketten, routes en activiteit op kanalen. Directe berichten blijven versleuteld, dus geen analyzer toont wat erin staat.
 
 Een node staat op de kaart op de plek die de eigenaar heeft ingevuld. Die plek kan fout
 of verouderd zijn. Een flood-bericht reist tegelijk over meerdere paden. Een route op de kaart is het pad

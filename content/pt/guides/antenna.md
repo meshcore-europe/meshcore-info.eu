@@ -6,11 +6,11 @@ eyebrow: Companion e repetidor · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '77fb6a83'
-  seeded: '2026-12-12'
+  source_hash: '6adc2971'
+  seeded: '2026-12-25'
   fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
-  sections: ['908e2678', '0deb25c1', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', 'aa14f1b1', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  sections: ['908e2678', 'c335dc15', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', '3247629e', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 A altura, uma antena afinada e um cabo curto dão mais alcance do que
@@ -34,10 +34,7 @@ Nem todas as whip vendidas para 868 MHz estão afinadas para essa frequência.
 [Verifica-a com um NanoVNA](#nanovna), um analisador de antenas de bolso, antes
 de confiares nela, ou pede emprestada a de uma placa que funcione.
 
-Um nó junto a um transmissor forte ouve menos do que devia. Um pequeno
-[filtro SAW (surface acoustic wave)](#filters) entre o rádio e a
-antena mantém esse transmissor fora do recetor. Consulta primeiro a
-ficha técnica do filtro:
+A maioria dos companions não precisa de mais nada. Só um nó ao lado de um emissor forte ouve menos do que devia. Um pequeno [filtro SAW (onda acústica de superfície)](#filters) entre o rádio e a antena mantém esse emissor fora do recetor. Verifica primeiro a folha de dados:
 
 - **Potência máxima de entrada.** O filtro também fica no caminho da tua própria
   transmissão. Uma placa que transmite 22 dBm (160 mW) num filtro de 15 dBm

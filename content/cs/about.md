@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6097329d'
-  seeded: '2026-12-18'
+  source_hash: '12801d33'
+  seeded: '2026-12-25'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 MeshCore je svobodný software pro malá LoRa rádia. LoRa je rádiová technologie,
@@ -63,9 +63,9 @@ Repeater, který zprávu zachytí, ji vyšle znovu. Tak může projít celým re
 Mesh nikomu nepatří. Každý uzel a každý repeater patří někomu z komunity.
 Mesh sahá tak daleko, kam dosáhnou jejich repeatery.
 
-## 3 druhy uzlů {#roles}
+## Typy uzlů {#roles}
 
-Jaký druh uzlu to bude, si zvolíš při flashování. Tvůj první uzel je companion.
+Jaký typ uzlu to bude, vybíráš při instalaci MeshCore. Tvůj první uzel je companion. Kromě 3 níže existuje ještě senzorový uzel, který měří různé věci: podívej se, [k čemu ho lidé používají](#uses).
 
 **Companion.** Tvoje vlastní rádio. Spáruješ ho s aplikací MeshCore
 v telefonu nebo notebooku přes Bluetooth nebo USB. Některé mají vlastní
@@ -99,21 +99,25 @@ po zaznamenané cestě a vysílají jen repeatery na ní. Když se cesta
 přeruší, aplikace pošle zprávu znovu jako flood. Každý směr má vlastní cestu.
 Tvoje zprávy a odpovědi proto můžou procházet přes různé repeatery.
 
-Příjemce potvrzuje každou přímou zprávu. U první zprávy nese potvrzení cestu
-a vrací se zpátky jako flood. Potom jde po této cestě zpátky. Tvoje aplikace označí zprávu
-jako doručenou, až když k tobě potvrzení dorazí. Druhý člověk ji tedy možná
-už přečetl, zatímco tvoje aplikace pořád čeká. V tom případě se potvrzení ztratilo,
-nebo byl signál zpátky příliš slabý.
-
-Adverty při směrování nehrají žádnou roli. Repeatery předávají floody a drží se cest,
-i když nezachytily jediný advert. Advert nebo QR kód tě jen přidá
-do něčích kontaktů. Ten člověk potřebuje tvůj veřejný klíč, aby ti mohl poslat přímou zprávu.
+Příjemce potvrzuje každou přímou zprávu a tvoje aplikace ji pak označí jako doručenou. Někdy se cestou zpět ztratí jen potvrzení. Druhý člověk už tvou zprávu přečetl, zatímco tvoje aplikace ještě čeká.
 
 Zprávy do kanálu nemají jedinou adresu, a proto jdou vždy jako flood. Nikdo
 je nepotvrzuje: nevidíš, kdo zprávu dostal, a uzel mimo dosah o ni přijde
 natrvalo. Příspěvky na později uchovává jen [room server](#roles).
 
 Repeatery si pamatují, co nedávno předaly, a kopie, které dorazí znovu jinou cestou, zahodí. Zpráva může projít až přes 64 repeaterů, nebo přes 32, pokud předvolba používá 2bajtová ID.
+
+## Jak daleko se zpráva dostane {#reach}
+
+Observery jsou uzly, které hlásí, co slyší, na [meshcore-analyzer.eu](https://meshcore-analyzer.eu/). Jejich hlášení ukazují, jak daleko se zprávy v praxi dostanou. Tato čísla jsou z 25. prosince 2026.
+
+Observery slyšely asi 590 000 různých paketů za 24 hodin, z 38 zemí. Jen v kanálu Public lidé v týdnu předtím psali 7 500 až 9 500 zpráv denně.
+
+Většina spojení je krátká. Více než polovina spojení mezi 2 uzly je kratší než 20 km a 9 z 10 je kratších než 100 km. Nejdelší spojení z Nizozemska, které funguje oběma směry, sahá 149 km až do Německa.
+
+Většina paketů dorazí po několika skocích. Skok je jeden krok od jednoho repeateru k dalšímu. Polovinu všech advertů je slyšet do 4 skoků a 9 z 10 do 8.
+
+Dosáhneš tedy na své město a svůj region, někdy i do sousední země. S druhým koncem Evropy si nepíšeš, a je to záměr: [regiony](/guides/settings/) drží zprávy lokálně, takže zbývá vysílací čas pro lidi poblíž.
 
 ## Šifrování a soukromí {#encryption}
 
@@ -140,12 +144,7 @@ než chceš.
 
 ## Pásmo 868 MHz v Evropě {#band}
 
-V Evropě MeshCore používá malou část pásma 868 MHz, kterou smí kdokoli
-používat bez licence. Jeho evropský rádiový preset, EU/UK (Narrow), leží na
-869.618 MHz s kanálem 62.5 kHz. Spadá tak do podpásma 869.40-869.65 MHz,
-kde je povoleno až 500 mW e.r.p. Zařízení tam smí vysílat nejvýš 10% času.
-Podrobnosti a limity pro jednotlivé země najdeš v
-[právní části průvodce repeaterem](/repeater-guide/#legal).
+V Evropě používá MeshCore malou část pásma 868 MHz, kterou může kdokoli používat bez licence. *Předvolba* je hotová sada rádiových hodnot. Ta evropská, EU/UK (Narrow), používá 869.618 MHz s kanálem 62.5 kHz. Leží v podpásmu 869.40-869.65 MHz, které povoluje až 500 mW e.r.p. Zařízení tam smí vysílat nejvýše 10 % času. [Právní část průvodce repeaterem](/repeater-guide/#legal) uvádí podrobnosti a limity podle zemí.
 
 Všichni v oblasti používají stejný preset, jinak se jejich rádia neslyší.
 Některé země a regiony používají variantu. Kterou, ví tvoje
@@ -205,12 +204,3 @@ ověřili v listopadu 2026.
   Primárně používají hlasové radiostanice a MeshCore jako druhou vrstvu pro text.
 
 Jestli mesh ve tvém okolí v nouzi funguje, nikdo neví.
-
-## Odkud pocházejí data {#data}
-
-Vyhledávání na stránce [místní skupiny](/community/) hledá místa v kopii
-volně dostupných seznamů míst a PSČ od [GeoNames](https://www.geonames.org/)
-pod licencí
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Kopie je uložená
-přímo na tomto webu. Tvoje hledání nikdy neopustí tvoje zařízení a na GeoNames
-neodejde žádný požadavek.

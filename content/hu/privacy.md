@@ -5,11 +5,11 @@ description: Mit tárol rólad a meshcore-info.eu, mit kérdez le más szerverek
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '418650f5'
-  seeded: '2026-12-13'
+  source_hash: 'e9508233'
+  seeded: '2026-12-25'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '56802ec6', '98256f33', 'be4643ed', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', '363d1082', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '02f1fe2f', '875afc9c', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Mit nem csinál ez az oldal {#not}
@@ -49,12 +49,7 @@ nélkül. A törléséhez töröld a böngésződben az oldal adatait.
 
 ## Mit kérdez az oldal más szerverektől {#requests}
 
-A kezdőlap és a Hálózat oldal élő számadatokat mutat a
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu) oldalról. Ezt ugyanaz az önkéntes
-csoport üzemelteti. A Csatornák keresése oldal ettől a szervertől kéri le a
-kiválasztott ország csatornáit. Minden kérés tartalmazza az IP-címedet, a böngésződ nevét
-és verzióját (a user agentet), a Csatornák keresése oldalon pedig a választott országot is.
-Más oldal nem kapcsolódik más szerverhez.
+A kezdőlap és a A hálózat oldal élő számokat mutat a [meshcore-analyzer.eu](https://meshcore-analyzer.eu) oldalról, amelyet ugyanaz az önkéntes csoport üzemeltet. Néhány más oldal, például a Első lépések, a cím alatt egy sort mutat ezekből a számokból. A Csatornák keresése oldal ettől a szervertől kéri le a kiválasztott ország csatornáit. Minden kérés tartalmazza az IP-címedet, a böngésződ nevét és verzióját (a user agentet), a Csatornák keresése oldalon pedig a kiválasztott országot is. Az ilyen számok nélküli oldal nem lép kapcsolatba más szerverrel.
 
 ## Amit a tárhelyszolgáltatónk lát {#host}
 
@@ -77,6 +72,10 @@ a MeshCore GitHubon közzétett kiadásai közül. A GitHub a szerverünket lát
 
 Az oldalt üzemeltető önkéntesek nem kapcsolják be a Cloudflare webanalitikáját.
 Az egyes látogatók naplóihoz sincs hozzáférésük.
+
+## Honnan származnak az adatok {#data}
+
+A [helyi csoportok](/community/) oldalán lévő kereső a helyeket a [GeoNames](https://www.geonames.org/) szabad hely- és irányítószám-listáinak egy másolatában keresi, amelyek licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). A másolat ezen az oldalon van. A keresésed soha nem hagyja el az eszközödet, és semmilyen kérés nem megy a GeoNames felé.
 
 ## Hivatkozások más oldalakra {#links}
 

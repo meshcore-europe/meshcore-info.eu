@@ -7,22 +7,20 @@ eyebrow: 868 MHz · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac192638'
-  seeded: '2026-12-12'
+  source_hash: '0adeb699'
+  seeded: '2026-12-25'
   fields: {title: '4ba5121d', lead: '21a9f471', description: 'fb70b834', eyebrow: '90002d20'}
-  sections: ['ac192638']
-  blocks: ['71f8d339', '6e023204', 'c12b3629']
+  sections: ['0adeb699']
+  blocks: ['240bb2bc', 'e919a4b2', 'c7fc15a2', '6e023204', 'c12b3629']
 ---
 
-Välj ett kort här. Sedan visar [Kom igång](/get-started/) hur du flashar det och parkopplar
-appen. Som din första nod väljer du en **companion** med inbyggt batteri. Du bär
-den med dig och skickar meddelanden från appen i mobilen eller den bärbara datorn, via Bluetooth eller USB.
-Vissa har egen skärm och eget tangentbord och fungerar på egen hand. Till en
-**repeater** (en nod som skickar meddelanden vidare, oftast på solkraft) väljer du ett
-strömsnålt kort med processorn nRF52840. En **room server** sparar
-meddelanden så att andra kan läsa dem senare. Köp 868 MHz-versionen och anslut
-antennen innan du slår på den. [Antennguiden](/guides/antenna/)
-visar vilken antenn, vilket kontaktdon och vilken kabel en nod behöver.
+Välj en **companion** med inbyggt batteri som första nod, i 868 MHz-versionen. [Kom igång](/get-started/) tar dig sedan från kartongen till ditt första meddelande.
+
+- **Companion:** noden du bär med dig och skriver från, med appen på telefonen eller den bärbara datorn. Vissa har egen skärm och eget tangentbord och fungerar på egen hand.
+- **Repeater:** en nod som skickar meddelanden vidare, oftast på solenergi. Välj ett strömsnålt kort med processorn nRF52840.
+- **Room server:** en nod som sparar meddelanden, så att folk kan läsa dem senare.
+
+Anslut antennen innan du slår på en nod. [Antennguiden](/guides/antenna/) förklarar vilken antenn, kontakt och kabel som behövs.
 
 Det finns ett officiellt MeshCore-bygge för varje roll som visas för korten nedan.
 Varje ruta länkar till tillverkarens specifikationer och visar när vi senast kontrollerade dem.

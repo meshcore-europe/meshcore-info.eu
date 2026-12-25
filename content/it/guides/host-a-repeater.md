@@ -5,11 +5,11 @@ description: 'Un ripetitore MeshCore sul tuo tetto o sul tuo palo: cosa chiede a
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2a5cc073'
-  seeded: '2026-12-12'
+  source_hash: 'd74effb6'
+  seeded: '2026-12-25'
   fields: {title: 'c48c0c90', lead: '5c09c7aa', description: 'c5fccc6f'}
-  sections: ['f29b106e', 'ab54b994', '5c95379c', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
-  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', '807f329f', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
+  sections: ['f29b106e', 'ab54b994', 'c8ea6547', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
+  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', 'afed1ca8', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
 ---
 
 Un ripetitore è una piccola radio che inoltra brevi messaggi di testo per chi
@@ -39,11 +39,7 @@ modificare l'edificio in altro modo, deve aspettare il tuo consenso scritto.
 L'installatore ti chiede il posto, gratis. Il ripetitore resta suo: lo paga, lo
 installa e ne fa la manutenzione. Tu non devi occuparti di nulla.
 
-Se usa la tua corrente dipende da come è costruito. All'aperto un ripetitore
-può funzionare con la sua batteria e un piccolo pannello solare, e allora nessun
-cavo entra nell'edificio. Può anche funzionare con un cavo, quindi chiedi se
-questo ha bisogno di una presa. Per inoltrare i messaggi non servono Wi-Fi né
-internet, e la scatola non filma né registra.
+Se usa la tua corrente dipende da come è costruito. All'aperto un ripetitore può funzionare con la propria batteria e un piccolo pannello solare, e allora nessun cavo entra nell'edificio. Può anche ricevere corrente da un cavo, quindi chiedi se questo ha bisogno di una presa. Inoltrare messaggi non richiede Wi-Fi o internet, e la scatola non filma e non registra.
 
 Ogni tanto però comporta una visita. L'installatore torna per la manutenzione,
 per esempio per cambiare la batteria. Mettetevi d'accordo su con quanti giorni

@@ -5,11 +5,11 @@ description: Mesajele MeshCore nu ajung? Verifică contactele de ambele părți,
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b9c60bca'
-  seeded: '2026-12-13'
+  source_hash: '8c894a90'
+  seeded: '2026-12-25'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '9557c96c', 'bf9df677']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', '5e02c996', '2aac749f', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', 'f9cb8da3', '3526eddc', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 Pagina aceasta se bazează pe firmware-ul MeshCore 1.19.0. Verifică întâi dacă
@@ -44,16 +44,9 @@ mesaj pleacă prin flood și găsește o rută nouă.
 
 ## Un mesaj pe canal nu ajunge {#channel}
 
-**Folosiți același canal.** Un canal înseamnă un nume și o cheie. La un canal
-hashtag precum `#nl`, cheia derivă din nume, deci același nume dă același
-canal. Verifică ortografia, cu tot cu `#`. La un canal privat, aveți nevoie
-amândoi de aceeași cheie. Pe [Găsește canale](/guides/channels/) vezi canalele
-auzite în țara ta, cu cheile lor.
+**Verifică dacă canalul este același pe cele două noduri.** Un canal este un nume și o cheie. La un canal hashtag precum `#nl`, cheia provine din nume, deci același nume dă același canal. Verifică scrierea, cu `#`. La un canal privat, fiecare dintre cei doi are nevoie de aceeași cheie. [Găsește canale](/guides/channels/) arată canalele auzite în țara ta, cu cheile lor.
 
-**Repetoarele din jurul tău au regiunea canalului.** Un mesaj pe canal pleacă
-mereu prin flood. Dacă are o regiune, un repetor care nu are acea regiune nu îl
-trimite mai departe, la fel ca la primul mesaj direct de mai sus. Fără regiune,
-mesajul trece, în afară de cazul în care repetorul blochează astfel de mesaje.
+**Verifică regiunea canalului.** Un mesaj de canal pleacă întotdeauna prin flood. Când poartă o regiune, un repetor care nu are acea regiune nu îl transmite mai departe, la fel ca la un prim mesaj direct de mai sus. Fără regiune trece, dacă repetorul nu blochează astfel de mesaje.
 
 ## Mesajul tău nu iese {#reach}
 
@@ -76,15 +69,9 @@ Cei care își construiesc noduri semnalează antene vândute pentru 868 MHz, da
 făcute pentru 915 MHz. Vezi [ghidul despre antene](/guides/antenna/).
 [Urmărește ruta](/support/reach-repeater/#ping) ca să vezi ce salt e slab.
 
-**Mesajele tale nu au regiune.** Un companion nou nu are nicio regiune setată.
-În multe zone, repetoarele sunt setate să arunce mesajele fără regiune, imediat
-sau după un număr de salturi. Nodul tău nu filtrează după regiune ce primește,
-așa că tu continui să citești mesajele celorlalți. Întreabă
-[grupul local](/community/) ce regiune să setezi.
+**Verifică dacă mesajele tale poartă o regiune.** Un companion nou nu are nicio regiune setată. În multe zone repetoarele aruncă un mesaj fără regiune, imediat sau după câteva salturi. Nodul tău nu filtrează după regiune ce primește, așa că îi citești în continuare pe ceilalți. Întreabă [grupul tău local](/community/) ce regiune să setezi.
 
-**Ai setat hash-uri de rută mai lungi.** Repetoarele cu firmware 1.13 sau mai
-vechi aruncă mesajele cu un hash de rută de 2 sau 3 octeți. Readu-l la 1 octet
-în setările experimentale ale aplicației și trimite din nou.
+**Verifică dimensiunea hash-ului rutei.** Repetoarele cu firmware 1.13 sau mai vechi aruncă mesajele cu un hash al rutei de 2 sau 3 octeți. Pune-l înapoi la 1 octet în setările experimentale ale aplicației și trimite din nou.
 
 **Aplicația arată 10 dBm pe un Heltec V4.** E corect, deci nu crește valoarea:
 amplificatorul de pe placă o transformă în aproximativ 22 dBm.

@@ -200,13 +200,13 @@ A 12 V panel needs a charger made for it, between the panel and the battery.
 
 ## Set it up {#config}
 
-**Flash.** Use the [web flasher](https://flasher.meshcore.io) and choose the
-**Repeater** firmware for your board. See
+**Flash.** Use the [flasher](/firmware/flasher/) and choose **Repeater** as
+the role of your board. See
 [Get started](/get-started/#flash) for the flashing steps.
 
 **Configure over USB.** With the repeater still connected to your computer,
-open [config.meshcore.io](https://config.meshcore.io) or the flasher's
-console. You can also use any serial terminal at 115200 baud. The most
+open the [serial console](/firmware/console/) on this site, or
+[config.meshcore.io](https://config.meshcore.io). You can also use any serial terminal at 115200 baud. The most
 important commands:
 
 | What | Command |
@@ -215,7 +215,7 @@ important commands:
 | Password for guests, who can read its status | `set guest.password <password>` |
 | Password to read its sensors too, since 1.19 | `set ro.password <password>` |
 | Name it | `set name <name>` |
-| Radio preset: frequency, bandwidth, SF, CR (reboot to apply) | `set radio 869.618,62.5,8,8` |
+| Radio preset: frequency, bandwidth, SF, CR (reboot to apply) | `set radio <freq>,<bw>,<sf>,<cr>` |
 | Duty-cycle limit, in percent | `set dutycycle 10` |
 | Transmit power of the radio chip, in dBm | `set tx <dBm>` |
 | Position, so it shows on maps | `set lat <degrees>` and `set lon <degrees>` |
@@ -252,9 +252,10 @@ Without a group, put the country, the place and a short name in it, such as
 `DE-63477-MUF1`. Other operators then see where the repeater is. A name
 holds up to 31 bytes, and 23 fit in an advert that also carries a position.
 
-The `set radio` example above is EU/UK (Narrow). Use the values of your
-area's preset instead: [Recommended settings](/guides/settings/) lists them
-per country.
+**Use your area's preset.** [Recommended settings](/guides/settings/) lists
+the values for `set radio` per country. With other values, your repeater does
+not hear the mesh. For EU/UK (Narrow) the command is
+`set radio 869.618,62.5,8,8`.
 
 **Set the clock.** Without a clock module (RTC), a repeater loses the time at
 every power cut and starts again from May 2024. While it runs, its clock also

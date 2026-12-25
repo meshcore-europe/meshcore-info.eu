@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e4e0e0b8'
+  source_hash: '33e23dbb'
   seeded: '2026-12-25'
   fields: {title: '1305821e', lead: '36919c1d', description: '65340232'}
-  sections: ['e3b0c442', 'f957f451', '8fecb0a2', 'a3664b44', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
-  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', 'd07f399c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
+  sections: ['e3b0c442', 'f957f451', '8fecb0a2', '4a5c9169', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
+  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', '7b037f6c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
 ---
 
 ## Plakater {#posters}
@@ -50,16 +50,16 @@ Kopier denne teksten til et klubblad, et nyhetsbrev eller lokalavisen. Fyll ut
 delene i klammer, og kort den ned ved behov. Oppgi meshcore-info.eu
 som kilde.
 
-> **Meldinger via radio, uten internett**
+> **Meldinger over radio, uten internett**
 >
-> I [byen din] sender folk tekstmeldinger til hverandre med små radioer,
-> uten internett eller abonnement. Nettverket heter MeshCore.
-> Hver radio sender meldingen videre til neste, fra tak til tak. Slik kan
-> meldingen nå mange kilometer. Mange av disse radioene går på solcellepanel og
-> batteri. Derfor kan nettverket fortsatt virke når mobilnettet er
-> nede. Hvem som helst kan bli med ved hjelp av en liten radio til omtrent 15 til 40 euro og en
+> I [stedet ditt] sender folk tekstmeldinger til hverandre med små radioer,
+> uten internett eller abonnement. Nettet heter MeshCore.
+> Hver radio sender en melding videre til den neste, fra tak til tak, så den kan
+> reise mange kilometer. Mange av disse radioene går på solcellepaneler og
+> batterier, så nettet kan fortsette å virke når mobilnettet
+> er nede. Alle kan bli med, med en liten radio fra 15 euro og en
 > gratis app på telefonen. [Navnet på gruppen din] hjelper deg i gang og
-> møtes [når og hvor]. Mer om MeshCore, på 34 språk, finner du på
+> møtes [når og hvor]. Mer om MeshCore, på 34 språk, på
 > meshcore-info.eu.
 
 ## Fargeleggingsark {#colouring}

@@ -6,18 +6,14 @@ description: 'Live MeshCore-kart, dekningskart og pakkeanalysatorer for Europa o
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6063c41f'
-  seeded: '2026-12-12'
+  source_hash: 'e0c67ce5'
+  seeded: '2026-12-25'
   fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
-  sections: ['6063c41f']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
+  sections: ['e0c67ce5']
+  blocks: ['e867bc5e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
-En node dukker opp på disse kartene når eieren publiserer den, eller når en
-*observer* hører den. En observer er en node som sender videre det den hører over MQTT. Derfor er
-ingen kart komplette. Analysatorene viser trafikken som observerne deres tar imot: pakker,
-ruter og aktivitet i kanalene. Direktemeldinger forblir krypterte, så ingen analysator
-viser hva de inneholder.
+En node vises på disse kartene når eieren publiserer den, eller når en *observatør* hører den: en node som rapporterer det den hører over internett. Derfor er ingen kart komplette. Analysatorer viser trafikken observatørene deres mottar: pakker, ruter og kanalaktivitet. Direktemeldinger forblir krypterte, så ingen analysator viser hva som står i dem.
 
 En node står på kartet der eieren plasserte den. Plasseringen kan være feil eller
 utdatert. En flood-melding går langs flere stier samtidig. En rute på kartet er stien

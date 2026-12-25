@@ -5,11 +5,11 @@ description: Komen je MeshCore-berichten niet aan? Controleer de contacten aan b
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b9c60bca'
-  seeded: '2026-12-12'
+  source_hash: '8c894a90'
+  seeded: '2026-12-25'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '9557c96c', 'bf9df677']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', '5e02c996', '2aac749f', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', 'f9cb8da3', '3526eddc', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 Deze pagina gaat uit van MeshCore-firmware 1.19.0. Kijk eerst of je node überhaupt
@@ -45,18 +45,9 @@ bericht gaat dan als flood de mesh in en vindt een nieuwe route.
 
 ## Een kanaalbericht komt niet aan {#channel}
 
-**Jij en de ander gebruiken hetzelfde kanaal.** Een kanaal bestaat uit een naam en een
-sleutel. Bij een hashtagkanaal zoals `#nl` volgt de sleutel uit de naam. Dezelfde
-naam geeft dus hetzelfde kanaal. Controleer de spelling, met de `#`. Voor een
-privékanaal hebben jij en de ander dezelfde sleutel nodig. Op
-[Kanalen vinden](/guides/channels/) zie je de kanalen die in jouw land te horen
-zijn, met hun sleutels.
+**Controleer of jij en de ander hetzelfde kanaal gebruiken.** Een kanaal is een naam en een sleutel. Bij een hashtagkanaal zoals `#nl` volgt de sleutel uit de naam, dus dezelfde naam geeft hetzelfde kanaal. Controleer de spelling, met de `#`. Voor een privékanaal hebben jij en de ander dezelfde sleutel nodig. [Kanalen vinden](/guides/channels/) toont de kanalen die in jouw land gehoord worden, met hun sleutels.
 
-**De repeaters bij jou in de buurt hebben de regio van het kanaal.** Een
-kanaalbericht gaat altijd als flood de mesh in. Heeft het een regio, dan stuurt
-een repeater zonder die regio het niet door, net als bij een eerste direct
-bericht hierboven. Zonder regio gaat het door, tenzij de repeater die
-blokkeert.
+**Controleer de regio van het kanaal.** Een kanaalbericht gaat altijd als flood. Heeft het een regio, dan geeft een repeater die deze regio niet heeft het niet door, net als bij een eerste direct bericht hierboven. Zonder regio komt het erdoor, tenzij de repeater zulke berichten blokkeert.
 
 ## Je bericht komt niet weg {#reach}
 
@@ -79,15 +70,9 @@ melden antennes die voor 868 MHz verkocht worden, maar voor 915 MHz gemaakt zijn
 Zie de [antennegids](/guides/antenna/).
 [Volg de route](/support/reach-repeater/#ping) om te zien welke hop zwak is.
 
-**Je berichten hebben geen regio.** Op een nieuwe companion is geen regio
-ingesteld. In veel gebieden gooien de repeaters een bericht zonder regio weg,
-meteen of na een aantal hops. Je node filtert wat hij ontvangt niet op regio.
-Daarom blijf je de anderen wel lezen. Vraag je [lokale groep](/community/)
-welke regio je moet instellen.
+**Controleer of je berichten een regio hebben.** Op een nieuwe companion staat geen regio ingesteld. In veel gebieden laten repeaters een bericht zonder regio vallen, meteen of na een aantal hops. Je node filtert niet op regio wat hij ontvangt, dus je blijft de anderen lezen. Vraag je [lokale groep](/community/) welke regio je moet instellen.
 
-**Je hebt langere padhashes ingesteld.** Repeaters met firmware 1.13 of ouder
-gooien berichten met een padhash van 2 of 3 bytes weg. Zet hem in de
-experimentele instellingen van de app terug op 1 byte en stuur het bericht opnieuw.
+**Controleer de grootte van de path hash.** Repeaters met firmware 1.13 of ouder laten berichten met een path hash van 2 of 3 bytes vallen. Zet hem terug op 1 byte bij de experimentele instellingen van de app en stuur opnieuw.
 
 **De app toont 10 dBm op een Heltec V4.** Dat klopt, dus zet het niet hoger: de
 versterker op het board maakt er ongeveer 22 dBm van.

@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6097329d'
-  seeded: '2026-12-18'
+  source_hash: '12801d33'
+  seeded: '2026-12-25'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 MeshCore är fri programvara för små LoRa-radioapparater. LoRa är en radioteknik
@@ -62,9 +62,9 @@ meddelandet korsa en hel region.
 Ingen äger meshen. Varje nod och varje repeater tillhör någon i gemenskapen.
 Meshen når så långt som deras repeatrar når.
 
-## 3 typer av noder {#roles}
+## Nodtyperna {#roles}
 
-Du väljer vilken typ av nod det blir när du flashar den. Din första nod är en companion.
+Du väljer vilken typ av nod det blir när du installerar MeshCore på den. Din första nod är en companion. Utöver de 3 nedan finns sensornoden, som mäter saker: se [vad folk använder den till](#uses).
 
 **Companion.** Din egen radio. Du parkopplar den med MeshCore-appen i
 telefonen eller datorn via Bluetooth eller USB. Vissa har egen skärm och eget
@@ -96,17 +96,25 @@ längs den sparade vägen, och bara repeatrarna längs den sänder. När vägen
 bryts skickar appen en ny flood. Varje riktning har en egen väg, så
 dina meddelanden och svaren kan passera olika repeatrar.
 
-Mottagaren bekräftar varje direktmeddelande. Vid ett första meddelande bär bekräftelsen med sig vägen och skickas tillbaka som flood. Därefter följer den vägen tillbaka. Din app markerar ett meddelande som framme först när bekräftelsen når dig. Den andra personen kan alltså ha läst det medan din app fortfarande väntar. Då gick bekräftelsen förlorad, eller så var signalen tillbaka för svag.
-
-Adverts spelar ingen roll för routningen. Repeatrar skickar vidare floods och följer vägar
-utan att ha hört en enda advert. En advert, eller en QR-kod, lägger bara till dig
-i någons kontakter. Personen behöver din offentliga nyckel för att skicka ett direktmeddelande till dig.
+Mottagaren bekräftar varje direktmeddelande, och din app markerar det då som levererat. Ibland är det bara bekräftelsen som försvinner på vägen tillbaka. Den andra personen har redan läst ditt meddelande medan din app fortfarande väntar.
 
 Meddelanden till en kanal har ingen enskild adress, så de skickas alltid som flood. Ingen
 bekräftar dem: du ser inte vem som tog emot ett meddelande, och en nod utom räckhåll missar
 det för alltid. Bara en [room server](#roles) sparar inlägg till senare.
 
 Repeatrar minns vad de nyligen har skickat vidare och slänger kopior som når dem igen via en annan väg. Ett meddelande kan passera upp till 64 repeatrar, eller 32 där förinställningen använder 2-byte-ID:n.
+
+## Hur långt ett meddelande når {#reach}
+
+Observers är noder som rapporterar vad de hör till [meshcore-analyzer.eu](https://meshcore-analyzer.eu/). Deras rapporter visar hur långt meddelanden når i praktiken. Siffrorna är från den 25 december 2026.
+
+Observers hörde omkring 590 000 olika paket på 24 timmar, från 38 länder. Bara i kanalen Public skrev folk 7 500 till 9 500 meddelanden per dag veckan innan.
+
+De flesta länkar är korta. Mer än hälften av länkarna mellan 2 noder är kortare än 20 km, och 9 av 10 är kortare än 100 km. Den längsta länken från Nederländerna som fungerar åt båda hållen når 149 km, in i Tyskland.
+
+De flesta paket kommer fram efter några få hopp. Ett hopp är ett steg från en repeater till nästa. Hälften av alla adverts hörs inom 4 hopp, och 9 av 10 inom 8.
+
+Du når alltså din stad och din region, och ibland grannlandet. Du chattar inte med andra sidan av Europa, och det är meningen: [regioner](/guides/settings/) håller meddelanden lokala, vilket lämnar sändningstid åt folk i närheten.
 
 ## Kryptering och integritet {#encryption}
 
@@ -134,13 +142,7 @@ namn, och dess position om du delar den. Välj ett namn som inte avslöjar mer
 
 ## 868 MHz-bandet i Europa {#band}
 
-I Europa använder MeshCore en liten del av 868 MHz-bandet, som vem som helst
-får använda utan licens. Den europeiska radioförinställningen, EU/UK (Narrow),
-ligger på 869.618 MHz med en kanal på 62.5 kHz. Det ligger inom delbandet
-869.40-869.65 MHz, som tillåter upp till 500 mW e.r.p. En enhet får sända där
-högst 10% av tiden. I
-[den juridiska delen av repeaterguiden](/repeater-guide/#legal) hittar du
-detaljerna och gränserna per land.
+I Europa använder MeshCore en liten del av 868 MHz-bandet som vem som helst får använda utan licens. En *förinställning* är en färdig uppsättning radiovärden. Den europeiska, EU/UK (Narrow), använder 869.618 MHz med en kanal på 62.5 kHz. Den ligger i delbandet 869.40-869.65 MHz, som tillåter upp till 500 mW e.r.p. En enhet får sända högst 10% av tiden där. [Den juridiska delen av repeaterguiden](/repeater-guide/#legal) har detaljerna och gränserna för varje land.
 
 Alla i ett område använder samma förinställning, annars kan deras radioapparater
 inte höra varandra. Vissa länder och regioner använder en variant: din
@@ -200,12 +202,3 @@ de här exemplen i november 2026.
   De använder röstradio i första hand och MeshCore som ett andra lager för text.
 
 Ingen vet om meshen nära dig fungerar i en nödsituation.
-
-## Var datan kommer ifrån {#data}
-
-Sökningen på sidan [lokala grupper](/community/) söker efter platser i en kopia av
-de fria ort- och postnummerlistorna från [GeoNames](https://www.geonames.org/),
-som är licensierade under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Kopian ligger på
-den här webbplatsen. Din sökning lämnar aldrig din enhet, och ingen förfrågan går till
-GeoNames.

@@ -5,11 +5,11 @@ description: Kommer dina MeshCore-meddelanden inte fram? Kontrollera kontakterna
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b9c60bca'
-  seeded: '2026-12-12'
+  source_hash: '8c894a90'
+  seeded: '2026-12-25'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '9557c96c', 'bf9df677']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', '5e02c996', '2aac749f', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', 'f9cb8da3', '3526eddc', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 Den här sidan utgår från MeshCore firmware 1.19.0. Kontrollera först att din nod
@@ -44,16 +44,9 @@ skickas nästa meddelande som flood och hittar en ny väg.
 
 ## Ett kanalmeddelande kommer inte fram {#channel}
 
-**Du och den andra använder samma kanal.** En kanal är ett namn och en nyckel. För en
-hashtagkanal som `#nl` räknas nyckeln fram ur namnet, så samma namn ger samma
-kanal. Kontrollera stavningen, med `#`. För en privat kanal behöver båda
-samma nyckel. På [Hitta kanaler](/guides/channels/) ser du kanalerna som hörs i
-ditt land, med deras nycklar.
+**Kontrollera att kanalen är densamma på båda noderna.** En kanal är ett namn och en nyckel. För en hashtagkanal som `#nl` kommer nyckeln från namnet, så samma namn ger samma kanal. Kontrollera stavningen, med `#`. För en privat kanal behöver var och en av de två samma nyckel. [Hitta kanaler](/guides/channels/) visar kanalerna som hörs i ditt land, med deras nycklar.
 
-**Repeatrarna omkring dig har kanalens region.** Ett kanalmeddelande skickas
-alltid som flood. Om det har en region skickar en repeater utan den regionen
-inte meddelandet vidare, precis som med ett första direktmeddelande ovan. Utan
-region går det igenom, om inte repeatern blockerar sådana.
+**Kontrollera kanalens region.** Ett kanalmeddelande går alltid som flood. När det bär en region skickar en repeater som inte har den regionen det inte vidare, precis som med ett första direktmeddelande ovan. Utan region går det igenom, om inte repeatern blockerar sådana meddelanden.
 
 ## Ditt meddelande kommer inte ut {#reach}
 
@@ -76,15 +69,9 @@ berättar om antenner som säljs för 868 MHz men är gjorda för 915 MHz. Läs
 [antennguiden](/guides/antenna/).
 [Spåra vägen](/support/reach-repeater/#ping) för att se vilket hopp som är svagt.
 
-**Dina meddelanden har ingen region.** En ny companion har ingen region
-inställd. I många områden är repeatrarna inställda på att kasta meddelanden
-utan region, direkt eller efter ett visst antal hopp. Din nod filtrerar inte
-det den tar emot efter region, så du fortsätter att läsa de andras meddelanden.
-Fråga din [lokala grupp](/community/) vilken region du ska ställa in.
+**Kontrollera att dina meddelanden bär en region.** En ny companion har ingen region inställd. I många områden kastar repeatrar ett meddelande utan region, direkt eller efter ett antal hopp. Din nod filtrerar inte det den tar emot efter region, så du fortsätter att läsa andra. Fråga din [lokala grupp](/community/) vilken region du ska ställa in.
 
-**Du har ställt in längre väghashar.** Repeatrar med firmware 1.13 eller äldre
-kastar meddelanden med en väghash på 2 eller 3 byte. Ställ tillbaka den till
-1 byte i appens experimentella inställningar och skicka igen.
+**Kontrollera storleken på väg-hashen.** Repeatrar med firmware 1.13 eller äldre kastar meddelanden med en väg-hash på 2 eller 3 byte. Ställ tillbaka den till 1 byte i appens experimentella inställningar och skicka igen.
 
 **Appen visar 10 dBm på en Heltec V4.** Det stämmer, så höj inte värdet:
 förstärkaren på kortet gör om det till cirka 22 dBm.

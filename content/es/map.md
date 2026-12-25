@@ -6,18 +6,14 @@ description: 'Mapas de MeshCore en directo, mapas de cobertura y analizadores de
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6063c41f'
-  seeded: '2026-12-12'
+  source_hash: 'e0c67ce5'
+  seeded: '2026-12-25'
   fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
-  sections: ['6063c41f']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
+  sections: ['e0c67ce5']
+  blocks: ['e867bc5e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
-Un nodo aparece en estos mapas cuando su dueño lo publica o cuando lo oye un
-*observador*: un nodo que reenvía por MQTT lo que oye. Por eso ningún mapa
-está completo. Los analizadores muestran el tráfico que reciben sus observadores:
-paquetes, rutas y actividad de los canales. Los mensajes directos siguen cifrados,
-así que ningún analizador muestra su contenido.
+Un nodo aparece en estos mapas cuando su dueño lo publica, o cuando lo oye un *observador*: un nodo que informa por internet de lo que oye. Así que ningún mapa está completo. Los analizadores muestran el tráfico que reciben sus observadores: paquetes, rutas y actividad de los canales. Los mensajes directos siguen cifrados, así que ningún analizador muestra lo que dicen.
 
 Un nodo aparece en el mapa donde lo colocó su dueño. Esa posición puede ser
 errónea o estar desactualizada. Un mensaje por inundación viaja por varias rutas a la vez.

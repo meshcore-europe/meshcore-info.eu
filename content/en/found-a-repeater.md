@@ -13,7 +13,7 @@ and in trees. Volunteers put them up and look after them.
 
 Passing messages on is all the box does. It does not film or record, and it
 works without Wi-Fi or internet. Outdoors it can run on its own battery and a
-small solar panel. It can also run on a cable. If one runs from the box into your
+small solar panel. It can also get power through a cable. If one runs from the box into your
 building, ask the person who looks after the box what it is for.
 
 The law limits how strong its radio signal may be, and how much of the time it

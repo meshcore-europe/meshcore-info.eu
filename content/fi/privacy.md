@@ -5,11 +5,11 @@ description: Mitä meshcore-info.eu tallentaa sinusta, mitä se kysyy muilta pal
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '418650f5'
-  seeded: '2026-12-13'
+  source_hash: 'e9508233'
+  seeded: '2026-12-25'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '56802ec6', '98256f33', 'be4643ed', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', '363d1082', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '02f1fe2f', '875afc9c', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Mitä tämä sivusto ei tee {#not}
@@ -48,12 +48,7 @@ Poistat sen tyhjentämällä selaimesi sivustotiedot.
 
 ## Mitä sivusto kysyy muilta palvelimilta {#requests}
 
-Etusivu ja Verkko-sivu näyttävät reaaliaikaisia lukuja palvelusta
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu). Sitä ylläpitää sama vapaaehtoisten
-ryhmä. Etsi kanavia -sivu kysyy tältä palvelimelta valitsemasi maan kanavat. Jokainen
-pyyntö sisältää IP-osoitteesi sekä selaimesi nimen ja version (user agent). Etsi
-kanavia -sivulla pyyntö sisältää myös valitsemasi maan. Mikään muu sivu ei ota yhteyttä
-muihin palvelimiin.
+Etusivu ja sivu Verkko näyttävät reaaliaikaisia lukuja osoitteesta [meshcore-analyzer.eu](https://meshcore-analyzer.eu), jota ylläpitää sama vapaaehtoisten ryhmä. Muutama muu sivu, kuten Aloita tästä, näyttää otsikon alla yhden rivin näitä lukuja. Sivu Etsi kanavia kysyy siltä palvelimelta valitsemasi maan kanavat. Jokainen pyyntö sisältää IP-osoitteesi, selaimesi nimen ja version (user agent) ja sivulla Etsi kanavia myös valitun maan. Sivu, jolla näitä lukuja ei ole, ei ota yhteyttä mihinkään muuhun palvelimeen.
 
 ## Mitä palveluntarjoajamme näkee {#host}
 
@@ -74,6 +69,10 @@ GitHub-julkaisuista. GitHub näkee palvelimemme, ei sinua.
 
 Sivustoa ylläpitävät vapaaehtoiset eivät ota käyttöön Cloudflaren verkkoanalytiikkaa,
 eikä heillä ole pääsyä yksittäisten kävijöiden lokeihin.
+
+## Mistä tiedot tulevat {#data}
+
+[Paikallisten ryhmien](/community/) sivun haku etsii paikkoja kopiosta [GeoNames](https://www.geonames.org/)-palvelun vapaista paikka- ja postinumeroluetteloista, joiden lisenssi on [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Kopio on tällä sivustolla. Hakusi ei koskaan poistu laitteeltasi, eikä yhtään pyyntöä mene GeoNames-palveluun.
 
 ## Linkit muille sivustoille {#links}
 

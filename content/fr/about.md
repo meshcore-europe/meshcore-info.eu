@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6097329d'
-  seeded: '2026-12-18'
+  source_hash: '12801d33'
+  seeded: '2026-12-25'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 MeshCore est un logiciel libre pour de petites radios LoRa. LoRa est une technique radio qui transmet de petites quantités de données sur de longues distances, avec très peu d'énergie. Une radio équipée de MeshCore s'appelle un *nœud*. Appairé à l'appli de ton téléphone ou de ton ordinateur portable, ou avec son propre écran et son clavier, il envoie du texte à des personnes situées à des kilomètres. Il n'y a ni antenne-relais, ni routeur, ni opérateur entre les deux.
@@ -53,9 +53,9 @@ En ville, une radio LoRa porte à quelques kilomètres, et bien plus loin depuis
 
 Le maillage n'appartient à personne. Chaque nœud et chaque répéteur appartient à un membre de la communauté. Le maillage porte aussi loin que leurs répéteurs.
 
-## Les 3 types de nœud {#roles}
+## Les types de nœud {#roles}
 
-Tu choisis le type de nœud au moment où tu flashes le micrologiciel. Ton premier nœud est un companion.
+Tu choisis le type de nœud au moment où tu installes MeshCore dessus. Ton premier nœud est un companion. En plus des 3 ci-dessous, il existe un nœud capteur, qui mesure des choses : vois [à quoi les gens s'en servent](#uses).
 
 **Compagnon.** Ta propre radio. Tu l'appaires à l'application MeshCore sur ton téléphone ou ton ordinateur, en Bluetooth ou en USB. Certains ont leur propre écran et leur clavier. Tu lis et tu écris dans l'application. Le compagnon garde tes contacts et tes canaux. Il garde aussi les messages arrivés pendant que l'application n'était pas connectée. Un compagnon ne relaie pas les messages des autres.
 
@@ -74,15 +74,7 @@ suivent le chemin enregistré, et seuls les répéteurs de ce chemin émettent. 
 chemin est coupé, l'application repasse en diffusion. Chaque sens a son propre chemin.
 Tes messages et les réponses peuvent donc passer par des répéteurs différents.
 
-Le destinataire confirme chaque message direct. Pour un premier message, la
-confirmation emporte le chemin et revient par diffusion. Ensuite, elle reprend
-le chemin en sens inverse. Ton application ne marque un message comme arrivé que lorsque la confirmation
-te parvient. L'autre personne l'a donc peut-être déjà lu alors que ton application attend encore.
-Dans ce cas, la confirmation s'est perdue, ou le signal du retour était trop faible.
-
-Les annonces ne jouent aucun rôle dans le routage. Les répéteurs relaient les diffusions et suivent les chemins
-sans avoir capté une seule annonce. Une annonce, ou un QR code, ne fait que t'ajouter
-aux contacts de quelqu'un. Cette personne a besoin de ta clé publique pour t'envoyer un message direct.
+Le destinataire confirme chaque message direct, et ton app le marque alors comme arrivé. Parfois, seule la confirmation se perd sur le chemin du retour. L'autre personne a alors lu ton message alors que ton app attend encore.
 
 Les messages envoyés sur un canal n'ont pas d'adresse unique, donc ils partent toujours en diffusion. Personne
 ne les confirme : tu ne vois pas qui en a reçu un, et un nœud hors de portée le rate
@@ -91,6 +83,18 @@ pour de bon. Seul un [room server](#roles) garde les messages pour plus tard.
 Les répéteurs retiennent ce qu'ils ont relayé récemment et rejettent les copies qui arrivent
 à nouveau par une autre route. Un message peut traverser jusqu'à 64 répéteurs, ou 32 si le préréglage utilise des identifiants
 de 2 octets.
+
+## Jusqu'où va un message {#reach}
+
+Les observateurs sont des nœuds qui signalent ce qu'ils entendent à [meshcore-analyzer.eu](https://meshcore-analyzer.eu/). Leurs rapports montrent jusqu'où les messages vont en pratique. Ces chiffres datent du 25 décembre 2026.
+
+Les observateurs ont entendu environ 590 000 paquets différents en 24 heures, venant de 38 pays. Rien que dans le canal Public, les gens ont écrit 7 500 à 9 500 messages par jour la semaine précédente.
+
+La plupart des liens sont courts. Plus de la moitié des liens entre 2 nœuds font moins de 20 km, et 9 sur 10 font moins de 100 km. Le plus long lien depuis les Pays-Bas qui fonctionne dans les deux sens atteint 149 km, jusqu'en Allemagne.
+
+La plupart des paquets arrivent après quelques sauts. Un saut est un pas d'un répéteur au suivant. La moitié des annonces sont entendues en 4 sauts au plus, et 9 sur 10 en 8 au plus.
+
+Tu atteins donc ta ville et ta région, et parfois le pays voisin. Tu ne discutes pas avec l'autre bout de l'Europe, et c'est voulu : les [régions](/guides/settings/) gardent les messages en local, ce qui laisse du temps d'antenne aux gens d'à côté.
 
 ## Chiffrement et vie privée {#encryption}
 
@@ -108,7 +112,7 @@ Les annonces sont signées mais pas chiffrées. Le nom de ton nœud, et sa posit
 
 ## La bande 868 MHz en Europe {#band}
 
-En Europe, MeshCore utilise une petite partie de la bande 868 MHz, que chacun peut utiliser sans licence. Son préréglage radio européen, EU/UK (Narrow), se trouve sur 869.618 MHz avec un canal de 62.5 kHz. C'est dans la sous-bande 869.40-869.65 MHz, qui autorise jusqu'à 500 mW e.r.p. Un appareil peut y émettre au maximum 10% du temps. La [section juridique du guide du répéteur](/repeater-guide/#legal) donne les détails et les limites par pays.
+En Europe, MeshCore utilise une petite partie de la bande 868 MHz que tout le monde peut utiliser sans licence. Un *préréglage* est un jeu de valeurs radio tout prêt. Le préréglage européen, EU/UK (Narrow), utilise 869.618 MHz avec un canal de 62.5 kHz. C'est dans la sous-bande 869.40-869.65 MHz, qui autorise jusqu'à 500 mW e.r.p. Un appareil peut y émettre au plus 10% du temps. La [partie juridique du guide du répéteur](/repeater-guide/#legal) donne les détails et les limites par pays.
 
 Dans une zone, tout le monde utilise le même préréglage, sinon les radios ne s'entendent pas. Certains pays et certaines régions utilisent une variante : ton [groupe local](/community/) sait laquelle.
 
@@ -166,12 +170,3 @@ ces exemples en novembre 2026.
   Ils misent d'abord sur la radio en phonie, puis sur MeshCore comme seconde couche pour le texte.
 
 Personne ne sait si le maillage près de chez toi fonctionne en cas d'urgence.
-
-## D'où viennent les données {#data}
-
-La recherche sur la page des [groupes locaux](/community/) cherche les lieux dans une copie
-des listes gratuites de lieux et de codes postaux de [GeoNames](https://www.geonames.org/),
-sous licence
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cette copie est hébergée sur
-ce site. Ta recherche ne quitte jamais ton appareil, et aucune requête n'est envoyée à
-GeoNames.

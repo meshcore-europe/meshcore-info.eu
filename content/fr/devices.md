@@ -7,14 +7,20 @@ eyebrow: 868 MHz · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac192638'
-  seeded: '2026-12-12'
+  source_hash: '0adeb699'
+  seeded: '2026-12-25'
   fields: {title: '4ba5121d', lead: '21a9f471', description: 'fb70b834', eyebrow: '90002d20'}
-  sections: ['ac192638']
-  blocks: ['71f8d339', '6e023204', 'c12b3629']
+  sections: ['0adeb699']
+  blocks: ['240bb2bc', 'e919a4b2', 'c7fc15a2', '6e023204', 'c12b3629']
 ---
 
-Choisis une carte ici, puis [Bien démarrer](/get-started/) t'explique comment la flasher et appairer l'application. Pour ton premier nœud, choisis un **companion** avec une batterie intégrée. Tu le gardes sur toi et tu envoies tes messages depuis l'application sur ton téléphone ou ton ordinateur portable, en Bluetooth ou en USB. Certains ont leur propre écran et leur propre clavier, et fonctionnent seuls. Pour un **répéteur** (un nœud qui relaie les messages, le plus souvent sur énergie solaire), choisis une carte basse consommation avec le processeur nRF52840. Un **room server** stocke les messages pour que les gens puissent les lire plus tard. Prends la version 868 MHz et branche l'antenne avant de l'allumer. Le [guide des antennes](/guides/antenna/) explique quelle antenne, quel connecteur et quel câble il faut à un nœud.
+Pour ton premier nœud, choisis un **companion** avec batterie intégrée, en version 868 MHz. [Bien démarrer](/get-started/) t'emmène ensuite de la boîte à ton premier message.
+
+- **Companion :** le nœud que tu portes sur toi et depuis lequel tu écris, avec l'app sur ton téléphone ou ton ordinateur portable. Certains ont leur propre écran et clavier et fonctionnent seuls.
+- **Répéteur :** un nœud qui relaie les messages, le plus souvent à l'énergie solaire. Choisis une carte économe avec le processeur nRF52840.
+- **Room server :** un nœud qui garde les messages, pour que les gens puissent les lire plus tard.
+
+Branche l'antenne avant d'allumer un nœud. Le [guide des antennes](/guides/antenna/) explique quelle antenne, quel connecteur et quel câble il lui faut.
 
 Chaque carte ci-dessous dispose d'une version officielle de MeshCore pour chaque rôle indiqué.
 Chaque fiche renvoie aux spécifications du fabricant et indique la date de notre dernière vérification.

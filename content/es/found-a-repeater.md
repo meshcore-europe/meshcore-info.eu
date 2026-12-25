@@ -5,18 +5,18 @@ description: Has encontrado una caja pequeña con una antena en un tejado, un po
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '018ea943'
-  seeded: '2026-12-12'
+  source_hash: 'f368db5f'
+  seeded: '2026-12-25'
   fields: {title: '8633b4b9', lead: '12b404e8', description: 'a3b7646d'}
-  sections: ['e3b0c442', '6306b5b8', '2662151f', 'd0e9a95d']
-  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', '324858b3', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
+  sections: ['e3b0c442', '7a033bc9', '2662151f', 'd0e9a95d']
+  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', 'd3fcdf44', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
 ---
 
 ## Qué hace la caja {#what}
 
 [MeshCore](/about/) envía mensajes de texto por radio, sin internet ni suscripción. Un repetidor recibe esos mensajes cortos y los reenvía. Desde un lugar alto llega más lejos, así que encontrarás estas cajas en tejados, postes y árboles. Las instalan y las mantienen personas voluntarias.
 
-Reenviar mensajes es lo único que hace la caja. No graba imágenes ni sonido, y funciona sin WiFi ni internet. Al aire libre puede funcionar con su propia batería y un pequeño panel solar. También puede funcionar con un cable. Si sale un cable de la caja hacia tu edificio, pregunta a quien la cuida para qué sirve.
+Reenviar mensajes es todo lo que hace la caja. No graba vídeo ni sonido, y funciona sin Wi-Fi ni internet. En exteriores puede funcionar con su propia batería y un pequeño panel solar. También puede recibir corriente por un cable. Si uno va de la caja a tu edificio, pregunta a la persona que cuida la caja para qué sirve.
 
 La ley limita la potencia de su señal de radio y el tiempo que puede pasar transmitiendo. La página para el propietario de un edificio [da esas cifras](/guides/host-a-repeater/#radio), junto al límite internacional para las personas que están cerca de una antena.
 

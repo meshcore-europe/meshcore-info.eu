@@ -5,16 +5,16 @@ description: MeshCore n'affiche aucun nœud ni contact ? Vérifie le préréglag
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'df4a3078'
-  seeded: '2026-12-12'
+  source_hash: '269e2e62'
+  seeded: '2026-12-25'
   fields: {title: 'f2065b3e', lead: 'c6cf143e', description: '9a6d88cf'}
-  sections: ['83a99ea7', 'b9e83500', '6685312e', 'e5022857', '6c90aa03', 'eb515a45']
-  blocks: ['83a99ea7', 'b94e1928', '581cdc25', 'b48d4393', 'ffb1cdc7', '2b8e3c89', '2290e84b', 'b762c6c1', '51486804', 'c545c4d1', '13154768', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
+  sections: ['83a99ea7', 'c9471222', '2697fe93', 'e7d1fd3c', '0e4e6163', 'eb515a45']
+  blocks: ['83a99ea7', '55d07a06', '581cdc25', 'b48d4393', '7b901d1b', '2b8e3c89', '7b43ed6d', 'cdf7970e', '51486804', 'c545c4d1', 'd8fb9e38', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
 ---
 
 Cette page porte sur le micrologiciel MeshCore 1.19.0.
 
-## 1. Ton préréglage correspond à ta zone {#preset}
+## 1. Vérifie ton préréglage {#preset}
 
 Deux nœuds ne s'entendent que s'ils utilisent la même fréquence, la même bande passante,
 le même facteur d'étalement et le même taux de codage. Ensemble, ces valeurs forment le préréglage radio.
@@ -24,18 +24,16 @@ Cherche le préréglage de ta zone dans les [réglages pour ta zone](/guides/set
 et règle le même dans l'app. Le nom du préréglage ne suffit pas : vérifie
 les 4 valeurs.
 
-## 2. Tu as envoyé une annonce {#advert}
+## 2. Envoie une annonce {#advert}
 
 Une annonce permet à un nœud de donner son nom et sa clé au maillage. Un companion
 est le nœud depuis lequel tu envoies tes messages. Il n'envoie une annonce que si tu appuies
 sur le bouton d'annonce dans l'app. Choisis l'annonce en diffusion : les répéteurs la relaient.
 Ainsi, des nœuds plus éloignés te découvrent, et leurs réponses te reviennent.
 
-Les répéteurs envoient d'eux-mêmes une annonce en diffusion, mais par défaut toutes les 47 heures seulement.
-Un maillage peu actif peut sembler vide pendant un jour après ton arrivée. Pour voir un répéteur plus tôt,
-demande à son propriétaire, ou à ton [groupe local](/community/), d'envoyer une annonce.
+Les répéteurs envoient d'eux-mêmes une annonce en diffusion, mais seulement toutes les 47 heures par défaut, et certains propriétaires la désactivent. Ta liste peut rester vide pendant 2 jours après ton arrivée. Pour voir un répéteur plus tôt, demande à son propriétaire, ou à ton [groupe local](/community/), d'envoyer une annonce.
 
-## 3. Un répéteur est à portée {#reach}
+## 3. Trouve un répéteur à portée {#reach}
 
 Ton companion ne relaie pas les messages. Sans répéteur à portée, tu n'entends que
 les radios proches de toi. En intérieur, les murs réduisent la portée.
@@ -46,7 +44,7 @@ les radios proches de toi. En intérieur, les murs réduisent la portée.
 - Vérifie que l'antenne est bien vissée. Une radio qui émet sans antenne peut
   s'abîmer.
 
-## 4. L'app ajoute les nouveaux contacts {#auto-add}
+## 4. Laisse l'app ajouter les nouveaux contacts {#auto-add}
 
 L'app a un réglage qui ajoute automatiquement les nouveaux contacts. S'il est désactivé, les nœuds
 que tu entends n'apparaissent pas dans ta liste. L'app n'ajoute aussi que les nœuds situés dans sa limite de sauts.

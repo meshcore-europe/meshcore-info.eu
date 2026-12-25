@@ -7,22 +7,20 @@ eyebrow: 868 MHz · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac192638'
-  seeded: '2026-12-12'
+  source_hash: '0adeb699'
+  seeded: '2026-12-25'
   fields: {title: '4ba5121d', lead: '21a9f471', description: 'fb70b834', eyebrow: '90002d20'}
-  sections: ['ac192638']
-  blocks: ['71f8d339', '6e023204', 'c12b3629']
+  sections: ['0adeb699']
+  blocks: ['240bb2bc', 'e919a4b2', 'c7fc15a2', '6e023204', 'c12b3629']
 ---
 
-Tady si vyber desku a [Začínáme](/get-started/) ti pak ukáže, jak ji naflashovat a spárovat
-s aplikací. Pro svůj první uzel si vyber **companion** s vestavěnou baterií. Nosíš
-ho u sebe a píšeš zprávy z aplikace v telefonu nebo notebooku, přes Bluetooth nebo USB.
-Některé mají vlastní displej a klávesnici a fungují samostatně. Pro
-**repeater** (uzel, který předává zprávy dál, většinou na solární energii) si vyber
-úspornou desku s procesorem nRF52840. **Room server** ukládá
-zprávy, aby si je lidé mohli přečíst později. Pořiď si verzi pro 868 MHz a připoj
-anténu dřív, než zařízení zapneš. [Průvodce anténami](/guides/antenna/)
-popisuje, jakou anténu, konektor a kabel uzel potřebuje.
+Jako první uzel si vyber **companion** s vestavěnou baterií, ve verzi 868 MHz. [Začínáme](/get-started/) tě pak provede od krabice k první zprávě.
+
+- **Companion:** uzel, který nosíš s sebou a ze kterého píšeš, přes aplikaci v telefonu nebo notebooku. Některé mají vlastní displej a klávesnici a fungují samostatně.
+- **Repeater:** uzel, který předává zprávy dál, většinou na solární napájení. Vyber úspornou desku s procesorem nRF52840.
+- **Room server:** uzel, který uchovává zprávy, aby si je lidé mohli přečíst později.
+
+Připoj anténu dřív, než uzel zapneš. [Průvodce anténami](/guides/antenna/) vysvětluje, jakou anténu, konektor a kabel potřebuješ.
 
 Každá deska níže má oficiální build MeshCore pro každou roli, která je u ní uvedená.
 Každá karta odkazuje na specifikace výrobce a uvádí datum, kdy jsme je naposledy ověřili.

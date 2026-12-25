@@ -5,11 +5,11 @@ description: Udělej z ESP32 repeateru MeshCore observer s DMC observer firmware
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '81677637'
-  seeded: '2026-12-12'
+  source_hash: '451324cf'
+  seeded: '2026-12-25'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
+  sections: ['14989064', '178bccdd', '311cb4be', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '3d849af8', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '07d1bd26', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Observer je uzel, který navíc přes Wi-Fi hlásí po MQTT, co slyší. Každý
@@ -21,7 +21,7 @@ předává zprávy. Hlášení jde jen jedním směrem: do mesh sítě se nic ne
 {{< callout type="warning" >}}
 Tento návod platí pro **DMC observer firmware**, observer verzi
 [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore) postavenou na
-MeshCore 1.18.0. Běžný MeshCore MQTT nemá. Všechny příkazy níže pocházejí ze
+MeshCore 1.19.0. Běžný MeshCore MQTT nemá. Všechny příkazy níže pocházejí ze
 zdrojového kódu firmwaru, build `32dd8ad` z 19. října 2026.
 {{< /callout >}}
 
@@ -53,9 +53,7 @@ Observer firmware nahraješ flasherem v
 3. Nastav repeater jako obvykle: jméno, rádiový preset a heslo správce, podle
    [návodu k repeateru](/repeater-guide/#config).
 
-Tento firmware je **dev** build. Když napíšeš `ota update`, aktualizuje se
-z kanálu dev. Stabilní kanál má pořád 1.17.1, proto pro tento návod zůstaň
-na dev.
+Tento firmware je sestavení **dev** a aktualizuje se z kanálu dev, když napíšeš `ota update`. Kanál stable má verzi 1.19.0.1. Pokud na něj chceš přejít, napiš `ota branch stable`.
 
 ## Nastavení {#settings}
 

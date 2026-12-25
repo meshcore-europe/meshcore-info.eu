@@ -14,7 +14,7 @@ nothing comes back onto the mesh.
 {{< callout type="warning" >}}
 This guide is for the **DMC observer firmware**, the observer build of
 [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore), based on
-MeshCore 1.18.0. Stock MeshCore has no MQTT. Every command below is read from
+MeshCore 1.19.0. Stock MeshCore has no MQTT. Every command below is read from
 the firmware source at build `32dd8ad` of 19 October 2026.
 {{< /callout >}}
 
@@ -47,8 +47,8 @@ The observer firmware comes from the flasher in the
    in the [repeater guide](/repeater-guide/#config).
 
 This firmware is the **dev** build and updates itself from the dev channel
-when you type `ota update`. The stable channel still carries 1.17.1, so stay
-on dev for this guide.
+when you type `ota update`. The stable channel carries 1.19.0.1. To
+switch to it, type `ota branch stable`.
 
 ## Settings {#settings}
 

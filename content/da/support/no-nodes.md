@@ -5,16 +5,16 @@ description: Viser MeshCore ingen noder eller kontakter? Tjek radioens forudinds
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'df4a3078'
-  seeded: '2026-12-12'
+  source_hash: '269e2e62'
+  seeded: '2026-12-25'
   fields: {title: 'f2065b3e', lead: 'c6cf143e', description: '9a6d88cf'}
-  sections: ['83a99ea7', 'b9e83500', '6685312e', 'e5022857', '6c90aa03', 'eb515a45']
-  blocks: ['83a99ea7', 'b94e1928', '581cdc25', 'b48d4393', 'ffb1cdc7', '2b8e3c89', '2290e84b', 'b762c6c1', '51486804', 'c545c4d1', '13154768', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
+  sections: ['83a99ea7', 'c9471222', '2697fe93', 'e7d1fd3c', '0e4e6163', 'eb515a45']
+  blocks: ['83a99ea7', '55d07a06', '581cdc25', 'b48d4393', '7b901d1b', '2b8e3c89', '7b43ed6d', 'cdf7970e', '51486804', 'c545c4d1', 'd8fb9e38', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
 ---
 
 Denne side følger MeshCore-firmware 1.19.0.
 
-## 1. Din forudindstilling passer til dit område {#preset}
+## 1. Tjek din forudindstilling {#preset}
 
 To noder hører kun hinanden, når de bruger samme frekvens, båndbredde,
 spreading factor og coding rate. Tilsammen udgør de radioens forudindstilling.
@@ -25,19 +25,16 @@ Find den forudindstilling, dit område bruger, under
 [indstillinger for dit område](/guides/settings/), og vælg den samme i appen.
 Navnet på forudindstillingen alene er ikke nok: tjek de 4 værdier.
 
-## 2. Du har sendt en advert {#advert}
+## 2. Send en advert {#advert}
 
 Med en advert fortæller en node meshet sit navn og sin nøgle. En companion er
 den node, du skriver beskeder fra. Den sender kun en advert, når du trykker på
 advert-knappen i appen. Vælg flood-advert: repeatere sender den videre. Så lærer
 noder længere væk dig at kende, og deres svar når tilbage til dig.
 
-Repeatere sender selv en flood-advert, men som standard kun hver 47. time. Et
-stille mesh kan se tomt ud i et døgn, efter du er kommet med. Vil du se en
-repeater hurtigere, så bed dens ejer eller din [lokale gruppe](/community/) om at
-sende en advert.
+Repeatere sender selv en flood-advert, men som standard kun hver 47. time, og nogle ejere slår det fra. Din liste kan være tom i 2 dage, efter du er kommet med. Vil du se en repeater tidligere, så bed ejeren, eller din [lokale gruppe](/community/), om at sende en advert.
 
-## 3. Der er en repeater inden for rækkevidde {#reach}
+## 3. Find en repeater inden for rækkevidde {#reach}
 
 Din companion sender ikke beskeder videre. Uden en repeater inden for
 rækkevidde hører du kun radioerne tæt på dig. Indendørs mindsker vægge
@@ -50,7 +47,7 @@ rækkevidden.
 - Tjek, at antennen er skruet på. En radio, der sender uden antenne, kan gå i
   stykker.
 
-## 4. Appen tilføjer nye kontakter {#auto-add}
+## 4. Lad appen tilføje nye kontakter {#auto-add}
 
 Appen har en indstilling, så den selv tilføjer nye kontakter. Er den slået fra,
 havner de noder, du hører, ikke på din liste. Appen tilføjer også kun noder

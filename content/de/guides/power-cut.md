@@ -5,11 +5,11 @@ description: 'Bereite MeshCore auf einen langen Stromausfall vor: lade und teste
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd4600a45'
-  seeded: '2026-12-18'
+  source_hash: '4d7e9406'
+  seeded: '2026-12-25'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
+  sections: ['1aeff80d', 'c0199dfb', 'c0c904d3', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', '34a375cc', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 Ein Companion und ein Repeater mit Akku leiten weiter Nachrichten weiter, wenn
@@ -49,14 +49,9 @@ Repeatern um dich herum ab, von ihren Akkus und vom Verkehr.
 Ein Repeater leitet Nachrichten für alle weiter. Am Netzstrom hört er auf, wenn
 der Strom aufhört. So hältst du ihn am Laufen:
 
-- **Gib ihm einen Akku.** Plane mindestens 5 bis 7 Tage ohne Sonne ein. Der
-  [Repeater-Leitfaden](/repeater-guide/#power) zeigt, wie du den Verbrauch misst
-  und Akku und Panel bemisst.
-- **Schalte den Stromsparmodus ein.** Mit `powersaving on` schläft der Repeater
-  zwischen den Paketen.
-- **Sorg dafür, dass die Uhr überlebt.** Ein Repeater ohne Uhrenmodul verliert
-  bei jedem Stromausfall die Zeit. Mit `clock sync` von deinem Handy stellst du
-  sie wieder.
+- **Gib ihm einen Akku.** Plane mindestens 5 bis 7 Tage ohne Sonne ein. Die [Repeater-Anleitung](/repeater-guide/#power) zeigt, wie du den Verbrauch misst und Akku und Panel auslegst.
+- **Schalte den Stromsparmodus ein.** Mit `powersaving on` schläft der Repeater zwischen den Paketen.
+- **Halte die Uhr richtig.** Ein Repeater ohne Uhrenmodul verliert bei jedem Stromausfall die Zeit. `clock sync` vom Handy aus stellt sie wieder.
 
 ## Solange der Strom weg ist {#during}
 

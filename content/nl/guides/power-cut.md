@@ -1,15 +1,15 @@
 ---
 title: Als de stroom dagenlang uitvalt
-lead: MeshCore heeft geen internet en geen netstroom nodig, maar alleen als je het instelt voordat de stroom uitvalt. Wat je nu regelt, en hoe je de mesh gebruikt zolang de stroom weg is.
+lead: MeshCore werkt zonder internet en zonder netstroom, als je het instelt voordat de stroom uitvalt. Wat je nu regelt, en hoe je de mesh gebruikt zolang de stroom weg is.
 description: 'Bereid MeshCore voor op een lange stroomstoring: laad en test je companion, ken het kanaal van je lokale groep, houd je repeater draaiend op een accu of de zon, en zend minder zolang de stroom weg is.'
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd4600a45'
-  seeded: '2026-12-18'
+  source_hash: '4d7e9406'
+  seeded: '2026-12-25'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
+  sections: ['1aeff80d', 'c0199dfb', 'c0c904d3', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', '34a375cc', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 Een companion en een repeater op een accu blijven berichten doorgeven als
@@ -32,7 +32,7 @@ heen, hun accu's en de drukte.
 - **Bewaar je contacten en kanalen.** Voeg de mensen die je wilt bereiken toe
   als contact, en neem deel aan je lokale kanalen. Tijdens de storing is er
   geen website om ze op te zoeken.
-- **Spreek een kanaal af met je huishouden.** Kies één kanaal en een moment om
+- **Spreek thuis een kanaal af.** Kies één kanaal en een moment om
   te kijken, zoals elk heel uur. Schrijf het op papier.
 - **Ken je lokale groep.** Je [lokale groep](/community/) weet welke repeaters
   een accu hebben, en heeft er misschien een kanaal voor. Vraag het nu.
@@ -47,14 +47,9 @@ heen, hun accu's en de drukte.
 Een repeater geeft berichten door voor iedereen. Op netstroom stopt hij als de
 stroom stopt. Zo houd je hem draaiend:
 
-- **Geef hem een accu.** Reken op minstens 5 tot 7 dagen zonder zon. De
-  [repeatergids](/repeater-guide/#power) laat zien hoe je het verbruik meet en
-  de accu en het paneel berekent.
-- **Zet energiebesparing aan.** Met `powersaving on` slaapt de repeater tussen
-  de pakketten door.
-- **Zorg dat de klok het overleeft.** Een repeater zonder klokmodule verliest
-  bij elke stroomstoring de tijd. Met `clock sync` vanaf je telefoon zet je
-  hem weer goed.
+- **Geef hem een accu.** Reken op minstens 5 tot 7 dagen zonder zon. In de [repeatergids](/repeater-guide/#power) lees je hoe je het verbruik meet en hoe groot de accu en het paneel moeten zijn.
+- **Zet de energiebesparing aan.** Met `powersaving on` slaapt de repeater tussen de pakketten.
+- **Houd de klok goed.** Een repeater zonder klokmodule raakt bij elke stroomuitval de tijd kwijt. Met `clock sync` vanaf je telefoon zet je hem weer goed.
 
 ## Zolang de stroom weg is {#during}
 

@@ -7,14 +7,20 @@ eyebrow: 868 MHz · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac192638'
-  seeded: '2026-12-12'
+  source_hash: '0adeb699'
+  seeded: '2026-12-25'
   fields: {title: '4ba5121d', lead: '21a9f471', description: 'fb70b834', eyebrow: '90002d20'}
-  sections: ['ac192638']
-  blocks: ['71f8d339', '6e023204', 'c12b3629']
+  sections: ['0adeb699']
+  blocks: ['240bb2bc', 'e919a4b2', 'c7fc15a2', '6e023204', 'c12b3629']
 ---
 
-Velg et kort her. [Kom i gang](/get-started/) viser deg så hvordan du flasher det og parer appen. Til den første noden din velger du en **companion** med innebygd batteri. Du bærer den med deg og sender meldinger fra appen på telefonen eller den bærbare PC-en, via Bluetooth eller USB. Noen har egen skjerm og eget tastatur og fungerer på egen hånd. Til en **repeater** (en node som sender meldinger videre, for det meste på solenergi) velger du et strømgjerrig kort med nRF52840-prosessoren. En **room server** lagrer meldinger, så folk kan lese dem senere. Velg 868 MHz-versjonen, og koble til antennen før du slår den på. [Antenneguiden](/guides/antenna/) forklarer hvilken antenne, kontakt og kabel en node trenger.
+Velg en **companion** med innebygd batteri som din første node, i 868 MHz-versjonen. [Kom i gang](/get-started/) tar deg så fra esken til din første melding.
+
+- **Companion:** noden du har med deg og skriver fra, med appen på telefonen eller den bærbare. Noen har egen skjerm og eget tastatur og virker alene.
+- **Repeater:** en node som sender meldinger videre, oftest på solenergi. Velg et strømgjerrig kort med prosessoren nRF52840.
+- **Room server:** en node som lagrer meldinger, slik at folk kan lese dem senere.
+
+Koble til antennen før du slår på en node. [Antenneguiden](/guides/antenna/) forklarer hvilken antenne, kontakt og kabel som trengs.
 
 Hvert kretskort nedenfor har en offisiell MeshCore-build for hver rolle det viser.
 Hvert kort lenker til produsentens spesifikasjoner og viser datoen vi sist sjekket dem.

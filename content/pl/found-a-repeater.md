@@ -5,11 +5,11 @@ description: Znalazłeś małą skrzynkę z anteną na dachu, na słupie albo na
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '018ea943'
-  seeded: '2026-12-12'
+  source_hash: 'f368db5f'
+  seeded: '2026-12-25'
   fields: {title: '8633b4b9', lead: '12b404e8', description: 'a3b7646d'}
-  sections: ['e3b0c442', '6306b5b8', '2662151f', 'd0e9a95d']
-  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', '324858b3', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
+  sections: ['e3b0c442', '7a033bc9', '2662151f', 'd0e9a95d']
+  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', 'd3fcdf44', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
 ---
 
 ## Co robi ta skrzynka {#what}
@@ -19,11 +19,7 @@ abonamentu. Przekaźnik odbiera te krótkie wiadomości i przekazuje je dalej.
 Ustawiony wysoko, ma większy zasięg. Dlatego znajdziesz te skrzynki na dachach,
 na słupach i na drzewach. Stawiają je i dbają o nie wolontariusze.
 
-Skrzynka robi tylko jedno: przekazuje wiadomości dalej. Nie filmuje i nic nie
-nagrywa. Działa bez Wi-Fi i bez internetu. Na zewnątrz może działać na własnym
-akumulatorze i małym panelu słonecznym. Może też być zasilana kablem.
-Jeśli kabel biegnie od skrzynki do twojego budynku, zapytaj opiekuna skrzynki, do
-czego ten kabel służy.
+Przekazywanie wiadomości to wszystko, co robi ta skrzynka. Nie filmuje i nie nagrywa, i działa bez Wi-Fi i internetu. Na zewnątrz może działać na własnej baterii i małym panelu słonecznym. Może też być zasilana kablem. Jeśli od skrzynki do twojego budynku biegnie kabel, zapytaj osobę, która opiekuje się skrzynką, do czego służy.
 
 Prawo ogranicza moc sygnału radiowego skrzynki. Ogranicza też, jak dużą część
 czasu skrzynka może nadawać. Strona dla właściciela budynku

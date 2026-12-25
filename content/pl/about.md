@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6097329d'
-  seeded: '2026-12-18'
+  source_hash: '12801d33'
+  seeded: '2026-12-25'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 MeshCore to darmowe oprogramowanie dla małych radiów LoRa. LoRa to technika radiowa,
@@ -57,9 +57,9 @@ Jedno radio LoRa sięga w mieście na kilka kilometrów, a ze wzgórza lub dachu
 
 Siatka nie ma właściciela. Każdy węzeł i każdy przekaźnik należy do kogoś ze społeczności. Siatka sięga tak daleko, jak ich przekaźniki.
 
-## 3 rodzaje węzłów {#roles}
+## Rodzaje węzłów {#roles}
 
-Rodzaj węzła wybierasz podczas wgrywania firmware. Twój pierwszy węzeł to companion.
+To, jakim rodzajem węzła będzie urządzenie, wybierasz przy instalowaniu na nim MeshCore. Twój pierwszy węzeł to companion. Oprócz 3 poniższych jest jeszcze węzeł czujnikowy, który mierzy różne rzeczy: zobacz, [do czego ludzie go używają](#uses).
 
 **Companion.** Twoje własne radio. Łączysz je z aplikacją MeshCore na telefonie lub laptopie przez Bluetooth lub USB. Niektóre mają własny ekran i klawiaturę. W aplikacji czytasz i piszesz. Companion przechowuje twoje kontakty i kanały oraz wiadomości, które przyszły, gdy aplikacja nie była połączona. Companion nie przekazuje wiadomości innych osób.
 
@@ -78,15 +78,7 @@ idą zapisaną trasą i nadają tylko leżące na niej przekaźniki. Gdy trasa s
 aplikacja znów wysyła flood. Każdy kierunek ma własną trasę, więc
 twoje wiadomości i odpowiedzi mogą przechodzić przez różne przekaźniki.
 
-Odbiorca potwierdza każdą wiadomość prywatną. Przy pierwszej wiadomości
-potwierdzenie wraca jako flood i niesie ze sobą trasę. Potem wraca
-tą trasą. Twoja aplikacja oznacza wiadomość jako dostarczoną dopiero wtedy, gdy
-potwierdzenie do ciebie dotrze. Druga osoba mogła więc już ją przeczytać, a twoja aplikacja
-wciąż czeka. Wtedy potwierdzenie zaginęło albo sygnał w drodze powrotnej był za słaby.
-
-Ogłoszenia nie odgrywają żadnej roli w wyznaczaniu tras. Przekaźniki przesyłają dalej floody i trzymają się tras,
-nawet jeśli nie odebrały ani jednego ogłoszenia. Ogłoszenie albo kod QR tylko dodaje cię
-do czyichś kontaktów. Ta osoba potrzebuje twojego klucza publicznego, żeby wysłać ci wiadomość prywatną.
+Odbiorca potwierdza każdą wiadomość prywatną, a twoja aplikacja oznacza ją wtedy jako dostarczoną. Czasem w drodze powrotnej ginie samo potwierdzenie. Druga osoba już przeczytała twoją wiadomość, a twoja aplikacja wciąż czeka.
 
 Wiadomości na kanale nie mają jednego adresata, więc zawsze rozchodzą się jako flood.
 Nikt ich nie potwierdza: nie widzisz, kto je odebrał, a węzeł poza zasięgiem
@@ -95,6 +87,18 @@ traci taką wiadomość na zawsze. Tylko [room server](#roles) przechowuje posty
 Przekaźniki pamiętają, co niedawno przekazały, i odrzucają kopie, które docierają
 ponownie inną drogą. Wiadomość może przejść przez maksymalnie 64 przekaźniki albo 32, gdy preset używa 2-bajtowych
 identyfikatorów.
+
+## Jak daleko dociera wiadomość {#reach}
+
+Obserwatorzy to węzły, które zgłaszają to, co słyszą, do [meshcore-analyzer.eu](https://meshcore-analyzer.eu/). Ich zgłoszenia pokazują, jak daleko wiadomości docierają w praktyce. Te liczby pochodzą z 25 grudnia 2026.
+
+Obserwatorzy usłyszeli około 590 000 różnych pakietów w 24 godziny, z 38 krajów. Na samym kanale Public ludzie pisali w poprzednim tygodniu od 7500 do 9500 wiadomości dziennie.
+
+Większość połączeń jest krótka. Ponad połowa połączeń między 2 węzłami jest krótsza niż 20 km, a 9 na 10 jest krótszych niż 100 km. Najdłuższe połączenie z Holandii, które działa w obie strony, sięga 149 km, aż do Niemiec.
+
+Większość pakietów dociera po kilku skokach. Skok to jeden krok od jednego przekaźnika do następnego. Połowa wszystkich ogłoszeń jest słyszana w zasięgu 4 skoków, a 9 na 10 w zasięgu 8.
+
+Docierasz więc do swojego miasta i regionu, a czasem do sąsiedniego kraju. Nie rozmawiasz z drugim końcem Europy i tak ma być: [regiony](/guides/settings/) zatrzymują wiadomości lokalnie, dzięki czemu zostaje czas nadawania dla ludzi w pobliżu.
 
 ## Szyfrowanie i prywatność {#encryption}
 
@@ -114,7 +118,7 @@ Ogłoszenia są podpisane, ale nie szyfrowane. Nazwę twojego węzła i jego poz
 
 ## Pasmo 868 MHz w Europie {#band}
 
-W Europie MeshCore korzysta z niewielkiej części pasma 868 MHz, której każdy może używać bez licencji. Jego europejski preset radiowy, EU/UK (Narrow), działa na 869.618 MHz w kanale 62.5 kHz. Ta częstotliwość leży w podpaśmie 869.40-869.65 MHz, które dopuszcza do 500 mW e.r.p. Urządzenie może tam nadawać najwyżej przez 10% czasu. Szczegóły i limity dla poszczególnych krajów znajdziesz w [sekcji prawnej poradnika o przekaźnikach](/repeater-guide/#legal).
+W Europie MeshCore korzysta z małej części pasma 868 MHz, z której każdy może korzystać bez licencji. *Preset* to gotowy zestaw wartości radiowych. Europejski, EU/UK (Narrow), używa 869.618 MHz z kanałem 62.5 kHz. Mieści się w podpaśmie 869.40-869.65 MHz, które dopuszcza do 500 mW e.r.p. Urządzenie może tam nadawać najwyżej przez 10% czasu. [Część prawna przewodnika po przekaźnikach](/repeater-guide/#legal) podaje szczegóły i limity dla poszczególnych krajów.
 
 Wszyscy w danym obszarze używają tego samego presetu, bo inaczej ich radia się nie słyszą. Niektóre kraje i regiony używają wariantu: który, wie twoja [lokalna grupa](/community/).
 
@@ -171,12 +175,3 @@ Niektóre instytucje publiczne budują lub testują zapasową łączność opart
   Najpierw korzystają z łączności radiowej głosem, a MeshCore to druga warstwa do wiadomości tekstowych.
 
 Czy siatka w twojej okolicy zadziała w sytuacji awaryjnej, tego nikt nie wie.
-
-## Skąd pochodzą dane {#data}
-
-Wyszukiwarka na stronie [lokalnych grup](/community/) szuka miejscowości w kopii
-darmowych list miejscowości i kodów pocztowych z [GeoNames](https://www.geonames.org/),
-udostępnionych na licencji
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Ta kopia jest przechowywana na
-tej stronie. Twoje wyszukiwanie nie opuszcza twojego urządzenia i żadne zapytanie nie trafia
-do GeoNames.

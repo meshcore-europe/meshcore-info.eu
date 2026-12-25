@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e4e0e0b8'
+  source_hash: '33e23dbb'
   seeded: '2026-12-25'
   fields: {title: '1305821e', lead: '36919c1d', description: '65340232'}
-  sections: ['e3b0c442', 'f957f451', '8fecb0a2', 'a3664b44', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
-  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', 'd07f399c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
+  sections: ['e3b0c442', 'f957f451', '8fecb0a2', '4a5c9169', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
+  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', '7b037f6c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
 ---
 
 ## Carteles {#posters}
@@ -53,12 +53,12 @@ como fuente.
 >
 > En [tu localidad], la gente se envía mensajes de texto con pequeñas radios,
 > sin internet ni suscripción. La red se llama MeshCore.
-> Cada radio pasa el mensaje a la siguiente, de tejado en tejado, y así puede
+> Cada radio pasa un mensaje a la siguiente, de tejado en tejado, así que puede
 > recorrer muchos kilómetros. Muchas de estas radios funcionan con paneles solares y
-> baterías, por eso la red puede seguir funcionando cuando la red móvil
-> se cae. Cualquiera puede unirse con una pequeña radio de unos 15 a 40 euros y una
-> app gratuita en el móvil. [Nombre de tu grupo] te ayuda a empezar y
-> se reúne [cuándo y dónde]. Encontrarás más sobre MeshCore, en 34 idiomas, en
+> baterías, así que la red puede seguir funcionando cuando la red móvil
+> cae. Cualquiera puede unirse con una pequeña radio, desde 15 euros, y una
+> app gratuita en su teléfono. [Nombre de tu grupo] te ayuda a empezar y
+> se reúne [cuándo y dónde]. Más sobre MeshCore, en 34 idiomas, en
 > meshcore-info.eu.
 
 ## Páginas para colorear {#colouring}

@@ -6,16 +6,18 @@ description: Presetarea radio MeshCore pentru fiecare zonă din Europa, regiunil
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7fbb62e6'
-  seeded: '2026-12-18'
+  source_hash: 'f36679de'
+  seeded: '2026-12-25'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', '415afa89', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['c2f5f2aa', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '6b30cb6e', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Fiecare zonă de mai jos folosește propria presetare radio sau schimbă câteva dintre setările implicite ale MeshCore. Tot ce nu apare în listă rămâne la valoarea implicită, deci schimbi doar ce a schimbat zona ta. Un repetor transmite mai departe mesajele tuturor. Un companion este nodul de pe care trimiți mesaje: asociat cu telefonul sau laptopul tău prin Bluetooth sau USB, ori unul cu ecran propriu.
 
 [Ghidul pentru repetor](/repeater-guide/#config) arată cum ajungi la linia de comandă a repetorului tău. În [consola serială](/firmware/console/) de pe acest site tastezi tu comenzile. La fiecare zonă poți trimite și setările ei prin USB. Tot acolo vezi [limitele legale](/repeater-guide/#legal) pentru 868 MHz.
+
+**Ai doar un companion?** Atunci ai nevoie de 2 lucruri de pe această pagină: presetarea zonei tale și regiunea ei, dacă folosește una. Restul este pentru cei care administrează un repetor.
 
 ## Limitează traficul {#traffic}
 

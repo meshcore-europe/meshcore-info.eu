@@ -5,11 +5,11 @@ description: Tu as trouvé un petit boîtier avec une antenne sur un toit, un po
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '018ea943'
-  seeded: '2026-12-12'
+  source_hash: 'f368db5f'
+  seeded: '2026-12-25'
   fields: {title: '8633b4b9', lead: '12b404e8', description: 'a3b7646d'}
-  sections: ['e3b0c442', '6306b5b8', '2662151f', 'd0e9a95d']
-  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', '324858b3', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
+  sections: ['e3b0c442', '7a033bc9', '2662151f', 'd0e9a95d']
+  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', 'd3fcdf44', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
 ---
 
 ## Ce que fait le boîtier {#what}
@@ -19,11 +19,7 @@ abonnement. Un répéteur reçoit ces messages courts et les transmet. Il porte 
 loin depuis un point élevé, c'est pourquoi tu trouves ces boîtiers sur des toits,
 sur des poteaux et dans des arbres. Des bénévoles les installent et les entretiennent.
 
-Le boîtier ne fait rien d'autre que transmettre des messages. Il ne filme pas
-et n'enregistre rien, et il fonctionne sans WiFi ni internet. En extérieur, il
-peut fonctionner avec sa propre batterie et un petit panneau solaire. Il peut
-aussi être alimenté par un câble. Si un câble part du boîtier et entre dans ton bâtiment,
-demande à la personne qui entretient le boîtier à quoi il sert.
+Relayer des messages est tout ce que fait le boîtier. Il ne filme pas et n'enregistre rien, et il fonctionne sans Wi-Fi ni internet. Dehors, il peut tourner sur sa propre batterie et un petit panneau solaire. Il peut aussi être alimenté par un câble. Si un câble va du boîtier à ton bâtiment, demande à la personne qui s'occupe du boîtier à quoi il sert.
 
 La loi limite la puissance de son signal radio et la part du temps pendant laquelle il peut
 émettre. La page destinée au propriétaire d'un bâtiment

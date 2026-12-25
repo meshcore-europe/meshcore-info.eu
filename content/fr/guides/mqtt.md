@@ -5,11 +5,11 @@ description: Transforme un répéteur ESP32 en observateur MeshCore avec le micr
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '81677637'
-  seeded: '2026-12-12'
+  source_hash: '451324cf'
+  seeded: '2026-12-25'
   fields: {title: '62626d0f', lead: 'fe9653d4', description: '739edb74'}
-  sections: ['962bdbc4', '178bccdd', 'fc57f65c', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
-  blocks: ['75461763', '0e0db0ff', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '966b1e87', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
+  sections: ['14989064', '178bccdd', '311cb4be', 'ef841ae5', '77d109c5', 'b3e4f8d2', '71c1c69d']
+  blocks: ['75461763', '3d849af8', '231a92ad', 'df2ad48e', 'cb385f55', '01e79e69', '6f184c96', '75da543a', '07d1bd26', '11f22f4c', '5f85ac9b', 'f74cb809', '1a70c3f5', '9cadc611', '5261e7e9', 'c998ea2d', '393339d9', '803a2dc4', 'cedf8d28', '7c222cec', '6bc50a6a', '59f2a96c', 'a8bd6037', '0d3b84ff', 'e43d5a74', '3bd6439c', '2ddd9432', 'd9df877b', '3283886d', '3e9dbdce', '99dc83fb']
 ---
 
 Un observateur est un nœud qui transmet aussi ce qu'il entend par MQTT, via
@@ -22,7 +22,7 @@ rapports partent dans un seul sens : rien ne revient sur le maillage.
 {{< callout type="warning" >}}
 Ce guide porte sur le **micrologiciel DMC observer**, la version observateur
 de [Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore), basée sur
-MeshCore 1.18.0. Le MeshCore d'origine n'a pas de MQTT. Toutes les commandes
+MeshCore 1.19.0. Le MeshCore d'origine n'a pas de MQTT. Toutes les commandes
 ci-dessous viennent du code source du micrologiciel, version `32dd8ad` du
 19 octobre 2026.
 {{< /callout >}}
@@ -55,9 +55,7 @@ d'origine. Tu trouves le micrologiciel observateur dans le flasheur de la
 3. Configure ton répéteur comme d'habitude : nom, préréglage radio et mot de
    passe admin, comme dans le [guide du répéteur](/repeater-guide/#config).
 
-Ce micrologiciel est la version **dev**. Quand tu tapes `ota update`, il se
-met à jour depuis le canal dev. Le canal stable propose encore la 1.17.1,
-alors reste sur dev pour ce guide.
+Ce micrologiciel est la version **dev** et se met à jour depuis le canal dev quand tu tapes `ota update`. Le canal stable porte la version 1.19.0.1. Pour y passer, tape `ota branch stable`.
 
 ## Réglages {#settings}
 

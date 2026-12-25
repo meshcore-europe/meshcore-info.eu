@@ -5,11 +5,11 @@ description: Voeg je community, een apparaat of een project toe, controleer een 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e52033e3'
-  seeded: '2026-12-12'
+  source_hash: '112aae38'
+  seeded: '2026-12-25'
   fields: {title: '97b0c61b', lead: '676d9d91', description: '3bd97cd2'}
-  sections: ['6e9d4b61', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
-  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
+  sections: ['6e9d4b61', '8f48f564', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
+  blocks: ['2f9dd6e8', '44167907', '2c974708', '889ecdf5', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
 ---
 
 Alles op deze site staat in een openbare
@@ -21,6 +21,10 @@ beheerder controleert elke wijziging voordat die online komt.
 Geen GitHub-account? Laat het ons weten op [Discord](https://discord.meshcore-info.eu/): een
 ontbrekende groep, een onjuist feit of een vertaling die raar klinkt. Een vrijwilliger
 pakt het daarna op.
+
+## Waarom we dit maken {#why}
+
+We maken meshcore-info.eu en [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) omdat we techniek leuk vinden: radio, antennes en een netwerk dat je zelf bouwt. En omdat iedereen iets heeft aan een mesh die goed werkt. Staan er veel repeaters dicht bij elkaar, dan blijft de mesh werken als er een uitvalt. Daarvoor moeten mensen weten welke instellingen hun buren gebruiken, en kunnen zien wat hun node doet. Deze site legt het uit, en de analyzer laat het zien. Allebei zijn gratis, zonder advertenties, winkellinks of tracking.
 
 ## Voeg je community toe {#community}
 

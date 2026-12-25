@@ -5,11 +5,11 @@ description: Du hast einen kleinen Kasten mit Antenne auf einem Dach, an einem M
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '018ea943'
-  seeded: '2026-12-12'
+  source_hash: 'f368db5f'
+  seeded: '2026-12-25'
   fields: {title: '8633b4b9', lead: '12b404e8', description: 'a3b7646d'}
-  sections: ['e3b0c442', '6306b5b8', '2662151f', 'd0e9a95d']
-  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', '324858b3', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
+  sections: ['e3b0c442', '7a033bc9', '2662151f', 'd0e9a95d']
+  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', 'd3fcdf44', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
 ---
 
 ## Was der Kasten macht {#what}
@@ -20,11 +20,7 @@ einem hohen Ort aus hat er mehr Reichweite. Deshalb findest du diese Kästen auf
 Dächern, an Masten und in Bäumen. Freiwillige stellen sie auf und kümmern sich
 um sie.
 
-Mehr als Nachrichten weitergeben macht der Kasten nicht. Er filmt nicht und
-nimmt nichts auf. Er funktioniert ohne WLAN und ohne Internet. Im Freien kann er
-mit eigenem Akku und einem kleinen Solarpanel laufen. Er kann auch über ein
-Kabel laufen. Führt ein Kabel vom Kasten in dein Gebäude, frag die Person, die
-den Kasten betreut, wofür es da ist.
+Nachrichten weitergeben ist alles, was der Kasten tut. Er filmt nicht und nimmt nichts auf, und er funktioniert ohne Wi-Fi oder Internet. Draußen kann er mit eigenem Akku und einem kleinen Solarpanel laufen. Er kann auch Strom über ein Kabel bekommen. Führt eines vom Kasten in dein Gebäude, frag die Person, die sich um den Kasten kümmert, wofür es da ist.
 
 Das Gesetz begrenzt, wie stark sein Funksignal sein darf und welchen Anteil der
 Zeit er senden darf. Die Seite für Gebäudeeigentümer

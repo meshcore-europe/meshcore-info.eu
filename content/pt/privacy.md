@@ -5,11 +5,11 @@ description: O que o meshcore-info.eu guarda sobre ti, o que pede a outros servi
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '418650f5'
-  seeded: '2026-12-12'
+  source_hash: 'e9508233'
+  seeded: '2026-12-25'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '56802ec6', '98256f33', 'be4643ed', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', '363d1082', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '02f1fe2f', '875afc9c', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## O que este site não faz {#not}
@@ -50,12 +50,7 @@ Para a remover, apaga os dados do site no teu browser.
 
 ## O que o site pede a outros servidores {#requests}
 
-A página inicial e a página Rede mostram números em direto de
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu), gerido pelo mesmo grupo de
-voluntários. A página Encontrar canais pede a esse servidor os canais do
-país que escolhes. Cada pedido inclui o teu endereço IP, o nome e a versão do teu
-browser (o user agent) e, em Encontrar canais, o país que escolheste. Nenhuma
-outra página contacta outro servidor.
+A página inicial e a página A rede mostram números em direto do [meshcore-analyzer.eu](https://meshcore-analyzer.eu), gerido pelo mesmo grupo de voluntários. Algumas outras páginas, como Começar, mostram uma linha desses números por baixo do título. A página Encontrar canais pede a esse servidor os canais do país que escolhes. Cada pedido leva o teu endereço IP, o nome e a versão do teu navegador (o user agent) e, em Encontrar canais, o país escolhido. Uma página sem estes números não contacta nenhum outro servidor.
 
 ## O que o nosso alojamento vê {#host}
 
@@ -77,6 +72,10 @@ O flasher vai buscar o ficheiro de firmware da tua placa através deste site,
 
 Os voluntários que gerem este site não ativam a análise web da Cloudflare
 e não têm acesso a registos de visitantes individuais.
+
+## De onde vêm os dados {#data}
+
+A pesquisa na página dos [grupos locais](/community/) procura locais numa cópia das listas livres de locais e códigos postais do [GeoNames](https://www.geonames.org/), com licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). A cópia está neste site. A tua pesquisa nunca sai do teu dispositivo, e nenhum pedido vai para o GeoNames.
 
 ## Ligações para outros sites {#links}
 

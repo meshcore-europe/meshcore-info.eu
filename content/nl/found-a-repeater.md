@@ -5,11 +5,11 @@ description: Je vond een klein kastje met een antenne op een dak, aan een paal o
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '018ea943'
-  seeded: '2026-12-12'
+  source_hash: 'f368db5f'
+  seeded: '2026-12-25'
   fields: {title: '8633b4b9', lead: '12b404e8', description: 'a3b7646d'}
-  sections: ['e3b0c442', '6306b5b8', '2662151f', 'd0e9a95d']
-  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', '324858b3', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
+  sections: ['e3b0c442', '7a033bc9', '2662151f', 'd0e9a95d']
+  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', 'd3fcdf44', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
 ---
 
 ## Wat het kastje doet {#what}
@@ -19,11 +19,7 @@ abonnement. Een repeater ontvangt die korte berichten en geeft ze door. Vanaf
 een hoge plek reikt hij verder. Daarom vind je deze kastjes op daken, aan palen
 en in bomen. Vrijwilligers hangen ze op en onderhouden ze.
 
-Berichten doorgeven is het enige wat het kastje doet. Het filmt niet en neemt
-niets op. Het werkt zonder wifi of internet. Buiten kan het werken op een eigen
-accu en een klein zonnepaneel. Het kan ook via een kabel werken. Loopt er een
-kabel van het kastje je gebouw in? Vraag dan aan degene die het kastje
-onderhoudt waarvoor die kabel is.
+Berichten doorgeven is alles wat het kastje doet. Het filmt niet en neemt niets op, en het werkt zonder Wi-Fi of internet. Buiten kan het op een eigen accu en een klein zonnepaneel draaien. Het kan ook stroom krijgen via een kabel. Loopt er een van het kastje je gebouw in, vraag dan aan de persoon die voor het kastje zorgt waar die voor is.
 
 De wet bepaalt hoe sterk het radiosignaal mag zijn, en welk deel van de tijd het
 mag zenden. De pagina voor de eigenaar van een gebouw

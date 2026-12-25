@@ -5,11 +5,11 @@ description: Nedorazí ti zprávy v MeshCore? Zkontroluj kontakty na obou stran�
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b9c60bca'
-  seeded: '2026-12-12'
+  source_hash: '8c894a90'
+  seeded: '2026-12-25'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '9557c96c', 'bf9df677']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', '5e02c996', '2aac749f', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', 'f9cb8da3', '3526eddc', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 Tato stránka vychází z firmwaru MeshCore 1.19.0. Nejdřív ověř, že tvůj uzel
@@ -43,16 +43,9 @@ flood a najde novou trasu.
 
 ## Zpráva v kanálu nedorazí {#channel}
 
-**Používáte stejný kanál.** Kanál tvoří název a klíč. U hashtagového kanálu
-jako `#nl` se klíč odvozuje z názvu, takže stejný název znamená stejný kanál.
-Zkontroluj pravopis i se znakem `#`. U soukromého kanálu potřebujete oba
-stejný klíč. Na stránce [Najdi kanály](/guides/channels/) uvidíš kanály
-slyšené ve tvé zemi i s jejich klíči.
+**Zkontroluj, že je kanál na obou uzlech stejný.** Kanál je název a klíč. U hashtagového kanálu jako `#nl` se klíč odvozuje z názvu, takže stejný název dává stejný kanál. Zkontroluj pravopis, včetně `#`. U soukromého kanálu potřebuje každý z obou stejný klíč. [Najdi kanály](/guides/channels/) ukazuje kanály slyšené ve tvé zemi, i s klíči.
 
-**Repeatery kolem tebe mají region kanálu.** Zpráva v kanálu se vždy šíří
-jako flood. Když nese region, repeater bez tohoto regionu ji dál nepředá,
-stejně jako u první přímé zprávy výše. Bez regionu projde, pokud repeater
-takové zprávy neblokuje.
+**Zkontroluj region kanálu.** Zpráva v kanálu jde vždy jako flood. Když nese region, repeater, který tento region nemá, ji nepředá dál, stejně jako u první přímé zprávy výše. Bez regionu projde, pokud repeater takové zprávy neblokuje.
 
 ## Tvoje zpráva se nedostane ven {#reach}
 
@@ -74,15 +67,9 @@ antény prodávané pro 868 MHz, které jsou ve skutečnosti vyrobené pro 915 M
 Viz [průvodce anténami](/guides/antenna/).
 [Vystopuj trasu](/support/reach-repeater/#ping) a zjistíš, který skok je slabý.
 
-**Tvoje zprávy nenesou žádný region.** Nový companion nemá nastavený žádný
-region. V mnoha oblastech mají repeatery nastavené, aby zprávu bez regionu
-zahodily, hned nebo po určitém počtu skoků. Tvůj uzel přijaté zprávy podle
-regionu nefiltruje, takže zprávy ostatních čteš dál. Zeptej se své
-[místní skupiny](/community/), jaký region nastavit.
+**Zkontroluj, že tvoje zprávy nesou region.** Nový companion nemá nastavený žádný region. V mnoha oblastech repeatery zprávu bez regionu zahazují, hned nebo po několika skocích. Tvůj uzel nefiltruje podle regionu to, co přijímá, takže ostatní čteš dál. Zeptej se své [místní skupiny](/community/), jaký region nastavit.
 
-**Nastavil sis delší hashe cesty.** Repeatery s firmwarem 1.13 nebo starším
-zahazují zprávy s hashem cesty o velikosti 2 nebo 3 bajty. V experimentálním
-nastavení aplikace ho vrať na 1 bajt a pošli zprávu znovu.
+**Zkontroluj velikost hashe cesty.** Repeatery s firmwarem 1.13 nebo starším zahazují zprávy s hashem cesty o 2 nebo 3 bajtech. Nastav ho v experimentálním nastavení aplikace zpět na 1 bajt a pošli znovu.
 
 **U Heltec V4 ukazuje aplikace 10 dBm.** To je správně, takže výkon
 nezvyšuj: zesilovač na desce z toho udělá asi 22 dBm.

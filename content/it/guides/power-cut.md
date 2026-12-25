@@ -5,11 +5,11 @@ description: 'Prepara MeshCore per un lungo blackout: carica e prova il tuo comp
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd4600a45'
-  seeded: '2026-12-18'
+  source_hash: '4d7e9406'
+  seeded: '2026-12-25'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
+  sections: ['1aeff80d', 'c0199dfb', 'c0c904d3', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', '34a375cc', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 Con un companion e un ripetitore a batteria, i messaggi continuano a passare
@@ -48,14 +48,9 @@ dipende dai ripetitori intorno a te, dalle loro batterie e dal traffico.
 Un ripetitore inoltra i messaggi per tutti. Se è collegato alla rete
 elettrica, si spegne quando salta la corrente. Per tenerlo acceso:
 
-- **Dagli una batteria.** Calcola almeno 5-7 giorni senza sole. La
-  [guida al ripetitore](/repeater-guide/#power) spiega come misurare il
-  consumo e dimensionare batteria e pannello.
-- **Attiva il risparmio energetico.** Con `powersaving on` il ripetitore
-  va in sospensione tra un pacchetto e l'altro.
-- **Rimetti l'ora dopo il blackout.** Un ripetitore senza modulo orologio
-  perde l'ora a ogni interruzione di corrente. Con `clock sync` dal telefono
-  la reimposti.
+- **Dagli una batteria.** Calcola almeno da 5 a 7 giorni senza sole. La [guida al ripetitore](/repeater-guide/#power) mostra come misurare il consumo e dimensionare batteria e pannello.
+- **Attiva il risparmio energetico.** `powersaving on` lascia dormire il ripetitore tra un pacchetto e l'altro.
+- **Tieni l'orologio a posto.** Un ripetitore senza modulo orologio perde l'ora a ogni interruzione di corrente. `clock sync` dal telefono la reimposta.
 
 ## Durante il blackout {#during}
 

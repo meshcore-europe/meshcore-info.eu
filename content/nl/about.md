@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6097329d'
-  seeded: '2026-12-18'
+  source_hash: '12801d33'
+  seeded: '2026-12-25'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 MeshCore is gratis software voor kleine LoRa-radio's. LoRa is een radiotechniek die kleine hoeveelheden data over grote afstanden verstuurt, met heel weinig stroom. Een radio met MeshCore heet een *node*. Je koppelt hem aan de app op je telefoon of laptop, of je gebruikt zijn eigen scherm en toetsenbord. Zo stuur je tekst naar mensen die kilometers verderop zitten. Er zit geen zendmast, router of provider tussen.
@@ -61,9 +61,9 @@ regio doorkruisen.
 Niemand is eigenaar van de mesh. Elke node en elke repeater is van iemand uit
 de community. De mesh reikt zo ver als hun repeaters.
 
-## De 3 soorten node {#roles}
+## De soorten nodes {#roles}
 
-Je kiest wat voor node het wordt wanneer je de firmware erop zet. Je eerste node is een companion.
+Welke soort node het wordt, kies je als je MeshCore erop zet. Je eerste node is een companion. Naast de 3 hieronder is er een sensornode, die dingen meet: zie [waar mensen het voor gebruiken](#uses).
 
 **Companion.** Je eigen radio. Hij maakt via Bluetooth of USB een koppeling met
 de MeshCore-app op je telefoon of laptop. Sommige hebben een eigen scherm en
@@ -99,21 +99,26 @@ Valt de route weg, dan doet de app opnieuw een flood. Elke richting heeft een
 eigen route, dus je berichten en de antwoorden kunnen via verschillende
 repeaters gaan.
 
-De ontvanger bevestigt elk direct bericht. Bij een eerste bericht reist de
-bevestiging mee met de route en gaat ze als flood terug. Daarna volgt ze de
-route terug. Je app zet een bericht pas op aangekomen als de bevestiging
-bij jou binnenkomt. De ander kan het dus al gelezen hebben terwijl je app nog wacht.
-In dat geval is de bevestiging verloren gegaan, of was het signaal terug te zwak.
-
-Adverts spelen geen rol bij de routering. Repeaters geven floods door en volgen routes
-zonder ook maar één advert te hebben gehoord. Een advert, of een QR-code, zet je alleen
-in iemands contacten. Die persoon heeft je publieke sleutel nodig om je een direct bericht te sturen.
+De ontvanger bevestigt elk direct bericht, en je app markeert het dan als aangekomen. Soms raakt alleen de bevestiging op de terugweg kwijt. De ander heeft je bericht dan gelezen, terwijl je app nog wacht.
 
 Berichten in een kanaal zijn niet aan één adres gericht, dus ze gaan altijd als flood.
 Niemand bevestigt ze: je ziet niet wie er een ontving, en een node buiten bereik mist
 het voorgoed. Alleen een [room server](#roles) bewaart berichten voor later.
 
-Repeaters onthouden wat ze kort geleden hebben doorgegeven. Komt een kopie via een andere route nog eens binnen, dan gooien ze die weg. Een bericht kan via maximaal 64 repeaters gaan, of 32 als de preset ID's van 2 bytes gebruikt.
+Repeaters onthouden wat ze kort geleden hebben doorgegeven. Komt een kopie via een andere route nog eens binnen, dan gooien ze die weg.
+Een bericht kan via maximaal 64 repeaters gaan, of 32 als de preset ID's van 2 bytes gebruikt.
+
+## Hoe ver een bericht komt {#reach}
+
+Observers zijn nodes die doorgeven wat ze horen aan [meshcore-analyzer.eu](https://meshcore-analyzer.eu/). Aan hun meldingen zie je hoe ver berichten in de praktijk komen. Deze cijfers zijn van 25 december 2026.
+
+De observers hoorden in 24 uur ongeveer 590.000 verschillende pakketten, uit 38 landen. Alleen al in het kanaal Public schreven mensen in de week ervoor 7.500 tot 9.500 berichten per dag.
+
+De meeste verbindingen zijn kort. Meer dan de helft van de verbindingen tussen 2 nodes is korter dan 20 km, en 9 van de 10 zijn korter dan 100 km. De langste verbinding vanuit Nederland die in beide richtingen werkt, is 149 km en loopt tot in Duitsland.
+
+De meeste pakketten komen na een paar hops aan. Een hop is één stap van de ene repeater naar de volgende. De helft van alle adverts komt binnen 4 hops aan, en 9 van de 10 binnen 8.
+
+Je bereikt dus je stad en je regio, en soms het buurland. Met de andere kant van Europa praat je niet, en dat is met opzet: [regio's](/guides/settings/) houden berichten lokaal, zodat er zendtijd overblijft voor de mensen in de buurt.
 
 ## Versleuteling en privacy {#encryption}
 
@@ -141,13 +146,7 @@ niet meer zegt dan je wilt.
 
 ## De 868 MHz-band in Europa {#band}
 
-In Europa gebruikt MeshCore een klein deel van de 868 MHz-band. Die band mag
-iedereen zonder vergunning gebruiken. De Europese radiopreset, EU/UK (Narrow),
-zit op 869.618 MHz met een kanaal van 62.5 kHz. Dat valt binnen de subband
-869.40-869.65 MHz, die tot 500 mW e.r.p. toestaat. Een apparaat mag daar
-hooguit 10% van de tijd zenden. Het
-[juridische deel van de repeatergids](/repeater-guide/#legal) geeft de details
-en de limieten per land.
+In Europa gebruikt MeshCore een klein deel van de 868 MHz-band dat iedereen zonder vergunning mag gebruiken. Een *preset* is een kant-en-klare set radiowaarden. De Europese, EU/UK (Narrow), gebruikt 869.618 MHz met een kanaal van 62.5 kHz. Dat ligt in de subband 869.40-869.65 MHz, waar je tot 500 mW e.r.p. mag zenden. Een apparaat mag daar hooguit 10% van de tijd zenden. In het [juridische deel van de repeatergids](/repeater-guide/#legal) staan de details en de limieten per land.
 
 Iedereen in een gebied gebruikt dezelfde preset, anders horen de radio's
 elkaar niet. Sommige landen en regio's gebruiken een variant: je
@@ -206,12 +205,3 @@ Sommige overheden bouwen of testen een back-up op basis van MeshCore. We hebben 
   Ze zetten eerst spraakradio in en MeshCore als tweede laag voor tekst.
 
 Of de mesh bij jou in de buurt werkt in een noodsituatie, weet niemand.
-
-## Waar de gegevens vandaan komen {#data}
-
-De zoekfunctie op de pagina [lokale groepen](/community/) zoekt plaatsen op in een kopie van
-de gratis lijsten met plaatsen en postcodes van [GeoNames](https://www.geonames.org/),
-met de licentie
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Die kopie staat op
-deze site. Je zoekopdracht blijft altijd op je eigen apparaat, en er gaat geen verzoek naar
-GeoNames.

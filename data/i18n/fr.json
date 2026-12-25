@@ -647,6 +647,12 @@
     "_seeded": "2026-10-21",
     "_source": "2890ece6"
   },
+  "home_live_nodes": {
+    "value": "nœuds entendus ces 7 derniers jours",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "0e5d5395"
+  },
   "home_live_source": {
     "value": "Chiffres de meshcore-analyzer.eu",
     "_ai": true,
@@ -3671,6 +3677,12 @@
     "_seeded": "2026-12-18",
     "_source": "6931289c"
   },
+  "project.meshcore-crypto-guide.desc": {
+    "value": "Comment MeshCore chiffre les messages privés, les canaux et les connexions aux répéteurs, pour ceux qui créent des outils : la structure des paquets, les clés et des exemples en Python. Écrit en janvier 2026 pour le micrologiciel de l'époque, donc vérifie les détails dans le code source actuel.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "183be08c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Un catalogue de l'écosystème MeshCore : réseaux régionaux avec leurs réglages radio, appareils, versions du micrologiciel et logiciels. On y trouve aussi des boîtiers imprimables en 3D et une liste de commandes de répéteur.",
     "_ai": true,
@@ -5112,10 +5124,10 @@
     "_source": "fc015cac"
   },
   "cmd_erase_desc": {
-    "value": "Efface le système de fichiers du nœud, y compris ses réglages et son identité, depuis la console série uniquement. Utilise-la pour une remise à zéro d'usine, car tu ne peux pas l'annuler.",
+    "value": "Efface le stockage du nœud, y compris ses réglages et son identité. Cela ne marche que par USB. Utilise-la pour une remise à zéro d'usine, car tu ne peux pas l'annuler.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25",
+    "_source": "12a7bc44"
   },
   "cmd_room_post_desc": {
     "value": "Publie un message dans le salon au nom du serveur de salon lui-même. Tout le monde dans le salon le reçoit comme n'importe quelle autre publication.",
@@ -7926,10 +7938,10 @@
     "_source": "e8dc9deb"
   },
   "booklet_a_cost": {
-    "value": "Pour commencer, il te faut seulement un companion (le nom que MeshCore donne au rôle de la radio côté réception). Tu en trouves dès 15 euros, et un bon modèle coûte en général environ 40. Il n'y a aucun frais courant comme un abonnement, et tu n'as pas besoin de t'inscrire.",
+    "value": "Pour démarrer, il te suffit d'un companion : la petite radio avec laquelle tu envoies tes messages. Tu en trouves à partir de 15 euros, et un bon coûte 25 à 60. Il n'y a pas de frais récurrents comme un abonnement, et tu n'as pas besoin de t'enregistrer.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25",
+    "_source": "6b495f26"
   },
   "booklet_q_join": {
     "value": "Comment je participe ?",
@@ -8052,10 +8064,10 @@
     "_source": "6e8065fb"
   },
   "booklet_about": {
-    "value": "meshcore-info.eu présente MeshCore pour l'Europe, en 33 langues : les réglages, guides et outils que partagent les maillages locaux. Des bénévoles font vivre le site, et toute aide est la bienvenue.",
+    "value": "meshcore-info.eu explique MeshCore pour l'Europe, en 34 langues : les réglages, les guides et les outils que les maillages locaux partagent. Des bénévoles font vivre le site, et toute aide est la bienvenue.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25",
+    "_source": "045421f9"
   },
   "meetings_strip_title": {
     "value": "8 prochaines semaines",
@@ -8243,6 +8255,12 @@
     "_seeded": "2026-11-04",
     "_source": "8406d032"
   },
+  "meetings_all_count": {
+    "value": "Les {n} rencontres",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "b3506401"
+  },
   "meetings_next": {
     "value": "Prochaine rencontre",
     "_ai": true,
@@ -8388,10 +8406,22 @@
     "_source": "65a782e4"
   },
   "meetings_add_open": {
-    "value": "Tout le monde peut participer à cette rencontre, sans invitation.",
+    "value": "Tout le monde peut venir à cette rencontre, sans invitation. S'inscrire d'abord reste possible.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25",
+    "_source": "7b3e4133"
+  },
+  "meetings_add_signup": {
+    "value": "Page d'inscription, si les gens doivent d'abord s'inscrire",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "bac7994f"
+  },
+  "meetings_signup": {
+    "value": "Inscription d'abord",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "ecf5bcda"
   },
   "meetings_add_open_form": {
     "value": "Ouvrir le formulaire sur GitHub",
@@ -8434,6 +8464,12 @@
     "_ai": true,
     "_seeded": "2026-11-04",
     "_source": "6d65a445"
+  },
+  "meetings_add_need_signup": {
+    "value": "Ajoute le lien complet vers la page d'inscription, en commençant par https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "5df0395c"
   },
   "meetings_add_need_open": {
     "value": "Nous listons seulement les rencontres ouvertes à tous.",
@@ -8634,10 +8670,16 @@
     "_source": "e6c93768"
   },
   "home_near_settings_lead": {
-    "value": "Chaque zone ci-dessous a ses propres réglages radio. Choisis la tienne.",
+    "value": "Chaque zone a ses propres réglages radio. Choisis les tiens.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25",
+    "_source": "18bd5f86"
+  },
+  "home_near_meetings_count": {
+    "value": "{n} prévues",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "cca28cca"
   },
   "home_near_settings_all": {
     "value": "Réglages recommandés",

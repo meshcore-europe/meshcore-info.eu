@@ -6,21 +6,14 @@ description: Skonfiguruj przekaźnik, room server albo czujnik MeshCore przez US
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'c33167ce'
-  seeded: '2026-10-31'
+  source_hash: '6f9b21c4'
+  seeded: '2026-12-25'
   fields: {title: '4e3c41fa', lead: 'f0d52063', description: '5d53ba06'}
-  sections: ['c33167ce']
-  blocks: ['13e02e98', '81b697e3']
+  sections: ['6f9b21c4']
+  blocks: ['dc8e6e10', '81b697e3']
 ---
 
-Przekaźnik (przekazuje wiadomości dalej), room server (przechowuje posty grupy)
-ani czujnik (wysyła odczyty) nie mają aplikacji. Konfigurujesz je więc, wpisując
-polecenia przez USB. Podłącz węzeł do komputera i otwórz tę stronę na komputerze
-w Chrome, Edge lub Operze. Potem wybierz port swojego węzła. Konsola najpierw
-wysyła `get role` i `ver`, żeby rozpoznać twój węzeł. Oba polecenia tylko
-odczytują dane. Potem konsola pokazuje, co odpowiada twój węzeł. Wpisz polecenie,
-na przykład `get name`, i naciśnij Enter. Podczas pisania konsola podpowiada
-polecenia, które rozumie twój węzeł. Klawisz Tab wstawia pierwszą podpowiedź.
+Przekaźnik przekazuje wiadomości dalej, room server przechowuje wpisy grupy, a czujnik zgłasza odczyty. Nie mają aplikacji, więc konfigurujesz je, wpisując polecenia przez USB. Podłącz węzeł do komputera, otwórz tę stronę w przeglądarce Chrome, Edge lub Opera na komputerze i wybierz port swojego węzła. Konsola najpierw wysyła `get role` i `ver`, żeby wiedzieć, czym jest twój węzeł. Oba tylko odczytują. Potem pokazuje, co mówi twój węzeł; wpisz polecenie, na przykład `get name`, i naciśnij Enter. Podczas pisania podpowiada polecenia, które twój węzeł rozumie, a Tab wstawia pierwsze z nich.
 
 Companion, czyli węzeł, z którego wysyłasz wiadomości, łączy się natomiast przez USB z aplikacją. Jego wiersz poleceń znajdziesz w
 aplikacji MeshCore w wersji 1.50 lub nowszej.

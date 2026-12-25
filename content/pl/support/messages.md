@@ -5,11 +5,11 @@ description: Wiadomości w MeshCore nie docierają? Sprawdź kontakty po obu str
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b9c60bca'
-  seeded: '2026-12-12'
+  source_hash: '8c894a90'
+  seeded: '2026-12-25'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '9557c96c', 'bf9df677']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', '5e02c996', '2aac749f', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', 'f9cb8da3', '3526eddc', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 Ta strona opisuje firmware MeshCore 1.19.0. Najpierw sprawdź, czy twój węzeł
@@ -46,17 +46,9 @@ przez flood i znajdzie nową trasę.
 
 ## Wiadomość na kanale nie dociera {#channel}
 
-**Używacie tego samego kanału.** Kanał to nazwa i klucz. W kanale z hashtagiem,
-takim jak `#nl`, klucz wynika z nazwy. Ta sama nazwa daje więc ten sam kanał.
-Sprawdź pisownię razem z `#`. W kanale prywatnym oboje potrzebujecie tego
-samego klucza. Na stronie [Znajdź kanały](/guides/channels/) zobaczysz kanały
-słyszane w twoim kraju razem z ich kluczami.
+**Sprawdź, czy kanał jest ten sam na obu węzłach.** Kanał to nazwa i klucz. W przypadku kanału z hasztagiem, takiego jak `#nl`, klucz powstaje z nazwy, więc ta sama nazwa daje ten sam kanał. Sprawdź pisownię, razem z `#`. W przypadku kanału prywatnego każda z dwóch osób potrzebuje tego samego klucza. [Znajdź kanały](/guides/channels/) pokazuje kanały słyszane w twoim kraju, razem z kluczami.
 
-**Przekaźniki w twojej okolicy obsługują region kanału.** Wiadomość na kanale
-zawsze idzie przez flood. Jeśli jest oznaczona regionem, przekaźnik, który nie
-obsługuje tego regionu, nie przesyła jej dalej, tak jak przy pierwszej
-wiadomości prywatnej powyżej. Bez regionu wiadomość przechodzi, chyba że
-przekaźnik takie blokuje.
+**Sprawdź region kanału.** Wiadomość na kanale zawsze idzie jako flood. Gdy niesie region, przekaźnik, który nie ma tego regionu, nie przekazuje jej dalej, tak jak w przypadku pierwszej wiadomości prywatnej powyżej. Bez regionu przechodzi, chyba że przekaźnik blokuje takie wiadomości.
 
 ## Twoja wiadomość nie wychodzi {#reach}
 
@@ -81,15 +73,9 @@ sprzedawane jako 868 MHz, które są zrobione na 915 MHz. Zajrzyj do
 [Prześledź trasę](/support/reach-repeater/#ping), żeby zobaczyć, który skok
 jest słaby.
 
-**Twoje wiadomości nie mają regionu.** Nowy companion nie ma ustawionego
-regionu. W wielu okolicach przekaźniki odrzucają wiadomość bez regionu od razu
-albo po określonej liczbie skoków. Twój węzeł nie filtruje odbieranych
-wiadomości według regionu, więc nadal czytasz innych. Zapytaj swoją
-[lokalną grupę](/community/), jaki region ustawić.
+**Sprawdź, czy twoje wiadomości niosą region.** Nowy companion nie ma ustawionego regionu. W wielu okolicach przekaźniki odrzucają wiadomość bez regionu, od razu albo po kilku skokach. Twój węzeł nie filtruje według regionu tego, co odbiera, więc nadal czytasz innych. Zapytaj swoją [lokalną grupę](/community/), jaki region ustawić.
 
-**Ustawiłeś dłuższe hashe ścieżki.** Przekaźniki z firmware 1.13 lub starszym
-odrzucają wiadomości z hashem ścieżki o długości 2 lub 3 bajtów. Przywróć
-1 bajt w eksperymentalnych ustawieniach aplikacji i wyślij jeszcze raz.
+**Sprawdź rozmiar hasha ścieżki.** Przekaźniki z firmware 1.13 lub starszym odrzucają wiadomości z hashem ścieżki o długości 2 lub 3 bajtów. Ustaw go z powrotem na 1 bajt w ustawieniach eksperymentalnych aplikacji i wyślij ponownie.
 
 **Aplikacja pokazuje 10 dBm na Heltec V4.** To prawidłowa wartość, więc jej nie
 zwiększaj: wzmacniacz na płytce podnosi ją do około 22 dBm.

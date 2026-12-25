@@ -5,11 +5,11 @@ description: 'En MeshCore-repeater på dit tag eller din mast: hvad den kræver 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2a5cc073'
-  seeded: '2026-12-12'
+  source_hash: 'd74effb6'
+  seeded: '2026-12-25'
   fields: {title: 'c48c0c90', lead: '5c09c7aa', description: 'c5fccc6f'}
-  sections: ['f29b106e', 'ab54b994', '5c95379c', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
-  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', '807f329f', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
+  sections: ['f29b106e', 'ab54b994', 'c8ea6547', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
+  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', 'afed1ca8', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
 ---
 
 En repeater er en lille radio, der sender korte tekstbeskeder videre for folk
@@ -38,11 +38,7 @@ bore eller ændre bygningen på anden måde, kræver det først dit skriftlige s
 Opsætteren beder dig om at stille pladsen gratis til rådighed. Repeateren forbliver opsætterens: de
 betaler for den, sætter den op og vedligeholder den. Du skal ikke vedligeholde noget.
 
-Om den bruger din strøm, afhænger af, hvordan den er bygget. Udendørs kan en
-repeater køre på sit eget batteri og et lille solpanel, og så går der ikke noget
-kabel ind i bygningen. Den kan også køre på et kabel, så spørg, om denne skal
-bruge en stikkontakt. Den skal ikke bruge WiFi eller internet for at sende beskeder
-videre, og kassen filmer og optager ikke.
+Om den bruger din strøm, afhænger af, hvordan den er bygget. Udendørs kan en repeater køre på sit eget batteri og et lille solpanel, og så går der intet kabel ind i bygningen. Den kan også få strøm fra et kabel, så spørg, om netop denne har brug for en stikkontakt. At sende beskeder videre kræver hverken Wi-Fi eller internet, og kassen filmer ikke og optager ikke.
 
 Du får dog besøg en gang imellem. Opsætteren kommer tilbage for at
 vedligeholde den, fx for at skifte batteriet. Aftal, hvor mange dage i forvejen

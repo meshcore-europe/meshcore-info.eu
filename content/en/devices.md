@@ -6,15 +6,19 @@ description: "LoRa devices that run MeshCore in Europe: companions, repeaters an
 eyebrow: "868 MHz · MeshCore 1.19.0"
 ---
 
-Pick a board here, then [Get started](/get-started/) shows how to flash it and pair the
-app. For your first node, pick a **companion** with a built-in battery. You carry
-it and message from the app on your phone or laptop, over Bluetooth or USB.
-Some have their own screen and keyboard and work on their own. For a
-**repeater** (a node that passes messages on, mostly on solar power), pick a
-low-power board with the nRF52840 processor. A **room server** stores
-messages so people can read them later. Get the 868 MHz version, and attach
-the antenna before you switch it on. The [antenna guide](/guides/antenna/)
-covers which antenna, connector and cable a node needs.
+For your first node, pick a **companion** with a built-in battery, in the
+868 MHz version. [Get started](/get-started/) then takes you from the box to
+your first message.
+
+- **Companion:** the node you carry and message from, with the app on your
+  phone or laptop. Some have their own screen and keyboard and work on their own.
+- **Repeater:** a node that passes messages on, mostly on solar power. Pick a
+  low-power board with the nRF52840 processor.
+- **Room server:** a node that stores messages, so people can read them later.
+
+Attach the antenna before you switch a node on. The
+[antenna guide](/guides/antenna/) covers which antenna, connector and cable it
+needs.
 
 Every board below has an official MeshCore build for each role it shows.
 Each card links to the maker's specifications and shows the date we last checked them.

@@ -6,11 +6,11 @@ description: MeshCore-förinställningen för radio per område i Europa, dess r
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7fbb62e6'
-  seeded: '2026-12-18'
+  source_hash: 'f36679de'
+  seeded: '2026-12-25'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', '415afa89', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['c2f5f2aa', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '6b30cb6e', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Varje område nedan använder sin egen radioförinställning eller ändrar några av MeshCores
@@ -20,6 +20,8 @@ den nod du skickar meddelanden från. Du parkopplar den med din telefon eller b�
 Bluetooth eller USB, eller så har den en egen skärm.
 
 [Repeaterguiden](/repeater-guide/#config) visar hur du når kommandoraden på din repeater. På den här webbplatsen skriver du själv kommandon i [seriekonsolen](/firmware/console/). Under varje område kan du också skicka dess inställningar via USB och se de [lagliga gränserna](/repeater-guide/#legal) på 868 MHz.
+
+**Har du bara en companion?** Då behöver du 2 saker från den här sidan: förinställningen för ditt område, och dess region om det använder en. Resten är för den som driver en repeater.
 
 ## Håll nere trafiken {#traffic}
 

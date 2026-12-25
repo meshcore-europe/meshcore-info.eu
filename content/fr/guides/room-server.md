@@ -5,11 +5,11 @@ description: 'Installe un room server MeshCore : flashe-le, règle son prérégl
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e6b089dc'
-  seeded: '2026-12-12'
+  source_hash: '1a336daa'
+  seeded: '2026-12-25'
   fields: {title: 'f009824a', lead: 'fee6ea65', description: '64bad31d'}
-  sections: ['e445de0c', 'd5a2ba81', 'a2cac539', 'd9f101ec', 'a7e43b6c', '90136e6c']
-  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '7e664843', '8d420aad', '5af18a4f', 'e0312c5c', 'ed7ec5eb', 'ab1e7d03', 'adc42fbc', 'e239d5d7', '3ecc7110', '99c60406', '65274640', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
+  sections: ['e445de0c', '7d2b6306', 'a2cac539', '78f9240f', 'a7e43b6c', '90136e6c']
+  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '1a58570e', '8d420aad', '5af18a4f', 'e0312c5c', 'ed7ec5eb', 'e8cd46fa', 'adc42fbc', 'e239d5d7', '3ecc7110', '99c60406', '65274640', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
 ---
 
 Cette page suit le micrologiciel MeshCore 1.19.0.
@@ -21,11 +21,9 @@ et ses comptes rendus de réunion.
 
 ## À savoir d'abord {#limits}
 
-- **Il garde les messages en mémoire seulement.** Un redémarrage ou une coupure
-  de courant les efface. Branche-le sur une alimentation stable.
-- **Il ne relaie pas.** Pour ça, installe un [répéteur](/repeater-guide/) sur
-  une carte séparée.
-- **Un message contient au plus 151 octets**, un peu moins qu'un SMS.
+- **Il ne garde les messages qu'en mémoire.** Un redémarrage ou une coupure de courant les efface. Donne-lui une alimentation stable.
+- **Il ne relaie pas par défaut.** Pour cela, mets un [répéteur](/repeater-guide/) sur une carte à part.
+- **Un message contient jusqu'à 151 octets**, un peu moins qu'un message texte.
 
 ## 1. Le flasher {#flash}
 
@@ -39,8 +37,7 @@ Raspberry Pi Pico W, une petite carte à microcontrôleur.
 
 ## 2. Le configurer en USB {#setup}
 
-Laisse la carte branchée au câble USB. Ouvre la [console série](/firmware/console/)
-dans Chrome ou Edge et tape ces commandes :
+Laisse la carte sur le câble USB. Ouvre la [console série](/firmware/console/) dans Chrome, Edge ou Opera, et tape ces commandes :
 
 | Quoi | Commande |
 | --- | --- |

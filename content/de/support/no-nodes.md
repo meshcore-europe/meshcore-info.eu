@@ -5,16 +5,16 @@ description: MeshCore zeigt keine Knoten oder Kontakte? Prüf das Funk-Preset, s
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'df4a3078'
-  seeded: '2026-12-12'
+  source_hash: '269e2e62'
+  seeded: '2026-12-25'
   fields: {title: 'f2065b3e', lead: 'c6cf143e', description: '9a6d88cf'}
-  sections: ['83a99ea7', 'b9e83500', '6685312e', 'e5022857', '6c90aa03', 'eb515a45']
-  blocks: ['83a99ea7', 'b94e1928', '581cdc25', 'b48d4393', 'ffb1cdc7', '2b8e3c89', '2290e84b', 'b762c6c1', '51486804', 'c545c4d1', '13154768', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
+  sections: ['83a99ea7', 'c9471222', '2697fe93', 'e7d1fd3c', '0e4e6163', 'eb515a45']
+  blocks: ['83a99ea7', '55d07a06', '581cdc25', 'b48d4393', '7b901d1b', '2b8e3c89', '7b43ed6d', 'cdf7970e', '51486804', 'c545c4d1', 'd8fb9e38', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
 ---
 
 Diese Seite bezieht sich auf die MeshCore-Firmware 1.19.0.
 
-## 1. Dein Preset passt zu deiner Gegend {#preset}
+## 1. Prüfe dein Preset {#preset}
 
 Zwei Knoten hören einander nur, wenn sie dieselbe Frequenz, Bandbreite,
 denselben Spreading Factor und dieselbe Coding Rate nutzen. Zusammen bilden sie das Funk-Preset.
@@ -24,18 +24,16 @@ Schau in den [Einstellungen für deine Gegend](/guides/settings/) nach, welches 
 und stell in der App dasselbe ein. Der Name des Presets reicht nicht: Prüf die
 4 Werte.
 
-## 2. Du hast ein Advert gesendet {#advert}
+## 2. Sende einen Advert {#advert}
 
 Mit einem Advert teilt ein Knoten dem Mesh seinen Namen und Schlüssel mit. Ein Companion,
 also der Knoten, von dem aus du Nachrichten schreibst, sendet nur eins, wenn du in der App auf den Advert-Button tippst.
 Wähl das Flood-Advert: Repeater geben es weiter. So erfahren auch weiter entfernte Knoten von dir,
 und ihre Antworten kommen bei dir an.
 
-Repeater senden von sich aus ein Flood-Advert, standardmäßig aber nur alle 47 Stunden.
-Ein ruhiges Mesh kann nach deinem Einstieg einen Tag lang leer wirken. Willst du einen Repeater früher sehen,
-bitte seinen Betreiber oder deine [lokale Gruppe](/community/), ein Advert zu senden.
+Repeater senden von sich aus einen Flood-Advert, aber standardmäßig nur alle 47 Stunden, und manche Besitzer schalten das ab. Deine Liste kann 2 Tage leer bleiben, nachdem du dazugekommen bist. Um einen Repeater früher zu sehen, bitte seinen Besitzer oder deine [lokale Gruppe](/community/), einen Advert zu senden.
 
-## 3. Ein Repeater ist in Reichweite {#reach}
+## 3. Finde einen Repeater in Reichweite {#reach}
 
 Dein Companion gibt keine Nachrichten weiter. Ohne Repeater in Reichweite hörst du
 nur die Funkgeräte in deiner Nähe. Drinnen verringern Wände die Reichweite.
@@ -46,7 +44,7 @@ nur die Funkgeräte in deiner Nähe. Drinnen verringern Wände die Reichweite.
 - Prüf, ob die Antenne festgeschraubt ist. Ein Funkgerät, das ohne Antenne sendet, kann
   kaputtgehen.
 
-## 4. Die App fügt neue Kontakte hinzu {#auto-add}
+## 4. Lass die App neue Kontakte hinzufügen {#auto-add}
 
 In der App gibt es eine Einstellung, die neue Kontakte automatisch hinzufügt. Ist sie aus,
 landen Knoten, die du hörst, nicht in deiner Liste. Außerdem fügt die App nur Knoten innerhalb ihres Hop-Limits hinzu.

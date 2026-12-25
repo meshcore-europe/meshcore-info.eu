@@ -5,11 +5,11 @@ description: 'Przygotuj MeshCore na długą awarię prądu: naładuj i przetestu
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd4600a45'
-  seeded: '2026-12-18'
+  source_hash: '4d7e9406'
+  seeded: '2026-12-25'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
+  sections: ['1aeff80d', 'c0199dfb', 'c0c904d3', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', '34a375cc', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 Companion i przekaźnik na baterii dalej przekazują wiadomości, gdy znikną
@@ -48,13 +48,9 @@ To zależy od przekaźników wokół ciebie, ich baterii i ruchu w sieci.
 Przekaźnik przekazuje dalej wiadomości od wszystkich. Zasilany z sieci
 przestaje działać, gdy zabraknie prądu. Aby działał dalej:
 
-- **Podłącz baterię.** Zaplanuj co najmniej 5 do 7 dni bez słońca. W
-  [poradniku o przekaźnikach](/repeater-guide/#power) przeczytasz, jak
-  zmierzyć pobór prądu i dobrać baterię oraz panel.
-- **Włącz oszczędzanie energii.** Po poleceniu `powersaving on` przekaźnik
-  śpi między pakietami.
-- **Zadbaj o zegar.** Przekaźnik bez modułu zegara traci czas przy każdej
-  awarii prądu. Poleceniem `clock sync` z telefonu ustawisz go ponownie.
+- **Daj mu baterię.** Licz co najmniej 5 do 7 dni bez słońca. [Przewodnik po przekaźnikach](/repeater-guide/#power) pokazuje, jak zmierzyć pobór prądu i dobrać baterię oraz panel.
+- **Włącz oszczędzanie energii.** `powersaving on` pozwala przekaźnikowi spać między pakietami.
+- **Pilnuj zegara.** Przekaźnik bez modułu zegara traci czas przy każdej przerwie w zasilaniu. `clock sync` z telefonu ustawia go ponownie.
 
 ## Gdy nie ma prądu {#during}
 

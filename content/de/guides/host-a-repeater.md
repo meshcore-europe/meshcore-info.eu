@@ -5,11 +5,11 @@ description: 'Ein MeshCore-Repeater auf deinem Dach oder Mast: was er von deinem
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2a5cc073'
-  seeded: '2026-12-12'
+  source_hash: 'd74effb6'
+  seeded: '2026-12-25'
   fields: {title: 'c48c0c90', lead: '5c09c7aa', description: 'c5fccc6f'}
-  sections: ['f29b106e', 'ab54b994', '5c95379c', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
-  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', '807f329f', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
+  sections: ['f29b106e', 'ab54b994', 'c8ea6547', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
+  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', 'afed1ca8', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
 ---
 
 Ein Repeater ist ein kleines Funkgerät. Es gibt über [MeshCore](/about/) kurze Textnachrichten
@@ -42,11 +42,7 @@ Der Erbauer bittet dich um den Platz, und zwar kostenlos. Der Repeater bleibt
 sein Eigentum: Er bezahlt ihn, baut ihn auf und wartet ihn. Um die Wartung
 musst du dich nicht kümmern.
 
-Ob er deinen Strom nutzt, hängt von der Bauweise ab. Draußen kann ein Repeater
-mit eigenem Akku und einem kleinen Solarpanel laufen. Dann führt kein Kabel ins
-Gebäude. Er kann auch über ein Kabel laufen, also frag, ob dieser eine Steckdose
-braucht. Zum Weitergeben von Nachrichten braucht er weder WLAN noch Internet.
-Das Gehäuse filmt nicht und nimmt nichts auf.
+Ob er deinen Strom braucht, hängt davon ab, wie er gebaut ist. Draußen kann ein Repeater mit eigenem Akku und einem kleinen Solarpanel laufen, und dann führt kein Kabel ins Gebäude. Er kann auch Strom über ein Kabel bekommen, also frag, ob dieser eine Steckdose braucht. Das Weitergeben von Nachrichten braucht kein Wi-Fi oder Internet, und der Kasten filmt nicht und nimmt nichts auf.
 
 Ab und zu bekommst du allerdings Besuch. Der Erbauer kommt zur Wartung vorbei,
 etwa für einen neuen Akku. Vereinbare mit ihm, wie viele Tage vorher er um Zugang bittet

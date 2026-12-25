@@ -5,11 +5,11 @@ description: 'Připrav MeshCore na dlouhý výpadek proudu: nabij a otestuj svů
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd4600a45'
-  seeded: '2026-12-18'
+  source_hash: '4d7e9406'
+  seeded: '2026-12-25'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
+  sections: ['1aeff80d', 'c0199dfb', 'c0c904d3', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', '34a375cc', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 Companion a repeater na baterii předávají zprávy dál, i když chybí proud a
@@ -48,14 +48,9 @@ tebe, na jejich bateriích a na provozu.
 Repeater předává zprávy dál pro všechny. Když běží ze sítě, vypne se
 zároveň s proudem. Aby fungoval dál:
 
-- **Dej mu baterii.** Počítej aspoň s 5 až 7 dny bez slunce. V
-  [návodu k repeateru](/repeater-guide/#power) najdeš, jak změřit odběr a
-  jak dimenzovat baterii a panel.
-- **Zapni úsporný režim.** Příkazem `powersaving on` necháš repeater mezi
-  pakety spát.
-- **Zajisti, aby hodiny vydržely.** Repeater bez modulu hodin ztratí
-  nastavený čas při každém výpadku proudu. Příkazem `clock sync` z telefonu
-  ho nastavíš znovu.
+- **Dej mu baterii.** Počítej s nejméně 5 až 7 dny bez slunce. [Průvodce repeaterem](/repeater-guide/#power) ukazuje, jak změřit odběr a jak velkou baterii a panel zvolit.
+- **Zapni úsporu energie.** `powersaving on` nechá repeater mezi pakety spát.
+- **Udržuj správný čas.** Repeater bez hodinového modulu ztratí čas při každém výpadku proudu. `clock sync` z telefonu ho nastaví znovu.
 
 ## Během výpadku {#during}
 

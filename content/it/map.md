@@ -6,18 +6,14 @@ description: 'Mappe MeshCore in tempo reale, mappe di copertura e analizzatori d
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6063c41f'
-  seeded: '2026-12-12'
+  source_hash: 'e0c67ce5'
+  seeded: '2026-12-25'
   fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
-  sections: ['6063c41f']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
+  sections: ['e0c67ce5']
+  blocks: ['e867bc5e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
-Un nodo compare su queste mappe quando il suo proprietario lo pubblica, oppure
-quando lo sente un *observer*: un nodo che inoltra via MQTT ciò che riceve. Per
-questo nessuna mappa è completa. Gli analizzatori mostrano il traffico che
-ricevono i loro observer: pacchetti, rotte e attività dei canali. I messaggi
-diretti restano cifrati, quindi nessun analizzatore ne mostra il contenuto.
+Un nodo compare su queste mappe quando il proprietario lo pubblica, o quando lo sente un *observer*: un nodo che riferisce via internet ciò che sente. Quindi nessuna mappa è completa. Gli analizzatori mostrano il traffico che i loro observer ricevono: pacchetti, percorsi e attività dei canali. I messaggi diretti restano cifrati, quindi nessun analizzatore mostra cosa dicono.
 
 Un nodo si trova sulla mappa dove l'ha messo il suo proprietario. Questa
 posizione può essere sbagliata o non aggiornata. Un messaggio flood segue più

@@ -8,17 +8,17 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e4e0e0b8'
+  source_hash: '33e23dbb'
   seeded: '2026-12-25'
   fields: {title: '1305821e', lead: '36919c1d', description: '65340232'}
-  sections: ['e3b0c442', 'f957f451', '8fecb0a2', 'a3664b44', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
-  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', 'd07f399c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
+  sections: ['e3b0c442', 'f957f451', '8fecb0a2', '4a5c9169', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
+  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', '7b037f6c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
 ---
 
 ## Posters {#posters}
 
 Twee A4-posters voor een prikbord, een clubhuis of een etalage. Beide
-printen op een printer thuis met weinig inkt, en beide hebben een leeg vak
+print je thuis met weinig inkt, en beide hebben een leeg vak
 voor hoe mensen je lokale groep bereiken.
 
 - [![Een poster met de stad van bovenaf, de naam MeshCore, een QR-code en een leeg vak voor je groep](/media/poster/meshcore-info-poster-a-thumb.webp) Poster met de stad (pdf, A4)](/media/poster/meshcore-info-poster-a-en.pdf)
@@ -46,17 +46,17 @@ Neem deze tekst over in een clubblad, een nieuwsbrief of de lokale krant.
 Vul de delen tussen haken in, kort hem in als dat nodig is, en noem
 meshcore-info.eu als bron.
 
-> **Berichten via de radio, zonder internet**
+> **Berichten via radio, zonder internet**
 >
 > In [jouw plaats] sturen mensen elkaar tekstberichten met kleine radio's,
-> zonder internet of abonnement. Het netwerk heet MeshCore. Elke radio
-> geeft een bericht door aan de volgende, van dak naar dak, zodat het vele
-> kilometers kan reizen. Veel van deze radio's draaien op zonnepanelen en
+> zonder internet of abonnement. Het netwerk heet MeshCore.
+> Elke radio geeft een bericht door aan de volgende, van dak tot dak, zodat het
+> vele kilometers ver kan komen. Veel van deze radio's draaien op zonnepanelen en
 > accu's, zodat het netwerk kan blijven werken als het mobiele netwerk
-> uitvalt. Iedereen kan meedoen met een kleine radio van zo'n 15 tot 40
-> euro en een gratis app op de telefoon. [Naam van je groep] helpt je op
-> weg en komt samen [wanneer en waar]. Meer over MeshCore, in 34 talen,
-> staat op meshcore-info.eu.
+> uitvalt. Iedereen kan meedoen met een kleine radio, vanaf 15 euro, en een
+> gratis app op de telefoon. [Naam van je groep] helpt je op weg en
+> komt bijeen [wanneer en waar]. Meer over MeshCore, in 34 talen, staat op
+> meshcore-info.eu.
 
 ## Kleurplaten {#colouring}
 

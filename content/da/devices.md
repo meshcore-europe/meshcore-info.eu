@@ -7,14 +7,20 @@ eyebrow: 868 MHz · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac192638'
-  seeded: '2026-12-12'
+  source_hash: '0adeb699'
+  seeded: '2026-12-25'
   fields: {title: '4ba5121d', lead: '21a9f471', description: 'fb70b834', eyebrow: '90002d20'}
-  sections: ['ac192638']
-  blocks: ['71f8d339', '6e023204', 'c12b3629']
+  sections: ['0adeb699']
+  blocks: ['240bb2bc', 'e919a4b2', 'c7fc15a2', '6e023204', 'c12b3629']
 ---
 
-Vælg et board her. Derefter viser [Kom i gang](/get-started/), hvordan du flasher det og parrer appen. Til din første node skal du vælge en **companion** med indbygget batteri. Du bærer den med dig og skriver beskeder fra appen på din telefon eller laptop, via Bluetooth eller USB. Nogle har deres egen skærm og eget tastatur og fungerer selvstændigt. Til en **repeater** (en node, der sender beskeder videre, oftest på solenergi) skal du vælge et strømbesparende board med nRF52840-processoren. En **room server** gemmer beskeder, så folk kan læse dem senere. Køb 868 MHz-versionen, og sæt antennen på, før du tænder for den. [Antenneguiden](/guides/antenna/) gennemgår, hvilken antenne, hvilket stik og hvilket kabel en node skal bruge.
+Vælg en **companion** med indbygget batteri som din første node, i 868 MHz-versionen. [Kom i gang](/get-started/) fører dig derefter fra æsken til din første besked.
+
+- **Companion:** den node, du har med dig og skriver fra, med appen på din telefon eller bærbare. Nogle har egen skærm og eget tastatur og virker alene.
+- **Repeater:** en node, der sender beskeder videre, oftest på solenergi. Vælg et strømbesparende board med processoren nRF52840.
+- **Room server:** en node, der gemmer beskeder, så folk kan læse dem senere.
+
+Tilslut antennen, før du tænder en node. [Antenneguiden](/guides/antenna/) forklarer, hvilken antenne, hvilket stik og hvilket kabel der skal til.
 
 Alle boards herunder har et officielt MeshCore-build til hver rolle, de viser.
 Hvert kort linker til producentens specifikationer og viser, hvornår vi sidst tjekkede dem.

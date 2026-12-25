@@ -44,7 +44,7 @@ the power stops. To keep it going:
   and size the battery and the panel.
 - **Switch on power saving.** `powersaving on` lets the repeater sleep
   between packets.
-- **Set the clock to survive.** A repeater without a clock module loses the
+- **Keep the clock right.** A repeater without a clock module loses the
   time at every power cut. `clock sync` from your phone sets it again.
 
 ## While the power is out {#during}

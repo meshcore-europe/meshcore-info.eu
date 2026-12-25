@@ -5,11 +5,11 @@ description: Tes messages MeshCore n'arrivent pas ? Vérifie les contacts des de
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b9c60bca'
-  seeded: '2026-12-12'
+  source_hash: '8c894a90'
+  seeded: '2026-12-25'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '9557c96c', 'bf9df677']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', '5e02c996', '2aac749f', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', 'f9cb8da3', '3526eddc', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 Cette page correspond au micrologiciel MeshCore 1.19.0. Vérifie d'abord que ton nœud
@@ -45,15 +45,9 @@ suivant part alors en diffusion et trouve un nouvel itinéraire.
 
 ## Un message de canal n'arrive pas {#channel}
 
-**Toi et ton correspondant utilisez le même canal.** Un canal, c'est un nom et une clé. Pour un
-canal hashtag comme `#nl`, la clé découle du nom : un même nom donne donc le
-même canal. Vérifie l'orthographe, `#` compris. Pour un canal privé, il faut la même clé des deux côtés. La page [Trouver des canaux](/guides/channels/) liste les
-canaux entendus dans ton pays, avec leurs clés.
+**Vérifie que le canal est le même sur les deux nœuds.** Un canal est un nom et une clé. Pour un canal hashtag comme `#nl`, la clé découle du nom, donc le même nom donne le même canal. Vérifie l'orthographe, avec le `#`. Pour un canal privé, chacun des deux a besoin de la même clé. [Trouver des canaux](/guides/channels/) montre les canaux entendus dans ton pays, avec leurs clés.
 
-**Les répéteurs autour de toi gèrent la région du canal.** Un message de canal
-part toujours en diffusion. S'il porte une région, un répéteur qui ne gère pas
-cette région ne le relaie pas, comme pour un premier message direct plus haut.
-Sans région, il passe, sauf si le répéteur bloque ce type de message.
+**Vérifie la région du canal.** Un message de canal part toujours en diffusion. Quand il porte une région, un répéteur qui n'a pas cette région ne le relaie pas, comme pour un premier message direct ci-dessus. Sans région il passe, sauf si le répéteur bloque ces messages.
 
 ## Ton message ne sort pas {#reach}
 
@@ -77,16 +71,9 @@ antennes vendues pour 868 MHz mais conçues pour 915 MHz. Consulte le
 [Trace l'itinéraire](/support/reach-repeater/#ping) pour voir quel saut est
 faible.
 
-**Tes messages ne portent aucune région.** Un nouveau companion n'a pas de
-région définie. Dans beaucoup de zones, les répéteurs sont réglés pour rejeter
-un message sans région, immédiatement ou après un certain nombre de sauts. Ton
-nœud ne filtre pas par région ce qu'il reçoit : tu continues donc à lire les
-autres. Demande à ton [groupe local](/community/) quelle région définir.
+**Vérifie que tes messages portent une région.** Un companion neuf n'a aucune région réglée. Dans beaucoup de zones, les répéteurs écartent un message sans région, tout de suite ou après un certain nombre de sauts. Ton nœud ne filtre pas par région ce qu'il reçoit, donc tu continues de lire les autres. Demande à ton [groupe local](/community/) quelle région régler.
 
-**Tu as choisi des hachages de chemin plus longs.** Les répéteurs sous micrologiciel
-1.13 ou antérieur rejettent les messages avec un hachage de chemin de 2 ou
-3 octets. Remets-le à 1 octet dans les réglages expérimentaux de l'appli, puis
-renvoie ton message.
+**Vérifie la taille du hash de chemin.** Les répéteurs en micrologiciel 1.13 ou plus ancien écartent les messages avec un hash de chemin de 2 ou 3 octets. Remets-le à 1 octet dans les réglages expérimentaux de l'app et renvoie.
 
 **L'appli affiche 10 dBm sur un Heltec V4.** C'est correct, ne l'augmente donc
 pas : l'amplificateur de la carte porte ce niveau à environ 22 dBm.

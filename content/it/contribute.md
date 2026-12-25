@@ -5,11 +5,11 @@ description: Aggiungi la tua comunità, un dispositivo o un progetto, rivedi una
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e52033e3'
-  seeded: '2026-12-12'
+  source_hash: '112aae38'
+  seeded: '2026-12-25'
   fields: {title: '97b0c61b', lead: '676d9d91', description: '3bd97cd2'}
-  sections: ['6e9d4b61', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
-  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
+  sections: ['6e9d4b61', '8f48f564', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
+  blocks: ['2f9dd6e8', '44167907', '2c974708', '889ecdf5', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
 ---
 
 Tutto il contenuto di questo sito si trova in un
@@ -21,6 +21,10 @@ maintainer controlla ogni modifica prima che vada online.
 Non hai un account GitHub? Scrivici su [Discord](https://discord.meshcore-info.eu/): un
 gruppo che manca, un dato sbagliato o una traduzione che suona strana. Poi se ne
 occupa un volontario.
+
+## Perché lo facciamo {#why}
+
+Facciamo meshcore-info.eu e [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) perché la tecnica ci piace: la radio, le antenne e una rete che costruisci da te. E perché una mesh che funziona bene aiuta tutti quelli che la usano. Dove molti ripetitori sono vicini tra loro, la mesh continua a funzionare quando uno si spegne. Per questo servono persone che sanno quali impostazioni usano i loro vicini, e che possono vedere cosa fa il loro nodo. Questo sito lo spiega, e l'analizzatore lo mostra. Entrambi sono gratuiti, senza pubblicità, link a negozi o tracciamento.
 
 ## Aggiungi la tua comunità {#community}
 

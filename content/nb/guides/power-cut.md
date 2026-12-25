@@ -5,11 +5,11 @@ description: 'Gjør MeshCore klar for et langt strømbrudd: lad og test companio
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd4600a45'
-  seeded: '2026-12-18'
+  source_hash: '4d7e9406'
+  seeded: '2026-12-25'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
+  sections: ['1aeff80d', 'c0199dfb', 'c0c904d3', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', '34a375cc', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 En companion og en repeater på batteri sender fortsatt meldinger videre når
@@ -48,14 +48,9 @@ deg, batteriene deres og trafikken.
 En repeater sender meldinger videre for alle. Går den på strømnettet, stopper
 den når strømmen går. Slik holder du den i gang:
 
-- **Gi den et batteri.** Planlegg for minst 5 til 7 dager uten sol. I
-  [repeaterguiden](/repeater-guide/#power) ser du hvordan du måler
-  forbruket og velger størrelse på batteri og solpanel.
-- **Slå på strømsparing.** Med `powersaving on` sover repeateren mellom
-  pakkene.
-- **Sørg for at klokka overlever.** En repeater uten klokkemodul mister
-  tiden ved hvert strømbrudd. Med `clock sync` fra telefonen stiller du den
-  på nytt.
+- **Gi den et batteri.** Regn med minst 5 til 7 dager uten sol. [Repeaterguiden](/repeater-guide/#power) viser hvordan du måler forbruket og dimensjonerer batteri og panel.
+- **Slå på strømsparing.** `powersaving on` lar repeateren sove mellom pakkene.
+- **Hold klokken riktig.** En repeater uten klokkemodul mister tiden ved hvert strømbrudd. `clock sync` fra telefonen stiller den igjen.
 
 ## Mens strømmen er borte {#during}
 

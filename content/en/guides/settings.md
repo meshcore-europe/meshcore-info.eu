@@ -17,6 +17,10 @@ site is where you type commands yourself. Under each area you can also send its
 settings over USB, and see the [legal limits](/repeater-guide/#legal)
 on 868 MHz.
 
+**Do you only have a companion?** Then you need 2 things from this page: the
+preset of your area, and its region if it uses one. The rest is for people who
+run a repeater.
+
 ## Keep traffic down {#traffic}
 
 These settings apply to every area. Each repeater passes on every flood

@@ -647,6 +647,12 @@
     "_seeded": "2026-10-21",
     "_source": "2890ece6"
   },
+  "home_live_nodes": {
+    "value": "noduri auzite în ultimele 7 zile",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "0e5d5395"
+  },
   "home_live_source": {
     "value": "Cifre de la meshcore-analyzer.eu",
     "_ai": true,
@@ -3671,6 +3677,12 @@
     "_seeded": "2026-12-18",
     "_source": "6931289c"
   },
+  "project.meshcore-crypto-guide.desc": {
+    "value": "Cum criptează MeshCore mesajele private, canalele și autentificările pe repetoare, pentru cei care construiesc instrumente: structura pachetului, cheile și exemple în Python. Scris în ianuarie 2026 pentru firmware-ul de atunci, așa că verifică detaliile în codul sursă actual.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "183be08c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Un catalog al ecosistemului MeshCore: rețele regionale cu setările lor radio, dispozitive, versiuni de firmware și software. Are și carcase printabile 3D și o listă de comenzi pentru repetoare.",
     "_ai": true,
@@ -5112,10 +5124,10 @@
     "_source": "fc015cac"
   },
   "cmd_erase_desc": {
-    "value": "Șterge sistemul de fișiere al nodului, inclusiv setările și identitatea, doar prin serial. Folosește-o pentru o resetare din fabrică, pentru că nu o poți anula.",
+    "value": "Șterge memoria nodului, inclusiv setările și identitatea. Funcționează doar prin USB. Folosește-o pentru o resetare din fabrică, pentru că nu poate fi anulată.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25",
+    "_source": "12a7bc44"
   },
   "cmd_room_post_desc": {
     "value": "Publică un mesaj în cameră ca serverul de cameră însuși. Toți cei din cameră îl primesc ca pe orice altă postare.",
@@ -7926,10 +7938,10 @@
     "_source": "e8dc9deb"
   },
   "booklet_a_cost": {
-    "value": "Ca să începi, ai nevoie doar de un companion (numele dat în MeshCore radioului de la capătul care primește). Găsești unul de la 15 euro, iar unul bun costă de obicei în jur de 40. Nu ai costuri lunare, cum ar fi un abonament, și nu trebuie să te înregistrezi.",
+    "value": "Ca să începi, îți ajunge un companion: micul radio cu care îți trimiți mesajele. Găsești unul de la 15 euro, iar unul bun costă între 25 și 60. Nu există costuri recurente, cum ar fi un abonament, și nu trebuie să te înregistrezi.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25",
+    "_source": "6b495f26"
   },
   "booklet_q_join": {
     "value": "Cum mă alătur?",
@@ -8052,10 +8064,10 @@
     "_source": "6e8065fb"
   },
   "booklet_about": {
-    "value": "meshcore-info.eu explică MeshCore pentru Europa, în 33 de limbi: setările, ghidurile și instrumentele pe care le folosesc împreună rețelele mesh locale. Voluntarii întrețin site-ul, iar orice ajutor e binevenit.",
+    "value": "meshcore-info.eu explică MeshCore pentru Europa, în 34 de limbi: setările, ghidurile și instrumentele pe care mesh-urile locale le împart. Voluntarii țin site-ul în viață, iar ajutorul este binevenit.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25",
+    "_source": "045421f9"
   },
   "meetings_strip_title": {
     "value": "Următoarele 8 săptămâni",
@@ -8243,6 +8255,12 @@
     "_seeded": "2026-11-04",
     "_source": "8406d032"
   },
+  "meetings_all_count": {
+    "value": "Toate cele {n} întâlniri",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "b3506401"
+  },
   "meetings_next": {
     "value": "Următoarea întâlnire",
     "_ai": true,
@@ -8388,10 +8406,22 @@
     "_source": "65a782e4"
   },
   "meetings_add_open": {
-    "value": "Oricine poate participa la această întâlnire, fără invitație.",
+    "value": "Oricine poate veni la această întâlnire, fără invitație. Te poți înscrie înainte, dacă vrei.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25",
+    "_source": "7b3e4133"
+  },
+  "meetings_add_signup": {
+    "value": "Pagina de înscriere, dacă trebuie să te înscrii înainte",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "bac7994f"
+  },
+  "meetings_signup": {
+    "value": "Înscrie-te înainte",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "ecf5bcda"
   },
   "meetings_add_open_form": {
     "value": "Deschide formularul pe GitHub",
@@ -8434,6 +8464,12 @@
     "_ai": true,
     "_seeded": "2026-11-04",
     "_source": "6d65a445"
+  },
+  "meetings_add_need_signup": {
+    "value": "Adaugă linkul complet către pagina de înscriere, care începe cu https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "5df0395c"
   },
   "meetings_add_need_open": {
     "value": "Listăm doar întâlniri la care poate participa oricine.",
@@ -8634,10 +8670,16 @@
     "_source": "e6c93768"
   },
   "home_near_settings_lead": {
-    "value": "Fiecare zonă de mai jos are propriile setări radio. Alege-o pe a ta.",
+    "value": "Fiecare zonă are propriile setări radio. Alege-le pe ale tale.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25",
+    "_source": "18bd5f86"
+  },
+  "home_near_meetings_count": {
+    "value": "{n} programate",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "cca28cca"
   },
   "home_near_settings_all": {
     "value": "Setări recomandate",

@@ -5,11 +5,11 @@ description: 'Sätt upp en room server för MeshCore: flasha den, ställ in för
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e6b089dc'
-  seeded: '2026-12-12'
+  source_hash: '1a336daa'
+  seeded: '2026-12-25'
   fields: {title: 'f009824a', lead: 'fee6ea65', description: '64bad31d'}
-  sections: ['e445de0c', 'd5a2ba81', 'a2cac539', 'd9f101ec', 'a7e43b6c', '90136e6c']
-  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '7e664843', '8d420aad', '5af18a4f', 'e0312c5c', 'ed7ec5eb', 'ab1e7d03', 'adc42fbc', 'e239d5d7', '3ecc7110', '99c60406', '65274640', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
+  sections: ['e445de0c', '7d2b6306', 'a2cac539', '78f9240f', 'a7e43b6c', '90136e6c']
+  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '1a58570e', '8d420aad', '5af18a4f', 'e0312c5c', 'ed7ec5eb', 'e8cd46fa', 'adc42fbc', 'e239d5d7', '3ecc7110', '99c60406', '65274640', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
 ---
 
 Den här sidan utgår från MeshCore firmware 1.19.0.
@@ -20,11 +20,9 @@ till de senaste 32. En lokal grupp använder en till utskick och mötesantecknin
 
 ## Det här bör du veta först {#limits}
 
-- **Den sparar inlägg bara i minnet.** En omstart eller ett strömavbrott raderar dem.
-  Ge den en stabil strömförsörjning.
-- **Den vidarebefordrar inte trafik.** Till det behöver du en [repeater](/repeater-guide/) på
-  ett separat kort.
-- **Ett inlägg rymmer upp till 151 byte**, lite mindre än ett sms.
+- **Den sparar inlägg bara i minnet.** En omstart eller ett strömavbrott raderar dem. Ge den stabil ström.
+- **Den repeterar inte som standard.** För det, sätt en [repeater](/repeater-guide/) på ett separat kort.
+- **Ett inlägg rymmer upp till 151 byte**, lite mindre än ett textmeddelande.
 
 ## 1. Flasha den {#flash}
 
@@ -38,8 +36,7 @@ mikrokontrollerkort.
 
 ## 2. Ställ in den via USB {#setup}
 
-Låt kortet sitta kvar i USB-kabeln. Öppna [seriekonsolen](/firmware/console/)
-i Chrome eller Edge och skriv de här kommandona:
+Låt kortet sitta kvar på USB-kabeln. Öppna [seriekonsolen](/firmware/console/) i Chrome, Edge eller Opera, och skriv de här kommandona:
 
 | Vad | Kommando |
 | --- | --- |

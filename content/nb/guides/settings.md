@@ -6,11 +6,11 @@ description: MeshCore-radioens forhåndsinnstilling per område i Europa, region
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7fbb62e6'
-  seeded: '2026-12-18'
+  source_hash: 'f36679de'
+  seeded: '2026-12-25'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['eaaa40dc', '415afa89', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['c2f5f2aa', '415afa89', 'd85c203d']
+  blocks: ['d685f78e', '5e3f50d7', '6b30cb6e', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
 ---
 
 Hvert område nedenfor bruker sin egen radioforhåndsinnstilling, eller endrer noen av MeshCores standardverdier. Alt som ikke står oppført, beholder standardverdien, så du endrer bare det området ditt har endret. En repeater sender meldinger videre for alle. En companion er noden du sender meldinger fra: paret med telefonen eller den bærbare PC-en din via Bluetooth eller USB, eller med sin egen skjerm.
@@ -19,6 +19,8 @@ Hvert område nedenfor bruker sin egen radioforhåndsinnstilling, eller endrer n
 på repeateren din. I [seriekonsollen](/firmware/console/) på dette nettstedet
 skriver du kommandoer selv. Under hvert område kan du også sende innstillingene
 over USB og se de [lovlige grensene](/repeater-guide/#legal) på 868 MHz.
+
+**Har du bare en companion?** Da trenger du 2 ting fra denne siden: forhåndsinnstillingen for området ditt, og regionen hvis området bruker en. Resten er for folk som driver en repeater.
 
 ## Hold trafikken nede {#traffic}
 

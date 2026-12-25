@@ -647,6 +647,12 @@
     "_seeded": "2026-10-21",
     "_source": "2890ece6"
   },
+  "home_live_nodes": {
+    "value": "noder hørt de siste 7 dagene",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "0e5d5395"
+  },
   "home_live_source": {
     "value": "Tall fra meshcore-analyzer.eu",
     "_ai": true,
@@ -3671,6 +3677,12 @@
     "_seeded": "2026-12-18",
     "_source": "6931289c"
   },
+  "project.meshcore-crypto-guide.desc": {
+    "value": "Hvordan MeshCore krypterer private meldinger, kanaler og innlogginger på repeatere, for folk som bygger verktøy: oppbygningen av pakken, nøklene og eksempler i Python. Skrevet i januar 2026 for firmwaren den gangen, så sjekk detaljene i den gjeldende kildekoden.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "183be08c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "En katalog over MeshCore-økosystemet: regionale nettverk med radioinnstillingene sine, enheter, firmware-bygg og programvare. Den har også 3D-printbare kabinetter og en liste over repeaterkommandoer.",
     "_ai": true,
@@ -5112,10 +5124,10 @@
     "_source": "fc015cac"
   },
   "cmd_erase_desc": {
-    "value": "Sletter nodens filsystem, inkludert innstillinger og identitet, bare fra seriell. Bruk den til fabrikktilbakestilling, for du kan ikke angre den.",
+    "value": "Sletter lagringen på noden, inkludert innstillinger og identitet. Virker bare over USB. Bruk den til en fabrikktilbakestilling, for du kan ikke angre den.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25",
+    "_source": "12a7bc44"
   },
   "cmd_room_post_desc": {
     "value": "Legger ut en melding i rommet som selve room serveren. Alle i rommet mottar den som ethvert annet innlegg.",
@@ -7926,10 +7938,10 @@
     "_source": "e8dc9deb"
   },
   "booklet_a_cost": {
-    "value": "For å komme i gang trenger du bare en companion (MeshCores navn på rollen til radioen i mottakerenden). Du får en fra 15 euro, og en god en koster vanligvis rundt 40. Det er ingen løpende kostnader som abonnement, og du trenger ikke registrere deg.",
+    "value": "For å begynne holder det med en companion: den lille radioen du sender meldingene dine med. Du får en fra 15 euro, og en god koster 25 til 60. Det er ingen løpende kostnader som et abonnement, og du trenger ikke registrere deg.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25",
+    "_source": "6b495f26"
   },
   "booklet_q_join": {
     "value": "Hvordan blir jeg med?",
@@ -8052,10 +8064,10 @@
     "_source": "6e8065fb"
   },
   "booklet_about": {
-    "value": "meshcore-info.eu forklarer MeshCore for Europa, på 33 språk: innstillingene, veiledningene og verktøyene de lokale meshene deler. Frivillige driver nettstedet, og hjelp er velkommen.",
+    "value": "meshcore-info.eu forklarer MeshCore for Europa, på 34 språk: innstillingene, guidene og verktøyene som lokale mesher deler. Frivillige holder nettstedet i gang, og hjelp er velkommen.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25",
+    "_source": "045421f9"
   },
   "meetings_strip_title": {
     "value": "Neste 8 uker",
@@ -8243,6 +8255,12 @@
     "_seeded": "2026-11-04",
     "_source": "8406d032"
   },
+  "meetings_all_count": {
+    "value": "Alle {n} treff",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "b3506401"
+  },
   "meetings_next": {
     "value": "Neste møte",
     "_ai": true,
@@ -8388,10 +8406,22 @@
     "_source": "65a782e4"
   },
   "meetings_add_open": {
-    "value": "Alle kan bli med på dette møtet, uten invitasjon.",
+    "value": "Alle kan komme til dette treffet, uten invitasjon. Det er greit å melde seg på først.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25",
+    "_source": "7b3e4133"
+  },
+  "meetings_add_signup": {
+    "value": "Påmeldingsside, hvis man må melde seg på først",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "bac7994f"
+  },
+  "meetings_signup": {
+    "value": "Meld deg på først",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "ecf5bcda"
   },
   "meetings_add_open_form": {
     "value": "Åpne skjemaet på GitHub",
@@ -8434,6 +8464,12 @@
     "_ai": true,
     "_seeded": "2026-11-04",
     "_source": "6d65a445"
+  },
+  "meetings_add_need_signup": {
+    "value": "Legg til hele lenken til påmeldingssiden, som begynner med https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "5df0395c"
   },
   "meetings_add_need_open": {
     "value": "Vi fører bare opp møter som alle kan bli med på.",
@@ -8634,10 +8670,16 @@
     "_source": "e6c93768"
   },
   "home_near_settings_lead": {
-    "value": "Hvert område nedenfor har sine egne radioinnstillinger. Velg ditt.",
+    "value": "Hvert område har sine egne radioinnstillinger. Velg dine.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25",
+    "_source": "18bd5f86"
+  },
+  "home_near_meetings_count": {
+    "value": "{n} planlagt",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "cca28cca"
   },
   "home_near_settings_all": {
     "value": "Anbefalte innstillinger",

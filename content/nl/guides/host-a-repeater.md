@@ -5,11 +5,11 @@ description: 'Een MeshCore-repeater op je dak of mast: wat het van je gebouw vra
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2a5cc073'
-  seeded: '2026-12-12'
+  source_hash: 'd74effb6'
+  seeded: '2026-12-25'
   fields: {title: 'c48c0c90', lead: '5c09c7aa', description: 'c5fccc6f'}
-  sections: ['f29b106e', 'ab54b994', '5c95379c', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
-  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', '807f329f', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
+  sections: ['f29b106e', 'ab54b994', 'c8ea6547', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
+  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', 'afed1ca8', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
 ---
 
 Een repeater is een kleine radio die korte tekstberichten doorgeeft voor mensen
@@ -40,11 +40,7 @@ toestemming.
 De bouwer vraagt je de plek gratis beschikbaar te stellen. De repeater blijft van hem: hij betaalt
 hem, plaatst hem en onderhoudt hem. Jij hebt er geen omkijken naar.
 
-Of hij jouw stroom gebruikt, hangt af van hoe hij gebouwd is. Buiten kan een repeater
-draaien op een eigen accu en een klein zonnepaneel. Dan gaat er geen kabel het
-gebouw in. Hij kan ook via een kabel stroom krijgen, dus vraag of deze een stopcontact
-nodig heeft. Voor het doorgeven van berichten is geen wifi of internet nodig.
-Het kastje filmt niet en neemt niets op.
+Of hij jouw stroom gebruikt, hangt af van hoe hij gebouwd is. Buiten kan een repeater op een eigen accu en een klein zonnepaneel draaien, en dan gaat er geen kabel het gebouw in. Hij kan ook stroom krijgen via een kabel, dus vraag of deze een stopcontact nodig heeft. Berichten doorgeven kost geen Wi-Fi of internet, en het kastje filmt niet en neemt niets op.
 
 Wel krijg je af en toe bezoek. De bouwer komt terug voor onderhoud, bijvoorbeeld
 voor een nieuwe accu. Spreek af hoeveel dagen van tevoren hij om toegang vraagt

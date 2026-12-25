@@ -647,6 +647,12 @@
     "_seeded": "2026-10-21",
     "_source": "2890ece6"
   },
+  "home_live_nodes": {
+    "value": "noder hörda de senaste 7 dagarna",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "0e5d5395"
+  },
   "home_live_source": {
     "value": "Siffror från meshcore-analyzer.eu",
     "_ai": true,
@@ -3671,6 +3677,12 @@
     "_seeded": "2026-12-18",
     "_source": "6931289c"
   },
+  "project.meshcore-crypto-guide.desc": {
+    "value": "Hur MeshCore krypterar privata meddelanden, kanaler och inloggningar på repeatrar, för den som bygger verktyg: paketets uppbyggnad, nycklarna och exempel i Python. Skriven i januari 2026 för dåvarande firmware, så kontrollera detaljerna mot den aktuella källkoden.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "183be08c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "En katalog över MeshCore-ekosystemet: regionala nätverk med sina radioinställningar, enheter, firmwarebyggen och mjukvara. Den har också 3D-utskrivbara höljen och en lista över repeaterkommandon.",
     "_ai": true,
@@ -5112,10 +5124,10 @@
     "_source": "fc015cac"
   },
   "cmd_erase_desc": {
-    "value": "Raderar nodens filsystem, inklusive inställningar och identitet, bara från seriekonsolen. Använd det för en fabriksåterställning, eftersom du inte kan ångra det.",
+    "value": "Raderar nodens lagring, inklusive inställningar och identitet. Fungerar bara över USB. Använd det för en fabriksåterställning, eftersom det inte går att ångra.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25",
+    "_source": "12a7bc44"
   },
   "cmd_room_post_desc": {
     "value": "Postar ett meddelande i rummet som rumsservern själv. Alla i rummet får det som vilket annat inlägg som helst.",
@@ -7926,10 +7938,10 @@
     "_source": "e8dc9deb"
   },
   "booklet_a_cost": {
-    "value": "För att komma igång behöver du bara en companion (MeshCores namn på rollen för radion i mottagarens ände). Du får en från 15 euro, och en bra kostar oftast runt 40. Det finns inga löpande kostnader som abonnemang, och du behöver inte registrera dig.",
+    "value": "För att börja räcker det med en companion: den lilla radion du skickar dina meddelanden med. Du får en från 15 euro, och en bra kostar 25 till 60. Det finns inga löpande kostnader som ett abonnemang, och du behöver inte registrera dig.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25",
+    "_source": "6b495f26"
   },
   "booklet_q_join": {
     "value": "Hur är jag med?",
@@ -8052,10 +8064,10 @@
     "_source": "6e8065fb"
   },
   "booklet_about": {
-    "value": "meshcore-info.eu förklarar MeshCore för Europa på 33 språk: inställningarna, guiderna och verktygen som de lokala mesh-näten delar. Frivilliga håller webbplatsen igång, och hjälp är välkommen.",
+    "value": "meshcore-info.eu förklarar MeshCore för Europa, på 34 språk: inställningarna, guiderna och verktygen som lokala meshar delar. Volontärer håller sajten igång, och hjälp är välkommen.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25",
+    "_source": "045421f9"
   },
   "meetings_strip_title": {
     "value": "Kommande 8 veckor",
@@ -8243,6 +8255,12 @@
     "_seeded": "2026-11-04",
     "_source": "8406d032"
   },
+  "meetings_all_count": {
+    "value": "Alla {n} träffar",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "b3506401"
+  },
   "meetings_next": {
     "value": "Nästa träff",
     "_ai": true,
@@ -8388,10 +8406,22 @@
     "_source": "65a782e4"
   },
   "meetings_add_open": {
-    "value": "Vem som helst kan delta i träffen, utan inbjudan.",
+    "value": "Vem som helst får komma till den här träffen, utan inbjudan. Det går bra att anmäla sig först.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25",
+    "_source": "7b3e4133"
+  },
+  "meetings_add_signup": {
+    "value": "Anmälningssida, om man måste anmäla sig först",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "bac7994f"
+  },
+  "meetings_signup": {
+    "value": "Anmäl dig först",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "ecf5bcda"
   },
   "meetings_add_open_form": {
     "value": "Öppna formuläret på GitHub",
@@ -8434,6 +8464,12 @@
     "_ai": true,
     "_seeded": "2026-11-04",
     "_source": "6d65a445"
+  },
+  "meetings_add_need_signup": {
+    "value": "Lägg till hela länken till anmälningssidan, som börjar med https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "5df0395c"
   },
   "meetings_add_need_open": {
     "value": "Vi listar bara träffar som alla kan delta i.",
@@ -8634,10 +8670,16 @@
     "_source": "e6c93768"
   },
   "home_near_settings_lead": {
-    "value": "Varje område nedan har egna radioinställningar. Välj ditt.",
+    "value": "Varje område har sina egna radioinställningar. Välj dina.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25",
+    "_source": "18bd5f86"
+  },
+  "home_near_meetings_count": {
+    "value": "{n} planerade",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "cca28cca"
   },
   "home_near_settings_all": {
     "value": "Rekommenderade inställningar",

@@ -6,11 +6,11 @@ eyebrow: 868 MHz · opptil 500 mW · lisensfritt
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '36c23fd2'
-  seeded: '2026-12-18'
+  source_hash: 'dc269d66'
+  seeded: '2026-12-25'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'ec903c7d', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd3af2600', 'efd2aa3c', '1665c889', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '002619f6', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
 Repeatere bærer meshen. Companions, radioene du sender meldinger fra, videresender ikke meldinger, så uten repeatere når du bare folk innenfor direkte rekkevidde. En repeater på riktig sted utvider meshen for alle rundt seg. Denne guiden følger MeshCore-firmware 1.19.0.
@@ -203,14 +203,9 @@ Et 12 V-panel trenger en egen lader for solcellepaneler, plassert mellom panelet
 
 ## Sett den opp {#config}
 
-**Flash.** Bruk [nettflasheren](https://flasher.meshcore.io) og velg
-**Repeater**-firmwaren for kortet ditt. Se
-[Kom i gang](/get-started/#flash) for stegene.
+**Flash den.** Bruk [flasheren](/firmware/flasher/), og velg **Repeater** som rolle for kortet ditt. Se [Kom i gang](/get-started/#flash) for flashstegene.
 
-**Konfigurer over USB.** Mens repeateren fortsatt er koblet til datamaskinen,
-åpner du [config.meshcore.io](https://config.meshcore.io) eller konsollen i flasheren.
-Du kan også bruke en hvilken som helst seriell terminal på 115200 baud. De viktigste
-kommandoene:
+**Konfigurer over USB.** Mens repeateren fortsatt er koblet til datamaskinen, åpner du [seriekonsollen](/firmware/console/) på dette nettstedet, eller [config.meshcore.io](https://config.meshcore.io). Du kan også bruke en hvilken som helst serieterminal på 115200 baud. De viktigste kommandoene:
 
 | Hva | Kommando |
 |---|---|
@@ -218,7 +213,7 @@ kommandoene:
 | Passord for gjester, som kan lese statusen | `set guest.password <password>` |
 | Passord som også gir tilgang til sensorene, fra 1.19 | `set ro.password <password>` |
 | Gi den et navn | `set name <name>` |
-| Forhåndsinnstilling for radioen: frekvens, båndbredde, SF, CR (start på nytt for å bruke den) | `set radio 869.618,62.5,8,8` |
+| Forhåndsinnstilling for radioen: frekvens, båndbredde, SF, CR (start på nytt for å bruke den) | `set radio <freq>,<bw>,<sf>,<cr>` |
 | Grense for driftssyklus, i prosent | `set dutycycle 10` |
 | Sendeeffekten til radiobrikken, i dBm | `set tx <dBm>` |
 | Posisjon, slik at den vises på kart | `set lat <degrees>` og `set lon <degrees>` |
@@ -247,9 +242,7 @@ Har du ingen gruppe, setter du inn land, sted og et kort navn, for eksempel
 `DE-63477-MUF1`. Da ser andre operatører hvor repeateren står. Et navn
 kan være på opptil 31 byte, og i en advert som også har med en posisjon, er det plass til 23.
 
-`set radio`-eksempelet over er EU/UK (Narrow). Bruk verdiene for presetet i
-området ditt i stedet: [Anbefalte innstillinger](/guides/settings/) viser dem
-per land.
+**Bruk forhåndsinnstillingen for området ditt.** [Anbefalte innstillinger](/guides/settings/) viser verdiene til `set radio` for hvert land. Med andre verdier hører ikke repeateren din meshen. For EU/UK (Narrow) er kommandoen `set radio 869.618,62.5,8,8`.
 
 **Still klokka.** Uten klokkemodul (RTC) mister en repeater tiden ved
 hvert strømbrudd og starter igjen fra mai 2024. Mens den går, driver også

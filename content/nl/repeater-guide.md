@@ -6,11 +6,11 @@ eyebrow: 868 MHz · tot 500 mW · licentievrij
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '36c23fd2'
-  seeded: '2026-12-18'
+  source_hash: 'dc269d66'
+  seeded: '2026-12-25'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'e30a5a9c', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd2e34ff0', 'bb195cfc', '057ac1a1', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '210f1b66', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'ec903c7d', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd3af2600', 'efd2aa3c', '1665c889', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '002619f6', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
 Repeaters dragen de mesh. Companions, de radio's waarmee je berichten stuurt, geven berichten niet door. Zonder repeaters bereik je dus alleen de mensen binnen direct bereik. Een repeater op de juiste plek breidt de mesh uit voor iedereen in de buurt. Deze gids gaat uit van MeshCore-firmware 1.19.0.
@@ -108,7 +108,7 @@ in plaats van die van MeshCore.
 
 - **Board.** Kies een zuinig nRF52-board, zoals de
   [Heltec T114](/devices/), RAK WisBlock of de SenseCAP Solar Node. ESP32-boards
-  gebruiken meer stroom (de apparatenpagina markeert ze als High). Daardoor is
+  gebruiken meer stroom (de apparatenpagina geeft die aan met Hoog). Daardoor is
   draaien op zonne-energie lastig.
 - **Antenne.** Gebruik een antenne die gemaakt is voor 868 MHz, en monteer die verticaal. De
   [antennegids](/guides/antenna/) behandelt typen, connectoren, kabel en
@@ -177,13 +177,13 @@ voordat je een paneel koopt:
 - De Heltec MeshSolar heeft een paneel van
   [18 tot 24 V](https://resource.heltec.cn/download/MeshSolar/datasheet/MeshSolar_V1.0.0.pdf) nodig.
 
-Tussen het paneel en de accu hoort een laadregelaar die geschikt is voor een paneel van 12 V.
+Een paneel van 12 V heeft een laadregelaar nodig die daarvoor gemaakt is, tussen het paneel en de accu.
 
 ## Stel hem in {#config}
 
-**Flashen.** Gebruik de [webflasher](https://flasher.meshcore.io) en kies de **Repeater**-firmware voor je board. De stappen voor het flashen vind je bij [Aan de slag](/get-started/#flash).
+**Flashen.** Gebruik de [flasher](/firmware/flasher/) en kies **Repeater** als rol van je board. Bij [Aan de slag](/get-started/#flash) staan de stappen voor het flashen.
 
-**Configureren via USB.** Open [config.meshcore.io](https://config.meshcore.io) of de console van de flasher terwijl de repeater nog op je computer is aangesloten. Je kunt ook elke seriële terminal op 115200 baud gebruiken. De belangrijkste commando's:
+**Instellen via USB.** Laat de repeater aan je computer hangen en open de [seriële console](/firmware/console/) op deze site, of [config.meshcore.io](https://config.meshcore.io). Je kunt ook elke seriële terminal gebruiken, op 115200 baud. De belangrijkste commando's:
 
 | Wat | Commando |
 |---|---|
@@ -191,7 +191,7 @@ Tussen het paneel en de accu hoort een laadregelaar die geschikt is voor een pan
 | Wachtwoord voor gasten, die de status mogen lezen | `set guest.password <password>` |
 | Wachtwoord om ook de sensoren te lezen, sinds 1.19 | `set ro.password <password>` |
 | Een naam geven | `set name <name>` |
-| Radiopreset: frequentie, bandbreedte, SF, CR (werkt pas na een herstart) | `set radio 869.618,62.5,8,8` |
+| Radiopreset: frequentie, bandbreedte, SF, CR (werkt pas na een herstart) | `set radio <freq>,<bw>,<sf>,<cr>` |
 | Limiet voor de duty cycle, in procenten | `set dutycycle 10` |
 | Zendvermogen van de radiochip, in dBm | `set tx <dBm>` |
 | Positie, zodat hij op kaarten staat | `set lat <degrees>` en `set lon <degrees>` |
@@ -227,7 +227,7 @@ Zonder groep zet je het land, de plaats en een korte naam erin, zoals
 `DE-63477-MUF1`. Andere beheerders zien dan waar de repeater staat. Een naam
 mag tot 31 bytes lang zijn, en in een advert die ook een positie meestuurt passen er 23.
 
-Het voorbeeld van `set radio` hierboven is EU/UK (Narrow). Gebruik in plaats daarvan de waarden van de preset van je gebied: je vindt ze per land bij [Aanbevolen instellingen](/guides/settings/).
+**Gebruik de preset van je omgeving.** Bij [Aanbevolen instellingen](/guides/settings/) staan de waarden voor `set radio` per land. Met andere waarden hoort je repeater de mesh niet. Voor EU/UK (Narrow) is het commando `set radio 869.618,62.5,8,8`.
 
 **Stel de klok in.** Zonder klokmodule (RTC) verliest een repeater de tijd bij
 elke stroomstoring en begint hij weer bij mei 2024. Terwijl hij draait, loopt

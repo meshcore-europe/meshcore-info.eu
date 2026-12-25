@@ -6,22 +6,14 @@ description: Stel een MeshCore-repeater, room server of sensor via USB in vanuit
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'c33167ce'
-  seeded: '2026-10-31'
+  source_hash: '6f9b21c4'
+  seeded: '2026-12-25'
   fields: {title: '4e3c41fa', lead: 'f0d52063', description: '5d53ba06'}
-  sections: ['c33167ce']
-  blocks: ['13e02e98', '81b697e3']
+  sections: ['6f9b21c4']
+  blocks: ['dc8e6e10', '81b697e3']
 ---
 
-Een repeater (die geeft berichten door), een room server (die bewaart berichten
-voor een groep) of een sensor (die meldt meetwaarden) heeft geen app. Je
-stelt hem daarom in door via USB commando's te typen. Sluit je node aan op je
-computer, open deze pagina in Chrome, Edge of Opera op een computer en kies de
-poort van je node. De console stuurt eerst `get role` en `ver`, zodat hij weet
-wat voor node je hebt. Beide lezen alleen gegevens uit. Daarna zie je wat je node
-terugmeldt. Typ een commando zoals `get name` en druk op Enter. Terwijl je typt,
-stelt de console de commando's voor die je node begrijpt. Met Tab vul je de
-eerste in.
+Een repeater geeft berichten door, een room server bewaart berichten voor een groep en een sensor geeft meetwaarden door. Ze hebben geen app, dus je stelt ze in door commando's te typen via USB. Sluit je node aan op je computer, open deze pagina in Chrome, Edge of Opera op een computer en kies de poort van je node. De console stuurt eerst `get role` en `ver`, zodat hij weet wat je node is. Beide lezen alleen. Daarna toont hij wat je node zegt; typ een commando zoals `get name` en druk op Enter. Terwijl je typt, stelt hij de commando's voor die je node begrijpt, en met Tab vul je het eerste in.
 
 Een companion, de node waarmee je berichten verstuurt, praat in plaats daarvan
 via USB met de app. De opdrachtregel daarvan vind je in de MeshCore-app, versie

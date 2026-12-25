@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6097329d'
-  seeded: '2026-12-18'
+  source_hash: '12801d33'
+  seeded: '2026-12-25'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 MeshCore on ilmainen ohjelmisto pienille LoRa-radioille. LoRa on radiotekniikka, joka lähettää pieniä datamääriä pitkien matkojen päähän hyvin pienellä teholla. Radiota, jossa on MeshCore, kutsutaan *solmuksi*. Kun yhdistät sen puhelimesi tai kannettavasi sovellukseen tai käytät sen omaa näyttöä ja näppäimistöä, lähetät tekstiä ihmisille kilometrien päähän. Välissä ei ole mastoa, reititintä eikä palveluntarjoajaa.
@@ -58,9 +58,9 @@ Kun toistin kuulee viestin, se lähettää sen uudelleen. Näin viesti voi kulke
 Kukaan ei omista meshiä. Jokainen solmu ja jokainen toistin kuuluu jollekulle
 yhteisössä. Mesh ulottuu niin pitkälle kuin heidän toistimensa ulottuvat.
 
-## 3 solmutyyppiä {#roles}
+## Solmutyypit {#roles}
 
-Valitset solmun tyypin, kun asennat siihen laiteohjelmiston. Ensimmäinen solmusi on companion.
+Valitset solmun tyypin, kun asennat siihen MeshCoren. Ensimmäinen solmusi on companion. Alla olevien 3 lisäksi on anturisolmu, joka mittaa asioita: katso, [mihin ihmiset sitä käyttävät](#uses).
 
 **Companion.** Oma radiosi. Yhdistät sen puhelimesi tai kannettavasi
 MeshCore-sovellukseen Bluetoothilla tai USB:llä. Joissakin on oma näyttö ja näppäimistö.
@@ -92,15 +92,7 @@ kulkevat tallennettua reittiä, ja vain reitin varrella olevat toistimet lähett
 katkeaa, sovellus lähettää taas floodina. Kummallakin suunnalla on oma reittinsä, joten
 viestisi ja vastaukset voivat kulkea eri toistimien kautta.
 
-Vastaanottaja kuittaa jokaisen yksityisviestin. Ensimmäisessä viestissä kuittaus
-kulkee reitin mukana ja palaa floodina. Sen jälkeen se palaa reittiä pitkin.
-Sovelluksesi merkitsee viestin perille menneeksi vasta, kun kuittaus
-tavoittaa sinut. Toinen osapuoli on siis voinut lukea viestin, vaikka sovelluksesi
-odottaa vielä. Silloin kuittaus katosi tai paluusignaali oli liian heikko.
-
-Ilmoitukset eivät vaikuta reititykseen. Toistimet välittävät floodeja ja seuraavat reittejä,
-vaikka eivät olisi kuulleet yhtään ilmoitusta. Ilmoitus tai QR-koodi ainoastaan lisää sinut
-jonkun yhteystietoihin. Hän tarvitsee julkisen avaimesi, jotta voi lähettää sinulle yksityisviestin.
+Vastaanottaja kuittaa jokaisen yksityisviestin, ja sovelluksesi merkitsee sen silloin toimitetuksi. Joskus vain kuittaus katoaa paluumatkalla. Toinen ihminen on jo lukenut viestisi, vaikka sovelluksesi odottaa yhä.
 
 Kanavalle lähetetyillä viesteillä ei ole yhtä osoitetta, joten ne lähtevät aina floodina. Kukaan
 ei kuittaa niitä: et näe, kuka viestin sai, ja kantaman ulkopuolella oleva solmu
@@ -109,6 +101,18 @@ menettää sen lopullisesti. Vain [room server](#roles) säilyttää viestit my�
 Toistimet muistavat, mitä ne ovat hiljattain välittäneet eteenpäin, ja hylkäävät kopiot, jotka saapuvat
 uudelleen toista reittiä pitkin. Viesti voi kulkea enintään 64 toistimen kautta tai 32 toistimen kautta, jos esiasetus käyttää 2-tavuisia
 tunnisteita.
+
+## Kuinka pitkälle viesti yltää {#reach}
+
+Tarkkailijat ovat solmuja, jotka raportoivat kuulemansa osoitteeseen [meshcore-analyzer.eu](https://meshcore-analyzer.eu/). Niiden raportit näyttävät, kuinka pitkälle viestit käytännössä yltävät. Nämä luvut ovat 25. joulukuuta 2026.
+
+Tarkkailijat kuulivat noin 590 000 eri pakettia 24 tunnissa, 38 maasta. Pelkästään Public-kanavalla ihmiset kirjoittivat edeltävällä viikolla 7 500–9 500 viestiä päivässä.
+
+Useimmat yhteydet ovat lyhyitä. Yli puolet 2 solmun välisistä yhteyksistä on alle 20 km pitkiä, ja 9 yhteyttä 10:stä on alle 100 km pitkiä. Pisin Alankomaista lähtevä yhteys, joka toimii molempiin suuntiin, yltää 149 km:n päähän Saksaan.
+
+Useimmat paketit tulevat perille muutaman hypyn jälkeen. Hyppy on yksi askel toistimelta seuraavalle. Puolet kaikista ilmoituksista kuullaan 4 hypyn sisällä ja 9 ilmoitusta 10:stä 8 hypyn sisällä.
+
+Tavoitat siis oman kaupunkisi ja alueesi ja joskus naapurimaan. Et juttele Euroopan toisen laidan kanssa, ja se on tarkoitus: [alueet](/guides/settings/) pitävät viestit paikallisina, jolloin lähetysaikaa jää lähellä oleville ihmisille.
 
 ## Salaus ja yksityisyys {#encryption}
 
@@ -135,13 +139,7 @@ kuin haluat.
 
 ## 868 MHz:n kaista Euroopassa {#band}
 
-Euroopassa MeshCore käyttää pientä osaa 868 MHz:n kaistasta. Sitä saa käyttää kuka tahansa
-ilman lupaa. MeshCoren eurooppalainen radioesiasetus, EU/UK (Narrow), on taajuudella
-869.618 MHz 62.5 kHz:n kanavalla. Se on 869.40-869.65 MHz:n
-alikaistalla, joka sallii enintään 500 mW e.r.p. Laite saa lähettää siellä enintään 10%
-ajasta.
-[Toistinoppaan lakiosiossa](/repeater-guide/#legal) on lisätiedot
-ja maakohtaiset rajat.
+Euroopassa MeshCore käyttää pientä osaa 868 MHz:n kaistasta, jota kuka tahansa saa käyttää ilman lupaa. *Esiasetus* on valmis joukko radioarvoja. Eurooppalainen esiasetus, EU/UK (Narrow), käyttää taajuutta 869.618 MHz ja kanavaa, jonka leveys on 62.5 kHz. Se on alakaistalla 869.40-869.65 MHz, jolla sallitaan enintään 500 mW e.r.p. Laite saa lähettää siellä enintään 10 % ajasta. [Toistinoppaan lakiosio](/repeater-guide/#legal) kertoo yksityiskohdat ja maakohtaiset rajat.
 
 Kaikki alueen käyttäjät käyttävät samaa esiasetusta, muuten heidän radionsa eivät kuule toisiaan.
 Joissakin maissa ja alueilla käytetään muunnelmaa: [paikallinen ryhmäsi](/community/)
@@ -200,10 +198,3 @@ Jotkin viranomaiset rakentavat tai testaavat MeshCoreen perustuvaa varayhteyttä
   He käyttävät ensisijaisesti puheradiota ja MeshCorea toisena kerroksena tekstiviesteille.
 
 Toimiiko lähelläsi oleva mesh hätätilanteessa, sitä ei tiedä kukaan.
-
-## Mistä tiedot tulevat {#data}
-
-[Paikalliset ryhmät](/community/) -sivun haku etsii paikkoja kopiosta [GeoNamesin](https://www.geonames.org/) ilmaisista paikka- ja postinumeroluetteloista. Niiden lisenssi on
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Kopio on
-tällä sivustolla. Hakusi ei koskaan lähde laitteeltasi, eikä GeoNamesille
-mene yhtään pyyntöä.

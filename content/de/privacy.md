@@ -5,11 +5,11 @@ description: Was meshcore-info.eu über dich speichert, was die Website bei ande
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '418650f5'
-  seeded: '2026-12-12'
+  source_hash: 'e9508233'
+  seeded: '2026-12-25'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '56802ec6', '98256f33', 'be4643ed', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', '363d1082', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '02f1fe2f', '875afc9c', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Was diese Website nicht tut {#not}
@@ -53,13 +53,7 @@ zur Sprache. Lösche die Website-Daten in deinem Browser, um sie zu entfernen.
 
 ## Was die Website bei anderen Servern abfragt {#requests}
 
-Die Startseite und die Seite „Das Netz“ zeigen Live-Zahlen von
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu). Diesen Server betreibt
-dieselbe Gruppe von Freiwilligen. Die Seite „Kanäle finden“ fragt bei diesem Server
-die Kanäle des Landes ab, das du wählst. Jede Anfrage enthält deine
-IP-Adresse sowie Name und Version deines Browsers (den User-Agent). Auf „Kanäle
-finden“ enthält sie außerdem das Land, das du gewählt hast. Keine andere Seite
-kontaktiert einen anderen Server.
+Die Startseite und die Seite Das Netz zeigen Live-Zahlen von [meshcore-analyzer.eu](https://meshcore-analyzer.eu), das dieselbe Gruppe von Freiwilligen betreibt. Einige andere Seiten, etwa Erste Schritte, zeigen eine Zeile dieser Zahlen unter ihrem Titel. Die Seite Kanäle finden fragt diesen Server nach den Kanälen des Landes, das du wählst. Jede Anfrage enthält deine IP-Adresse, Name und Version deines Browsers (den User Agent) und, bei Kanäle finden, das gewählte Land. Eine Seite ohne diese Zahlen kontaktiert keinen anderen Server.
 
 ## Was unser Hoster sieht {#host}
 
@@ -82,6 +76,10 @@ aus den MeshCore-Releases auf GitHub. GitHub sieht unseren Server, nicht dich.
 
 Die Freiwilligen, die diese Website betreiben, schalten die Web-Analyse von
 Cloudflare nicht ein. Sie haben keinen Zugriff auf Logs einzelner Besucher.
+
+## Woher die Daten kommen {#data}
+
+Die Suche auf der Seite [lokale Gruppen](/community/) schlägt Orte in einer Kopie der freien Orts- und Postleitzahlenlisten von [GeoNames](https://www.geonames.org/) nach, lizenziert unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Die Kopie liegt auf dieser Seite. Deine Suche verlässt dein Gerät nie, und keine Anfrage geht an GeoNames.
 
 ## Links zu anderen Websites {#links}
 

@@ -5,11 +5,11 @@ description: Wat meshcore-info.eu over je opslaat, wat de site aan andere server
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '418650f5'
-  seeded: '2026-12-12'
+  source_hash: 'e9508233'
+  seeded: '2026-12-25'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '56802ec6', '98256f33', 'be4643ed', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', '363d1082', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '02f1fe2f', '875afc9c', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Wat deze site niet doet {#not}
@@ -49,12 +49,7 @@ Wis de sitegegevens in je browser om die taal te verwijderen.
 
 ## Wat de site aan andere servers vraagt {#requests}
 
-De startpagina en de pagina Netwerk tonen live cijfers van
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu). Diezelfde groep
-vrijwilligers beheert die server. De pagina Kanalen vinden vraagt bij die server de kanalen op van het
-land dat je kiest. Elk verzoek bevat je IP-adres en de naam en versie van je browser
-(de user agent). Op Kanalen vinden bevat het ook het land dat je hebt gekozen. Geen
-andere pagina neemt contact op met een andere server.
+De startpagina en de pagina Het netwerk tonen live cijfers van [meshcore-analyzer.eu](https://meshcore-analyzer.eu), dat door dezelfde groep vrijwilligers wordt beheerd. Sommige andere pagina's, zoals Aan de slag, tonen één regel met die cijfers onder hun titel. De pagina Kanalen vinden vraagt die server om de kanalen van het land dat je kiest. Elk verzoek bevat je IP-adres, de naam en versie van je browser (de user agent) en, op Kanalen vinden, het land dat je koos. Een pagina zonder deze cijfers neemt met geen enkele andere server contact op.
 
 ## Wat onze host ziet {#host}
 
@@ -77,6 +72,10 @@ releases van MeshCore op GitHub. GitHub ziet onze host, niet jou.
 
 De vrijwilligers die deze site beheren, zetten de webanalyse van Cloudflare niet
 aan. Ze hebben geen toegang tot logs van individuele bezoekers.
+
+## Waar de gegevens vandaan komen {#data}
+
+De zoekfunctie op de pagina [lokale groepen](/community/) zoekt plaatsen op in een kopie van de vrije plaats- en postcodelijsten van [GeoNames](https://www.geonames.org/), met de licentie [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). De kopie staat op deze site. Je zoekopdracht verlaat je apparaat nooit, en er gaat geen verzoek naar GeoNames.
 
 ## Links naar andere sites {#links}
 

@@ -5,18 +5,18 @@ description: Du har fundet en lille kasse med en antenne på et tag, en mast ell
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '018ea943'
-  seeded: '2026-12-12'
+  source_hash: 'f368db5f'
+  seeded: '2026-12-25'
   fields: {title: '8633b4b9', lead: '12b404e8', description: 'a3b7646d'}
-  sections: ['e3b0c442', '6306b5b8', '2662151f', 'd0e9a95d']
-  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', '324858b3', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
+  sections: ['e3b0c442', '7a033bc9', '2662151f', 'd0e9a95d']
+  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', 'd3fcdf44', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
 ---
 
 ## Hvad boksen gør {#what}
 
 [MeshCore](/about/) sender tekstbeskeder via radio, uden internet eller abonnement. En repeater modtager de korte beskeder og sender dem videre. Fra et højt sted når den længere. Derfor finder du boksene på tage, på master og i træer. Frivillige sætter dem op og passer dem.
 
-Boksen sender kun beskeder videre. Den filmer ikke og optager ikke. Den virker uden WiFi eller internet. Udendørs kan den køre på sit eget batteri og et lille solpanel. Den kan også køre på strøm via et kabel. Hvis der går et kabel fra boksen ind i din bygning, så spørg den person, der passer boksen, hvad det er til.
+At sende beskeder videre er alt, hvad kassen gør. Den filmer ikke og optager ikke, og den virker uden Wi-Fi eller internet. Udendørs kan den køre på sit eget batteri og et lille solpanel. Den kan også få strøm fra et kabel. Hvis der går et kabel fra kassen til din bygning, så spørg den person, der passer kassen, hvad det er til.
 
 Loven begrænser, hvor stærkt radiosignalet må være. Den begrænser også, hvor stor en del af tiden boksen må sende. Siden for bygningsejere [har tallene](/guides/host-a-repeater/#radio). Den viser også den internationale grænse for folk, der står tæt på en antenne.
 

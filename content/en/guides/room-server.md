@@ -14,7 +14,7 @@ to the last 32. A local group uses one for announcements and meeting notes.
 
 - **It keeps posts in memory only.** A restart or a power cut clears them.
   Put it on a steady power supply.
-- **It does not repeat.** For that, put a [repeater](/repeater-guide/) on a
+- **It does not repeat by default.** For that, put a [repeater](/repeater-guide/) on a
   separate board.
 - **A post holds up to 151 bytes**, a bit less than a text message.
 
@@ -31,7 +31,7 @@ microcontroller board.
 ## 2. Set it up over USB {#setup}
 
 Keep the board on the USB cable. Open the [serial console](/firmware/console/)
-in Chrome or Edge, and type these commands:
+in Chrome, Edge or Opera, and type these commands:
 
 | What | Command |
 | --- | --- |

@@ -6,18 +6,14 @@ description: 'Cartes MeshCore en direct, cartes de couverture et analyseurs de p
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6063c41f'
-  seeded: '2026-12-12'
+  source_hash: 'e0c67ce5'
+  seeded: '2026-12-25'
   fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
-  sections: ['6063c41f']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
+  sections: ['e0c67ce5']
+  blocks: ['e867bc5e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
-Un nœud apparaît sur ces cartes quand son propriétaire le publie, ou quand un
-*observateur* le capte : c'est un nœud qui relaie ce qu'il entend via MQTT. Aucune carte
-n'est donc complète. Les analyseurs montrent le trafic que reçoivent leurs observateurs : paquets,
-routes et activité des canaux. Les messages directs restent chiffrés. Aucun analyseur
-n'en affiche donc le contenu.
+Un nœud apparaît sur ces cartes quand son propriétaire le publie, ou quand un *observateur* l'entend : un nœud qui signale par internet ce qu'il entend. Aucune carte n'est donc complète. Les analyseurs montrent le trafic que leurs observateurs reçoivent : paquets, routes et activité des canaux. Les messages directs restent chiffrés, donc aucun analyseur ne montre ce qu'ils disent.
 
 Un nœud figure sur une carte à l'endroit où son propriétaire l'a placé. Cette position peut être fausse ou
 périmée. Un message en diffusion emprunte plusieurs chemins à la fois. La route affichée sur une carte est le chemin

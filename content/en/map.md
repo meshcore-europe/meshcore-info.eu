@@ -6,7 +6,7 @@ description: "Live MeshCore maps, coverage maps and packet analysers for Europe 
 ---
 
 A node appears on these maps when its owner publishes it, or when an
-*observer* hears it: a node that forwards what it hears over MQTT. So no map
+*observer* hears it: a node that reports what it hears over the internet. So no map
 is complete. Analysers show the traffic their observers receive: packets,
 routes and channel activity. Direct messages stay encrypted, so no analyser
 shows what they say.

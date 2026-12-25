@@ -647,6 +647,12 @@
     "_seeded": "2026-10-21",
     "_source": "2890ece6"
   },
+  "home_live_nodes": {
+    "value": "hallott csomópont az elmúlt 7 napban",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "0e5d5395"
+  },
   "home_live_source": {
     "value": "Adatok forrása: meshcore-analyzer.eu",
     "_ai": true,
@@ -3671,6 +3677,12 @@
     "_seeded": "2026-12-18",
     "_source": "6931289c"
   },
+  "project.meshcore-crypto-guide.desc": {
+    "value": "Hogyan titkosítja a MeshCore a privát üzeneteket, a csatornákat és az átjátszókra való bejelentkezést, eszközfejlesztőknek: a csomag felépítése, a kulcsok és Python-példák. 2026 januárjában készült az akkori firmware-hez, ezért a részleteket ellenőrizd az aktuális forráskódban.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "183be08c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "A MeshCore ökoszisztéma katalógusa: regionális hálózatok a rádióbeállításaikkal, eszközök, firmware-buildek és szoftverek. 3D-nyomtatható házak és az átjátszóparancsok listája is megtalálható benne.",
     "_ai": true,
@@ -5112,10 +5124,10 @@
     "_source": "fc015cac"
   },
   "cmd_erase_desc": {
-    "value": "Törli a csomópont fájlrendszerét, a beállításaival és identitásával együtt, csak soros kapcsolaton. Gyári visszaállításra használd, mert nem vonható vissza.",
+    "value": "Törli a csomópont tárhelyét, a beállításokkal és az identitással együtt. Csak USB-n működik. Gyári visszaállításhoz használd, mert nem vonható vissza.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25",
+    "_source": "12a7bc44"
   },
   "cmd_room_post_desc": {
     "value": "Üzenetet tesz közzé a szobában maga a room server nevében. A szobában mindenki úgy kapja meg, mint bármely más bejegyzést.",
@@ -7926,10 +7938,10 @@
     "_source": "e8dc9deb"
   },
   "booklet_a_cost": {
-    "value": "Az induláshoz csak egy companion kell (a MeshCore így nevezi a fogadó oldali rádió szerepét). 15 eurótól kapsz ilyet, egy jó általában kb. 40 euróba kerül. Nincsenek folyamatos költségek, például előfizetés, és regisztrálnod sem kell.",
+    "value": "A kezdéshez elég egy companion: a kis rádió, amellyel az üzeneteidet küldöd. Már 15 eurótól kapható, egy jó pedig 25–60 euróba kerül. Nincsenek rendszeres költségek, például előfizetés, és nem kell regisztrálnod.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25",
+    "_source": "6b495f26"
   },
   "booklet_q_join": {
     "value": "Hogyan csatlakozhatok?",
@@ -8052,10 +8064,10 @@
     "_source": "6e8065fb"
   },
   "booklet_about": {
-    "value": "A meshcore-info.eu 33 nyelven mutatja be a MeshCore-t Európának: a helyi mesh hálózatok közös beállításait, útmutatóit és eszközeit. Önkéntesek tartják fenn az oldalt, és minden segítséget szívesen fogadnak.",
+    "value": "A meshcore-info.eu Európának magyarázza el a MeshCore-t, 34 nyelven: a beállításokat, az útmutatókat és az eszközöket, amelyeket a helyi meshek megosztanak. Az oldalt önkéntesek tartják fenn, és minden segítség jól jön.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25",
+    "_source": "045421f9"
   },
   "meetings_strip_title": {
     "value": "A következő 8 hét",
@@ -8243,6 +8255,12 @@
     "_seeded": "2026-11-04",
     "_source": "8406d032"
   },
+  "meetings_all_count": {
+    "value": "Mind a(z) {n} találkozó",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "b3506401"
+  },
   "meetings_next": {
     "value": "Következő találkozó",
     "_ai": true,
@@ -8388,10 +8406,22 @@
     "_source": "65a782e4"
   },
   "meetings_add_open": {
-    "value": "Bárki csatlakozhat ehhez a találkozóhoz, meghívó nélkül.",
+    "value": "Erre a találkozóra bárki eljöhet, meghívó nélkül. Nyugodtan jelentkezhetsz előre.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25",
+    "_source": "7b3e4133"
+  },
+  "meetings_add_signup": {
+    "value": "Jelentkezési oldal, ha előbb jelentkezni kell",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "bac7994f"
+  },
+  "meetings_signup": {
+    "value": "Előbb jelentkezz",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "ecf5bcda"
   },
   "meetings_add_open_form": {
     "value": "Űrlap megnyitása a GitHubon",
@@ -8434,6 +8464,12 @@
     "_ai": true,
     "_seeded": "2026-11-04",
     "_source": "6d65a445"
+  },
+  "meetings_add_need_signup": {
+    "value": "Add meg a jelentkezési oldal teljes linkjét, amely így kezdődik: https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "5df0395c"
   },
   "meetings_add_need_open": {
     "value": "Csak olyan találkozókat veszünk fel, amelyekhez bárki csatlakozhat.",
@@ -8634,10 +8670,16 @@
     "_source": "e6c93768"
   },
   "home_near_settings_lead": {
-    "value": "Az alábbi területek mindegyikének saját rádióbeállításai vannak. Válaszd ki a sajátodat.",
+    "value": "Minden környéknek megvannak a saját rádióbeállításai. Válaszd ki a tiédet.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25",
+    "_source": "18bd5f86"
+  },
+  "home_near_meetings_count": {
+    "value": "{n} tervezett",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "cca28cca"
   },
   "home_near_settings_all": {
     "value": "Ajánlott beállítások",

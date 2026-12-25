@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6097329d'
-  seeded: '2026-12-18'
+  source_hash: '12801d33'
+  seeded: '2026-12-25'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', 'f5ffff93', '84186b5b', '99466d49', 'f8008f48', 'e6b1bf13', 'be4643ed']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '681d55b9', '4d086e7e', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', 'deaadc06', '523a2859', 'da56063f', 'fad1588e', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '0c4d0dd2', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc', '02f1fe2f', '875afc9c']
+  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 MeshCore ist freie Software für kleine LoRa-Funkgeräte. LoRa ist eine Funktechnik, die
@@ -63,9 +63,9 @@ So kommt sie durch eine ganze Region.
 Das Mesh gehört niemandem. Jeder Knoten und jeder Repeater gehört jemandem aus
 der Community. Das Mesh reicht so weit wie ihre Repeater.
 
-## Die 3 Arten von Knoten {#roles}
+## Die Arten von Knoten {#roles}
 
-Welche Art von Knoten es ist, wählst du beim Flashen. Dein erster Knoten ist ein Companion.
+Welche Art von Knoten es wird, wählst du, wenn du MeshCore darauf installierst. Dein erster Knoten ist ein Companion. Neben den 3 unten gibt es noch den Sensorknoten, der Dinge misst: siehe [wofür Leute es nutzen](#uses).
 
 **Companion.** Dein eigenes Funkgerät. Du koppelst es per Bluetooth oder USB mit
 der MeshCore-App auf deinem Handy oder Laptop. Manche haben einen eigenen
@@ -99,21 +99,25 @@ diesen Kontakt dem gespeicherten Pfad, und nur die Repeater auf diesem Pfad send
 Bricht der Pfad ab, sendet die App wieder als Flood. Jede Richtung hat einen eigenen Pfad.
 Deine Nachrichten und die Antworten können also über verschiedene Repeater laufen.
 
-Der Empfänger bestätigt jede Direktnachricht. Bei einer ersten Nachricht nimmt die
-Bestätigung den Pfad mit und geht als Flood zurück. Danach folgt sie dem Pfad
-zurück. Deine App zeigt eine Nachricht erst als angekommen an, wenn die Bestätigung
-bei dir eintrifft. Die andere Person hat sie also vielleicht schon gelesen, während deine
-App noch wartet. Dann ging die Bestätigung verloren, oder das Signal auf dem Rückweg war zu schwach.
-
-Adverts spielen für das Routing keine Rolle. Repeater geben Floods weiter und folgen Routen,
-ohne ein einziges Advert gehört zu haben. Ein Advert oder ein QR-Code trägt dich nur
-bei jemandem als Kontakt ein. Diese Person braucht deinen öffentlichen Schlüssel, um dir eine Direktnachricht zu schicken.
+Der Empfänger bestätigt jede Direktnachricht, und deine App markiert sie dann als angekommen. Manchmal geht nur die Bestätigung auf dem Rückweg verloren. Die andere Person hat deine Nachricht dann gelesen, während deine App noch wartet.
 
 Nachrichten an einen Kanal haben keine einzelne Adresse, deshalb gehen sie immer als Flood raus.
 Niemand bestätigt sie: Du siehst nicht, wer eine empfangen hat, und ein Knoten außer Reichweite
 verpasst sie endgültig. Nur ein [Room Server](#roles) speichert Beiträge für später.
 
 Repeater merken sich, was sie kürzlich weitergegeben haben, und verwerfen Kopien, die auf einem anderen Weg erneut ankommen. Eine Nachricht kann bis zu 64 Repeater durchlaufen, oder 32, wenn das Preset 2-Byte-IDs verwendet.
+
+## Wie weit eine Nachricht kommt {#reach}
+
+Observer sind Knoten, die an [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) melden, was sie hören. Ihre Meldungen zeigen, wie weit Nachrichten in der Praxis kommen. Diese Zahlen sind vom 25. Dezember 2026.
+
+Die Observer hörten in 24 Stunden etwa 590.000 verschiedene Pakete, aus 38 Ländern. Allein im Kanal Public schrieben Leute in der Woche davor 7.500 bis 9.500 Nachrichten am Tag.
+
+Die meisten Verbindungen sind kurz. Mehr als die Hälfte der Verbindungen zwischen 2 Knoten ist kürzer als 20 km, und 9 von 10 sind kürzer als 100 km. Die längste Verbindung aus den Niederlanden, die in beide Richtungen funktioniert, reicht 149 km weit, bis nach Deutschland.
+
+Die meisten Pakete kommen nach wenigen Hops an. Ein Hop ist ein Schritt von einem Repeater zum nächsten. Die Hälfte aller Adverts wird innerhalb von 4 Hops gehört, und 9 von 10 innerhalb von 8.
+
+Du erreichst also deine Stadt und deine Region, und manchmal das Nachbarland. Mit dem anderen Ende Europas chattest du nicht, und das ist Absicht: [Regionen](/guides/settings/) halten Nachrichten lokal, damit Sendezeit für die Leute in der Nähe bleibt.
 
 ## Verschlüsselung und Privatsphäre {#encryption}
 
@@ -141,12 +145,7 @@ der nicht mehr verrät, als du willst.
 
 ## Das 868-MHz-Band in Europa {#band}
 
-In Europa nutzt MeshCore einen kleinen Teil des 868-MHz-Bands, den jeder ohne
-Lizenz nutzen darf. Das europäische Funk-Preset EU/UK (Narrow) liegt auf
-869.618 MHz mit einem 62.5-kHz-Kanal. Das liegt im Teilband 869.40-869.65 MHz,
-das bis zu 500 mW e.r.p. erlaubt. Ein Gerät darf dort höchstens 10% der Zeit
-senden. Die Einzelheiten und die Grenzen pro Land findest du im
-[rechtlichen Abschnitt des Repeater-Leitfadens](/repeater-guide/#legal).
+In Europa nutzt MeshCore einen kleinen Teil des 868-MHz-Bands, den jeder ohne Lizenz nutzen darf. Ein *Preset* ist ein fertiger Satz von Funkwerten. Das europäische, EU/UK (Narrow), nutzt 869.618 MHz mit einem 62.5 kHz breiten Kanal. Das liegt im Teilband 869.40-869.65 MHz, in dem bis zu 500 mW e.r.p. erlaubt sind. Ein Gerät darf dort höchstens 10% der Zeit senden. Der [rechtliche Abschnitt der Repeater-Anleitung](/repeater-guide/#legal) nennt die Details und die Grenzen pro Land.
 
 Alle in einer Gegend nutzen dasselbe Preset, sonst hören sich ihre Funkgeräte
 nicht. Manche Länder und Regionen nutzen eine Variante: Deine
@@ -204,12 +203,3 @@ Einige Behörden bauen oder testen eine Rückfallebene auf Basis von MeshCore. W
   Sie nutzen in erster Linie Sprechfunk und MeshCore als zweite Ebene für Text.
 
 Ob das Mesh in deiner Nähe im Notfall funktioniert, weiß niemand.
-
-## Woher die Daten kommen {#data}
-
-Die Suche auf der Seite [lokale Gruppen](/community/) sucht Orte in einer Kopie
-der freien Orts- und Postleitzahllisten von [GeoNames](https://www.geonames.org/),
-lizenziert unter
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Die Kopie liegt auf
-dieser Website. Deine Suche verlässt nie dein Gerät, und es geht keine Anfrage an
-GeoNames.

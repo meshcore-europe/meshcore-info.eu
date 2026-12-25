@@ -5,11 +5,11 @@ description: MeshCore-Nachrichten kommen nicht an? Prüf die Kontakte auf beiden
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b9c60bca'
-  seeded: '2026-12-12'
+  source_hash: '8c894a90'
+  seeded: '2026-12-25'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '9557c96c', 'bf9df677']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', '5e02c996', '2aac749f', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', 'f9cb8da3', '3526eddc', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 Diese Seite bezieht sich auf die MeshCore-Firmware 1.19.0. Prüf zuerst, ob dein Knoten
@@ -43,15 +43,9 @@ als Flood raus und findet eine neue Route.
 
 ## Eine Kanalnachricht kommt nicht an {#channel}
 
-**Du und die andere Person nutzen denselben Kanal.** Ein Kanal besteht aus einem Namen und einem Schlüssel. Bei einem
-Hashtag-Kanal wie `#nl` ergibt sich der Schlüssel aus dem Namen. Derselbe Name ergibt also
-denselben Kanal. Prüf die Schreibweise, mit dem `#`. Bei einem privaten Kanal brauchen du und die andere Person denselben Schlüssel. Unter [Kanäle finden](/guides/channels/) siehst du die Kanäle, die in
-deinem Land zu hören sind, mit ihren Schlüsseln.
+**Prüfe, ob du und die andere Person denselben Kanal nutzen.** Ein Kanal ist ein Name und ein Schlüssel. Bei einem Hashtag-Kanal wie `#nl` folgt der Schlüssel aus dem Namen, also ergibt derselbe Name denselben Kanal. Prüfe die Schreibweise, mit dem `#`. Bei einem privaten Kanal braucht jeder von beiden denselben Schlüssel. [Kanäle finden](/guides/channels/) zeigt die Kanäle, die in deinem Land gehört werden, mit ihren Schlüsseln.
 
-**Die Repeater bei dir haben die Region des Kanals.** Eine Kanalnachricht geht immer als Flood
-raus. Trägt sie eine Region, gibt ein Repeater ohne diese Region sie nicht weiter, wie oben
-bei einer ersten Direktnachricht. Ohne Region geht sie durch, außer der Repeater blockiert
-solche Nachrichten.
+**Prüfe die Region des Kanals.** Eine Kanalnachricht geht immer als Flood. Trägt sie eine Region, gibt ein Repeater, der diese Region nicht hat, sie nicht weiter, wie bei einer ersten Direktnachricht oben. Ohne Region kommt sie durch, außer der Repeater blockiert solche Nachrichten.
 
 ## Deine Nachricht kommt nicht raus {#reach}
 
@@ -72,15 +66,9 @@ Antenne festgeschraubt ist. Bastler berichten von Antennen, die für 868 MHz ver
 für 915 MHz gebaut sind. Mehr dazu im [Antennen-Ratgeber](/guides/antenna/).
 [Verfolge die Route](/support/reach-repeater/#ping), um zu sehen, welcher Hop schwach ist.
 
-**Deine Nachrichten tragen keine Region.** Ein neuer Companion hat keine Region eingestellt.
-Viele Gegenden stellen ihre Repeater so ein, dass sie Nachrichten ohne Region verwerfen, sofort
-oder nach einer bestimmten Zahl von Hops. Dein Knoten filtert eingehende Nachrichten nicht nach
-Region, deshalb liest du die anderen weiterhin. Frag deine [lokale Gruppe](/community/), welche
-Region du einstellen sollst.
+**Prüfe, ob deine Nachrichten eine Region tragen.** Bei einem neuen Companion ist keine Region eingestellt. In vielen Gegenden verwerfen Repeater eine Nachricht ohne Region, sofort oder nach einigen Hops. Dein Knoten filtert nicht nach Region, was er empfängt, also liest du die anderen weiter. Frag deine [lokale Gruppe](/community/), welche Region du einstellen sollst.
 
-**Du hast längere Pfad-Hashes eingestellt.** Repeater mit Firmware 1.13 oder älter verwerfen
-Nachrichten mit einem Pfad-Hash von 2 oder 3 Bytes. Stell ihn in den experimentellen
-Einstellungen der App wieder auf 1 Byte und schick die Nachricht erneut.
+**Prüfe die Größe des Path Hash.** Repeater mit Firmware 1.13 oder älter verwerfen Nachrichten mit einem Path Hash von 2 oder 3 Bytes. Stell ihn in den experimentellen Einstellungen der App auf 1 Byte zurück und sende erneut.
 
 **Die App zeigt auf einem Heltec V4 10 dBm an.** Das stimmt so, also erhöh den Wert nicht: Der
 Verstärker auf dem Board macht daraus etwa 22 dBm.

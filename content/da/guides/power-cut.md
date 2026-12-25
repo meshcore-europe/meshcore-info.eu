@@ -5,11 +5,11 @@ description: 'Gør MeshCore klar til en lang strømafbrydelse: oplad og test din
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd4600a45'
-  seeded: '2026-12-18'
+  source_hash: '4d7e9406'
+  seeded: '2026-12-25'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
+  sections: ['1aeff80d', 'c0199dfb', 'c0c904d3', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', '34a375cc', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 En companion og en repeater på batteri bliver ved med at sende beskeder
@@ -47,13 +47,9 @@ repeaterne omkring dig, deres batterier og trafikken.
 En repeater sender beskeder videre for alle. Kører den på strøm fra nettet,
 stopper den, når strømmen går. Sådan holder du den kørende:
 
-- **Giv den et batteri.** Planlæg efter mindst 5 til 7 dage uden sol. I
-  [repeater-guiden](/repeater-guide/#power) kan du se, hvordan du måler
-  forbruget og dimensionerer batteriet og panelet.
-- **Slå strømbesparelse til.** Med `powersaving on` sover repeateren mellem
-  pakkerne.
-- **Sørg for, at uret overlever.** En repeater uden urmodul mister tiden ved
-  hver strømafbrydelse. Med `clock sync` fra din telefon stiller du det igen.
+- **Giv den et batteri.** Regn med mindst 5 til 7 dage uden sol. [Repeaterguiden](/repeater-guide/#power) viser, hvordan du måler forbruget og dimensionerer batteri og panel.
+- **Slå strømbesparelse til.** `powersaving on` lader repeateren sove mellem pakkerne.
+- **Hold uret rigtigt.** En repeater uden urmodul mister tiden ved hver strømafbrydelse. `clock sync` fra din telefon stiller det igen.
 
 ## Mens strømmen er væk {#during}
 

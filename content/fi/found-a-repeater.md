@@ -5,18 +5,18 @@ description: Löysit pienen laatikon, jossa on antenni, katolta, pylväästä ta
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '018ea943'
-  seeded: '2026-12-13'
+  source_hash: 'f368db5f'
+  seeded: '2026-12-25'
   fields: {title: '8633b4b9', lead: '12b404e8', description: 'a3b7646d'}
-  sections: ['e3b0c442', '6306b5b8', '2662151f', 'd0e9a95d']
-  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', '324858b3', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
+  sections: ['e3b0c442', '7a033bc9', '2662151f', 'd0e9a95d']
+  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', 'd3fcdf44', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
 ---
 
 ## Mitä laite tekee {#what}
 
 [MeshCore](/about/) lähettää tekstiviestejä radiolla ilman internetiä tai liittymää. Toistin vastaanottaa nämä lyhyet viestit ja välittää ne eteenpäin. Korkealta se kantaa pidemmälle, joten näitä laitteita näkee katoilla, pylväissä ja puissa. Vapaaehtoiset asentavat ne ja huolehtivat niistä.
 
-Laite ainoastaan välittää viestejä eteenpäin. Se ei kuvaa eikä tallenna, ja se toimii ilman WiFiä tai internetiä. Ulkona se voi toimia omalla akullaan ja pienellä aurinkopaneelilla. Se voi saada virtansa myös kaapelista. Jos laitteesta kulkee kaapeli rakennukseesi, kysy laitteesta huolehtivalta henkilöltä, mitä varten kaapeli on.
+Viestien välittäminen on kaikki, mitä laatikko tekee. Se ei kuvaa eikä äänitä, ja se toimii ilman Wi-Fiä tai internetiä. Ulkona se voi toimia omalla akullaan ja pienellä aurinkopaneelilla. Se voi myös saada virtaa kaapelista. Jos laatikosta kulkee kaapeli rakennukseesi, kysy laatikosta huolehtivalta ihmiseltä, mitä varten se on.
 
 Laki rajoittaa, kuinka voimakas sen radiosignaali saa olla ja kuinka suuren osan ajasta se saa lähettää. Rakennuksen omistajalle tarkoitettu sivu [kertoo nämä arvot](/guides/host-a-repeater/#radio). Sivulla on myös kansainvälinen raja-arvo ihmisille, jotka seisovat antennin lähellä.
 

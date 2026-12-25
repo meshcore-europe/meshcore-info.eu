@@ -14,7 +14,7 @@ const listOf = (d) => (Array.isArray(d) ? d : Object.values(d).flat());
 const checked = (rows) => rows.map((r) => String(r.last_checked || '')).filter(Boolean).map((s) => new Date(s)).sort((a, b) => b - a)[0];
 
 // The live numbers say what they say on the home; observers as on the network page before the strip.
-const LIVE_TEXT = { packets: 'home_live_packets', countries: 'home_live_countries', repeaters: 'home_live_repeaters', observers: 'net_live_observers' };
+const LIVE_TEXT = { packets: 'home_live_packets', countries: 'home_live_countries', repeaters: 'home_live_repeaters', nodes: 'home_live_nodes', observers: 'net_live_observers' };
 const live = (...keys) => ({ live: true, keys });
 const STRIPS = {
   about: live('packets', 'countries'),
@@ -34,7 +34,7 @@ const STRIPS = {
   guides: 'guides',
   'guides/settings': 'settings',
   'guides/channels': 'channels',
-  'get-started': 'start',
+  'get-started': live('nodes', 'countries'),
   devices: 'devices',
   map: 'maps',
   community: 'community',
@@ -60,7 +60,6 @@ function fixed(kind, lang) {
     case 'guides': return { label: 'strip_label_guides', items: [[loadData('areas').length, 'strip_areas'], [listOf(loadData('commands')).length, 'strip_commands']] };
     case 'settings': return { label: 'strip_label_guides', items: [[loadData('areas').length, 'strip_areas'], [listOf(loadData('presets')).length, 'strip_presets']] };
     case 'channels': return { label: 'strip_label_directory', items: [[channelCountries(), 'strip_channel_countries']] };
-    case 'start': return { label: 'strip_label_directory', items: [[listOf(loadData('devices')).length, 'strip_devices'], [groups().length, 'strip_groups'], [new Set(groups().map((g) => g.country)).size, 'strip_countries']] };
     case 'devices': return { label: 'strip_label_directory', items: [[listOf(loadData('devices')).length, 'strip_devices']] };
     case 'maps': return { label: 'strip_label_directory', items: [[listOf(loadData('maps')).length, 'strip_maps']] };
     case 'community': return { label: 'strip_label_directory', items: [[groups().length, 'strip_groups'], [new Set(groups().map((g) => g.country)).size, 'strip_countries']], src: checkedOn(checked(groups())) };

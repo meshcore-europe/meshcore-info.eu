@@ -5,11 +5,11 @@ description: 'Prepara o MeshCore para um corte de energia longo: carrega e testa
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd4600a45'
-  seeded: '2026-12-18'
+  source_hash: '4d7e9406'
+  seeded: '2026-12-25'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
+  sections: ['1aeff80d', 'c0199dfb', 'c0c904d3', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', '34a375cc', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 Um companion e um repetidor com bateria continuam a passar mensagens quando
@@ -50,14 +50,9 @@ Um repetidor reencaminha mensagens para todos. Se estiver ligado à rede
 elétrica, deixa de funcionar quando a eletricidade falha. Para o manteres a
 funcionar:
 
-- **Dá-lhe uma bateria.** Prevê pelo menos 5 a 7 dias sem sol. O
-  [guia do repetidor](/repeater-guide/#power) mostra como medir o consumo e
-  dimensionar a bateria e o painel.
-- **Ativa a poupança de energia.** Com `powersaving on`, o repetidor dorme
-  entre pacotes.
-- **Garante que o relógio sobrevive.** Um repetidor sem módulo de relógio
-  perde a hora a cada corte de energia. Com `clock sync`, acertas a hora a
-  partir do telemóvel.
+- **Dá-lhe uma bateria.** Conta com pelo menos 5 a 7 dias sem sol. O [guia do repetidor](/repeater-guide/#power) mostra como medir o consumo e dimensionar a bateria e o painel.
+- **Liga a poupança de energia.** `powersaving on` deixa o repetidor dormir entre pacotes.
+- **Mantém o relógio certo.** Um repetidor sem módulo de relógio perde a hora em cada corte de energia. `clock sync` a partir do telemóvel acerta-a de novo.
 
 ## Durante o corte de energia {#during}
 

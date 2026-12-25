@@ -5,16 +5,16 @@ description: Visar MeshCore inga noder eller kontakter? Kontrollera radioförins
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'df4a3078'
-  seeded: '2026-12-12'
+  source_hash: '269e2e62'
+  seeded: '2026-12-25'
   fields: {title: 'f2065b3e', lead: 'c6cf143e', description: '9a6d88cf'}
-  sections: ['83a99ea7', 'b9e83500', '6685312e', 'e5022857', '6c90aa03', 'eb515a45']
-  blocks: ['83a99ea7', 'b94e1928', '581cdc25', 'b48d4393', 'ffb1cdc7', '2b8e3c89', '2290e84b', 'b762c6c1', '51486804', 'c545c4d1', '13154768', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
+  sections: ['83a99ea7', 'c9471222', '2697fe93', 'e7d1fd3c', '0e4e6163', 'eb515a45']
+  blocks: ['83a99ea7', '55d07a06', '581cdc25', 'b48d4393', '7b901d1b', '2b8e3c89', '7b43ed6d', 'cdf7970e', '51486804', 'c545c4d1', 'd8fb9e38', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
 ---
 
 Den här sidan gäller MeshCore firmware 1.19.0.
 
-## 1. Din förinställning stämmer med ditt område {#preset}
+## 1. Kontrollera din förinställning {#preset}
 
 Två noder hör bara varandra när de använder samma frekvens, bandbredd,
 spreading factor och coding rate. Tillsammans utgör de radioförinställningen. Om
@@ -24,19 +24,16 @@ Slå upp vilken förinställning ditt område använder i [inställningarna för
 och ställ in samma i appen. Det räcker inte med namnet på förinställningen:
 kontrollera de 4 värdena.
 
-## 2. Du har skickat en advert {#advert}
+## 2. Skicka en advert {#advert}
 
 Med en advert berättar en nod sitt namn och sin nyckel för meshen. En companion,
 den nod du skickar meddelanden från, skickar bara en när du trycker på
 advert-knappen i appen. Välj flood-advert: repeatrar skickar den vidare. Då får
 noder längre bort veta att du finns, och deras svar når tillbaka till dig.
 
-Repeatrar skickar en flood-advert av sig själva, men som standard bara var 47:e timme.
-En tyst mesh kan se tom ut i ett dygn efter att du har anslutit. Vill du se en
-repeater tidigare kan du be dess ägare, eller din [lokala grupp](/community/),
-att skicka en advert.
+Repeatrar skickar en flood-advert på egen hand, men som standard bara var 47:e timme, och vissa ägare stänger av det. Din lista kan vara tom i 2 dagar efter att du gått med. Vill du se en repeater tidigare, be ägaren, eller din [lokala grupp](/community/), att skicka en advert.
 
-## 3. En repeater finns inom räckvidd {#reach}
+## 3. Hitta en repeater inom räckhåll {#reach}
 
 Din companion skickar inte meddelanden vidare. Utan en repeater inom räckvidd hör
 du bara radioapparaterna nära dig. Inomhus minskar väggarna räckvidden.
@@ -47,7 +44,7 @@ du bara radioapparaterna nära dig. Inomhus minskar väggarna räckvidden.
 - Kontrollera att antennen är fastskruvad. En radio som sänder utan antenn kan
   gå sönder.
 
-## 4. Appen lägger till nya kontakter {#auto-add}
+## 4. Låt appen lägga till nya kontakter {#auto-add}
 
 I appen finns en inställning som lägger till nya kontakter automatiskt. Är den
 avstängd hamnar noderna du hör inte i din lista. Appen lägger också bara till

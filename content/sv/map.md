@@ -6,18 +6,14 @@ description: 'Live-kartor för MeshCore, täckningskartor och paketanalysverktyg
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6063c41f'
-  seeded: '2026-12-12'
+  source_hash: 'e0c67ce5'
+  seeded: '2026-12-25'
   fields: {title: '4b9f20a0', lead: 'fedb89bb', description: '1221974d'}
-  sections: ['6063c41f']
-  blocks: ['dd5f039e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
+  sections: ['e0c67ce5']
+  blocks: ['e867bc5e', '9d4a2ad8', '763fc710', '290333c4', '9fef7e16']
 ---
 
-En nod syns på kartorna när ägaren publicerar den, eller när en
-*observer* hör den: en nod som skickar vidare det den hör via MQTT. Därför är ingen karta
-komplett. Analysverktygen visar trafiken som deras observers tar emot: paket,
-rutter och kanalaktivitet. Direktmeddelanden förblir krypterade, så inget analysverktyg
-visar vad de innehåller.
+En nod syns på de här kartorna när ägaren publicerar den, eller när en *observer* hör den: en nod som rapporterar vad den hör över internet. Därför är ingen karta komplett. Analysatorer visar trafiken som deras observers tar emot: paket, rutter och kanalaktivitet. Direktmeddelanden förblir krypterade, så ingen analysator visar vad de säger.
 
 En nod står på kartan där ägaren har placerat den. Den platsen kan vara fel eller
 inaktuell. Ett flood-meddelande tar flera vägar samtidigt. En rutt på kartan är vägen

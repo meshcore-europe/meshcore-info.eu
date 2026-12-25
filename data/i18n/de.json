@@ -607,6 +607,12 @@
     "_seeded": "2026-10-21",
     "_source": "2890ece6"
   },
+  "home_live_nodes": {
+    "value": "Knoten in den letzten 7 Tagen gehört",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "0e5d5395"
+  },
   "home_live_source": {
     "value": "Zahlen von meshcore-analyzer.eu",
     "_ai": true,
@@ -3441,6 +3447,12 @@
     "_seeded": "2026-12-18",
     "_source": "6931289c"
   },
+  "project.meshcore-crypto-guide.desc": {
+    "value": "Wie MeshCore private Nachrichten, Kanäle und Repeater-Logins verschlüsselt, für Leute, die Tools bauen: der Paketaufbau, die Schlüssel und Python-Beispiele. Geschrieben im Januar 2026 für die damalige Firmware, also prüfe Details im aktuellen Quellcode.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "183be08c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Ein Katalog des MeshCore-Ökosystems: regionale Netze mit ihren Funkeinstellungen, Geräte, Firmware-Builds und Software. Er enthält auch 3D-druckbare Gehäuse und eine Liste der Repeater-Befehle.",
     "_ai": true,
@@ -3910,12 +3922,7 @@
     "_seeded": "2026-11-04",
     "_source": "41cf6794"
   },
-  "area_checked": {
-    "value": "geprüft",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "e61a3d78"
-  },
+  "area_checked": "geprüft",
   "area_add_title": {
     "value": "Dein Gebiet hinzufügen",
     "_ai": true,
@@ -4827,10 +4834,10 @@
     "_source": "fc015cac"
   },
   "cmd_erase_desc": {
-    "value": "Löscht das Dateisystem des Knotens, samt Einstellungen und Identität, nur über seriell. Nutze ihn für einen Werksreset, denn du kannst ihn nicht rückgängig machen.",
+    "value": "Löscht den Speicher des Knotens, samt Einstellungen und Identität. Das geht nur über USB. Nutze ihn für einen Werksreset, denn du kannst ihn nicht rückgängig machen.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25",
+    "_source": "12a7bc44"
   },
   "cmd_room_post_desc": {
     "value": "Postet eine Nachricht im Raum als der Room Server selbst. Alle im Raum empfangen sie wie jeden anderen Beitrag.",
@@ -7356,10 +7363,10 @@
     "_source": "1305821e"
   },
   "menu_promo_sub": {
-    "value": "Poster, eine Broschüre und ein Text, um das Mesh zu zeigen",
+    "value": "Poster, ein Heft, Ausmalbilder und Hintergrundbilder",
     "_ai": true,
-    "_seeded": "2026-12-18",
-    "_source": "15182a32"
+    "_seeded": "2026-12-25",
+    "_source": "4c64a602"
   },
   "menu_press_kit_sub": {
     "value": "Logo, Bilder und ein Text über die Seite",
@@ -7480,7 +7487,7 @@
   "booklet_q_what": "Was ist MeshCore?",
   "booklet_a_what": "MeshCore ist eine Open-Source-Software, welche es ermöglicht, über kleine spezielle Funkgeräte Nachrichten über ein Meshnetzwerk zu übertragen. Dies funktioniert ohne Internet oder kommerzielle Anbieter.",
   "booklet_q_cost": "Was kostet es?",
-  "booklet_a_cost": "Um zu starten, reicht ein Companion (Rollenbezeichnung bei MeshCore für das Funkgerät beim Empfänger) aus. Diese sind ab 15 Euro erhältlich, ein gutes Gerät kostet meist etwa 40 Euro. Laufende Kosten wie Abos oder eine Registrierung sind nicht erforderlich.",
+  "booklet_a_cost": "Um zu starten, reicht ein Companion aus: das kleine Funkgerät, mit dem du deine Nachrichten sendest. Diese sind ab 15 Euro erhältlich, ein gutes Gerät kostet 25 bis 60 Euro. Laufende Kosten wie Abos oder eine Registrierung sind nicht erforderlich.",
   "booklet_q_join": "Wie mache ich mit?",
   "booklet_a_join": "Auf unserer Internetseite findest du Gruppen in deiner Nähe. Dies sind Freiwillige, die das Mesh kennen und dir bei der Einrichtung helfen. Du kannst dich auch in die Thematik einlesen und einfach anfangen. Es ist leichter, als du denkst!",
   "booklet_roof_title": "Ein Repeater auf deinem Dach?",
@@ -7501,7 +7508,7 @@
   "booklet_box": "Kontakt / Notizen",
   "booklet_group_title": "Such dir eine Gruppe, oder lies dich ein",
   "booklet_group_lead": "Scanne den Code, oder besuche eine der Websites, zum Beispiel meshcore-info.eu.",
-  "booklet_about": "meshcore-info.eu erklärt MeshCore für Europa, in 33 Sprachen: die Einstellungen, Anleitungen und Tools, die die lokalen Meshes teilen. Freiwillige pflegen die Seite, und Hilfe ist willkommen.",
+  "booklet_about": "meshcore-info.eu erklärt MeshCore für Europa, in 34 Sprachen: die Einstellungen, Anleitungen und Tools, die die lokalen Meshes teilen. Freiwillige pflegen die Seite, und Hilfe ist willkommen.",
   "meetings_strip_title": {
     "value": "Nächste 8 Wochen",
     "_ai": true,
@@ -7678,6 +7685,12 @@
     "_seeded": "2026-11-04",
     "_source": "8406d032"
   },
+  "meetings_all_count": {
+    "value": "Alle {n} Treffen",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "b3506401"
+  },
   "meetings_next": {
     "value": "Nächstes Treffen",
     "_ai": true,
@@ -7823,10 +7836,22 @@
     "_source": "65a782e4"
   },
   "meetings_add_open": {
-    "value": "Jeder kann ohne Einladung an diesem Treffen teilnehmen.",
+    "value": "Jeder kann zu diesem Treffen kommen, ohne Einladung. Eine Anmeldung vorab ist in Ordnung.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25",
+    "_source": "7b3e4133"
+  },
+  "meetings_add_signup": {
+    "value": "Anmeldeseite, falls man sich vorher anmelden muss",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "bac7994f"
+  },
+  "meetings_signup": {
+    "value": "Vorher anmelden",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "ecf5bcda"
   },
   "meetings_add_open_form": {
     "value": "Formular auf GitHub öffnen",
@@ -7869,6 +7894,12 @@
     "_ai": true,
     "_seeded": "2026-11-04",
     "_source": "6d65a445"
+  },
+  "meetings_add_need_signup": {
+    "value": "Gib den vollständigen Link zur Anmeldeseite an, beginnend mit https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "5df0395c"
   },
   "meetings_add_need_open": {
     "value": "Wir tragen nur Treffen ein, an denen jeder teilnehmen kann.",
@@ -8069,10 +8100,16 @@
     "_source": "e6c93768"
   },
   "home_near_settings_lead": {
-    "value": "Jede Gegend unten hat ihre eigenen Funkeinstellungen. Wähle deine.",
+    "value": "Jede Gegend hat ihre eigenen Funkeinstellungen. Wähle deine.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25",
+    "_source": "18bd5f86"
+  },
+  "home_near_meetings_count": {
+    "value": "{n} geplant",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "cca28cca"
   },
   "home_near_settings_all": {
     "value": "Empfohlene Einstellungen",

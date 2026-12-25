@@ -5,11 +5,11 @@ description: 'Prepara MeshCore para un apagón largo: carga y prueba tu companio
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd4600a45'
-  seeded: '2026-12-18'
+  source_hash: '4d7e9406'
+  seeded: '2026-12-25'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
+  sections: ['1aeff80d', 'c0199dfb', 'c0c904d3', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', '34a375cc', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 Un companion y un repetidor con batería siguen reenviando mensajes cuando ya
@@ -47,14 +47,9 @@ depende de los repetidores que tengas cerca, de sus baterías y del tráfico.
 Un repetidor reenvía los mensajes de todos. Si está conectado a la red
 eléctrica, se apaga cuando se va la luz. Para que siga funcionando:
 
-- **Ponle una batería.** Prevé al menos de 5 a 7 días sin sol. En la
-  [guía del repetidor](/repeater-guide/#power) aprendes a medir el consumo
-  y a dimensionar la batería y el panel.
-- **Activa el ahorro de energía.** Con `powersaving on`, el repetidor
-  duerme entre paquete y paquete.
-- **Prepara el reloj para los cortes.** Un repetidor sin módulo de reloj
-  pierde la hora en cada apagón. Con `clock sync` desde tu móvil vuelves a
-  ponerla en hora.
+- **Ponle una batería.** Calcula al menos de 5 a 7 días sin sol. La [guía del repetidor](/repeater-guide/#power) muestra cómo medir el consumo y dimensionar la batería y el panel.
+- **Activa el ahorro de energía.** `powersaving on` deja que el repetidor duerma entre paquetes.
+- **Mantén el reloj en hora.** Un repetidor sin módulo de reloj pierde la hora en cada corte de luz. `clock sync` desde tu teléfono la vuelve a poner.
 
 ## Mientras no hay luz {#during}
 

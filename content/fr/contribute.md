@@ -5,17 +5,21 @@ description: Ajoute ta communauté, un appareil ou un projet, relis une traducti
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e52033e3'
-  seeded: '2026-12-12'
+  source_hash: '112aae38'
+  seeded: '2026-12-25'
   fields: {title: '97b0c61b', lead: '676d9d91', description: '3bd97cd2'}
-  sections: ['6e9d4b61', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
-  blocks: ['2f9dd6e8', '44167907', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
+  sections: ['6e9d4b61', '8f48f564', '7b37f7d6', 'd4848d5b', 'a0dc19b2', '4b12bb2c', '645c82d3', 'c755b654']
+  blocks: ['2f9dd6e8', '44167907', '2c974708', '889ecdf5', 'b020e1a4', 'f54feb97', '2e9d1fdd', 'b2a902ba', 'b15ce10b', 'f2d98f41', '3db6cb63', '27956f26', 'ee2d6e5e', '2e3c2fc0', '693a5d9d', '8aa01985', '96d8689d', 'c67fd14a', 'f92f7e49', '12ddca6c', 'e947e2a9', '526df4bb', 'e0d3559e']
 ---
 
 Tout le contenu de ce site se trouve dans un
 [dépôt GitHub](https://github.com/meshcore-europe/meshcore-info.eu) public. Pour les petites modifications, tu passes par un formulaire sur GitHub (une issue). Les changements plus importants passent par une pull request : une proposition de modification des fichiers, qu'un mainteneur examine. Un mainteneur vérifie chaque modification avant sa mise en ligne.
 
 Pas de compte GitHub ? Écris-nous sur [Discord](https://discord.meshcore-info.eu/) : un groupe manquant, une information fausse ou une traduction qui sonne bizarrement. Un bénévole s'en charge ensuite.
+
+## Pourquoi nous faisons ce site {#why}
+
+Nous faisons meshcore-info.eu et [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) parce que la technique nous plaît : la radio, les antennes et un réseau que tu construis toi-même. Et parce qu'un maillage qui marche bien aide tous ceux qui s'en servent. Là où beaucoup de répéteurs sont proches les uns des autres, le maillage continue de marcher quand l'un d'eux tombe. Il faut pour cela des gens qui savent quels réglages leurs voisins utilisent, et qui peuvent voir ce que fait leur nœud. Ce site l'explique, et l'analyseur le montre. Les deux sont gratuits, sans publicité, sans liens vers des boutiques et sans pistage.
 
 ## Ajouter ta communauté {#community}
 

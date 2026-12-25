@@ -5,11 +5,11 @@ description: 'Valmistele MeshCore pitkää sähkökatkoa varten: lataa ja testaa
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd4600a45'
-  seeded: '2026-12-18'
+  source_hash: '4d7e9406'
+  seeded: '2026-12-25'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
+  sections: ['1aeff80d', 'c0199dfb', 'c0c904d3', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', '34a375cc', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 Akkukäyttöiset companion ja toistin välittävät viestejä, vaikka sähköt ja
@@ -48,14 +48,9 @@ ympärilläsi olevista toistimista, niiden akuista ja liikenteen määrästä.
 Toistin välittää viestejä eteenpäin kaikille. Verkkovirralla toimiva
 toistin sammuu, kun sähköt katkeavat. Näin pidät sen käynnissä:
 
-- **Anna sille akku.** Varaudu vähintään 5–7 päivään ilman aurinkoa.
-  [Toistinoppaasta](/repeater-guide/#power) näet, miten mittaat kuorman
-  ja mitoitat akun ja paneelin.
-- **Ota virransäästö käyttöön.** Komennolla `powersaving on` toistin voi
-  nukkua pakettien välillä.
-- **Pidä kello ajassa.** Toistin, jossa ei ole kellomoduulia, menettää ajan
-  jokaisessa sähkökatkossa. Asetat ajan uudelleen puhelimesta komennolla
-  `clock sync`.
+- **Anna sille akku.** Varaudu vähintään 5–7 päivään ilman aurinkoa. [Toistinopas](/repeater-guide/#power) näyttää, miten mittaat kulutuksen ja mitoitat akun ja paneelin.
+- **Ota virransäästö käyttöön.** `powersaving on` antaa toistimen nukkua pakettien välillä.
+- **Pidä kello oikeassa.** Toistin, jossa ei ole kellomoduulia, kadottaa ajan jokaisessa sähkökatkossa. `clock sync` puhelimesta asettaa sen uudelleen.
 
 ## Sähkökatkon aikana {#during}
 

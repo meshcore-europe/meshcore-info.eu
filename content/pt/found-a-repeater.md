@@ -5,11 +5,11 @@ description: Encontraste uma caixa pequena com uma antena num telhado, num poste
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '018ea943'
-  seeded: '2026-12-12'
+  source_hash: 'f368db5f'
+  seeded: '2026-12-25'
   fields: {title: '8633b4b9', lead: '12b404e8', description: 'a3b7646d'}
-  sections: ['e3b0c442', '6306b5b8', '2662151f', 'd0e9a95d']
-  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', '324858b3', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
+  sections: ['e3b0c442', '7a033bc9', '2662151f', 'd0e9a95d']
+  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', 'd3fcdf44', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
 ---
 
 ## O que faz a caixa {#what}
@@ -19,11 +19,7 @@ assinatura. Um repetidor recebe essas mensagens curtas e passa-as adiante. Chega
 mais longe a partir de um sítio alto. Por isso encontras estas caixas em
 telhados, postes e árvores. Voluntários instalam-nas e tratam delas.
 
-Passar mensagens adiante é tudo o que a caixa faz. Não filma nem grava, e
-funciona sem Wi-Fi nem internet. Ao ar livre pode funcionar com a sua própria
-bateria e um pequeno painel solar. Também pode funcionar com um cabo. Se um
-cabo sai da caixa para o teu edifício, pergunta à pessoa que trata da caixa
-para que serve.
+Reencaminhar mensagens é tudo o que a caixa faz. Não filma nem grava, e funciona sem Wi-Fi ou internet. No exterior pode funcionar com a sua própria bateria e um pequeno painel solar. Também pode receber energia por um cabo. Se um cabo for da caixa para o teu edifício, pergunta à pessoa que cuida da caixa para que serve.
 
 A lei limita a força do seu sinal de rádio e durante quanto tempo pode emitir. A página
 para o dono de um edifício [indica esses valores](/guides/host-a-repeater/#radio),

@@ -607,6 +607,12 @@
     "_seeded": "2026-10-21",
     "_source": "2890ece6"
   },
+  "home_live_nodes": {
+    "value": "nodes gehoord in de laatste 7 dagen",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "0e5d5395"
+  },
   "home_live_source": {
     "value": "Cijfers van meshcore-analyzer.eu",
     "_ai": true,
@@ -2085,7 +2091,7 @@
     "_source": "bc29e2c9"
   },
   "device.heltec-wifi-lora-32-v4.notes": {
-    "value": "De high-power versie zendt tot 28 dBm, boven de Europese limiet met de meeste antennes: de repeaterhandleiding laat zien hoe je eronder blijft. De basisversie kost minder dan 25 euro, de high-power versie meer. De R8-versie heeft meer geheugen en heeft een eigen firmwarebuild nodig.",
+    "value": "De high-power versie zendt tot 28 dBm, boven de Europese limiet met de meeste antennes: de repeatergids laat zien hoe je eronder blijft. De basisversie kost minder dan 25 euro, de high-power versie meer. De R8-versie heeft meer geheugen en heeft een eigen firmwarebuild nodig.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "5c626e8a"
@@ -2175,7 +2181,7 @@
     "_source": "6a36169b"
   },
   "device.heltec-wireless-tracker-v2.notes": {
-    "value": "Board met GPS en een aansluiting voor een zonnepaneel. Het zendt tot 28 dBm, boven de Europese limiet met de meeste antennes: de repeaterhandleiding laat zien hoe je eronder blijft.",
+    "value": "Board met GPS en een aansluiting voor een zonnepaneel. Het zendt tot 28 dBm, boven de Europese limiet met de meeste antennes: de repeatergids laat zien hoe je eronder blijft.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "e56ec119"
@@ -2229,7 +2235,7 @@
     "_source": "195aa41c"
   },
   "device.heltec-meshtower-v2.notes": {
-    "value": "Weerbestendige metalen behuizing met drie cellen en een zonnepaneel van 10 W, gemaakt voor repeaters. GPS is optioneel. De 30 dBm versie zit boven de Europese limiet: de repeaterhandleiding laat zien hoe je eronder blijft.",
+    "value": "Weerbestendige metalen behuizing met drie cellen en een zonnepaneel van 10 W, gemaakt voor repeaters. GPS is optioneel. De 30 dBm versie zit boven de Europese limiet: de repeatergids laat zien hoe je eronder blijft.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "d935df5c"
@@ -2265,7 +2271,7 @@
     "_source": "7c56a56b"
   },
   "device.lilygo-t-beam-1w.notes": {
-    "value": "Zendt tot 32 dBm, ver boven de Europese limiet: de repeaterhandleiding laat zien hoe je eronder blijft. Heeft een accu van 7,4 V nodig, die het niet oplaadt.",
+    "value": "Zendt tot 32 dBm, ver boven de Europese limiet: de repeatergids laat zien hoe je eronder blijft. Heeft een accu van 7,4 V nodig, die het niet oplaadt.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "9a8d7b03"
@@ -2349,7 +2355,7 @@
     "_source": "0e783fe9"
   },
   "device.rak-wismesh-1w-booster.notes": {
-    "value": "Zendt tot 30 dBm, boven de Europese limiet: de repeaterhandleiding laat zien hoe je eronder blijft. Elke versie werkt óf op een accu óf op 5 V, kijk op het label.",
+    "value": "Zendt tot 30 dBm, boven de Europese limiet: de repeatergids laat zien hoe je eronder blijft. Elke versie werkt óf op een accu óf op 5 V, kijk op het label.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "e03b4d5b"
@@ -2373,7 +2379,7 @@
     "_source": "468b2af6"
   },
   "device.meshnology-w12.notes": {
-    "value": "Open-source board met aansluitingen voor accu en zonnepaneel. Het zendt tot 30 dBm, boven de Europese limiet: de repeaterhandleiding laat zien hoe je eronder blijft.",
+    "value": "Open-source board met aansluitingen voor accu en zonnepaneel. Het zendt tot 30 dBm, boven de Europese limiet: de repeatergids laat zien hoe je eronder blijft.",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "df27901e"
@@ -3446,6 +3452,12 @@
     "_seeded": "2026-12-18",
     "_source": "6931289c"
   },
+  "project.meshcore-crypto-guide.desc": {
+    "value": "Hoe MeshCore privéberichten, kanalen en logins op repeaters versleutelt, voor mensen die tools bouwen: de opbouw van een pakket, de sleutels en voorbeelden in Python. Geschreven in januari 2026 voor de firmware van toen, dus controleer details in de huidige broncode.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "183be08c"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Een catalogus van het MeshCore-ecosysteem: regionale netwerken met hun radio-instellingen, apparaten, firmwarebuilds en software. Je vindt er ook 3D-printbare behuizingen en een lijst met repeatercommando's.",
     "_ai": true,
@@ -3513,7 +3525,7 @@
     "_source": "8e18863a"
   },
   "guides_card_antenna_title": {
-    "value": "Antennehandleiding",
+    "value": "Antennegids",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "3a76cb0e"
@@ -3525,7 +3537,7 @@
     "_source": "3869e4e4"
   },
   "guides_card_repeater_title": {
-    "value": "Repeaterhandleiding",
+    "value": "Repeatergids",
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "4608abcd"
@@ -3712,7 +3724,7 @@
     "_source": "8877399e"
   },
   "area_change_de_hh_regions": {
-    "value": "Voeg de regio's toe die je repeater bedient: HanseMesh, Hamburg en Noord-Duitsland. Laat de weg, want de repeaters in Hamburg blokkeren die.",
+    "value": "Voeg de regio's toe die je repeater bedient: HanseMesh, Hamburg en Noord-Duitsland. Laat de regio de weg, want de repeaters in Hamburg blokkeren die.",
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "0b747464"
@@ -3915,12 +3927,7 @@
     "_seeded": "2026-11-04",
     "_source": "41cf6794"
   },
-  "area_checked": {
-    "value": "gecontroleerd",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "e61a3d78"
-  },
+  "area_checked": "gecontroleerd",
   "area_add_title": {
     "value": "Voeg je gebied toe",
     "_ai": true,
@@ -4832,10 +4839,10 @@
     "_source": "fc015cac"
   },
   "cmd_erase_desc": {
-    "value": "Wist het bestandssysteem van de node, inclusief instellingen en identiteit, alleen via serieel. Gebruik het voor een fabrieksreset, want je kunt het niet ongedaan maken.",
+    "value": "Wist de opslag van de node, inclusief de instellingen en de identiteit. Het werkt alleen via USB. Gebruik het voor een fabrieksreset, want je kunt het niet ongedaan maken.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25",
+    "_source": "12a7bc44"
   },
   "cmd_room_post_desc": {
     "value": "Plaatst een bericht in de room als de room server zelf. Iedereen in de room ontvangt het zoals elk ander bericht.",
@@ -6886,7 +6893,7 @@
     "_source": "d0e38ee3"
   },
   "menu_start_card_body": {
-    "value": "Een board, de app en de instellingen voor je land. De meeste mensen zitten binnen een uur op het mesh.",
+    "value": "Een board, de app en de instellingen voor je land. Je zit binnen een uur op de mesh.",
     "_ai": true,
     "_seeded": "2026-10-27",
     "_source": "7c10acb3"
@@ -7238,7 +7245,7 @@
     "_source": "4b9f20a0"
   },
   "menu_map_sub": {
-    "value": "Hoe ver het mesh reikt",
+    "value": "Hoe ver de mesh reikt",
     "_ai": true,
     "_seeded": "2026-10-27",
     "_source": "4ec1e205"
@@ -7265,7 +7272,7 @@
     "_source": "523487a5"
   },
   "menu_network_card_title": {
-    "value": "Hoe ver het mesh reikt",
+    "value": "Hoe ver de mesh reikt",
     "_ai": true,
     "_seeded": "2026-10-27",
     "_source": "4ec1e205"
@@ -7361,10 +7368,10 @@
     "_source": "1305821e"
   },
   "menu_promo_sub": {
-    "value": "Posters, een boekje en een tekst om de mesh te laten zien",
+    "value": "Posters, een boekje, kleurplaten en achtergronden",
     "_ai": true,
-    "_seeded": "2026-12-18",
-    "_source": "15182a32"
+    "_seeded": "2026-12-25",
+    "_source": "4c64a602"
   },
   "menu_press_kit_sub": {
     "value": "Logo, beelden en een tekst over de site",
@@ -7485,7 +7492,7 @@
   "booklet_q_what": "Wat is MeshCore?",
   "booklet_a_what": "MeshCore is open source software waarmee kleine, speciale radio's berichten doorgeven over een meshnetwerk. Dat werkt zonder internet of commerciële aanbieders.",
   "booklet_q_cost": "Wat kost het?",
-  "booklet_a_cost": "Om te beginnen heb je genoeg aan een companion (de naam die MeshCore gebruikt voor de radio aan de kant van de ontvanger). Die koop je vanaf 15 euro, een goede kost meestal zo'n 40 euro. Vaste kosten zoals een abonnement zijn er niet, en registreren hoeft ook niet.",
+  "booklet_a_cost": "Om te beginnen heb je genoeg aan een companion: de kleine radio waarmee je je berichten stuurt. Die koop je vanaf 15 euro, en een goede kost 25 tot 60 euro. Vaste kosten zoals een abonnement zijn er niet, en registreren hoeft ook niet.",
   "booklet_q_join": "Hoe doe ik mee?",
   "booklet_a_join": "Op onze website vind je groepen bij jou in de buurt. Dat zijn vrijwilligers die de mesh kennen en je helpen met instellen. Je kunt je ook inlezen en gewoon beginnen. Het is makkelijker dan je denkt!",
   "booklet_roof_title": "Een repeater op jouw dak?",
@@ -7506,7 +7513,7 @@
   "booklet_box": "Contact / aantekeningen",
   "booklet_group_title": "Zoek een groep, of lees je in",
   "booklet_group_lead": "Scan de code, of bezoek een van de websites, zoals meshcore-info.eu.",
-  "booklet_about": "meshcore-info.eu legt MeshCore uit voor Europa, in 33 talen: de instellingen, handleidingen en tools die de lokale meshes delen. Vrijwilligers houden de site bij, en hulp is welkom.",
+  "booklet_about": "meshcore-info.eu legt MeshCore uit voor Europa, in 34 talen: de instellingen, handleidingen en tools die de lokale meshes delen. Vrijwilligers houden de site bij, en hulp is welkom.",
   "meetings_strip_title": {
     "value": "Komende 8 weken",
     "_ai": true,
@@ -7683,6 +7690,12 @@
     "_seeded": "2026-11-04",
     "_source": "8406d032"
   },
+  "meetings_all_count": {
+    "value": "Alle {n} bijeenkomsten",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "b3506401"
+  },
   "meetings_next": {
     "value": "Volgende bijeenkomst",
     "_ai": true,
@@ -7828,10 +7841,22 @@
     "_source": "65a782e4"
   },
   "meetings_add_open": {
-    "value": "Iedereen kan aan deze bijeenkomst meedoen, zonder uitnodiging.",
+    "value": "Iedereen mag naar deze bijeenkomst komen, zonder uitnodiging. Eerst aanmelden mag wel.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25",
+    "_source": "7b3e4133"
+  },
+  "meetings_add_signup": {
+    "value": "Aanmeldpagina, als mensen zich eerst moeten aanmelden",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "bac7994f"
+  },
+  "meetings_signup": {
+    "value": "Eerst aanmelden",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "ecf5bcda"
   },
   "meetings_add_open_form": {
     "value": "Open het formulier op GitHub",
@@ -7874,6 +7899,12 @@
     "_ai": true,
     "_seeded": "2026-11-04",
     "_source": "6d65a445"
+  },
+  "meetings_add_need_signup": {
+    "value": "Vul de volledige link naar de aanmeldpagina in, beginnend met https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "5df0395c"
   },
   "meetings_add_need_open": {
     "value": "We vermelden alleen bijeenkomsten waar iedereen aan mee kan doen.",
@@ -8074,10 +8105,16 @@
     "_source": "e6c93768"
   },
   "home_near_settings_lead": {
-    "value": "Elk gebied hieronder heeft zijn eigen radio-instellingen. Kies het jouwe.",
+    "value": "Elk gebied heeft zijn eigen radio-instellingen. Kies die van jou.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25",
+    "_source": "18bd5f86"
+  },
+  "home_near_meetings_count": {
+    "value": "{n} gepland",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "cca28cca"
   },
   "home_near_settings_all": {
     "value": "Aanbevolen instellingen",

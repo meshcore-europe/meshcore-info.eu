@@ -5,11 +5,11 @@ description: 'MeshCore-toistin katollasi tai mastossasi: mitä se vaatii rakennu
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2a5cc073'
-  seeded: '2026-12-13'
+  source_hash: 'd74effb6'
+  seeded: '2026-12-25'
   fields: {title: 'c48c0c90', lead: '5c09c7aa', description: 'c5fccc6f'}
-  sections: ['f29b106e', 'ab54b994', '5c95379c', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
-  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', '807f329f', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
+  sections: ['f29b106e', 'ab54b994', 'c8ea6547', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
+  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', 'afed1ca8', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
 ---
 
 Toistin on pieni radio, joka välittää lyhyitä tekstiviestejä lähellä oleville
@@ -39,11 +39,7 @@ suostumuksesi.
 Rakentaja pyytää sinulta paikkaa maksutta. Toistin pysyy rakentajan omana:
 hän maksaa sen, asentaa sen ja huoltaa sen. Sinulle ei jää ylläpitoa.
 
-Se, käyttääkö toistin sähköäsi, riippuu sen rakenteesta. Ulkona toistin voi
-toimia omalla akullaan ja pienellä aurinkopaneelilla. Silloin rakennukseen ei
-tule kaapelia. Toistin voi toimia myös kaapelilla, joten kysy, tarvitseeko
-tämä pistorasian. Viestien välittämiseen ei tarvita WiFi-yhteyttä eikä
-internetiä. Kotelo ei kuvaa eikä tallenna mitään.
+Se, käyttääkö se sinun sähköäsi, riippuu siitä, miten se on rakennettu. Ulkona toistin voi toimia omalla akullaan ja pienellä aurinkopaneelilla, eikä rakennukseen silloin tule kaapelia. Se voi myös saada virtaa kaapelista, joten kysy, tarvitseeko juuri tämä pistorasian. Viestien välittäminen ei vaadi Wi-Fiä eikä internetiä, eikä laatikko kuvaa tai äänitä.
 
 Joskus se tuo kuitenkin vierailijan. Rakentaja tulee takaisin huoltamaan,
 esimerkiksi vaihtamaan akun. Sopikaa, montako päivää etukäteen hän pyytää

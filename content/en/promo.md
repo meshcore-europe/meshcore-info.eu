@@ -49,7 +49,7 @@ as the source.
 > Each radio passes a message on to the next, from roof to roof, so it can
 > travel many kilometres. Many of these radios run on solar panels and
 > batteries, so the network can keep working when the mobile network is
-> down. Anyone can join with a small radio of about 15 to 40 euros and a
+> down. Anyone can join with a small radio, from 15 euros, and a
 > free app on their phone. [Name of your group] helps you get started and
 > meets [when and where]. More about MeshCore, in 34 languages, is on
 > meshcore-info.eu.

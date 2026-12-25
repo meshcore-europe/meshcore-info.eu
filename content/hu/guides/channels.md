@@ -6,11 +6,11 @@ description: 'Az országodban hallott MeshCore csatornák a MeshCore Analyzer ad
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6082f689'
-  seeded: '2026-10-31'
-  fields: {title: '9905513b', lead: '2ec9282c', description: '2eb1658c'}
-  sections: ['6082f689']
-  blocks: ['35d65281', 'dfcd0f46']
+  source_hash: 'fcde370a'
+  seeded: '2026-12-25'
+  fields: {title: '9905513b', lead: '2ec9282c', description: '1d0dcd37'}
+  sections: ['fcde370a']
+  blocks: ['35d65281', '5241f446']
 ---
 
 A csatorna egy csoportos csevegés a mesh hálózaton. Ha egy csatorna neve #-tel
@@ -18,9 +18,4 @@ kezdődik, a kulcsa ebből a névből származik. A MeshCore appban adj hozzá e
 hashtag csatornát, és írd be a nevét a #-tel együtt. A Public csatorna már be
 van állítva.
 
-Az alábbi lista a [MeshCore Analyzer](https://meshcore-analyzer.eu/) adataiból
-készül. Az Analyzer azokat a csatornákat dekódolja, amelyeket a megfigyelői
-Európa-szerte hallanak. A megfigyelő (observer) egy csomópont, amely MQTT-n
-továbbítja, amit hall. A lista csak azokat a csatornákat mutatja, amelyek
-kulcsát bárki ismerheti: a #csatornákat és a Public csatornát. Az oldalon azt
-látod, mennyire aktív egy csatorna, az üzeneteit nem.
+Az alábbi lista a [MeshCore Analyzer](https://meshcore-analyzer.eu/) oldalról származik. Dekódolja azokat a csatornákat, amelyeket a megfigyelői Európa-szerte hallanak. A megfigyelő olyan csomópont, amely az interneten keresztül jelenti, amit hall. Csak azok a csatornák szerepelnek, amelyeknek a kulcsát bárki ismerheti: a #csatornák és a Public. Az oldal azt mutatja, mennyire aktív egy csatorna, nem az üzeneteit.

@@ -6,7 +6,7 @@ description: "MeshCore app not finding your node over Bluetooth? Check the firmw
 
 This page follows MeshCore firmware 1.19.0.
 
-## 1. You flashed the Bluetooth companion {#firmware}
+## 1. Check that you flashed the Bluetooth companion {#firmware}
 
 Only the companion firmware for Bluetooth talks to the app over Bluetooth.
 

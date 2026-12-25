@@ -7,22 +7,20 @@ eyebrow: 868 MHz · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac192638'
-  seeded: '2026-12-12'
+  source_hash: '0adeb699'
+  seeded: '2026-12-25'
   fields: {title: '4ba5121d', lead: '21a9f471', description: 'fb70b834', eyebrow: '90002d20'}
-  sections: ['ac192638']
-  blocks: ['71f8d339', '6e023204', 'c12b3629']
+  sections: ['0adeb699']
+  blocks: ['240bb2bc', 'e919a4b2', 'c7fc15a2', '6e023204', 'c12b3629']
 ---
 
-Elige aquí una placa y luego [Primeros pasos](/get-started/) te muestra cómo flashearla y emparejar la
-app. Para tu primer nodo, elige un **companion** con batería integrada. Lo llevas
-contigo y envías mensajes desde la app del teléfono o del portátil, por Bluetooth o USB.
-Algunos tienen pantalla y teclado propios y funcionan solos. Para un
-**repetidor** (un nodo que reenvía mensajes, normalmente con energía solar), elige una
-placa de bajo consumo con el procesador nRF52840. Un **room server** guarda
-mensajes para que la gente los lea más tarde. Compra la versión de 868 MHz y conecta
-la antena antes de encenderlo. La [guía de antenas](/guides/antenna/)
-explica qué antena, conector y cable necesita un nodo.
+Para tu primer nodo, elige un **companion** con batería integrada, en la versión de 868 MHz. [Primeros pasos](/get-started/) te lleva después de la caja a tu primer mensaje.
+
+- **Companion:** el nodo que llevas encima y desde el que escribes, con la app en tu teléfono o portátil. Algunos tienen pantalla y teclado propios y funcionan por sí solos.
+- **Repetidor:** un nodo que reenvía mensajes, casi siempre con energía solar. Elige una placa de bajo consumo con el procesador nRF52840.
+- **Room server:** un nodo que guarda mensajes, para que la gente pueda leerlos más tarde.
+
+Conecta la antena antes de encender un nodo. La [guía de antenas](/guides/antenna/) explica qué antena, conector y cable necesita.
 
 Cada placa de abajo tiene un firmware oficial de MeshCore para cada función que indica.
 Cada ficha enlaza a las especificaciones del fabricante y muestra la fecha de nuestra última revisión.

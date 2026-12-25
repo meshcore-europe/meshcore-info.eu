@@ -7,22 +7,20 @@ eyebrow: 868 MHz · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac192638'
-  seeded: '2026-12-13'
+  source_hash: '0adeb699'
+  seeded: '2026-12-25'
   fields: {title: '4ba5121d', lead: '21a9f471', description: 'fb70b834', eyebrow: '90002d20'}
-  sections: ['ac192638']
-  blocks: ['71f8d339', '6e023204', 'c12b3629']
+  sections: ['0adeb699']
+  blocks: ['240bb2bc', 'e919a4b2', 'c7fc15a2', '6e023204', 'c12b3629']
 ---
 
-Válassz itt egy panelt, utána a [Kezdő lépések](/get-started/) oldal megmutatja, hogyan flashelheted, és hogyan
-párosíthatod az alkalmazással. Első csomópontnak válassz beépített akkus **companion** eszközt. Magadnál
-hordod, és a telefonod vagy laptopod alkalmazásából üzensz vele, Bluetoothon vagy USB-n keresztül.
-Némelyiknek saját kijelzője és billentyűzete van, és önállóan is működik. **Átjátszónak**
-(olyan csomópont, amely továbbadja az üzeneteket, többnyire napelemről) válassz nRF52840
-processzoros, alacsony fogyasztású panelt. A **room server** tárolja az üzeneteket, így mások később is
-elolvashatják őket. A 868 MHz-es változatot vedd, és bekapcsolás előtt csatlakoztasd az antennát.
-Az [antennaútmutató](/guides/antenna/) leírja, milyen antenna, csatlakozó és kábel kell egy
-csomóponthoz.
+Első csomópontnak válassz beépített akkumulátoros **companion** eszközt, 868 MHz-es változatban. A [Első lépések](/get-started/) ezután elvisz a doboztól az első üzenetedig.
+
+- **Companion:** a csomópont, amelyet magaddal hordasz, és amelyről üzensz, a telefonodon vagy laptopodon futó alkalmazással. Némelyiknek saját kijelzője és billentyűzete van, és önállóan működik.
+- **Átjátszó:** olyan csomópont, amely továbbadja az üzeneteket, többnyire napelemről. Válassz kis fogyasztású lapot nRF52840 processzorral.
+- **Room server:** olyan csomópont, amely tárolja az üzeneteket, hogy az emberek később elolvashassák őket.
+
+Csatlakoztasd az antennát, mielőtt bekapcsolsz egy csomópontot. Az [antenna-útmutató](/guides/antenna/) elmagyarázza, milyen antenna, csatlakozó és kábel kell.
 
 Az alábbi panelek mindegyikéhez van hivatalos MeshCore-build minden olyan szerepre, amelyet a kártyája feltüntet.
 Minden kártya linkeli a gyártó műszaki adatait, és megmutatja, mikor ellenőriztük őket utoljára.

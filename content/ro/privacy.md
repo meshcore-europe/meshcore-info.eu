@@ -5,11 +5,11 @@ description: Ce păstrează meshcore-info.eu despre tine, ce cere de la alte ser
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '418650f5'
-  seeded: '2026-12-13'
+  source_hash: 'e9508233'
+  seeded: '2026-12-25'
   fields: {title: '54a57c31', lead: '167044e4', description: '43c66faf'}
-  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '02934c92', '98256f33', 'fce0b0e5', 'ccb2e4b3']
-  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', 'd9b6c20b', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
+  sections: ['e3b0c442', '84b04987', 'bbeb0ecd', '56802ec6', '98256f33', 'be4643ed', 'fce0b0e5', 'ccb2e4b3']
+  blocks: ['e3b0c442', '91a1b25a', '59663c2c', '7bc756ee', '06869261', '0f2a12b5', '02547ce1', 'cc58079c', '118f5506', '363d1082', 'fd1a0c4d', '9ec51846', '6a41f393', 'aee4e1b7', 'a8f45d40', '02f1fe2f', '875afc9c', '61e3b1e8', '4641422b', 'a2ffe488', '6f70988f']
 ---
 
 ## Ce nu face acest site {#not}
@@ -49,12 +49,7 @@ site-ului din browser ca să o elimini.
 
 ## Ce cere site-ul altor servere {#requests}
 
-Pagina principală și pagina Rețea afișează cifre live de pe
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu), site administrat de același grup de
-voluntari. Pagina Găsește canale cere de la acel server canalele din țara pe care o
-alegi. Fiecare cerere transmite adresa ta IP, numele și versiunea browserului tău
-(user agent) și, pe Găsește canale, țara pe care ai ales-o. Nicio
-altă pagină nu contactează un alt server.
+Pagina principală și pagina Rețeaua arată cifre în timp real de la [meshcore-analyzer.eu](https://meshcore-analyzer.eu), administrat de același grup de voluntari. Câteva alte pagini, precum Primii pași, arată sub titlu un rând cu aceste cifre. Pagina Găsește canale cere acelui server canalele țării pe care o alegi. Fiecare cerere poartă adresa ta IP, numele și versiunea browserului tău (user agent) și, pe Găsește canale, țara aleasă. O pagină fără aceste cifre nu contactează niciun alt server.
 
 ## Ce vede firma care ne găzduiește {#host}
 
@@ -76,6 +71,10 @@ versiunile MeshCore publicate pe GitHub. GitHub vede serverul care ne găzduieș
 
 Voluntarii care administrează acest site nu activează analiza web Cloudflare și
 nu au acces la jurnalele vizitatorilor individuali.
+
+## De unde vin datele {#data}
+
+Căutarea de pe pagina [grupurilor locale](/community/) caută locuri într-o copie a listelor libere de locuri și coduri poștale de la [GeoNames](https://www.geonames.org/), sub licența [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Copia se află pe acest site. Căutarea ta nu părăsește niciodată dispozitivul tău și nicio cerere nu merge la GeoNames.
 
 ## Linkuri către alte site-uri {#links}
 

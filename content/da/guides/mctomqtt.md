@@ -5,20 +5,14 @@ description: Kør meshcoretomqtt på en Raspberry Pi eller en anden computer, og
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6ea21cd5'
-  seeded: '2026-12-12'
+  source_hash: 'a89b8e16'
+  seeded: '2026-12-25'
   fields: {title: 'fd2dd667', lead: 'fa0c29ce', description: 'ed719ece'}
-  sections: ['b9f2aee4', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
-  blocks: ['b9f2aee4', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
+  sections: ['cb668439', 'dca6b13e', '24caa598', '61b943e5', '55d5754a']
+  blocks: ['cb668439', '231a92ad', 'b80540ea', '46961e94', '51a4e1da', 'b066c819', '0e9623a2', 'fb38b5f9', '7c1f4a97', '789a975f', 'a303d7b9', '04e0dbe0', '04087e05', 'cdaee24b', '2eaf18e9', '726148ad']
 ---
 
-En repeater er en node, der sender beskeder videre. Du vil have dens trafik over på en MQTT-broker:
-din egen til et dashboard eller en database, eller brokeren hos
-[MeshCore Analyzer](https://meshcore-analyzer.eu/). Eller din repeater har ikke
-selv Wi-Fi, men der står en Raspberry Pi eller en server ved siden af den.
-[meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), et værktøj fra fællesskabet,
-er broen: det sender trafikken fra den computer. Din repeater bliver ved med at
-sende videre, for broen læser kun det, som repeateren logger over USB.
+En repeater er en node, der sender beskeder videre. Du kan sende det, den hører, til en MQTT-broker, den server, der modtager det: din egen, til et dashboard eller en database, eller den hos [MeshCore Analyzer](https://meshcore-analyzer.eu/). Det virker også, når din repeater ikke har eget Wi-Fi, men der står en Raspberry Pi eller en server ved siden af. [meshcoretomqtt](https://github.com/Cisien/meshcoretomqtt), et værktøj fra fællesskabet, er broen: det sender trafikken fra den computer. Din repeater bliver ved med at repetere, fordi broen kun læser det, den logger over USB.
 
 ## Det skal du bruge {#need}
 

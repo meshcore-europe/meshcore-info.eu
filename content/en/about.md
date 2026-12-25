@@ -55,9 +55,11 @@ repeater that hears a message sends it again, so it can cross a whole region.
 Nobody owns the mesh. Every node and every repeater belongs to someone in the
 community. The mesh reaches as far as their repeaters do.
 
-## The 3 kinds of node {#roles}
+## The kinds of node {#roles}
 
-You choose what kind of node it is when you flash it. Your first node is a companion.
+You choose what kind of node it is when you put MeshCore on it. Your first node
+is a companion. Besides the 3 below there is a sensor node, which measures
+things: see [what people use it for](#uses).
 
 **Companion.** Your own radio. It pairs with the MeshCore app on your phone or
 laptop over Bluetooth or USB; some have their own screen and keyboard. The app
@@ -89,15 +91,9 @@ follow the recorded route, and only the repeaters on it send. When the route
 breaks, the app floods again. Each direction has a route of its own, so
 your messages and the replies can pass different repeaters.
 
-The receiver confirms each direct message. On a first message the
-confirmation travels with the route and floods back. After that it follows
-the route back. Your app marks a message as arrived only when the confirmation
-reaches you. So the other person may have read it while your app is still
-waiting. In that case the confirmation was lost, or the signal back was too weak.
-
-Adverts play no part in routing. Repeaters pass floods and follow routes
-without having heard a single advert. An advert, or a QR code, only adds you
-to someone's contacts. They need your public key to send you a direct message.
+The receiver confirms each direct message, and your app then marks it as
+arrived. Sometimes only the confirmation gets lost on the way back. The other
+person has then read your message while your app still waits.
 
 Messages to a channel have no single address, so they always flood. Nobody
 confirms them: you do not see who received one, and a node out of range misses
@@ -106,6 +102,28 @@ it for good. Only a [room server](#roles) keeps posts for later.
 Repeaters remember what they recently passed on and drop copies that arrive
 again by another route. A message can cross up to 64 repeaters, or 32 where the preset uses 2-byte
 IDs.
+
+## How far a message gets {#reach}
+
+Observers are nodes that report what they hear to
+[meshcore-analyzer.eu](https://meshcore-analyzer.eu/). Their reports show how
+far messages get in practice. These numbers are from 25 December 2026.
+
+The observers heard about 590,000 different packets in 24 hours, from 38
+countries. In the Public channel alone, people wrote 7,500 to 9,500 messages
+a day in the week before.
+
+Most links are short. More than half of the links between 2 nodes are shorter
+than 20 km, and 9 in 10 are shorter than 100 km. The longest link from the
+Netherlands that works in both directions reaches 149 km, into Germany.
+
+Most packets arrive after a few hops. A hop is one step from one repeater to
+the next. Half of all adverts are heard within 4 hops, and 9 in 10 within 8.
+
+So you reach your town and your region, and sometimes the next country. You
+do not chat with the other side of Europe, and that is on purpose:
+[regions](/guides/settings/) keep messages local, which leaves airtime for
+the people nearby.
 
 ## Encryption and privacy {#encryption}
 
@@ -133,8 +151,8 @@ than you want.
 ## The 868 MHz band in Europe {#band}
 
 In Europe, MeshCore uses a small part of the 868 MHz band that anyone may use
-without a licence. Its European radio preset, EU/UK (Narrow), sits at
-869.618 MHz on a 62.5 kHz channel. That is inside the 869.40-869.65 MHz
+without a licence. A *preset* is a ready set of radio values. The European one, EU/UK (Narrow), uses
+869.618 MHz with a 62.5 kHz channel. That is inside the 869.40-869.65 MHz
 sub-band, which allows up to 500 mW e.r.p. A device may send there at most 10%
 of the time. The
 [legal section of the repeater guide](/repeater-guide/#legal) has the details
@@ -198,12 +216,3 @@ these examples in November 2026.
   They use voice radio first and MeshCore as a second layer for text.
 
 Whether the mesh near you works in an emergency, nobody knows.
-
-## Where the data comes from {#data}
-
-The search on the [local groups](/community/) page looks up places in a copy of
-the free place and postcode lists from [GeoNames](https://www.geonames.org/),
-licensed under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The copy lives on
-this site. Your search never leaves your device, and no request goes to
-GeoNames.

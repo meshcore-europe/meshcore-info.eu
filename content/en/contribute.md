@@ -14,6 +14,17 @@ No GitHub account? Tell us on [Discord](https://discord.meshcore-info.eu/): a
 missing group, a wrong fact or a translation that reads oddly. A volunteer
 takes it from there.
 
+## Why we make this {#why}
+
+We make meshcore-info.eu and
+[meshcore-analyzer.eu](https://meshcore-analyzer.eu/) because we enjoy the
+technology: radio, antennas and a network you build yourself. And because a
+mesh that works well helps everyone on it. Where many repeaters stand close
+together, the mesh keeps working when one of them drops out. That takes
+people who know which settings their neighbours use, and who can see what
+their node does. This site explains it, and the analyser shows it. Both are
+free, without ads, shop links or tracking.
+
 ## Add your community {#community}
 
 Do you run a local MeshCore group that anyone can join? Fill in the

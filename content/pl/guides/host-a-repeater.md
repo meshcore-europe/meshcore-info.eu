@@ -5,11 +5,11 @@ description: 'Przekaźnik MeshCore na twoim dachu albo maszcie: czego wymaga od 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2a5cc073'
-  seeded: '2026-12-12'
+  source_hash: 'd74effb6'
+  seeded: '2026-12-25'
   fields: {title: 'c48c0c90', lead: '5c09c7aa', description: 'c5fccc6f'}
-  sections: ['f29b106e', 'ab54b994', '5c95379c', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
-  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', '807f329f', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
+  sections: ['f29b106e', 'ab54b994', 'c8ea6547', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
+  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', 'afed1ca8', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
 ---
 
 Przekaźnik to małe radio, które przekazuje dalej krótkie wiadomości tekstowe ludzi
@@ -38,11 +38,7 @@ zmienić budynek w inny sposób, wymaga to twojej pisemnej zgody.
 Budujący prosi cię o udostępnienie miejsca za darmo. Przekaźnik pozostaje jego:
 on za niego płaci, stawia go i utrzymuje. Ty nie musisz niczego utrzymywać.
 
-To, czy przekaźnik zużywa twój prąd, zależy od jego budowy. Na zewnątrz może
-działać na własnej baterii i małym panelu słonecznym. Wtedy do budynku nie
-wchodzi żaden kabel. Może też być zasilany kablem, więc zapytaj, czy ten wymaga
-gniazdka. Do przekazywania wiadomości nie potrzebuje Wi-Fi ani internetu.
-Skrzynka niczego nie filmuje ani nie nagrywa.
+To, czy korzysta z twojego prądu, zależy od tego, jak jest zbudowany. Na zewnątrz przekaźnik może działać na własnej baterii i małym panelu słonecznym i wtedy żaden kabel nie wchodzi do budynku. Może też być zasilany kablem, więc zapytaj, czy ten potrzebuje gniazdka. Przekazywanie wiadomości nie wymaga Wi-Fi ani internetu, a skrzynka nie filmuje i nie nagrywa.
 
 Od czasu do czasu wiąże się to jednak z wizytą. Budujący wraca na konserwację,
 na przykład żeby wymienić baterię. Uzgodnij, ile dni wcześniej prosi o dostęp

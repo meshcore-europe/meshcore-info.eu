@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e4e0e0b8'
+  source_hash: '33e23dbb'
   seeded: '2026-12-25'
   fields: {title: '1305821e', lead: '36919c1d', description: '65340232'}
-  sections: ['e3b0c442', 'f957f451', '8fecb0a2', 'a3664b44', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
-  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', 'd07f399c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
+  sections: ['e3b0c442', 'f957f451', '8fecb0a2', '4a5c9169', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
+  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', '7b037f6c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
 ---
 
 ## Afișe {#posters}
@@ -51,15 +51,15 @@ menționează meshcore-info.eu ca sursă.
 
 > **Mesaje prin radio, fără internet**
 >
-> În [orașul tău], oamenii își trimit mesaje text cu radiouri mici,
-> fără internet și fără abonament. Rețeaua se numește MeshCore.
-> Fiecare radio transmite mesajul următorului, de pe un acoperiș pe altul,
-> așa că mesajul poate parcurge mulți kilometri. Multe dintre aceste radiouri
-> funcționează cu panouri solare și baterii. Astfel, rețeaua poate funcționa
-> și când rețeaua mobilă nu merge. Oricine se poate alătura cu un radio mic de
-> aproximativ 15 până la 40 de euro și o aplicație gratuită pe telefon.
-> [Numele grupului tău] te ajută să începi și se întâlnește [când și unde].
-> Mai multe despre MeshCore, în 34 de limbi, găsești pe meshcore-info.eu.
+> În [localitatea ta], oamenii își trimit mesaje text cu radiouri mici,
+> fără internet sau abonament. Rețeaua se numește MeshCore.
+> Fiecare radio dă mesajul mai departe următorului, din acoperiș în acoperiș, așa că poate
+> parcurge mulți kilometri. Multe dintre aceste radiouri merg cu panouri solare și
+> baterii, așa că rețeaua poate continua să funcționeze când rețeaua mobilă
+> cade. Oricine se poate alătura cu un radio mic, de la 15 euro, și o aplicație
+> gratuită pe telefon. [Numele grupului tău] te ajută să începi și
+> se întâlnește [când și unde]. Mai multe despre MeshCore, în 34 de limbi, pe
+> meshcore-info.eu.
 
 ## Planșe de colorat {#colouring}
 

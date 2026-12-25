@@ -5,11 +5,11 @@ description: Nem érkeznek meg a MeshCore-üzeneteid? Ellenőrizd a kapcsolatoka
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b9c60bca'
-  seeded: '2026-12-13'
+  source_hash: '8c894a90'
+  seeded: '2026-12-25'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '9557c96c', 'bf9df677']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', '5e02c996', '2aac749f', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', 'f9cb8da3', '3526eddc', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 Ez az oldal a MeshCore firmware 1.19.0 verzióját követi. Először nézd meg,
@@ -46,17 +46,9 @@ következő üzenet flooddal terjed, és új útvonalat talál.
 
 ## Nem érkezik meg egy csatornaüzenet {#channel}
 
-**Ugyanazt a csatornát használjátok.** A csatorna egy név és egy kulcs. Egy
-hashtages csatornánál, például a `#nl` esetén, a kulcs a névből adódik. Így
-ugyanaz a név ugyanazt a csatornát adja. Ellenőrizd az írásmódot a `#`
-jellel együtt. Privát csatornánál mindkettőtöknek ugyanaz a kulcs kell. A
-[Csatornák keresése](/guides/channels/) oldalon megtalálod az országodban
-hallott csatornákat a kulcsaikkal.
+**Ellenőrizd, hogy a csatorna mindkét csomóponton ugyanaz.** A csatorna egy név és egy kulcs. Egy hashtag csatornánál, mint a `#nl`, a kulcs a névből származik, így ugyanaz a név ugyanazt a csatornát adja. Ellenőrizd az írásmódot, a `#` jellel együtt. Privát csatornánál mindkét félnek ugyanarra a kulcsra van szüksége. A [Csatornák keresése](/guides/channels/) oldal megmutatja az országodban hallott csatornákat a kulcsaikkal együtt.
 
-**A környékbeli átjátszók ismerik a csatorna régióját.** A csatornaüzenet
-mindig flooddal terjed. Ha régiót visz magával, az azt nem ismerő átjátszó nem
-küldi tovább, ahogy a fenti első közvetlen üzenetnél is. Régió nélkül
-továbbmegy, kivéve ha az átjátszó blokkolja ezeket.
+**Ellenőrizd a csatorna régióját.** A csatornaüzenet mindig floodként megy. Ha régiót hordoz, az az átjátszó, amelynek nincs meg ez a régiója, nem adja tovább, ugyanúgy, mint fent az első közvetlen üzenetnél. Régió nélkül átjut, hacsak az átjátszó nem blokkolja az ilyen üzeneteket.
 
 ## Az üzeneted nem jut ki {#reach}
 
@@ -81,16 +73,9 @@ valójában 915 MHz-re készültek. Erről az [antennás útmutatóban](/guides/
 olvashatsz. [Kövesd végig az útvonalat](/support/reach-repeater/#ping), hogy
 lásd, melyik ugrás gyenge.
 
-**Az üzeneteid nem visznek régiót.** Egy új companionon nincs beállítva régió.
-Sok területen úgy állítják be az átjátszókat, hogy eldobják a régió nélküli
-üzenetet, azonnal vagy néhány ugrás után. A csomópontod nem szűri régió
-szerint, amit fogad, ezért a többiek üzeneteit továbbra is olvasod. Kérdezd
-meg a [helyi csoportodat](/community/), melyik régiót állítsd be.
+**Ellenőrizd, hogy az üzeneteid hordoznak-e régiót.** Egy új companionon nincs beállítva régió. Sok területen az átjátszók eldobják a régió nélküli üzenetet, azonnal vagy néhány ugrás után. A csomópontod nem szűri régió szerint, amit fogad, ezért továbbra is olvasod a többieket. Kérdezd meg a [helyi csoportodat](/community/), melyik régiót állítsd be.
 
-**Hosszabb útvonal-hasheket állítottál be.** Az 1.13-as vagy régebbi firmware-t
-futtató átjátszók eldobják a 2 vagy 3 bájtos útvonal-hasht tartalmazó
-üzeneteket. Állítsd vissza 1 bájtra az app kísérleti beállításaiban, és küldd
-el újra.
+**Ellenőrizd az útvonalhash méretét.** Az 1.13 vagy régebbi firmware-t futtató átjátszók eldobják azokat az üzeneteket, amelyeknek az útvonalhashe 2 vagy 3 bájt. Állítsd vissza 1 bájtra az alkalmazás kísérleti beállításaiban, és küldd el újra.
 
 **Az app 10 dBm-et mutat egy Heltec V4-en.** Ez így helyes, ne emeld meg: a
 panelen lévő erősítő ebből kb. 22 dBm-et csinál.

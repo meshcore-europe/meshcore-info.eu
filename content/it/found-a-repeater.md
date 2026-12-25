@@ -5,11 +5,11 @@ description: Hai trovato una piccola scatola con un'antenna su un tetto, su un p
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '018ea943'
-  seeded: '2026-12-12'
+  source_hash: 'f368db5f'
+  seeded: '2026-12-25'
   fields: {title: '8633b4b9', lead: '12b404e8', description: 'a3b7646d'}
-  sections: ['e3b0c442', '6306b5b8', '2662151f', 'd0e9a95d']
-  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', '324858b3', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
+  sections: ['e3b0c442', '7a033bc9', '2662151f', 'd0e9a95d']
+  blocks: ['e3b0c442', 'd43bbea7', 'e0796d34', 'd3fcdf44', 'c07afdba', '6c0f469e', '78706099', '7cb6bcc2', '3d8f28f8', '5e986960', 'ad188793', '1caf7a25', '648e131d']
 ---
 
 ## Cosa fa la scatola {#what}
@@ -19,11 +19,7 @@ abbonamento. Un ripetitore riceve questi brevi messaggi e li inoltra. Da un
 punto alto arriva più lontano: per questo trovi queste scatole su tetti, pali
 e alberi. Dei volontari le installano e se ne occupano.
 
-Inoltrare messaggi è l'unica cosa che fa la scatola. Non filma e non registra,
-e funziona senza Wi-Fi né internet. All'aperto può funzionare con una propria
-batteria e un piccolo pannello solare. Può anche essere alimentata via cavo. Se un
-cavo passa dalla scatola al tuo edificio, chiedi a chi si occupa della scatola a
-cosa serve.
+Inoltrare messaggi è tutto ciò che fa la scatola. Non filma e non registra, e funziona senza Wi-Fi o internet. All'aperto può funzionare con la propria batteria e un piccolo pannello solare. Può anche ricevere corrente da un cavo. Se un cavo va dalla scatola al tuo edificio, chiedi a chi si occupa della scatola a cosa serve.
 
 La legge limita la potenza del suo segnale radio e la quota di tempo in cui
 può trasmettere. La pagina per il proprietario di un edificio

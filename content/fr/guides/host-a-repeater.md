@@ -5,11 +5,11 @@ description: 'Un répéteur MeshCore sur ton toit ou ton mât : ce qu''il demand
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2a5cc073'
-  seeded: '2026-12-12'
+  source_hash: 'd74effb6'
+  seeded: '2026-12-25'
   fields: {title: 'c48c0c90', lead: '5c09c7aa', description: 'c5fccc6f'}
-  sections: ['f29b106e', 'ab54b994', '5c95379c', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
-  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', '807f329f', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
+  sections: ['f29b106e', 'ab54b994', 'c8ea6547', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
+  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', 'afed1ca8', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
 ---
 
 Un répéteur est une petite radio qui relaie de courts messages texte pour les gens
@@ -38,11 +38,7 @@ modifier le bâtiment d'une autre façon, il attend ton accord écrit.
 Le monteur te demande l'emplacement, gratuitement. Le répéteur reste à lui : il le
 paie, l'installe et l'entretient. Tu n'as aucun entretien à faire.
 
-Selon sa conception, il utilise ou non ton électricité. En extérieur,
-un répéteur peut tourner sur sa propre batterie et un petit panneau solaire : aucun câble
-n'entre alors dans le bâtiment. Il peut aussi fonctionner sur secteur, alors demande si
-celui-ci a besoin d'une prise. Pour relayer les messages, il ne faut ni Wi-Fi ni internet,
-et le boîtier ne filme ni n'enregistre rien.
+Qu'il consomme ton courant ou non dépend de la façon dont il est construit. Dehors, un répéteur peut tourner sur sa propre batterie et un petit panneau solaire, et alors aucun câble n'entre dans le bâtiment. Il peut aussi être alimenté par un câble, donc demande si celui-ci a besoin d'une prise. Relayer des messages ne demande ni Wi-Fi ni internet, et le boîtier ne filme pas et n'enregistre rien.
 
 En revanche, il implique une visite de temps en temps. Le monteur revient pour l'entretien,
 par exemple pour changer la batterie. Fixe avec lui combien de jours à l'avance il demande

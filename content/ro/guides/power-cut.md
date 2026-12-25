@@ -5,11 +5,11 @@ description: 'Pregătește MeshCore pentru o pană lungă de curent: încarcă �
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd4600a45'
-  seeded: '2026-12-18'
+  source_hash: '4d7e9406'
+  seeded: '2026-12-25'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
+  sections: ['1aeff80d', 'c0199dfb', 'c0c904d3', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', '34a375cc', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 Un companion și un repetor alimentate de baterie transmit mai departe
@@ -49,13 +49,9 @@ criză: depinde de repetoarele din jur, de bateriile lor și de trafic.
 Un repetor transmite mai departe mesajele tuturor. Dacă e alimentat de la
 priză, se oprește odată cu curentul. Ca să rămână pornit:
 
-- **Dă-i o baterie.** Plănuiește cel puțin 5 până la 7 zile fără soare.
-  În [ghidul pentru repetoare](/repeater-guide/#power) afli cum
-  măsori consumul și cum dimensionezi bateria și panoul.
-- **Activează economisirea energiei.** Cu `powersaving on`, repetorul
-  doarme între pachete.
-- **Ai grijă de ceas.** Un repetor fără modul de ceas pierde ora la fiecare
-  pană de curent. Cu `clock sync` de pe telefon o setezi din nou.
+- **Dă-i o baterie.** Socotește cel puțin 5 până la 7 zile fără soare. [Ghidul pentru repetoare](/repeater-guide/#power) arată cum măsori consumul și cum dimensionezi bateria și panoul.
+- **Pornește economisirea de energie.** `powersaving on` lasă repetorul să doarmă între pachete.
+- **Ține ceasul corect.** Un repetor fără modul de ceas pierde ora la fiecare pană de curent. `clock sync` de pe telefon o setează din nou.
 
 ## Cât timp nu ai curent {#during}
 
