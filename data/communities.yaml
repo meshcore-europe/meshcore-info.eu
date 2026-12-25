@@ -1616,10 +1616,8 @@
     source: "https://www.openstreetmap.org/relation/86754"
     checked: 2026-12-25
   radius_km: 110
-  name: Mesh Alsace - Vosges
-  links:
-  - type: discord
-    url: "https://discord.gg/szGsyhQ6m"
+  name: Mesh Alsace - Lorraine
+  links: []
   channels:
   - "#france"
   - "#alsace"
