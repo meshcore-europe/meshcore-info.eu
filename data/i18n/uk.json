@@ -2873,6 +2873,12 @@
     "_seeded": "2026-11-02",
     "_source": "f22be170"
   },
+  "community.fr-mesh-alsace-vosges.desc": {
+    "value": "Група MeshCore в Ельзасі, Лотарингії та Вогезах, щоб люди могли підтримувати зв'язок, коли не працюють інтернет або мобільні мережі.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "c737c279"
+  },
   "community.de-bsmesh.desc": {
     "value": "Мережа MeshCore для агломерації Брауншвейга.",
     "_ai": true,

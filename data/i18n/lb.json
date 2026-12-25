@@ -2873,6 +2873,12 @@
     "_seeded": "2026-11-02",
     "_source": "f22be170"
   },
+  "community.fr-mesh-alsace-vosges.desc": {
+    "value": "Grupp fir MeshCore am Elsass, a Loutrengen an an de Vogesen, fir datt d'Leit a Kontakt bleiwen, wann Internet oder Handysnetz ausfalen.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "c737c279"
+  },
   "community.de-bsmesh.desc": {
     "value": "MeshCore-Netz fir d'Géigend ronderëm Braunschweig.",
     "_ai": true,

@@ -2873,6 +2873,12 @@
     "_seeded": "2026-10-26",
     "_source": "f22be170"
   },
+  "community.fr-mesh-alsace-vosges.desc": {
+    "value": "Gruppe for MeshCore i Alsace, Lorraine og Vogeserne, så folk kan holde kontakten, når internettet eller mobilnettet svigter.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "c737c279"
+  },
   "community.de-bsmesh.desc": {
     "value": "MeshCore-netværk for Braunschweig og omegn.",
     "_ai": true,

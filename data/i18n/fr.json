@@ -2873,6 +2873,12 @@
     "_seeded": "2026-10-26",
     "_source": "f22be170"
   },
+  "community.fr-mesh-alsace-vosges.desc": {
+    "value": "Groupe MeshCore en Alsace, en Lorraine et dans les Vosges, pour rester en contact quand internet ou les réseaux mobiles tombent.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "c737c279"
+  },
   "community.de-bsmesh.desc": {
     "value": "Réseau MeshCore pour la grande région de Brunswick.",
     "_ai": true,

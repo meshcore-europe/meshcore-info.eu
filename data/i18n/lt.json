@@ -2873,6 +2873,12 @@
     "_seeded": "2026-11-02",
     "_source": "f22be170"
   },
+  "community.fr-mesh-alsace-vosges.desc": {
+    "value": "MeshCore grupė Elzase, Lotaringijoje ir Vogėzuose, kad žmonės galėtų palaikyti ryšį, kai neveikia internetas ar mobilieji tinklai.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "c737c279"
+  },
   "community.de-bsmesh.desc": {
     "value": "MeshCore tinklas Braunšveigo apylinkėse.",
     "_ai": true,

@@ -2873,6 +2873,12 @@
     "_seeded": "2026-11-02",
     "_source": "f22be170"
   },
+  "community.fr-mesh-alsace-vosges.desc": {
+    "value": "Skupina za MeshCore v Alzaciji, Loreni in Vogezih, da ljudje ostanejo v stiku, ko internet ali mobilna omrežja odpovejo.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "c737c279"
+  },
   "community.de-bsmesh.desc": {
     "value": "Omrežje MeshCore za širše območje Braunschweiga.",
     "_ai": true,

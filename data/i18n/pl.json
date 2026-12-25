@@ -2873,6 +2873,12 @@
     "_seeded": "2026-10-26",
     "_source": "f22be170"
   },
+  "community.fr-mesh-alsace-vosges.desc": {
+    "value": "Grupa MeshCore w Alzacji, Lotaryngii i Wogezach, aby ludzie mogli utrzymać kontakt, gdy internet lub sieci komórkowe zawodzą.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "c737c279"
+  },
   "community.de-bsmesh.desc": {
     "value": "Sieć MeshCore dla aglomeracji Brunszwiku.",
     "_ai": true,

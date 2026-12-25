@@ -2648,6 +2648,12 @@
     "_seeded": "2026-10-26",
     "_source": "f22be170"
   },
+  "community.fr-mesh-alsace-vosges.desc": {
+    "value": "Gruppe für MeshCore im Elsass, in Lothringen und in den Vogesen, damit Menschen in Kontakt bleiben, wenn Internet oder Mobilfunk ausfallen.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "c737c279"
+  },
   "community.de-bsmesh.desc": {
     "value": "MeshCore-Netzwerk für den Großraum Braunschweig.",
     "_ai": true,

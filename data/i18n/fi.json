@@ -2873,6 +2873,12 @@
     "_seeded": "2026-10-26",
     "_source": "f22be170"
   },
+  "community.fr-mesh-alsace-vosges.desc": {
+    "value": "MeshCore-ryhmä Elsassissa, Lothringenissa ja Vogeeseilla, jotta ihmiset voivat pitää yhteyttä, kun internet tai matkapuhelinverkko pettää.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "c737c279"
+  },
   "community.de-bsmesh.desc": {
     "value": "MeshCore-verkko Braunschweigin seudulle.",
     "_ai": true,

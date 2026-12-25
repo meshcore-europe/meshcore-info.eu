@@ -2873,6 +2873,12 @@
     "_seeded": "2026-11-02",
     "_source": "f22be170"
   },
+  "community.fr-mesh-alsace-vosges.desc": {
+    "value": "Grupp għal MeshCore fl-Alsazja, fil-Lorena u fil-Vosges, biex in-nies ikunu jistgħu jibqgħu f'kuntatt meta l-internet jew in-netwerks mobbli ma jaħdmux.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "c737c279"
+  },
   "community.de-bsmesh.desc": {
     "value": "Netwerk MeshCore għaż-żona usa' ta' Braunschweig.",
     "_ai": true,

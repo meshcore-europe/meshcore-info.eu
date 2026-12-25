@@ -2873,6 +2873,12 @@
     "_seeded": "2026-10-26",
     "_source": "f22be170"
   },
+  "community.fr-mesh-alsace-vosges.desc": {
+    "value": "Ομάδα για το MeshCore στην Αλσατία, τη Λωρραίνη και τα Βόσγια, για επαφή όταν πέφτουν το internet ή τα δίκτυα κινητής.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "c737c279"
+  },
   "community.de-bsmesh.desc": {
     "value": "Δίκτυο MeshCore για την ευρύτερη περιοχή του Μπράουνσβαϊγκ.",
     "_ai": true,

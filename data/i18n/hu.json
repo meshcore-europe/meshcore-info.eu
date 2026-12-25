@@ -2873,6 +2873,12 @@
     "_seeded": "2026-10-26",
     "_source": "f22be170"
   },
+  "community.fr-mesh-alsace-vosges.desc": {
+    "value": "MeshCore-csoport Elzászban, Lotaringiában és a Vogézekben, hogy az emberek kapcsolatban maradhassanak, ha az internet vagy a mobilhálózat kiesik.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "c737c279"
+  },
   "community.de-bsmesh.desc": {
     "value": "MeshCore-hálózat Braunschweig tágabb térségére.",
     "_ai": true,

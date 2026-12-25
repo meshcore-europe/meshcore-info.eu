@@ -2873,6 +2873,12 @@
     "_seeded": "2026-11-02",
     "_source": "f22be170"
   },
+  "community.fr-mesh-alsace-vosges.desc": {
+    "value": "Grup de MeshCore a Alsàcia, Lorena i els Vosges, perquè la gent pugui mantenir el contacte quan fallen internet o les xarxes mòbils.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "c737c279"
+  },
   "community.de-bsmesh.desc": {
     "value": "Xarxa MeshCore de l'àrea metropolitana de Braunschweig.",
     "_ai": true,

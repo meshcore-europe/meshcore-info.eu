@@ -2873,6 +2873,12 @@
     "_seeded": "2026-12-21",
     "_source": "f22be170"
   },
+  "community.fr-mesh-alsace-vosges.desc": {
+    "value": "مجموعة MeshCore في الألزاس واللورين والفوج، ليبقى الناس على تواصل عند تعطل الإنترنت أو شبكات الجوال.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "c737c279"
+  },
   "community.de-bsmesh.desc": {
     "value": "شبكة MeshCore لمنطقة براونشفايغ الكبرى.",
     "_ai": true,

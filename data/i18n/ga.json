@@ -2873,6 +2873,12 @@
     "_seeded": "2026-11-02",
     "_source": "f22be170"
   },
+  "community.fr-mesh-alsace-vosges.desc": {
+    "value": "Grúpa MeshCore in Alsace, Lorraine agus na Vosges, le fanacht i dteagmháil nuair a theipeann ar an idirlíon nó ar líonraí soghluaiste.",
+    "_ai": true,
+    "_seeded": "2026-12-25",
+    "_source": "c737c279"
+  },
   "community.de-bsmesh.desc": {
     "value": "Líonra MeshCore do mhórcheantar Braunschweig.",
     "_ai": true,
