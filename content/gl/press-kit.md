@@ -1,5 +1,5 @@
 ---
-title: Promoción e kit de prensa
+title: Kit de prensa
 lead: Fálalles a outras persoas de meshcore-info.eu co logotipo, as imaxes e un texto xa preparado. Úsaos en noticias e publicacións, e cita meshcore-info.eu como fonte.
 description: O logo, as imaxes, os vídeos e un texto breve sobre meshcore-info.eu, de uso libre para a prensa e os grupos locais.
 build:
@@ -8,39 +8,20 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b67702c7'
-  seeded: '2026-12-19'
-  fields: {title: 'fc691b26', lead: '266f611f', description: 'd4c57fea'}
-  sections: ['e3b0c442', 'ee7ba544', '6f034862', 'f62115a5', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'e992d1d6', '07bc2867', '43a1e8eb']
-  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '0c76673f', 'eca97c16', '44ccff53', '1289b943', '147f0edb', 'adb108f8', '9f96bbaa', '4d6fa3ea', '442015ad', '04c4da55', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'ffa667e3', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '838c15c8', '655a72ee', 'f2bb686a']
+  source_hash: 'e2056d75'
+  seeded: '2026-12-25'
+  fields: {title: '32640cd8', lead: '266f611f', description: 'd4c57fea'}
+  sections: ['e3b0c442', '51bcbc66', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'fa343b9e', '9984655f']
+  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '8a3cb541', 'eca97c16', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'fc2a15d1', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '85dcef58']
 ---
 
 ## Sobre o sitio {#about}
 
 **En 1 frase.** meshcore-info.eu explica MeshCore para Europa: os axustes, as guías e as ferramentas que comparten as redes locais.
 
-**En 1 parágrafo.** MeshCore envía mensaxes por radio, sen internet nin subscrición. Unhas pequenas radios LoRa chamadas repetidores reenvían cada mensaxe, e en toda Europa as súas redes únense nunha soa. As rexións, as zonas das que non sae unha mensaxe, manteñen o tráfico no ámbito local, así que os teus axustes dependen de onde vivas. meshcore-info.eu reúne eses axustes, as guías e as ferramentas nun só lugar, en 33 linguas. Tamén te orienta cara ao grupo local máis próximo. Escríbeno persoas voluntarias, sen anuncios, ligazóns a tendas nin seguimento.
+**En 1 parágrafo.** MeshCore envía mensaxes por radio, sen internet nin subscrición. Unhas pequenas radios LoRa chamadas repetidores reenvían cada mensaxe, e en toda Europa as súas redes únense nunha soa. As rexións, as zonas das que non sae unha mensaxe, manteñen o tráfico no ámbito local, así que os teus axustes dependen de onde vivas. meshcore-info.eu reúne eses axustes, as guías e as ferramentas nun só lugar, en 34 linguas. Tamén te orienta cara ao grupo local máis próximo. Escríbeno persoas voluntarias, sen anuncios, ligazóns a tendas nin seguimento.
 
 Copia calquera dos dous textos tal como está, ou acúrtao. Cita o sitio como meshcore-info.eu, en minúsculas, con .eu. Para un texto máis longo, copia a nota de prensa da [publicación de lanzamento](/blog/welcome/).
-
-## Ligazóns curtas para a malla {#short-links}
-
-Estas ligazóns ocupan menos espazo nunha mensaxe da malla. Cada unha ábrese na lingua
-de quen a toca. Cando damos un nome, mantémolo sempre activo.
-
-{{< short-links >}}
-
-## Folleto {#booklet}
-
-[![O folleto despregado: na parte de atrás, a caixa de contacto baleira, e na de diante, a vila vista desde arriba coa súa rede](/media/booklet/meshcore-info-booklet-thumb.webp)](/media/booklet/meshcore-info-booklet-en.pdf)
-
-Reparte este folleto nun posto, ou dállo ao dono dun tellado que queiras usar. Responde ás primeiras preguntas: que é MeshCore, canto custa, como funciona, que supón un repetidor nun tellado e como atopar o teu grupo local. Na parte de atrás hai espazo para os teus datos de contacto.
-
-1. [Descarga o folleto en PDF](/media/booklet/meshcore-info-booklet-en.pdf), 1 folla A4.
-2. Imprímeo polas dúas caras, virando polo bordo curto, ao 100%.
-3. Escribe o teu nome ou o do teu grupo na caixa baleira e dobra a folla unha vez.
-
-Imprime tantos como queiras.
 
 ## Logotipo {#logo}
 
@@ -71,8 +52,7 @@ Imprime tantos como queiras.
 Usa o logotipo, a icona, as imaxes e os vídeos en noticias, publicacións e charlas sobre
 meshcore-info.eu ou MeshCore. Úsaos tamén para poñer unha ligazón ao sitio. Cita
 meshcore-info.eu como fonte, cunha ligazón sempre que poidas. Podes cambiarlles o tamaño e
-recortalos, e tamén acurtar os vídeos. Usa os fondos de pantalla como fondo das
-túas propias pantallas.
+recortalos, e tamén acurtar os vídeos.
 
 Non os uses en anuncios, en produtos nin en merchandising, nin de forma que
 suxira que te apoiamos. A música do vídeo de lanzamento pertence aos seus
@@ -90,9 +70,4 @@ o logotipo e os textos de MeshCore, vai alí.
 O equipo responde ás preguntas da prensa e dos grupos locais en
 [Discord](https://discord.meshcore-info.eu/).
 
-## Fondos de pantalla {#wallpapers}
-
-[![A vila como un pequeno diorama nun pedestal, un fondo de pantalla metade claro, metade escuro](/media/wallpapers/20-press-kit-thumb.webp)](/promo/#scenes)
-
-Cada escena das páxinas deste sitio é tamén un fondo de pantalla para o escritorio, en versión clara
-e escura. [Descarga as 27 escenas como fondos de pantalla](/promo/#scenes).
+Buscas algo para repartir ou colgar? En [Promoción](/promo/) tes os carteis, o folleto, os fondos de pantalla e as ligazóns curtas.

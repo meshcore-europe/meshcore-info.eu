@@ -5,8 +5,8 @@ description: "A booklet that explains MeshCore on 1 folded A4 sheet, in 33 langu
 ---
 
 You can now print 2 things to tell people near you about the mesh: a
-[booklet](/press-kit/#booklet) that explains MeshCore, and 9
-[colouring pages](/wallpapers/#colouring). Both are free, so print as many as
+[booklet](/promo/#booklet) that explains MeshCore, and 9
+[colouring pages](/promo/#colouring). Both are free, so print as many as
 you like.
 
 ## A booklet to hand out {#booklet}
@@ -20,7 +20,7 @@ Write your name or your group in the empty box on the back. The code next to
 it opens Local groups in the booklet's language.
 
 Print it on both sides, flipped on the short edge, at 100%, and fold it once.
-The booklet comes in 33 languages, and the press kit offers the one you read
+The booklet comes in 33 languages, and Promo offers the one you read
 the site in. Spot a mistake in yours? Tell us on
 [Discord](https://discord.meshcore-info.eu/), or report it on GitHub with the
 [translation form](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).

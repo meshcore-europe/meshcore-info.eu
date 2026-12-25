@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd9c35160'
-  seeded: '2026-12-19'
+  source_hash: 'e4e0e0b8'
+  seeded: '2026-12-25'
   fields: {title: '1305821e', lead: '36919c1d', description: '65340232'}
-  sections: ['e3b0c442', 'f957f451', '8fecb0a2', '4978364c', 'ad7781a5', '7f5701fa', 'e857aa82', '06b6f08d']
-  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', '936abdc7', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '5b49fc0f', '3f0f4a56', 'ba292d14', '147f0edb', '0ca35f9d']
+  sections: ['e3b0c442', 'f957f451', '8fecb0a2', 'a3664b44', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
+  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', 'd07f399c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
 ---
 
 ## Plakatai {#posters}
@@ -58,7 +58,7 @@ nurodyk meshcore-info.eu.
 > baterijų ir akumuliatorių. Todėl tinklas gali veikti ir tada, kai mobilusis
 > ryšys neveikia. Prisijungti gali bet kas: reikia mažos radijo stotelės už
 > maždaug 15–40 eurų ir nemokamos programėlės telefone. [Tavo grupės pavadinimas]
-> padeda pradėti ir susitinka [kada ir kur]. Daugiau apie MeshCore 33 kalbomis
+> padeda pradėti ir susitinka [kada ir kur]. Daugiau apie MeshCore 34 kalbomis
 > rasi meshcore-info.eu.
 
 ## Spalvinimo lapai {#colouring}
@@ -129,8 +129,7 @@ Spausdink spalvinimo lapus kiek nori kartų ir dalink juos.
 
 Naudok ekrano fonus kaip savo ekranų foną ir dalinkis jais nepakeistais:
 ženklas kampe nurodo šaltinį. Nenaudok jų reklamoje, ant gaminių ar
-atributikos. [Reklamos ir spaudos rinkinyje](/press-kit/) rasi logotipą,
-daugiau vaizdų ir trumpą tekstą apie svetainę.
+atributikos.
 
 ## Trumpos nuorodos {#short-links}
 
@@ -139,5 +138,4 @@ ją paspaudusio žmogaus kalba.
 
 {{< short-links >}}
 
-Rašai apie pačią svetainę? [Reklamos ir spaudos rinkinyje](/press-kit/) rasi
-logotipą, vaizdus ir tekstą apie meshcore-info.eu.
+Rašai apie pačią svetainę? [Spaudos rinkinyje](/press-kit/) rasi logotipą, vaizdus ir tekstą apie meshcore-info.eu.

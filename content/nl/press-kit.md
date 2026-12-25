@@ -1,5 +1,5 @@
 ---
-title: Promo- en perskit
+title: Presskit
 lead: Vertel anderen over meshcore-info.eu met het logo, de beelden en een kant-en-klare tekst. Gebruik ze in nieuwsberichten en posts, en noem meshcore-info.eu als bron.
 description: Het logo, beelden, video's en een korte tekst over meshcore-info.eu, vrij te gebruiken voor de pers en lokale groepen.
 build:
@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b67702c7'
-  seeded: '2026-12-18'
-  fields: {title: 'fc691b26', lead: '266f611f', description: 'd4c57fea'}
-  sections: ['e3b0c442', 'ee7ba544', '6f034862', 'f62115a5', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'e992d1d6', '07bc2867', '43a1e8eb']
-  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '0c76673f', 'eca97c16', '44ccff53', '1289b943', '147f0edb', 'adb108f8', '9f96bbaa', '4d6fa3ea', '442015ad', '04c4da55', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'ffa667e3', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '838c15c8', '655a72ee', 'f2bb686a']
+  source_hash: 'e2056d75'
+  seeded: '2026-12-25'
+  fields: {title: '32640cd8', lead: '266f611f', description: 'd4c57fea'}
+  sections: ['e3b0c442', '51bcbc66', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'fa343b9e', '9984655f']
+  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '8a3cb541', 'eca97c16', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'fc2a15d1', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '85dcef58']
 ---
 
 ## Over de site {#about}
@@ -24,32 +24,13 @@ instellingen, handleidingen en tools die de lokale meshes delen.
 of abonnement. Kleine LoRa-radio's die repeaters heten, geven elk bericht door,
 en in heel Europa sluiten hun meshes op elkaar aan tot één geheel. Regio's, de gebieden waarin een bericht
 blijft, houden het verkeer lokaal, dus je instellingen hangen af van waar je woont. meshcore-info.eu verzamelt die instellingen, de
-handleidingen en de tools op één plek, in 33 talen. De site wijst je ook de weg
+handleidingen en de tools op één plek, in 34 talen. De site wijst je ook de weg
 naar de lokale groep bij jou in de buurt. Vrijwilligers schrijven de site, zonder advertenties, webshoplinks of
 tracking.
 
 Kopieer een van beide teksten zoals hij is, of kort hem in. Noem de site
 meshcore-info.eu, in kleine letters, met .eu. Voor een langere tekst kopieer
 je het persbericht uit de [lanceringspost](/blog/welcome/).
-
-## Korte links voor de mesh {#short-links}
-
-Deze links nemen minder ruimte in een mesh-bericht in. Elke link opent in de taal
-van wie erop tikt. Elke naam die we uitgeven, blijft werken.
-
-{{< short-links >}}
-
-## Boekje {#booklet}
-
-[![Het boekje opengevouwen: achterop het lege vak voor contactgegevens, voorop de stad van bovenaf met haar netwerk](/media/booklet/meshcore-info-booklet-thumb.webp)](/media/booklet/meshcore-info-booklet-en.pdf)
-
-Deel dit boekje uit op een stand, of geef het aan de eigenaar van een dak dat je wilt gebruiken. Het beantwoordt de eerste vragen: wat MeshCore is, wat het kost, hoe het werkt, wat een repeater op een dak inhoudt en hoe je je lokale groep vindt. Achterop is ruimte voor je eigen contactgegevens.
-
-1. [Download het boekje als pdf](/media/booklet/meshcore-info-booklet-en.pdf), 1 A4-vel.
-2. Druk het dubbelzijdig af op 100%, omslaan langs de korte zijde.
-3. Schrijf je naam of groep in het lege vak en vouw het vel één keer.
-
-Print er zoveel als je wilt.
 
 ## Logo {#logo}
 
@@ -80,8 +61,7 @@ Print er zoveel als je wilt.
 Gebruik het logo, het icoon, de afbeeldingen en de video's in nieuws, posts en
 presentaties over meshcore-info.eu of MeshCore. Je mag ze ook gebruiken om naar
 de site te linken. Noem meshcore-info.eu als bron, waar het kan met een link.
-Je mag ze schalen en bijsnijden, en de video's inkorten. Gebruik de
-achtergronden voor je eigen schermen.
+Je mag ze schalen en bijsnijden, en de video's inkorten.
 
 Gebruik ze niet in advertenties, op producten of merchandise, of op een manier
 die suggereert dat wij achter jou staan. De muziek in de lanceringsvideo is
@@ -99,9 +79,4 @@ Voor het logo en de teksten van MeshCore ga je daarheen.
 Het team beantwoordt vragen van de pers en van lokale groepen op
 [Discord](https://discord.meshcore-info.eu/).
 
-## Achtergronden {#wallpapers}
-
-[![Het stadje als klein diorama op een sokkel, een achtergrond half licht, half donker](/media/wallpapers/20-press-kit-thumb.webp)](/promo/#scenes)
-
-Elke scène op de pagina's van deze site is ook een bureaubladachtergrond, in licht
-en in donker. [Download de 27 scènes als achtergrond](/promo/#scenes).
+Zoek je iets om uit te delen of op te hangen? Op [Promo](/promo/) staan de posters, het boekje, de wallpapers en de korte links.

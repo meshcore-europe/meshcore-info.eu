@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd9c35160'
-  seeded: '2026-12-18'
+  source_hash: 'e4e0e0b8'
+  seeded: '2026-12-25'
   fields: {title: '1305821e', lead: '36919c1d', description: '65340232'}
-  sections: ['e3b0c442', 'f957f451', '8fecb0a2', '4978364c', 'ad7781a5', '7f5701fa', 'e857aa82', '06b6f08d']
-  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', '936abdc7', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '5b49fc0f', '3f0f4a56', 'ba292d14', '147f0edb', '0ca35f9d']
+  sections: ['e3b0c442', 'f957f451', '8fecb0a2', 'a3664b44', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
+  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', 'd07f399c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
 ---
 
 ## Posters {#posters}
@@ -55,7 +55,7 @@ meshcore-info.eu als bron.
 > accu's, zodat het netwerk kan blijven werken als het mobiele netwerk
 > uitvalt. Iedereen kan meedoen met een kleine radio van zo'n 15 tot 40
 > euro en een gratis app op de telefoon. [Naam van je groep] helpt je op
-> weg en komt samen [wanneer en waar]. Meer over MeshCore, in 33 talen,
+> weg en komt samen [wanneer en waar]. Meer over MeshCore, in 34 talen,
 > staat op meshcore-info.eu.
 
 ## Kleurplaten {#colouring}
@@ -126,9 +126,7 @@ Print de kleurplaten zo vaak als je wilt en deel ze uit.
 
 Gebruik de achtergronden op je eigen schermen en deel ze zoals ze zijn: het
 woordmerk in de hoek noemt de bron. Gebruik ze niet in advertenties, op
-producten of merchandise. In de
-[promo- en perskit](/press-kit/) vind je het logo, meer beelden en een korte
-tekst over de site.
+producten of merchandise.
 
 ## Korte links {#short-links}
 
@@ -137,5 +135,4 @@ link opent in de taal van wie erop tikt.
 
 {{< short-links >}}
 
-Schrijf je over de site zelf? [Promo- en perskit](/press-kit/) heeft het
-logo, de beelden en een tekst over meshcore-info.eu.
+Schrijf je over de site zelf? In de [presskit](/press-kit/) vind je het logo, de beelden en een tekst over meshcore-info.eu.

@@ -5,16 +5,16 @@ description: Buklets, kas izskaidro MeshCore uz 1 salocītas A4 lapas 33 valodā
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac0a08ff'
-  seeded: '2026-11-26'
+  source_hash: '0da6f390'
+  seeded: '2026-12-25'
   fields: {title: 'bc214aa9', description: 'fbb8addc'}
-  sections: ['5245c51b', 'ca784700', '2a077487']
-  blocks: ['5245c51b', '494382fd', 'b096dfe5', '28666635', '0b281518', '873740bd', '1e5b9199']
+  sections: ['d55e4468', '5a1e189c', '2a077487']
+  blocks: ['d55e4468', '494382fd', 'b096dfe5', '28666635', '91e5f6cf', '873740bd', '1e5b9199']
 ---
 
 Tagad vari izdrukāt 2 lietas, lai pastāstītu cilvēkiem savā apkārtnē par mesh tīklu:
-[bukletu](/press-kit/#booklet), kas izskaidro MeshCore, un 9
-[krāsojamas lapas](/wallpapers/#colouring). Abas ir bez maksas, tāpēc drukā, cik
+[bukletu](/promo/#booklet), kas izskaidro MeshCore, un 9
+[krāsojamas lapas](/promo/#colouring). Abas ir bez maksas, tāpēc drukā, cik
 vien vēlies.
 
 ## Buklets, ko izdalīt {#booklet}
@@ -28,7 +28,7 @@ Aizmugurē tukšajā lodziņā ieraksti savu vārdu vai savas grupas nosaukumu. 
 blakus tam atver vietējo grupu lapu bukleta valodā.
 
 Drukā to uz abām pusēm, apgriežot pa īso malu, 100% mērogā, un pārloki vienreiz.
-Buklets ir pieejams 33 valodās, un preses komplekts tev piedāvā to valodu, kurā
+Buklets ir pieejams 33 valodās, un Popularizēšana tev piedāvā to valodu, kurā
 tu lasi vietni. Pamanīji kļūdu savā valodā? Pastāsti mums
 [Discord](https://discord.meshcore-info.eu/) vai ziņo par to GitHub, izmantojot
 [tulkojuma veidlapu](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).

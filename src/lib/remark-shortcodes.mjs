@@ -56,7 +56,7 @@ export function parseParams(raw, where) {
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
-// The press kit's list of short links: the pages by their own title, and one example of each kind of area.
+// Promo's list of short links: the pages by their own title, and one example of each kind of area.
 export function shortLinksTable(lang) {
   const titleOf = (path) => {
     const file = contentFile(lang, path) || contentFile('en', path);

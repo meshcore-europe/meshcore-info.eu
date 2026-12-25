@@ -5,14 +5,14 @@ description: Lankstinukas, kuris paaiškina MeshCore 1 sulankstytame A4 lape, 33
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac0a08ff'
-  seeded: '2026-11-26'
+  source_hash: '0da6f390'
+  seeded: '2026-12-25'
   fields: {title: 'bc214aa9', description: 'fbb8addc'}
-  sections: ['5245c51b', 'ca784700', '2a077487']
-  blocks: ['5245c51b', '494382fd', 'b096dfe5', '28666635', '0b281518', '873740bd', '1e5b9199']
+  sections: ['d55e4468', '5a1e189c', '2a077487']
+  blocks: ['d55e4468', '494382fd', 'b096dfe5', '28666635', '91e5f6cf', '873740bd', '1e5b9199']
 ---
 
-Dabar gali atsispausdinti 2 dalykus ir papasakoti aplinkiniams apie mesh tinklą: [lankstinuką](/press-kit/#booklet), kuris paaiškina MeshCore, ir 9 [spalvinimo puslapius](/wallpapers/#colouring). Abu nemokami, tad spausdink tiek, kiek nori.
+Dabar gali atsispausdinti 2 dalykus ir papasakoti aplinkiniams apie mesh tinklą: [lankstinuką](/promo/#booklet), kuris paaiškina MeshCore, ir 9 [spalvinimo puslapius](/promo/#colouring). Abu nemokami, tad spausdink tiek, kiek nori.
 
 ## Lankstinukas, kurį gali išdalyti {#booklet}
 
@@ -20,7 +20,7 @@ Dabar gali atsispausdinti 2 dalykus ir papasakoti aplinkiniams apie mesh tinklą
 
 Kitoje pusėje esančiame tuščiame langelyje įrašyk savo vardą arba grupės pavadinimą. Šalia esantis kodas atveria puslapį „Vietinės grupės“ lankstinuko kalba.
 
-Spausdink ant abiejų lapo pusių, versdamas per trumpąjį kraštą, 100 % mastu. Tada sulenk lapą vieną kartą. Lankstinukas išleistas 33 kalbomis. Spaudos rinkinyje rasi tą kalbą, kuria skaitai svetainę. Pastebėjai klaidą savo kalbos versijoje? Parašyk mums [Discord](https://discord.meshcore-info.eu/) arba pranešk apie ją GitHub per [vertimo formą](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).
+Spausdink ant abiejų lapo pusių, versdamas per trumpąjį kraštą, 100 % mastu. Tada sulenk lapą vieną kartą. Lankstinukas išleistas 33 kalbomis. Puslapyje Reklama rasi tą kalbą, kuria skaitai svetainę. Pastebėjai klaidą savo kalbos versijoje? Parašyk mums [Discord](https://discord.meshcore-info.eu/) arba pranešk apie ją GitHub per [vertimo formą](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).
 
 ## Spalvinimo puslapiai {#colouring}
 

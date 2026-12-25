@@ -565,14 +565,14 @@
           "page": "press-kit",
           "href": "/press-kit/",
           "label": {
-            "nl": "Promo & presskit",
-            "en": "Promo & press kit",
-            "de": "Promo & Pressekit"
+            "nl": "Presskit",
+            "en": "Press kit",
+            "de": "Pressekit"
           },
           "sub": {
-            "nl": "Logo, beelden, wallpapers en een tekst over de site",
-            "en": "Logo, images, wallpapers and a text about the site",
-            "de": "Logo, Bilder, Wallpaper und ein Text über die Seite"
+            "nl": "Logo, beelden en een tekst over de site",
+            "en": "Logo, images and a text about the site",
+            "de": "Logo, Bilder und ein Text über die Seite"
           },
           "icon": "play"
         }

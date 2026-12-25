@@ -5,14 +5,14 @@ description: Llyfryn sy'n esbonio MeshCore ar 1 ddalen A4 wedi'i phlygu, mewn 33
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac0a08ff'
-  seeded: '2026-11-26'
+  source_hash: '0da6f390'
+  seeded: '2026-12-25'
   fields: {title: 'bc214aa9', description: 'fbb8addc'}
-  sections: ['5245c51b', 'ca784700', '2a077487']
-  blocks: ['5245c51b', '494382fd', 'b096dfe5', '28666635', '0b281518', '873740bd', '1e5b9199']
+  sections: ['d55e4468', '5a1e189c', '2a077487']
+  blocks: ['d55e4468', '494382fd', 'b096dfe5', '28666635', '91e5f6cf', '873740bd', '1e5b9199']
 ---
 
-Gelli di nawr argraffu 2 beth i ddweud wrth bobl yn dy ymyl am y rhwyll: [llyfryn](/press-kit/#booklet) sy'n esbonio MeshCore, a 9 [tudalen liwio](/wallpapers/#colouring). Mae'r ddau am ddim, felly argraffa gymaint ag y mynni di.
+Gelli di nawr argraffu 2 beth i ddweud wrth bobl yn dy ymyl am y rhwyll: [llyfryn](/promo/#booklet) sy'n esbonio MeshCore, a 9 [tudalen liwio](/promo/#colouring). Mae'r ddau am ddim, felly argraffa gymaint ag y mynni di.
 
 ## Llyfryn i'w roi i bobl {#booklet}
 
@@ -25,7 +25,7 @@ Ysgrifenna dy enw neu enw dy grŵp yn y blwch gwag ar y cefn. Mae'r cod wrth ei
 ymyl yn agor Grwpiau lleol yn iaith y llyfryn.
 
 Argraffa fe ar y ddwy ochr, gan ei droi ar yr ymyl fer, ar 100%, a phlyga fe
-unwaith. Mae'r llyfryn ar gael mewn 33 iaith, ac mae'r pecyn i'r wasg yn cynnig
+unwaith. Mae'r llyfryn ar gael mewn 33 iaith, ac mae Hyrwyddo yn cynnig
 yr iaith rwyt ti'n darllen y wefan ynddi. Wedi gweld camgymeriad yn dy un di?
 Dwed wrthon ni ar [Discord](https://discord.meshcore-info.eu/), neu rho wybod
 ar GitHub gyda'r

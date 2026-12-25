@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd9c35160'
-  seeded: '2026-12-19'
+  source_hash: 'e4e0e0b8'
+  seeded: '2026-12-25'
   fields: {title: '1305821e', lead: '36919c1d', description: '65340232'}
-  sections: ['e3b0c442', 'f957f451', '8fecb0a2', '4978364c', 'ad7781a5', '7f5701fa', 'e857aa82', '06b6f08d']
-  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', '936abdc7', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '5b49fc0f', '3f0f4a56', 'ba292d14', '147f0edb', '0ca35f9d']
+  sections: ['e3b0c442', 'f957f451', '8fecb0a2', 'a3664b44', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
+  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', 'd07f399c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
 ---
 
 ## Plakaty {#posters}
@@ -58,7 +58,7 @@ jako źródło.
 > słonecznych i akumulatorach. Dlatego sieć może działać dalej, gdy sieć komórkowa
 > padnie. Każdy może dołączyć z małym radiem za około 15 do 40 euro
 > i darmową aplikacją na telefonie. [Nazwa twojej grupy] pomaga ci zacząć i
-> spotyka się [kiedy i gdzie]. Więcej o MeshCore, w 33 językach, znajdziesz na
+> spotyka się [kiedy i gdzie]. Więcej o MeshCore, w 34 językach, znajdziesz na
 > meshcore-info.eu.
 
 ## Kolorowanki {#colouring}
@@ -130,8 +130,6 @@ Drukuj kolorowanki tyle razy, ile chcesz, i rozdawaj je.
 Używaj tapet jako tła na swoich ekranach i udostępniaj je w niezmienionej formie:
 logo w rogu wskazuje źródło. Nie używaj ich
 w reklamach, na produktach ani gadżetach.
-W [Materiałach promocyjnych i prasowych](/press-kit/) znajdziesz logo, więcej obrazów i krótki tekst
-o stronie.
 
 ## Krótkie linki {#short-links}
 
@@ -140,5 +138,4 @@ w języku osoby, która go kliknie.
 
 {{< short-links >}}
 
-Piszesz o samej stronie? W [Materiałach promocyjnych i prasowych](/press-kit/) znajdziesz logo,
-obrazy i tekst o meshcore-info.eu.
+Piszesz o samej stronie? W [Materiałach prasowych](/press-kit/) znajdziesz logo, obrazy i tekst o meshcore-info.eu.

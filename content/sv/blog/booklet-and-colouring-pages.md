@@ -5,16 +5,16 @@ description: En folder som förklarar MeshCore på 1 vikt A4-ark, på 33 språk,
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac0a08ff'
-  seeded: '2026-11-26'
+  source_hash: '0da6f390'
+  seeded: '2026-12-25'
   fields: {title: 'bc214aa9', description: 'fbb8addc'}
-  sections: ['5245c51b', 'ca784700', '2a077487']
-  blocks: ['5245c51b', '494382fd', 'b096dfe5', '28666635', '0b281518', '873740bd', '1e5b9199']
+  sections: ['d55e4468', '5a1e189c', '2a077487']
+  blocks: ['d55e4468', '494382fd', 'b096dfe5', '28666635', '91e5f6cf', '873740bd', '1e5b9199']
 ---
 
 Nu kan du skriva ut 2 saker som berättar om mesh-nätet för folk i din närhet: en
-[folder](/press-kit/#booklet) som förklarar MeshCore, och 9
-[målarbilder](/wallpapers/#colouring). Båda är gratis, så skriv ut så många du
+[folder](/promo/#booklet) som förklarar MeshCore, och 9
+[målarbilder](/promo/#colouring). Båda är gratis, så skriv ut så många du
 vill.
 
 ## En folder att dela ut {#booklet}
@@ -28,7 +28,7 @@ Skriv ditt namn eller din grupps namn i den tomma rutan på baksidan. Med koden
 bredvid öppnar du Local groups på samma språk som foldern.
 
 Skriv ut den dubbelsidigt, vänd längs kortsidan, i skala 100 %, och vik den en
-gång. Foldern finns på 33 språk. I pressmaterialet hittar du den på det språk du
+gång. Foldern finns på 33 språk. På Promo hittar du den på det språk du
 läser webbplatsen på. Har du hittat ett fel i din version? Berätta för oss på
 [Discord](https://discord.meshcore-info.eu/), eller rapportera det på GitHub via
 [översättningsformuläret](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).

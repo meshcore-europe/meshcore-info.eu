@@ -5,14 +5,14 @@ description: Брошура, която обяснява MeshCore на 1 сгъ�
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac0a08ff'
-  seeded: '2026-11-26'
+  source_hash: '0da6f390'
+  seeded: '2026-12-25'
   fields: {title: 'bc214aa9', description: 'fbb8addc'}
-  sections: ['5245c51b', 'ca784700', '2a077487']
-  blocks: ['5245c51b', '494382fd', 'b096dfe5', '28666635', '0b281518', '873740bd', '1e5b9199']
+  sections: ['d55e4468', '5a1e189c', '2a077487']
+  blocks: ['d55e4468', '494382fd', 'b096dfe5', '28666635', '91e5f6cf', '873740bd', '1e5b9199']
 ---
 
-Вече можеш да разпечаташ 2 неща, с които да разкажеш на хората около теб за mesh мрежата: [брошура](/press-kit/#booklet), която обяснява MeshCore, и 9 [страници за оцветяване](/wallpapers/#colouring). И двете са безплатни, затова разпечатай колкото искаш.
+Вече можеш да разпечаташ 2 неща, с които да разкажеш на хората около теб за mesh мрежата: [брошура](/promo/#booklet), която обяснява MeshCore, и 9 [страници за оцветяване](/promo/#colouring). И двете са безплатни, затова разпечатай колкото искаш.
 
 ## Брошура за раздаване {#booklet}
 
@@ -20,7 +20,7 @@ translation:
 
 На гърба има празно поле: напиши в него името си или името на групата си. Кодът до него отваря Local groups на езика на брошурата.
 
-Разпечатай я двустранно, с обръщане по късата страна, в мащаб 100%, и я сгъни веднъж. Брошурата е на 33 езика. В прес комплекта ще намериш тази на езика, на който четеш сайта. Откри ли грешка в своята? Кажи ни в [Discord](https://discord.meshcore-info.eu/) или я съобщи в GitHub чрез [формуляра за преводи](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).
+Разпечатай я двустранно, с обръщане по късата страна, в мащаб 100%, и я сгъни веднъж. Брошурата е на 33 езика. На страницата Промо ще намериш тази на езика, на който четеш сайта. Откри ли грешка в своята? Кажи ни в [Discord](https://discord.meshcore-info.eu/) или я съобщи в GitHub чрез [формуляра за преводи](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).
 
 ## Страници за оцветяване {#colouring}
 

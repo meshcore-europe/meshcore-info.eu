@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd9c35160'
-  seeded: '2026-12-19'
+  source_hash: 'e4e0e0b8'
+  seeded: '2026-12-25'
   fields: {title: '1305821e', lead: '36919c1d', description: '65340232'}
-  sections: ['e3b0c442', 'f957f451', '8fecb0a2', '4978364c', 'ad7781a5', '7f5701fa', 'e857aa82', '06b6f08d']
-  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', '936abdc7', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '5b49fc0f', '3f0f4a56', 'ba292d14', '147f0edb', '0ca35f9d']
+  sections: ['e3b0c442', 'f957f451', '8fecb0a2', 'a3664b44', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
+  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', 'd07f399c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
 ---
 
 ## Affiches {#posters}
@@ -56,7 +56,7 @@ comme source.
 > des batteries. Le réseau peut donc continuer à fonctionner quand le réseau mobile est
 > en panne. Tout le monde peut participer avec une petite radio d'environ 15 à 40 euros et une
 > application gratuite sur son téléphone. [Nom de ton groupe] t'aide à démarrer et
-> se réunit [quand et où]. Plus d'infos sur MeshCore, en 33 langues, sur
+> se réunit [quand et où]. Plus d'infos sur MeshCore, en 34 langues, sur
 > meshcore-info.eu.
 
 ## Coloriages {#colouring}
@@ -127,9 +127,7 @@ Imprime les coloriages autant de fois que tu veux et distribue-les.
 
 Mets les fonds d'écran sur tes propres écrans, et partage-les tels quels :
 le logo dans le coin indique la source. Ne les utilise pas dans des publicités,
-sur des produits ou des articles promotionnels. Le
-[Kit promo & presse](/press-kit/) contient le logo, d'autres images et un court texte
-sur le site.
+sur des produits ou des articles promotionnels.
 
 ## Liens courts {#short-links}
 
@@ -138,5 +136,4 @@ dans la langue de la personne qui appuie dessus.
 
 {{< short-links >}}
 
-Tu écris sur le site lui-même ? Le [Kit promo & presse](/press-kit/) contient le logo,
-les images et un texte sur meshcore-info.eu.
+Tu écris sur le site lui-même ? Le [Kit presse](/press-kit/) contient le logo, les images et un texte sur meshcore-info.eu.

@@ -5,16 +5,16 @@ description: Un folleto que explica MeshCore en 1 hoja A4 doblada, en 33 idiomas
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac0a08ff'
-  seeded: '2026-11-26'
+  source_hash: '0da6f390'
+  seeded: '2026-12-25'
   fields: {title: 'bc214aa9', description: 'fbb8addc'}
-  sections: ['5245c51b', 'ca784700', '2a077487']
-  blocks: ['5245c51b', '494382fd', 'b096dfe5', '28666635', '0b281518', '873740bd', '1e5b9199']
+  sections: ['d55e4468', '5a1e189c', '2a077487']
+  blocks: ['d55e4468', '494382fd', 'b096dfe5', '28666635', '91e5f6cf', '873740bd', '1e5b9199']
 ---
 
 Ya puedes imprimir 2 cosas para hablar de la malla a la gente de tu zona: un
-[folleto](/press-kit/#booklet) que explica MeshCore y 9
-[páginas para colorear](/wallpapers/#colouring). Ambos son gratis, así que
+[folleto](/promo/#booklet) que explica MeshCore y 9
+[páginas para colorear](/promo/#colouring). Ambos son gratis, así que
 imprime todos los que quieras.
 
 ## Un folleto para repartir {#booklet}
@@ -28,7 +28,7 @@ Escribe tu nombre o el de tu grupo en el recuadro vacío de la contraportada.
 El código que hay al lado abre Grupos locales en el idioma del folleto.
 
 Imprímelo a doble cara, con giro por el borde corto, al 100%, y dóblalo una
-vez. El folleto está disponible en 33 idiomas, y el kit de prensa te ofrece el
+vez. El folleto está disponible en 33 idiomas, y Promoción te ofrece el
 idioma en el que lees la web. ¿Has visto un error en el tuyo? Cuéntanoslo en
 [Discord](https://discord.meshcore-info.eu/), o avísanos en GitHub con el
 [formulario de traducción](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).

@@ -5,16 +5,16 @@ description: Буклет пояснює MeshCore на 1 складеному а
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac0a08ff'
-  seeded: '2026-11-26'
+  source_hash: '0da6f390'
+  seeded: '2026-12-25'
   fields: {title: 'bc214aa9', description: 'fbb8addc'}
-  sections: ['5245c51b', 'ca784700', '2a077487']
-  blocks: ['5245c51b', '494382fd', 'b096dfe5', '28666635', '0b281518', '873740bd', '1e5b9199']
+  sections: ['d55e4468', '5a1e189c', '2a077487']
+  blocks: ['d55e4468', '494382fd', 'b096dfe5', '28666635', '91e5f6cf', '873740bd', '1e5b9199']
 ---
 
 Тепер ти можеш надрукувати 2 речі, щоб розповісти людям поруч про мережу:
-[буклет](/press-kit/#booklet) з поясненням MeshCore і 9
-[розмальовок](/wallpapers/#colouring). Усе це безкоштовно, тож друкуй скільки
+[буклет](/promo/#booklet) з поясненням MeshCore і 9
+[розмальовок](/promo/#colouring). Усе це безкоштовно, тож друкуй скільки
 хочеш.
 
 ## Буклет для роздачі {#booklet}
@@ -28,7 +28,7 @@ translation:
 відкриває сторінку «Місцеві групи» мовою буклета.
 
 Друкуй з обох боків, з перевертанням по короткому краю, у масштабі 100%. Потім
-склади аркуш навпіл. Буклет доступний 33 мовами. У прес-кіті ти знайдеш версію
+склади аркуш навпіл. Буклет доступний 33 мовами. На сторінці Промо ти знайдеш версію
 тією мовою, якою читаєш сайт. Помітив помилку у своїй версії? Напиши нам у
 [Discord](https://discord.meshcore-info.eu/) або повідом на GitHub через
 [форму для перекладів](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).

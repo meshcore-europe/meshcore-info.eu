@@ -1,12 +1,12 @@
 {
   "source": "EU-Meshcore-Analyzer/Branding/shell",
-  "commit": "53675a7ae1fd2a1010b09c9ccee49ae3ad55331d",
-  "written": "2026-12-21",
+  "commit": "53dcc3699484a378ccd0b82259a78b2bc0b08dd4",
+  "written": "2026-12-25",
   "files": {
     "base.css": "bfe1e70f26a3aebdf4f7f2ac04f5429c01c9741aaa4f303636a2e0751d5728a4",
     "map.js": "ef4363b3100ed7f4d95e0ac42712d16e2b8bc1ff3842b140dec53af0ff691fde",
     "nav.json": "7abb17f2d53d913ffa8a0cae6dc6fae837c7b9431b411a7e00cdae77da4d7ef1",
-    "nav.meshcore-info.json": "8db624d3c88503083c1b7cbcd7ac6090453ea824369b2f4ad5ff796618acfeca",
+    "nav.meshcore-info.json": "38fa6774492301b8444003121d1a07aa10ff194960f6a209284543998a41d772",
     "navmodel.js": "f50933595297b677c3faa6f533a64ae833511bc771499e8c9891bb33bfcc47eb",
     "prefs.js": "44bb7d8550bc7e0d0dbf7bc833e779a8ff9f2f3163a72e07280fa02bccd4e166",
     "shell.css": "307b6e8912573ec63ddd8a3633faf7c7abf91345257edde308ce38a10dbcbf20",

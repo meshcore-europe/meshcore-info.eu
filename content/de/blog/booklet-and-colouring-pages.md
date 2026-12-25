@@ -5,16 +5,16 @@ description: Ein Faltblatt erklärt MeshCore auf 1 gefalteten A4-Blatt, in 33 Sp
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac0a08ff'
-  seeded: '2026-11-26'
+  source_hash: '0da6f390'
+  seeded: '2026-12-25'
   fields: {title: 'bc214aa9', description: 'fbb8addc'}
-  sections: ['5245c51b', 'ca784700', '2a077487']
-  blocks: ['5245c51b', '494382fd', 'b096dfe5', '28666635', '0b281518', '873740bd', '1e5b9199']
+  sections: ['d55e4468', '5a1e189c', '2a077487']
+  blocks: ['d55e4468', '494382fd', 'b096dfe5', '28666635', '91e5f6cf', '873740bd', '1e5b9199']
 ---
 
 Du kannst jetzt 2 Dinge ausdrucken, um Leuten in deiner Nähe vom Mesh zu erzählen: ein
-[Faltblatt](/press-kit/#booklet), das MeshCore erklärt, und 9
-[Ausmalbilder](/wallpapers/#colouring). Beides ist kostenlos. Druck also so viele aus,
+[Faltblatt](/promo/#booklet), das MeshCore erklärt, und 9
+[Ausmalbilder](/promo/#colouring). Beides ist kostenlos. Druck also so viele aus,
 wie du willst.
 
 ## Ein Faltblatt zum Verteilen {#booklet}
@@ -28,7 +28,7 @@ Trag deinen Namen oder deine Gruppe in das leere Feld auf der Rückseite ein. De
 Code daneben öffnet die Seite Lokale Gruppen in der Sprache des Faltblatts.
 
 Druck es beidseitig aus, über die kurze Kante gewendet und mit 100 % Skalierung. Dann faltest
-du es einmal. Das Faltblatt gibt es in 33 Sprachen. Im Pressekit findest du die
+du es einmal. Das Faltblatt gibt es in 33 Sprachen. Auf Promo findest du die
 Sprache, in der du die Website liest. Du hast in deiner Sprache einen Fehler
 entdeckt? Sag es uns auf [Discord](https://discord.meshcore-info.eu/) oder melde
 ihn auf GitHub über das

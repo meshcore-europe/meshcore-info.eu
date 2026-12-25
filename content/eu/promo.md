@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd9c35160'
-  seeded: '2026-12-19'
+  source_hash: 'e4e0e0b8'
+  seeded: '2026-12-25'
   fields: {title: '1305821e', lead: '36919c1d', description: '65340232'}
-  sections: ['e3b0c442', 'f957f451', '8fecb0a2', '4978364c', 'ad7781a5', '7f5701fa', 'e857aa82', '06b6f08d']
-  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', '936abdc7', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '5b49fc0f', '3f0f4a56', 'ba292d14', '147f0edb', '0ca35f9d']
+  sections: ['e3b0c442', 'f957f451', '8fecb0a2', 'a3664b44', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
+  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', 'd07f399c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
 ---
 
 ## Kartelak {#posters}
@@ -59,7 +59,7 @@ iturri gisa.
 > erorita dagoenean. Edonor batu daiteke 15 eta 40 euro inguruko irrati txiki
 > batekin eta telefonoan doako aplikazio batekin. [Zure taldearen izena]
 > taldeak hasten laguntzen dizu, eta [noiz eta non] biltzen da. MeshCore-ri
-> buruzko informazio gehiago, 33 hizkuntzatan, meshcore-info.eu webgunean duzu.
+> buruzko informazio gehiago, 34 hizkuntzatan, meshcore-info.eu webgunean duzu.
 
 ## Margotzeko orriak {#colouring}
 
@@ -130,8 +130,6 @@ Inprimatu margotzeko orriak nahi adina aldiz eta banatu.
 Erabili horma-paperak zure pantailen atzeko plano gisa, eta partekatu
 dauden bezala: izkinako logotipoak iturria adierazten du. Ez
 erabili iragarkietan, produktuetan edo merchandisingean.
-[Promo eta prentsa-kitak](/press-kit/) logotipoa, irudi gehiago eta webguneari
-buruzko testu labur bat ditu.
 
 ## Esteka laburrak {#short-links}
 
@@ -140,5 +138,4 @@ Bakoitza ukitzen duenaren hizkuntzan irekitzen da.
 
 {{< short-links >}}
 
-Webguneari berari buruz idazten ari zara? [Promo eta prentsa-kitak](/press-kit/)
-logotipoa, irudiak eta meshcore-info.eu-ri buruzko testu bat ditu.
+Webguneari berari buruz idazten ari zara? [Prentsa-kitak](/press-kit/) logotipoa, irudiak eta meshcore-info.eu-ri buruzko testu bat ditu.

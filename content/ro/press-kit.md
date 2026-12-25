@@ -1,5 +1,5 @@
 ---
-title: Kit de promovare și presă
+title: Kit de presă
 lead: Spune-le și altora despre meshcore-info.eu cu logoul, imaginile și un text gata scris. Folosește-le în știri și postări și menționează meshcore-info.eu ca sursă.
 description: Logoul, imaginile, videoclipurile și un text scurt despre meshcore-info.eu, gratuite pentru presă și grupurile locale.
 build:
@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b67702c7'
-  seeded: '2026-12-19'
-  fields: {title: 'fc691b26', lead: '266f611f', description: 'd4c57fea'}
-  sections: ['e3b0c442', 'ee7ba544', '6f034862', 'f62115a5', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'e992d1d6', '07bc2867', '43a1e8eb']
-  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '0c76673f', 'eca97c16', '44ccff53', '1289b943', '147f0edb', 'adb108f8', '9f96bbaa', '4d6fa3ea', '442015ad', '04c4da55', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'ffa667e3', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '838c15c8', '655a72ee', 'f2bb686a']
+  source_hash: 'e2056d75'
+  seeded: '2026-12-25'
+  fields: {title: '32640cd8', lead: '266f611f', description: 'd4c57fea'}
+  sections: ['e3b0c442', '51bcbc66', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'fa343b9e', '9984655f']
+  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '8a3cb541', 'eca97c16', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'fc2a15d1', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '85dcef58']
 ---
 
 ## Despre site {#about}
@@ -20,29 +20,11 @@ translation:
 **În 1 propoziție.** meshcore-info.eu explică MeshCore pentru Europa: setările,
 ghidurile și instrumentele pe care le au în comun mesh-urile locale.
 
-**În 1 paragraf.** MeshCore trimite mesaje prin radio, fără internet și fără abonament. Radiourile LoRa mici, numite repetoare, transmit mai departe fiecare mesaj, iar în toată Europa mesh-urile lor se unesc într-unul singur. Regiunile, zonele în care rămâne un mesaj, țin traficul la nivel local, așa că setările tale depind de locul în care locuiești. meshcore-info.eu adună aceste setări, ghidurile și instrumentele într-un singur loc, în 33 de limbi. Site-ul te îndrumă și către grupul local din apropierea ta. Îl scriu voluntari, fără reclame, fără linkuri către magazine și fără urmărire.
+**În 1 paragraf.** MeshCore trimite mesaje prin radio, fără internet și fără abonament. Radiourile LoRa mici, numite repetoare, transmit mai departe fiecare mesaj, iar în toată Europa mesh-urile lor se unesc într-unul singur. Regiunile, zonele în care rămâne un mesaj, țin traficul la nivel local, așa că setările tale depind de locul în care locuiești. meshcore-info.eu adună aceste setări, ghidurile și instrumentele într-un singur loc, în 34 de limbi. Site-ul te îndrumă și către grupul local din apropierea ta. Îl scriu voluntari, fără reclame, fără linkuri către magazine și fără urmărire.
 
 Copiază oricare dintre texte așa cum este sau scurtează-l. Scrie numele site-ului
 meshcore-info.eu, cu litere mici și cu .eu. Pentru un text mai lung, copiază
 comunicatul de presă din [articolul de lansare](/blog/welcome/).
-
-## Linkuri scurte pentru mesh {#short-links}
-
-Aceste linkuri ocupă mai puțin loc într-un mesaj trimis prin mesh. Fiecare se deschide în limba celui care îl apasă. Odată ce dăm un nume, îl păstrăm funcțional.
-
-{{< short-links >}}
-
-## Broșură {#booklet}
-
-[![Broșura desfăcută: pe spate, căsuța goală pentru contact, iar pe față orașul văzut de sus, cu rețeaua lui](/media/booklet/meshcore-info-booklet-thumb.webp)](/media/booklet/meshcore-info-booklet-en.pdf)
-
-Împarte broșura la un stand sau dă-o proprietarului unui acoperiș pe care ai vrea să-l folosești. Broșura răspunde la primele întrebări: ce este MeshCore, cât costă, cum funcționează, ce înseamnă un repetor pe acoperiș și cum găsești grupul din zona ta. Pe coperta din spate ai loc pentru datele tale de contact.
-
-1. [Descarcă broșura în format PDF](/media/booklet/meshcore-info-booklet-en.pdf), 1 foaie A4.
-2. Tipărește-o față-verso, cu întoarcere pe latura scurtă, la 100%.
-3. Scrie-ți numele sau grupul în căsuța goală și împăturește foaia o dată.
-
-Tipărește câte exemplare vrei.
 
 ## Logo {#logo}
 
@@ -73,8 +55,7 @@ Tipărește câte exemplare vrei.
 Folosește logoul, iconița, imaginile și videoclipurile în știri, postări și prezentări
 despre meshcore-info.eu sau MeshCore. Folosește-le și în linkuri spre site. Menționează
 meshcore-info.eu ca sursă, cu un link acolo unde se poate. Poți să le redimensionezi și
-să le decupezi, iar videoclipurile poți să le scurtezi. Folosește imaginile de fundal
-pe ecranele tale.
+să le decupezi, iar videoclipurile poți să le scurtezi.
 
 Nu le folosi în reclame, pe produse sau obiecte promoționale și nici într-un fel
 care sugerează că te susținem. Muzica din videoclipul de lansare aparține
@@ -92,9 +73,4 @@ logoul și textele MeshCore, mergi acolo.
 Echipa răspunde pe [Discord](https://discord.meshcore-info.eu/) la întrebările
 presei și ale grupurilor locale.
 
-## Imagini de fundal {#wallpapers}
-
-[![Orașul sub forma unei mici diorame pe un soclu, o imagine de fundal pe jumătate luminoasă, pe jumătate întunecată](/media/wallpapers/20-press-kit-thumb.webp)](/promo/#scenes)
-
-Fiecare scenă de pe paginile acestui site există și ca imagine de fundal pentru desktop,
-în variantă luminoasă și întunecată. [Ia cele 27 de scene ca imagini de fundal](/promo/#scenes).
+Cauți ceva de împărțit sau de afișat? Pe [Promovare](/promo/) găsești afișele, broșura, imaginile de fundal și linkurile scurte.

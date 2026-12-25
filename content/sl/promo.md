@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd9c35160'
-  seeded: '2026-12-20'
+  source_hash: 'e4e0e0b8'
+  seeded: '2026-12-25'
   fields: {title: '1305821e', lead: '36919c1d', description: '65340232'}
-  sections: ['e3b0c442', 'f957f451', '8fecb0a2', '4978364c', 'ad7781a5', '7f5701fa', 'e857aa82', '06b6f08d']
-  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', '936abdc7', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '5b49fc0f', '3f0f4a56', 'ba292d14', '147f0edb', '0ca35f9d']
+  sections: ['e3b0c442', 'f957f451', '8fecb0a2', 'a3664b44', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
+  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', 'd07f399c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
 ---
 
 ## Plakati {#posters}
@@ -58,7 +58,7 @@ meshcore-info.eu.
 > baterije, zato omrežje lahko deluje naprej, ko mobilno omrežje ne
 > deluje. Pridruži se lahko vsak, z majhnim radiem za 15 do 40 evrov in
 > brezplačno aplikacijo na telefonu. [Ime tvoje skupine] ti pomaga pri
-> začetku in se srečuje [kdaj in kje]. Več o MeshCore, v 33 jezikih, je na
+> začetku in se srečuje [kdaj in kje]. Več o MeshCore, v 34 jezikih, je na
 > meshcore-info.eu.
 
 ## Pobarvanke {#colouring}
@@ -127,7 +127,7 @@ Napis meshcore-info.eu je v spodnjem desnem kotu.
 
 Pobarvanke natisni, kolikorkrat želiš, in jih razdeli.
 
-Ozadja uporabi na svojih zaslonih in jih deli takšna, kot so: napis v kotu navaja vir. Ne uporabljaj jih v oglasih, na izdelkih ali promocijskem blagu. V [promocijskem in medijskem gradivu](/press-kit/) najdeš logotip, več slik in kratko besedilo o spletni strani.
+Ozadja uporabi na svojih zaslonih in jih deli takšna, kot so: napis v kotu navaja vir. Ne uporabljaj jih v oglasih, na izdelkih ali promocijskem blagu.
 
 ## Kratke povezave {#short-links}
 
@@ -136,5 +136,4 @@ v jeziku tistega, ki jo tapne.
 
 {{< short-links >}}
 
-Pišeš o sami spletni strani? [Promocijsko in medijsko gradivo](/press-kit/) vsebuje logotip,
-slike in besedilo o meshcore-info.eu.
+Pišeš o sami spletni strani? [Gradivo za medije](/press-kit/) vsebuje logotip, slike in besedilo o meshcore-info.eu.

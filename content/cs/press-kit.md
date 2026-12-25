@@ -1,5 +1,5 @@
 ---
-title: Propagační materiály a podklady pro tisk
+title: Materiály pro média
 lead: Řekni ostatním o meshcore-info.eu pomocí loga, obrázků a připraveného textu. Použij je ve zprávách a příspěvcích a uveď meshcore-info.eu jako zdroj.
 description: Logo, obrázky, videa a krátký text o meshcore-info.eu, které tisk a místní skupiny mohou volně použít.
 build:
@@ -8,38 +8,20 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b67702c7'
-  seeded: '2026-12-19'
-  fields: {title: 'fc691b26', lead: '266f611f', description: 'd4c57fea'}
-  sections: ['e3b0c442', 'ee7ba544', '6f034862', 'f62115a5', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'e992d1d6', '07bc2867', '43a1e8eb']
-  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '0c76673f', 'eca97c16', '44ccff53', '1289b943', '147f0edb', 'adb108f8', '9f96bbaa', '4d6fa3ea', '442015ad', '04c4da55', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'ffa667e3', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '838c15c8', '655a72ee', 'f2bb686a']
+  source_hash: 'e2056d75'
+  seeded: '2026-12-25'
+  fields: {title: '32640cd8', lead: '266f611f', description: 'd4c57fea'}
+  sections: ['e3b0c442', '51bcbc66', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'fa343b9e', '9984655f']
+  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '8a3cb541', 'eca97c16', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'fc2a15d1', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '85dcef58']
 ---
 
 ## O webu {#about}
 
 **V 1 větě.** meshcore-info.eu vysvětluje MeshCore pro Evropu: nastavení, návody a nástroje, které místní mesh sítě sdílejí.
 
-**V 1 odstavci.** MeshCore posílá zprávy rádiem, bez internetu a bez předplatného. Malá LoRa rádia zvaná repeatery předávají každou zprávu dál a jejich mesh sítě se napříč Evropou propojují v jednu. Regiony, tedy oblasti, ve kterých zpráva zůstává, drží provoz lokálně, takže tvoje nastavení závisí na tom, kde bydlíš. meshcore-info.eu soustřeďuje tato nastavení, návody a nástroje na jednom místě, ve 33 jazycích. Nasměruje tě také k místní skupině ve tvém okolí. Píšou ho dobrovolníci, bez reklam, bez odkazů na obchody a bez sledování.
+**V 1 odstavci.** MeshCore posílá zprávy rádiem, bez internetu a bez předplatného. Malá LoRa rádia zvaná repeatery předávají každou zprávu dál a jejich mesh sítě se napříč Evropou propojují v jednu. Regiony, tedy oblasti, ve kterých zpráva zůstává, drží provoz lokálně, takže tvoje nastavení závisí na tom, kde bydlíš. meshcore-info.eu soustřeďuje tato nastavení, návody a nástroje na jednom místě, ve 34 jazycích. Nasměruje tě také k místní skupině ve tvém okolí. Píšou ho dobrovolníci, bez reklam, bez odkazů na obchody a bez sledování.
 
 Zkopíruj kterýkoli z textů tak, jak je, nebo ho zkrať. Web uváděj jako meshcore-info.eu, malými písmeny a s .eu. Pro delší text zkopíruj tiskovou zprávu z [úvodního příspěvku](/blog/welcome/).
-
-## Krátké odkazy pro mesh {#short-links}
-
-Tyto odkazy zaberou ve zprávě v mesh síti méně místa. Každý se otevře v jazyce toho, kdo na něj klepne. Každý název, který jednou vydáme, udržíme funkční.
-
-{{< short-links >}}
-
-## Brožura {#booklet}
-
-[![Rozložená brožura: na zadní straně prázdné pole pro kontakt, na přední straně město shora se svou sítí](/media/booklet/meshcore-info-booklet-thumb.webp)](/media/booklet/meshcore-info-booklet-en.pdf)
-
-Rozdávej tuto brožuru na stánku nebo ji dej majiteli střechy, kterou bys rád využil. Odpovídá na první otázky: co je MeshCore, kolik stojí, jak funguje, co obnáší repeater na střeše a jak najdeš svou místní skupinu. Na zadní straně je místo pro tvoje vlastní kontaktní údaje.
-
-1. [Stáhni si brožuru jako PDF](/media/booklet/meshcore-info-booklet-en.pdf), 1 list A4.
-2. Vytiskni ji oboustranně, s překlápěním podle krátké hrany, v měřítku 100 %.
-3. Napiš do prázdného pole své jméno nebo název skupiny a list jednou přelož.
-
-Vytiskni jich, kolik chceš.
 
 ## Logo {#logo}
 
@@ -70,8 +52,7 @@ Vytiskni jich, kolik chceš.
 Logo, ikonu, obrázky a videa používej ve zprávách, příspěvcích a přednáškách
 o meshcore-info.eu nebo MeshCore. Můžeš je použít i jako odkaz na web. Jako
 zdroj uveď meshcore-info.eu, a pokud to jde, i s odkazem. Můžeš je zvětšovat,
-zmenšovat a ořezávat a videa zkracovat. Tapety používej jako pozadí svých
-obrazovek.
+zmenšovat a ořezávat a videa zkracovat.
 
 Nepoužívej je v reklamách, na produktech ani na propagačních předmětech.
 Nepoužívej je ani tak, aby to vypadalo, že tě podporujeme. Hudba v úvodním
@@ -89,9 +70,4 @@ a texty MeshCore najdeš tam.
 Tým odpovídá na dotazy novinářů a místních skupin na
 [Discordu](https://discord.meshcore-info.eu/).
 
-## Tapety {#wallpapers}
-
-[![Městečko jako malé diorama na podstavci, tapeta napůl světlá, napůl tmavá](/media/wallpapers/20-press-kit-thumb.webp)](/promo/#scenes)
-
-Každá scéna ze stránek tohoto webu je také tapetou na plochu, ve světlé
-i tmavé verzi. [Stáhni si 27 scén jako tapety](/promo/#scenes).
+Hledáš něco k rozdávání nebo vyvěšení? Na stránce [Propagace](/promo/) jsou plakáty, brožura, tapety a krátké odkazy.

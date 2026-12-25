@@ -3,7 +3,7 @@
     "language": "fi",
     "name": "Suomi",
     "managed_by": "community",
-    "updated": "2026-12-24"
+    "updated": "2026-12-25"
   },
   "site_tagline": {
     "value": "Viestintää ilman verkkoa kautta Euroopan",
@@ -7734,10 +7734,10 @@
     "_source": "8f5f2836"
   },
   "menu_press_kit": {
-    "value": "Promo- ja lehdistömateriaali",
+    "value": "Mediapaketti",
     "_ai": true,
-    "_seeded": "2026-10-27",
-    "_source": "fc691b26"
+    "_seeded": "2026-12-25",
+    "_source": "32640cd8"
   },
   "menu_promo": {
     "value": "Promo",
@@ -7752,10 +7752,10 @@
     "_source": "4c64a602"
   },
   "menu_press_kit_sub": {
-    "value": "Logo, kuvat, taustakuvat ja teksti sivustosta",
+    "value": "Logo, kuvat ja teksti sivustosta",
     "_ai": true,
-    "_seeded": "2026-10-27",
-    "_source": "97e4fd91"
+    "_seeded": "2026-12-25",
+    "_source": "b0666c82"
   },
   "menu_community_group_1": {
     "value": "Ihmiset",

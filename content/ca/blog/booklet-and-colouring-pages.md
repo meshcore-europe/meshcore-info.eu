@@ -5,16 +5,16 @@ description: Un fulletó que explica MeshCore en 1 full A4 plegat, en 33 idiomes
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac0a08ff'
-  seeded: '2026-11-26'
+  source_hash: '0da6f390'
+  seeded: '2026-12-25'
   fields: {title: 'bc214aa9', description: 'fbb8addc'}
-  sections: ['5245c51b', 'ca784700', '2a077487']
-  blocks: ['5245c51b', '494382fd', 'b096dfe5', '28666635', '0b281518', '873740bd', '1e5b9199']
+  sections: ['d55e4468', '5a1e189c', '2a077487']
+  blocks: ['d55e4468', '494382fd', 'b096dfe5', '28666635', '91e5f6cf', '873740bd', '1e5b9199']
 ---
 
 Ara pots imprimir 2 coses per explicar la malla a la gent del teu voltant: un
-[fulletó](/press-kit/#booklet) que explica MeshCore i 9
-[pàgines per pintar](/wallpapers/#colouring). Totes dues són gratuïtes, així que
+[fulletó](/promo/#booklet) que explica MeshCore i 9
+[pàgines per pintar](/promo/#colouring). Totes dues són gratuïtes, així que
 imprimeix-ne tantes com vulguis.
 
 ## Un fulletó per repartir {#booklet}
@@ -28,7 +28,7 @@ Escriu el teu nom o el del teu grup al requadre buit del darrere. El codi del
 costat obre Grups locals en l'idioma del fulletó.
 
 Imprimeix-lo a doble cara, girant per la vora curta, al 100%, i plega'l una
-vegada. El fulletó està disponible en 33 idiomes. Al kit de premsa trobes el de
+vegada. El fulletó està disponible en 33 idiomes. A Promoció trobes el de
 l'idioma en què llegeixes el web. Has vist un error en el teu? Digues-nos-ho a
 [Discord](https://discord.meshcore-info.eu/), o informa'n a GitHub amb el
 [formulari de traducció](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).

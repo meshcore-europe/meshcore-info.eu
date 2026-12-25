@@ -1,5 +1,5 @@
 ---
-title: Reklamos ir spaudos rinkinys
+title: Spaudos rinkinys
 lead: 'Papasakok kitiems apie meshcore-info.eu: naudok logotipą, paveikslėlius ir paruoštą tekstą. Naudok juos naujienose ir įrašuose, o šaltiniu nurodyk meshcore-info.eu.'
 description: Logotipas, vaizdai, vaizdo įrašai ir trumpas tekstas apie meshcore-info.eu, kuriuos spauda ir vietinės grupės gali naudoti nemokamai.
 build:
@@ -8,40 +8,20 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b67702c7'
-  seeded: '2026-12-19'
-  fields: {title: 'fc691b26', lead: '266f611f', description: 'd4c57fea'}
-  sections: ['e3b0c442', 'ee7ba544', '6f034862', 'f62115a5', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'e992d1d6', '07bc2867', '43a1e8eb']
-  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '0c76673f', 'eca97c16', '44ccff53', '1289b943', '147f0edb', 'adb108f8', '9f96bbaa', '4d6fa3ea', '442015ad', '04c4da55', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'ffa667e3', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '838c15c8', '655a72ee', 'f2bb686a']
+  source_hash: 'e2056d75'
+  seeded: '2026-12-25'
+  fields: {title: '32640cd8', lead: '266f611f', description: 'd4c57fea'}
+  sections: ['e3b0c442', '51bcbc66', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'fa343b9e', '9984655f']
+  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '8a3cb541', 'eca97c16', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'fc2a15d1', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '85dcef58']
 ---
 
 ## Svetainės aprašymas {#about}
 
 **1 sakiniu.** meshcore-info.eu paaiškina MeshCore Europoje: nustatymus, gidus ir įrankius, kuriais dalijasi vietiniai tinklai.
 
-**1 pastraipoje.** MeshCore siunčia žinutes radijo bangomis, be interneto ir abonemento. Maži LoRa radijo įrenginiai, vadinami kartotuvais, perduoda kiekvieną žinutę toliau, o visoje Europoje jų tinklai susijungia į vieną. Regionai (sritys, kuriose žinutė lieka) riboja srautą vietos mastu, todėl tavo nustatymai priklauso nuo to, kur gyveni. meshcore-info.eu surenka tuos nustatymus, gidus ir įrankius vienoje vietoje, 33 kalbomis. Svetainė taip pat nukreipia tave į artimiausią vietinę grupę. Ją rašo savanoriai: be reklamos, be nuorodų į parduotuves ir be sekimo.
+**1 pastraipoje.** MeshCore siunčia žinutes radijo bangomis, be interneto ir abonemento. Maži LoRa radijo įrenginiai, vadinami kartotuvais, perduoda kiekvieną žinutę toliau, o visoje Europoje jų tinklai susijungia į vieną. Regionai (sritys, kuriose žinutė lieka) riboja srautą vietos mastu, todėl tavo nustatymai priklauso nuo to, kur gyveni. meshcore-info.eu surenka tuos nustatymus, gidus ir įrankius vienoje vietoje, 34 kalbomis. Svetainė taip pat nukreipia tave į artimiausią vietinę grupę. Ją rašo savanoriai: be reklamos, be nuorodų į parduotuves ir be sekimo.
 
 Kopijuok bet kurį tekstą nekeistą arba jį sutrumpink. Svetainę vadink meshcore-info.eu, mažosiomis raidėmis, su .eu. Jei reikia ilgesnio teksto, kopijuok pranešimą spaudai iš [įrašo apie paleidimą](/blog/welcome/).
-
-## Trumpos nuorodos mesh tinklui {#short-links}
-
-Šios nuorodos užima mažiau vietos mesh tinklo žinutėje. Kiekviena atsidaro
-ją paspaudusio žmogaus kalba. Kai suteikiame pavadinimą, pasirūpiname, kad jis
-veiktų ir toliau.
-
-{{< short-links >}}
-
-## Brošiūra {#booklet}
-
-[![Išskleista brošiūra: galinėje pusėje tuščias kontaktų laukelis, o priekinėje miestas iš viršaus su savo tinklu](/media/booklet/meshcore-info-booklet-thumb.webp)](/media/booklet/meshcore-info-booklet-en.pdf)
-
-Dalyk šią brošiūrą stende arba duok ją stogo, kurį norėtum panaudoti, savininkui. Joje rasi atsakymus į pirmuosius klausimus: kas yra MeshCore, kiek tai kainuoja, kaip tai veikia, ką reiškia retransliatorius ant stogo ir kaip rasti savo vietinę grupę. Kitoje pusėje yra vietos tavo kontaktiniams duomenims.
-
-1. [Atsisiųsk brošiūrą PDF formatu](/media/booklet/meshcore-info-booklet-en.pdf), 1 A4 lapas.
-2. Atspausdink ją ant abiejų lapo pusių, vartant per trumpąjį kraštą, 100% mastu.
-3. Tuščiame laukelyje įrašyk savo vardą arba grupės pavadinimą ir vieną kartą sulenk lapą.
-
-Atspausdink tiek, kiek nori.
 
 ## Logotipas {#logo}
 
@@ -72,8 +52,7 @@ Atspausdink tiek, kiek nori.
 Naudok logotipą, piktogramą, paveikslėlius ir vaizdo įrašus naujienose, įrašuose ir pranešimuose apie
 meshcore-info.eu arba MeshCore. Naudok juos ir nuorodoms į svetainę. Kaip šaltinį nurodyk
 meshcore-info.eu, o kur gali, pridėk nuorodą. Gali keisti jų mastelį ir juos
-apkirpti, taip pat trumpinti vaizdo įrašus. Ekrano fonus naudok kaip
-savo ekranų fonus.
+apkirpti, taip pat trumpinti vaizdo įrašus.
 
 Nenaudok jų reklamose, ant gaminių ar atributikos arba taip, kad atrodytų,
 jog mes tave remiame. Paleidimo vaizdo įrašo muzika priklauso jos
@@ -91,8 +70,4 @@ MeshCore logotipo ir tekstų kreipkis ten.
 Komanda į spaudos ir vietinių grupių klausimus atsako per
 [Discord](https://discord.meshcore-info.eu/).
 
-## Ekrano fonai {#wallpapers}
-
-[![Miestelis kaip maža diorama ant pjedestalo, ekrano fonas pusiau šviesus, pusiau tamsus](/media/wallpapers/20-press-kit-thumb.webp)](/promo/#scenes)
-
-Kiekviena šios svetainės puslapių scena yra ir darbalaukio fonas, šviesiu ir tamsiu variantu. [Atsisiųsk 27 scenas kaip darbalaukio fonus](/promo/#scenes).
+Ieškai, ką išdalyti ar pakabinti? Puslapyje [Reklama](/promo/) rasi plakatus, lankstinuką, ekrano fonus ir trumpąsias nuorodas.

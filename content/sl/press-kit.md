@@ -1,5 +1,5 @@
 ---
-title: Promocijski in novinarski komplet
+title: Gradivo za medije
 lead: Povej drugim o meshcore-info.eu z logotipom, slikami in pripravljenim besedilom. Uporabi jih v novicah in objavah ter navedi meshcore-info.eu kot vir.
 description: Logotip, slike, videi in kratko besedilo o meshcore-info.eu, ki jih novinarji in lokalne skupine lahko uporabljajo brezplačno.
 build:
@@ -8,38 +8,20 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b67702c7'
-  seeded: '2026-12-19'
-  fields: {title: 'fc691b26', lead: '266f611f', description: 'd4c57fea'}
-  sections: ['e3b0c442', 'ee7ba544', '6f034862', 'f62115a5', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'e992d1d6', '07bc2867', '43a1e8eb']
-  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '0c76673f', 'eca97c16', '44ccff53', '1289b943', '147f0edb', 'adb108f8', '9f96bbaa', '4d6fa3ea', '442015ad', '04c4da55', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'ffa667e3', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '838c15c8', '655a72ee', 'f2bb686a']
+  source_hash: 'e2056d75'
+  seeded: '2026-12-25'
+  fields: {title: '32640cd8', lead: '266f611f', description: 'd4c57fea'}
+  sections: ['e3b0c442', '51bcbc66', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'fa343b9e', '9984655f']
+  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '8a3cb541', 'eca97c16', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'fc2a15d1', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '85dcef58']
 ---
 
 ## O spletnem mestu {#about}
 
 **V 1 stavku.** meshcore-info.eu razlaga MeshCore za Evropo: nastavitve, vodnike in orodja, ki si jih delijo lokalna omrežja.
 
-**V 1 odstavku.** MeshCore pošilja sporočila po radiu, brez interneta ali naročnine. Majhne radijske naprave LoRa, imenovane repetitorji, vsako sporočilo posredujejo naprej, po Evropi pa se njihova omrežja povezujejo v eno. Regije, torej območja, v katerih sporočilo ostane, zadržijo promet na lokalni ravni, zato so tvoje nastavitve odvisne od tega, kje živiš. Stran meshcore-info.eu na enem mestu zbira te nastavitve, vodnike in orodja, in to v 33 jezikih. Usmeri te tudi do lokalne skupine v tvoji bližini. Pišejo jo prostovoljci, brez oglasov, povezav do trgovin in sledenja.
+**V 1 odstavku.** MeshCore pošilja sporočila po radiu, brez interneta ali naročnine. Majhne radijske naprave LoRa, imenovane repetitorji, vsako sporočilo posredujejo naprej, po Evropi pa se njihova omrežja povezujejo v eno. Regije, torej območja, v katerih sporočilo ostane, zadržijo promet na lokalni ravni, zato so tvoje nastavitve odvisne od tega, kje živiš. Stran meshcore-info.eu na enem mestu zbira te nastavitve, vodnike in orodja, in to v 34 jezikih. Usmeri te tudi do lokalne skupine v tvoji bližini. Pišejo jo prostovoljci, brez oglasov, povezav do trgovin in sledenja.
 
 Eno od obeh besedil kopiraj nespremenjeno ali ga skrajšaj. Spletno mesto navedi kot meshcore-info.eu, z malimi črkami in s končnico .eu. Za daljše besedilo kopiraj sporočilo za medije v [objavi ob zagonu](/blog/welcome/).
-
-## Kratke povezave za mrežo {#short-links}
-
-Te povezave v sporočilu po mreži zavzamejo manj prostora. Vsaka se odpre v jeziku osebe, ki jo tapne. Ko ime enkrat izdamo, poskrbimo, da vedno deluje.
-
-{{< short-links >}}
-
-## Knjižica {#booklet}
-
-[![Razprta knjižica: na hrbtni strani prazno polje za stik, na sprednji strani mesto od zgoraj in njegovo omrežje](/media/booklet/meshcore-info-booklet-thumb.webp)](/media/booklet/meshcore-info-booklet-en.pdf)
-
-Knjižico deli na stojnici ali jo daj lastniku strehe, ki si jo želiš uporabiti. Odgovarja na prva vprašanja: kaj je MeshCore, koliko stane, kako deluje, kaj pomeni repetitor na strehi in kako najdeš lokalno skupino. Na zadnji strani je prostor za tvoje kontaktne podatke.
-
-1. [Prenesi knjižico kot PDF](/media/booklet/meshcore-info-booklet-en.pdf), 1 list A4.
-2. Natisni jo obojestransko, z obračanjem po krajšem robu, v merilu 100 %.
-3. V prazno polje napiši svoje ime ali ime skupine in list enkrat prepogni.
-
-Natisni jih, kolikor jih želiš.
 
 ## Logotip {#logo}
 
@@ -67,7 +49,7 @@ Natisni jih, kolikor jih želiš.
 
 ## Uporaba {#use}
 
-Logotip, ikono, slike in videe uporabljaj v novicah, objavah in predavanjih o meshcore-info.eu ali MeshCore. Uporabljaj jih tudi za povezave na spletno mesto. Kot vir navedi meshcore-info.eu, s povezavo, kjer je to mogoče. Lahko jim spremeniš velikost in jih obrežeš, videe pa skrajšaš. Ozadja uporabljaj na svojih zaslonih.
+Logotip, ikono, slike in videe uporabljaj v novicah, objavah in predavanjih o meshcore-info.eu ali MeshCore. Uporabljaj jih tudi za povezave na spletno mesto. Kot vir navedi meshcore-info.eu, s povezavo, kjer je to mogoče. Lahko jim spremeniš velikost in jih obrežeš, videe pa skrajšaš.
 
 Ne uporabljaj jih v oglasih, na izdelkih ali promocijskem blagu. Prav tako jih ne uporabljaj tako, da bi bilo videti, kot da te podpiramo. Glasba v videu ob zagonu pripada njenim ustvarjalcem: uporabi jo samo s tem videom.
 
@@ -80,8 +62,4 @@ meshcore-info.eu je ločeno spletno mesto o omrežju v Evropi. Razvijalci MeshCo
 Ekipa odgovarja na vprašanja novinarjev in lokalnih skupin na
 [Discordu](https://discord.meshcore-info.eu/).
 
-## Ozadja {#wallpapers}
-
-[![Mesto kot majhna diorama na podstavku, ozadje pol svetlo, pol temno](/media/wallpapers/20-press-kit-thumb.webp)](/promo/#scenes)
-
-Vsak prizor na straneh tega spletnega mesta je tudi ozadje za namizje, v svetli in temni različici. [Prenesi 27 prizorov kot ozadja](/promo/#scenes).
+Iščeš kaj za razdeljevanje ali obešanje? Na strani [Promocija](/promo/) so plakati, knjižica, ozadja in kratke povezave.

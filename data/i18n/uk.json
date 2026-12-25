@@ -3,7 +3,7 @@
     "language": "uk",
     "name": "Українська",
     "managed_by": "community",
-    "updated": "2026-12-24"
+    "updated": "2026-12-25"
   },
   "site_tagline": {
     "value": "Автономний обмін повідомленнями по всій Європі",
@@ -7734,10 +7734,10 @@
     "_source": "8f5f2836"
   },
   "menu_press_kit": {
-    "value": "Промо- та пресматеріали",
+    "value": "Матеріали для преси",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "fc691b26"
+    "_seeded": "2026-12-25",
+    "_source": "32640cd8"
   },
   "menu_promo": {
     "value": "Промо",
@@ -7752,10 +7752,10 @@
     "_source": "4c64a602"
   },
   "menu_press_kit_sub": {
-    "value": "Логотип, зображення, шпалери й текст про сайт",
+    "value": "Логотип, зображення й текст про сайт",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "97e4fd91"
+    "_seeded": "2026-12-25",
+    "_source": "b0666c82"
   },
   "menu_community_group_1": {
     "value": "Люди",

@@ -5,16 +5,16 @@ description: E Bichelchen erkläert MeshCore op 1 gefaltem A4-Blat, an 33 Sprooc
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac0a08ff'
-  seeded: '2026-11-26'
+  source_hash: '0da6f390'
+  seeded: '2026-12-25'
   fields: {title: 'bc214aa9', description: 'fbb8addc'}
-  sections: ['5245c51b', 'ca784700', '2a077487']
-  blocks: ['5245c51b', '494382fd', 'b096dfe5', '28666635', '0b281518', '873740bd', '1e5b9199']
+  sections: ['d55e4468', '5a1e189c', '2a077487']
+  blocks: ['d55e4468', '494382fd', 'b096dfe5', '28666635', '91e5f6cf', '873740bd', '1e5b9199']
 ---
 
 Du kanns elo 2 Saachen drécken, fir de Leit ronderëm dech vum Mesh ze erzielen: e
-[Bichelchen](/press-kit/#booklet), dat MeshCore erkläert, an 9
-[Säite fir auszemolen](/wallpapers/#colouring). Allebéid si gratis, also dréck
+[Bichelchen](/promo/#booklet), dat MeshCore erkläert, an 9
+[Säite fir auszemolen](/promo/#colouring). Allebéid si gratis, also dréck
 der esou vill, wéi s du wëlls.
 
 ## E Bichelchen zum Verdeelen {#booklet}
@@ -28,7 +28,7 @@ Schreif däin Numm oder deng Grupp an dat eidelt Feld op der Récksäit. De Code
 dernieft mécht d'Säit Lokal Gruppen an der Sprooch vum Bichelchen op.
 
 Dréck et op béide Säiten, op der kuerzer Kant gedréint, op 100%, a fal et eemol.
-D'Bichelchen gëtt et an 33 Sproochen. Am Pressekit kriss du et an der Sprooch,
+D'Bichelchen gëtt et an 33 Sproochen. Op Promo kriss du et an der Sprooch,
 an där s du de Site liess. Hues du an dengem e Feeler fonnt? So eis et op
 [Discord](https://discord.meshcore-info.eu/), oder mell en op GitHub mam
 [Iwwersetzungsformulaire](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).

@@ -5,16 +5,16 @@ description: MeshCore azaltzen duen liburuxka bat, tolestutako A4 orri 1ean eta 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac0a08ff'
-  seeded: '2026-11-26'
+  source_hash: '0da6f390'
+  seeded: '2026-12-25'
   fields: {title: 'bc214aa9', description: 'fbb8addc'}
-  sections: ['5245c51b', 'ca784700', '2a077487']
-  blocks: ['5245c51b', '494382fd', 'b096dfe5', '28666635', '0b281518', '873740bd', '1e5b9199']
+  sections: ['d55e4468', '5a1e189c', '2a077487']
+  blocks: ['d55e4468', '494382fd', 'b096dfe5', '28666635', '91e5f6cf', '873740bd', '1e5b9199']
 ---
 
 Orain 2 gauza inprima ditzakezu zure inguruko jendeari mesh sareaz hitz egiteko: MeshCore azaltzen duen
-[liburuxka](/press-kit/#booklet) bat eta margotzeko 9
-[orri](/wallpapers/#colouring). Biak doakoak dira, beraz inprimatu nahi adina.
+[liburuxka](/promo/#booklet) bat eta margotzeko 9
+[orri](/promo/#colouring). Biak doakoak dira, beraz inprimatu nahi adina.
 
 ## Banatzeko liburuxka bat {#booklet}
 
@@ -22,7 +22,7 @@ Eman zure standera datorren bisitari bati, edo errepikagailu baterako nahi zenuk
 
 Idatzi zure izena edo zure taldearena atzealdeko lauki hutsean. Ondoko kodeak Tokiko taldeak orria irekitzen du, liburuxkaren hizkuntzan.
 
-Inprimatu bi aldeetan, ertz laburretik buelta emanda, % 100ean, eta tolestu behin. Liburuxka 33 hizkuntzatan dago. Prentsa-kitean webgunea irakurtzen duzun hizkuntzakoa aurkituko duzu. Akatsen bat ikusi duzu zurean? Esan iezaguzu
+Inprimatu bi aldeetan, ertz laburretik buelta emanda, % 100ean, eta tolestu behin. Liburuxka 33 hizkuntzatan dago. Sustapena orrian webgunea irakurtzen duzun hizkuntzakoa aurkituko duzu. Akatsen bat ikusi duzu zurean? Esan iezaguzu
 [Discord](https://discord.meshcore-info.eu/)-en, edo jakinarazi GitHub-en
 [itzulpen-inprimakiarekin](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).
 

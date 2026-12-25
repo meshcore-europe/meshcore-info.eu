@@ -5,16 +5,16 @@ description: Brožura, která vysvětluje MeshCore na 1 přeloženém listu A4, 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac0a08ff'
-  seeded: '2026-11-26'
+  source_hash: '0da6f390'
+  seeded: '2026-12-25'
   fields: {title: 'bc214aa9', description: 'fbb8addc'}
-  sections: ['5245c51b', 'ca784700', '2a077487']
-  blocks: ['5245c51b', '494382fd', 'b096dfe5', '28666635', '0b281518', '873740bd', '1e5b9199']
+  sections: ['d55e4468', '5a1e189c', '2a077487']
+  blocks: ['d55e4468', '494382fd', 'b096dfe5', '28666635', '91e5f6cf', '873740bd', '1e5b9199']
 ---
 
 Teď si můžeš vytisknout 2 věci, díky kterým lidem kolem sebe povíš o mesh síti:
-[brožuru](/press-kit/#booklet), která vysvětluje MeshCore, a 9
-[omalovánek](/wallpapers/#colouring). Obojí je zdarma, takže si jich vytiskni,
+[brožuru](/promo/#booklet), která vysvětluje MeshCore, a 9
+[omalovánek](/promo/#colouring). Obojí je zdarma, takže si jich vytiskni,
 kolik chceš.
 
 ## Brožura k rozdávání {#booklet}
@@ -27,7 +27,7 @@ Do prázdného rámečku na zadní straně napiš své jméno nebo název své s
 Kód vedle něj otevře stránku Místní skupiny v jazyce brožury.
 
 Vytiskni ji oboustranně s otočením podle krátké strany, v měřítku 100 %, a
-jednou ji přelož. Brožura existuje ve 33 jazycích. V tiskové sadě najdeš tu
+jednou ji přelož. Brožura existuje ve 33 jazycích. Na stránce Propagace najdeš tu
 v jazyce, ve kterém čteš web. Našel jsi chybu ve své verzi? Napiš nám na
 [Discord](https://discord.meshcore-info.eu/) nebo ji nahlas na GitHubu přes
 [formulář pro překlady](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).

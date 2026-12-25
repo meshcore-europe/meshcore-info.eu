@@ -5,16 +5,16 @@ description: Broszura, która tłumaczy MeshCore na 1 złożonym arkuszu A4, w 3
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac0a08ff'
-  seeded: '2026-11-26'
+  source_hash: '0da6f390'
+  seeded: '2026-12-25'
   fields: {title: 'bc214aa9', description: 'fbb8addc'}
-  sections: ['5245c51b', 'ca784700', '2a077487']
-  blocks: ['5245c51b', '494382fd', 'b096dfe5', '28666635', '0b281518', '873740bd', '1e5b9199']
+  sections: ['d55e4468', '5a1e189c', '2a077487']
+  blocks: ['d55e4468', '494382fd', 'b096dfe5', '28666635', '91e5f6cf', '873740bd', '1e5b9199']
 ---
 
 Możesz teraz wydrukować 2 rzeczy, żeby opowiedzieć ludziom w okolicy o siatce:
-[broszurę](/press-kit/#booklet), która tłumaczy MeshCore, oraz 9
-[stron do kolorowania](/wallpapers/#colouring). Obie są darmowe, więc drukuj
+[broszurę](/promo/#booklet), która tłumaczy MeshCore, oraz 9
+[stron do kolorowania](/promo/#colouring). Obie są darmowe, więc drukuj
 tyle, ile chcesz.
 
 ## Broszura do rozdawania {#booklet}
@@ -28,8 +28,7 @@ Wpisz swoje imię lub nazwę grupy w puste pole na odwrocie. Kod obok otwiera
 stronę Lokalne grupy w języku broszury.
 
 Drukuj dwustronnie, z odwracaniem wzdłuż krótszej krawędzi, w skali 100%.
-Potem złóż arkusz raz na pół. Broszura jest dostępna w 33 językach. W
-materiałach prasowych znajdziesz wersję w języku, w którym czytasz stronę.
+Potem złóż arkusz raz na pół. Broszura jest dostępna w 33 językach. Na stronie Promocja znajdziesz wersję w języku, w którym czytasz stronę.
 Widzisz błąd w swojej wersji? Napisz do nas na
 [Discordzie](https://discord.meshcore-info.eu/) albo zgłoś go na GitHubie przez
 [formularz tłumaczenia](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).

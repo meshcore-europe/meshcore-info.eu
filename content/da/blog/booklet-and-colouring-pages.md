@@ -5,16 +5,16 @@ description: Et hæfte, der forklarer MeshCore på 1 foldet A4-ark, på 33 sprog
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac0a08ff'
-  seeded: '2026-11-26'
+  source_hash: '0da6f390'
+  seeded: '2026-12-25'
   fields: {title: 'bc214aa9', description: 'fbb8addc'}
-  sections: ['5245c51b', 'ca784700', '2a077487']
-  blocks: ['5245c51b', '494382fd', 'b096dfe5', '28666635', '0b281518', '873740bd', '1e5b9199']
+  sections: ['d55e4468', '5a1e189c', '2a077487']
+  blocks: ['d55e4468', '494382fd', 'b096dfe5', '28666635', '91e5f6cf', '873740bd', '1e5b9199']
 ---
 
 Nu kan du printe 2 ting, når du vil fortælle folk i nærheden om mesh-netværket: et
-[hæfte](/press-kit/#booklet), der forklarer MeshCore, og 9
-[sider til at farvelægge](/wallpapers/#colouring). Begge dele er gratis, så print
+[hæfte](/promo/#booklet), der forklarer MeshCore, og 9
+[sider til at farvelægge](/promo/#colouring). Begge dele er gratis, så print
 så mange, du vil.
 
 ## Et hæfte til at dele ud {#booklet}
@@ -28,7 +28,7 @@ Skriv dit navn eller din gruppes navn i den tomme boks på bagsiden. Koden ved s
 åbner Lokale grupper på hæftets sprog.
 
 Print det dobbeltsidet med vending på den korte kant, i 100 %, og fold det én gang.
-Hæftet findes på 33 sprog. I pressekittet finder du det sprog, du læser siden på.
+Hæftet findes på 33 sprog. På Promo finder du det sprog, du læser siden på.
 Har du fundet en fejl i din udgave? Skriv til os på
 [Discord](https://discord.meshcore-info.eu/), eller meld den på GitHub med
 [oversættelsesformularen](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).

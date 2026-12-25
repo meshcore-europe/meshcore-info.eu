@@ -1,5 +1,5 @@
 ---
-title: Kit promo et presse
+title: Kit presse
 lead: Fais connaître meshcore-info.eu avec le logo, les images et un texte prêt à l'emploi. Utilise-les dans tes actualités et tes publications, et cite meshcore-info.eu comme source.
 description: Le logo, des images, des vidéos et un court texte sur meshcore-info.eu, libres d'utilisation pour la presse et les groupes locaux.
 build:
@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b67702c7'
-  seeded: '2026-12-19'
-  fields: {title: 'fc691b26', lead: '266f611f', description: 'd4c57fea'}
-  sections: ['e3b0c442', 'ee7ba544', '6f034862', 'f62115a5', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'e992d1d6', '07bc2867', '43a1e8eb']
-  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '0c76673f', 'eca97c16', '44ccff53', '1289b943', '147f0edb', 'adb108f8', '9f96bbaa', '4d6fa3ea', '442015ad', '04c4da55', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'ffa667e3', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '838c15c8', '655a72ee', 'f2bb686a']
+  source_hash: 'e2056d75'
+  seeded: '2026-12-25'
+  fields: {title: '32640cd8', lead: '266f611f', description: 'd4c57fea'}
+  sections: ['e3b0c442', '51bcbc66', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'fa343b9e', '9984655f']
+  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '8a3cb541', 'eca97c16', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'fc2a15d1', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '85dcef58']
 ---
 
 ## À propos du site {#about}
@@ -24,33 +24,13 @@ réglages, les guides et les outils que partagent les maillages locaux.
 ni abonnement. De petites radios LoRa, appelées répéteurs, relaient chaque message,
 et partout en Europe, leurs maillages se rejoignent pour n'en former qu'un. Les régions, les zones dont un message
 ne sort pas, gardent le trafic en local : tes réglages dépendent donc de l'endroit où tu vis. meshcore-info.eu réunit ces réglages,
-les guides et les outils au même endroit, en 33 langues. Le site t'indique aussi
+les guides et les outils au même endroit, en 34 langues. Le site t'indique aussi
 le groupe local près de chez toi. Des bénévoles le rédigent, sans publicité, sans liens vers des boutiques et sans
 pistage.
 
 Copie l'un ou l'autre texte tel quel, ou raccourcis-le. Écris le nom du site
 ainsi : meshcore-info.eu, en minuscules, avec .eu. Pour un texte plus long, copie le
 communiqué de presse de l'[article de lancement](/blog/welcome/).
-
-## Liens courts pour le maillage {#short-links}
-
-Ces liens prennent moins de place dans un message sur le maillage. Chacun s'ouvre
-dans la langue de la personne qui appuie dessus. Une fois un nom attribué, nous
-le gardons toujours en service.
-
-{{< short-links >}}
-
-## Brochure {#booklet}
-
-[![La brochure dépliée : au dos, le cadre vide pour les contacts, et au recto, la ville vue d'en haut avec son réseau](/media/booklet/meshcore-info-booklet-thumb.webp)](/media/booklet/meshcore-info-booklet-en.pdf)
-
-Distribue cette brochure sur un stand, ou donne-la au propriétaire d'un toit que tu aimerais utiliser. Elle répond aux premières questions : ce qu'est MeshCore, ce que ça coûte, comment ça marche, ce qu'implique un répéteur sur un toit et comment trouver ton groupe local. Au dos, il y a de la place pour tes propres coordonnées.
-
-1. [Télécharge la brochure en PDF](/media/booklet/meshcore-info-booklet-en.pdf), 1 feuille A4.
-2. Imprime-la en recto verso, avec retournement sur le bord court, à 100 %.
-3. Écris ton nom ou celui de ton groupe dans le cadre vide, puis plie la feuille en deux.
-
-Imprimes-en autant que tu veux.
 
 ## Logo {#logo}
 
@@ -82,7 +62,7 @@ Utilise le logo, l'icône, les images et les vidéos dans des articles, des
 publications et des exposés sur meshcore-info.eu ou MeshCore. Utilise-les aussi
 pour mettre un lien vers le site. Cite meshcore-info.eu comme source, avec un
 lien quand tu peux. Tu peux les redimensionner et les recadrer, et raccourcir
-les vidéos. Mets les fonds d'écran en arrière-plan de tes propres écrans.
+les vidéos.
 
 Ne les utilise pas dans des publicités, sur des produits ou des articles
 promotionnels. Ne les utilise pas non plus d'une manière qui laisse croire que
@@ -102,9 +82,4 @@ sur ce site.
 L'équipe répond aux questions de la presse et des groupes locaux sur
 [Discord](https://discord.meshcore-info.eu/).
 
-## Fonds d'écran {#wallpapers}
-
-[![La ville en petit diorama sur un socle, un fond d'écran mi-clair, mi-sombre](/media/wallpapers/20-press-kit-thumb.webp)](/promo/#scenes)
-
-Chaque scène des pages de ce site existe aussi en fond d'écran pour ordinateur, en clair
-et en sombre. [Récupère les 27 scènes en fonds d'écran](/promo/#scenes).
+Tu cherches quelque chose à distribuer ou à afficher ? Sur [Promo](/promo/), tu trouves les affiches, le livret, les fonds d'écran et les liens courts.

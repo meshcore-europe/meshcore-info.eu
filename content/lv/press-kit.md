@@ -1,5 +1,5 @@
 ---
-title: Popularizēšanas un preses materiāli
+title: Preses komplekts
 lead: Pastāsti citiem par meshcore-info.eu ar logo, attēliem un gatavu tekstu. Izmanto tos ziņās un ierakstos, un norādi meshcore-info.eu kā avotu.
 description: Logotips, attēli, video un īss teksts par meshcore-info.eu, ko prese un vietējās grupas var izmantot bez maksas.
 build:
@@ -8,38 +8,20 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b67702c7'
-  seeded: '2026-12-19'
-  fields: {title: 'fc691b26', lead: '266f611f', description: 'd4c57fea'}
-  sections: ['e3b0c442', 'ee7ba544', '6f034862', 'f62115a5', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'e992d1d6', '07bc2867', '43a1e8eb']
-  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '0c76673f', 'eca97c16', '44ccff53', '1289b943', '147f0edb', 'adb108f8', '9f96bbaa', '4d6fa3ea', '442015ad', '04c4da55', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'ffa667e3', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '838c15c8', '655a72ee', 'f2bb686a']
+  source_hash: 'e2056d75'
+  seeded: '2026-12-25'
+  fields: {title: '32640cd8', lead: '266f611f', description: 'd4c57fea'}
+  sections: ['e3b0c442', '51bcbc66', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'fa343b9e', '9984655f']
+  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '8a3cb541', 'eca97c16', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'fc2a15d1', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '85dcef58']
 ---
 
 ## Par vietni {#about}
 
 **1 teikumā.** meshcore-info.eu skaidro MeshCore Eiropas lietotājiem: iestatījumus, ceļvežus un rīkus, kas vietējiem tīkliem ir kopīgi.
 
-**1 rindkopā.** MeshCore sūta ziņas pa radio, bez interneta vai abonementa. Nelieli LoRa radio, ko sauc par retranslatoriem, nodod katru ziņu tālāk, un visā Eiropā to tīkli savienojas vienā. Reģioni (apgabali, kuros ziņa paliek) notur datplūsmu vietējā mērogā, tāpēc tavi iestatījumi ir atkarīgi no tā, kur tu dzīvo. meshcore-info.eu vienuviet apkopo šos iestatījumus, ceļvežus un rīkus 33 valodās. Vietne arī norāda vietējo grupu tavā tuvumā. Vietni raksta brīvprātīgie, bez reklāmām, veikalu saitēm un izsekošanas.
+**1 rindkopā.** MeshCore sūta ziņas pa radio, bez interneta vai abonementa. Nelieli LoRa radio, ko sauc par retranslatoriem, nodod katru ziņu tālāk, un visā Eiropā to tīkli savienojas vienā. Reģioni (apgabali, kuros ziņa paliek) notur datplūsmu vietējā mērogā, tāpēc tavi iestatījumi ir atkarīgi no tā, kur tu dzīvo. meshcore-info.eu vienuviet apkopo šos iestatījumus, ceļvežus un rīkus 34 valodās. Vietne arī norāda vietējo grupu tavā tuvumā. Vietni raksta brīvprātīgie, bez reklāmām, veikalu saitēm un izsekošanas.
 
 Kopē jebkuru no šiem tekstiem nemainītu vai saīsini to. Vietnes nosaukumu raksti šādi: meshcore-info.eu, ar mazajiem burtiem un ar .eu. Ja vajag garāku tekstu, kopē preses relīzi no [atklāšanas ieraksta](/blog/welcome/).
-
-## Īsās saites mesh tīklam {#short-links}
-
-Šīs saites mesh tīkla ziņā aizņem mazāk vietas. Katra atveras tā cilvēka valodā, kurš tai pieskaras. Mēs gādājam, lai katrs reiz izdotais nosaukums turpinātu darboties.
-
-{{< short-links >}}
-
-## Buklets {#booklet}
-
-[![Atlocīts buklets: aizmugurē tukšs lauks kontaktam, priekšpusē pilsēta no augšas ar savu tīklu](/media/booklet/meshcore-info-booklet-thumb.webp)](/media/booklet/meshcore-info-booklet-en.pdf)
-
-Izdali šo bukletu stendā vai iedod to īpašniekam, kura jumtu tu gribētu izmantot. Tas atbild uz pirmajiem jautājumiem: kas ir MeshCore, cik tas maksā, kā tas darbojas, ko nozīmē retranslators uz jumta un kā atrast savu vietējo grupu. Aizmugurē ir vieta tavai kontaktinformācijai.
-
-1. [Lejupielādē bukletu PDF formātā](/media/booklet/meshcore-info-booklet-en.pdf), 1 A4 lapa.
-2. Drukā to uz abām pusēm, apvēršot pa īso malu, 100% mērogā.
-3. Ieraksti tukšajā lodziņā savu vārdu vai grupu un vienreiz pārloki lapu.
-
-Drukā tik daudz, cik vēlies.
 
 ## Logotips {#logo}
 
@@ -70,8 +52,7 @@ Drukā tik daudz, cik vēlies.
 Izmanto logotipu, ikonu, attēlus un video ziņās, ierakstos un uzstāšanās reizēs par
 meshcore-info.eu vai MeshCore. Izmanto tos arī saitēm uz vietni. Kā avotu norādi
 meshcore-info.eu un, ja vari, pievieno saiti. Tu vari tos mērogot un
-apgriezt, kā arī saīsināt video. Ekrāntapetes izmanto kā fonu savos
-ekrānos.
+apgriezt, kā arī saīsināt video.
 
 Neizmanto tos reklāmās, uz produktiem un suvenīriem, kā arī tā, lai radītu
 iespaidu, ka mēs tevi atbalstām. Atklāšanas video mūzika pieder tās
@@ -89,9 +70,4 @@ MeshCore logotipu un tekstus meklē tur.
 Komanda atbild uz preses un vietējo grupu jautājumiem platformā
 [Discord](https://discord.meshcore-info.eu/).
 
-## Ekrāntapetes {#wallpapers}
-
-[![Pilsētiņa kā neliela diorāma uz pamatnes, ekrāntapete pa pusei gaiša, pa pusei tumša](/media/wallpapers/20-press-kit-thumb.webp)](/promo/#scenes)
-
-Katra aina šīs vietnes lapās ir arī darbvirsmas fona attēls, gaišā
-un tumšā variantā. [Lejupielādē 27 ainas kā fona attēlus](/promo/#scenes).
+Meklē kaut ko, ko izdalīt vai piekārt? Lapā [Popularizēšana](/promo/) ir plakāti, buklets, ekrāntapetes un īsās saites.

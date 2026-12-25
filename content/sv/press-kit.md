@@ -1,5 +1,5 @@
 ---
-title: Promo- och presskit
+title: Pressmaterial
 lead: Berätta för andra om meshcore-info.eu med logotypen, bilderna och en färdig text. Använd dem i nyheter och inlägg, och ange meshcore-info.eu som källa.
 description: Logotypen, bilder, videor och en kort text om meshcore-info.eu, fria att använda för press och lokala grupper.
 build:
@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b67702c7'
-  seeded: '2026-12-19'
-  fields: {title: 'fc691b26', lead: '266f611f', description: 'd4c57fea'}
-  sections: ['e3b0c442', 'ee7ba544', '6f034862', 'f62115a5', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'e992d1d6', '07bc2867', '43a1e8eb']
-  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '0c76673f', 'eca97c16', '44ccff53', '1289b943', '147f0edb', 'adb108f8', '9f96bbaa', '4d6fa3ea', '442015ad', '04c4da55', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'ffa667e3', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '838c15c8', '655a72ee', 'f2bb686a']
+  source_hash: 'e2056d75'
+  seeded: '2026-12-25'
+  fields: {title: '32640cd8', lead: '266f611f', description: 'd4c57fea'}
+  sections: ['e3b0c442', '51bcbc66', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'fa343b9e', '9984655f']
+  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '8a3cb541', 'eca97c16', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'fc2a15d1', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '85dcef58']
 ---
 
 ## Om sajten {#about}
@@ -24,7 +24,7 @@ inställningar, guider och verktyg som de lokala mesharna delar.
 eller abonnemang. Små LoRa-radioapparater som kallas repeaters skickar varje meddelande vidare,
 och över hela Europa växer deras mesh ihop till ett. Regioner, de områden där ett meddelande
 stannar, håller trafiken lokal, så dina inställningar beror på var du bor. meshcore-info.eu samlar de inställningarna,
-guiderna och verktygen på ett ställe, på 33 språk. Sajten hänvisar dig också till
+guiderna och verktygen på ett ställe, på 34 språk. Sajten hänvisar dig också till
 den lokala gruppen nära dig. Volontärer skriver sajten, utan annonser, butikslänkar eller
 spårning.
 
@@ -32,24 +32,6 @@ Kopiera någon av texterna som den är, eller korta ner den. Skriv sajtens
 namn som meshcore-info.eu, med små bokstäver och med .eu. För en längre
 text kan du kopiera pressmeddelandet i
 [lanseringsinlägget](/blog/welcome/).
-
-## Korta länkar för meshen {#short-links}
-
-De här länkarna tar mindre plats i ett meddelande i meshen. Varje länk öppnas på språket hos den som trycker på den. Vi ser till att varje namn fortsätter att fungera när vi väl har delat ut det.
-
-{{< short-links >}}
-
-## Häfte {#booklet}
-
-[![Häftet utvikt: den tomma kontaktrutan på baksidan, och på framsidan staden ovanifrån med sitt nätverk](/media/booklet/meshcore-info-booklet-thumb.webp)](/media/booklet/meshcore-info-booklet-en.pdf)
-
-Dela ut det här häftet i en monter, eller ge det till ägaren av ett tak du gärna vill använda. Häftet svarar på de första frågorna: vad MeshCore är, vad det kostar, hur det fungerar, vad en repeater på ett tak innebär och hur du hittar din lokala grupp. På baksidan finns plats för dina egna kontaktuppgifter.
-
-1. [Ladda ner häftet som PDF](/media/booklet/meshcore-info-booklet-en.pdf), 1 A4-ark.
-2. Skriv ut det dubbelsidigt med vändning längs kortsidan, i skala 100 %.
-3. Skriv ditt namn eller din grupp i den tomma rutan och vik arket en gång.
-
-Skriv ut så många du vill.
 
 ## Logotyp {#logo}
 
@@ -80,8 +62,7 @@ Skriv ut så många du vill.
 Använd logotypen, ikonen, bilderna och videorna i nyheter, inlägg och föredrag
 om meshcore-info.eu eller MeshCore. Du kan också använda dem för att länka till
 sajten. Ange meshcore-info.eu som källa, med en länk där det går. Du får skala
-och beskära dem, och korta ner videorna. Använd bakgrundsbilderna som bakgrund
-på dina egna skärmar.
+och beskära dem, och korta ner videorna.
 
 Använd dem inte i annonser, på produkter eller merchandise, eller på ett sätt
 som antyder att vi står bakom dig. Musiken i lanseringsvideon tillhör sina
@@ -99,9 +80,4 @@ du MeshCores logotyp och texter.
 Teamet svarar på frågor från pressen och från lokala grupper på
 [Discord](https://discord.meshcore-info.eu/).
 
-## Bakgrundsbilder {#wallpapers}
-
-[![Staden som ett litet diorama på en sockel, en bakgrundsbild som är halvt ljus, halvt mörk](/media/wallpapers/20-press-kit-thumb.webp)](/promo/#scenes)
-
-Varje scen från sajtens sidor finns också som skrivbordsbakgrund, i ljust
-och mörkt utförande. [Hämta de 27 scenerna som skrivbordsbakgrunder](/promo/#scenes).
+Letar du efter något att dela ut eller sätta upp? På [Promo](/promo/) finns affischerna, foldern, bakgrundsbilderna och kortlänkarna.

@@ -1,5 +1,5 @@
 ---
-title: Promo- und Pressekit
+title: Pressekit
 lead: Erzähl anderen von meshcore-info.eu, mit dem Logo, den Bildern und einem fertigen Text. Nutze sie in Meldungen und Beiträgen und nenne meshcore-info.eu als Quelle.
 description: Das Logo, Bilder, Videos und ein kurzer Text über meshcore-info.eu, frei nutzbar für die Presse und lokale Gruppen.
 build:
@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b67702c7'
-  seeded: '2026-12-18'
-  fields: {title: 'fc691b26', lead: '266f611f', description: 'd4c57fea'}
-  sections: ['e3b0c442', 'ee7ba544', '6f034862', 'f62115a5', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'e992d1d6', '07bc2867', '43a1e8eb']
-  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '0c76673f', 'eca97c16', '44ccff53', '1289b943', '147f0edb', 'adb108f8', '9f96bbaa', '4d6fa3ea', '442015ad', '04c4da55', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'ffa667e3', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '838c15c8', '655a72ee', 'f2bb686a']
+  source_hash: 'e2056d75'
+  seeded: '2026-12-25'
+  fields: {title: '32640cd8', lead: '266f611f', description: 'd4c57fea'}
+  sections: ['e3b0c442', '51bcbc66', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'fa343b9e', '9984655f']
+  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '8a3cb541', 'eca97c16', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'fc2a15d1', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '85dcef58']
 ---
 
 ## Über die Website {#about}
@@ -24,32 +24,13 @@ Einstellungen, Anleitungen und Tools, die die lokalen Meshes teilen.
 Kleine LoRa-Funkgeräte, sogenannte Repeater, geben jede Nachricht weiter, und
 in ganz Europa wachsen ihre Meshes zu einem zusammen. Regionen, also die Gebiete, in denen eine Nachricht
 bleibt, halten den Verkehr lokal, deshalb hängen deine Einstellungen davon ab, wo du wohnst. meshcore-info.eu sammelt diese Einstellungen,
-die Anleitungen und die Tools an einem Ort, in 33 Sprachen. Außerdem zeigt dir die Website
+die Anleitungen und die Tools an einem Ort, in 34 Sprachen. Außerdem zeigt dir die Website
 die lokale Gruppe in deiner Nähe. Freiwillige schreiben sie, ohne Werbung, Shop-Links oder
 Tracking.
 
 Kopiere einen der beiden Texte unverändert oder kürze ihn. Nenne die Website
 meshcore-info.eu, kleingeschrieben und mit .eu. Für einen längeren Text kopierst
 du die Pressemitteilung aus dem [Launch-Beitrag](/blog/welcome/).
-
-## Kurze Links für das Mesh {#short-links}
-
-Diese Links brauchen weniger Platz in einer Mesh-Nachricht. Jeder öffnet sich in der Sprache
-der Person, die ihn antippt. Jeder Name, den wir einmal vergeben, funktioniert dauerhaft weiter.
-
-{{< short-links >}}
-
-## Broschüre {#booklet}
-
-[![Die aufgeklappte Broschüre: hinten das leere Kontaktfeld, vorne die Stadt von oben mit ihrem Netz](/media/booklet/meshcore-info-booklet-thumb.webp)](/media/booklet/meshcore-info-booklet-en.pdf)
-
-Verteile diese Broschüre an einem Stand oder gib sie dem Besitzer eines Dachs, das du gern nutzen würdest. Sie beantwortet die ersten Fragen: was MeshCore ist, was es kostet, wie es funktioniert, was ein Repeater auf dem Dach mit sich bringt und wie du deine Gruppe vor Ort findest. Auf der Rückseite ist Platz für deine eigenen Kontaktdaten.
-
-1. [Lade die Broschüre als PDF herunter](/media/booklet/meshcore-info-booklet-en.pdf), 1 A4-Blatt.
-2. Drucke sie beidseitig mit 100 %, Wenden an der kurzen Kante.
-3. Schreib deinen Namen oder deine Gruppe in das leere Feld und falte das Blatt einmal.
-
-Drucke so viele, wie du möchtest.
 
 ## Logo {#logo}
 
@@ -80,8 +61,7 @@ Drucke so viele, wie du möchtest.
 Nutze das Logo, das Icon, die Bilder und die Videos in Nachrichten, Beiträgen
 und Vorträgen über meshcore-info.eu oder MeshCore. Nutze sie auch, um auf die
 Website zu verlinken. Nenne meshcore-info.eu als Quelle, wo möglich mit einem
-Link. Du darfst sie skalieren und zuschneiden und die Videos kürzen. Nutze die
-Hintergrundbilder als Hintergrund deiner eigenen Bildschirme.
+Link. Du darfst sie skalieren und zuschneiden und die Videos kürzen.
 
 Nutze sie nicht in Werbung, auf Produkten oder Merchandise. Nutze sie auch
 nicht so, dass es aussieht, als würden wir dich unterstützen. Die Musik im
@@ -99,9 +79,4 @@ Das MeshCore-Logo und die Texte von MeshCore findest du dort.
 Das Team beantwortet Fragen der Presse und lokaler Gruppen auf
 [Discord](https://discord.meshcore-info.eu/).
 
-## Hintergrundbilder {#wallpapers}
-
-[![Die Stadt als kleines Diorama auf einem Sockel, ein Hintergrundbild halb hell, halb dunkel](/media/wallpapers/20-press-kit-thumb.webp)](/promo/#scenes)
-
-Jede Szene auf den Seiten dieser Website gibt es auch als Hintergrundbild für
-den Desktop, hell und dunkel. [Hol dir die 27 Szenen als Hintergrundbilder](/promo/#scenes).
+Suchst du etwas zum Verteilen oder Aufhängen? Auf [Promo](/promo/) findest du die Poster, die Broschüre, die Hintergrundbilder und die Kurzlinks.

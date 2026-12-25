@@ -1,5 +1,5 @@
 ---
-title: Promozio- eta prentsa-kita
+title: Prentsa-kita
 lead: Eman meshcore-info.eu-ren berri besteei logoarekin, irudiekin eta testu prest batekin. Erabili itzazu albisteetan eta argitalpenetan, eta aipatu meshcore-info.eu iturri gisa.
 description: meshcore-info.eu webgunearen logoa, irudiak, bideoak eta testu labur bat, prentsak eta talde lokalek libreki erabiltzeko.
 build:
@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b67702c7'
-  seeded: '2026-12-19'
-  fields: {title: 'fc691b26', lead: '266f611f', description: 'd4c57fea'}
-  sections: ['e3b0c442', 'ee7ba544', '6f034862', 'f62115a5', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'e992d1d6', '07bc2867', '43a1e8eb']
-  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '0c76673f', 'eca97c16', '44ccff53', '1289b943', '147f0edb', 'adb108f8', '9f96bbaa', '4d6fa3ea', '442015ad', '04c4da55', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'ffa667e3', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '838c15c8', '655a72ee', 'f2bb686a']
+  source_hash: 'e2056d75'
+  seeded: '2026-12-25'
+  fields: {title: '32640cd8', lead: '266f611f', description: 'd4c57fea'}
+  sections: ['e3b0c442', '51bcbc66', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'fa343b9e', '9984655f']
+  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '8a3cb541', 'eca97c16', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'fc2a15d1', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '85dcef58']
 ---
 
 ## Webguneari buruz {#about}
@@ -20,29 +20,11 @@ translation:
 **Esaldi 1ean.** meshcore-info.eu webguneak MeshCore azaltzen du Europarentzat: tokiko sareek
 partekatzen dituzten ezarpenak, gidak eta tresnak.
 
-**Paragrafo 1ean.** MeshCore-k mezuak irratiz bidaltzen ditu, internetik eta harpidetzarik gabe. Errepikagailu izeneko LoRa irrati txikiek mezu bakoitza birbidaltzen dute, eta Europa osoan haien sareak lotu eta sare bakarra osatzen dute. Eskualdeek (mezu bat barruan geratzen den eremuek) trafikoa tokian mantentzen dute, beraz zure ezarpenak bizi zaren lekuaren araberakoak dira. meshcore-info.eu webguneak ezarpen horiek, gidak eta tresnak leku bakarrean biltzen ditu, 33 hizkuntzatan. Zure inguruko tokiko taldera ere bideratzen zaitu. Boluntarioek idazten dute, iragarkirik, denda-estekarik eta jarraipenik gabe.
+**Paragrafo 1ean.** MeshCore-k mezuak irratiz bidaltzen ditu, internetik eta harpidetzarik gabe. Errepikagailu izeneko LoRa irrati txikiek mezu bakoitza birbidaltzen dute, eta Europa osoan haien sareak lotu eta sare bakarra osatzen dute. Eskualdeek (mezu bat barruan geratzen den eremuek) trafikoa tokian mantentzen dute, beraz zure ezarpenak bizi zaren lekuaren araberakoak dira. meshcore-info.eu webguneak ezarpen horiek, gidak eta tresnak leku bakarrean biltzen ditu, 34 hizkuntzatan. Zure inguruko tokiko taldera ere bideratzen zaitu. Boluntarioek idazten dute, iragarkirik, denda-estekarik eta jarraipenik gabe.
 
 Kopiatu bi testuetako edozein dagoen bezala, edo laburtu. Idatzi webgunearen izena honela: meshcore-info.eu,
 minuskulaz eta .eu-rekin. Testu luzeagoa behar baduzu, kopiatu [abiarazte-argitalpeneko](/blog/welcome/)
 prentsa-oharra.
-
-## Mesh sarerako esteka laburrak {#short-links}
-
-Esteka hauek leku gutxiago hartzen dute mesh sareko mezu batean. Bakoitza ukitzen duenaren hizkuntzan irekitzen da. Izen bat banatzen dugunean, beti martxan mantentzen dugu.
-
-{{< short-links >}}
-
-## Liburuxka {#booklet}
-
-[![Liburuxka zabalik: atzealdean kontaktu-lauki hutsa, eta aurrealdean herria goitik ikusita, bere sarearekin](/media/booklet/meshcore-info-booklet-thumb.webp)](/media/booklet/meshcore-info-booklet-en.pdf)
-
-Banatu liburuxka hau stand batean, edo eman erabili nahi duzun teilatuaren jabeari. Lehen galderei erantzuten die: zer den MeshCore, zenbat balio duen, nola funtzionatzen duen, zer dakarren teilatuan errepikagailu bat jartzeak eta nola aurkitu zure inguruko taldea. Atzealdean tokia dago zure kontaktu-datuetarako.
-
-1. [Deskargatu liburuxka PDF formatuan](/media/booklet/meshcore-info-booklet-en.pdf), A4 orri 1.
-2. Inprimatu bi aldeetan, ertz laburretik iraulita, %100ean.
-3. Idatzi zure izena edo taldearena lauki hutsean, eta tolestu orria behin.
-
-Inprimatu nahi adina ale.
 
 ## Logoa {#logo}
 
@@ -73,7 +55,7 @@ Inprimatu nahi adina ale.
 Erabili logoa, ikonoa, irudiak eta bideoak meshcore-info.eu webguneari edo MeshCore-ri buruzko
 albiste, argitalpen eta hitzaldietan. Erabili itzazu webgunera estekatzeko ere. Aipatu
 meshcore-info.eu iturri gisa, ahal duzunean esteka batekin. Tamainaz alda eta moztu
-ditzakezu, eta bideoak labur ditzakezu. Erabili horma-paperak zure pantailen atzeko plano gisa.
+ditzakezu, eta bideoak labur ditzakezu.
 
 Ez erabili iragarkietan, produktuetan edo merchandisingean, ezta zu babesten zaitugula
 iradokitzen duen moduan ere. Abiarazte-bideoko musika egileena da: erabili bideo
@@ -91,9 +73,4 @@ MeshCore-ren logoa eta testuak nahi badituzu, joan hara.
 Taldeak prentsaren eta tokiko taldeen galderei erantzuten die
 [Discord](https://discord.meshcore-info.eu/) bidez.
 
-## Horma-paperak {#wallpapers}
-
-[![Herria, diorama txiki baten moduan oinarri baten gainean, horma-papera erdi argia, erdi iluna](/media/wallpapers/20-press-kit-thumb.webp)](/promo/#scenes)
-
-Webgune honetako orrietako eszena bakoitza mahaigaineko horma-papera ere bada, bertsio argian
-eta ilunean. [Deskargatu 27 eszenak horma-paper gisa](/promo/#scenes).
+Banatzeko edo zintzilikatzeko zerbaiten bila zabiltza? [Sustapena](/promo/) orrian kartelak, liburuxka, horma-paperak eta esteka laburrak daude.

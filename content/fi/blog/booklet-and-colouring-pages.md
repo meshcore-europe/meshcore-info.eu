@@ -5,16 +5,16 @@ description: Vihkonen kertoo MeshCoresta 1 taitetulla A4-arkilla 33 kielellä, j
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac0a08ff'
-  seeded: '2026-11-26'
+  source_hash: '0da6f390'
+  seeded: '2026-12-25'
   fields: {title: 'bc214aa9', description: 'fbb8addc'}
-  sections: ['5245c51b', 'ca784700', '2a077487']
-  blocks: ['5245c51b', '494382fd', 'b096dfe5', '28666635', '0b281518', '873740bd', '1e5b9199']
+  sections: ['d55e4468', '5a1e189c', '2a077487']
+  blocks: ['d55e4468', '494382fd', 'b096dfe5', '28666635', '91e5f6cf', '873740bd', '1e5b9199']
 ---
 
 Voit nyt tulostaa 2 asiaa, joilla kerrot meshistä lähelläsi oleville: MeshCorea
-esittelevän [vihkosen](/press-kit/#booklet) ja 9
-[värityssivua](/wallpapers/#colouring). Molemmat ovat ilmaisia, joten tulosta
+esittelevän [vihkosen](/promo/#booklet) ja 9
+[värityssivua](/promo/#colouring). Molemmat ovat ilmaisia, joten tulosta
 niin monta kuin haluat.
 
 ## Jaettava vihkonen {#booklet}
@@ -28,8 +28,7 @@ Kirjoita nimesi tai ryhmäsi nimi takasivun tyhjään laatikkoon. Sen vieressä
 olevalla koodilla avaat Paikalliset ryhmät -sivun vihkosen kielellä.
 
 Tulosta vihkonen kaksipuolisena, lyhyen reunan yli käännettynä ja 100 %:n
-koossa. Taita se sitten kerran. Vihkonen on saatavilla 33 kielellä, ja
-mediapaketista löydät sen kielen, jolla luet sivustoa. Huomasitko virheen
+koossa. Taita se sitten kerran. Vihkonen on saatavilla 33 kielellä, ja Promo-sivulta löydät sen kielen, jolla luet sivustoa. Huomasitko virheen
 oman kielesi versiossa? Kerro siitä meille
 [Discordissa](https://discord.meshcore-info.eu/) tai ilmoita siitä GitHubissa
 [käännöslomakkeella](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).

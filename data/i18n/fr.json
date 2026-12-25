@@ -3,7 +3,7 @@
     "language": "fr",
     "name": "Français",
     "managed_by": "community",
-    "updated": "2026-12-24"
+    "updated": "2026-12-25"
   },
   "site_tagline": {
     "value": "Messagerie hors réseau à travers l'Europe",
@@ -7734,10 +7734,10 @@
     "_source": "8f5f2836"
   },
   "menu_press_kit": {
-    "value": "Kit promo et presse",
+    "value": "Kit presse",
     "_ai": true,
-    "_seeded": "2026-10-27",
-    "_source": "fc691b26"
+    "_seeded": "2026-12-25",
+    "_source": "32640cd8"
   },
   "menu_promo": {
     "value": "Promo",
@@ -7752,10 +7752,10 @@
     "_source": "4c64a602"
   },
   "menu_press_kit_sub": {
-    "value": "Logo, images, fonds d'écran et un texte sur le site",
+    "value": "Logo, images et un texte sur le site",
     "_ai": true,
-    "_seeded": "2026-10-27",
-    "_source": "97e4fd91"
+    "_seeded": "2026-12-25",
+    "_source": "b0666c82"
   },
   "menu_community_group_1": {
     "value": "Personnes",

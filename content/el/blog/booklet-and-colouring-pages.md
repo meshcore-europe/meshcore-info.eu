@@ -5,14 +5,14 @@ description: Ένα φυλλάδιο που εξηγεί το MeshCore σε 1 δ
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac0a08ff'
-  seeded: '2026-11-26'
+  source_hash: '0da6f390'
+  seeded: '2026-12-25'
   fields: {title: 'bc214aa9', description: 'fbb8addc'}
-  sections: ['5245c51b', 'ca784700', '2a077487']
-  blocks: ['5245c51b', '494382fd', 'b096dfe5', '28666635', '0b281518', '873740bd', '1e5b9199']
+  sections: ['d55e4468', '5a1e189c', '2a077487']
+  blocks: ['d55e4468', '494382fd', 'b096dfe5', '28666635', '91e5f6cf', '873740bd', '1e5b9199']
 ---
 
-Τώρα μπορείς να τυπώσεις 2 πράγματα για να μιλήσεις για το mesh στους ανθρώπους γύρω σου: ένα [φυλλάδιο](/press-kit/#booklet) που εξηγεί το MeshCore και 9 [σελίδες ζωγραφικής](/wallpapers/#colouring). Και τα δύο είναι δωρεάν, οπότε τύπωσε όσα θέλεις.
+Τώρα μπορείς να τυπώσεις 2 πράγματα για να μιλήσεις για το mesh στους ανθρώπους γύρω σου: ένα [φυλλάδιο](/promo/#booklet) που εξηγεί το MeshCore και 9 [σελίδες ζωγραφικής](/promo/#colouring). Και τα δύο είναι δωρεάν, οπότε τύπωσε όσα θέλεις.
 
 ## Ένα φυλλάδιο για να το μοιράζεις {#booklet}
 
@@ -20,7 +20,7 @@ translation:
 
 Γράψε το όνομά σου ή την ομάδα σου στο κενό πλαίσιο στο πίσω μέρος. Ο κωδικός δίπλα του ανοίγει τις Τοπικές ομάδες στη γλώσσα του φυλλαδίου.
 
-Τύπωσέ το και στις δύο όψεις, με αναστροφή στη μικρή πλευρά, στο 100%, και δίπλωσέ το μία φορά. Το φυλλάδιο υπάρχει σε 33 γλώσσες. Το press kit σού δίνει την έκδοση στη γλώσσα που διαβάζεις τον ιστότοπο. Βρήκες λάθος στη δική σου; Πες μας στο [Discord](https://discord.meshcore-info.eu/) ή ανάφερέ το στο GitHub με τη [φόρμα μετάφρασης](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).
+Τύπωσέ το και στις δύο όψεις, με αναστροφή στη μικρή πλευρά, στο 100%, και δίπλωσέ το μία φορά. Το φυλλάδιο υπάρχει σε 33 γλώσσες. Το Υλικό προώθησης σού δίνει την έκδοση στη γλώσσα που διαβάζεις τον ιστότοπο. Βρήκες λάθος στη δική σου; Πες μας στο [Discord](https://discord.meshcore-info.eu/) ή ανάφερέ το στο GitHub με τη [φόρμα μετάφρασης](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).
 
 ## Σελίδες ζωγραφικής {#colouring}
 

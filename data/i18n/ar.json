@@ -3,7 +3,7 @@
     "language": "ar",
     "name": "العربية",
     "managed_by": "community",
-    "updated": "2026-12-24"
+    "updated": "2026-12-25"
   },
   "site_tagline": {
     "value": "مراسلة خارج الشبكات العامة في أنحاء أوروبا",
@@ -7740,10 +7740,10 @@
     "_source": "8f5f2836"
   },
   "menu_press_kit": {
-    "value": "المواد الترويجية والصحفية",
+    "value": "الملف الصحفي",
     "_ai": true,
-    "_seeded": "2026-12-21",
-    "_source": "fc691b26"
+    "_seeded": "2026-12-25",
+    "_source": "32640cd8"
   },
   "menu_promo": {
     "value": "مواد ترويجية",
@@ -7758,10 +7758,10 @@
     "_source": "4c64a602"
   },
   "menu_press_kit_sub": {
-    "value": "الشعار وصور وخلفيات ونص عن الموقع",
+    "value": "الشعار وصور ونص عن الموقع",
     "_ai": true,
-    "_seeded": "2026-12-21",
-    "_source": "97e4fd91"
+    "_seeded": "2026-12-25",
+    "_source": "b0666c82"
   },
   "menu_community_group_1": {
     "value": "الناس",

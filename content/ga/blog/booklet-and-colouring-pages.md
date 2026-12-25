@@ -5,16 +5,16 @@ description: Leabhrán a mhíníonn MeshCore ar 1 bhileog A4 fillte, i 33 teanga
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac0a08ff'
-  seeded: '2026-11-26'
+  source_hash: '0da6f390'
+  seeded: '2026-12-25'
   fields: {title: 'bc214aa9', description: 'fbb8addc'}
-  sections: ['5245c51b', 'ca784700', '2a077487']
-  blocks: ['5245c51b', '494382fd', 'b096dfe5', '28666635', '0b281518', '873740bd', '1e5b9199']
+  sections: ['d55e4468', '5a1e189c', '2a077487']
+  blocks: ['d55e4468', '494382fd', 'b096dfe5', '28666635', '91e5f6cf', '873740bd', '1e5b9199']
 ---
 
 Is féidir leat 2 rud a phriontáil anois chun scéal an mhogalra a insint do dhaoine
-i do cheantar: [leabhrán](/press-kit/#booklet) a mhíníonn MeshCore, agus 9
-[leathanach dathúcháin](/wallpapers/#colouring). Tá an dá rud saor in aisce, mar sin
+i do cheantar: [leabhrán](/promo/#booklet) a mhíníonn MeshCore, agus 9
+[leathanach dathúcháin](/promo/#colouring). Tá an dá rud saor in aisce, mar sin
 priontáil oiread agus is mian leat.
 
 ## Leabhrán le tabhairt amach {#booklet}
@@ -28,8 +28,7 @@ Scríobh d'ainm nó ainm do ghrúpa sa bhosca folamh ar an gcúl. Osclaíonn an 
 taobh leis an leathanach Grúpaí áitiúla i dteanga an leabhráin.
 
 Priontáil ar an dá thaobh é, iompaithe ar an imeall gearr, ag 100%. Ansin
-fill uair amháin é. Tá an leabhrán ar fáil i 33 teanga. Sa phacáiste preasa
-gheobhaidh tú é sa teanga ina léann tú an suíomh. An bhfaca tú botún i do
+fill uair amháin é. Tá an leabhrán ar fáil i 33 teanga. Ar Poiblíocht gheobhaidh tú é sa teanga ina léann tú an suíomh. An bhfaca tú botún i do
 leagan féin? Inis dúinn ar [Discord](https://discord.meshcore-info.eu/), nó
 tuairiscigh é ar GitHub leis an
 [bhfoirm aistriúcháin](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).

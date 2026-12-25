@@ -5,16 +5,16 @@ description: كتيّب يشرح MeshCore على ورقة A4 مطوية (1)، ب
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac0a08ff'
-  seeded: '2026-12-21'
+  source_hash: '0da6f390'
+  seeded: '2026-12-25'
   fields: {title: 'bc214aa9', description: 'fbb8addc'}
-  sections: ['5245c51b', 'ca784700', '2a077487']
-  blocks: ['5245c51b', '494382fd', 'b096dfe5', '28666635', '0b281518', '873740bd', '1e5b9199']
+  sections: ['d55e4468', '5a1e189c', '2a077487']
+  blocks: ['d55e4468', '494382fd', 'b096dfe5', '28666635', '91e5f6cf', '873740bd', '1e5b9199']
 ---
 
 يمكنك الآن طباعة مادتين (2) تعرّف بهما من حولك بالشبكة:
-[كتيّب](/press-kit/#booklet) يشرح MeshCore، و9
-[صفحات تلوين](/wallpapers/#colouring). كلها مجانية، فاطبع منها ما تشاء.
+[كتيّب](/promo/#booklet) يشرح MeshCore، و9
+[صفحات تلوين](/promo/#colouring). كلها مجانية، فاطبع منها ما تشاء.
 
 ## كتيّب للتوزيع {#booklet}
 
@@ -26,7 +26,7 @@ translation:
 فيفتح صفحة المجموعات المحلية بلغة الكتيّب.
 
 اطبعه على الوجهين بمقياس 100%، مع القلب على الحافة القصيرة، ثم اطوه مرة واحدة.
-يتوفّر الكتيّب بـ 33 لغة، وتجد في الملف الصحفي نسخة باللغة التي تتصفّح بها الموقع.
+يتوفّر الكتيّب بـ 33 لغة، وتجد في صفحة مواد ترويجية نسخة باللغة التي تتصفّح بها الموقع.
 هل وجدت خطأ في نسخة لغتك؟ أخبرنا على
 [Discord](https://discord.meshcore-info.eu/)، أو أبلغ عنه على GitHub عبر
 [نموذج أخطاء الترجمة](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).

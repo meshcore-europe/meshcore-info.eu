@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'd9c35160'
-  seeded: '2026-12-19'
+  source_hash: 'e4e0e0b8'
+  seeded: '2026-12-25'
   fields: {title: '1305821e', lead: '36919c1d', description: '65340232'}
-  sections: ['e3b0c442', 'f957f451', '8fecb0a2', '4978364c', 'ad7781a5', '7f5701fa', 'e857aa82', '06b6f08d']
-  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', '936abdc7', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '5b49fc0f', '3f0f4a56', 'ba292d14', '147f0edb', '0ca35f9d']
+  sections: ['e3b0c442', 'f957f451', '8fecb0a2', 'a3664b44', 'ad7781a5', '7f5701fa', '4f5a70df', '172663d0']
+  blocks: ['e3b0c442', 'b047dfcd', '193b2f1d', '89f84071', '291b1549', 'bf4264bd', 'adb108f8', '9f96bbaa', '6d1fb004', '442015ad', '71a1b27c', 'fd80f410', 'd07f399c', '835079a4', '700f8bc0', 'd2dbe595', 'e692015a', 'bc9d6f1f', '65db7cc0', '837abc36', '193f79ad', 'c2014dd1', 'c8b146c5', '083a95e4', '3830155c', '3f0f4a56', 'ba292d14', '147f0edb', 'b10ac506']
 ---
 
 ## Plakater {#posters}
@@ -59,7 +59,7 @@ som kilde.
 > batteri. Derfor kan nettverket fortsatt virke når mobilnettet er
 > nede. Hvem som helst kan bli med ved hjelp av en liten radio til omtrent 15 til 40 euro og en
 > gratis app på telefonen. [Navnet på gruppen din] hjelper deg i gang og
-> møtes [når og hvor]. Mer om MeshCore, på 33 språk, finner du på
+> møtes [når og hvor]. Mer om MeshCore, på 34 språk, finner du på
 > meshcore-info.eu.
 
 ## Fargeleggingsark {#colouring}
@@ -130,8 +130,7 @@ Skriv ut fargeleggingsarkene så ofte du vil, og del dem ut.
 
 Bruk bakgrunnsbildene som bakgrunn på dine egne skjermer, og del dem slik de
 er: ordmerket i hjørnet oppgir kilden. Ikke bruk dem i reklame, på produkter
-eller på salgsartikler. [Promo- og pressemappen](/press-kit/) har logoen, flere
-bilder og en kort tekst om nettstedet.
+eller på salgsartikler.
 
 ## Korte lenker {#short-links}
 
@@ -140,5 +139,4 @@ Hver lenke åpnes på språket til den som trykker på den.
 
 {{< short-links >}}
 
-Skriver du om selve nettstedet? [Promo- og pressemappen](/press-kit/) har logoen,
-bildene og en tekst om meshcore-info.eu.
+Skriver du om selve nettstedet? [Pressepakken](/press-kit/) har logoen, bildene og en tekst om meshcore-info.eu.

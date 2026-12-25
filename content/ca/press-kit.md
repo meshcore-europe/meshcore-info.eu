@@ -1,5 +1,5 @@
 ---
-title: Promoció i kit de premsa
+title: Kit de premsa
 lead: Parla de meshcore-info.eu als altres amb el logotip, les imatges i un text ja preparat. Fes-los servir en notícies i publicacions, i cita meshcore-info.eu com a font.
 description: El logotip, imatges, vídeos i un text breu sobre meshcore-info.eu, d'ús lliure per a la premsa i els grups locals.
 build:
@@ -8,39 +8,20 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b67702c7'
-  seeded: '2026-12-19'
-  fields: {title: 'fc691b26', lead: '266f611f', description: 'd4c57fea'}
-  sections: ['e3b0c442', 'ee7ba544', '6f034862', 'f62115a5', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'e992d1d6', '07bc2867', '43a1e8eb']
-  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '0c76673f', 'eca97c16', '44ccff53', '1289b943', '147f0edb', 'adb108f8', '9f96bbaa', '4d6fa3ea', '442015ad', '04c4da55', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'ffa667e3', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '838c15c8', '655a72ee', 'f2bb686a']
+  source_hash: 'e2056d75'
+  seeded: '2026-12-25'
+  fields: {title: '32640cd8', lead: '266f611f', description: 'd4c57fea'}
+  sections: ['e3b0c442', '51bcbc66', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'fa343b9e', '9984655f']
+  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '8a3cb541', 'eca97c16', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'fc2a15d1', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '85dcef58']
 ---
 
 ## Sobre el web {#about}
 
 **En 1 frase.** meshcore-info.eu explica MeshCore per a Europa: la configuració, les guies i les eines que comparteixen les xarxes locals.
 
-**En 1 paràgraf.** MeshCore envia missatges per ràdio, sense internet ni subscripció. Unes petites ràdios LoRa anomenades repetidors retransmeten cada missatge, i arreu d'Europa les seves xarxes s'uneixen en una de sola. Les regions, les zones d'on un missatge no surt, mantenen el trànsit local, així que la teva configuració depèn d'on vius. meshcore-info.eu recull aquesta configuració, les guies i les eines en un sol lloc, en 33 llengües. També t'indica el grup local que tens a prop. L'escriuen voluntaris, sense anuncis, enllaços a botigues ni seguiment.
+**En 1 paràgraf.** MeshCore envia missatges per ràdio, sense internet ni subscripció. Unes petites ràdios LoRa anomenades repetidors retransmeten cada missatge, i arreu d'Europa les seves xarxes s'uneixen en una de sola. Les regions, les zones d'on un missatge no surt, mantenen el trànsit local, així que la teva configuració depèn d'on vius. meshcore-info.eu recull aquesta configuració, les guies i les eines en un sol lloc, en 34 llengües. També t'indica el grup local que tens a prop. L'escriuen voluntaris, sense anuncis, enllaços a botigues ni seguiment.
 
 Copia qualsevol dels dos textos tal com està, o escurça'l. Cita el web com a meshcore-info.eu, en minúscules i amb .eu. Si vols un text més llarg, copia la nota de premsa de l'[article de llançament](/blog/welcome/).
-
-## Enllaços curts per a la malla {#short-links}
-
-Aquests enllaços ocupen menys espai en un missatge de la malla. Cadascun s'obre en l'idioma
-de qui el toca. Un cop hem donat un nom, el mantenim actiu.
-
-{{< short-links >}}
-
-## Fullet {#booklet}
-
-[![El fullet desplegat: la casella de contacte buida al darrere, i al davant el poble vist des de dalt amb la seva xarxa](/media/booklet/meshcore-info-booklet-thumb.webp)](/media/booklet/meshcore-info-booklet-en.pdf)
-
-Reparteix aquest fullet en un estand, o dona'l al propietari d'una teulada que t'agradaria fer servir. Respon les primeres preguntes: què és MeshCore, quant costa, com funciona, què implica un repetidor a una teulada i com trobar el teu grup local. A la contraportada hi ha espai per a les teves dades de contacte.
-
-1. [Descarrega el fullet en PDF](/media/booklet/meshcore-info-booklet-en.pdf), 1 full A4.
-2. Imprimeix-lo a doble cara, amb gir per la vora curta, al 100%.
-3. Escriu el teu nom o el del teu grup a la casella buida i plega el full una vegada.
-
-Imprimeix-ne tants com vulguis.
 
 ## Logotip {#logo}
 
@@ -71,8 +52,7 @@ Imprimeix-ne tants com vulguis.
 Fes servir el logotip, la icona, les imatges i els vídeos en notícies, publicacions i xerrades sobre
 meshcore-info.eu o MeshCore. Fes-los servir també per enllaçar al web. Indica
 meshcore-info.eu com a font, amb un enllaç si pots. Pots canviar-ne la mida i
-retallar-los, i també escurçar els vídeos. Fes servir els fons de pantalla a
-les teves pròpies pantalles.
+retallar-los, i també escurçar els vídeos.
 
 No els facis servir en anuncis, en productes o marxandatge, ni de cap manera que
 faci pensar que t'avalem. La música del vídeo de llançament és dels seus
@@ -90,9 +70,4 @@ vols el logotip i els textos de MeshCore, ves-hi.
 L'equip respon les preguntes de la premsa i dels grups locals a
 [Discord](https://discord.meshcore-info.eu/).
 
-## Fons de pantalla {#wallpapers}
-
-[![El poble com un petit diorama sobre un pedestal, un fons de pantalla mig clar, mig fosc](/media/wallpapers/20-press-kit-thumb.webp)](/promo/#scenes)
-
-Cada escena de les pàgines d'aquest web també és un fons d'escriptori, en versió clara
-i fosca. [Descarrega les 27 escenes com a fons d'escriptori](/promo/#scenes).
+Busques alguna cosa per repartir o penjar? A [Promoció](/promo/) tens els cartells, el fulletó, els fons de pantalla i els enllaços curts.

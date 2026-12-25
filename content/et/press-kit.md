@@ -1,5 +1,5 @@
 ---
-title: Reklaami- ja pressimaterjalid
+title: Pressimaterjalid
 lead: Räägi teistele meshcore-info.eu-st, kasutades logo, pilte ja valmisteksti. Kasuta neid uudistes ja postitustes ning nimeta allikana meshcore-info.eu.
 description: Logo, pildid, videod ja lühike tekst meshcore-info.eu kohta, mida ajakirjanikud ja kohalikud grupid võivad vabalt kasutada.
 build:
@@ -8,39 +8,20 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b67702c7'
-  seeded: '2026-12-19'
-  fields: {title: 'fc691b26', lead: '266f611f', description: 'd4c57fea'}
-  sections: ['e3b0c442', 'ee7ba544', '6f034862', 'f62115a5', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'e992d1d6', '07bc2867', '43a1e8eb']
-  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '0c76673f', 'eca97c16', '44ccff53', '1289b943', '147f0edb', 'adb108f8', '9f96bbaa', '4d6fa3ea', '442015ad', '04c4da55', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'ffa667e3', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '838c15c8', '655a72ee', 'f2bb686a']
+  source_hash: 'e2056d75'
+  seeded: '2026-12-25'
+  fields: {title: '32640cd8', lead: '266f611f', description: 'd4c57fea'}
+  sections: ['e3b0c442', '51bcbc66', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'fa343b9e', '9984655f']
+  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '8a3cb541', 'eca97c16', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'fc2a15d1', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '85dcef58']
 ---
 
 ## Saidist {#about}
 
 **1 lausega.** meshcore-info.eu selgitab MeshCore'i Euroopa lugejale: seadistusi, juhendeid ja tööriistu, mida kohalikud võrgud ühiselt kasutavad.
 
-**1 lõigus.** MeshCore saadab sõnumeid raadio teel, ilma interneti ja tellimuseta. Väikesed LoRa-raadiod, mida nimetatakse kordajateks, saadavad iga sõnumi edasi, ja kogu Euroopas liituvad nende võrgud üheks. Regioonid ehk alad, millest sõnum välja ei lähe, hoiavad liikluse kohalikuna, seega sõltuvad sinu seadistused elukohast. meshcore-info.eu koondab need seadistused, juhendid ja tööriistad 33 keeles ühte kohta. Sait juhatab sind ka sinu lähedal asuva kohaliku grupi juurde. Seda kirjutavad vabatahtlikud, ilma reklaamide, poelinkide ja jälgimiseta.
+**1 lõigus.** MeshCore saadab sõnumeid raadio teel, ilma interneti ja tellimuseta. Väikesed LoRa-raadiod, mida nimetatakse kordajateks, saadavad iga sõnumi edasi, ja kogu Euroopas liituvad nende võrgud üheks. Regioonid ehk alad, millest sõnum välja ei lähe, hoiavad liikluse kohalikuna, seega sõltuvad sinu seadistused elukohast. meshcore-info.eu koondab need seadistused, juhendid ja tööriistad 34 keeles ühte kohta. Sait juhatab sind ka sinu lähedal asuva kohaliku grupi juurde. Seda kirjutavad vabatahtlikud, ilma reklaamide, poelinkide ja jälgimiseta.
 
 Kopeeri kumb tahes tekst muutmata kujul või lühenda seda. Kirjuta saidi nimeks meshcore-info.eu, väiketähtedega ja koos .eu-ga. Pikema teksti jaoks kopeeri pressiteade [avapostitusest](/blog/welcome/).
-
-## Lühilingid võrgu jaoks {#short-links}
-
-Need lingid võtavad võrgusõnumis vähem ruumi. Iga link avaneb selle inimese keeles,
-kes sellele vajutab. Iga nime, mille me välja anname, hoiame töös.
-
-{{< short-links >}}
-
-## Brošüür {#booklet}
-
-[![Lahtivolditud brošüür: tagaküljel tühi kontaktikast, esiküljel linn ülalt koos oma võrguga](/media/booklet/meshcore-info-booklet-thumb.webp)](/media/booklet/meshcore-info-booklet-en.pdf)
-
-Jaga seda brošüüri stendi juures või anna see selle katuse omanikule, mida sooviksid kasutada. Brošüür vastab esimestele küsimustele: mis on MeshCore, mis see maksab, kuidas see töötab, mida katusel asuv repiiter kaasa toob ja kuidas leida oma kohalikku gruppi. Tagaküljel on ruumi sinu enda kontaktandmetele.
-
-1. [Laadi brošüür alla PDF-failina](/media/booklet/meshcore-info-booklet-en.pdf), 1 A4-leht.
-2. Prindi see mõlemale poolele, lühemast servast pöörates, 100% suuruses.
-3. Kirjuta tühja kasti oma nimi või rühm ja murra leht korra kokku.
-
-Prindi neid nii palju, kui soovid.
 
 ## Logo {#logo}
 
@@ -68,7 +49,7 @@ Prindi neid nii palju, kui soovid.
 
 ## Kasutamine {#use}
 
-Kasuta logo, ikooni, pilte ja videoid uudistes, postitustes ja ettekannetes, mis räägivad meshcore-info.eu-st või MeshCore'ist. Kasuta neid ka saidile linkimiseks. Nimeta allikana meshcore-info.eu, võimaluse korral koos lingiga. Võid neid skaleerida ja kärpida ning videoid lühendada. Pane taustapildid oma ekraanide taustaks.
+Kasuta logo, ikooni, pilte ja videoid uudistes, postitustes ja ettekannetes, mis räägivad meshcore-info.eu-st või MeshCore'ist. Kasuta neid ka saidile linkimiseks. Nimeta allikana meshcore-info.eu, võimaluse korral koos lingiga. Võid neid skaleerida ja kärpida ning videoid lühendada.
 
 Ära kasuta neid reklaamides, toodetel ega meenetel. Ära kasuta neid ka viisil, mis jätab mulje, et me sind toetame. Avamisvideo muusika kuulub selle loojatele: kasuta seda ainult koos selle videoga.
 
@@ -81,9 +62,4 @@ meshcore-info.eu on eraldiseisev sait, mis räägib võrgust Euroopas. MeshCore'
 Meeskond vastab ajakirjanike ja kohalike gruppide küsimustele
 [Discordis](https://discord.meshcore-info.eu/).
 
-## Taustapildid {#wallpapers}
-
-[![Linn väikese dioraamana alusel, taustapilt pooleldi hele, pooleldi tume](/media/wallpapers/20-press-kit-thumb.webp)](/promo/#scenes)
-
-Iga stseen selle saidi lehtedelt on ka töölaua taustapilt, nii heledas kui ka tumedas variandis.
-[Laadi 27 stseeni taustapiltidena alla](/promo/#scenes).
+Otsid midagi, mida jagada või seinale riputada? Lehel [Promo](/promo/) on plakatid, voldik, taustapildid ja lühilingid.

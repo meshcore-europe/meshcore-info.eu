@@ -1,5 +1,5 @@
 ---
-title: "Promo & press kit"
+title: "Press kit"
 lead: "Tell others about meshcore-info.eu with the logo, the images and a ready-made text. Use them in news and posts, and name meshcore-info.eu as the source."
 description: "The logo, images, videos and a short text about meshcore-info.eu, free to use for the press and local groups."
 # Astro only: the downloads live in web/media, which the Hugo build does not serve.
@@ -17,32 +17,13 @@ settings, guides and tools the local meshes share.
 or a subscription. Small LoRa radios called repeaters pass each message on,
 and across Europe their meshes connect into one. Regions, the areas a message
 stays in, keep traffic local, so your settings depend on where you live. meshcore-info.eu collects those settings, the
-guides and the tools in one place, in 33 languages. It also points you to
+guides and the tools in one place, in 34 languages. It also points you to
 the local group near you. Volunteers write it, without ads, shop links or
 tracking.
 
 Copy either text as it is, or shorten it. Name the site as meshcore-info.eu,
 in lowercase, with .eu. For a longer text, copy the press release in the
 [launch post](/blog/welcome/).
-
-## Short links for the mesh {#short-links}
-
-These links take less room in a mesh message. Each one opens in the language
-of whoever taps it. We keep every name working once we give it out.
-
-{{< short-links >}}
-
-## Booklet {#booklet}
-
-[![The booklet unfolded: the empty contact box on the back, and on the front the town from above with its network](/media/booklet/meshcore-info-booklet-thumb.webp)](/media/booklet/meshcore-info-booklet-en.pdf)
-
-Hand out this booklet at a stand, or give it to the owner of a roof you would like to use. It answers the first questions: what MeshCore is, what it costs, how it works, what a repeater on a roof involves, and how to find your local group. The back has room for your own contact details.
-
-1. [Download the booklet as PDF](/media/booklet/meshcore-info-booklet-en.pdf), 1 A4 sheet.
-2. Print it on both sides, flipped on the short edge, at 100%.
-3. Write your name or group in the empty box, and fold the sheet once.
-
-Print as many as you like.
 
 ## Logo {#logo}
 
@@ -73,8 +54,7 @@ Print as many as you like.
 Use the logo, icon, images and videos in news, posts and talks about
 meshcore-info.eu or MeshCore. Use them to link to the site too. Name
 meshcore-info.eu as the source, with a link where you can. You may scale and
-crop them, and shorten the videos. Use the wallpapers as the background of
-your own screens.
+crop them, and shorten the videos.
 
 Do not use them in ads, on products or merchandise, or in a way that
 suggests we endorse you. The music in the launch video belongs to its
@@ -92,9 +72,5 @@ the MeshCore logo and texts, go there.
 The team answers questions from the press and from local groups on
 [Discord](https://discord.meshcore-info.eu/).
 
-## Wallpapers {#wallpapers}
-
-[![The town as a small diorama on a plinth, a wallpaper half light, half dark](/media/wallpapers/20-press-kit-thumb.webp)](/promo/#scenes)
-
-Each scene from the pages of this site is a desktop wallpaper too, in light
-and in dark. [Get the 27 scenes as wallpapers](/promo/#scenes).
+Looking for something to hand out or hang up? [Promo](/promo/) has the
+posters, the booklet, the wallpapers and the short links.

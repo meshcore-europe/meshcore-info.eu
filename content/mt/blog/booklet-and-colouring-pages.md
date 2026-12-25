@@ -5,14 +5,14 @@ description: Ktejjeb li jispjega MeshCore fuq 1 folja A4 mitwija, f'33 lingwa, u
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac0a08ff'
-  seeded: '2026-11-26'
+  source_hash: '0da6f390'
+  seeded: '2026-12-25'
   fields: {title: 'bc214aa9', description: 'fbb8addc'}
-  sections: ['5245c51b', 'ca784700', '2a077487']
-  blocks: ['5245c51b', '494382fd', 'b096dfe5', '28666635', '0b281518', '873740bd', '1e5b9199']
+  sections: ['d55e4468', '5a1e189c', '2a077487']
+  blocks: ['d55e4468', '494382fd', 'b096dfe5', '28666635', '91e5f6cf', '873740bd', '1e5b9199']
 ---
 
-Issa tista' tipprintja 2 affarijiet biex tgħarraf lin-nies ta' madwarek bil-mesh: [ktejjeb](/press-kit/#booklet) li jispjega MeshCore, u 9 [paġni biex tlewwen](/wallpapers/#colouring). It-tnejn huma b'xejn, allura pprintja kemm trid.
+Issa tista' tipprintja 2 affarijiet biex tgħarraf lin-nies ta' madwarek bil-mesh: [ktejjeb](/promo/#booklet) li jispjega MeshCore, u 9 [paġni biex tlewwen](/promo/#colouring). It-tnejn huma b'xejn, allura pprintja kemm trid.
 
 ## Ktejjeb biex tqassam {#booklet}
 
@@ -20,7 +20,7 @@ Agħtih lil xi ħadd li jżurek fl-istand tiegħek. Jew agħtih lis-sid ta' bejt
 
 Ikteb ismek jew l-isem tal-grupp tiegħek fil-kaxxa vojta fuq wara. Il-kodiċi ħdejha jiftaħ Local groups fil-lingwa tal-ktejjeb.
 
-Ipprintjah fuq iż-żewġ naħat, maqlub fuq il-ġenb il-qasir, f'100%. Imbagħad itwih darba. Il-ktejjeb jeżisti f'33 lingwa. Fil-press kit issib il-verżjoni fil-lingwa li biha qed taqra s-sit. Sibt żball fil-lingwa tiegħek? Għidilna fuq [Discord](https://discord.meshcore-info.eu/), jew irrapportah fuq GitHub bil-[formola tat-traduzzjoni](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).
+Ipprintjah fuq iż-żewġ naħat, maqlub fuq il-ġenb il-qasir, f'100%. Imbagħad itwih darba. Il-ktejjeb jeżisti f'33 lingwa. Fuq Promo ssib il-verżjoni fil-lingwa li biha qed taqra s-sit. Sibt żball fil-lingwa tiegħek? Għidilna fuq [Discord](https://discord.meshcore-info.eu/), jew irrapportah fuq GitHub bil-[formola tat-traduzzjoni](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).
 
 ## Paġni biex tlewwen {#colouring}
 

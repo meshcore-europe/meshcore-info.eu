@@ -5,16 +5,16 @@ description: Brožúrka vysvetľuje MeshCore na 1 preloženom hárku A4, v 33 ja
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac0a08ff'
-  seeded: '2026-11-26'
+  source_hash: '0da6f390'
+  seeded: '2026-12-25'
   fields: {title: 'bc214aa9', description: 'fbb8addc'}
-  sections: ['5245c51b', 'ca784700', '2a077487']
-  blocks: ['5245c51b', '494382fd', 'b096dfe5', '28666635', '0b281518', '873740bd', '1e5b9199']
+  sections: ['d55e4468', '5a1e189c', '2a077487']
+  blocks: ['d55e4468', '494382fd', 'b096dfe5', '28666635', '91e5f6cf', '873740bd', '1e5b9199']
 ---
 
 Teraz si môžeš vytlačiť 2 veci, ktorými ľuďom okolo seba predstavíš mesh:
-[brožúrku](/press-kit/#booklet), ktorá vysvetľuje MeshCore, a 9
-[stránok na vyfarbovanie](/wallpapers/#colouring). Obe sú zadarmo, takže si
+[brožúrku](/promo/#booklet), ktorá vysvetľuje MeshCore, a 9
+[stránok na vyfarbovanie](/promo/#colouring). Obe sú zadarmo, takže si
 vytlač, koľko chceš.
 
 ## Brožúrka na rozdávanie {#booklet}
@@ -28,7 +28,7 @@ Do prázdneho rámčeka na zadnej strane napíš svoje meno alebo názov skupiny
 vedľa neho otvorí stránku Miestne skupiny v jazyku brožúrky.
 
 Vytlač ju obojstranne, s otáčaním po kratšej strane, na 100 %, a raz ju prelož.
-Brožúrka existuje v 33 jazykoch. V tlačovej súprave nájdeš tú v jazyku, v ktorom
+Brožúrka existuje v 33 jazykoch. Na stránke Propagácia nájdeš tú v jazyku, v ktorom
 čítaš web. Našiel si chybu vo svojej verzii? Napíš nám na
 [Discord](https://discord.meshcore-info.eu/) alebo ju nahlás na GitHube cez
 [formulár pre preklady](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).

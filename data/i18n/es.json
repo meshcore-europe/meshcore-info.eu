@@ -3,7 +3,7 @@
     "language": "es",
     "name": "Español",
     "managed_by": "community",
-    "updated": "2026-12-24"
+    "updated": "2026-12-25"
   },
   "site_tagline": {
     "value": "Mensajería sin red por toda Europa",
@@ -7734,10 +7734,10 @@
     "_source": "8f5f2836"
   },
   "menu_press_kit": {
-    "value": "Promoción y kit de prensa",
+    "value": "Kit de prensa",
     "_ai": true,
-    "_seeded": "2026-10-27",
-    "_source": "fc691b26"
+    "_seeded": "2026-12-25",
+    "_source": "32640cd8"
   },
   "menu_promo": {
     "value": "Promoción",
@@ -7752,10 +7752,10 @@
     "_source": "4c64a602"
   },
   "menu_press_kit_sub": {
-    "value": "Logo, imágenes, fondos de pantalla y un texto sobre el sitio",
+    "value": "Logo, imágenes y un texto sobre el sitio",
     "_ai": true,
-    "_seeded": "2026-10-27",
-    "_source": "97e4fd91"
+    "_seeded": "2026-12-25",
+    "_source": "b0666c82"
   },
   "menu_community_group_1": {
     "value": "Personas",

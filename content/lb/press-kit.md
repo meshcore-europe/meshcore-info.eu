@@ -1,5 +1,5 @@
 ---
-title: Promo & Pressekit
+title: Pressekit
 lead: Erziel anere vu meshcore-info.eu mam Logo, de Biller an engem fäerdegen Text. Benotz se an News a Posts, a nenn meshcore-info.eu als Quell.
 description: D'Logo, Biller, Videoen an e kuerzen Text iwwer meshcore-info.eu, gratis ze benotze fir d'Press a lokal Gruppen.
 build:
@@ -8,39 +8,20 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b67702c7'
-  seeded: '2026-12-19'
-  fields: {title: 'fc691b26', lead: '266f611f', description: 'd4c57fea'}
-  sections: ['e3b0c442', 'ee7ba544', '6f034862', 'f62115a5', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'e992d1d6', '07bc2867', '43a1e8eb']
-  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '0c76673f', 'eca97c16', '44ccff53', '1289b943', '147f0edb', 'adb108f8', '9f96bbaa', '4d6fa3ea', '442015ad', '04c4da55', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'ffa667e3', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '838c15c8', '655a72ee', 'f2bb686a']
+  source_hash: 'e2056d75'
+  seeded: '2026-12-25'
+  fields: {title: '32640cd8', lead: '266f611f', description: 'd4c57fea'}
+  sections: ['e3b0c442', '51bcbc66', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'fa343b9e', '9984655f']
+  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '8a3cb541', 'eca97c16', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'fc2a15d1', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '85dcef58']
 ---
 
 ## Iwwer de Site {#about}
 
 **An 1 Saz.** meshcore-info.eu erkläert MeshCore fir Europa: d'Astellungen, d'Guiden an d'Tools, déi déi lokal Meshes deelen.
 
-**An 1 Paragraf.** MeshCore schéckt Noriichten iwwer Funk, ouni Internet an ouni Abonnement. Kleng LoRa-Funkgeräter, déi Repeater heeschen, ginn all Noriicht weider, an a ganz Europa verbanne sech hir Meshes zu engem eenzegen. Regiounen, d'Gebidder, an deenen eng Noriicht bleift, halen de Verkéier lokal, dofir hänken deng Astellungen dovun of, wou s du wunns. meshcore-info.eu sammelt dës Astellungen, d'Guiden an d'Tools op enger Plaz, an 33 Sproochen. De Site weist dir och de Wee bei déi lokal Grupp an denger Géigend. Fräiwëlleger schreiwen en, ouni Reklamm, Shop-Linken oder Tracking.
+**An 1 Paragraf.** MeshCore schéckt Noriichten iwwer Funk, ouni Internet an ouni Abonnement. Kleng LoRa-Funkgeräter, déi Repeater heeschen, ginn all Noriicht weider, an a ganz Europa verbanne sech hir Meshes zu engem eenzegen. Regiounen, d'Gebidder, an deenen eng Noriicht bleift, halen de Verkéier lokal, dofir hänken deng Astellungen dovun of, wou s du wunns. meshcore-info.eu sammelt dës Astellungen, d'Guiden an d'Tools op enger Plaz, an 34 Sproochen. De Site weist dir och de Wee bei déi lokal Grupp an denger Géigend. Fräiwëlleger schreiwen en, ouni Reklamm, Shop-Linken oder Tracking.
 
 Kopéier ee vun den zwee Texter, wéi e steet, oder kierz en. Nenn de Site meshcore-info.eu, a klenge Buschtawen, mat .eu. Fir e méi laangen Text kopéier d'Pressematdeelung aus dem [Launch-Post](/blog/welcome/).
-
-## Kuerz Linken fir de Mesh {#short-links}
-
-Dës Linken huelen an enger Mesh-Noriicht manner Plaz an. All Link geet an der Sprooch
-vun deem op, deen drop tippt. Mir halen all Numm um Lafen, soubal mir en erausginn hunn.
-
-{{< short-links >}}
-
-## Bichelchen {#booklet}
-
-[![D'Bichelchen opgeklappt: op der Récksäit déi eidel Kontaktkëscht, an op der Viischtsäit d'Stad vun uewen mat hirem Netz](/media/booklet/meshcore-info-booklet-thumb.webp)](/media/booklet/meshcore-info-booklet-en.pdf)
-
-Deel dëst Bichelchen op engem Stand aus, oder gëff et dem Besëtzer vun engem Daach, deen s du gär benotze géifs. Et beäntwert déi éischt Froen: wat MeshCore ass, wat et kascht, wéi et funktionéiert, wat e Repeater op engem Daach mat sech bréngt, a wéi s du deng lokal Grupp fënns. Op der Récksäit ass Plaz fir deng eege Kontaktdaten.
-
-1. [Lued d'Bichelchen als PDF erof](/media/booklet/meshcore-info-booklet-en.pdf), 1 A4-Blat.
-2. Dréck et op béide Säiten, iwwer déi kuerz Kant gedréint, op 100%.
-3. Schreif däin Numm oder deng Grupp an dat eidelt Feld, a fal d'Blat eemol.
-
-Dréck der esou vill, wéi s du wëlls.
 
 ## Logo {#logo}
 
@@ -71,8 +52,7 @@ Dréck der esou vill, wéi s du wëlls.
 Benotz de Logo, d'Ikon, d'Biller an d'Videoen an News, Posts a Virträg iwwer
 meshcore-info.eu oder MeshCore. Benotz se och, fir op de Site ze verlinken. Nenn
 meshcore-info.eu als Quell, mat engem Link, wou s du kanns. Du däerfs se skaléieren
-an ausschneiden, an d'Videoe kierzen. Benotz d'Wallpaperen als Hannergrond vun
-dengen eegene Schiirmer.
+an ausschneiden, an d'Videoe kierzen.
 
 Benotz se net a Reklammen, op Produkter oder Merchandise, oder esou, datt et
 ausgesäit, wéi wa mir dech ënnerstëtzen. D'Musek am Launch-Video gehéiert hire
@@ -90,9 +70,4 @@ MeshCore-Logo an d'Texter gees du dohinner.
 D'Team beäntwert Froe vun der Press a vu lokale Gruppen op
 [Discord](https://discord.meshcore-info.eu/).
 
-## Wallpaperen {#wallpapers}
-
-[![D'Stad als kleng Diorama op engem Sockel, e Wallpaper hallef hell, hallef donkel](/media/wallpapers/20-press-kit-thumb.webp)](/promo/#scenes)
-
-All Zeen op de Säite vun dësem Site gëtt et och als Hannergrondbild fir den Desktop, hell
-an donkel. [Huel dir déi 27 Zeenen als Hannergrondbiller](/promo/#scenes).
+Sichs de eppes fir auszedeelen oder opzehänken? Op [Promo](/promo/) fënns de d'Plakater, d'Bichelchen, d'Hannergrondbiller an déi kuerz Linken.

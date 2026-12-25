@@ -1,5 +1,5 @@
 ---
-title: Promo- ja lehdistöpaketti
+title: Mediapaketti
 lead: Kerro muille meshcore-info.eu:sta logon, kuvien ja valmiin tekstin avulla. Käytä niitä uutisissa ja julkaisuissa ja mainitse lähteeksi meshcore-info.eu.
 description: Logo, kuvat, videot ja lyhyt teksti meshcore-info.eu:sta, vapaasti lehdistön ja paikallisten ryhmien käyttöön.
 build:
@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b67702c7'
-  seeded: '2026-12-19'
-  fields: {title: 'fc691b26', lead: '266f611f', description: 'd4c57fea'}
-  sections: ['e3b0c442', 'ee7ba544', '6f034862', 'f62115a5', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'e992d1d6', '07bc2867', '43a1e8eb']
-  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '0c76673f', 'eca97c16', '44ccff53', '1289b943', '147f0edb', 'adb108f8', '9f96bbaa', '4d6fa3ea', '442015ad', '04c4da55', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'ffa667e3', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '838c15c8', '655a72ee', 'f2bb686a']
+  source_hash: 'e2056d75'
+  seeded: '2026-12-25'
+  fields: {title: '32640cd8', lead: '266f611f', description: 'd4c57fea'}
+  sections: ['e3b0c442', '51bcbc66', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'fa343b9e', '9984655f']
+  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '8a3cb541', 'eca97c16', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'fc2a15d1', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '85dcef58']
 ---
 
 ## Tietoa sivustosta {#about}
@@ -20,31 +20,12 @@ translation:
 **1 lauseella.** meshcore-info.eu kertoo MeshCoresta Euroopassa:
 asetukset, oppaat ja työkalut, jotka ovat paikallisille mesheille yhteisiä.
 
-**1 kappaleessa.** MeshCore lähettää viestejä radiolla, ilman internetiä tai tilausta. Pienet LoRa-radiot, joita kutsutaan toistimiksi, välittävät jokaisen viestin eteenpäin, ja eri puolilla Eurooppaa niiden meshit yhdistyvät yhdeksi. Alueet (seudut, joiden sisällä viesti pysyy) pitävät liikenteen paikallisena, joten asetuksesi riippuvat asuinpaikastasi. meshcore-info.eu kokoaa nämä asetukset, oppaat ja työkalut yhteen paikkaan 33 kielellä. Se ohjaa sinut myös lähelläsi toimivaan paikalliseen ryhmään. Sen kirjoittavat vapaaehtoiset, ilman mainoksia, kauppalinkkejä tai seurantaa.
+**1 kappaleessa.** MeshCore lähettää viestejä radiolla, ilman internetiä tai tilausta. Pienet LoRa-radiot, joita kutsutaan toistimiksi, välittävät jokaisen viestin eteenpäin, ja eri puolilla Eurooppaa niiden meshit yhdistyvät yhdeksi. Alueet (seudut, joiden sisällä viesti pysyy) pitävät liikenteen paikallisena, joten asetuksesi riippuvat asuinpaikastasi. meshcore-info.eu kokoaa nämä asetukset, oppaat ja työkalut yhteen paikkaan 34 kielellä. Se ohjaa sinut myös lähelläsi toimivaan paikalliseen ryhmään. Sen kirjoittavat vapaaehtoiset, ilman mainoksia, kauppalinkkejä tai seurantaa.
 
 Kopioi kumpi tahansa teksti sellaisenaan tai lyhennä sitä. Kirjoita sivuston
 nimi muodossa meshcore-info.eu, pienillä kirjaimilla ja .eu-päätteellä.
 Jos tarvitset pidemmän tekstin, kopioi lehdistötiedote
 [julkaisukirjoituksesta](/blog/welcome/).
-
-## Lyhyet linkit meshiä varten {#short-links}
-
-Nämä linkit vievät vähemmän tilaa mesh-viestissä. Jokainen avautuu sen kielellä,
-joka napauttaa sitä. Pidämme jokaisen nimen toiminnassa, kun olemme jakaneet sen.
-
-{{< short-links >}}
-
-## Vihkonen {#booklet}
-
-[![Vihkonen avattuna: takakannessa tyhjä yhteystietoruutu ja etukannessa kaupunki ylhäältä verkkoineen](/media/booklet/meshcore-info-booklet-thumb.webp)](/media/booklet/meshcore-info-booklet-en.pdf)
-
-Jaa tätä vihkoa esittelypöydällä tai anna se katon omistajalle, jonka kattoa haluaisit käyttää. Vihko vastaa ensimmäisiin kysymyksiin: mikä MeshCore on, mitä se maksaa, miten se toimii, mitä toistin katolla tarkoittaa käytännössä ja miten löydät paikallisen ryhmäsi. Takakannessa on tilaa omille yhteystiedoillesi.
-
-1. [Lataa vihkonen PDF-tiedostona](/media/booklet/meshcore-info-booklet-en.pdf), 1 A4-arkki.
-2. Tulosta se kaksipuolisena, kääntö lyhyeltä reunalta, 100 %:n koossa.
-3. Kirjoita nimesi tai ryhmäsi tyhjään ruutuun ja taita arkki kerran.
-
-Tulosta niitä niin monta kuin haluat.
 
 ## Logo {#logo}
 
@@ -75,8 +56,7 @@ Tulosta niitä niin monta kuin haluat.
 Käytä logoa, kuvaketta, kuvia ja videoita uutisissa, julkaisuissa ja
 esitelmissä, jotka kertovat meshcore-info.eu:sta tai MeshCoresta. Käytä niitä
 myös, kun linkität sivustolle. Mainitse lähteeksi meshcore-info.eu ja lisää
-linkki aina kun voit. Voit skaalata ja rajata niitä sekä lyhentää videoita. Käytä
-taustakuvia omien näyttöjesi taustana.
+linkki aina kun voit. Voit skaalata ja rajata niitä sekä lyhentää videoita.
 
 Älä käytä niitä mainoksissa, tuotteissa tai oheistuotteissa. Älä käytä niitä
 myöskään tavalla, joka antaa ymmärtää meidän suosittelevan sinua.
@@ -95,9 +75,4 @@ MeshCoren logon ja tekstit löydät sieltä.
 Tiimi vastaa lehdistön ja paikallisten ryhmien kysymyksiin
 [Discordissa](https://discord.meshcore-info.eu/).
 
-## Taustakuvat {#wallpapers}
-
-[![Kaupunki pienoismallina jalustalla, taustakuva puoliksi vaalea, puoliksi tumma](/media/wallpapers/20-press-kit-thumb.webp)](/promo/#scenes)
-
-Jokainen tämän sivuston sivuilla näkyvä kuva on myös työpöydän taustakuva, vaaleana
-ja tummana. [Lataa 27 kuvaa taustakuviksi](/promo/#scenes).
+Etsitkö jotain jaettavaa tai seinälle ripustettavaa? [Promo](/promo/)-sivulla ovat julisteet, vihkonen, taustakuvat ja lyhyet linkit.

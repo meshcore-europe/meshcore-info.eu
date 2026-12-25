@@ -5,14 +5,14 @@ description: Egy füzet, amely 1 hajtogatott A4-es lapon mutatja be a MeshCore-t
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac0a08ff'
-  seeded: '2026-11-26'
+  source_hash: '0da6f390'
+  seeded: '2026-12-25'
   fields: {title: 'bc214aa9', description: 'fbb8addc'}
-  sections: ['5245c51b', 'ca784700', '2a077487']
-  blocks: ['5245c51b', '494382fd', 'b096dfe5', '28666635', '0b281518', '873740bd', '1e5b9199']
+  sections: ['d55e4468', '5a1e189c', '2a077487']
+  blocks: ['d55e4468', '494382fd', 'b096dfe5', '28666635', '91e5f6cf', '873740bd', '1e5b9199']
 ---
 
-Mostantól 2 dolgot nyomtathatsz ki, hogy mesélj a mesh-ről a környékeden élőknek: egy [füzetet](/press-kit/#booklet), amely bemutatja a MeshCore-t, és 9 [kifestőt](/wallpapers/#colouring). Mindkettő ingyenes, így annyit nyomtathatsz, amennyit szeretnél.
+Mostantól 2 dolgot nyomtathatsz ki, hogy mesélj a mesh-ről a környékeden élőknek: egy [füzetet](/promo/#booklet), amely bemutatja a MeshCore-t, és 9 [kifestőt](/promo/#colouring). Mindkettő ingyenes, így annyit nyomtathatsz, amennyit szeretnél.
 
 ## Kiosztható füzet {#booklet}
 
@@ -20,7 +20,7 @@ Add oda a standod egyik látogatójának, vagy egy ház tulajdonosának, akinek 
 
 A hátoldal üres mezőjébe írd be a neved vagy a csoportod nevét. A mellette lévő kód a helyi csoportok oldalát nyitja meg, a füzet nyelvén.
 
-Nyomtasd kétoldalasan, a rövid él mentén fordítva, 100%-os méretben, majd hajtsd félbe. A füzet 33 nyelven készült, és a sajtócsomagban azt a nyelvet kapod, amelyen az oldalt olvasod. Hibát találtál a saját nyelvű változatban? Szólj nekünk a [Discordon](https://discord.meshcore-info.eu/), vagy jelezd GitHubon a [fordítási űrlappal](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).
+Nyomtasd kétoldalasan, a rövid él mentén fordítva, 100%-os méretben, majd hajtsd félbe. A füzet 33 nyelven készült, és a Népszerűsítés oldalon azt a nyelvet kapod, amelyen az oldalt olvasod. Hibát találtál a saját nyelvű változatban? Szólj nekünk a [Discordon](https://discord.meshcore-info.eu/), vagy jelezd GitHubon a [fordítási űrlappal](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).
 
 ## Kifestők {#colouring}
 

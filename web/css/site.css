@@ -553,7 +553,7 @@ a.path-card { display: flex; flex-direction: column; gap: 6px; height: 100%; tex
 .prose li > a:has(> img) { display: flex; flex-direction: column; gap: 8px; }
 .prose li > a > img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-2); transition: border-color .15s; }
 .prose li > a:hover > img, .prose li > a:focus-visible > img { border-color: var(--accent); }
-/* An image on its own in a paragraph (the Wallpapers teaser on the press kit) fits the column instead of its own
+/* An image on its own in a paragraph (the booklet on Promo) fits the column instead of its own
    width, which ran off a phone's screen. */
 .prose p > img, .prose p > a > img { display: block; max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-2); }
 .prose p > a:hover > img, .prose p > a:focus-visible > img { border-color: var(--accent); }
@@ -831,7 +831,7 @@ a.path-card { display: flex; flex-direction: column; gap: 6px; height: 100%; tex
 .xhero .short-link-copy { color: #f4f6f6; border-color: rgba(244,246,246,.18); }
 .xhero .short-link-copy:hover { background: rgba(244,246,246,.12); }
 .xhero .short-link-copy.copied { color: #cfe6a3; }
-/* The press kit's list. */
+/* Promo's list. */
 .short-table td { vertical-align: middle; }
 .short-table .short-link-url { display: block; padding: 0; font-size: 12px; white-space: nowrap; }
 .short-table .short-link-copy { min-width: 64px; min-height: 30px; padding: 0 8px; color: var(--text-muted); border: 1px solid transparent; border-radius: var(--control-radius); }

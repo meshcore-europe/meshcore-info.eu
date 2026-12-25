@@ -51,7 +51,7 @@ as the source.
 > batteries, so the network can keep working when the mobile network is
 > down. Anyone can join with a small radio of about 15 to 40 euros and a
 > free app on their phone. [Name of your group] helps you get started and
-> meets [when and where]. More about MeshCore, in 33 languages, is on
+> meets [when and where]. More about MeshCore, in 34 languages, is on
 > meshcore-info.eu.
 
 ## Colouring pages {#colouring}
@@ -122,9 +122,7 @@ Print the colouring pages as often as you like and hand them out.
 
 Use the wallpapers as the background of your own screens, and share them as
 they are: the wordmark in the corner names the source. Do not
-use them in ads, on products or merchandise. The
-[Promo & press kit](/press-kit/) has the logo, more images and a short text
-about the site.
+use them in ads, on products or merchandise.
 
 ## Short links {#short-links}
 
@@ -133,5 +131,5 @@ in the language of whoever taps it.
 
 {{< short-links >}}
 
-Writing about the site itself? [Promo & press kit](/press-kit/) has the logo,
-the images and a text about meshcore-info.eu.
+Writing about the site itself? [Press kit](/press-kit/) has the logo, the
+images and a text about meshcore-info.eu.

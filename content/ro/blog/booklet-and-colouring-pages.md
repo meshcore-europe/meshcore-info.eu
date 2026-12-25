@@ -5,16 +5,16 @@ description: O broșură care explică MeshCore pe 1 foaie A4 împăturită, în
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac0a08ff'
-  seeded: '2026-11-26'
+  source_hash: '0da6f390'
+  seeded: '2026-12-25'
   fields: {title: 'bc214aa9', description: 'fbb8addc'}
-  sections: ['5245c51b', 'ca784700', '2a077487']
-  blocks: ['5245c51b', '494382fd', 'b096dfe5', '28666635', '0b281518', '873740bd', '1e5b9199']
+  sections: ['d55e4468', '5a1e189c', '2a077487']
+  blocks: ['d55e4468', '494382fd', 'b096dfe5', '28666635', '91e5f6cf', '873740bd', '1e5b9199']
 ---
 
 Acum poți tipări 2 materiale ca să le povestești celor din jur despre mesh: o
-[broșură](/press-kit/#booklet) care explică MeshCore și 9
-[pagini de colorat](/wallpapers/#colouring). Amândouă sunt gratuite, deci tipărește
+[broșură](/promo/#booklet) care explică MeshCore și 9
+[pagini de colorat](/promo/#colouring). Amândouă sunt gratuite, deci tipărește
 câte vrei.
 
 ## O broșură de împărțit {#booklet}
@@ -28,7 +28,7 @@ Scrie-ți numele sau numele grupului în căsuța goală de pe verso. Codul de l
 deschide pagina Local groups în limba broșurii.
 
 Tipărește broșura pe ambele fețe, cu întoarcere pe latura scurtă, la 100%, și
-împăturește-o o dată. Broșura există în 33 de limbi, iar în press kit o găsești în
+împăturește-o o dată. Broșura există în 33 de limbi, iar pe Promovare o găsești în
 limba în care citești site-ul. Ai găsit o greșeală în versiunea ta? Spune-ne pe
 [Discord](https://discord.meshcore-info.eu/) sau raporteaz-o pe GitHub prin
 [formularul pentru traduceri](https://github.com/meshcore-europe/meshcore-info.eu/issues/new?template=translation-bug.yml).

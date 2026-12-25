@@ -5,16 +5,16 @@ description: Un livret qui présente MeshCore sur 1 feuille A4 pliée, en 33 lan
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ac0a08ff'
-  seeded: '2026-11-26'
+  source_hash: '0da6f390'
+  seeded: '2026-12-25'
   fields: {title: 'bc214aa9', description: 'fbb8addc'}
-  sections: ['5245c51b', 'ca784700', '2a077487']
-  blocks: ['5245c51b', '494382fd', 'b096dfe5', '28666635', '0b281518', '873740bd', '1e5b9199']
+  sections: ['d55e4468', '5a1e189c', '2a077487']
+  blocks: ['d55e4468', '494382fd', 'b096dfe5', '28666635', '91e5f6cf', '873740bd', '1e5b9199']
 ---
 
 Tu peux maintenant imprimer 2 choses pour parler du maillage autour de toi : un
-[livret](/press-kit/#booklet) qui présente MeshCore, et 9
-[pages à colorier](/wallpapers/#colouring). Les deux sont gratuits, alors
+[livret](/promo/#booklet) qui présente MeshCore, et 9
+[pages à colorier](/promo/#colouring). Les deux sont gratuits, alors
 imprimes-en autant que tu veux.
 
 ## Un livret à distribuer {#booklet}
@@ -28,7 +28,7 @@ Au dos, écris ton nom ou celui de ton groupe dans le cadre vide. Le code à cô
 ouvre la page Local groups dans la langue du livret.
 
 Imprime-le en recto verso, avec retournement sur le bord court, à 100 %, et
-plie-le une fois. Le livret existe en 33 langues. Le kit presse te propose
+plie-le une fois. Le livret existe en 33 langues. La page Promo te propose
 celui de la langue dans laquelle tu lis le site. Tu repères une erreur dans le
 tien ? Signale-la sur [Discord](https://discord.meshcore-info.eu/), ou sur
 GitHub avec le

@@ -1,5 +1,5 @@
 ---
-title: Materiały promocyjne i prasowe
+title: Materiały prasowe
 lead: Opowiedz innym o meshcore-info.eu, korzystając z logo, obrazów i gotowego tekstu. Używaj ich w artykułach i postach, a jako źródło podawaj meshcore-info.eu.
 description: Logo, obrazy, filmy i krótki tekst o meshcore-info.eu do swobodnego użytku przez prasę i lokalne grupy.
 build:
@@ -8,11 +8,11 @@ build:
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b67702c7'
-  seeded: '2026-12-19'
-  fields: {title: 'fc691b26', lead: '266f611f', description: 'd4c57fea'}
-  sections: ['e3b0c442', 'ee7ba544', '6f034862', 'f62115a5', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'e992d1d6', '07bc2867', '43a1e8eb']
-  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '0c76673f', 'eca97c16', '44ccff53', '1289b943', '147f0edb', 'adb108f8', '9f96bbaa', '4d6fa3ea', '442015ad', '04c4da55', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'ffa667e3', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '838c15c8', '655a72ee', 'f2bb686a']
+  source_hash: 'e2056d75'
+  seeded: '2026-12-25'
+  fields: {title: '32640cd8', lead: '266f611f', description: 'd4c57fea'}
+  sections: ['e3b0c442', '51bcbc66', 'dd158bcc', '2bbbf8e1', 'a3ba6e74', 'fa343b9e', '9984655f']
+  blocks: ['e3b0c442', 'fa1874d7', '7af87c22', '8a3cb541', 'eca97c16', '9f04a079', 'ee341b5e', 'f4856305', '16cfb376', '312fb39e', 'cd27d33c', '3ee26e96', 'fc2a15d1', '2c6a8099', 'a3cf5d27', '31cb982d', 'f22385d4', 'c3482abb', '85dcef58']
 ---
 
 ## O stronie {#about}
@@ -24,32 +24,13 @@ poradniki i narzędzia, z których wspólnie korzystają lokalne siatki.
 i bez abonamentu. Małe radia LoRa, zwane przekaźnikami, podają każdą wiadomość dalej,
 a w całej Europie ich siatki łączą się w jedną. Regiony, czyli obszary, w których wiadomość
 zostaje, ograniczają ruch do okolicy, więc twoje ustawienia zależą od tego, gdzie mieszkasz. meshcore-info.eu zbiera te ustawienia,
-poradniki i narzędzia w jednym miejscu, w 33 językach. Wskazuje ci też
+poradniki i narzędzia w jednym miejscu, w 34 językach. Wskazuje ci też
 lokalną grupę w pobliżu. Tę stronę piszą wolontariusze, bez reklam, linków do sklepów
 i śledzenia.
 
 Skopiuj dowolny z tych tekstów bez zmian albo go skróć. Pisz nazwę strony jako
 meshcore-info.eu: małymi literami, z .eu. Jeśli potrzebujesz dłuższego tekstu,
 skopiuj informację prasową z [wpisu o starcie](/blog/welcome/).
-
-## Krótkie linki dla siatki {#short-links}
-
-Te linki zajmują mniej miejsca w wiadomości wysyłanej przez siatkę. Każdy otwiera się w języku
-osoby, która go kliknie. Każdą nazwę, którą raz udostępnimy, utrzymujemy w działaniu.
-
-{{< short-links >}}
-
-## Broszura {#booklet}
-
-[![Rozłożona broszura: z tyłu puste pole na kontakt, z przodu miasto widziane z góry i jego sieć](/media/booklet/meshcore-info-booklet-thumb.webp)](/media/booklet/meshcore-info-booklet-en.pdf)
-
-Rozdaj tę broszurę na stoisku albo daj ją właścicielowi dachu, z którego chcesz skorzystać. Broszura odpowiada na pierwsze pytania: czym jest MeshCore, ile kosztuje, jak działa, z czym wiąże się przekaźnik na dachu i jak znaleźć swoją lokalną grupę. Na odwrocie jest miejsce na twoje dane kontaktowe.
-
-1. [Pobierz broszurę jako PDF](/media/booklet/meshcore-info-booklet-en.pdf), 1 arkusz A4.
-2. Wydrukuj ją dwustronnie, z odwracaniem wzdłuż krótszej krawędzi, w skali 100%.
-3. Wpisz swoje imię albo nazwę grupy w puste pole i złóż arkusz raz.
-
-Wydrukuj tyle egzemplarzy, ile chcesz.
 
 ## Logo {#logo}
 
@@ -80,8 +61,7 @@ Wydrukuj tyle egzemplarzy, ile chcesz.
 Używaj logo, ikony, obrazów i filmów w artykułach, wpisach i wystąpieniach
 o meshcore-info.eu albo MeshCore. Używaj ich też w linkach do strony.
 Podawaj meshcore-info.eu jako źródło, w miarę możliwości z linkiem. Możesz je
-skalować i przycinać, a filmy skracać. Używaj tapet jako tła na własnych
-ekranach.
+skalować i przycinać, a filmy skracać.
 
 Nie używaj ich w reklamach, na produktach ani gadżetach. Nie używaj ich też
 tak, by sugerowały, że cię popieramy. Muzyka w filmie o starcie należy do jej
@@ -99,9 +79,4 @@ i teksty MeshCore znajdziesz właśnie tam.
 Zespół odpowiada na pytania prasy i lokalnych grup na serwerze
 [Discord](https://discord.meshcore-info.eu/).
 
-## Tapety {#wallpapers}
-
-[![Miasteczko jako mała diorama na cokole, tapeta w połowie jasna, w połowie ciemna](/media/wallpapers/20-press-kit-thumb.webp)](/promo/#scenes)
-
-Każda scena ze stron tego serwisu jest też tapetą na pulpit, w wersji jasnej
-i ciemnej. [Pobierz 27 scen jako tapety](/promo/#scenes).
+Szukasz czegoś do rozdania albo powieszenia? Na stronie [Promocja](/promo/) są plakaty, broszura, tapety i krótkie linki.
