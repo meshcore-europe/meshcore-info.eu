@@ -1617,7 +1617,9 @@
     checked: 2026-12-25
   radius_km: 110
   name: Mesh Alsace - Lorraine
-  links: []
+  links:
+  - type: discord
+    url: "https://discord.gg/B5pthR8kPH"
   channels:
   - "#france"
   - "#alsace"
