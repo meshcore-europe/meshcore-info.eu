@@ -483,6 +483,7 @@
   "community.be-meshpot.desc": "French-language guide to joining, building and protecting the MeshCore mesh in Brussels and Wallonia.",
   "community.fr-interconnexion-normand.desc": "Citizen mesh network for Normandy, so people can reach each other when the usual networks fail. It started on Meshtastic and now tests MeshCore.",
   "community.fr-loramesh.desc": "French group that keeps local contact going with MeshCore when internet or mobile fail, step by step, with a map of active areas.",
+  "community.fr-mesh-alsace-vosges.desc": "Group for MeshCore in Alsace, Lorraine and the Vosges, so people can stay in touch when internet or mobile networks fail.",
   "community.de-bsmesh.desc": "MeshCore network for the greater Braunschweig area.",
   "community.de-bremesh.desc": "Free MeshCore network for Bremen, Bremerhaven and the area around them, with tutorials.",
   "community.de-pemesh.desc": "MeshCore network in and around Peine, formed when two local meshes joined up.",

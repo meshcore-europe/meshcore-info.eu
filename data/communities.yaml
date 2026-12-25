@@ -1604,3 +1604,30 @@
   desc_key: community.nl-stta-arnhem.desc
   added: 2026-12-14
   last_checked: 2026-12-14
+
+- id: fr-mesh-alsace-vosges
+  country: FR
+  region: Alsace et Lorraine
+  scope: region
+  location:
+    lat: 48.287
+    lon: 6.947
+    place: Saint-Dié-des-Vosges
+    source: "https://www.openstreetmap.org/relation/86754"
+    checked: 2026-12-25
+  radius_km: 110
+  name: Mesh Alsace - Vosges
+  links:
+  - type: discord
+    url: "https://discord.gg/szGsyhQ6m"
+  channels:
+  - "#france"
+  - "#alsace"
+  - "#grandest"
+  - "#vosges"
+  - "#lorraine"
+  - "#moselle"
+  languages: [fr]
+  desc_key: community.fr-mesh-alsace-vosges.desc
+  added: 2026-12-25
+  last_checked: 2026-12-25
