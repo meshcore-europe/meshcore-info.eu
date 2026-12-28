@@ -30,6 +30,10 @@ subjects:
     path: support/radio-settings
   - id: regions
     path: support/regions-and-scopes
+  - id: placing
+    path: support/placing-a-repeater
+  - id: managing
+    path: support/managing-a-repeater
 
 start:
   path: get-started
@@ -479,3 +483,170 @@ questions:
     subject: regions
     path: "guides/regions#own"
     related: [make-channel]
+
+  - id: suitable-spot
+    subject: placing
+    path: "repeater-guide#site"
+    related: [around-me, repeater-indoors]
+
+  - id: repeater-indoors
+    subject: placing
+    path: "repeater-guide#site"
+    related: [suitable-spot]
+
+  - id: which-antenna
+    subject: placing
+    path: "guides/antenna#types"
+    related: [cable-and-connector, measure-antenna]
+
+  - id: cable-and-connector
+    subject: placing
+    path: "guides/antenna#cable"
+    related: [which-antenna]
+
+  - id: filter-needed
+    subject: placing
+    path: "guides/antenna#filters"
+    related: [noise-floor]
+
+  - id: measure-antenna
+    subject: placing
+    path: "guides/antenna#nanovna"
+    related: [which-antenna]
+
+  - id: swap-antenna
+    subject: placing
+    path: "guides/antenna#companion"
+
+  - id: solar-and-battery
+    subject: placing
+    path: "repeater-guide#power"
+    related: [suitable-spot]
+
+  - id: mast-and-cable-entry
+    subject: placing
+    path: "guides/antenna#mounting"
+    related: [lightning-and-earthing]
+
+  - id: lightning-and-earthing
+    subject: placing
+    path: "guides/antenna#mounting"
+    related: [mast-and-cable-entry]
+
+  - id: permission-for-a-spot
+    subject: placing
+    path: "guides/host-a-repeater#agreement"
+    related: [found-a-box]
+
+  - id: licence-needed
+    subject: placing
+    path: "repeater-guide#legal"
+    related: [transmit-power, duty-cycle]
+
+  - id: where-to-type-commands
+    subject: managing
+    path: guides/cli
+    related: [default-admin-password]
+
+  - id: default-admin-password
+    subject: managing
+    path: "support/manage-repeater#login"
+    related: [guest-password]
+
+  - id: guest-password
+    subject: managing
+    path: "repeater-guide#config"
+    related: [default-admin-password]
+
+  - id: name-my-repeater
+    subject: managing
+    path: "repeater-guide#config"
+
+  - id: change-my-key
+    subject: managing
+    path: support/change-key
+    related: [move-to-new-device]
+
+  - id: repeater-on-the-map
+    subject: managing
+    path: "support/map#live"
+    related: [claim-on-analyzer]
+
+  - id: claim-on-analyzer
+    subject: managing
+    path: "support/map#live"
+    related: [who-runs-repeater]
+
+  - id: does-my-repeater-work
+    subject: managing
+    path: "guides/repeater-checklist#leave"
+    related: [ping-or-trace, neighbour-list-empty]
+
+  - id: ping-or-trace
+    subject: managing
+    path: "support/reach-repeater#ping"
+    related: [signal-values]
+
+  - id: neighbour-list-empty
+    subject: managing
+    path: "support/repeater-hears-nothing#check"
+    related: [adverts]
+
+  - id: packet-errors
+    subject: managing
+    path: "support/repeater-hears-nothing#errors"
+    related: [noise-floor]
+
+  - id: repeater-restarts
+    subject: managing
+    path: "support/repeater-hears-nothing#restarts"
+    related: [solar-and-battery]
+
+  - id: manage-remotely
+    subject: managing
+    path: support/manage-repeater
+    related: [ota-update]
+
+  - id: watch-my-repeater
+    subject: managing
+    path: "apps#tasks"
+    related: [does-my-repeater-work]
+
+  - id: connect-a-sensor
+    subject: managing
+    path: "repeater-guide#hardware"
+
+  - id: set-up-an-observer
+    subject: managing
+    path: guides/mqtt
+    related: [what-is-an-observer, iata-code]
+
+  - id: bridges
+    subject: managing
+    path: "guides/hub-and-spoke#why-not"
+    related: [backbone]
+
+  - id: repeater-filter
+    subject: managing
+    path: guides/filter
+    related: [spam, region-denyf]
+
+  - id: resilient-mesh
+    subject: managing
+    path: guides/resilient
+    related: [spam, repeater-filter]
+
+  - id: set-up-a-room-server
+    subject: managing
+    path: guides/room-server
+    related: [room-server-join]
+
+  - id: power-out-for-days
+    subject: managing
+    path: guides/power-cut
+    related: [solar-and-battery]
+
+  - id: wardriving
+    subject: managing
+    path: "apps#tasks"
+    related: [around-me]

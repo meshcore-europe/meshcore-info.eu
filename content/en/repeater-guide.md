@@ -68,6 +68,11 @@ milliwatts win back.
   sits on the [TV tower at Hoogersmilde](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/).
 - **Keep the antenna in the clear.** Mount it above roof edges, away from
   metal, gutters and other antennas.
+- **Indoors costs reach.** A repeater in the attic or on a balcony works,
+  with less reach. Walls and the roof take signal away, and metal blocks it:
+  foil in the insulation, solar panels, a metal roof. Test with a companion
+  at the spot first. Does it reach only repeaters you already reach? Then a
+  repeater there adds traffic and no coverage.
 - **Check the view.** Tools such as [HeyWhatsThat](https://www.heywhatsthat.com/)
   show what can be seen from a location. The MeshCore app
   [calculates what a repeater there can reach](#check-site).
@@ -131,6 +136,12 @@ furthest from 13 km, with LoRaWAN settings rather than MeshCore's.
 - **Lightning.** An antenna on a roof is a target. Follow local rules for
   earthing, or mount it where a strike would not reach the building's
   wiring.
+- **Sensors.** A sensor such as a BME280 (temperature, humidity, pressure)
+  or an INA3221 (voltage and current) connects over I2C: 4 wires for 3.3 V,
+  ground, SDA and SCL. The pins differ per board. The firmware looks for the
+  sensors it was built with when it starts, at their usual address: 0x76
+  for a BME280, 0x42 for an INA3221. Not every board's build includes every
+  sensor.
 
 **See complete builds.** The Czech community lists
 [repeater builds](https://meshcore.cz/en:hardware:stavby) with their parts,

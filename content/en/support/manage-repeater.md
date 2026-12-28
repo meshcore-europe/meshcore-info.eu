@@ -44,6 +44,11 @@ lists them per area, with the commands to copy. Its
 **Set the clock now and then.** Without a clock module, a repeater loses the
 time at every power cut. `clock sync` sets it from your phone.
 
+**Watch it.** The status after a login shows the battery, the uptime and
+the packets sent and heard. With the read-only password, since 1.19, someone
+reads the sensors too and changes nothing. Do not ask on a short timer:
+every request is traffic on the mesh.
+
 **Update it over the air.** `start ota` starts a firmware update on boards
 that support it. The [repeater guide](/repeater-guide/#update) has the steps.
 

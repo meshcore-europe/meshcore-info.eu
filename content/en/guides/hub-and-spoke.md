@@ -55,6 +55,11 @@ repeater sends. The other side floods it again. Without
 every other cell, and the backbone saves nothing. Regions do the work here,
 not the separate frequency.
 
+**Stock firmware has no bridge over the internet.** Other projects link
+meshes that way. Such a link brings in messages from far away, and every
+repeater around it spends airtime on them. Agree on one with your
+[local group](/community/) first.
+
 **Companions do not change cells.** A companion uses the one frequency you
 set in the app. MeshCore has no way to put a companion in a cell, or to move
 it to the next cell when you travel. Both would need new firmware on every

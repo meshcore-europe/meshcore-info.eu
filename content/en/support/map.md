@@ -32,6 +32,11 @@ a repeater that reports what it hears over MQTT.
   [MQTT on your observer](/guides/mqtt/) shows how to make your own repeater
   one.
 
+**Is the repeater yours?** Open its page on the
+[MeshCore Analyzer](https://meshcore-analyzer.eu/) and claim it. The page
+takes you through the steps, and you need an account there. People who look
+for the person behind a repeater then find one.
+
 ## Every map needs a location {#location}
 
 A node without a location has no place on any map. On a companion, set it in

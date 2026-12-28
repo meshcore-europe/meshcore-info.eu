@@ -17,6 +17,9 @@ Attach the antenna before you switch the radio on. A LoRa radio that
 transmits without an antenna can damage its own chip.
 {{< /callout >}}
 
+Swapping the antenna? Switch the node off first. A node sends at moments you
+do not choose, and a repeater sends whenever it passes a message on.
+
 The antenna that came with your board does the job. Attach it, hold the
 node upright, and start messaging. A better
 antenna on a companion gains little; a repeater in range gains a lot.
@@ -196,14 +199,23 @@ your preset's frequency.
   to the antenna change its pattern and tuning. Mount it on top of the
   mast, not beside it.
 - **Upright.** Use a spirit level; see [Why vertical](#vertical).
+- **A bracket made for masts.** Fix the mast with a bracket made for antenna
+  masts, on a part of the building that can carry it. A short mast pulls
+  less on its bracket in the wind than a long one.
+- **The cable entry.** The simplest entry is none: put the board in a box at
+  the antenna, on solar. Does a cable go in? Use an opening that is already
+  there, such as a roof duct, and seal it.
 - **Drip loop.** Let the cable hang below the connector before it goes up
   or in. Water then drips off instead of running into the joint.
 - **Seal every outdoor connector.** Water in a connector raises the loss
   and corrodes the pin. Seal it against rain and check the seal each year.
 - **Lightning.** An antenna on a roof is a target. A gas discharge arrestor
-  in the cable fires on a surge and sends it to earth. Follow
-  [Hardware](/repeater-guide/#hardware) in the repeater guide and your local
-  rules for earthing.
+  in the cable fires on a surge and sends it to earth. It protects the
+  radio, and it needs a real earth connection to do so. The rules for
+  earthing a mast differ per country: an electrician or a lightning
+  protection installer knows the ones that apply to you. Does the building
+  have lightning protection? Let its installer connect the mast. See also
+  [Hardware](/repeater-guide/#hardware) in the repeater guide.
 
 ## Within the legal limit {#legal}
 
