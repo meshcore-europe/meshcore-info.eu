@@ -16,6 +16,8 @@
 subjects:
   - id: basics
     path: support/the-basics
+  - id: device
+    path: support/choosing-a-device
   - id: messages
     path: support/messages-and-channels
 
@@ -70,6 +72,50 @@ questions:
     subject: basics
     path: found-a-repeater
     related: [what-is-a-repeater]
+
+  - id: which-device
+    subject: device
+    path: devices
+    related: [what-do-i-need, where-to-buy]
+
+  - id: where-to-buy
+    subject: device
+    path: devices
+    related: [which-device]
+
+  - id: enclosure
+    subject: device
+    path: "repeater-guide#hardware"
+
+  - id: how-far
+    subject: device
+    path: "about#reach"
+    related: [hops]
+
+  - id: board-supported
+    subject: device
+    path: "firmware#boards"
+    related: [device-without-phone, meshtastic]
+
+  - id: device-without-phone
+    subject: device
+    path: "firmware#boards"
+    related: [board-supported]
+
+  - id: what-do-i-need
+    subject: device
+    path: get-started
+    related: [which-device]
+
+  - id: frequency-band
+    subject: device
+    path: guides/settings
+    related: [what-is-a-preset]
+
+  - id: meshtastic
+    subject: device
+    path: "about#not"
+    related: [board-supported]
 
   - id: hear-me
     subject: messages

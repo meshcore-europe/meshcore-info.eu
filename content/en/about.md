@@ -43,7 +43,9 @@ and that it does not do.
   Every message takes airtime from everyone else, so bots, frequent adverts
   and test messages slow the mesh down for all.
 - **It is not Meshtastic.** Meshtastic is a different system that runs on
-  much the same boards. The two cannot talk to each other.
+  much the same boards. The two cannot talk to each other. You switch by
+  flashing: MeshCore replaces Meshtastic on the board, and flashing
+  Meshtastic again brings it back. One board runs one of the 2 at a time.
 
 ## The mesh in a minute {#mesh}
 

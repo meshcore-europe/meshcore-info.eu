@@ -22,7 +22,9 @@ needs.
 
 Every board below has an official MeshCore build for each role it shows.
 Each card links to the maker's specifications and shows the date we last checked them.
-We link to no shop. The price bands come from the makers' list prices where
+We link to no shop: this is a non-commercial guide, so no shop pays to be
+named here. Search for the exact name on a card, and check that you get the
+868 MHz version. The price bands come from the makers' list prices where
 they publish one, checked in October 2026: € is under 25 euros, €€ 25 to 60,
 €€€ above 60.
 

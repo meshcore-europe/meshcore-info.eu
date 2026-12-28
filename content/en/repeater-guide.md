@@ -125,7 +125,9 @@ furthest from 13 km, with LoRaWAN settings rather than MeshCore's.
   metres of thin cable can lose half your power.
 - **Enclosure.** A weatherproof box (IP65 or better) with a cable gland, a
   vent or drain hole against condensation, and a light colour or sun shade.
-  Batteries suffer in heat and cannot be charged below freezing.
+  Batteries suffer in heat and cannot be charged below freezing. For a
+  printed case, ask your [local group](/community/) for a print file that
+  fits your board.
 - **Lightning.** An antenna on a roof is a target. Follow local rules for
   earthing, or mount it where a strike would not reach the building's
   wiring.

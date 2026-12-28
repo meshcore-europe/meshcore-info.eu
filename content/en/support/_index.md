@@ -46,6 +46,8 @@ question.
 
 - [The basics](/support/the-basics/): what MeshCore is, and what a repeater,
   a companion, an observer, a channel, a preset and a flood are.
+- [Choosing a device](/support/choosing-a-device/): which board, where to
+  get it, enclosures, range, supported boards, 433 MHz and Meshtastic.
 - [Messages and channels](/support/messages-and-channels/): who hears you,
   messages that do not arrive, routes and hops, channels, room servers, bots
   and spam.
