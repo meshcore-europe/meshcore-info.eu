@@ -1631,3 +1631,29 @@
   desc_key: community.fr-mesh-alsace-vosges.desc
   added: 2026-12-25
   last_checked: 2026-12-25
+
+- id: ch-meshcore-basel
+  country: CH
+  region: Basel
+  scope: city
+  location:
+    lat: 47.558
+    lon: 7.588
+    place: Basel
+    source: "https://www.openstreetmap.org/relation/1683619"
+    checked: 2026-12-28
+  radius_km: 20
+  name: MeshCore Basel
+  links:
+  - type: website
+    url: "https://meshcore-basel.ch/"
+  - type: forum
+    url: "https://forum.meshcore-basel.ch/"
+  - type: telegram
+    url: "https://t.me/+WSVJo0By2qsxMTZk"
+  channels:
+  - "#basel"
+  languages: [de, it, fr, en]
+  desc_key: community.ch-meshcore-basel.desc
+  added: 2026-12-28
+  last_checked: 2026-12-28
