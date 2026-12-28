@@ -320,6 +320,9 @@ After an update, `ver` shows the firmware version that runs now.
 3. Within Wi-Fi range, connect your phone or laptop to that network, open the
    address and upload the file.
 
+That network is only for the upload. A repeater with stock MeshCore does not
+join your own Wi-Fi network.
+
 ## Legal limits {#legal}
 
 {{< callout type="legal" verified="2026-10-02" >}}

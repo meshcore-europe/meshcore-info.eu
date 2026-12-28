@@ -18,6 +18,8 @@ subjects:
     path: support/the-basics
   - id: device
     path: support/choosing-a-device
+  - id: firmware
+    path: support/flashing-and-firmware
   - id: messages
     path: support/messages-and-channels
 
@@ -116,6 +118,71 @@ questions:
     subject: device
     path: "about#not"
     related: [board-supported]
+
+  - id: how-to-flash
+    subject: firmware
+    path: "get-started#flash"
+    related: [which-firmware-file, flasher-fails]
+
+  - id: which-firmware-file
+    subject: firmware
+    path: firmware/flasher
+    related: [how-to-flash, ota-update]
+
+  - id: flasher-fails
+    subject: firmware
+    path: support/flasher
+    related: [dfu-mode, flash-keeps-settings]
+
+  - id: dfu-mode
+    subject: firmware
+    path: "support/flasher#dfu"
+    related: [flasher-fails]
+
+  - id: flash-keeps-settings
+    subject: firmware
+    path: "support/flasher#erase"
+    related: [factory-reset]
+
+  - id: factory-reset
+    subject: firmware
+    path: "support/flasher#erase"
+    related: [flash-keeps-settings]
+
+  - id: ota-update
+    subject: firmware
+    path: "repeater-guide#update"
+    related: [flash-from-phone, which-firmware-file]
+
+  - id: flash-from-phone
+    subject: firmware
+    path: "repeater-guide#update"
+    related: [ota-update, how-to-flash]
+
+  - id: companion-wifi
+    subject: firmware
+    path: guides/cli
+    related: [repeater-wifi]
+
+  - id: repeater-wifi
+    subject: firmware
+    path: guides/mqtt
+    related: [what-is-an-observer, companion-wifi]
+
+  - id: companion-and-repeater
+    subject: firmware
+    path: "about#roles"
+    related: [what-is-a-companion, what-is-a-repeater]
+
+  - id: firmware-kinds
+    subject: firmware
+    path: "firmware#source"
+    related: [board-supported]
+
+  - id: next-version
+    subject: firmware
+    path: firmware/changelog
+    related: [firmware-kinds]
 
   - id: hear-me
     subject: messages

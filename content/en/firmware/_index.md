@@ -16,6 +16,14 @@ You may also find meshcore.co.uk, which offers MeshOS. That is a separate
 project, with its own website and Discord server. The flasher, the commands and
 the release notes on this site are for the firmware from meshcore-dev/MeshCore.
 
+Other projects build on that firmware. The
+[Dutch-MeshCore](https://github.com/Dutch-MeshCore/MeshCore) firmware, based
+on MeshCore 1.19.0, adds a [packet filter](/guides/filter/) for repeaters and
+an observer build that [reports over MQTT](/guides/mqtt/).
+[ZephCore](https://github.com/liquidraver/ZephCore) is a port of MeshCore to
+the Zephyr operating system. Where a guide on this site needs one of them, it
+says so at the top.
+
 ## Which boards it runs on {#boards}
 
 The [flasher](/firmware/flasher/) lists every board in the latest release,

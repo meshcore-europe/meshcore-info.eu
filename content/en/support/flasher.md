@@ -50,5 +50,11 @@ Or add yourself to the `dialout` group and log in again.
 On [flasher.meshcore.io](https://flasher.meshcore.io), press `Erase Flash`,
 then flash again. This also erases the node's key and contacts.
 
+That is also how you reset a node to factory settings. On a repeater or a
+room server, the command `erase` does the same over USB: it wipes the node's
+storage, with its settings and identity, and you cannot undo it. A companion
+with a user button has a [rescue console](/support/bluetooth/#rescue) where
+`erase` works too.
+
 **Still stuck?** Ask your [local group](/community/), or see the other
 [problems](/support/).
