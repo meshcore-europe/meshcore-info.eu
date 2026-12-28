@@ -5,14 +5,16 @@ description: MeshCore zeigt keine Knoten oder Kontakte? Prüf das Funk-Preset, s
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b8ae1559'
+  source_hash: '2a6e875a'
   seeded: '2026-12-28'
   fields: {title: 'f2065b3e', lead: 'c6cf143e', description: '9a6d88cf'}
-  sections: ['83a99ea7', '6e8d955f', '2697fe93', 'e7d1fd3c', '0e4e6163', 'c4963153']
-  blocks: ['83a99ea7', '55d07a06', '8852436b', 'b48d4393', '7b901d1b', '2b8e3c89', '7b43ed6d', 'cdf7970e', '51486804', 'c545c4d1', 'd8fb9e38', 'ec98b4ee', '7a403f9b', '60c35995', 'ed578a03']
+  sections: ['31f49b96', '6e8d955f', '2697fe93', 'e7d1fd3c', '0e4e6163', 'c4963153']
+  blocks: ['83a99ea7', '2bfbadae', '55d07a06', '8852436b', 'b48d4393', '7b901d1b', '2b8e3c89', '7b43ed6d', 'cdf7970e', '51486804', 'c545c4d1', 'd8fb9e38', 'ec98b4ee', '7a403f9b', '60c35995', 'ed578a03']
 ---
 
 Diese Seite bezieht sich auf die MeshCore-Firmware 1.19.0.
+
+**Schau zuerst ins RX-Log.** Das RX-Log in der App listet jedes Paket, das dein Knoten empfängt, solange die App verbunden ist. Bleibt es leer? Dann hört dein Knoten nichts: Fang bei Schritt 1 an. Kommen Pakete an, während deine Liste leer bleibt? Dann funktioniert der Funk: Geh zu Schritt 2.
 
 ## 1. Prüfe dein Preset {#preset}
 

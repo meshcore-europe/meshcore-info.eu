@@ -5778,12 +5778,7 @@
     "_seeded": "2026-10-26",
     "_source": "2b7ffced"
   },
-  "guides_card_support_title": {
-    "value": "Hilfe",
-    "_ai": true,
-    "_seeded": "2026-12-12",
-    "_source": "b79cac92"
-  },
+  "guides_card_support_title": "Hilfe",
   "guides_card_support_desc": {
     "value": "Löse ein Problem, etwa keine Knoten oder verlorene Nachrichten, oder finde heraus, wie du einen Kontakt hinzufügst oder einen Repeater erreichst.",
     "_ai": true,

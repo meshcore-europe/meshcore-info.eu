@@ -5,15 +5,15 @@
       "label": "Nederlands",
       "locale": "nl",
       "strings": {
-        "human": 117,
-        "ai": 1359,
+        "human": 118,
+        "ai": 1358,
         "missing": 0,
         "total": 1476
       },
       "pages": {
         "human": 0,
-        "ai": 63,
-        "stale": 3,
+        "ai": 66,
+        "stale": 0,
         "missing": 0,
         "total": 66
       }
@@ -23,15 +23,15 @@
       "label": "Deutsch",
       "locale": "de",
       "strings": {
-        "human": 118,
-        "ai": 1358,
+        "human": 119,
+        "ai": 1357,
         "missing": 0,
         "total": 1476
       },
       "pages": {
         "human": 0,
-        "ai": 63,
-        "stale": 3,
+        "ai": 66,
+        "stale": 0,
         "missing": 0,
         "total": 66
       }

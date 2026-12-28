@@ -5783,12 +5783,7 @@
     "_seeded": "2026-10-26",
     "_source": "2b7ffced"
   },
-  "guides_card_support_title": {
-    "value": "Hulp",
-    "_ai": true,
-    "_seeded": "2026-12-12",
-    "_source": "b79cac92"
-  },
+  "guides_card_support_title": "Hulp",
   "guides_card_support_desc": {
     "value": "Los een probleem op, zoals geen nodes of verloren berichten. Of ontdek hoe je een contact toevoegt of een repeater bereikt.",
     "_ai": true,

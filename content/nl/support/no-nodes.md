@@ -5,14 +5,16 @@ description: Zie je in MeshCore geen nodes of contacten? Controleer de radiopres
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b8ae1559'
+  source_hash: '2a6e875a'
   seeded: '2026-12-28'
   fields: {title: 'f2065b3e', lead: 'c6cf143e', description: '9a6d88cf'}
-  sections: ['83a99ea7', '6e8d955f', '2697fe93', 'e7d1fd3c', '0e4e6163', 'c4963153']
-  blocks: ['83a99ea7', '55d07a06', '8852436b', 'b48d4393', '7b901d1b', '2b8e3c89', '7b43ed6d', 'cdf7970e', '51486804', 'c545c4d1', 'd8fb9e38', 'ec98b4ee', '7a403f9b', '60c35995', 'ed578a03']
+  sections: ['31f49b96', '6e8d955f', '2697fe93', 'e7d1fd3c', '0e4e6163', 'c4963153']
+  blocks: ['83a99ea7', '2bfbadae', '55d07a06', '8852436b', 'b48d4393', '7b901d1b', '2b8e3c89', '7b43ed6d', 'cdf7970e', '51486804', 'c545c4d1', 'd8fb9e38', 'ec98b4ee', '7a403f9b', '60c35995', 'ed578a03']
 ---
 
 Deze pagina gaat uit van MeshCore-firmware 1.19.0.
+
+**Kijk eerst in de RX-log.** In de RX-log in de app staat elk pakket dat je node ontvangt terwijl de app verbonden is. Blijft die leeg? Dan hoort je node niets: begin bij stap 1. Komen er pakketten binnen terwijl je lijst leeg blijft? Dan werkt de radio: ga naar stap 2.
 
 ## 1. Controleer je preset {#preset}
 

@@ -5,18 +5,18 @@ description: 'Antwoorden op veelgestelde MeshCore-vragen over berichten en kanal
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '8d7fad98'
+  source_hash: '04983733'
   seeded: '2026-12-28'
   fields: {title: '17713bc3', lead: '58a83197', description: 'b1bbc9ac'}
-  sections: ['587fe5be', 'baf69ae7', '659cabf4', 'af4bccae', '08c0fa1b', 'ef6b3f5c', 'ba66c7e1', 'f0154a24', '8ca5f0ca', '071bbcc0', 'e959d495', 'feecbff2', 'a6967add', '43694fb6']
-  blocks: ['587fe5be', 'fba1f83f', '9426a57d', '467f6920', '310d8183', '72b12644', 'e39ab147', '601aac16', 'fa76a2a0', 'cf9a6afa', '9788c4dc', 'c1c7ecd5', '39b0fdf7', '4c36ee67', '0e5f7645', 'c2b149d5', 'e1ff5ba3', '82876ad2', '072f6961', 'fac1a2a1', '33be28d8', 'c43b4235', '95873c25', '5343a199', '0624e7e2', 'ef73c569', '0d597f59', '13a8b300', 'eda96577', 'ab2b3533', 'b5e1711b', '7d034003', 'f770a3dc', '325ea10a', 'cee7a6d9', 'a18ed6c3', '13a8b300', '91a170f1', 'a18c6714', '39babdbe', 'cf53ad67', '4d53e596', 'b8349437', '6b6cc73d', '288da01e', '4ccf2f6b', '94f72654', 'ec49d154', 'fd324e3c', '6f928c78', '58ddf0f5', 'b5b6be63', 'd0bf7273', 'e863ed30', '13a8b300', 'f014d774', '5cdf8d09', '190798d5', '579bb764', 'd293ab6b']
+  sections: ['587fe5be', 'bf57ab79', '659cabf4', 'af4bccae', '08c0fa1b', 'ef6b3f5c', 'ba66c7e1', 'f0154a24', '8ca5f0ca', '071bbcc0', 'e959d495', 'feecbff2', 'a6967add', '43694fb6']
+  blocks: ['587fe5be', 'fba1f83f', 'cd337fe3', '467f6920', '310d8183', '72b12644', 'e39ab147', '601aac16', 'fa76a2a0', 'cf9a6afa', '9788c4dc', 'c1c7ecd5', '39b0fdf7', '4c36ee67', '0e5f7645', 'c2b149d5', 'e1ff5ba3', '82876ad2', '072f6961', 'fac1a2a1', '33be28d8', 'c43b4235', '95873c25', '5343a199', '0624e7e2', 'ef73c569', '0d597f59', '13a8b300', 'eda96577', 'ab2b3533', 'b5e1711b', '7d034003', 'f770a3dc', '325ea10a', 'cee7a6d9', 'a18ed6c3', '13a8b300', '91a170f1', 'a18c6714', '39babdbe', 'cf53ad67', '4d53e596', 'b8349437', '6b6cc73d', '288da01e', '4ccf2f6b', '94f72654', 'ec49d154', 'fd324e3c', '6f928c78', '58ddf0f5', 'b5b6be63', 'd0bf7273', 'e863ed30', '13a8b300', 'f014d774', '5cdf8d09', '190798d5', '579bb764', 'd293ab6b']
 ---
 
 Deze pagina volgt MeshCore-firmware 1.19.0. Menunamen kunnen per versie van de app een beetje verschillen.
 
 ## Hoort iemand mij, en waarom hoor ik niets? {#hear-me}
 
-Dat zijn 2 verschillende problemen, en je kunt zien welke je hebt. Je contactenlijst blijft leeg en in geen enkel kanaal staat een bericht: je node hoort de mesh niet. Je leest de anderen en niemand antwoordt: de mesh hoort jou niet.
+Open eerst de RX-log in de app. Daar staat elk pakket dat je node ontvangt terwijl de app verbonden is. Blijft de log leeg: je node hoort de mesh niet. Loopt de log vol en antwoordt niemand: de mesh hoort jou niet. Dat zijn 2 verschillende problemen.
 
 Hoor je niets, controleer dan eerst de preset: de frequentie, bandbreedte, spreading factor en coding rate. Wijkt een van de eerste 3 af van de nodes om je heen, dan hoor je niets, hoe dichtbij ze ook zijn. Stuur daarna een flood-advert en geef het tijd. Een repeater stuurt zijn eigen advert standaard maar elke 47 uur, dus een lege lijst op de eerste dag is normaal. Zit je binnen, ga dan naar buiten of naar een hoog raam.
 

@@ -5,11 +5,11 @@ description: Komen je MeshCore-berichten niet aan? Controleer de contacten aan b
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '8c894a90'
-  seeded: '2026-12-25'
+  source_hash: '8cc07d2d'
+  seeded: '2026-12-28'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '536e3f78']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'd8bc4251', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 Deze pagina gaat uit van MeshCore-firmware 1.19.0. Kijk eerst of je node überhaupt
@@ -51,8 +51,7 @@ bericht gaat dan als flood de mesh in en vindt een nieuwe route.
 
 ## Je bericht komt niet weg {#reach}
 
-Je leest wat anderen schrijven, maar niemand antwoordt jou. Je preset klopt dus:
-met de verkeerde zou je helemaal niets horen.
+Je leest wat anderen schrijven, maar niemand antwoordt jou. Je preset klopt dus: met de verkeerde zou je helemaal niets horen. De RX-log in de app laat hetzelfde zien: die loopt vol met de pakketten die je node ontvangt.
 
 **Kijk of een repeater je gehoord heeft.** De app kan tellen hoe vaak je node
 een repeater je bericht hoorde doorgeven. Is dat gebeurd, dan heeft een

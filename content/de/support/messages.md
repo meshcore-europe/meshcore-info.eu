@@ -5,11 +5,11 @@ description: MeshCore-Nachrichten kommen nicht an? Prüf die Kontakte auf beiden
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '8c894a90'
-  seeded: '2026-12-25'
+  source_hash: '8cc07d2d'
+  seeded: '2026-12-28'
   fields: {title: 'a82879be', lead: 'e94ebc95', description: 'b6bbc765'}
-  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '48dd029a']
-  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'cff0e285', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
+  sections: ['cd0bcdf1', 'c54bb6e1', '31284f58', '536e3f78']
+  blocks: ['cd0bcdf1', '8e4a5c84', '1d944bf8', 'f1bad8b2', '0e556e9d', '9138640d', '214591ab', 'a94f9826', 'da9cd91a', 'e8b10785', 'd8bc4251', '60d95560', 'db40d51e', '3bafa587', '13ac74c7', '203ae516', '9f6efd17']
 ---
 
 Diese Seite bezieht sich auf die MeshCore-Firmware 1.19.0. Prüf zuerst, ob dein Knoten
@@ -49,8 +49,7 @@ als Flood raus und findet eine neue Route.
 
 ## Deine Nachricht kommt nicht raus {#reach}
 
-Du liest, was andere schreiben, aber niemand antwortet dir. Dein Preset stimmt also: Mit dem
-falschen würdest du gar nichts hören.
+Du liest, was andere schreiben, aber niemand antwortet dir. Dein Preset stimmt also: Mit dem falschen würdest du gar nichts hören. Das RX-Log in der App zeigt dasselbe: Es füllt sich mit den Paketen, die dein Knoten empfängt.
 
 **Prüf, ob ein Repeater dich gehört hat.** Die App kann zählen, wie oft dein Knoten gehört hat,
 dass ein Repeater deine Nachricht weitergegeben hat. Ist das passiert, hat ein Repeater in
