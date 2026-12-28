@@ -4,9 +4,45 @@
   "type": "object",
   "required": [
     "subjects",
+    "start",
     "questions"
   ],
   "properties": {
+    "start": {
+      "type": "object",
+      "required": [
+        "path",
+        "steps"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+(/[a-z0-9-]+)*$"
+        },
+        "steps": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z]+(-[a-z]+)*$"
+              },
+              "tool": {
+                "type": "string",
+                "pattern": "^[a-z]+(-[a-z]+)*$"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
     "subjects": {
       "type": "array",
       "minItems": 1,

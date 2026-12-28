@@ -44,6 +44,8 @@ Each task takes a few steps, most of them in the app.
 Each page holds the questions about one subject, with the answer under each
 question.
 
+- [The basics](/support/the-basics/): what MeshCore is, and what a repeater,
+  a companion, an observer, a channel, a preset and a flood are.
 - [Messages and channels](/support/messages-and-channels/): who hears you,
   messages that do not arrive, routes and hops, channels, room servers, bots
   and spam.

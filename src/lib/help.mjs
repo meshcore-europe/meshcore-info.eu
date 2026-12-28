@@ -3,13 +3,16 @@
 // answers next to their own pages. The text comes from the Help page of the subject: every question is a heading
 // with the question's id, the paragraphs under it are the answer, and the last one is the "Read more" line, which
 // stays on the page. A page not translated yet gives its questions in English, and each says so in its lang.
+// The file also holds the getting started guide in steps, read from the sections of that guide.
 import { readFileSync } from 'node:fs';
 import { parse as parseYaml } from 'yaml';
 import { BASE_URL, ROOT, contentFile, loadData } from './site.mjs';
 import { localize } from './shell.mjs';
 
 const FRONT_MATTER = /^---[ \t]*\r?\n([\s\S]*?)^---[ \t]*(?:\r?\n|$)/m;
-const HEADING = /^## (.+?)[ \t]*\{#([a-z0-9-]+)\}[ \t]*$/;
+const HEADING = /^## (?:\d+\. )?(.+?)[ \t]*\{#([a-z0-9-]+)\}[ \t]*$/;
+const SHORTCODE = /^\{\{<[^>]*>\}\}$/;
+const ITEM = /^(?:[-*+]|\d+\.) /;
 // What an answer is not made of: a list, a table, a code block, a shortcode or a heading. An answer is running
 // text, so it can be shown as plain paragraphs anywhere.
 const NOT_A_PARAGRAPH = /^(?:[-*+] |\d+\. |\||```|\{\{<|#)/;
@@ -19,6 +22,7 @@ export function plain(block) {
   return block
     .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
     .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .replace(/\*([^*]+)\*/g, '$1')
     .replace(/`([^`]+)`/g, '$1')
     .replace(/\s+/g, ' ')
     .trim();
@@ -43,6 +47,30 @@ export function helpPage(text) {
     delete s.lines;
   }
   return { title: front ? parseYaml(front[1]).title : null, sections };
+}
+
+// The text of a section of a guide as plain paragraphs: a list gives one paragraph per item, with its number
+// when it has one, a callout gives its text, and a figure or a table of the site stays on the page.
+export function plainBlocks(blocks) {
+  const out = [];
+  for (const block of blocks) {
+    const lines = block.split('\n').filter((l) => !SHORTCODE.test(l.trim()));
+    if (!lines.length || /^(?:\||```)/.test(lines[0])) continue;
+    if (!ITEM.test(lines[0])) {
+      out.push(plain(lines.join(' ')));
+      continue;
+    }
+    let item = [];
+    for (const line of lines) {
+      if (ITEM.test(line) && item.length) {
+        out.push(plain(item.join(' ').replace(/^[-*+] /, '')));
+        item = [];
+      }
+      item.push(line.trim());
+    }
+    out.push(plain(item.join(' ').replace(/^[-*+] /, '')));
+  }
+  return out.filter(Boolean);
 }
 
 const read = (file) => helpPage(readFileSync(ROOT + file, 'utf8'));
@@ -111,6 +139,22 @@ export function helpFile(lang) {
       ...(q.tool ? { tool: q.tool } : {}),
     };
   });
+  const guide = read(contentFile('en', help.start.path));
+  const ownFile = lang === 'en' ? null : contentFile(lang, help.start.path);
+  const ownGuide = ownFile ? read(ownFile) : null;
+  const steps = help.start.steps.map((s) => {
+    if (!guide.sections.has(s.id)) throw new Error(`help: the getting started guide has no heading {#${s.id}}`);
+    const mine = ownGuide?.sections.get(s.id);
+    const section = mine || guide.sections.get(s.id);
+    return {
+      id: s.id,
+      title: section.q,
+      text: plainBlocks(section.blocks),
+      lang: mine ? lang : 'en',
+      url: urlOf(`${help.start.path}#${s.id}`, lang),
+      ...(s.tool ? { tool: s.tool } : {}),
+    };
+  });
   const top = help.questions.filter((q) => q.top).sort((a, b) => a.top - b.top).map((q) => q.id);
-  return { v: 1, lang, subjects, top, questions };
+  return { v: 1, lang, subjects, top, start: { url: urlOf(help.start.path, lang), steps }, questions };
 }

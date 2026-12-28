@@ -7,14 +7,70 @@
 # Per question: path is the page that explains more, with an optional anchor, and the "Read more" line links to
 # it. top ranks the questions shown first (1 is first). tool names a working tool another site may show with the
 # answer; related lists other question ids.
+# start is the getting started guide in steps, for a site that walks a newcomer through it: path is the page,
+# and a step is the section of that page with that heading id. Its title and text are read from the section, so
+# the guide is written once. tool names a working tool another site may show at that step.
 # An id is a contract with the sites that read it: it stays once it is out (tests/help.lock), so point it at the
 # nearest page instead of removing it.
 
 subjects:
+  - id: basics
+    path: support/the-basics
   - id: messages
     path: support/messages-and-channels
 
+start:
+  path: get-started
+  steps:
+    - id: device
+    - id: flash
+    - id: app
+    - id: pair
+    - id: preset
+      tool: settings-check
+    - id: hello
+      tool: hear-me
+
 questions:
+  - id: what-is-meshcore
+    subject: basics
+    path: about
+    related: [what-is-a-companion, what-is-a-repeater]
+
+  - id: what-is-a-repeater
+    subject: basics
+    path: "about#roles"
+    related: [what-is-a-companion, found-a-box]
+
+  - id: what-is-a-companion
+    subject: basics
+    path: "about#roles"
+    related: [what-is-a-repeater]
+
+  - id: what-is-an-observer
+    subject: basics
+    path: guides/mqtt
+
+  - id: what-is-a-channel
+    subject: basics
+    path: guides/channels
+    related: [which-channels, make-channel]
+
+  - id: what-is-a-preset
+    subject: basics
+    path: guides/settings
+    related: [hear-me]
+
+  - id: what-is-a-flood
+    subject: basics
+    path: "about#routing"
+    related: [hops, message-path]
+
+  - id: found-a-box
+    subject: basics
+    path: found-a-repeater
+    related: [what-is-a-repeater]
+
   - id: hear-me
     subject: messages
     path: "support/messages#reach"
