@@ -6,6 +6,11 @@ description: "MeshCore shows no nodes or contacts? Check the radio preset, send 
 
 This page follows MeshCore firmware 1.19.0.
 
+**Look at the RX log first.** The RX log in the app lists every packet your
+node receives while the app is connected. Does it stay empty? Then your node
+hears nothing: start at step 1. Do packets come in while your list stays
+empty? Then the radio works: go to step 2.
+
 ## 1. Check your preset {#preset}
 
 Two nodes only hear each other when they use the same frequency, bandwidth,

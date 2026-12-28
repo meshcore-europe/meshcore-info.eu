@@ -9,10 +9,10 @@ between app versions.
 
 ## Does anyone hear me, and why do I hear nothing? {#hear-me}
 
-Those are 2 different problems, and you can tell which one you have. Your
-contact list stays empty and no channel shows a message: your node does not
-hear the mesh. You read the others and nobody answers: the mesh does not hear
-you.
+Open the RX log in the app first. It lists every packet your node receives
+while the app is connected. The log stays empty: your node does not hear the
+mesh. The log fills and nobody answers you: the mesh does not hear you. Those
+are 2 different problems.
 
 When you hear nothing, check the preset first: the frequency, bandwidth,
 spreading factor and coding rate. If one of the first 3 differs from the

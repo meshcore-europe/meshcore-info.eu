@@ -49,7 +49,8 @@ region it passes, unless the repeater blocks those.
 ## Your message does not get out {#reach}
 
 You read what others write, and nobody answers you. So your preset is right:
-with the wrong one you would hear nothing at all.
+with the wrong one you would hear nothing at all. The RX log in the app shows
+the same: it fills with the packets your node receives.
 
 **See whether a repeater heard you.** The app can count how often your node
 heard a repeater pass your message on. When it did, a repeater near you has
