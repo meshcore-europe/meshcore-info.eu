@@ -3,7 +3,7 @@
     "language": "sl",
     "name": "Slovenščina",
     "managed_by": "community",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "site_tagline": {
     "value": "Sporočila brez omrežja po vsej Evropi",
@@ -3688,6 +3688,12 @@
     "_ai": true,
     "_seeded": "2026-12-25",
     "_source": "183be08c"
+  },
+  "project.carryondrive.desc": {
+    "value": "Knjižnica brez povezave na ključku USB: Wikipedija, zemljevidi in vodniki, poleg tega pa spletni odjemalec, aplikacija za Android, vdelana programska oprema in flasher za MeshCore. Prenesi, kar potrebuješ, dokler imaš internet, nato to odpri v sistemu Windows, macOS ali Linux.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "13e3188a"
   },
   "project.meshcore-ninja.desc": {
     "value": "Katalog ekosistema MeshCore: regionalna omrežja z radijskimi nastavitvami, naprave, različice vdelane programske opreme in programska oprema. Vsebuje tudi ohišja za 3D-tisk in seznam ukazov za repetitor.",

@@ -3,7 +3,7 @@
     "language": "da",
     "name": "Dansk",
     "managed_by": "community",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "site_tagline": {
     "value": "Beskeder uden net i hele Europa",
@@ -3688,6 +3688,12 @@
     "_ai": true,
     "_seeded": "2026-12-25",
     "_source": "183be08c"
+  },
+  "project.carryondrive.desc": {
+    "value": "Et offlinebibliotek på et USB-drev: Wikipedia, kort og vejledninger, plus MeshCores webklient, Android-app, firmware og flasher. Hent det, du skal bruge, mens du er online, og åbn det derefter på Windows, macOS eller Linux.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "13e3188a"
   },
   "project.meshcore-ninja.desc": {
     "value": "Et katalog over MeshCore-økosystemet: regionale netværk med deres radioindstillinger, enheder, firmware-builds og software. Det har også 3D-printbare kabinetter og en liste over repeater-kommandoer.",

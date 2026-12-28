@@ -3,7 +3,7 @@
     "language": "fi",
     "name": "Suomi",
     "managed_by": "community",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "site_tagline": {
     "value": "Viestintää ilman verkkoa kautta Euroopan",
@@ -3688,6 +3688,12 @@
     "_ai": true,
     "_seeded": "2026-12-25",
     "_source": "183be08c"
+  },
+  "project.carryondrive.desc": {
+    "value": "Offline-kirjasto USB-tikulla: Wikipedia, karttoja ja oppaita sekä MeshCoren verkkosovellus, Android-sovellus, laiteohjelmisto ja flasheri. Lataa tarvitsemasi, kun olet verkossa, ja avaa se sitten Windowsissa, macOS:ssä tai Linuxissa.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "13e3188a"
   },
   "project.meshcore-ninja.desc": {
     "value": "Luettelo MeshCore-ekosysteemistä: alueelliset verkot radioasetuksineen, laitteet, laiteohjelmistoversiot ja ohjelmistot. Siinä on myös 3D-tulostettavia koteloita ja luettelo toistinkomennoista.",

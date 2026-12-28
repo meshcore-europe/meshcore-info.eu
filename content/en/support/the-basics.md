@@ -46,9 +46,7 @@ Read more: [the kinds of node](/about/#roles) and [get started](/get-started/).
 
 ## What is an observer? {#what-is-an-observer}
 
-An observer is a node that also reports what it hears over MQTT, through
-Wi-Fi. The coverage maps and the MeshCore Analyzer are built from those
-reports. Every observer shows a bit more of the mesh there.
+An observer is a node that also reports what it hears over MQTT, through Wi-Fi. The [coverage maps](/map/) and the MeshCore Analyzer are built from those reports. [Observers](https://meshcore-analyzer.eu/#observers) on meshcore-analyzer.eu lists them, and every observer shows a bit more of the mesh there.
 
 Stock MeshCore has no MQTT: an observer runs firmware that adds it. A
 repeater keeps passing messages on while it reports. The report goes one

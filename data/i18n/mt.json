@@ -3,7 +3,7 @@
     "language": "mt",
     "name": "Malti",
     "managed_by": "community",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "site_tagline": {
     "value": "Messaġġi off-grid madwar l-Ewropa",
@@ -3688,6 +3688,12 @@
     "_ai": true,
     "_seeded": "2026-12-25",
     "_source": "183be08c"
+  },
+  "project.carryondrive.desc": {
+    "value": "Librerija offline fuq USB: Wikipedia, mapep u gwidi, flimkien mal-klijent web, l-app Android, il-firmware u l-flasher ta' MeshCore. Niżżel dak li għandek bżonn sakemm tkun online, imbagħad iftħu fuq Windows, macOS jew Linux.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "13e3188a"
   },
   "project.meshcore-ninja.desc": {
     "value": "Katalgu tal-ekosistema ta' MeshCore: netwerks reġjonali bis-settings tar-radju tagħhom, apparati, builds tal-firmware u software. Fih ukoll kaxxi li tista' tipprintja bl-3D u lista ta' kmandi tar-repeater.",

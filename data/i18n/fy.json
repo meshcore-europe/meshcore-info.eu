@@ -3,7 +3,7 @@
     "language": "fy",
     "name": "Frysk",
     "managed_by": "community",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "site_tagline": {
     "value": "Berjochten sûnder netwurk, troch hiel Europa",
@@ -3688,6 +3688,12 @@
     "_ai": true,
     "_seeded": "2026-12-25",
     "_source": "183be08c"
+  },
+  "project.carryondrive.desc": {
+    "value": "In offline bibleteek op in USB-stick, mei Wikipedia, kaarten en hantliedingen. Ek de webclient, Android-app, firmware en flasher fan MeshCore kinne derop. Download watst nedich hast salang'tst ynternet hast, dêrnei iepenest it op Windows, macOS of Linux.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "13e3188a"
   },
   "project.meshcore-ninja.desc": {
     "value": "In katalogus fan it MeshCore-ekosysteem: regionale netwurken mei harren radio-ynstellingen, apparaten, firmware-builds en software. It hat ek 3D-printbere kasten en in list mei repeater-kommando's.",

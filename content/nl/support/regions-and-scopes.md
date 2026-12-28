@@ -5,18 +5,18 @@ description: 'Veelgestelde vragen over regio''s en scopes in MeshCore: welke reg
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '0ae5a63c'
+  source_hash: '2d3c6033'
   seeded: '2026-12-28'
   fields: {title: '72142362', lead: '3511b26f', description: '8398bdea'}
-  sections: ['83a99ea7', 'be6a407f', '90b85b40', 'ba3d849d', '6e925390', 'f13ed062', '64941f65', '34f42e73', '0ea85f8b', '6d129e67']
-  blocks: ['83a99ea7', 'b67991a9', '17c8f9de', '1b8b697f', '6d253f4c', 'cd294716', '034d0d8d', 'dcfadf0a', '520569c0', '69447622', '7e23bfd0', '502ccb93', '8b576137', 'de5a7c1e', '6c57859f', '656337c0', 'f3508808', 'bc94cc9a', '8d624d27', 'f5af6793', '374f51db', 'b02f64d4', 'cf9a4b2b', 'e29e96d7', '57453182', 'd23bac96', 'f4a23039', '1707f6ee', '20293423', '04d8014f', '2c027670', 'b96e4b7e', '36466284', '0b618108', '932c07e4', '9f4bcf0c', '14aa2d20', '40c927c7', '83204c11', '76855692', '50d612c3', '7e000594', '42eea994']
+  sections: ['83a99ea7', '92f74f3e', '90b85b40', 'ba3d849d', '6e925390', 'f96a1ed7', '64941f65', '34f42e73', '62f1f5b4', '6d129e67']
+  blocks: ['83a99ea7', 'b67991a9', '9dd20a62', '1b8b697f', '6d253f4c', 'cd294716', '034d0d8d', 'dcfadf0a', '520569c0', '69447622', '7e23bfd0', '502ccb93', '8b576137', 'de5a7c1e', '6c57859f', '656337c0', 'f3508808', 'bc94cc9a', '8d624d27', 'f5af6793', '374f51db', 'b02f64d4', 'cf9a4b2b', '45db6642', '57453182', 'd23bac96', 'f4a23039', '1707f6ee', '20293423', '04d8014f', '2c027670', 'b96e4b7e', '36466284', '0b618108', '932c07e4', '9f4bcf0c', 'a5da7bf5', '40c927c7', '83204c11', '76855692', '50d612c3', '7e000594', '42eea994']
 ---
 
 Deze pagina volgt MeshCore-firmware 1.19.0.
 
 ## Welke regio stel ik in, en ook op mijn companion? {#which-region}
 
-Stel de regio in die ze in jouw gebied gebruiken, op je companion en ook op je repeater. Welke dat is, staat per gebied bij Aanbevolen instellingen, en je lokale groep weet het ook. Gebruikt niemand bij jou in de buurt regio's? Laat het veld dan leeg.
+Stel de regio in die ze in jouw gebied gebruiken, op je companion en ook op je repeater. Welke dat is, staat per gebied bij [Aanbevolen instellingen](/guides/settings/), en bij [Radio-instellingen en regio's](https://meshcore-analyzer.eu/#radio-settings) op meshcore-analyzer.eu zie je de regio's op een kaart. Je lokale groep weet het ook. Gebruikt niemand bij jou in de buurt regio's? Laat het veld dan leeg.
 
 Een nieuwe companion heeft nog geen regio. Stel er 1 standaardregio op in. Die gaat dan mee met elk kanaalbericht dat je stuurt, met je flood-adverts en met je eerste bericht aan een contact. Op een repeater zet je elke regio die hij bedient, en verder geen.
 
@@ -58,7 +58,7 @@ In de app open je de experimentele instellingen en vul je daar de standaardregio
 
 Een T-Deck met de companion-firmware van MeshCore heeft in zijn eigen menu geen instelling voor de regio. Verbind de app één keer en stel de standaardregio daar in. De companion onthoudt hem, en berichten die je op het apparaat zelf typt krijgen hem mee.
 
-Op een repeater doe je het met commando's, via USB of via een login op afstand. `region put <name>` voegt een regio toe, `region default <name>` stelt de standaardregio in, en `region save` slaat ze op. Bij Aanbevolen instellingen staan de commando's voor jouw gebied, klaar om te kopiëren.
+Op een repeater doe je het met commando's, via USB of via een login op afstand. `region put <name>` voegt een regio toe, `region default <name>` stelt de standaardregio in, en `region save` slaat ze op. Bij [Aanbevolen instellingen](/guides/settings/) staan de commando's voor jouw gebied, klaar om te kopiëren.
 
 Lees meer: [waar je hem instelt](/guides/regions/#where).
 
@@ -84,7 +84,7 @@ Lees meer: [de instellingen van een observer](/guides/mqtt/#settings).
 
 Nee, er bestaat niet één lijst. Niemand deelt regio's uit, en elke lokale groep kiest zijn eigen codes.
 
-De regio's die er voor jou toe doen, vind je op 3 plekken. Bij Aanbevolen instellingen staan de regio's per gebied, voor de gebieden die we kennen. Je lokale groep kent de regio's bij jou in de buurt. En met `region` op je eigen repeater zie je welke regio's hij heeft.
+De regio's die er voor jou toe doen, vind je op 3 plekken. Bij [Aanbevolen instellingen](/guides/settings/) staan de regio's per gebied, voor de gebieden die we kennen. Je lokale groep kent de regio's bij jou in de buurt. En met `region` op je eigen repeater zie je welke regio's hij heeft.
 
 Lees meer: [vind de regio's om je heen](/guides/regions/#list).
 

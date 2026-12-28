@@ -3520,6 +3520,12 @@
     "_seeded": "2026-12-25",
     "_source": "183be08c"
   },
+  "project.carryondrive.desc": {
+    "value": "Een offline bibliotheek op een USB-stick, met Wikipedia, kaarten en handleidingen. Ook de webclient, Android-app, firmware en flasher van MeshCore kunnen erop. Download wat je nodig hebt zolang je internet hebt, daarna open je het op Windows, macOS of Linux.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "13e3188a"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Een catalogus van het MeshCore-ecosysteem: regionale netwerken met hun radio-instellingen, apparaten, firmwarebuilds en software. Je vindt er ook 3D-printbare behuizingen en een lijst met repeatercommando's.",
     "_ai": true,

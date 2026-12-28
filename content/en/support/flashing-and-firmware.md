@@ -8,14 +8,9 @@ This page follows MeshCore firmware 1.19.0 and the flasher on this site.
 
 ## How do I flash, and is there a guide? {#how-to-flash}
 
-Flashing is putting the firmware on the board. Connect the board to your
-computer with a USB data cable and open the flasher on this site in Chrome,
-Edge or Opera. Pick your board and its role, choose Fresh install for a new
-board and press Connect and flash. For some boards you copy a file onto the
-board instead, and the page shows how.
+Flashing is putting the firmware on the board. Connect the board to your computer with a USB data cable and open the [flasher](/firmware/flasher/) on this site in Chrome, Edge or Opera. Pick your board and its role, choose Fresh install for a new board and press Connect and flash. For some boards you copy a file onto the board instead, and the page shows how.
 
-Get started walks you through it as step 2 of 6, from the box to your first
-message.
+[Get started](/get-started/) walks you through it as step 2 of 6, from the box to your first message.
 
 Read more: [put MeshCore on it](/get-started/#flash).
 
@@ -52,8 +47,7 @@ Boards with an nRF52 chip, such as RAK and the Seeed T1000-E, take new
 firmware in DFU mode. On flasher.meshcore.io, press Enter DFU mode first, and
 then flash.
 
-In DFU mode the board shows up on your computer as a drive. You can also copy
-the UF2 file from the flasher on this site onto that drive.
+In DFU mode the board shows up on your computer as a drive. You can also copy the UF2 file from the [flasher](/firmware/flasher/) on this site onto that drive.
 
 Read more: [put an nRF52 board in DFU mode](/support/flasher/#dfu).
 
@@ -100,8 +94,7 @@ Read more: [update it over the air](/repeater-guide/#update).
 
 ## Can I flash without a computer, from my phone? {#flash-from-phone}
 
-The flasher on this site needs a computer with Chrome, Edge or Opera. The
-first install of a board goes over a USB cable from there.
+The [flasher](/firmware/flasher/) on this site needs a computer with Chrome, Edge or Opera. The first install of a board goes over a USB cable from there.
 
 An update is different. A repeater on an nRF52 board takes its update over
 Bluetooth from the nRF Device Firmware Update app on your phone, after
@@ -167,9 +160,7 @@ Read more: [where the firmware comes from](/firmware/#source).
 
 ## When is the next version, and what changed? {#next-version}
 
-The changelog on this site lists every MeshCore release, newest first. Each
-one says in plain words what it changes for a companion, a repeater or a room
-server, and whether your node needs it.
+The [changelog](/firmware/changelog/) on this site lists every MeshCore release, newest first. Each one says in plain words what it changes for a companion, a repeater or a room server, and whether your node needs it.
 
 This site does not know when the next release comes. A new release shows in
 the changelog and in the flasher once the MeshCore developers publish it.

@@ -16,9 +16,7 @@ Then ask whether the spot needs one. Where the mesh already reaches you, 1
 more repeater adds traffic and no coverage. A second repeater next to the
 first lets no extra message through, because both send every message again.
 
-Test it with a companion at the spot. Discover nearby nodes in the app shows
-which repeaters hear you. A repeater makes sense where a map shows none, or
-only ones your companion does not reach.
+Test it with a companion at the spot. Discover nearby nodes in the app shows which repeaters hear you. A repeater makes sense where a [coverage map](/map/) shows none, or only ones your companion does not reach.
 
 Read more: [choose a site](/repeater-guide/#site).
 
@@ -151,9 +149,7 @@ Read more: [mounting](/guides/antenna/#mounting).
 
 ## How do I get permission for a high spot, and is there a sample letter? {#permission-for-a-spot}
 
-Ask the owner of the building, and bring something to read. The page A
-repeater on your building is written for them. It says what goes up, what it
-asks of the building, how strong the radio signal is and what can go wrong.
+Ask the owner of the building, and bring something to read. The page [A repeater on your building](/guides/host-a-repeater/) is written for them. It says what goes up, what it asks of the building, how strong the radio signal is and what can go wrong.
 
 The same page has an example agreement for the 2 of you. It settles who may
 come by, who pays for damage and how the repeater comes off again. Copy it,

@@ -5,11 +5,11 @@ description: 'Veelgestelde vragen over het beheren van een MeshCore-repeater: wa
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'af305cc0'
+  source_hash: '46e2f1c0'
   seeded: '2026-12-28'
   fields: {title: '5216b235', lead: 'eef8c7b2', description: 'f9105f38'}
-  sections: ['83a99ea7', 'a78ecac9', '1e55157a', 'ef320088', '519c0724', '35c5ff2c', '092d420b', 'a2355713', '3ca3266b', 'e3f793d2', 'de32afc3', '4643e1ae', '1c524240', '62da0aaf', '3989ee71', '863880f5', '62eb0947', 'fe039e95', '0a38993b', 'ef9344da', 'a88bbf7f', '2e43b964', 'a8a4507c']
-  blocks: ['83a99ea7', '7f2072a0', 'e55c8b4d', 'd2498c62', 'db403dbc', '0fb2bbe4', 'b4e63464', 'afc61a93', 'e0e2474f', '78476392', 'c31ee839', 'ef8c2734', 'c7db4cff', '3b566e4c', '4f3adb5c', 'd9d1dc15', 'c7db4cff', 'ea985432', '70570a93', 'f09d9613', '5fba193d', 'b503d522', 'fe5cb69e', '7b2bb81c', 'd74f8535', 'c936e4a3', 'f5f65d8d', 'be34f87f', 'ed3750cc', '0b1e6ebc', '2166dde1', 'f881cbd9', '4096ca8f', '1739d512', '9c4977eb', '0124e10c', '90d2c720', '35b46cab', '74e3b542', '937d8b8f', '72fb2aea', '3024fb40', '67a5d4c9', 'e040b625', 'c297dd57', '0ca53b28', 'a617d504', '3990595f', '626945f2', 'c13668db', 'e341f347', '46efb152', '8f77ceb8', 'b3c3d9a5', 'ffbfe52c', '038bd3b0', 'bc640d54', '4c7618f4', 'e2f860c7', '3acaf55d', 'c91edf97', 'f1d78a2e', '49abb343', '3e83f3c4', '5c634807', 'fb88c338', 'e48adc02', '64579c68', '35c57261', '00223886', '725d0504', '1a586c41', '53d9e6ef', 'd0d2f9e6', 'aec8a29a', '19ab54e6', 'e4f9efd6', '05464910', 'cf57b279', '1071049a', '5c7245b1', 'c24d2b7c', '9f8c8a16', '1e9c4b92', '8639411d', 'f6974445', 'b79f16c6', '01a793b5', 'd0f5c302', '80c49cab', '1d993f5a', '9877077b', '2ff98506', 'a637b141', '8566eda4', 'c91edf97']
+  sections: ['83a99ea7', 'a78ecac9', '1e55157a', 'ef320088', '519c0724', '35c5ff2c', '092d420b', '0f6f74c2', '3ca3266b', 'e3f793d2', 'de32afc3', '4643e1ae', '1c524240', '62da0aaf', '3989ee71', '863880f5', '424e184c', 'fe039e95', '0a38993b', 'ef9344da', 'a88bbf7f', '2e43b964', 'a8a4507c']
+  blocks: ['83a99ea7', '7f2072a0', 'e55c8b4d', 'd2498c62', 'db403dbc', '0fb2bbe4', 'b4e63464', 'afc61a93', 'e0e2474f', '78476392', 'c31ee839', 'ef8c2734', 'c7db4cff', '3b566e4c', '4f3adb5c', 'd9d1dc15', 'c7db4cff', 'ea985432', '70570a93', 'f09d9613', '5fba193d', 'b503d522', 'fe5cb69e', '7b2bb81c', 'd74f8535', 'c936e4a3', 'f5f65d8d', '675f3e35', 'ed3750cc', '0b1e6ebc', '2166dde1', 'f881cbd9', '4096ca8f', '1739d512', '9c4977eb', '0124e10c', '90d2c720', '35b46cab', '74e3b542', '937d8b8f', '72fb2aea', '3024fb40', '67a5d4c9', 'e040b625', 'c297dd57', '0ca53b28', 'a617d504', '3990595f', '626945f2', 'c13668db', 'e341f347', '46efb152', '8f77ceb8', 'b3c3d9a5', 'ffbfe52c', '038bd3b0', 'bc640d54', '4c7618f4', 'e2f860c7', '3acaf55d', 'c91edf97', 'f1d78a2e', '49abb343', '3e83f3c4', '5c634807', 'fb88c338', 'e48adc02', 'a493155e', '35c57261', '00223886', '725d0504', '1a586c41', '53d9e6ef', 'd0d2f9e6', 'aec8a29a', '19ab54e6', 'e4f9efd6', '05464910', 'cf57b279', '1071049a', '5c7245b1', 'c24d2b7c', '9f8c8a16', '1e9c4b92', '8639411d', 'f6974445', 'b79f16c6', '01a793b5', 'd0f5c302', '80c49cab', '1d993f5a', '9877077b', '2ff98506', 'a637b141', '8566eda4', 'c91edf97']
 ---
 
 Deze pagina volgt MeshCore-firmware 1.19.0.
@@ -66,7 +66,7 @@ Lees meer: [je node staat niet op de kaart](/support/map/#live).
 
 ## Hoe claim ik mijn repeater op de Analyzer? {#claim-on-analyzer}
 
-Open de pagina van je repeater op meshcore-analyzer.eu. Is hij nog niet geclaimd, dan staat dat erbij, met een link om hem te claimen. De pagina neemt je stap voor stap mee. Je hebt er wel een account voor nodig.
+Zoek je repeater op bij [Nodes](https://meshcore-analyzer.eu/#nodes) op meshcore-analyzer.eu en open zijn pagina. Is hij nog niet geclaimd, dan staat dat erbij, met een link om hem te claimen. De pagina neemt je stap voor stap mee. Je hebt er wel een account voor nodig.
 
 Is hij eenmaal van jou, dan staat op de pagina dat de repeater een eigenaar heeft. Wie de persoon achter de repeater zoekt, vindt er dan ook een.
 
@@ -146,7 +146,7 @@ Lees meer: [hardware voor een repeater](/repeater-guide/#hardware).
 
 Een observer is een repeater die via MQTT ook doorstuurt wat hij hoort. Standaard-MeshCore heeft geen MQTT. De handleiding gebruikt daarom de observer-firmware van DMC, op een ESP32-board met wifi.
 
-Flash die firmware en stel daarna via USB 3 dingen in: je wifi-netwerk, het wachtwoord daarvan en de code van de luchthaven die het dichtst bij je ligt. Na een herstart zie je met `get mqtt.status` of elke broker verbonden is. Binnen 5 minuten staat je repeater op de observerpagina van de Analyzer.
+Flash die firmware en stel daarna via USB 3 dingen in: je wifi-netwerk, het wachtwoord daarvan en de code van de luchthaven die het dichtst bij je ligt. Na een herstart zie je met `get mqtt.status` of elke broker verbonden is. Binnen 5 minuten staat je repeater bij [Observers](https://meshcore-analyzer.eu/#observers) op de Analyzer.
 
 Heb je bij de repeater geen wifi, maar staat er wel een computer naast? Dan kan een klein programma op die computer het doorsturen doen.
 

@@ -3,7 +3,7 @@
     "language": "et",
     "name": "Eesti",
     "managed_by": "community",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "site_tagline": {
     "value": "Võrguväline sõnumside kogu Euroopas",
@@ -3688,6 +3688,12 @@
     "_ai": true,
     "_seeded": "2026-12-25",
     "_source": "183be08c"
+  },
+  "project.carryondrive.desc": {
+    "value": "Võrguühenduseta raamatukogu USB-pulgal: Vikipeedia, kaardid ja juhendid ning lisaks MeshCore'i veebiklient, Androidi rakendus, püsivara ja flasher. Laadi vajalik alla, kuni sul on internet, ja ava see siis Windowsis, macOS-is või Linuxis.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "13e3188a"
   },
   "project.meshcore-ninja.desc": {
     "value": "MeshCore'i ökosüsteemi kataloog: piirkondlikud võrgud koos raadioseadetega, seadmed, püsivara versioonid ja tarkvara. Seal on ka 3D-prinditavad korpused ja repiiteri käskude loend.",

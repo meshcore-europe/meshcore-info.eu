@@ -3,7 +3,7 @@
     "language": "ca",
     "name": "Català",
     "managed_by": "community",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "site_tagline": {
     "value": "Missatges sense xarxa per tot Europa",
@@ -3688,6 +3688,12 @@
     "_ai": true,
     "_seeded": "2026-12-25",
     "_source": "183be08c"
+  },
+  "project.carryondrive.desc": {
+    "value": "Una biblioteca sense connexió en una memòria USB: Viquipèdia, mapes i guies, a més del client web, l'app d'Android, el firmware i el flasher de MeshCore. Baixa el que necessites mentre tinguis connexió i obre-ho després a Windows, macOS o Linux.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "13e3188a"
   },
   "project.meshcore-ninja.desc": {
     "value": "Un catàleg de l'ecosistema MeshCore: xarxes regionals amb la seva configuració de ràdio, dispositius, compilacions de firmware i programari. També té caixes per imprimir en 3D i una llista d'ordres de repetidor.",

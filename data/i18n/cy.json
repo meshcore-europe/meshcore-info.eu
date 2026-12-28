@@ -3,7 +3,7 @@
     "language": "cy",
     "name": "Cymraeg",
     "managed_by": "community",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "site_tagline": {
     "value": "Negeseuon oddi ar y grid ledled Ewrop",
@@ -3688,6 +3688,12 @@
     "_ai": true,
     "_seeded": "2026-12-25",
     "_source": "183be08c"
+  },
+  "project.carryondrive.desc": {
+    "value": "Llyfrgell all-lein ar yriant USB: Wicipedia, mapiau a chanllawiau, ynghyd â chleient gwe, ap Android, cadarnwedd a fflachiwr MeshCore. Lawrlwytha'r hyn sydd ei angen arnat tra byddi di ar-lein, yna agor ef ar Windows, macOS neu Linux.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "13e3188a"
   },
   "project.meshcore-ninja.desc": {
     "value": "Catalog o ecosystem MeshCore: rhwydweithiau rhanbarthol gyda'u gosodiadau radio, dyfeisiau, adeiladau cadarnwedd a meddalwedd. Mae ganddo hefyd gasys i'w hargraffu 3D a rhestr o orchmynion ailadroddydd.",

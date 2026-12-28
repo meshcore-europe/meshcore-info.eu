@@ -3,7 +3,7 @@
     "language": "ro",
     "name": "Română",
     "managed_by": "community",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "site_tagline": {
     "value": "Mesagerie off-grid în toată Europa",
@@ -3688,6 +3688,12 @@
     "_ai": true,
     "_seeded": "2026-12-25",
     "_source": "183be08c"
+  },
+  "project.carryondrive.desc": {
+    "value": "O bibliotecă offline pe un stick USB: Wikipedia, hărți și ghiduri, plus clientul web, aplicația Android, firmware-ul și flasherul MeshCore. Descarcă ce ai nevoie cât timp ești online, apoi deschide totul pe Windows, macOS sau Linux.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "13e3188a"
   },
   "project.meshcore-ninja.desc": {
     "value": "Un catalog al ecosistemului MeshCore: rețele regionale cu setările lor radio, dispozitive, versiuni de firmware și software. Are și carcase printabile 3D și o listă de comenzi pentru repetoare.",

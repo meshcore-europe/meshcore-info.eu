@@ -3,7 +3,7 @@
     "language": "hr",
     "name": "Hrvatski",
     "managed_by": "community",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "site_tagline": {
     "value": "Poruke bez mobilne mreže diljem Europe",
@@ -3688,6 +3688,12 @@
     "_ai": true,
     "_seeded": "2026-12-25",
     "_source": "183be08c"
+  },
+  "project.carryondrive.desc": {
+    "value": "Izvanmrežna knjižnica na USB sticku: Wikipedija, karte i vodiči, a uz to web klijent, Android aplikacija, firmware i flasher za MeshCore. Preuzmi što ti treba dok imaš internet, a zatim to otvori na Windowsu, macOS-u ili Linuxu.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "13e3188a"
   },
   "project.meshcore-ninja.desc": {
     "value": "Katalog MeshCore ekosustava: regionalne mreže s postavkama radija, uređaji, firmware buildovi i softver. Ima i kućišta za 3D ispis te popis naredbi za repetitor.",

@@ -3,7 +3,7 @@
     "language": "eu",
     "name": "Euskara",
     "managed_by": "community",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "site_tagline": {
     "value": "Mezularitza saretik kanpo Europa osoan",
@@ -3688,6 +3688,12 @@
     "_ai": true,
     "_seeded": "2026-12-25",
     "_source": "183be08c"
+  },
+  "project.carryondrive.desc": {
+    "value": "Lineaz kanpoko liburutegia USB memoria batean: Wikipedia, mapak eta gidak, eta horiekin batera MeshCore-ren web-bezeroa, Android aplikazioa, firmwarea eta flasherra. Deskargatu behar duzuna konexioa duzun bitartean, eta ireki gero Windows, macOS edo Linux sisteman.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "13e3188a"
   },
   "project.meshcore-ninja.desc": {
     "value": "MeshCore ekosistemaren katalogoa: eskualdeko sareak beren irrati-ezarpenekin, gailuak, firmware bertsioak eta softwarea. 3Dn inprima daitezkeen kaxak eta errepikagailu-komandoen zerrenda ere baditu.",

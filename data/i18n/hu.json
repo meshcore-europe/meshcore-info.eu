@@ -3,7 +3,7 @@
     "language": "hu",
     "name": "Magyar",
     "managed_by": "community",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "site_tagline": {
     "value": "Hálózatfüggetlen üzenetküldés Európa-szerte",
@@ -3688,6 +3688,12 @@
     "_ai": true,
     "_seeded": "2026-12-25",
     "_source": "183be08c"
+  },
+  "project.carryondrive.desc": {
+    "value": "Offline könyvtár egy USB-meghajtón: Wikipédia, térképek és útmutatók, valamint a MeshCore webes kliense, Android-alkalmazása, firmware-e és flashere. Töltsd le, amire szükséged van, amíg van interneted, aztán nyisd meg Windowson, macOS-en vagy Linuxon.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "13e3188a"
   },
   "project.meshcore-ninja.desc": {
     "value": "A MeshCore ökoszisztéma katalógusa: regionális hálózatok a rádióbeállításaikkal, eszközök, firmware-buildek és szoftverek. 3D-nyomtatható házak és az átjátszóparancsok listája is megtalálható benne.",

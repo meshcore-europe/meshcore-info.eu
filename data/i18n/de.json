@@ -3515,6 +3515,12 @@
     "_seeded": "2026-12-25",
     "_source": "183be08c"
   },
+  "project.carryondrive.desc": {
+    "value": "Eine Offline-Bibliothek auf einem USB-Stick, mit Wikipedia, Karten und Anleitungen. Auch Webclient, Android-App, Firmware und Flasher von MeshCore passen darauf. Lade herunter, was du brauchst, solange du online bist, und öffne es danach unter Windows, macOS oder Linux.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "13e3188a"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Ein Katalog des MeshCore-Ökosystems: regionale Netze mit ihren Funkeinstellungen, Geräte, Firmware-Builds und Software. Er enthält auch 3D-druckbare Gehäuse und eine Liste der Repeater-Befehle.",
     "_ai": true,

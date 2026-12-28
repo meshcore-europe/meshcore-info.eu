@@ -3,7 +3,7 @@
     "language": "lt",
     "name": "Lietuvių",
     "managed_by": "community",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "site_tagline": {
     "value": "Žinutės be tinklo visoje Europoje",
@@ -3688,6 +3688,12 @@
     "_ai": true,
     "_seeded": "2026-12-25",
     "_source": "183be08c"
+  },
+  "project.carryondrive.desc": {
+    "value": "Neprisijungus veikianti biblioteka USB atmintinėje: Vikipedija, žemėlapiai ir vadovai, taip pat MeshCore žiniatinklio klientas, „Android“ programėlė, programinė įranga ir įrašymo įrankis. Atsisiųsk, ko tau reikia, kol turi internetą, o tada atverk tai Windows, macOS arba Linux kompiuteryje.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "13e3188a"
   },
   "project.meshcore-ninja.desc": {
     "value": "MeshCore ekosistemos katalogas: regioniniai tinklai su jų radijo nustatymais, įrenginiai, programinės įrangos versijos ir programos. Jame taip pat yra 3D spausdinami korpusai ir retransliatoriaus komandų sąrašas.",

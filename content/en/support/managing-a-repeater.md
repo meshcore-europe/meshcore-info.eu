@@ -8,13 +8,9 @@ This page follows MeshCore firmware 1.19.0.
 
 ## Where do I type commands, and is there a list? {#where-to-type-commands}
 
-Over USB, in the serial console on this site: plug the repeater into your
-computer and open the page in Chrome, Edge or Opera. Over the radio, in the
-MeshCore app: log in to the repeater as admin and open its command line.
+Over USB, in the [serial console](/firmware/console/) on this site: plug the repeater into your computer and open the page in Chrome, Edge or Opera. Over the radio, in the MeshCore app: log in to the repeater as admin and open its command line.
 
-CLI commands lists every command, with what it does and the value it starts
-with. A few work over USB only, such as `set freq` and the factory reset
-`erase`.
+[CLI commands](/guides/cli/) lists every command, with what it does and the value it starts with. A few work over USB only, such as `set freq` and the factory reset `erase`.
 
 Read more: [CLI commands](/guides/cli/).
 
@@ -56,10 +52,7 @@ Read more: [set it up](/repeater-guide/#config).
 
 ## How do I change my key, or pick the prefix of my repeater? {#change-my-key}
 
-A path names each repeater by the first bytes of its key, the prefix. Two
-repeaters near each other with the same prefix cannot be told apart in a
-path. Generate a key on this site with a prefix that no repeater near you
-uses.
+A path names each repeater by the first bytes of its key, the prefix. Two repeaters near each other with the same prefix cannot be told apart in a path. [Generate a key](/guides/keygen/) on this site, with a prefix that no repeater near you uses.
 
 Over USB, `get prv.key` shows the current key: store it somewhere safe.
 `set prv.key <key>` and a `reboot` set the new one. A new key is a new node
@@ -73,9 +66,7 @@ That depends on the map. The MeshCore map only shows nodes their owner
 added: in the app, open the repeater's menu, choose Share and then Upload to
 Internet Map. You remove it with the same companion.
 
-A live map such as the MeshCore Analyzer shows a repeater once an observer
-heard its advert. Send `advert` once, or wait up to 47 hours for the next
-one. It keeps showing the repeater as long as observers hear it.
+A live map such as [Nodes and links](https://meshcore-analyzer.eu/#links) on the MeshCore Analyzer shows a repeater once an observer heard its advert. Send `advert` once, or wait up to 47 hours for the next one. It keeps showing the repeater as long as observers hear it.
 
 Every map needs a position: `set lat` and `set lon`.
 
@@ -99,9 +90,7 @@ From a distance, log in to it from your companion. An answer means it heard
 you and you heard it. Then ask for its status: the battery, how long it has
 been up, and how many packets it sent and heard.
 
-`neighbors` lists the repeaters it heard directly. To see it pass messages
-on, send a message on a channel and look it up on an analyser. The path
-shows which repeaters passed it on.
+`neighbors` lists the repeaters it heard directly. To see it pass messages on, send a message on a channel and look it up under [Channels](https://meshcore-analyzer.eu/#channels) on meshcore-analyzer.eu. The path shows which repeaters passed it on.
 
 Read more: [before you leave](/guides/repeater-checklist/#leave).
 
@@ -182,8 +171,7 @@ The Home Assistant integration connects a companion to Home Assistant, over
 USB, Bluetooth or TCP. Its own page has the steps. Do not ask for readings
 on a short timer: every request is traffic on the mesh.
 
-Is your repeater also an observer? Then its page on the MeshCore Analyzer
-charts its noise floor per hour.
+Is your repeater also an observer? Then its page under [Observers](https://meshcore-analyzer.eu/#observers) on the MeshCore Analyzer charts its noise floor per hour.
 
 Read more: [apps for one job](/apps/#tasks).
 

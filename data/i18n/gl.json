@@ -3,7 +3,7 @@
     "language": "gl",
     "name": "Galego",
     "managed_by": "community",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "site_tagline": {
     "value": "Mensaxes sen rede en toda Europa",
@@ -3688,6 +3688,12 @@
     "_ai": true,
     "_seeded": "2026-12-25",
     "_source": "183be08c"
+  },
+  "project.carryondrive.desc": {
+    "value": "Unha biblioteca sen conexión nunha memoria USB: Wikipedia, mapas e guías, ademais do cliente web, a app de Android, o firmware e o flasher de MeshCore. Descarga o que precises mentres teñas conexión e ábreo despois en Windows, macOS ou Linux.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "13e3188a"
   },
   "project.meshcore-ninja.desc": {
     "value": "Un catálogo do ecosistema MeshCore: redes rexionais cos seus axustes de radio, dispositivos, compilacións de firmware e software. Tamén ten caixas para imprimir en 3D e unha lista de comandos de repetidor.",

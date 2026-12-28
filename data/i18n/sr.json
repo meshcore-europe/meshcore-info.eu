@@ -3,7 +3,7 @@
     "language": "sr",
     "name": "Srpski",
     "managed_by": "community",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "site_tagline": {
     "value": "Poruke van mreže širom Evrope",
@@ -3688,6 +3688,12 @@
     "_ai": true,
     "_seeded": "2026-12-25",
     "_source": "183be08c"
+  },
+  "project.carryondrive.desc": {
+    "value": "Oflajn biblioteka na USB memoriji: Vikipedija, mape i vodiči, a uz to veb klijent, Android aplikacija, firmver i flešer za MeshCore. Preuzmi šta ti treba dok imaš internet, pa to otvori na Windowsu, macOS-u ili Linuxu.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "13e3188a"
   },
   "project.meshcore-ninja.desc": {
     "value": "Katalog MeshCore ekosistema: regionalne mreže sa njihovim radio podešavanjima, uređaji, verzije firmvera i softver. Ima i kućišta za 3D štampu i spisak komandi za repetitor.",

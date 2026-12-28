@@ -49,10 +49,7 @@ One LoRa radio reaches a few kilometres in a town, and much further from a
 hill or a roof. Height, buildings and your antenna decide it. A small radio
 indoors can reach nobody, while a repeater on a roof reaches kilometres.
 
-The observers of the MeshCore Analyzer show what happens in practice. On 25
-December 2026 more than half of the links between 2 nodes were shorter than
-20 km, and 9 in 10 were shorter than 100 km. Through repeaters you reach your
-town and your region, and sometimes the next country.
+The observers of the MeshCore Analyzer show what happens in practice, and [Nodes and links](https://meshcore-analyzer.eu/#links) on meshcore-analyzer.eu draws it on a map. On 25 December 2026 more than half of the links between 2 nodes were shorter than 20 km, and 9 in 10 were shorter than 100 km. Through repeaters you reach your town and your region, and sometimes the next country.
 
 Read more: [how far a message gets](/about/#reach).
 
@@ -89,9 +86,7 @@ Read more: [which boards the firmware runs on](/firmware/#boards).
 
 ## What do I need to begin, and do I need my own repeater? {#what-do-i-need}
 
-You need 1 board, a USB data cable, a computer with Chrome, Edge or Opera to
-put MeshCore on the board, and the app on your phone or laptop. Get started
-takes you from the box to your first message in 6 steps.
+You need 1 board, a USB data cable, a computer with Chrome, Edge or Opera to put MeshCore on the board, and the app on your phone or laptop. [Get started](/get-started/) takes you from the box to your first message in 6 steps.
 
 You do not need your own repeater. Where the mesh already reaches you, one
 more repeater adds traffic and no coverage. Put one up only where coverage

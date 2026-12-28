@@ -3,7 +3,7 @@
     "language": "lb",
     "name": "Lëtzebuergesch",
     "managed_by": "community",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "site_tagline": {
     "value": "Messagen ouni Netz, uechter Europa",
@@ -3688,6 +3688,12 @@
     "_ai": true,
     "_seeded": "2026-12-25",
     "_source": "183be08c"
+  },
+  "project.carryondrive.desc": {
+    "value": "Eng Offline-Bibliothéik op engem USB-Stick: Wikipedia, Kaarten an Uleedungen, plus de Webclient, d'Android-App, d'Firmware an de Flasher vu MeshCore. Lued erof, wat s du brauchs, soulaang s du online bass, a maach et duerno op Windows, macOS oder Linux op.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "13e3188a"
   },
   "project.meshcore-ninja.desc": {
     "value": "E Katalog vum MeshCore-Ökosystem: regional Netzwierker mat hiren Radio-Astellungen, Apparater, Firmware-Builds a Software. Et gëtt och 3D-dréckbar Gehäuser an eng Lëscht vu Repeater-Commanden.",

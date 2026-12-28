@@ -3,7 +3,7 @@
     "language": "lv",
     "name": "Latviešu",
     "managed_by": "community",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "site_tagline": {
     "value": "Saziņa bez tīkla visā Eiropā",
@@ -3688,6 +3688,12 @@
     "_ai": true,
     "_seeded": "2026-12-25",
     "_source": "183be08c"
+  },
+  "project.carryondrive.desc": {
+    "value": "Bezsaistes bibliotēka USB zibatmiņā: Vikipēdija, kartes un pamācības, kā arī MeshCore tīmekļa klients, Android lietotne, programmaparatūra un flasher rīks. Lejupielādē vajadzīgo, kamēr tev ir internets, un pēc tam atver to Windows, macOS vai Linux datorā.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "13e3188a"
   },
   "project.meshcore-ninja.desc": {
     "value": "MeshCore ekosistēmas katalogs: reģionālie tīkli ar to radio iestatījumiem, ierīces, programmaparatūras būvējumi un programmatūra. Tajā ir arī 3D drukājami korpusi un retranslatora komandu saraksts.",

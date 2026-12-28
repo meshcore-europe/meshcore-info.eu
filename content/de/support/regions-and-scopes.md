@@ -5,18 +5,18 @@ description: 'Häufige Fragen zu Regionen und Scopes in MeshCore: welche Region 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '0ae5a63c'
+  source_hash: '2d3c6033'
   seeded: '2026-12-28'
   fields: {title: '72142362', lead: '3511b26f', description: '8398bdea'}
-  sections: ['83a99ea7', 'be6a407f', '90b85b40', 'ba3d849d', '6e925390', 'f13ed062', '64941f65', '34f42e73', '0ea85f8b', '6d129e67']
-  blocks: ['83a99ea7', 'b67991a9', '17c8f9de', '1b8b697f', '6d253f4c', 'cd294716', '034d0d8d', 'dcfadf0a', '520569c0', '69447622', '7e23bfd0', '502ccb93', '8b576137', 'de5a7c1e', '6c57859f', '656337c0', 'f3508808', 'bc94cc9a', '8d624d27', 'f5af6793', '374f51db', 'b02f64d4', 'cf9a4b2b', 'e29e96d7', '57453182', 'd23bac96', 'f4a23039', '1707f6ee', '20293423', '04d8014f', '2c027670', 'b96e4b7e', '36466284', '0b618108', '932c07e4', '9f4bcf0c', '14aa2d20', '40c927c7', '83204c11', '76855692', '50d612c3', '7e000594', '42eea994']
+  sections: ['83a99ea7', '92f74f3e', '90b85b40', 'ba3d849d', '6e925390', 'f96a1ed7', '64941f65', '34f42e73', '62f1f5b4', '6d129e67']
+  blocks: ['83a99ea7', 'b67991a9', '9dd20a62', '1b8b697f', '6d253f4c', 'cd294716', '034d0d8d', 'dcfadf0a', '520569c0', '69447622', '7e23bfd0', '502ccb93', '8b576137', 'de5a7c1e', '6c57859f', '656337c0', 'f3508808', 'bc94cc9a', '8d624d27', 'f5af6793', '374f51db', 'b02f64d4', 'cf9a4b2b', '45db6642', '57453182', 'd23bac96', 'f4a23039', '1707f6ee', '20293423', '04d8014f', '2c027670', 'b96e4b7e', '36466284', '0b618108', '932c07e4', '9f4bcf0c', 'a5da7bf5', '40c927c7', '83204c11', '76855692', '50d612c3', '7e000594', '42eea994']
 ---
 
 Diese Seite folgt der MeshCore-Firmware 1.19.0.
 
 ## Welche Region stelle ich ein, und auch auf meinem Companion? {#which-region}
 
-Stelle die Region ein, die dein Gebiet nutzt, auf deinem Companion und auf deinem Repeater. Empfohlene Einstellungen listet die Regionen je Gebiet, und deine lokale Gruppe kennt sie auch. Nutzt um dich herum niemand Regionen? Dann lass das Feld leer.
+Stelle die Region ein, die dein Gebiet nutzt, auf deinem Companion und auf deinem Repeater. [Empfohlene Einstellungen](/guides/settings/) listet die Regionen je Gebiet, und [Funkeinstellungen und Regionen](https://meshcore-analyzer.eu/#radio-settings) auf meshcore-analyzer.eu zeigt sie auf einer Karte. Deine lokale Gruppe kennt sie auch. Nutzt um dich herum niemand Regionen? Dann lass das Feld leer.
 
 Ein neuer Companion hat keine Region. Stelle darauf 1 Standardregion ein: Sie kommt auf jede Kanalnachricht, die du sendest, auf deine Flood-Adverts und auf deine erste Nachricht an einen Kontakt. Auf einem Repeater fügst du jede Region hinzu, die er versorgt, und keine anderen.
 
@@ -58,7 +58,7 @@ Mehr dazu: [was du weiterhin empfängst](/guides/regions/#receive).
 
 Ein T-Deck mit der Companion-Firmware von MeshCore hat in seinem eigenen Menü keine Einstellung für die Region. Verbinde die App einmal und stelle die Standardregion dort ein. Der Companion speichert sie, und Nachrichten, die du auf dem Gerät tippst, tragen sie.
 
-Auf einem Repeater tippst du Befehle, über USB oder über einen Fern-Login: `region put <name>` fügt eine Region hinzu, `region default <name>` legt die Standardregion fest, und `region save` speichert sie. Empfohlene Einstellungen hat die Befehle für dein Gebiet, fertig zum Kopieren.
+Auf einem Repeater tippst du Befehle, über USB oder über einen Fern-Login: `region put <name>` fügt eine Region hinzu, `region default <name>` legt die Standardregion fest, und `region save` speichert sie. [Empfohlene Einstellungen](/guides/settings/) hat die Befehle für dein Gebiet, fertig zum Kopieren.
 
 Mehr dazu: [wo du sie einstellst](/guides/regions/#where).
 
@@ -84,7 +84,7 @@ Mehr dazu: [die Einstellungen eines Observers](/guides/mqtt/#settings).
 
 Nein, es gibt keine gemeinsame Liste. Niemand vergibt Regionen: Jede lokale Gruppe wählt ihre eigenen Codes.
 
-Die Regionen, die für dich zählen, findest du an 3 Stellen. Empfohlene Einstellungen listet die Regionen je Gebiet, für die Gebiete, die wir kennen. Deine lokale Gruppe kennt die Regionen um dich herum. Und `region` auf deinem eigenen Repeater zeigt die Regionen, die er hat.
+Die Regionen, die für dich zählen, findest du an 3 Stellen. [Empfohlene Einstellungen](/guides/settings/) listet die Regionen je Gebiet, für die Gebiete, die wir kennen. Deine lokale Gruppe kennt die Regionen um dich herum. Und `region` auf deinem eigenen Repeater zeigt die Regionen, die er hat.
 
 Mehr dazu: [die Regionen um dich herum finden](/guides/regions/#list).
 

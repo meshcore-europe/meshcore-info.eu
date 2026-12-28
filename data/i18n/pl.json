@@ -3,7 +3,7 @@
     "language": "pl",
     "name": "Polski",
     "managed_by": "community",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "site_tagline": {
     "value": "Wiadomości poza siecią w całej Europie",
@@ -3688,6 +3688,12 @@
     "_ai": true,
     "_seeded": "2026-12-25",
     "_source": "183be08c"
+  },
+  "project.carryondrive.desc": {
+    "value": "Biblioteka offline na pendrivie USB: Wikipedia, mapy i poradniki, a do tego klient webowy, aplikacja na Androida, firmware i flasher MeshCore. Pobierz to, czego potrzebujesz, póki masz internet, a potem otwórz to w systemie Windows, macOS lub Linux.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "13e3188a"
   },
   "project.meshcore-ninja.desc": {
     "value": "Katalog ekosystemu MeshCore: sieci regionalne z ustawieniami radia, urządzenia, wersje firmware i oprogramowanie. Zawiera też obudowy do druku 3D i listę komend przekaźnika.",

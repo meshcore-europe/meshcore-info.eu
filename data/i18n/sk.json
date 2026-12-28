@@ -3,7 +3,7 @@
     "language": "sk",
     "name": "Slovenčina",
     "managed_by": "community",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "site_tagline": {
     "value": "Správy mimo siete po celej Európe",
@@ -3688,6 +3688,12 @@
     "_ai": true,
     "_seeded": "2026-12-25",
     "_source": "183be08c"
+  },
+  "project.carryondrive.desc": {
+    "value": "Offline knižnica na USB kľúči: Wikipédia, mapy a návody a k tomu webový klient, aplikácia pre Android, firmvér a flasher MeshCore. Stiahni si, čo potrebuješ, kým si online, a potom to otvor vo Windows, macOS alebo Linuxe.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "13e3188a"
   },
   "project.meshcore-ninja.desc": {
     "value": "Katalóg ekosystému MeshCore: regionálne siete s ich nastaveniami rádia, zariadenia, buildy firmvéru a softvér. Má aj obaly na 3D tlač a zoznam príkazov repeatera.",

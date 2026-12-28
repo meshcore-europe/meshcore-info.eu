@@ -149,12 +149,7 @@ Read more: [find channels](/guides/channels/).
 A private message is encrypted end to end. Only the contact you write to can
 read it. The repeaters on the way pass it on without reading it.
 
-A channel message can be read by everyone who has the key of the channel. For
-Public and the hashtag channels that is everyone, because anyone can know
-that key. Observers pick those messages up, and sites such as
-meshcore-analyzer.eu show them. So write nothing there that not everyone may
-read. A private channel is read only by the people with its key. A name is no
-proof there: whoever has the key can write under any name.
+A channel message can be read by everyone who has the key of the channel. For Public and the hashtag channels that is everyone, because anyone can know that key. Observers pick those messages up, and sites such as meshcore-analyzer.eu show them, under [Channels](https://meshcore-analyzer.eu/#channels). So write nothing there that not everyone may read. A private channel is read only by the people with its key. A name is no proof there: whoever has the key can write under any name.
 
 Others always see that a message went out, when, and through which repeaters.
 Your advert is not encrypted. It holds your name and your public key, and
@@ -196,11 +191,7 @@ A bot is a node, run by someone in the community, that answers by itself.
 Send a message in a test channel where a bot listens, and its answer shows
 that your message arrived.
 
-Do your tests in `#test`. On 28 December 2026 it was the busiest channel on
-meshcore-analyzer.eu, measured over 24 hours, ahead of Public. `#bot` was
-among the busiest channels there too. Your local group knows which bots run
-in your area and what they answer. Do not test in Public: every message costs
-airtime for everyone around you.
+Do your tests in `#test`. On 28 December 2026 it was the busiest channel under [Channels](https://meshcore-analyzer.eu/#channels) on meshcore-analyzer.eu, measured over 24 hours, ahead of Public. `#bot` was among the busiest channels there too. Your local group knows which bots run in your area and what they answer. Do not test in Public: every message costs airtime for everyone around you.
 
 Read more: [find channels](/guides/channels/).
 

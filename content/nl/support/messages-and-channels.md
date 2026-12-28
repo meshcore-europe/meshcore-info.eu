@@ -5,11 +5,11 @@ description: 'Antwoorden op veelgestelde MeshCore-vragen over berichten en kanal
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '04983733'
+  source_hash: 'bbf9865d'
   seeded: '2026-12-28'
   fields: {title: '17713bc3', lead: '58a83197', description: 'b1bbc9ac'}
-  sections: ['587fe5be', 'bf57ab79', '659cabf4', 'af4bccae', '08c0fa1b', 'ef6b3f5c', 'ba66c7e1', 'f0154a24', '8ca5f0ca', '071bbcc0', 'e959d495', 'feecbff2', 'a6967add', '43694fb6']
-  blocks: ['587fe5be', 'fba1f83f', 'cd337fe3', '467f6920', '310d8183', '72b12644', 'e39ab147', '601aac16', 'fa76a2a0', 'cf9a6afa', '9788c4dc', 'c1c7ecd5', '39b0fdf7', '4c36ee67', '0e5f7645', 'c2b149d5', 'e1ff5ba3', '82876ad2', '072f6961', 'fac1a2a1', '33be28d8', 'c43b4235', '95873c25', '5343a199', '0624e7e2', 'ef73c569', '0d597f59', '13a8b300', 'eda96577', 'ab2b3533', 'b5e1711b', '7d034003', 'f770a3dc', '325ea10a', 'cee7a6d9', 'a18ed6c3', '13a8b300', '91a170f1', 'a18c6714', '39babdbe', 'cf53ad67', '4d53e596', 'b8349437', '6b6cc73d', '288da01e', '4ccf2f6b', '94f72654', 'ec49d154', 'fd324e3c', '6f928c78', '58ddf0f5', 'b5b6be63', 'd0bf7273', 'e863ed30', '13a8b300', 'f014d774', '5cdf8d09', '190798d5', '579bb764', 'd293ab6b']
+  sections: ['587fe5be', 'dda69a94', '659cabf4', 'af4bccae', 'b3e8ddd7', 'ef6b3f5c', '1a68155a', 'f0154a24', '2c469796', '071bbcc0', 'e959d495', 'feecbff2', 'a6967add', '6d9f5abc']
+  blocks: ['587fe5be', 'fba1f83f', 'cd337fe3', '467f6920', '310d8183', 'a8c912de', 'e39ab147', '601aac16', 'fa76a2a0', 'cf9a6afa', '9788c4dc', 'c1c7ecd5', '39b0fdf7', '4c36ee67', '0e5f7645', 'c2b149d5', 'e1ff5ba3', '82876ad2', '855e94d9', 'fac1a2a1', '33be28d8', 'c43b4235', '95873c25', '5343a199', '0624e7e2', 'ef73c569', '75afef2d', '13a8b300', 'eda96577', 'ab2b3533', 'b5e1711b', '7d034003', 'f770a3dc', '325ea10a', 'cee7a6d9', '1229fe18', '13a8b300', '91a170f1', 'a18c6714', '39babdbe', 'cf53ad67', '4d53e596', 'b8349437', '6b6cc73d', '288da01e', '4ccf2f6b', '94f72654', 'ec49d154', 'fd324e3c', '6f928c78', '58ddf0f5', 'b5b6be63', 'd0bf7273', 'e863ed30', '13a8b300', 'f014d774', '5cdf8d09', '3a8f8452', '579bb764', 'd293ab6b']
 ---
 
 Deze pagina volgt MeshCore-firmware 1.19.0. Menunamen kunnen per versie van de app een beetje verschillen.
@@ -22,7 +22,7 @@ Hoor je niets, kijk dan eerst naar je preset: de frequentie, de bandbreedte, de 
 
 Hoort niemand jou, dan zit je preset goed, want anders zou je de anderen ook niet kunnen lezen. Kijk dan eerst naar je regio. Een nieuwe companion heeft er nog geen, en in een gebied waar repeaters berichten zonder regio niet doorgeven, komt jouw bericht daar niet verder. Stel de regio van je gebied in. Helpt dat niet, dan hoor jij de repeater wel, maar hij jou niet. Zoek een hogere plek of ga naar buiten, en kijk of je antenne goed vastgedraaid zit.
 
-Testen doe je met een bericht in het kanaal `#test`. Zoek het daarna op bij Kanalen op meshcore-analyzer.eu. Daar zie je hoeveel observers je bericht hebben gehoord en welke repeaters het hebben doorgegeven. Een observer is een node die via MQTT doorstuurt wat hij hoort. Staat je bericht er na 2 minuten nog niet, dan heeft geen enkele observer het gehoord.
+Testen doe je met een bericht in het kanaal `#test`. Zoek het daarna op bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu. Daar zie je hoeveel observers je bericht hebben gehoord en welke repeaters het hebben doorgegeven. Een observer is een node die via MQTT doorstuurt wat hij hoort. Staat je bericht er na 2 minuten nog niet, dan heeft geen enkele observer het gehoord.
 
 Lees meer: [je bericht komt niet weg](/support/messages/#reach) en [er verschijnen geen nodes of contacten](/support/no-nodes/).
 
@@ -48,7 +48,7 @@ Een privébericht zoekt zelf zijn route. Je eerste bericht aan een contact gaat 
 
 De route reset je in de app, bij het contact. Het volgende bericht gaat dan weer als flood en vindt een nieuwe route. Dat hoeft niet na elke keer dat het misgaat. Valt de route weg, dan stuurt de app het bericht opnieuw, en standaard gaat de laatste poging als flood.
 
-Voor een kanaalbericht kijk je bij Kanalen op meshcore-analyzer.eu. Open het bericht, dan zie je welke repeaters het hebben doorgegeven en welke observers het hebben gehoord.
+Voor een kanaalbericht kijk je bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu. Open het bericht, dan zie je welke repeaters het hebben doorgegeven en welke observers het hebben gehoord.
 
 Lees meer: [hoe een privébericht de weg vindt](/support/private-message/#route).
 
@@ -64,7 +64,7 @@ Lees meer: [houd het verkeer laag](/guides/settings/#traffic).
 
 Public staat al in de app, en iedereen met MeshCore heeft het. Daarnaast heb je de hashtagkanalen, zoals `#nl` of `#utrecht`. Die maakt niemand aan. Je typt de naam met de `#` in de app, en iedereen die dezelfde naam typt, zit in hetzelfde kanaal.
 
-Bij Kanalen vinden op deze site staan de kanalen die in jouw land zijn gehoord. Bij Kanalen op meshcore-analyzer.eu zie je waar op dit moment geschreven wordt. Begin met Public en het kanaal van je land of je gebied, en vraag in je lokale groep welke kanalen ze daar gebruiken. Testen doe je in `#test`. Elk bericht kost zendtijd van iedereen om je heen, en zo blijft Public vrij voor gesprekken.
+Bij [Kanalen vinden](/guides/channels/) op deze site staan de kanalen die in jouw land zijn gehoord. Bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu zie je waar op dit moment geschreven wordt. Begin met Public en het kanaal van je land of je gebied, en vraag in je lokale groep welke kanalen ze daar gebruiken. Testen doe je in `#test`. Elk bericht kost zendtijd van iedereen om je heen, en zo blijft Public vrij voor gesprekken.
 
 Lees meer: [kanalen vinden](/guides/channels/).
 
@@ -82,7 +82,7 @@ Lees meer: [een privékanaal maken](/support/private-channel/).
 
 Nee, want een kanaal heeft geen ledenlijst. Een kanaal is alleen een sleutel, en niemand meldt zich ergens aan. Wie alleen meeleest en zelf niets schrijft, zie je niet.
 
-Wie er schrijft, zie je wel. Bij Kanalen op meshcore-analyzer.eu staat per kanaal hoeveel berichten de observers hebben gehoord. Bij de cijfers van een kanaal staat ook hoeveel verschillende afzenders erin hebben geschreven.
+Wie er schrijft, zie je wel. Bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu staat per kanaal hoeveel berichten de observers hebben gehoord. Bij de cijfers van een kanaal staat ook hoeveel verschillende afzenders erin hebben geschreven.
 
 Lees meer: [kanalen vinden](/guides/channels/).
 
@@ -126,7 +126,7 @@ Lees meer: [kanalen vinden](/guides/channels/).
 
 Spam is rommel die iemand expres verstuurt om de mesh te verstoppen. Je herkent het aan onleesbare tekst van verzonnen afzenders, met een datum van meer dan een jaar geleden. Of het zijn berichten uit Public die onder een andere naam opnieuw langskomen. De afzender wisselt steeds van naam en sleutel.
 
-Reageer er niet op, want elk antwoord kost zendtijd van iedereen om je heen. Bij Kanalen op meshcore-analyzer.eu wordt spam gemarkeerd, en er zit een knop om het te verbergen.
+Reageer er niet op, want elk antwoord kost zendtijd van iedereen om je heen. Bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu wordt spam gemarkeerd, en er zit een knop om het te verbergen.
 
 Spam tegenhouden gebeurt op de repeaters. Beheer je er zelf een, dan lees je in de handleiding voor een weerbare mesh welke instelling tegen welke soort helpt.
 

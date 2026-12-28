@@ -638,3 +638,14 @@
   desc_key: project.meshcore-crypto-guide.desc
   status: active
   last_checked: 2026-12-20
+
+- id: carryondrive
+  name: CarryOnDrive
+  category: tool
+  repo: "https://github.com/BjornB2/CarryOnDrive"
+  url: "https://bjornb2.github.io/CarryOnDrive/"
+  licence: GPL-3.0
+  maintainer: BjornB2
+  desc_key: project.carryondrive.desc
+  status: active
+  last_checked: 2026-12-28

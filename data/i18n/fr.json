@@ -3,7 +3,7 @@
     "language": "fr",
     "name": "Français",
     "managed_by": "community",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "site_tagline": {
     "value": "Messagerie hors réseau à travers l'Europe",
@@ -3688,6 +3688,12 @@
     "_ai": true,
     "_seeded": "2026-12-25",
     "_source": "183be08c"
+  },
+  "project.carryondrive.desc": {
+    "value": "Une bibliothèque hors ligne sur une clé USB : Wikipédia, des cartes et des guides, plus le client web, l'application Android, le micrologiciel et l'outil de flashage de MeshCore. Télécharge ce qu'il te faut tant que tu es en ligne, puis ouvre-le sous Windows, macOS ou Linux.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "13e3188a"
   },
   "project.meshcore-ninja.desc": {
     "value": "Un catalogue de l'écosystème MeshCore : réseaux régionaux avec leurs réglages radio, appareils, versions du micrologiciel et logiciels. On y trouve aussi des boîtiers imprimables en 3D et une liste de commandes de répéteur.",

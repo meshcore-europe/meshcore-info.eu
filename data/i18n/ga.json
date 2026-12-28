@@ -3,7 +3,7 @@
     "language": "ga",
     "name": "Gaeilge",
     "managed_by": "community",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "site_tagline": {
     "value": "Teachtaireachtaí lasmuigh den eangach ar fud na hEorpa",
@@ -3688,6 +3688,12 @@
     "_ai": true,
     "_seeded": "2026-12-25",
     "_source": "183be08c"
+  },
+  "project.carryondrive.desc": {
+    "value": "Leabharlann as líne ar mhéaróg USB: Vicipéid, léarscáileanna agus treoracha, chomh maith le cliant gréasáin, aip Android, dochtearraí agus flasher MeshCore. Íoslódáil a bhfuil uait fad atá tú ar líne, agus oscail ansin é ar Windows, macOS nó Linux.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "13e3188a"
   },
   "project.meshcore-ninja.desc": {
     "value": "Catalóg d'éiceachóras MeshCore: líonraí réigiúnacha lena socruithe raidió, gléasanna, leaganacha dochtearraí agus bogearraí. Tá cásanna inphriontáilte 3D ann freisin agus liosta d'orduithe athsheoltóra.",

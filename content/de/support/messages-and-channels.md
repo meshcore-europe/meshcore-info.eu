@@ -5,11 +5,11 @@ description: 'Antworten auf häufige MeshCore-Fragen zu Nachrichten und Kanälen
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '04983733'
+  source_hash: 'bbf9865d'
   seeded: '2026-12-28'
   fields: {title: '17713bc3', lead: '58a83197', description: 'b1bbc9ac'}
-  sections: ['587fe5be', 'bf57ab79', '659cabf4', 'af4bccae', '08c0fa1b', 'ef6b3f5c', 'ba66c7e1', 'f0154a24', '8ca5f0ca', '071bbcc0', 'e959d495', 'feecbff2', 'a6967add', '43694fb6']
-  blocks: ['587fe5be', 'fba1f83f', 'cd337fe3', '467f6920', '310d8183', '72b12644', 'e39ab147', '601aac16', 'fa76a2a0', 'cf9a6afa', '9788c4dc', 'c1c7ecd5', '39b0fdf7', '4c36ee67', '0e5f7645', 'c2b149d5', 'e1ff5ba3', '82876ad2', '072f6961', 'fac1a2a1', '33be28d8', 'c43b4235', '95873c25', '5343a199', '0624e7e2', 'ef73c569', '0d597f59', '13a8b300', 'eda96577', 'ab2b3533', 'b5e1711b', '7d034003', 'f770a3dc', '325ea10a', 'cee7a6d9', 'a18ed6c3', '13a8b300', '91a170f1', 'a18c6714', '39babdbe', 'cf53ad67', '4d53e596', 'b8349437', '6b6cc73d', '288da01e', '4ccf2f6b', '94f72654', 'ec49d154', 'fd324e3c', '6f928c78', '58ddf0f5', 'b5b6be63', 'd0bf7273', 'e863ed30', '13a8b300', 'f014d774', '5cdf8d09', '190798d5', '579bb764', 'd293ab6b']
+  sections: ['587fe5be', 'dda69a94', '659cabf4', 'af4bccae', 'b3e8ddd7', 'ef6b3f5c', '1a68155a', 'f0154a24', '2c469796', '071bbcc0', 'e959d495', 'feecbff2', 'a6967add', '6d9f5abc']
+  blocks: ['587fe5be', 'fba1f83f', 'cd337fe3', '467f6920', '310d8183', 'a8c912de', 'e39ab147', '601aac16', 'fa76a2a0', 'cf9a6afa', '9788c4dc', 'c1c7ecd5', '39b0fdf7', '4c36ee67', '0e5f7645', 'c2b149d5', 'e1ff5ba3', '82876ad2', '855e94d9', 'fac1a2a1', '33be28d8', 'c43b4235', '95873c25', '5343a199', '0624e7e2', 'ef73c569', '75afef2d', '13a8b300', 'eda96577', 'ab2b3533', 'b5e1711b', '7d034003', 'f770a3dc', '325ea10a', 'cee7a6d9', '1229fe18', '13a8b300', '91a170f1', 'a18c6714', '39babdbe', 'cf53ad67', '4d53e596', 'b8349437', '6b6cc73d', '288da01e', '4ccf2f6b', '94f72654', 'ec49d154', 'fd324e3c', '6f928c78', '58ddf0f5', 'b5b6be63', 'd0bf7273', 'e863ed30', '13a8b300', 'f014d774', '5cdf8d09', '3a8f8452', '579bb764', 'd293ab6b']
 ---
 
 Diese Seite folgt der MeshCore-Firmware 1.19.0. Menünamen können je nach App-Version etwas abweichen.
@@ -22,7 +22,7 @@ Hörst du nichts, prüfe zuerst das Preset: Frequenz, Bandbreite, Spreading Fact
 
 Hört dich niemand, dann stimmt dein Preset: Mit dem falschen würdest du die anderen nicht lesen. Prüfe zuerst deine Region. Ein neuer Companion hat keine, und wo Repeater eine Nachricht ohne Region verwerfen, endet deine dort. Stelle die Region deines Gebiets ein. Hilft das nicht, dann erreicht ein Repeater dich und du ihn nicht. Geh höher oder nach draußen, und prüfe, ob die Antenne festgeschraubt ist.
 
-Sende zum Testen eine Nachricht im Kanal `#test`. Suche sie dann unter Kanäle auf meshcore-analyzer.eu. Dort siehst du, wie viele Observer sie gehört haben und welche Repeater sie weitergegeben haben. Ein Observer ist ein Knoten, der über MQTT weiterleitet, was er hört. Eine Nachricht, die nach 2 Minuten nicht dort steht, hat keinen Observer erreicht.
+Sende zum Testen eine Nachricht im Kanal `#test`. Suche sie dann unter [Kanäle](https://meshcore-analyzer.eu/#channels) auf meshcore-analyzer.eu. Dort siehst du, wie viele Observer sie gehört haben und welche Repeater sie weitergegeben haben. Ein Observer ist ein Knoten, der über MQTT weiterleitet, was er hört. Eine Nachricht, die nach 2 Minuten nicht dort steht, hat keinen Observer erreicht.
 
 Mehr dazu: [deine Nachricht kommt nicht raus](/support/messages/#reach) und [keine Knoten oder Kontakte zu sehen](/support/no-nodes/).
 
@@ -48,7 +48,7 @@ Eine private Nachricht lernt ihre Route von selbst. Deine erste Nachricht an ein
 
 Du setzt die Route in der App zurück, beim Kontakt. Die nächste Nachricht geht dann wieder als Flood und findet eine neue Route. Das musst du nicht nach jedem Fehlschlag tun. Fällt die Route aus, sendet die App die Nachricht noch einmal, und standardmäßig geht der letzte Versuch als Flood.
 
-Für eine Kanalnachricht schaust du unter Kanäle auf meshcore-analyzer.eu. Öffne die Nachricht, um zu sehen, welche Repeater sie weitergegeben und welche Observer sie gehört haben.
+Für eine Kanalnachricht schaust du unter [Kanäle](https://meshcore-analyzer.eu/#channels) auf meshcore-analyzer.eu. Öffne die Nachricht, um zu sehen, welche Repeater sie weitergegeben und welche Observer sie gehört haben.
 
 Mehr dazu: [wie eine private Nachricht den Weg findet](/support/private-message/#route).
 
@@ -64,7 +64,7 @@ Mehr dazu: [Verkehr gering halten](/guides/settings/#traffic).
 
 Public ist schon in der App, und jeder mit MeshCore hat ihn. Daneben gibt es die Hashtag-Kanäle, wie `#nl` oder `#utrecht`. Niemand legt sie an. Du tippst den Namen mit dem `#` in der App, und jeder, der denselben Namen tippt, ist im selben Kanal.
 
-Kanäle finden auf dieser Website listet die Kanäle, die in deinem Land gehört wurden. Kanäle auf meshcore-analyzer.eu zeigt, wo Leute gerade schreiben. Fang mit Public und dem Kanal deines Landes oder Gebiets an, und frag deine lokale Gruppe, welche sie nutzt. Mach deine Tests in `#test`. Jede Nachricht kostet Sendezeit von allen um dich herum, so bleibt Public frei für Gespräche.
+[Kanäle finden](/guides/channels/) auf dieser Website listet die Kanäle, die in deinem Land gehört wurden. [Kanäle](https://meshcore-analyzer.eu/#channels) auf meshcore-analyzer.eu zeigt, wo Leute gerade schreiben. Fang mit Public und dem Kanal deines Landes oder Gebiets an, und frag deine lokale Gruppe, welche sie nutzt. Mach deine Tests in `#test`. Jede Nachricht kostet Sendezeit von allen um dich herum, so bleibt Public frei für Gespräche.
 
 Mehr dazu: [Kanäle finden](/guides/channels/).
 
@@ -82,7 +82,7 @@ Mehr dazu: [einen privaten Kanal anlegen](/support/private-channel/).
 
 Nein, denn ein Kanal hat keine Mitgliederliste. Ein Kanal ist nur ein Schlüssel, und niemand meldet sich irgendwo an. Wer mitliest, ohne zu schreiben, bleibt unsichtbar.
 
-Du siehst aber, wer schreibt. Kanäle auf meshcore-analyzer.eu zeigt je Kanal, wie viele Nachrichten die Observer gehört haben. Bei den Zahlen eines Kanals steht auch, wie viele verschiedene Absender darin geschrieben haben.
+Du siehst aber, wer schreibt. [Kanäle](https://meshcore-analyzer.eu/#channels) auf meshcore-analyzer.eu zeigt je Kanal, wie viele Nachrichten die Observer gehört haben. Bei den Zahlen eines Kanals steht auch, wie viele verschiedene Absender darin geschrieben haben.
 
 Mehr dazu: [Kanäle finden](/guides/channels/).
 
@@ -126,7 +126,7 @@ Mehr dazu: [Kanäle finden](/guides/channels/).
 
 Spam ist Müll, den jemand absichtlich sendet, um das Mesh zu verstopfen. Du erkennst ihn an unlesbarem Text von erfundenen Absendern, mit einem Datum von vor mehr als einem Jahr. Oder an Nachrichten aus Public, die unter einem anderen Namen noch einmal vorbeikommen. Der Absender wechselt ständig Name und Schlüssel.
 
-Antworte nicht darauf: Jede Antwort kostet Sendezeit von allen um dich herum. Kanäle auf meshcore-analyzer.eu markiert Spam und hat eine Schaltfläche, um ihn auszublenden.
+Antworte nicht darauf: Jede Antwort kostet Sendezeit von allen um dich herum. [Kanäle](https://meshcore-analyzer.eu/#channels) auf meshcore-analyzer.eu markiert Spam und hat eine Schaltfläche, um ihn auszublenden.
 
 Spam wird auf den Repeatern gestoppt. Betreibst du einen, steht in der Anleitung für ein widerstandsfähiges Mesh, welche Einstellung gegen welche Art hilft.
 

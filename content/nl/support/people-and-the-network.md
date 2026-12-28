@@ -5,18 +5,18 @@ description: 'Veelgestelde vragen over de MeshCore-mesh om je heen: dekking en m
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '8dc761d5'
+  source_hash: 'f0bf5f97'
   seeded: '2026-12-28'
   fields: {title: '9345e0f9', lead: '8467e656', description: '73ce1e16'}
-  sections: ['83a99ea7', 'f644b63d', 'b5c0d8ee', '24a5550d', '7122336a', '039e7558', '88ad3ff8', '115a0d3a', 'e82f1c2e', 'efeee8e6']
-  blocks: ['83a99ea7', 'b2c9b4f9', '2e142e27', '1c71a768', 'f7652cf5', 'a93b9822', 'c18e6c36', '3ad2fbc5', '93510fbd', 'c1544a34', '83f2b84e', '8d9285ee', '8f37f7e4', 'ce469e93', '2bddafaa', '5f62b588', '442d655e', '31a67e0d', 'd66319c3', '1b3a97e8', 'e2dd5cea', '2b10b6b1', 'f52525ce', '008732d7', 'a223a860', 'e6b9eb65', '8de7a3c9', 'd5eb1b15', 'ee723c40', 'b2213e08', '312386e6', '82e5b59a', '7043c807', '01f11977', '8d3ebc92', 'd4ff8105', '725c54df', 'e4479cf8', 'c3dfa08a']
+  sections: ['83a99ea7', '02b13651', '6f1b74c9', '24a5550d', '7122336a', '039e7558', '88ad3ff8', '115a0d3a', 'e82f1c2e', 'efeee8e6']
+  blocks: ['83a99ea7', 'b2c9b4f9', '8777c9a8', '1c71a768', 'f7652cf5', 'a93b9822', 'c18e6c36', 'ec43ea66', '93510fbd', 'c1544a34', '83f2b84e', '8d9285ee', '8f37f7e4', 'ce469e93', '2bddafaa', '5f62b588', '442d655e', '31a67e0d', 'd66319c3', '1b3a97e8', 'e2dd5cea', '2b10b6b1', 'f52525ce', '008732d7', 'a223a860', 'e6b9eb65', '8de7a3c9', 'd5eb1b15', 'ee723c40', 'b2213e08', '312386e6', '82e5b59a', '7043c807', '01f11977', '8d3ebc92', 'd4ff8105', '725c54df', 'e4479cf8', 'c3dfa08a']
 ---
 
 Deze pagina volgt MeshCore-firmware 1.19.0.
 
 ## Is er iemand actief bij mij in de buurt, en is er dekking? {#around-me}
 
-Open een dekkingskaart en zoek je eigen omgeving op. Op de kaartenpagina vind je de kaarten voor heel Europa en per land. Daarop zie je welke nodes er bij jou in de buurt staan en tot waar de mesh reikt.
+Open een [dekkingskaart](/map/) en zoek je eigen omgeving op. Op de kaartenpagina vind je de kaarten voor heel Europa en per land. Daarop zie je welke nodes er bij jou in de buurt staan en tot waar de mesh reikt. [Nodes en verbindingen](https://meshcore-analyzer.eu/#links) op meshcore-analyzer.eu is er een van.
 
 Geen enkele kaart is compleet. Een node staat er pas op als de eigenaar hem heeft gepubliceerd, of als een observer hem heeft gehoord. Een observer is een node die via internet doorgeeft wat hij hoort. Een lege plek op de kaart betekent dus niet dat daar niemand zit.
 
@@ -26,7 +26,7 @@ Lees meer: [dekkingskaarten](/map/).
 
 ## Van wie is deze repeater, en is hij nog in de lucht? {#who-runs-repeater}
 
-Zoek de repeater op naam op meshcore-analyzer.eu. Op zijn pagina zie je wanneer hij voor het laatst is gehoord, en dus of hij nog in de lucht is. Heeft de eigenaar de repeater daar geclaimd, dan staat dat er ook bij. Zo niet, dan staat er dat hij niet geclaimd is.
+Zoek de repeater op naam bij [Nodes](https://meshcore-analyzer.eu/#nodes) op meshcore-analyzer.eu. Op zijn pagina zie je wanneer hij voor het laatst is gehoord, en dus of hij nog in de lucht is. Heeft de eigenaar de repeater daar geclaimd, dan staat dat er ook bij. Zo niet, dan staat er dat hij niet geclaimd is.
 
 Staat er geen eigenaar bij? Vraag het dan in de lokale groep van dat gebied en noem de naam van de repeater. Met je eigen companion kun je ook zelf kijken of een repeater het doet. Log in als gast: krijg je antwoord, dan is hij in de lucht.
 

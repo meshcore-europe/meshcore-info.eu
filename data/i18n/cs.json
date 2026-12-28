@@ -3,7 +3,7 @@
     "language": "cs",
     "name": "Čeština",
     "managed_by": "community",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "site_tagline": {
     "value": "Zprávy bez sítě napříč Evropou",
@@ -3688,6 +3688,12 @@
     "_ai": true,
     "_seeded": "2026-12-25",
     "_source": "183be08c"
+  },
+  "project.carryondrive.desc": {
+    "value": "Offline knihovna na USB disku: Wikipedie, mapy a návody a k tomu webový klient, aplikace pro Android, firmware a flasher MeshCore. Stáhni si, co potřebuješ, dokud jsi online, a pak to otevři ve Windows, macOS nebo Linuxu.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "13e3188a"
   },
   "project.meshcore-ninja.desc": {
     "value": "Katalog ekosystému MeshCore: regionální sítě s nastavením rádia, zařízení, sestavení firmwaru a software. Obsahuje také krabičky k 3D tisku a seznam příkazů repeateru.",

@@ -41,9 +41,7 @@ Read more: [who runs a repeater](/support/reach-repeater/#owner).
 
 ## Where is a guide for beginners? {#beginners-guide}
 
-Get started takes you from a new board to your first message in 6 steps. You
-choose a board, put MeshCore on it and install the app. Then you pair your
-node, set the preset and region of your area, and say hello.
+[Get started](/get-started/) takes you from a new board to your first message in 6 steps. You choose a board, put MeshCore on it and install the app. Then you pair your node, set the preset and region of your area, and say hello.
 
 The last part of that page lists what to check when a step does not work.
 
@@ -51,22 +49,15 @@ Read more: [get started](/get-started/).
 
 ## Where do I ask my question? {#where-to-ask}
 
-Ask your local group. They know the radio settings your area uses, where the
-repeaters are and which channels are active. And they answer in your own
-language. The Local groups page lists the groups per country, with their
-chats and forums.
+Ask your local group. They know the radio settings your area uses, where the repeaters are and which channels are active. And they answer in your own language. The [Local groups](/community/) page lists the groups per country, with their chats and forums.
 
-Does your question cross a border, or has your area no group yet? Ask on the
-Discord of this site. Look on Help first: your question may be there with its
-answer.
+Does your question cross a border, or has your area no group yet? Ask on the Discord of this site. Look on [Help](/support/) first: your question may be there with its answer.
 
 Read more: [local groups](/community/).
 
 ## Is there a meeting near me? {#meeting-near-me}
 
-The Meetings page lists the next meetings of local groups across Europe,
-soonest first. Some are in person, some online and some on a channel. Anyone
-can join.
+The [Meetings](/meetings/) page lists the next meetings of local groups across Europe, soonest first. Some are in person, some online and some on a channel. Anyone can join.
 
 The page has a calendar feed for Europe, for your country or for 1 group.
 Add it to your own calendar. Each time is the local time of the meeting. Nothing near you? Ask
@@ -80,17 +71,13 @@ The mesh keeps no record of itself: a message goes from node to node and is
 gone. What you see on maps and in numbers comes from observers. An observer
 is a node that also reports what it hears over the internet.
 
-The Network page shows live numbers of the mesh in Europe, from those
-reports. They count what observers heard, so the real mesh is bigger. Every
-new observer shows a bit more of it.
+The [Network](/network/) page shows live numbers of the mesh in Europe, from those reports. They count what observers heard, so the real mesh is bigger. Every new observer shows a bit more of it.
 
 Read more: [the network](/network/).
 
 ## Which projects build on MeshCore? {#projects-on-meshcore}
 
-Communities build apps, analysers, bridges to MQTT and Home Assistant,
-libraries, firmware forks and hardware designs. The Projects page lists a
-selection, each with a link to its code or its site.
+Communities build apps, analysers, bridges to MQTT and Home Assistant, libraries, firmware forks and hardware designs. The [Projects](/projects/) page lists a selection, each with a link to its code or its site.
 
 Every project comes from its own makers, so its own page has the
 documentation and the support. A firmware fork is a changed copy of MeshCore

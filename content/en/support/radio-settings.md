@@ -8,10 +8,7 @@ This page follows MeshCore firmware 1.19.0.
 
 ## Which radio settings apply here, or where I travel to? {#which-settings}
 
-Each area picks its own radio preset: a frequency, a bandwidth, a spreading
-factor and a coding rate. Recommended settings lists the preset per country
-and area, with the region when the area uses one. Is your country not
-listed? Then use EU/UK (Narrow).
+Each area picks its own radio preset: a frequency, a bandwidth, a spreading factor and a coding rate. [Recommended settings](/guides/settings/) lists the preset per country and area, with the region when the area uses one. [Radio settings and regions](https://meshcore-analyzer.eu/#radio-settings) on meshcore-analyzer.eu shows on a map what the repeaters around a place use. Is your country not listed? Then use EU/UK (Narrow).
 
 On a trip, set the preset of the area you are in. Your node only hears nodes
 on its own frequency, bandwidth and spreading factor. Back home, set your own
@@ -21,8 +18,7 @@ Read more: [recommended settings](/guides/settings/).
 
 ## What do I set after flashing, and is there a checklist? {#after-flashing}
 
-On a companion you set 2 things: the preset of your area, and its region when
-the area uses one. Step 5 of Get started shows where.
+On a companion you set 2 things: the preset of your area, and its region when the area uses one. Step 5 of [Get started](/get-started/) shows where.
 
 A repeater needs more: a new admin password, a name, the preset, the duty
 cycle at 10% and its position. The repeater checklist names each check, with
@@ -63,9 +59,7 @@ Read more: [faster preset or less traffic?](/guides/settings/#faster)
 On your companion, pick the new preset in the radio settings of the app. Is
 it not in the list? Type the 4 values by hand.
 
-On a repeater, type `set radio <freq>,<bw>,<sf>,<cr>` with the values of the
-new preset, then `reboot`. The values are on Recommended settings. You can
-send both commands over the mesh as an admin.
+On a repeater, type `set radio <freq>,<bw>,<sf>,<cr>` with the values of the new preset, then `reboot`. The values are on [Recommended settings](/guides/settings/). You can send both commands over the mesh as an admin.
 
 Switch the repeater first and your companion after it. Once the repeater
 runs the new preset, a companion on the old one no longer reaches it.
@@ -96,9 +90,7 @@ share them. With 2 bytes, 65,536 exist.
 They work together: a repeater on firmware 1.14 or later passes on every
 size. Firmware 1.13 and older drops a message with 2 or 3 bytes.
 
-Set what your area uses. Recommended settings names it per area, and some
-presets in the app set 2 bytes for you. A message crosses at most 64
-repeaters with 1 byte, 32 with 2 and 21 with 3.
+Set what your area uses. [Recommended settings](/guides/settings/) names it per area, and some presets in the app set 2 bytes for you. A message crosses at most 64 repeaters with 1 byte, 32 with 2 and 21 with 3.
 
 Read more: [path hash size](/guides/settings/#path-hash).
 
