@@ -20,8 +20,16 @@ subjects:
     path: support/choosing-a-device
   - id: firmware
     path: support/flashing-and-firmware
+  - id: app
+    path: support/app-and-companion
   - id: messages
     path: support/messages-and-channels
+  - id: network
+    path: support/people-and-the-network
+  - id: radio
+    path: support/radio-settings
+  - id: regions
+    path: support/regions-and-scopes
 
 start:
   path: get-started
@@ -184,6 +192,70 @@ questions:
     path: firmware/changelog
     related: [firmware-kinds]
 
+  - id: which-app
+    subject: app
+    path: "apps#official"
+    related: [app-cost, bluetooth-drops]
+
+  - id: clock-wrong
+    subject: app
+    path: "support/no-nodes#also"
+
+  - id: move-to-new-device
+    subject: app
+    path: "support/change-key#companion"
+    related: [flash-keeps-settings]
+
+  - id: gps-position
+    subject: app
+    path: "support/map#location"
+    related: [companion-power]
+
+  - id: add-a-contact
+    subject: app
+    path: support/add-contact
+    related: [contacts-full]
+
+  - id: bluetooth-drops
+    subject: app
+    path: support/bluetooth
+    related: [which-app]
+
+  - id: notifications-and-beep
+    subject: app
+    path: "apps#companion"
+    related: [switch-off]
+
+  - id: companion-power
+    subject: app
+    path: "apps#companion"
+    related: [gps-position, switch-off]
+
+  - id: switch-off
+    subject: app
+    path: "apps#companion"
+    related: [companion-power]
+
+  - id: contacts-full
+    subject: app
+    path: "support/add-contact#missing"
+    related: [add-a-contact]
+
+  - id: block-or-mute
+    subject: app
+    path: "support/messages-and-channels#spam"
+    related: [spam]
+
+  - id: several-devices
+    subject: app
+    path: "apps#connection"
+    related: [move-to-new-device]
+
+  - id: app-cost
+    subject: app
+    path: "apps#cost"
+    related: [which-app]
+
   - id: hear-me
     subject: messages
     path: "support/messages#reach"
@@ -247,3 +319,163 @@ questions:
   - id: spam
     subject: messages
     path: "guides/resilient#purpose"
+
+  - id: around-me
+    subject: network
+    path: map
+    top: 2
+    tool: around
+    related: [hear-me, where-to-ask]
+
+  - id: who-runs-repeater
+    subject: network
+    path: "support/reach-repeater#owner"
+    top: 4
+    tool: find-node
+    related: [found-a-box, what-is-a-repeater]
+
+  - id: beginners-guide
+    subject: network
+    path: get-started
+    related: [how-to-flash, which-app]
+
+  - id: where-to-ask
+    subject: network
+    path: community
+    related: [meeting-near-me]
+
+  - id: meeting-near-me
+    subject: network
+    path: meetings
+    related: [where-to-ask]
+
+  - id: how-big-is-the-mesh
+    subject: network
+    path: network
+    related: [what-is-an-observer]
+
+  - id: projects-on-meshcore
+    subject: network
+    path: projects
+    related: [firmware-kinds]
+
+  - id: how-to-help
+    subject: network
+    path: contribute
+    related: [what-is-an-observer]
+
+  - id: backbone
+    subject: network
+    path: guides/hub-and-spoke
+    related: [what-is-a-flood]
+
+  - id: which-settings
+    subject: radio
+    path: guides/settings
+    related: [what-is-a-preset, which-region]
+
+  - id: after-flashing
+    subject: radio
+    path: guides/repeater-checklist
+    related: [how-to-flash, which-settings]
+
+  - id: why-a-faster-preset
+    subject: radio
+    path: "guides/settings#faster"
+    related: [must-i-switch-preset]
+
+  - id: must-i-switch-preset
+    subject: radio
+    path: "guides/settings#faster"
+    related: [how-to-switch-preset, why-a-faster-preset]
+
+  - id: how-to-switch-preset
+    subject: radio
+    path: "guides/settings#faster"
+    related: [must-i-switch-preset]
+
+  - id: coding-rate
+    subject: radio
+    path: "support/repeater-hears-nothing#preset"
+    related: [what-is-a-preset]
+
+  - id: path-hash-size
+    subject: radio
+    path: "guides/settings#path-hash"
+    related: [hops]
+
+  - id: transmit-power
+    subject: radio
+    path: "repeater-guide#erp"
+    related: [duty-cycle]
+
+  - id: duty-cycle
+    subject: radio
+    path: "repeater-guide#duty-cycle"
+    related: [transmit-power]
+
+  - id: noise-floor
+    subject: radio
+    path: "support/repeater-hears-nothing#noise"
+    related: [signal-values]
+
+  - id: signal-values
+    subject: radio
+    path: "support/reach-repeater#ping"
+    related: [noise-floor]
+
+  - id: adverts
+    subject: radio
+    path: "repeater-guide#config"
+    related: [add-a-contact]
+
+  - id: delays
+    subject: radio
+    path: "repeater-guide#config"
+    related: [what-is-a-flood]
+
+  - id: which-region
+    subject: regions
+    path: "guides/regions#which"
+    top: 3
+    related: [hear-me, where-to-set-region]
+
+  - id: what-are-regions
+    subject: regions
+    path: "guides/regions#what"
+    related: [what-is-a-flood]
+
+  - id: region-denyf
+    subject: regions
+    path: "guides/regions#denyf"
+    related: [which-region]
+
+  - id: outside-my-region
+    subject: regions
+    path: "guides/regions#receive"
+    related: [what-are-regions]
+
+  - id: where-to-set-region
+    subject: regions
+    path: "guides/regions#where"
+    related: [which-region]
+
+  - id: other-region
+    subject: regions
+    path: "guides/regions#reach"
+    related: [message-path]
+
+  - id: iata-code
+    subject: regions
+    path: "guides/mqtt#settings"
+    related: [what-is-an-observer]
+
+  - id: list-of-regions
+    subject: regions
+    path: "guides/regions#list"
+    related: [which-region]
+
+  - id: own-region
+    subject: regions
+    path: "guides/regions#own"
+    related: [make-channel]

@@ -212,6 +212,22 @@
           "icon": "sliders"
         },
         {
+          "id": "guide-regions",
+          "page": "guide-regions",
+          "href": "/guides/regions/",
+          "label": {
+            "nl": "Regio's en scopes",
+            "en": "Regions and scopes",
+            "de": "Regionen und Scopes"
+          },
+          "sub": {
+            "nl": "Welke regio je instelt, en waar",
+            "en": "Which region to set, and where",
+            "de": "Welche Region du einstellst, und wo"
+          },
+          "icon": "map"
+        },
+        {
           "id": "guide-antenna",
           "page": "guide-antenna",
           "href": "/guides/antenna/",
@@ -382,6 +398,7 @@
           },
           "items": [
             "guide-settings",
+            "guide-regions",
             "guide-antenna",
             "guide-keygen",
             "guide-channels"

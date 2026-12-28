@@ -37,6 +37,27 @@ free.
 
 The official app is not open source. The firmware is, under the MIT licence.
 
+## Settings on your companion {#companion}
+
+Some settings live on the companion and not in the app. Since firmware 1.18
+you type them in Command Line, in the settings of the app, version 1.50 or
+later. [CLI commands](/guides/cli/) lists them all.
+
+- **The beep:** `set buzzer off` or `set buzzer on`, on a board with a
+  buzzer. Notifications are a setting of the app on your phone.
+- **The screen:** it goes dark after 15 seconds.
+  `set ui.auto_off_delay <seconds>` changes that, and `0` keeps it on.
+- **GPS:** off until you type `gps on`. `gps off` saves battery.
+- **Switch off:** `poweroff`, on a board that can switch itself off. The node
+  sends no answer.
+
+## One app at a time {#connection}
+
+A companion holds 1 Bluetooth connection at a time. To use another phone or
+computer, disconnect the first one. Your key, contacts and channels are
+stored on the companion, so every app you connect shows the same ones. A
+message is handed to the app once, so it shows up on 1 phone only.
+
 ## Other apps {#others}
 
 Other makers build these apps. Each has its own page with the downloads and

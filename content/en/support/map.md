@@ -35,7 +35,11 @@ a repeater that reports what it hears over MQTT.
 ## Every map needs a location {#location}
 
 A node without a location has no place on any map. On a companion, set it in
-the app. On a repeater or room server, set it with:
+the app. A companion with GPS takes its own position once you switch the
+receiver on: `gps on` in Command Line, in the settings of the app. Its advert
+carries the position only when sharing it is on in the app's settings.
+
+On a repeater or room server, set it with:
 
 ```
 set lat 52.0907

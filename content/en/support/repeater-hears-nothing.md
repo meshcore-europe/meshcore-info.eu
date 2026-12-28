@@ -20,9 +20,15 @@ and the receive errors.
 get radio
 ```
 
-The 4 values, frequency, bandwidth, spreading factor and coding rate, must
-match the preset in the [settings for your area](/guides/settings/). If one
-differs, the repeater hears nothing.
+The 4 values, frequency, bandwidth, spreading factor and coding rate, should
+match the preset in the [settings for your area](/guides/settings/). If the
+frequency, the bandwidth or the spreading factor differs, the repeater hears
+nothing.
+
+The coding rate is the exception. Every packet names its own coding rate in
+its header, so a repeater also receives packets sent with another one. Set
+the coding rate of your area all the same: a higher one makes every packet
+your repeater sends longer.
 
 ## 3. The boosted receive gain is on {#rxgain}
 

@@ -249,6 +249,12 @@ reaches only nodes in direct range and costs one transmission. A new repeater
 sends one every 2 minutes until you save a setting. To keep them,
 set `advert.interval` between 60 and 240 minutes.
 
+**Leave the delays alone.** `txdelay` (0.5) and `direct.txdelay` (0.3) set
+the random wait before your repeater sends a packet on, so 2 repeaters that
+heard the same packet do not send at the same moment. `rxdelay` (0, off) is
+experimental. Change them only when the
+[settings of your area](/guides/settings/) name another value.
+
 **Pick a name.** Name it the way your local group names its repeaters.
 Without a group, put the country, the place and a short name in it, such as
 `DE-63477-MUF1`. Other operators then see where the repeater is. A name

@@ -9,8 +9,9 @@ This page follows MeshCore firmware 1.19.0.
 ## 1. Check your preset {#preset}
 
 Two nodes only hear each other when they use the same frequency, bandwidth,
-spreading factor and coding rate. Together these are the radio preset. If one
-of them differs, your node hears nothing at all, however close the others are.
+spreading factor and coding rate. Together these are the radio preset. If the
+frequency, the bandwidth or the spreading factor differs, your node hears
+nothing at all, however close the others are.
 
 Look up the preset your area uses in the [settings for your area](/guides/settings/)
 and set the same in the app. The preset name alone is not enough: check the
@@ -49,7 +50,9 @@ Check both in the app's settings.
 **A contact shows "last seen" days ago although they are active.** One of the 2
 nodes has the wrong time. A companion takes the time from your phone. A
 repeater or room server gets its time from its owner: `clock sync` over a
-remote login, or `time` over USB.
+remote login, or `time` over USB. The clock only moves forward: the firmware
+refuses a time earlier than its own. Is the clock ahead on a board without a
+clock chip? Take the power off, the battery too, and set the time again.
 
 **Still nothing?** Ask your [local group](/community/), or see the other
 [problems](/support/).

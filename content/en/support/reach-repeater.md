@@ -39,6 +39,29 @@ higher spot, or check the route below.
 Every repeater on the way adds how well it heard the one before. You then see
 which hop is weak.
 
+**Read the numbers.** The value per hop is the SNR in dB: how far the signal
+was above or below the noise. LoRa still reads a signal below the noise. The
+firmware counts on -10 dB as the lowest SNR on SF8 and -7.5 dB on SF7, and
+rates a hop 10 dB above that limit as sure. So a hop at 0 dB or higher on
+SF8 is good. A hop near the limit drops messages.
+
+## Who runs it? {#owner}
+
+A repeater belongs to the person who put it up. There are 3 ways to find
+them:
+
+- **On the MeshCore Analyzer.** Search the repeater by name on
+  [meshcore-analyzer.eu](https://meshcore-analyzer.eu/). Its page shows when
+  it was last heard. An owner who claimed the repeater there shows on the
+  page; otherwise the page says it is not claimed.
+- **On the repeater.** An owner can store contact text on the repeater, and
+  other nodes can request that text over the mesh.
+- **Through the local group.** Ask the [local group](/community/) for the
+  area, and name the repeater.
+
+Run a repeater yourself? `set owner.info <text>` stores how to reach you, up
+to 119 characters. Claim your repeater on the Analyzer too.
+
 ## It does not answer {#fails}
 
 - **The password is wrong.** A repeater does not answer a wrong password at

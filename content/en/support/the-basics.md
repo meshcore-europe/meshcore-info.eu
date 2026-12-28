@@ -71,9 +71,9 @@ Read more: [find channels](/guides/channels/).
 ## What is a radio preset? {#what-is-a-preset}
 
 A radio preset is 4 values together: the frequency, the bandwidth, the
-spreading factor and the coding rate. Two nodes only hear each other when
-they use the same ones. If one differs, your node hears nothing, however
-close the others are.
+spreading factor and the coding rate. Two nodes only hear each other on the
+same frequency, bandwidth and spreading factor. If one of those differs, your
+node hears nothing, however close the others are.
 
 Each area picks its preset, so look up the one your area uses and set the
 same in the app. The preset name alone is not enough: check the 4 values.

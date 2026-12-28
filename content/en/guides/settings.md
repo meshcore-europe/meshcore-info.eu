@@ -38,7 +38,8 @@ such as `nl`, `nl-ov` and `nl-ov-zwo`. A message for `nl-ov-zwo` stays with
 the repeaters in that group. A repeater only passes on the regions it holds
 itself: holding `nl` does not make it pass on `nl-ov`. Put each repeater in
 every region it serves, and only those; your [local group](/community/) knows
-which ones those are.
+which ones those are. [Regions and scopes](/guides/regions/) explains what a
+region does, where you set it and what `region denyf` costs.
 
 **Near a border, agree on regions with your neighbours.** A repeater close
 to another country can hold that country's region too, such as `fr` on the
@@ -105,3 +106,21 @@ surroundings
 [keep traffic down](#traffic) cost no range. Move to a new preset with
 every node in the area at once: a node hears only nodes on its own preset.
 Agree on it in your [local group](/community/).
+
+## Path hash size {#path-hash}
+
+A path names each repeater a message passed by the first bytes of its key,
+the prefix. The path hash size is a setting of the sender: it says how many
+bytes of each prefix go into the path. With 1 byte, the default, 256
+prefixes exist and repeaters share them. A path then does not show which of
+2 repeaters passed a message on. With 2 bytes, 65,536 prefixes exist.
+
+The sizes work together. A repeater on firmware 1.14 or later passes on
+every size, whatever it is set to itself. Firmware 1.13 and older drops a
+message with 2 or 3 bytes. A longer hash also shortens the longest path: 64
+repeaters with 1 byte, 32 with 2 and 21 with 3.
+
+Use the size your area uses, so every path in your area reads the same way.
+The areas below name it where they changed it. On a repeater the command is
+`set path.hash.mode 1` for 2 bytes. On a companion you set it in the app's
+experimental settings, and some presets in the app set 2 bytes for you.

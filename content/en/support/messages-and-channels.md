@@ -15,8 +15,8 @@ hear the mesh. You read the others and nobody answers: the mesh does not hear
 you.
 
 When you hear nothing, check the preset first: the frequency, bandwidth,
-spreading factor and coding rate. If one of the 4 differs from the nodes
-around you, you hear nothing, however close they are. Then send a flood
+spreading factor and coding rate. If one of the first 3 differs from the
+nodes around you, you hear nothing, however close they are. Then send a flood
 advert and give it time. A repeater sends its own advert only every 47 hours
 by default, so an empty list on the first day is normal. Indoors, go outside
 or to a high window.

@@ -50,9 +50,18 @@ question.
   get it, enclosures, range, supported boards, 433 MHz and Meshtastic.
 - [Flashing and firmware](/support/flashing-and-firmware/): how to flash,
   which file, updates over the air, DFU mode, Wi-Fi and what a flash erases.
+- [App and companion](/support/app-and-companion/): which app, the clock,
+  your key, GPS, contacts, Bluetooth, the beep, power and switching off.
 - [Messages and channels](/support/messages-and-channels/): who hears you,
   messages that do not arrive, routes and hops, channels, room servers, bots
   and spam.
+- [Finding people and the network](/support/people-and-the-network/): who
+  is active near you, who runs a repeater, where to ask, meetings, projects
+  and how to help.
+- [Radio settings](/support/radio-settings/): the preset of your area, SF7,
+  coding rate, path hash size, transmit power, duty cycle, noise and adverts.
+- [Regions and scopes](/support/regions-and-scopes/): which region to set,
+  region denyf, messages from outside your region and making your own.
 
 ## Still stuck? {#stuck}
 

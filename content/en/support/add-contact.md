@@ -35,7 +35,12 @@ at a [meeting](/meetings/).
 
 - **Their advert did not reach you.** Without a repeater in range, you only
   hear radios close by. See [no nodes or contacts](/support/no-nodes/).
-- **Your contact list is full.** The app can replace the oldest contact that
-  is not a favourite. Remove contacts you no longer use.
+- **Your contact list is full.** A board holds 350 contacts, some boards 100
+  to 300. The app can replace the oldest contact that is not a favourite.
+  Remove contacts you no longer use, and mark the people you want to keep as
+  favourites.
+- **Your list fills up with repeaters.** In the app's settings, switch off
+  automatic adding for the kinds you do not want. You then add those by hand
+  from the list of adverts heard.
 
 Next: [send a private message](/support/private-message/).
