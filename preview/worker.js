@@ -33,9 +33,9 @@ export default {
     let response = new Response(asset.body, asset);
     if (!indexed) response.headers.set('x-robots-tag', NOINDEX);
     response.headers.set('cache-control', cacheFor(url.pathname, response.headers.get('content-type') || ''));
-    // The search index (/search/<lang>.json) and the info blocks (/blocks/<lang>.json) are read by other MeshCore
-    // sites from their own pages.
-    if (/^\/(search|blocks)\/[a-z]{2}\.json$/.test(url.pathname)) response.headers.set('access-control-allow-origin', '*');
+    // The search index (/search/<lang>.json), the info blocks (/blocks/<lang>.json) and the help file
+    // (/help/<lang>.json) are read by other MeshCore sites from their own pages.
+    if (/^\/(search|blocks|help)\/[a-z]{2}\.json$/.test(url.pathname)) response.headers.set('access-control-allow-origin', '*');
     if (typeof HTMLRewriter !== 'undefined' && (response.headers.get('content-type') || '').startsWith('text/html')) {
       response = new HTMLRewriter()
         .on('meta[property="og:image"], meta[name="twitter:image"]', {

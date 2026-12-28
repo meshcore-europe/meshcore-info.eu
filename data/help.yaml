@@ -1,0 +1,80 @@
+# Help: the common questions about MeshCore, by subject, published per language at /help/<lang>.json for other
+# MeshCore sites to show next to their own pages.
+# A subject is one Help page (path, by site path without a language). On that page every question is a heading
+# with the question's id ({#id}), its answer is the paragraphs under it, and the last paragraph is the "Read
+# more" line. The page is the source of the text: the file is read from it, in every language it is translated
+# into, so an answer is written once.
+# Per question: path is the page that explains more, with an optional anchor, and the "Read more" line links to
+# it. top ranks the questions shown first (1 is first). tool names a working tool another site may show with the
+# answer; related lists other question ids.
+# An id is a contract with the sites that read it: it stays once it is out (tests/help.lock), so point it at the
+# nearest page instead of removing it.
+
+subjects:
+  - id: messages
+    path: support/messages-and-channels
+
+questions:
+  - id: hear-me
+    subject: messages
+    path: "support/messages#reach"
+    top: 1
+    tool: hear-me
+    related: [delivery-mark, channel-fails]
+
+  - id: delivery-mark
+    subject: messages
+    path: "support/messages#direct"
+    related: [message-path, hear-me]
+
+  - id: channel-fails
+    subject: messages
+    path: "support/messages#channel"
+    related: [which-channels, hear-me]
+
+  - id: message-path
+    subject: messages
+    path: "support/private-message#route"
+    related: [hops, delivery-mark]
+
+  - id: hops
+    subject: messages
+    path: "guides/settings#traffic"
+    related: [message-path]
+
+  - id: which-channels
+    subject: messages
+    path: guides/channels
+    related: [make-channel, bots]
+
+  - id: make-channel
+    subject: messages
+    path: support/private-channel
+    related: [which-channels, encrypted]
+
+  - id: channel-members
+    subject: messages
+    path: guides/channels
+    related: [which-channels, encrypted]
+
+  - id: encrypted
+    subject: messages
+    path: "about#encryption"
+    related: [make-channel]
+
+  - id: room-server-join
+    subject: messages
+    path: "guides/room-server#login"
+
+  - id: group-without-repeater
+    subject: messages
+    path: guides/without-a-repeater
+
+  - id: bots
+    subject: messages
+    path: guides/channels
+    related: [hear-me, which-channels]
+
+  - id: spam
+    subject: messages
+    path: "guides/resilient#purpose"

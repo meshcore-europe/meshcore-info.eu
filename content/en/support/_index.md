@@ -39,6 +39,15 @@ Each task takes a few steps, most of them in the app.
 - [Change your key](/support/change-key/): a new prefix for a repeater, or your
   companion's identity on a new board.
 
+## Common questions {#questions}
+
+Each page holds the questions about one subject, with the answer under each
+question.
+
+- [Messages and channels](/support/messages-and-channels/): who hears you,
+  messages that do not arrive, routes and hops, channels, room servers, bots
+  and spam.
+
 ## Still stuck? {#stuck}
 
 Ask your [local group](/community/): they know the mesh around you and often

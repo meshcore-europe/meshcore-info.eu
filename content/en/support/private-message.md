@@ -24,15 +24,23 @@ the way pass it on without reading it.
 
 Your first message to a contact floods: every repeater that hears it passes it
 on. The confirmation brings back the route it took. Your next messages follow
-that route, and only the repeaters on it send.
+that route, and only the repeaters on it send. Your node stores the route with
+the contact, 1 route per contact, and the app reads it from there.
 
 When the route breaks, the app sends the message again, and by default floods
 its last try. A new route then replaces the old one. You can also reset the
 route to that contact yourself in the app.
 
+A channel message has no stored route: it always floods. To see the path one
+took, open it under Channels on the
+[MeshCore Analyzer](https://meshcore-analyzer.eu/). It shows which repeaters
+passed the message on and which observers heard it. An observer is a node
+that forwards what it hears over MQTT.
+
 ## It does not arrive {#fails}
 
-A message without a confirmation did not reach the other side, or the
+The app marks a private message when the receiver confirms that it arrived.
+A message without that mark did not reach the other side, or the
 confirmation got lost on the way back. See
 [messages do not arrive](/support/messages/#direct) for the causes, the most
 likely first.

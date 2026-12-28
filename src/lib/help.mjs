@@ -1,0 +1,116 @@
+// The help file per language (/help/<lang>.json): the common questions of data/help.yaml, by subject, each with
+// its answer as plain paragraphs and the page that explains more. Other MeshCore sites read it and show the
+// answers next to their own pages. The text comes from the Help page of the subject: every question is a heading
+// with the question's id, the paragraphs under it are the answer, and the last one is the "Read more" line, which
+// stays on the page. A page not translated yet gives its questions in English, and each says so in its lang.
+import { readFileSync } from 'node:fs';
+import { parse as parseYaml } from 'yaml';
+import { BASE_URL, ROOT, contentFile, loadData } from './site.mjs';
+import { localize } from './shell.mjs';
+
+const FRONT_MATTER = /^---[ \t]*\r?\n([\s\S]*?)^---[ \t]*(?:\r?\n|$)/m;
+const HEADING = /^## (.+?)[ \t]*\{#([a-z0-9-]+)\}[ \t]*$/;
+// What an answer is not made of: a list, a table, a code block, a shortcode or a heading. An answer is running
+// text, so it can be shown as plain paragraphs anywhere.
+const NOT_A_PARAGRAPH = /^(?:[-*+] |\d+\. |\||```|\{\{<|#)/;
+
+// A paragraph without its Markdown: the text of a link, the words in bold, the code without its backticks.
+export function plain(block) {
+  return block
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .replace(/`([^`]+)`/g, '$1')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+// A Help page: its title, and per heading id the question and the paragraphs under it.
+export function helpPage(text) {
+  const front = FRONT_MATTER.exec(text);
+  const sections = new Map();
+  let current = null;
+  for (const line of text.slice(front ? front[0].length : 0).split(/\r?\n/)) {
+    const h = HEADING.exec(line);
+    if (h) {
+      current = { q: plain(h[1]), lines: [] };
+      sections.set(h[2], current);
+    } else if (current) {
+      current.lines.push(line);
+    }
+  }
+  for (const s of sections.values()) {
+    s.blocks = s.lines.join('\n').split(/\n[ \t]*\n/).map((b) => b.trim()).filter(Boolean);
+    delete s.lines;
+  }
+  return { title: front ? parseYaml(front[1]).title : null, sections };
+}
+
+const read = (file) => helpPage(readFileSync(ROOT + file, 'utf8'));
+const sitePath = (path) => {
+  const [page, anchor] = path.split('#');
+  return `/${page}/${anchor ? `#${anchor}` : ''}`;
+};
+const urlOf = (path, lang) => {
+  const [page, anchor] = path.split('#');
+  return new URL(`${localize(`/${page}/`, lang)}${anchor ? `#${anchor}` : ''}`, BASE_URL).href;
+};
+
+// The English pages, checked: every question has its heading on the page of its subject and the other way
+// round, an answer is paragraphs only, and its last paragraph links to the page that explains more.
+function english(help) {
+  const pages = new Map();
+  for (const s of help.subjects) {
+    const file = contentFile('en', s.path);
+    if (!file) throw new Error(`help: subject "${s.id}" has no English page at ${s.path}`);
+    const page = read(file);
+    const ids = help.questions.filter((q) => q.subject === s.id).map((q) => q.id);
+    for (const id of page.sections.keys()) {
+      if (!ids.includes(id)) throw new Error(`help: ${file} has the heading {#${id}}, which is not a question of "${s.id}" in data/help.yaml`);
+    }
+    pages.set(s.id, page);
+  }
+  for (const q of help.questions) {
+    const page = pages.get(q.subject);
+    if (!page) throw new Error(`help: question "${q.id}" names the unknown subject "${q.subject}"`);
+    const section = page.sections.get(q.id);
+    if (!section) throw new Error(`help: question "${q.id}" has no heading {#${q.id}} on the page of "${q.subject}"`);
+    if (section.blocks.length < 2) throw new Error(`help: question "${q.id}" needs an answer and a "Read more" line`);
+    const odd = section.blocks.find((b) => NOT_A_PARAGRAPH.test(b));
+    if (odd) throw new Error(`help: the answer to "${q.id}" holds something else than a paragraph: ${odd.slice(0, 40)}`);
+    if (!section.blocks.at(-1).includes(`](${sitePath(q.path)})`)) {
+      throw new Error(`help: the last paragraph of "${q.id}" must link to ${sitePath(q.path)}`);
+    }
+  }
+  return pages;
+}
+
+export function helpFile(lang) {
+  const help = loadData('help');
+  const en = english(help);
+  const own = new Map(help.subjects.map((s) => {
+    const file = lang === 'en' ? null : contentFile(lang, s.path);
+    return [s.id, file ? read(file) : null];
+  }));
+  const subjects = help.subjects.map((s) => {
+    const title = own.get(s.id)?.title;
+    return { id: s.id, title: title || en.get(s.id).title, lang: title ? lang : 'en', url: urlOf(s.path, lang) };
+  });
+  const questions = help.questions.map((q) => {
+    const translated = own.get(q.subject)?.sections.get(q.id);
+    // A translated page that lacks the question, or its "Read more" line, is behind the English one.
+    const mine = translated && translated.blocks.length >= 2 ? translated : null;
+    const section = mine || en.get(q.subject).sections.get(q.id);
+    return {
+      id: q.id,
+      subject: q.subject,
+      q: section.q,
+      a: section.blocks.slice(0, -1).map(plain),
+      lang: mine ? lang : 'en',
+      url: urlOf(q.path, lang),
+      ...(q.related ? { related: q.related } : {}),
+      ...(q.tool ? { tool: q.tool } : {}),
+    };
+  });
+  const top = help.questions.filter((q) => q.top).sort((a, b) => a.top - b.top).map((q) => q.id);
+  return { v: 1, lang, subjects, top, questions };
+}

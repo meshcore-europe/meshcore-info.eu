@@ -56,6 +56,12 @@ changes names, keys and paths, so no single rule stops the flood.
 | Messages from Public sent again under a made-up sender, sometimes with an old date | Echo spam | `filter age 60`. `filter malformed on` also drops a date more than a week off. |
 | A message every few seconds on several channels, each from a new name, asking ordinary questions | A bot wave | `filter rate 05 10 60`, and [block the channels](/guides/filter/#channel) your area does not use. Every name is new, so the [sender rules](#forged) miss it. |
 
+On a companion, the node you message from, you set nothing against spam: the
+settings in this guide are for repeaters. Do not answer spam, because every
+reply costs airtime for everyone around you. Channels on the
+[MeshCore Analyzer](https://meshcore-analyzer.eu/) marks spam and has a
+button to hide it.
+
 ## What has worked {#worked}
 
 Local groups stopped floods with these steps:
