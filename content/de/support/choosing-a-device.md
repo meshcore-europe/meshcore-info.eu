@@ -5,11 +5,11 @@ description: 'Antworten auf häufige MeshCore-Fragen zu Geräten: welches Board 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '5351d421'
+  source_hash: '7489e0a8'
   seeded: '2026-12-28'
   fields: {title: '10a8f8d6', lead: '2383aee6', description: 'd65b98b7'}
-  sections: ['83a99ea7', 'a3a430d0', '1c20e2b7', 'd7a26285', 'd88c3cc8', '2ecede45', '32d2ad60', '7d727eb4', '13d6558e', '03f3b0f5']
-  blocks: ['83a99ea7', 'df713b21', '1920e86f', '6248b441', 'cef77653', '345f4b62', 'de512ac7', '4cc8bf89', '12386d2a', '345f4b62', '70b92692', 'ae8c9c3f', '648c7f27', '782084f6', '0064ccfa', '03cdb1d0', '868ad1f0', '1aacf1d8', 'b5ecf1e0', '218d97f6', 'df2eae84', '08086b47', 'f2d5e44b', '6f6804de', 'e8e3d5c3', 'fcb2b726', 'f2d5e44b', '7682d1b7', '998d4043', '5e07bcd9', '2bddafaa', '1e2b00a9', '2c7aded5', 'b36c7bcd', '4400de51', '2ba50a07', 'e2e5dcb4', '07bfbf8d', '1eec81ae', 'd6a90170']
+  sections: ['83a99ea7', 'a3a430d0', '1c20e2b7', 'd7a26285', '0466ba89', '2ecede45', '32d2ad60', '923fae94', '13d6558e', '03f3b0f5']
+  blocks: ['83a99ea7', 'df713b21', '1920e86f', '6248b441', 'cef77653', '345f4b62', 'de512ac7', '4cc8bf89', '12386d2a', '345f4b62', '70b92692', 'ae8c9c3f', '648c7f27', '782084f6', '0064ccfa', '03cdb1d0', '846c5ab3', '1aacf1d8', 'b5ecf1e0', '218d97f6', 'df2eae84', '08086b47', 'f2d5e44b', '6f6804de', 'e8e3d5c3', 'fcb2b726', 'f2d5e44b', '7682d1b7', 'e438d2f2', '5e07bcd9', '2bddafaa', '1e2b00a9', '2c7aded5', 'b36c7bcd', '4400de51', '2ba50a07', 'e2e5dcb4', '07bfbf8d', '1eec81ae', 'd6a90170']
 ---
 
 Diese Seite folgt der MeshCore-Firmware 1.19.0.
@@ -44,7 +44,7 @@ Mehr dazu: [Hardware für einen Repeater](/repeater-guide/#hardware).
 
 Ein LoRa-Funkgerät reicht in einer Stadt ein paar Kilometer, und viel weiter von einem Hügel oder einem Dach. Höhe, Gebäude und deine Antenne entscheiden das. Ein kleines Funkgerät im Haus erreicht manchmal niemanden, während ein Repeater auf einem Dach Kilometer schafft.
 
-Die Observer des MeshCore Analyzer zeigen, was in der Praxis passiert. Am 25. Dezember 2026 waren mehr als die Hälfte der Verbindungen zwischen 2 Knoten kürzer als 20 km, und 9 von 10 waren kürzer als 100 km. Über Repeater erreichst du deine Stadt und deine Region, und manchmal das Nachbarland.
+Die Observer des MeshCore Analyzer zeigen, was in der Praxis passiert, und [Nodes und Verbindungen](https://meshcore-analyzer.eu/#links) auf meshcore-analyzer.eu zeichnet es auf eine Karte. Am 25. Dezember 2026 waren mehr als die Hälfte der Verbindungen zwischen 2 Knoten kürzer als 20 km, und 9 von 10 waren kürzer als 100 km. Über Repeater erreichst du deine Stadt und deine Region, und manchmal das Nachbarland.
 
 Mehr dazu: [wie weit eine Nachricht kommt](/about/#reach).
 
@@ -68,7 +68,7 @@ Mehr dazu: [auf welchen Boards die Firmware läuft](/firmware/#boards).
 
 ## Was brauche ich zum Anfangen, und brauche ich einen eigenen Repeater? {#what-do-i-need}
 
-Du brauchst 1 Board, ein USB-Datenkabel, einen Computer mit Chrome, Edge oder Opera, um MeshCore auf das Board zu bringen, und die App auf deinem Telefon oder Laptop. Erste Schritte führt dich in 6 Schritten von der Packung zu deiner ersten Nachricht.
+Du brauchst 1 Board, ein USB-Datenkabel, einen Computer mit Chrome, Edge oder Opera, um MeshCore auf das Board zu bringen, und die App auf deinem Telefon oder Laptop. [Erste Schritte](/get-started/) führt dich in 6 Schritten von der Packung zu deiner ersten Nachricht.
 
 Einen eigenen Repeater brauchst du nicht. Wo das Mesh dich schon erreicht, bringt ein weiterer Repeater mehr Verkehr und keine Abdeckung. Stell nur dort einen auf, wo Abdeckung fehlt: Die Abdeckungskarten zeigen keinen Repeater in deiner Nähe, oder deine lokale Gruppe sagt, dass das Gebiet einen braucht.
 

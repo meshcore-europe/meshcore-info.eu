@@ -5,20 +5,20 @@ description: 'Antwoorden op veelgestelde MeshCore-vragen over firmware: hoe je f
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '3496ee95'
+  source_hash: '2f41d9cb'
   seeded: '2026-12-28'
   fields: {title: 'a38c999e', lead: '5f040e4e', description: '87e8a250'}
-  sections: ['bf132b25', '6b104677', 'f7402943', '46d2f3f2', '18f1e783', 'dd5affc0', '4f75ccb7', 'c78b8c95', 'b1c2f539', 'c5748d7b', '8e56a6b6', '4cae540b', 'aeb62332', '0723ae7d']
-  blocks: ['bf132b25', 'f7de719c', '23bd128e', 'e44168d9', 'c89d3ec3', '1012efc0', '7311b27e', 'ee76df20', 'e284fb28', '9aef0a2b', '5835a483', '6c48c4da', 'a29245d5', '81292238', 'b994db7a', '14c26101', 'dadc38c3', 'bb19a188', '658ebbc6', '89ecc8e6', 'c1136e86', 'f3dadd46', '0f72f8da', '2ca60e60', 'c1136e86', '678bb7ba', 'd787feed', 'cdc8cc4e', '16e4542d', '897e07db', 'b19f4d81', 'a65c7061', '16e4542d', 'b30f9ed2', '0b9480bd', '6ab5f5f6', 'db403dbc', '9e9b264e', '0bf893f1', '7d799906', '131387d5', '41ae0bb4', 'd43534f5', 'f5c73859', '6e7045c8', 'd9bff652', 'b07df57e', 'fc8a2f01', '77189e15', '75cbcf48', 'd804157e', 'e84dd1a8', '143703b9', '8302b759']
+  sections: ['bf132b25', 'cbca6556', 'f7402943', '46d2f3f2', 'fdab5747', 'dd5affc0', '4f75ccb7', 'c78b8c95', 'f8726404', 'c5748d7b', '8e56a6b6', '4cae540b', 'aeb62332', 'eba61fa0']
+  blocks: ['bf132b25', 'f7de719c', 'faf0aa60', '977c106a', 'c89d3ec3', '1012efc0', '7311b27e', 'ee76df20', 'e284fb28', '9aef0a2b', '5835a483', '6c48c4da', 'a29245d5', '81292238', 'b994db7a', '74f148db', 'dadc38c3', 'bb19a188', '658ebbc6', '89ecc8e6', 'c1136e86', 'f3dadd46', '0f72f8da', '2ca60e60', 'c1136e86', '678bb7ba', 'd787feed', 'cdc8cc4e', '16e4542d', '897e07db', 'fb3846b5', 'a65c7061', '16e4542d', 'b30f9ed2', '0b9480bd', '6ab5f5f6', 'db403dbc', '9e9b264e', '0bf893f1', '7d799906', '131387d5', '41ae0bb4', 'd43534f5', 'f5c73859', '6e7045c8', 'd9bff652', 'b07df57e', 'fc8a2f01', '77189e15', '75cbcf48', 'd804157e', '0524b129', '143703b9', '8302b759']
 ---
 
 Deze pagina volgt MeshCore-firmware 1.19.0 en de flasher op deze site.
 
 ## Hoe flash ik, en is er een handleiding? {#how-to-flash}
 
-Flashen is de firmware op het board zetten. Sluit het board met een USB-datakabel aan op je computer en open de flasher op deze site in Chrome, Edge of Opera. Kies je board en de rol, kies bij een nieuw board Nieuwe installatie en druk op Verbind en flash. Bij sommige boards kopieer je in plaats daarvan een bestand naar het board. De pagina laat dan zien hoe dat gaat.
+Flashen is de firmware op het board zetten. Sluit het board met een USB-datakabel aan op je computer en open de [flasher](/firmware/flasher/) op deze site in Chrome, Edge of Opera. Kies je board en de rol, kies bij een nieuw board Nieuwe installatie en druk op Verbind en flash. Bij sommige boards kopieer je in plaats daarvan een bestand naar het board. De pagina laat dan zien hoe dat gaat.
 
-Aan de slag neemt je hier stap voor stap doorheen. Flashen is daar stap 2 van 6, op weg van de doos naar je eerste bericht.
+[Aan de slag](/get-started/) neemt je hier stap voor stap doorheen. Flashen is daar stap 2 van 6, op weg van de doos naar je eerste bericht.
 
 Lees meer: [zet MeshCore erop](/get-started/#flash).
 
@@ -42,7 +42,7 @@ Lees meer: [de webflasher werkt niet](/support/flasher/).
 
 Boards met een nRF52-chip, zoals RAK en de Seeed T1000-E, krijgen nieuwe firmware in DFU-modus. Druk op flasher.meshcore.io eerst op Enter DFU mode en flash daarna.
 
-In DFU-modus ziet je computer het board als een schijf. Je kunt het UF2-bestand uit de flasher op deze site ook zelf naar die schijf kopiëren.
+In DFU-modus ziet je computer het board als een schijf. Je kunt het UF2-bestand uit de [flasher](/firmware/flasher/) op deze site ook zelf naar die schijf kopiëren.
 
 Lees meer: [zet een nRF52-board in DFU-modus](/support/flasher/#dfu).
 
@@ -72,7 +72,7 @@ Lees meer: [draadloos updaten](/repeater-guide/#update).
 
 ## Kan ik flashen zonder computer, vanaf mijn telefoon? {#flash-from-phone}
 
-Voor de flasher op deze site heb je een computer nodig met Chrome, Edge of Opera. De eerste installatie van een board doe je daar, via een USB-kabel.
+Voor de [flasher](/firmware/flasher/) op deze site heb je een computer nodig met Chrome, Edge of Opera. De eerste installatie van een board doe je daar, via een USB-kabel.
 
 Een update kan wel vanaf je telefoon. Een repeater op een nRF52-board krijgt zijn update via Bluetooth, met de app nRF Device Firmware Update op je telefoon, nadat je `start ota` hebt gegeven. Een repeater op een ESP32-board update je vanuit de browser van je telefoon, via het wifi-netwerk van de repeater zelf.
 
@@ -114,7 +114,7 @@ Lees meer: [waar de firmware vandaan komt](/firmware/#source).
 
 ## Wanneer komt de volgende versie, en wat is er veranderd? {#next-version}
 
-In de changelog op deze site staat elke MeshCore-release, met de nieuwste bovenaan. Bij elke release lees je in gewone woorden wat er verandert voor een companion, een repeater of een room server, en of jouw node hem nodig heeft.
+In de [changelog](/firmware/changelog/) op deze site staat elke MeshCore-release, met de nieuwste bovenaan. Bij elke release lees je in gewone woorden wat er verandert voor een companion, een repeater of een room server, en of jouw node hem nodig heeft.
 
 Wanneer de volgende release komt, is hier niet bekend. Een nieuwe release staat in de changelog en in de flasher zodra de ontwikkelaars van MeshCore hem publiceren.
 

@@ -5,11 +5,11 @@ description: 'Veelgestelde vragen over de MeshCore-mesh om je heen: dekking en m
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'f0bf5f97'
+  source_hash: 'ca58eb12'
   seeded: '2026-12-28'
   fields: {title: '9345e0f9', lead: '8467e656', description: '73ce1e16'}
-  sections: ['83a99ea7', '02b13651', '6f1b74c9', '24a5550d', '7122336a', '039e7558', '88ad3ff8', '115a0d3a', 'e82f1c2e', 'efeee8e6']
-  blocks: ['83a99ea7', 'b2c9b4f9', '8777c9a8', '1c71a768', 'f7652cf5', 'a93b9822', 'c18e6c36', 'ec43ea66', '93510fbd', 'c1544a34', '83f2b84e', '8d9285ee', '8f37f7e4', 'ce469e93', '2bddafaa', '5f62b588', '442d655e', '31a67e0d', 'd66319c3', '1b3a97e8', 'e2dd5cea', '2b10b6b1', 'f52525ce', '008732d7', 'a223a860', 'e6b9eb65', '8de7a3c9', 'd5eb1b15', 'ee723c40', 'b2213e08', '312386e6', '82e5b59a', '7043c807', '01f11977', '8d3ebc92', 'd4ff8105', '725c54df', 'e4479cf8', 'c3dfa08a']
+  sections: ['83a99ea7', '02b13651', '6f1b74c9', '6ac5611f', '8a5c0a05', 'c2a5d9b3', 'ab42c239', '47ebec06', 'e82f1c2e', 'efeee8e6']
+  blocks: ['83a99ea7', 'b2c9b4f9', '8777c9a8', '1c71a768', 'f7652cf5', 'a93b9822', 'c18e6c36', 'ec43ea66', '93510fbd', 'c1544a34', '83f2b84e', '8d9285ee', '7bb69d9e', 'ce469e93', '2bddafaa', '5f62b588', '85e92957', '72791f3c', 'd66319c3', '1b3a97e8', '9335d1dd', '2b10b6b1', 'f52525ce', '008732d7', 'a223a860', '2b27584a', '8de7a3c9', 'd5eb1b15', '45c6b872', 'b2213e08', '312386e6', '82e5b59a', '7043c807', '01f11977', '8d3ebc92', 'd4ff8105', '725c54df', 'e4479cf8', 'c3dfa08a']
 ---
 
 Deze pagina volgt MeshCore-firmware 1.19.0.
@@ -36,7 +36,7 @@ Lees meer: [van wie is een repeater](/support/reach-repeater/#owner).
 
 ## Waar staat een handleiding voor beginners? {#beginners-guide}
 
-Met Aan de slag ga je in 6 stappen van een nieuw board naar je eerste bericht. Je kiest een board, zet MeshCore erop en installeert de app. Daarna koppel je je node, stel je de preset en de regio van je gebied in, en zeg je hallo.
+Met [Aan de slag](/get-started/) ga je in 6 stappen van een nieuw board naar je eerste bericht. Je kiest een board, zet MeshCore erop en installeert de app. Daarna koppel je je node, stel je de preset en de regio van je gebied in, en zeg je hallo.
 
 Lukt een stap niet, dan staat in het laatste deel van die pagina wat je kunt nakijken.
 
@@ -44,15 +44,15 @@ Lees meer: [aan de slag](/get-started/).
 
 ## Waar stel ik mijn vraag? {#where-to-ask}
 
-Stel je vraag in je lokale groep. Daar kennen ze de radio-instellingen van je gebied, en ze weten waar de repeaters staan en welke kanalen actief zijn. Je krijgt bovendien antwoord in je eigen taal. Op de pagina Lokale groepen vind je de groepen per land, met hun chats en forums.
+Stel je vraag in je lokale groep. Daar kennen ze de radio-instellingen van je gebied, en ze weten waar de repeaters staan en welke kanalen actief zijn. Je krijgt bovendien antwoord in je eigen taal. Op de pagina [Lokale groepen](/community/) vind je de groepen per land, met hun chats en forums.
 
-Speelt je vraag over de grens, of heeft je gebied nog geen groep? Stel hem dan op de Discord van deze site. Kijk wel eerst bij Hulp, want misschien staat je vraag daar al met het antwoord erbij.
+Speelt je vraag over de grens, of heeft je gebied nog geen groep? Stel hem dan op de Discord van deze site. Kijk wel eerst bij [Hulp](/support/), want misschien staat je vraag daar al met het antwoord erbij.
 
 Lees meer: [lokale groepen](/community/).
 
 ## Is er een bijeenkomst bij mij in de buurt? {#meeting-near-me}
 
-Op de pagina Bijeenkomsten staan de komende bijeenkomsten van lokale groepen in heel Europa, met de eerstvolgende bovenaan. Sommige zijn op locatie, andere online of in een kanaal. Iedereen kan meedoen.
+Op de pagina [Bijeenkomsten](/meetings/) staan de komende bijeenkomsten van lokale groepen in heel Europa, met de eerstvolgende bovenaan. Sommige zijn op locatie, andere online of in een kanaal. Iedereen kan meedoen.
 
 De pagina heeft een agendafeed voor heel Europa, voor je land of voor 1 groep. Die kun je aan je eigen agenda toevoegen. Elke tijd die je ziet, is de lokale tijd van de bijeenkomst. Staat er niets bij jou in de buurt? Vraag dan in je lokale groep wanneer ze weer bij elkaar komen.
 
@@ -62,13 +62,13 @@ Lees meer: [bijeenkomsten](/meetings/).
 
 De mesh houdt zelf niets bij. Een bericht gaat van node naar node en daarna is het weg. Wat je op kaarten en in cijfers ziet, komt van observers. Een observer is een node die ook via internet doorgeeft wat hij hoort.
 
-Op de pagina Het netwerk staan live cijfers van de mesh in Europa, gemaakt van wat observers doorgeven. Die cijfers tellen alleen wat observers hebben gehoord, dus de echte mesh is groter. Elke nieuwe observer laat er weer een stukje meer van zien.
+Op de pagina [Het netwerk](/network/) staan live cijfers van de mesh in Europa, gemaakt van wat observers doorgeven. Die cijfers tellen alleen wat observers hebben gehoord, dus de echte mesh is groter. Elke nieuwe observer laat er weer een stukje meer van zien.
 
 Lees meer: [het netwerk](/network/).
 
 ## Welke projecten bouwen op MeshCore? {#projects-on-meshcore}
 
-Community's bouwen van alles op MeshCore: apps, analyzers, bridges naar MQTT en Home Assistant, bibliotheken, firmware-forks en hardware-ontwerpen. Op de pagina Projecten staat een selectie, elk met een link naar de code of de site.
+Community's bouwen van alles op MeshCore: apps, analyzers, bridges naar MQTT en Home Assistant, bibliotheken, firmware-forks en hardware-ontwerpen. Op de pagina [Projecten](/projects/) staat een selectie, elk met een link naar de code of de site.
 
 Elk project is van zijn eigen makers. De documentatie en de ondersteuning vind je dus op de pagina van het project zelf. Een firmware-fork is een aangepaste kopie van MeshCore en kan zich anders gedragen dan de officiële firmware.
 

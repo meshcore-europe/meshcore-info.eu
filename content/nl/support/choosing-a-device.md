@@ -5,11 +5,11 @@ description: 'Antwoorden op veelgestelde MeshCore-vragen over apparaten: welk bo
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '5351d421'
+  source_hash: '7489e0a8'
   seeded: '2026-12-28'
   fields: {title: '10a8f8d6', lead: '2383aee6', description: 'd65b98b7'}
-  sections: ['83a99ea7', 'a3a430d0', '1c20e2b7', 'd7a26285', 'd88c3cc8', '2ecede45', '32d2ad60', '7d727eb4', '13d6558e', '03f3b0f5']
-  blocks: ['83a99ea7', 'df713b21', '1920e86f', '6248b441', 'cef77653', '345f4b62', 'de512ac7', '4cc8bf89', '12386d2a', '345f4b62', '70b92692', 'ae8c9c3f', '648c7f27', '782084f6', '0064ccfa', '03cdb1d0', '868ad1f0', '1aacf1d8', 'b5ecf1e0', '218d97f6', 'df2eae84', '08086b47', 'f2d5e44b', '6f6804de', 'e8e3d5c3', 'fcb2b726', 'f2d5e44b', '7682d1b7', '998d4043', '5e07bcd9', '2bddafaa', '1e2b00a9', '2c7aded5', 'b36c7bcd', '4400de51', '2ba50a07', 'e2e5dcb4', '07bfbf8d', '1eec81ae', 'd6a90170']
+  sections: ['83a99ea7', 'a3a430d0', '1c20e2b7', 'd7a26285', '0466ba89', '2ecede45', '32d2ad60', '923fae94', '13d6558e', '03f3b0f5']
+  blocks: ['83a99ea7', 'df713b21', '1920e86f', '6248b441', 'cef77653', '345f4b62', 'de512ac7', '4cc8bf89', '12386d2a', '345f4b62', '70b92692', 'ae8c9c3f', '648c7f27', '782084f6', '0064ccfa', '03cdb1d0', '846c5ab3', '1aacf1d8', 'b5ecf1e0', '218d97f6', 'df2eae84', '08086b47', 'f2d5e44b', '6f6804de', 'e8e3d5c3', 'fcb2b726', 'f2d5e44b', '7682d1b7', 'e438d2f2', '5e07bcd9', '2bddafaa', '1e2b00a9', '2c7aded5', 'b36c7bcd', '4400de51', '2ba50a07', 'e2e5dcb4', '07bfbf8d', '1eec81ae', 'd6a90170']
 ---
 
 Deze pagina volgt MeshCore-firmware 1.19.0.
@@ -44,7 +44,7 @@ Lees meer: [hardware voor een repeater](/repeater-guide/#hardware).
 
 Eén LoRa-radio komt in een stad een paar kilometer ver, en vanaf een heuvel of een dak veel verder. Het hangt af van de hoogte, de gebouwen eromheen en je antenne. Met een kleine radio binnenshuis kan het zijn dat je niemand bereikt, terwijl een repeater op een dak kilometers haalt.
 
-Wat er in de praktijk gebeurt, zie je aan de observers van de MeshCore Analyzer. Op 25 december 2026 was meer dan de helft van de verbindingen tussen 2 nodes korter dan 20 km, en 9 op de 10 waren korter dan 100 km. Via repeaters bereik je je stad en je regio, en soms het buurland.
+Wat er in de praktijk gebeurt, zie je aan de observers van de MeshCore Analyzer, en bij [Nodes en verbindingen](https://meshcore-analyzer.eu/#links) op meshcore-analyzer.eu staat het op een kaart. Op 25 december 2026 was meer dan de helft van de verbindingen tussen 2 nodes korter dan 20 km, en 9 op de 10 waren korter dan 100 km. Via repeaters bereik je je stad en je regio, en soms het buurland.
 
 Lees meer: [hoe ver een bericht komt](/about/#reach).
 
@@ -68,7 +68,7 @@ Lees meer: [op welke boards de firmware draait](/firmware/#boards).
 
 ## Wat heb ik nodig om te beginnen, en heb ik een eigen repeater nodig? {#what-do-i-need}
 
-Je hebt 1 board nodig, een USB-datakabel, een computer met Chrome, Edge of Opera om MeshCore op het board te zetten, en de app op je telefoon of laptop. Met Aan de slag ga je in 6 stappen van de doos naar je eerste bericht.
+Je hebt 1 board nodig, een USB-datakabel, een computer met Chrome, Edge of Opera om MeshCore op het board te zetten, en de app op je telefoon of laptop. Met [Aan de slag](/get-started/) ga je in 6 stappen van de doos naar je eerste bericht.
 
 Een eigen repeater heb je niet nodig. Op plekken waar de mesh al komt, zorgt een extra repeater voor meer verkeer en niet voor meer dekking. Zet er dus alleen een neer waar nog geen dekking is. Dat is zo als de dekkingskaarten geen repeater bij jou in de buurt laten zien, of als je lokale groep zegt dat het gebied er een kan gebruiken.
 

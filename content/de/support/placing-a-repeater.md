@@ -5,11 +5,11 @@ description: 'Häufige Fragen zum Aufstellen eines MeshCore-Repeaters: Ist dein 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '914b678b'
+  source_hash: '64003807'
   seeded: '2026-12-28'
   fields: {title: '6ce5c0a9', lead: 'dabffe91', description: 'f7753529'}
-  sections: ['83a99ea7', '03384762', '7d917582', 'b1612dbf', '95903c5f', '07a8e569', 'd4cf9664', 'c3179336', '4f689c91', '3318ff4d', 'c30b600f', 'f4510985', 'e13fce47']
-  blocks: ['83a99ea7', 'baed9485', '2d7ca0cd', '869df86f', '2463002c', 'd5fa69d4', '1146e66b', 'cc1fa03b', 'bf78bfa0', '7ff26d64', 'd5fa69d4', 'fa33ec43', 'f9c5eeb3', '0ccfb4c1', '030679f3', '08a004e1', 'ec891a5c', 'a4d66c1a', 'b9b484f7', '5020ebfa', '43a5bb24', '5ad10e5c', 'c6c21fb0', '1e3e7859', '135171e2', '72cee0d6', '2494abed', 'b96d0c47', '5faa7f7b', '1b5abffb', '0d9f0ad1', 'a25d312a', '8266dafc', 'ae9eb363', '40945e30', '3cf2c22d', 'dd7dcf2c', '6c548025', 'e26bcc43', 'cc98813c', '70ae3713', 'd92283c4', '42ac6bee', '1a28b511', 'd3c3749c', '70ae3713', '0e7b74f6', 'c60c0dab', 'bbb03692', 'df8edc77', '6ad1a84c', '8352036b', '3809eb46', '9e291514']
+  sections: ['83a99ea7', 'c1196755', '7d917582', 'b1612dbf', '95903c5f', '07a8e569', 'd4cf9664', 'c3179336', '4f689c91', '3318ff4d', 'c30b600f', '46c59723', 'e13fce47']
+  blocks: ['83a99ea7', 'baed9485', '2d7ca0cd', '869df86f', '456c9f7b', 'd5fa69d4', '1146e66b', 'cc1fa03b', 'bf78bfa0', '7ff26d64', 'd5fa69d4', 'fa33ec43', 'f9c5eeb3', '0ccfb4c1', '030679f3', '08a004e1', 'ec891a5c', 'a4d66c1a', 'b9b484f7', '5020ebfa', '43a5bb24', '5ad10e5c', 'c6c21fb0', '1e3e7859', '135171e2', '72cee0d6', '2494abed', 'b96d0c47', '5faa7f7b', '1b5abffb', '0d9f0ad1', 'a25d312a', '8266dafc', 'ae9eb363', '40945e30', '3cf2c22d', 'dd7dcf2c', '6c548025', 'e26bcc43', 'cc98813c', '70ae3713', 'd92283c4', '42ac6bee', '1a28b511', 'd3c3749c', '70ae3713', '0e7b74f6', '68ee171c', 'bbb03692', 'df8edc77', '6ad1a84c', '8352036b', '3809eb46', '9e291514']
 ---
 
 Diese Seite folgt der MeshCore-Firmware 1.19.0.
@@ -20,7 +20,7 @@ Höhe schlägt Leistung. Ein Repeater braucht freie Sicht: Ein Dach, ein Mast od
 
 Frag dich dann, ob der Standort einen braucht. Wo das Mesh dich schon erreicht, bringt 1 weiterer Repeater mehr Verkehr und keine Abdeckung. Ein zweiter Repeater neben dem ersten lässt keine zusätzliche Nachricht durch, denn beide senden jede Nachricht noch einmal.
 
-Teste es mit einem Companion am Standort. Discover nearby nodes in der App zeigt, welche Repeater dich hören. Ein Repeater ist dort sinnvoll, wo eine Karte keinen zeigt, oder nur solche, die dein Companion nicht erreicht.
+Teste es mit einem Companion am Standort. Discover nearby nodes in der App zeigt, welche Repeater dich hören. Ein Repeater ist dort sinnvoll, wo eine [Abdeckungskarte](/map/) keinen zeigt, oder nur solche, die dein Companion nicht erreicht.
 
 Mehr dazu: [Standort wählen](/repeater-guide/#site).
 
@@ -106,7 +106,7 @@ Mehr dazu: [Montage](/guides/antenna/#mounting).
 
 ## Wie bekomme ich die Erlaubnis für einen hohen Standort, und gibt es einen Musterbrief? {#permission-for-a-spot}
 
-Frag den Eigentümer des Gebäudes, und bring etwas zum Lesen mit. Die Seite Ein Repeater auf deinem Gebäude ist für den Eigentümer geschrieben. Dort steht, was aufgehängt wird, was es vom Gebäude verlangt, wie stark das Funksignal ist und was schiefgehen kann.
+Frag den Eigentümer des Gebäudes, und bring etwas zum Lesen mit. Die Seite [Ein Repeater auf deinem Gebäude](/guides/host-a-repeater/) ist für den Eigentümer geschrieben. Dort steht, was aufgehängt wird, was es vom Gebäude verlangt, wie stark das Funksignal ist und was schiefgehen kann.
 
 Auf derselben Seite steht eine Beispielvereinbarung für die 2 Parteien, dich und den Eigentümer. Sie regelt, wer vorbeikommen darf, wer für Schäden zahlt und wie der Repeater wieder abkommt. Kopiere sie, fülle sie aus und unterschreibe 2 Exemplare. Sie ist ein Beispiel und keine Rechtsberatung.
 

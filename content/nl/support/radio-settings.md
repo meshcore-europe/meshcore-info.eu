@@ -5,18 +5,18 @@ description: 'Veelgestelde vragen over de radio-instellingen van MeshCore: welke
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '5b98d966'
+  source_hash: '63cf06d1'
   seeded: '2026-12-28'
   fields: {title: 'a8c7904c', lead: '212114a9', description: '5ba1cf95'}
-  sections: ['83a99ea7', '72f24f8f', '842654e6', 'a23f8a3e', 'dec70fa1', '1f7c4e64', '1c391449', '14196182', '5652fd71', 'fafdda53', 'de9ad7b3', 'f535baef', 'b13bfdc4', '4590fbab']
-  blocks: ['83a99ea7', '4b024d86', '10323225', '9a073628', '4400de51', '1d195d55', '62574e98', '9720052e', 'ad89f583', 'b2b79153', 'ac49f718', 'e9b86680', '0177170c', '63a1bd9b', '42ca2b7c', '60188d58', '0177170c', '05ec54cc', 'a468d204', '12560691', '54a50d4a', '0177170c', 'b97235ab', 'a9c7bb30', '03f3806c', '673da7f9', '6f292151', '678c1fee', '80a52534', '9928c657', 'abcb6a4d', 'aa1db617', '86a9e13c', '276afd18', 'd1853a2a', '5475b40c', '60463856', '663fe124', '045ef9c4', '68922a48', '46016ae9', '9cd26bd2', 'e89ae7d1', '82ac9fbc', 'c4f35fc1', 'e79a956f', '89c3b650', 'aea4caa1', '6a11ea46', 'cecbdbf2', '35b46cab', '89c7ad55', '6c9c6138', '085c136e', '5d6d88e8', 'd08eb87b', 'ed67eb96', '54e54282', '11299755', 'd08eb87b']
+  sections: ['83a99ea7', 'ce96bc7c', 'edfaf17a', 'a23f8a3e', 'dec70fa1', 'c2079ac2', '1c391449', 'ec7581ed', '5652fd71', 'fafdda53', 'de9ad7b3', 'f535baef', 'b13bfdc4', '4590fbab']
+  blocks: ['83a99ea7', '4b024d86', '32b08b2c', '9a073628', '4400de51', '1d195d55', 'a5f2f1f5', '9720052e', 'ad89f583', 'b2b79153', 'ac49f718', 'e9b86680', '0177170c', '63a1bd9b', '42ca2b7c', '60188d58', '0177170c', '05ec54cc', 'a468d204', '296c2916', '54a50d4a', '0177170c', 'b97235ab', 'a9c7bb30', '03f3806c', '673da7f9', '6f292151', '678c1fee', '80a52534', '9928c657', '59120be7', 'aa1db617', '86a9e13c', '276afd18', 'd1853a2a', '5475b40c', '60463856', '663fe124', '045ef9c4', '68922a48', '46016ae9', '9cd26bd2', 'e89ae7d1', '82ac9fbc', 'c4f35fc1', 'e79a956f', '89c3b650', 'aea4caa1', '6a11ea46', 'cecbdbf2', '35b46cab', '89c7ad55', '6c9c6138', '085c136e', '5d6d88e8', 'd08eb87b', 'ed67eb96', '54e54282', '11299755', 'd08eb87b']
 ---
 
 Deze pagina volgt MeshCore-firmware 1.19.0.
 
 ## Welke radio-instellingen gelden hier, of waar ik naartoe reis? {#which-settings}
 
-Elk gebied kiest zijn eigen radiopreset: een frequentie, een bandbreedte, een spreading factor en een coding rate. Bij Aanbevolen instellingen vind je de preset per land en per gebied, met de regio erbij als het gebied er een gebruikt. Staat je land er niet tussen, gebruik dan EU/UK (Narrow).
+Elk gebied kiest zijn eigen radiopreset: een frequentie, een bandbreedte, een spreading factor en een coding rate. Bij [Aanbevolen instellingen](/guides/settings/) vind je de preset per land en per gebied, met de regio erbij als het gebied er een gebruikt. Bij [Radio-instellingen en regio's](https://meshcore-analyzer.eu/#radio-settings) op meshcore-analyzer.eu zie je op een kaart wat de repeaters rond een plek gebruiken. Staat je land er niet tussen, gebruik dan EU/UK (Narrow).
 
 Ben je op reis, stel dan de preset in van het gebied waar je bent. Je node hoort alleen nodes met dezelfde frequentie, bandbreedte en spreading factor. Zet thuis je eigen preset weer terug.
 
@@ -24,7 +24,7 @@ Lees meer: [aanbevolen instellingen](/guides/settings/).
 
 ## Wat stel ik in na het flashen, en is er een checklist? {#after-flashing}
 
-Op een companion stel je 2 dingen in: de preset van je gebied, en de regio als het gebied er een gebruikt. Waar je dat doet, zie je in stap 5 van Aan de slag.
+Op een companion stel je 2 dingen in: de preset van je gebied, en de regio als het gebied er een gebruikt. Waar je dat doet, zie je in stap 5 van [Aan de slag](/get-started/).
 
 Bij een repeater komt er meer kijken: een nieuw admin-wachtwoord, een naam, de preset, de duty cycle op 10% en zijn positie. In de checklist voor je repeater staat elke controle, met het commando waarmee je hem nakijkt. Loop hem door terwijl de repeater nog op je bureau ligt, want op een dak kom je er lastig bij.
 
@@ -50,7 +50,7 @@ Lees meer: [snellere preset of minder verkeer?](/guides/settings/#faster)
 
 Op je companion kies je de nieuwe preset in de radio-instellingen van de app. Staat hij niet in de lijst, typ de 4 waarden dan zelf in.
 
-Op een repeater typ je `set radio <freq>,<bw>,<sf>,<cr>` met de waarden van de nieuwe preset, en daarna `reboot`. De waarden vind je bij Aanbevolen instellingen. Beide commando's kun je als admin ook via de mesh sturen.
+Op een repeater typ je `set radio <freq>,<bw>,<sf>,<cr>` met de waarden van de nieuwe preset, en daarna `reboot`. De waarden vind je bij [Aanbevolen instellingen](/guides/settings/). Beide commando's kun je als admin ook via de mesh sturen.
 
 Zet eerst de repeater om en daarna pas je companion. Zit de repeater eenmaal op de nieuwe preset, dan kun je hem met een companion op de oude preset niet meer bereiken.
 
@@ -72,7 +72,7 @@ De grootte van de path hash bepaalt hoeveel bytes van de prefix van elke repeate
 
 Ze werken door elkaar: een repeater met firmware 1.14 of nieuwer geeft elke grootte door. Firmware 1.13 en ouder gooit een bericht met 2 of 3 bytes weg.
 
-Stel in wat je gebied gebruikt. Bij Aanbevolen instellingen staat het per gebied, en sommige presets in de app zetten het voor je op 2 bytes. Een bericht kan langs hoogstens 64 repeaters met 1 byte, 32 met 2 en 21 met 3.
+Stel in wat je gebied gebruikt. Bij [Aanbevolen instellingen](/guides/settings/) staat het per gebied, en sommige presets in de app zetten het voor je op 2 bytes. Een bericht kan langs hoogstens 64 repeaters met 1 byte, 32 met 2 en 21 met 3.
 
 Lees meer: [grootte van de path hash](/guides/settings/#path-hash).
 

@@ -5,11 +5,11 @@ description: 'Häufige Fragen zum MeshCore-Mesh um dich herum: Abdeckung und Leu
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'f0bf5f97'
+  source_hash: 'ca58eb12'
   seeded: '2026-12-28'
   fields: {title: '9345e0f9', lead: '8467e656', description: '73ce1e16'}
-  sections: ['83a99ea7', '02b13651', '6f1b74c9', '24a5550d', '7122336a', '039e7558', '88ad3ff8', '115a0d3a', 'e82f1c2e', 'efeee8e6']
-  blocks: ['83a99ea7', 'b2c9b4f9', '8777c9a8', '1c71a768', 'f7652cf5', 'a93b9822', 'c18e6c36', 'ec43ea66', '93510fbd', 'c1544a34', '83f2b84e', '8d9285ee', '8f37f7e4', 'ce469e93', '2bddafaa', '5f62b588', '442d655e', '31a67e0d', 'd66319c3', '1b3a97e8', 'e2dd5cea', '2b10b6b1', 'f52525ce', '008732d7', 'a223a860', 'e6b9eb65', '8de7a3c9', 'd5eb1b15', 'ee723c40', 'b2213e08', '312386e6', '82e5b59a', '7043c807', '01f11977', '8d3ebc92', 'd4ff8105', '725c54df', 'e4479cf8', 'c3dfa08a']
+  sections: ['83a99ea7', '02b13651', '6f1b74c9', '6ac5611f', '8a5c0a05', 'c2a5d9b3', 'ab42c239', '47ebec06', 'e82f1c2e', 'efeee8e6']
+  blocks: ['83a99ea7', 'b2c9b4f9', '8777c9a8', '1c71a768', 'f7652cf5', 'a93b9822', 'c18e6c36', 'ec43ea66', '93510fbd', 'c1544a34', '83f2b84e', '8d9285ee', '7bb69d9e', 'ce469e93', '2bddafaa', '5f62b588', '85e92957', '72791f3c', 'd66319c3', '1b3a97e8', '9335d1dd', '2b10b6b1', 'f52525ce', '008732d7', 'a223a860', '2b27584a', '8de7a3c9', 'd5eb1b15', '45c6b872', 'b2213e08', '312386e6', '82e5b59a', '7043c807', '01f11977', '8d3ebc92', 'd4ff8105', '725c54df', 'e4479cf8', 'c3dfa08a']
 ---
 
 Diese Seite folgt der MeshCore-Firmware 1.19.0.
@@ -36,7 +36,7 @@ Mehr dazu: [wem ein Repeater gehört](/support/reach-repeater/#owner).
 
 ## Wo gibt es eine Anleitung für Einsteiger? {#beginners-guide}
 
-Erste Schritte führt dich in 6 Schritten von einem neuen Board zu deiner ersten Nachricht. Du wählst ein Board, spielst MeshCore auf und installierst die App. Dann koppelst du deinen Knoten, stellst Preset und Region deines Gebiets ein und sagst Hallo.
+[Erste Schritte](/get-started/) führt dich in 6 Schritten von einem neuen Board zu deiner ersten Nachricht. Du wählst ein Board, spielst MeshCore auf und installierst die App. Dann koppelst du deinen Knoten, stellst Preset und Region deines Gebiets ein und sagst Hallo.
 
 Im letzten Teil dieser Seite steht, was du prüfst, wenn ein Schritt nicht klappt.
 
@@ -44,15 +44,15 @@ Mehr dazu: [Erste Schritte](/get-started/).
 
 ## Wo stelle ich meine Frage? {#where-to-ask}
 
-Frag deine lokale Gruppe. Sie kennt die Funkeinstellungen deines Gebiets, weiß, wo die Repeater stehen und welche Kanäle aktiv sind. Und sie antwortet in deiner eigenen Sprache. Die Seite Lokale Gruppen listet die Gruppen je Land, mit ihren Chats und Foren.
+Frag deine lokale Gruppe. Sie kennt die Funkeinstellungen deines Gebiets, weiß, wo die Repeater stehen und welche Kanäle aktiv sind. Und sie antwortet in deiner eigenen Sprache. Die Seite [Lokale Gruppen](/community/) listet die Gruppen je Land, mit ihren Chats und Foren.
 
-Geht deine Frage über eine Grenze, oder hat dein Gebiet noch keine Gruppe? Frag auf dem Discord dieser Website. Schau zuerst in die Hilfe: Vielleicht steht deine Frage dort mit Antwort.
+Geht deine Frage über eine Grenze, oder hat dein Gebiet noch keine Gruppe? Frag auf dem Discord dieser Website. Schau zuerst in die [Hilfe](/support/): Vielleicht steht deine Frage dort mit Antwort.
 
 Mehr dazu: [lokale Gruppen](/community/).
 
 ## Gibt es ein Treffen in meiner Nähe? {#meeting-near-me}
 
-Die Seite Treffen listet die nächsten Treffen lokaler Gruppen in ganz Europa, das früheste zuerst. Manche sind vor Ort, manche online und manche in einem Kanal. Jeder kann mitmachen.
+Die Seite [Treffen](/meetings/) listet die nächsten Treffen lokaler Gruppen in ganz Europa, das früheste zuerst. Manche sind vor Ort, manche online und manche in einem Kanal. Jeder kann mitmachen.
 
 Die Seite hat einen Kalender-Feed für Europa, für dein Land oder für 1 Gruppe. Füge ihn deinem eigenen Kalender hinzu. Jede Uhrzeit ist die Ortszeit des Treffens. Nichts in deiner Nähe? Frag deine lokale Gruppe, wann sie sich das nächste Mal trifft.
 
@@ -62,13 +62,13 @@ Mehr dazu: [Treffen](/meetings/).
 
 Das Mesh führt kein Buch über sich selbst: Eine Nachricht geht von Knoten zu Knoten und ist weg. Was du auf Karten und in Zahlen siehst, kommt von Observern. Ein Observer ist ein Knoten, der außerdem über das Internet meldet, was er hört.
 
-Die Seite Das Netz zeigt Live-Zahlen des Mesh in Europa, aus diesen Meldungen. Sie zählen, was Observer gehört haben, das echte Mesh ist also größer. Jeder neue Observer zeigt ein Stück mehr davon.
+Die Seite [Das Netz](/network/) zeigt Live-Zahlen des Mesh in Europa, aus diesen Meldungen. Sie zählen, was Observer gehört haben, das echte Mesh ist also größer. Jeder neue Observer zeigt ein Stück mehr davon.
 
 Mehr dazu: [das Netz](/network/).
 
 ## Welche Projekte bauen auf MeshCore auf? {#projects-on-meshcore}
 
-Communitys bauen Apps, Analyzer, Bridges zu MQTT und Home Assistant, Bibliotheken, Firmware-Forks und Hardware-Entwürfe. Die Seite Projekte listet eine Auswahl, jedes mit einem Link zum Code oder zur Website.
+Communitys bauen Apps, Analyzer, Bridges zu MQTT und Home Assistant, Bibliotheken, Firmware-Forks und Hardware-Entwürfe. Die Seite [Projekte](/projects/) listet eine Auswahl, jedes mit einem Link zum Code oder zur Website.
 
 Jedes Projekt kommt von seinen eigenen Machern, die Dokumentation und der Support stehen also auf der Seite des Projekts selbst. Ein Firmware-Fork ist eine veränderte Kopie von MeshCore und kann sich anders verhalten als die offizielle Firmware.
 

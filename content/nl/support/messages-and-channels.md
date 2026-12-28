@@ -5,11 +5,11 @@ description: 'Antwoorden op veelgestelde MeshCore-vragen over berichten en kanal
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'bbf9865d'
+  source_hash: '55ed8703'
   seeded: '2026-12-28'
   fields: {title: '17713bc3', lead: '58a83197', description: 'b1bbc9ac'}
-  sections: ['587fe5be', 'dda69a94', '659cabf4', 'af4bccae', 'b3e8ddd7', 'ef6b3f5c', '1a68155a', 'f0154a24', '2c469796', '071bbcc0', 'e959d495', 'feecbff2', 'a6967add', '6d9f5abc']
-  blocks: ['587fe5be', 'fba1f83f', 'cd337fe3', '467f6920', '310d8183', 'a8c912de', 'e39ab147', '601aac16', 'fa76a2a0', 'cf9a6afa', '9788c4dc', 'c1c7ecd5', '39b0fdf7', '4c36ee67', '0e5f7645', 'c2b149d5', 'e1ff5ba3', '82876ad2', '855e94d9', 'fac1a2a1', '33be28d8', 'c43b4235', '95873c25', '5343a199', '0624e7e2', 'ef73c569', '75afef2d', '13a8b300', 'eda96577', 'ab2b3533', 'b5e1711b', '7d034003', 'f770a3dc', '325ea10a', 'cee7a6d9', '1229fe18', '13a8b300', '91a170f1', 'a18c6714', '39babdbe', 'cf53ad67', '4d53e596', 'b8349437', '6b6cc73d', '288da01e', '4ccf2f6b', '94f72654', 'ec49d154', 'fd324e3c', '6f928c78', '58ddf0f5', 'b5b6be63', 'd0bf7273', 'e863ed30', '13a8b300', 'f014d774', '5cdf8d09', '3a8f8452', '579bb764', 'd293ab6b']
+  sections: ['587fe5be', 'dda69a94', '659cabf4', 'af4bccae', 'b3e8ddd7', 'ef6b3f5c', '1a68155a', 'f0154a24', '2c469796', 'fcb67317', 'e959d495', 'feecbff2', '7c08c43f', '6d9f5abc']
+  blocks: ['587fe5be', 'fba1f83f', 'cd337fe3', '467f6920', '310d8183', 'a8c912de', 'e39ab147', '601aac16', 'fa76a2a0', 'cf9a6afa', '9788c4dc', 'c1c7ecd5', '39b0fdf7', '4c36ee67', '0e5f7645', 'c2b149d5', 'e1ff5ba3', '82876ad2', '855e94d9', 'fac1a2a1', '33be28d8', 'c43b4235', '95873c25', '5343a199', '0624e7e2', 'ef73c569', '75afef2d', '13a8b300', 'eda96577', 'ab2b3533', 'b5e1711b', '7d034003', 'f770a3dc', '325ea10a', 'cee7a6d9', '1229fe18', '13a8b300', '91a170f1', 'a18c6714', '80f80b1b', 'cf53ad67', '4d53e596', 'b8349437', '6b6cc73d', '288da01e', '4ccf2f6b', '94f72654', 'ec49d154', 'fd324e3c', '6f928c78', '58ddf0f5', 'b5b6be63', 'd0bf7273', '10a7fa78', '13a8b300', 'f014d774', '5cdf8d09', '3a8f8452', '579bb764', 'd293ab6b']
 ---
 
 Deze pagina volgt MeshCore-firmware 1.19.0. Menunamen kunnen per versie van de app een beetje verschillen.
@@ -90,7 +90,7 @@ Lees meer: [kanalen vinden](/guides/channels/).
 
 Een privébericht is end-to-end versleuteld. Alleen het contact aan wie je schrijft kan het lezen. De repeaters onderweg geven het door zonder het te lezen.
 
-Een kanaalbericht kan iedereen lezen die de sleutel van het kanaal heeft. Bij Public en de hashtagkanalen is dat iedereen, want die sleutel kan iedereen kennen. Observers vangen die berichten op, en sites zoals meshcore-analyzer.eu laten ze zien. Schrijf daar dus niets wat niet iedereen mag lezen. Een privékanaal kunnen alleen de mensen met de sleutel lezen. Een naam bewijst daar niets, want wie de sleutel heeft, kan onder elke naam schrijven.
+Een kanaalbericht kan iedereen lezen die de sleutel van het kanaal heeft. Bij Public en de hashtagkanalen is dat iedereen, want die sleutel kan iedereen kennen. Observers vangen die berichten op, en sites zoals meshcore-analyzer.eu laten ze zien, bij [Kanalen](https://meshcore-analyzer.eu/#channels). Schrijf daar dus niets wat niet iedereen mag lezen. Een privékanaal kunnen alleen de mensen met de sleutel lezen. Een naam bewijst daar niets, want wie de sleutel heeft, kan onder elke naam schrijven.
 
 Anderen kunnen altijd zien dat er een bericht is verstuurd, wanneer dat was en via welke repeaters het ging. Je advert is niet versleuteld. Daar staan je naam en je publieke sleutel in, en ook je positie als je die deelt.
 
@@ -118,7 +118,7 @@ Lees meer: [als groep berichten sturen zonder repeater](/guides/without-a-repeat
 
 Een bot is een node van iemand uit de community die vanzelf antwoord geeft. Stuur een bericht in een testkanaal waar een bot meeluistert. Krijg je antwoord, dan weet je dat je bericht is aangekomen.
 
-Testen doe je in `#test`. Op 28 december 2026 was dat het drukste kanaal op meshcore-analyzer.eu, gemeten over 24 uur, nog vóór Public. Ook `#bot` hoorde daar bij de drukste kanalen. Je lokale groep weet welke bots er bij jou in de buurt draaien en wat ze antwoorden. Test niet in Public, want elk bericht kost zendtijd van iedereen om je heen.
+Testen doe je in `#test`. Op 28 december 2026 was dat het drukste kanaal bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu, gemeten over 24 uur, nog vóór Public. Ook `#bot` hoorde daar bij de drukste kanalen. Je lokale groep weet welke bots er bij jou in de buurt draaien en wat ze antwoorden. Test niet in Public, want elk bericht kost zendtijd van iedereen om je heen.
 
 Lees meer: [kanalen vinden](/guides/channels/).
 

@@ -5,20 +5,20 @@ description: 'Häufige Fragen zum Verwalten eines MeshCore-Repeaters: wo du Befe
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '46e2f1c0'
+  source_hash: '61f061ba'
   seeded: '2026-12-28'
   fields: {title: '5216b235', lead: 'eef8c7b2', description: 'f9105f38'}
-  sections: ['83a99ea7', 'a78ecac9', '1e55157a', 'ef320088', '519c0724', '35c5ff2c', '092d420b', '0f6f74c2', '3ca3266b', 'e3f793d2', 'de32afc3', '4643e1ae', '1c524240', '62da0aaf', '3989ee71', '863880f5', '424e184c', 'fe039e95', '0a38993b', 'ef9344da', 'a88bbf7f', '2e43b964', 'a8a4507c']
-  blocks: ['83a99ea7', '7f2072a0', 'e55c8b4d', 'd2498c62', 'db403dbc', '0fb2bbe4', 'b4e63464', 'afc61a93', 'e0e2474f', '78476392', 'c31ee839', 'ef8c2734', 'c7db4cff', '3b566e4c', '4f3adb5c', 'd9d1dc15', 'c7db4cff', 'ea985432', '70570a93', 'f09d9613', '5fba193d', 'b503d522', 'fe5cb69e', '7b2bb81c', 'd74f8535', 'c936e4a3', 'f5f65d8d', '675f3e35', 'ed3750cc', '0b1e6ebc', '2166dde1', 'f881cbd9', '4096ca8f', '1739d512', '9c4977eb', '0124e10c', '90d2c720', '35b46cab', '74e3b542', '937d8b8f', '72fb2aea', '3024fb40', '67a5d4c9', 'e040b625', 'c297dd57', '0ca53b28', 'a617d504', '3990595f', '626945f2', 'c13668db', 'e341f347', '46efb152', '8f77ceb8', 'b3c3d9a5', 'ffbfe52c', '038bd3b0', 'bc640d54', '4c7618f4', 'e2f860c7', '3acaf55d', 'c91edf97', 'f1d78a2e', '49abb343', '3e83f3c4', '5c634807', 'fb88c338', 'e48adc02', 'a493155e', '35c57261', '00223886', '725d0504', '1a586c41', '53d9e6ef', 'd0d2f9e6', 'aec8a29a', '19ab54e6', 'e4f9efd6', '05464910', 'cf57b279', '1071049a', '5c7245b1', 'c24d2b7c', '9f8c8a16', '1e9c4b92', '8639411d', 'f6974445', 'b79f16c6', '01a793b5', 'd0f5c302', '80c49cab', '1d993f5a', '9877077b', '2ff98506', 'a637b141', '8566eda4', 'c91edf97']
+  sections: ['83a99ea7', 'f30f9178', '1e55157a', 'ef320088', '519c0724', 'f058e48e', 'b937040f', '0f6f74c2', 'cb7f1b16', 'e3f793d2', 'de32afc3', '4643e1ae', '1c524240', '62da0aaf', '8a26bb4f', '863880f5', '424e184c', 'fe039e95', '0a38993b', 'ef9344da', 'a88bbf7f', '2e43b964', 'a8a4507c']
+  blocks: ['83a99ea7', '7f2072a0', '594a22a6', '2e642116', 'db403dbc', '0fb2bbe4', 'b4e63464', 'afc61a93', 'e0e2474f', '78476392', 'c31ee839', 'ef8c2734', 'c7db4cff', '3b566e4c', '4f3adb5c', 'd9d1dc15', 'c7db4cff', 'ea985432', 'c8c65819', 'f09d9613', '5fba193d', 'b503d522', 'fe5cb69e', 'f39ac176', 'd74f8535', 'c936e4a3', 'f5f65d8d', '675f3e35', 'ed3750cc', '0b1e6ebc', '2166dde1', 'f881cbd9', '24739393', '1739d512', '9c4977eb', '0124e10c', '90d2c720', '35b46cab', '74e3b542', '937d8b8f', '72fb2aea', '3024fb40', '67a5d4c9', 'e040b625', 'c297dd57', '0ca53b28', 'a617d504', '3990595f', '626945f2', 'c13668db', 'e341f347', '46efb152', '8f77ceb8', 'b3c3d9a5', 'ffbfe52c', '038bd3b0', 'bc640d54', '4c7618f4', 'e2f860c7', 'a1b93db2', 'c91edf97', 'f1d78a2e', '49abb343', '3e83f3c4', '5c634807', 'fb88c338', 'e48adc02', 'a493155e', '35c57261', '00223886', '725d0504', '1a586c41', '53d9e6ef', 'd0d2f9e6', 'aec8a29a', '19ab54e6', 'e4f9efd6', '05464910', 'cf57b279', '1071049a', '5c7245b1', 'c24d2b7c', '9f8c8a16', '1e9c4b92', '8639411d', 'f6974445', 'b79f16c6', '01a793b5', 'd0f5c302', '80c49cab', '1d993f5a', '9877077b', '2ff98506', 'a637b141', '8566eda4', 'c91edf97']
 ---
 
 Diese Seite folgt der MeshCore-Firmware 1.19.0.
 
 ## Wo tippe ich Befehle ein, und gibt es eine Liste? {#where-to-type-commands}
 
-Über USB, in der seriellen Konsole auf dieser Website: Schließe den Repeater an deinen Computer an und öffne die Seite in Chrome, Edge oder Opera. Über Funk, in der MeshCore-App: Melde dich als Admin am Repeater an und öffne seine Kommandozeile.
+Über USB, in der [seriellen Konsole](/firmware/console/) auf dieser Website: Schließe den Repeater an deinen Computer an und öffne die Seite in Chrome, Edge oder Opera. Über Funk, in der MeshCore-App: Melde dich als Admin am Repeater an und öffne seine Kommandozeile.
 
-CLI-Befehle listet jeden Befehl, mit dem, was er tut, und dem Wert, mit dem er startet. Ein paar funktionieren nur über USB, wie `set freq` und das Zurücksetzen auf Werkseinstellungen mit `erase`.
+[CLI-Befehle](/guides/cli/) listet jeden Befehl, mit dem, was er tut, und dem Wert, mit dem er startet. Ein paar funktionieren nur über USB, wie `set freq` und das Zurücksetzen auf Werkseinstellungen mit `erase`.
 
 Mehr dazu: [CLI-Befehle](/guides/cli/).
 
@@ -48,7 +48,7 @@ Mehr dazu: [einrichten](/repeater-guide/#config).
 
 ## Wie ändere ich meinen Schlüssel, oder wähle das Präfix meines Repeaters? {#change-my-key}
 
-Ein Pfad nennt jeden Repeater mit den ersten Bytes seines Schlüssels, dem Präfix. Zwei Repeater nah beieinander mit demselben Präfix lassen sich in einem Pfad nicht unterscheiden. Erzeuge auf dieser Website einen Schlüssel mit einem Präfix, das kein Repeater in deiner Nähe nutzt.
+Ein Pfad nennt jeden Repeater mit den ersten Bytes seines Schlüssels, dem Präfix. Zwei Repeater nah beieinander mit demselben Präfix lassen sich in einem Pfad nicht unterscheiden. Erzeuge auf dieser Website [einen Schlüssel](/guides/keygen/), mit einem Präfix, das kein Repeater in deiner Nähe nutzt.
 
 Über USB zeigt `get prv.key` den aktuellen Schlüssel: Bewahre ihn an einem sicheren Ort auf. `set prv.key <key>` und ein `reboot` setzen den neuen. Ein neuer Schlüssel ist für alle ein neuer Knoten, sende danach also ein Advert.
 
@@ -58,7 +58,7 @@ Mehr dazu: [Schlüssel ändern](/support/change-key/).
 
 Das hängt von der Karte ab. Die MeshCore-Karte zeigt nur Knoten, die der Besitzer hinzugefügt hat: Öffne in der App das Menü des Repeaters, wähle Share und dann Upload to Internet Map. Du entfernst ihn mit demselben Companion.
 
-Eine Live-Karte wie der MeshCore Analyzer zeigt einen Repeater, sobald ein Observer sein Advert gehört hat. Sende einmal `advert`, oder warte bis zu 47 Stunden auf das nächste. Die Karte zeigt den Repeater so lange, wie Observer ihn hören.
+Eine Live-Karte wie [Nodes und Verbindungen](https://meshcore-analyzer.eu/#links) im MeshCore Analyzer zeigt einen Repeater, sobald ein Observer sein Advert gehört hat. Sende einmal `advert`, oder warte bis zu 47 Stunden auf das nächste. Die Karte zeigt den Repeater so lange, wie Observer ihn hören.
 
 Jede Karte braucht eine Position: `set lat` und `set lon`.
 
@@ -76,7 +76,7 @@ Mehr dazu: [der MeshCore Analyzer und andere Live-Karten](/support/map/#live).
 
 Melde dich aus der Entfernung von deinem Companion aus an ihm an. Eine Antwort heißt, er hat dich gehört und du ihn. Frag dann seinen Status ab: den Akku, wie lange er schon läuft, und wie viele Pakete er gesendet und gehört hat.
 
-`neighbors` listet die Repeater, die er direkt gehört hat. Um zu sehen, dass er Nachrichten weitergibt, sende eine Nachricht in einem Kanal und suche sie in einem Analyzer. Der Pfad zeigt, welche Repeater sie weitergegeben haben.
+`neighbors` listet die Repeater, die er direkt gehört hat. Um zu sehen, dass er Nachrichten weitergibt, sende eine Nachricht in einem Kanal und suche sie unter [Kanäle](https://meshcore-analyzer.eu/#channels) auf meshcore-analyzer.eu. Der Pfad zeigt, welche Repeater sie weitergegeben haben.
 
 Mehr dazu: [bevor du gehst](/guides/repeater-checklist/#leave).
 
@@ -130,7 +130,7 @@ Der Status, den du nach einem Login bekommst, ist die Telemetrie: der Akku, die 
 
 Die Home-Assistant-Integration verbindet einen Companion mit Home Assistant, über USB, Bluetooth oder TCP. Auf der Seite der Integration stehen die Schritte. Frag Messwerte nicht mit einem kurzen Timer ab: Jede Anfrage ist Verkehr im Mesh.
 
-Ist dein Repeater auch ein Observer? Dann zeigt seine Seite im MeshCore Analyzer sein Grundrauschen pro Stunde als Diagramm.
+Ist dein Repeater auch ein Observer? Dann zeigt seine Seite unter [Observer](https://meshcore-analyzer.eu/#observers) im MeshCore Analyzer sein Grundrauschen pro Stunde als Diagramm.
 
 Mehr dazu: [Apps für eine Aufgabe](/apps/#tasks).
 

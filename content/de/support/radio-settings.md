@@ -5,18 +5,18 @@ description: 'Häufige Fragen zu den Funkeinstellungen von MeshCore: welches Pre
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '5b98d966'
+  source_hash: '63cf06d1'
   seeded: '2026-12-28'
   fields: {title: 'a8c7904c', lead: '212114a9', description: '5ba1cf95'}
-  sections: ['83a99ea7', '72f24f8f', '842654e6', 'a23f8a3e', 'dec70fa1', '1f7c4e64', '1c391449', '14196182', '5652fd71', 'fafdda53', 'de9ad7b3', 'f535baef', 'b13bfdc4', '4590fbab']
-  blocks: ['83a99ea7', '4b024d86', '10323225', '9a073628', '4400de51', '1d195d55', '62574e98', '9720052e', 'ad89f583', 'b2b79153', 'ac49f718', 'e9b86680', '0177170c', '63a1bd9b', '42ca2b7c', '60188d58', '0177170c', '05ec54cc', 'a468d204', '12560691', '54a50d4a', '0177170c', 'b97235ab', 'a9c7bb30', '03f3806c', '673da7f9', '6f292151', '678c1fee', '80a52534', '9928c657', 'abcb6a4d', 'aa1db617', '86a9e13c', '276afd18', 'd1853a2a', '5475b40c', '60463856', '663fe124', '045ef9c4', '68922a48', '46016ae9', '9cd26bd2', 'e89ae7d1', '82ac9fbc', 'c4f35fc1', 'e79a956f', '89c3b650', 'aea4caa1', '6a11ea46', 'cecbdbf2', '35b46cab', '89c7ad55', '6c9c6138', '085c136e', '5d6d88e8', 'd08eb87b', 'ed67eb96', '54e54282', '11299755', 'd08eb87b']
+  sections: ['83a99ea7', 'ce96bc7c', 'edfaf17a', 'a23f8a3e', 'dec70fa1', 'c2079ac2', '1c391449', 'ec7581ed', '5652fd71', 'fafdda53', 'de9ad7b3', 'f535baef', 'b13bfdc4', '4590fbab']
+  blocks: ['83a99ea7', '4b024d86', '32b08b2c', '9a073628', '4400de51', '1d195d55', 'a5f2f1f5', '9720052e', 'ad89f583', 'b2b79153', 'ac49f718', 'e9b86680', '0177170c', '63a1bd9b', '42ca2b7c', '60188d58', '0177170c', '05ec54cc', 'a468d204', '296c2916', '54a50d4a', '0177170c', 'b97235ab', 'a9c7bb30', '03f3806c', '673da7f9', '6f292151', '678c1fee', '80a52534', '9928c657', '59120be7', 'aa1db617', '86a9e13c', '276afd18', 'd1853a2a', '5475b40c', '60463856', '663fe124', '045ef9c4', '68922a48', '46016ae9', '9cd26bd2', 'e89ae7d1', '82ac9fbc', 'c4f35fc1', 'e79a956f', '89c3b650', 'aea4caa1', '6a11ea46', 'cecbdbf2', '35b46cab', '89c7ad55', '6c9c6138', '085c136e', '5d6d88e8', 'd08eb87b', 'ed67eb96', '54e54282', '11299755', 'd08eb87b']
 ---
 
 Diese Seite folgt der MeshCore-Firmware 1.19.0.
 
 ## Welche Funkeinstellungen gelten hier, oder dort, wohin ich reise? {#which-settings}
 
-Jedes Gebiet wählt sein eigenes Funk-Preset: eine Frequenz, eine Bandbreite, einen Spreading Factor und eine Coding Rate. Empfohlene Einstellungen nennt das Preset je Land und Gebiet, mit der Region, wenn das Gebiet eine nutzt. Ist dein Land nicht aufgeführt? Dann nimm EU/UK (Narrow).
+Jedes Gebiet wählt sein eigenes Funk-Preset: eine Frequenz, eine Bandbreite, einen Spreading Factor und eine Coding Rate. [Empfohlene Einstellungen](/guides/settings/) nennt das Preset je Land und Gebiet, mit der Region, wenn das Gebiet eine nutzt. [Funkeinstellungen und Regionen](https://meshcore-analyzer.eu/#radio-settings) auf meshcore-analyzer.eu zeigt auf einer Karte, was die Repeater rund um einen Ort nutzen. Ist dein Land nicht aufgeführt? Dann nimm EU/UK (Narrow).
 
 Stelle auf Reisen das Preset des Gebiets ein, in dem du bist. Dein Knoten hört nur Knoten auf seiner eigenen Frequenz, Bandbreite und seinem Spreading Factor. Stelle zu Hause wieder dein eigenes Preset ein.
 
@@ -24,7 +24,7 @@ Mehr dazu: [empfohlene Einstellungen](/guides/settings/).
 
 ## Was stelle ich nach dem Flashen ein, und gibt es eine Checkliste? {#after-flashing}
 
-Auf einem Companion stellst du 2 Dinge ein: das Preset deines Gebiets, und dessen Region, wenn das Gebiet eine nutzt. Schritt 5 von Erste Schritte zeigt, wo.
+Auf einem Companion stellst du 2 Dinge ein: das Preset deines Gebiets, und dessen Region, wenn das Gebiet eine nutzt. Schritt 5 von [Erste Schritte](/get-started/) zeigt, wo.
 
 Ein Repeater braucht mehr: ein neues Admin-Passwort, einen Namen, das Preset, den Duty Cycle auf 10% und seine Position. Die Repeater-Checkliste nennt jede Prüfung, mit dem Befehl, der sie zeigt. Geh sie durch, solange der Repeater noch auf deinem Schreibtisch liegt, denn ein Repeater auf einem Dach ist schwer zu erreichen.
 
@@ -50,7 +50,7 @@ Mehr dazu: [schnelleres Preset oder weniger Verkehr?](/guides/settings/#faster)
 
 Wähle auf deinem Companion das neue Preset in den Funkeinstellungen der App. Steht es nicht in der Liste? Tippe die 4 Werte von Hand ein.
 
-Tippe auf einem Repeater `set radio <freq>,<bw>,<sf>,<cr>` mit den Werten des neuen Presets, dann `reboot`. Die Werte stehen unter Empfohlene Einstellungen. Du kannst beide Befehle als Admin über das Mesh senden.
+Tippe auf einem Repeater `set radio <freq>,<bw>,<sf>,<cr>` mit den Werten des neuen Presets, dann `reboot`. Die Werte stehen unter [Empfohlene Einstellungen](/guides/settings/). Du kannst beide Befehle als Admin über das Mesh senden.
 
 Stelle zuerst den Repeater um und danach deinen Companion. Läuft der Repeater einmal auf dem neuen Preset, erreicht ihn ein Companion auf dem alten nicht mehr.
 
@@ -72,7 +72,7 @@ Die Größe des Path Hash sagt, wie viele Bytes vom Präfix jedes Repeaters in d
 
 Sie funktionieren zusammen: Ein Repeater mit Firmware 1.14 oder neuer gibt jede Größe weiter. Firmware 1.13 und älter verwirft eine Nachricht mit 2 oder 3 Bytes.
 
-Stelle ein, was dein Gebiet nutzt. Empfohlene Einstellungen nennt es je Gebiet, und manche Presets in der App stellen 2 Bytes für dich ein. Eine Nachricht durchläuft höchstens 64 Repeater mit 1 Byte, 32 mit 2 und 21 mit 3.
+Stelle ein, was dein Gebiet nutzt. [Empfohlene Einstellungen](/guides/settings/) nennt es je Gebiet, und manche Presets in der App stellen 2 Bytes für dich ein. Eine Nachricht durchläuft höchstens 64 Repeater mit 1 Byte, 32 mit 2 und 21 mit 3.
 
 Mehr dazu: [Größe des Path Hash](/guides/settings/#path-hash).
 

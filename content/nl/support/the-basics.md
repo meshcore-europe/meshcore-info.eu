@@ -5,11 +5,11 @@ description: 'De basis van MeshCore in korte antwoorden: wat MeshCore is, en wat
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '24ea5d06'
+  source_hash: '5b1cc5c2'
   seeded: '2026-12-28'
   fields: {title: '4dde0394', lead: '61ca7cd1', description: 'ed5b3720'}
-  sections: ['83a99ea7', '2a7e9180', 'b4d4129a', 'd68109cb', '0f423c39', '4f4d119c', 'bfb540a7', '59f9e9e0', 'c18151c9']
-  blocks: ['83a99ea7', '432d0f0b', '2e2792ed', '958d67af', 'd868d3f7', '166957e9', 'ba3bb51f', 'a7ce02d6', 'a1f80426', '104ef3d6', 'dbc215ac', '996d00b3', '9ad5b437', '6f2313a8', '2198cd27', '9f210737', '00223886', 'f08cdd44', '4556ff3a', '63d7658e', '13a8b300', '9e785ec4', '7f0aa067', '6a174c3d', '4400de51', '9ae25082', 'a1ea5198', '293da383', 'ac6f1ae5', 'ed42195e', '0c9b4af0', 'eafe8bc9', 'e5b7616c']
+  sections: ['83a99ea7', '2a7e9180', 'b4d4129a', 'd68109cb', '4f397216', '4f4d119c', 'bfb540a7', '59f9e9e0', 'c18151c9']
+  blocks: ['83a99ea7', '432d0f0b', '2e2792ed', '958d67af', 'd868d3f7', '166957e9', 'ba3bb51f', 'a7ce02d6', 'a1f80426', '104ef3d6', 'dbc215ac', '996d00b3', '9ad5b437', '6f2313a8', 'd302ec41', '9f210737', '00223886', 'f08cdd44', '4556ff3a', '63d7658e', '13a8b300', '9e785ec4', '7f0aa067', '6a174c3d', '4400de51', '9ae25082', 'a1ea5198', '293da383', 'ac6f1ae5', 'ed42195e', '0c9b4af0', 'eafe8bc9', 'e5b7616c']
 ---
 
 Deze pagina volgt MeshCore-firmware 1.19.0.
@@ -40,7 +40,7 @@ Lees meer: [de soorten nodes](/about/#roles) en [aan de slag](/get-started/).
 
 ## Wat is een observer? {#what-is-an-observer}
 
-Een observer is een node die ook via MQTT doorstuurt wat hij hoort, over wifi. De dekkingskaarten en de MeshCore Analyzer zijn opgebouwd uit wat observers doorsturen. Elke observer erbij laat daar een stukje meer van de mesh zien.
+Een observer is een node die ook via MQTT doorstuurt wat hij hoort, over wifi. De [dekkingskaarten](/map/) en de MeshCore Analyzer zijn opgebouwd uit wat observers doorsturen. Bij [Observers](https://meshcore-analyzer.eu/#observers) op meshcore-analyzer.eu staan ze in een lijst, en elke observer erbij laat daar een stukje meer van de mesh zien.
 
 In de standaardfirmware van MeshCore zit geen MQTT, dus op een observer draait firmware die dat toevoegt. Een repeater die ook observer is, blijft intussen berichten doorgeven. Het doorsturen gaat maar één kant op, en er komt niets terug op de mesh.
 

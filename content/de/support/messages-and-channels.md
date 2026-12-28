@@ -5,11 +5,11 @@ description: 'Antworten auf häufige MeshCore-Fragen zu Nachrichten und Kanälen
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'bbf9865d'
+  source_hash: '55ed8703'
   seeded: '2026-12-28'
   fields: {title: '17713bc3', lead: '58a83197', description: 'b1bbc9ac'}
-  sections: ['587fe5be', 'dda69a94', '659cabf4', 'af4bccae', 'b3e8ddd7', 'ef6b3f5c', '1a68155a', 'f0154a24', '2c469796', '071bbcc0', 'e959d495', 'feecbff2', 'a6967add', '6d9f5abc']
-  blocks: ['587fe5be', 'fba1f83f', 'cd337fe3', '467f6920', '310d8183', 'a8c912de', 'e39ab147', '601aac16', 'fa76a2a0', 'cf9a6afa', '9788c4dc', 'c1c7ecd5', '39b0fdf7', '4c36ee67', '0e5f7645', 'c2b149d5', 'e1ff5ba3', '82876ad2', '855e94d9', 'fac1a2a1', '33be28d8', 'c43b4235', '95873c25', '5343a199', '0624e7e2', 'ef73c569', '75afef2d', '13a8b300', 'eda96577', 'ab2b3533', 'b5e1711b', '7d034003', 'f770a3dc', '325ea10a', 'cee7a6d9', '1229fe18', '13a8b300', '91a170f1', 'a18c6714', '39babdbe', 'cf53ad67', '4d53e596', 'b8349437', '6b6cc73d', '288da01e', '4ccf2f6b', '94f72654', 'ec49d154', 'fd324e3c', '6f928c78', '58ddf0f5', 'b5b6be63', 'd0bf7273', 'e863ed30', '13a8b300', 'f014d774', '5cdf8d09', '3a8f8452', '579bb764', 'd293ab6b']
+  sections: ['587fe5be', 'dda69a94', '659cabf4', 'af4bccae', 'b3e8ddd7', 'ef6b3f5c', '1a68155a', 'f0154a24', '2c469796', 'fcb67317', 'e959d495', 'feecbff2', '7c08c43f', '6d9f5abc']
+  blocks: ['587fe5be', 'fba1f83f', 'cd337fe3', '467f6920', '310d8183', 'a8c912de', 'e39ab147', '601aac16', 'fa76a2a0', 'cf9a6afa', '9788c4dc', 'c1c7ecd5', '39b0fdf7', '4c36ee67', '0e5f7645', 'c2b149d5', 'e1ff5ba3', '82876ad2', '855e94d9', 'fac1a2a1', '33be28d8', 'c43b4235', '95873c25', '5343a199', '0624e7e2', 'ef73c569', '75afef2d', '13a8b300', 'eda96577', 'ab2b3533', 'b5e1711b', '7d034003', 'f770a3dc', '325ea10a', 'cee7a6d9', '1229fe18', '13a8b300', '91a170f1', 'a18c6714', '80f80b1b', 'cf53ad67', '4d53e596', 'b8349437', '6b6cc73d', '288da01e', '4ccf2f6b', '94f72654', 'ec49d154', 'fd324e3c', '6f928c78', '58ddf0f5', 'b5b6be63', 'd0bf7273', '10a7fa78', '13a8b300', 'f014d774', '5cdf8d09', '3a8f8452', '579bb764', 'd293ab6b']
 ---
 
 Diese Seite folgt der MeshCore-Firmware 1.19.0. Menünamen können je nach App-Version etwas abweichen.
@@ -90,7 +90,7 @@ Mehr dazu: [Kanäle finden](/guides/channels/).
 
 Eine private Nachricht ist Ende-zu-Ende verschlüsselt. Nur der Kontakt, dem du schreibst, kann sie lesen. Die Repeater auf dem Weg geben sie weiter, ohne sie zu lesen.
 
-Eine Kanalnachricht kann jeder lesen, der den Schlüssel des Kanals hat. Bei Public und den Hashtag-Kanälen ist das jeder, denn jeder kann diesen Schlüssel kennen. Observer fangen diese Nachrichten auf, und Websites wie meshcore-analyzer.eu zeigen sie. Schreib dort also nichts, was nicht jeder lesen darf. Einen privaten Kanal lesen nur die Leute mit seinem Schlüssel. Ein Name ist dort kein Beweis: Wer den Schlüssel hat, kann unter jedem Namen schreiben.
+Eine Kanalnachricht kann jeder lesen, der den Schlüssel des Kanals hat. Bei Public und den Hashtag-Kanälen ist das jeder, denn jeder kann diesen Schlüssel kennen. Observer fangen diese Nachrichten auf, und Websites wie meshcore-analyzer.eu zeigen sie, unter [Kanäle](https://meshcore-analyzer.eu/#channels). Schreib dort also nichts, was nicht jeder lesen darf. Einen privaten Kanal lesen nur die Leute mit seinem Schlüssel. Ein Name ist dort kein Beweis: Wer den Schlüssel hat, kann unter jedem Namen schreiben.
 
 Andere sehen immer, dass eine Nachricht gesendet wurde, wann, und über welche Repeater. Dein Advert ist nicht verschlüsselt. Darin stehen dein Name und dein öffentlicher Schlüssel, und deine Position, wenn du sie teilst.
 
@@ -118,7 +118,7 @@ Mehr dazu: [als Gruppe schreiben ohne Repeater](/guides/without-a-repeater/).
 
 Ein Bot ist ein Knoten, den jemand aus der Community betreibt und der von selbst antwortet. Sende eine Nachricht in einem Testkanal, in dem ein Bot mithört, und seine Antwort zeigt, dass deine Nachricht angekommen ist.
 
-Mach deine Tests in `#test`. Am 28. Dezember 2026 war das der Kanal mit den meisten Nachrichten auf meshcore-analyzer.eu, gemessen über 24 Stunden, vor Public. Auch `#bot` gehörte dort zu den Kanälen mit den meisten Nachrichten. Deine lokale Gruppe weiß, welche Bots in deiner Gegend laufen und was sie antworten. Teste nicht in Public: Jede Nachricht kostet Sendezeit von allen um dich herum.
+Mach deine Tests in `#test`. Am 28. Dezember 2026 war das der Kanal mit den meisten Nachrichten unter [Kanäle](https://meshcore-analyzer.eu/#channels) auf meshcore-analyzer.eu, gemessen über 24 Stunden, vor Public. Auch `#bot` gehörte dort zu den Kanälen mit den meisten Nachrichten. Deine lokale Gruppe weiß, welche Bots in deiner Gegend laufen und was sie antworten. Teste nicht in Public: Jede Nachricht kostet Sendezeit von allen um dich herum.
 
 Mehr dazu: [Kanäle finden](/guides/channels/).
 
