@@ -5,20 +5,18 @@ description: Zie je in MeshCore geen nodes of contacten? Controleer de radiopres
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '269e2e62'
-  seeded: '2026-12-25'
+  source_hash: 'b8ae1559'
+  seeded: '2026-12-28'
   fields: {title: 'f2065b3e', lead: 'c6cf143e', description: '9a6d88cf'}
-  sections: ['83a99ea7', 'c9471222', '2697fe93', 'e7d1fd3c', '0e4e6163', 'eb515a45']
-  blocks: ['83a99ea7', '55d07a06', '581cdc25', 'b48d4393', '7b901d1b', '2b8e3c89', '7b43ed6d', 'cdf7970e', '51486804', 'c545c4d1', 'd8fb9e38', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
+  sections: ['83a99ea7', '6e8d955f', '2697fe93', 'e7d1fd3c', '0e4e6163', 'c4963153']
+  blocks: ['83a99ea7', '55d07a06', '8852436b', 'b48d4393', '7b901d1b', '2b8e3c89', '7b43ed6d', 'cdf7970e', '51486804', 'c545c4d1', 'd8fb9e38', 'ec98b4ee', '7a403f9b', '60c35995', 'ed578a03']
 ---
 
 Deze pagina gaat uit van MeshCore-firmware 1.19.0.
 
 ## 1. Controleer je preset {#preset}
 
-Twee nodes horen elkaar alleen als ze dezelfde frequentie, bandbreedte,
-spreading factor en coding rate gebruiken. Samen heet dat de radiopreset. Wijkt
-één waarde af, dan hoort je node helemaal niets, hoe dichtbij de andere nodes ook zijn.
+Twee nodes horen elkaar alleen als ze dezelfde frequentie, bandbreedte, spreading factor en coding rate gebruiken. Samen vormen die de radiopreset. Wijkt de frequentie, de bandbreedte of de spreading factor af, dan hoort je node helemaal niets, hoe dichtbij de anderen ook zijn.
 
 Zoek in de [instellingen voor je omgeving](/guides/settings/) op welke preset je
 omgeving gebruikt. Stel in de app dezelfde preset in. Alleen de naam van de preset
@@ -55,10 +53,7 @@ van de app.
 
 ## Controleer ook {#also}
 
-**Bij een contact staat 'laatst gezien' dagen terug, terwijl hij actief is.** Bij
-één van de 2 nodes staat de tijd verkeerd. Een companion neemt de tijd over van
-je telefoon. Bij een repeater of room server stelt de eigenaar de tijd in: met
-`clock sync` via een remote login, of met `time` via USB.
+**Een contact toont "laatst gezien" dagen geleden terwijl die persoon actief is.** Een van de 2 nodes heeft de verkeerde tijd. Een companion neemt de tijd over van je telefoon. Een repeater of room server krijgt zijn tijd van zijn eigenaar: `clock sync` via een login op afstand, of `time` via USB. De klok gaat alleen vooruit: de firmware weigert een tijd die eerder is dan zijn eigen tijd. Loopt de klok voor op een board zonder klokchip? Haal de stroom eraf, ook de batterij, en stel de tijd opnieuw in.
 
 **Kom je er nog niet uit?** Vraag het je [lokale groep](/community/), of bekijk de
 andere [problemen](/support/).

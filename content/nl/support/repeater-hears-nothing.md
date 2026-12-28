@@ -5,11 +5,11 @@ description: Hoort je MeshCore-repeater niets? Controleer de radiopreset, de ver
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'db8158e0'
-  seeded: '2026-12-12'
+  source_hash: '9109c0d4'
+  seeded: '2026-12-28'
   fields: {title: 'fb5c94ff', lead: 'c9cbb376', description: '065e601b'}
-  sections: ['bb8abe7f', '63488a30', '4ea9cf9b', '5121cbf7', '90cf5c96', '04bbd63a', '1df42cea']
-  blocks: ['bb8abe7f', 'b059639c', '7221f495', '3089378a', '7f02adf7', 'f4377a77', '9fcab4c5', '466cc305', '81a0f139', 'ad883ef6', 'fabef60d', '68282811', '6aaa953f', '8196fcf2', '4b65086c', 'f3918896', '9d51a541', '668f55be', '0fb9cad8', '150064a3', '9f6efd17']
+  sections: ['bb8abe7f', '63488a30', '73c86d00', '5121cbf7', '90cf5c96', '04bbd63a', '2430b060', '3e5c4a49', '495cf9f3']
+  blocks: ['bb8abe7f', 'b059639c', '7221f495', '3089378a', '7f02adf7', 'c37a3f78', '56edc486', '9fcab4c5', '466cc305', '81a0f139', 'ad883ef6', 'fabef60d', '68282811', '6aaa953f', '8196fcf2', '4b65086c', 'f3918896', '9d51a541', '668f55be', '0fb9cad8', '150064a3', '707c582a', '019e3f1a', 'a3db6910', '7249a2e7', 'd126def0', '56871313', '9f6efd17']
 ---
 
 Deze pagina gaat uit van MeshCore-firmware 1.19.0. Je typt de commando's in de
@@ -28,9 +28,9 @@ en de ontvangstfouten.
 get radio
 ```
 
-De 4 waarden (frequentie, bandbreedte, spreading factor en coding rate) moeten
-overeenkomen met de preset in de [instellingen voor je omgeving](/guides/settings/). Wijkt er
-één af, dan hoort de repeater niets.
+De 4 waarden, frequentie, bandbreedte, spreading factor en coding rate, horen overeen te komen met de preset bij de [instellingen voor jouw gebied](/guides/settings/). Wijkt de frequentie, de bandbreedte of de spreading factor af, dan hoort de repeater niets.
+
+De coding rate is de uitzondering. Elk pakket noemt zijn eigen coding rate in de header, dus een repeater ontvangt ook pakketten die met een andere zijn verstuurd. Stel toch de coding rate van je gebied in: een hogere maakt elk pakket dat je repeater verstuurt langer.
 
 ## 3. De verhoogde ontvangstversterking staat aan {#rxgain}
 
@@ -84,6 +84,18 @@ set agc.reset.interval 4
 
 De waarde is in seconden en wordt naar beneden afgerond op een veelvoud van 4. Met `0`
 zet je het uit, en dat is de standaardinstelling.
+
+## 7. Hij hangt of herstart {#restarts}
+
+Log in en vraag de status op. Een korte uptime betekent dat de repeater is herstart. `get pwrmgt.bootreason` toont waarom hij het laatst is gereset: de watchdog, de resetpin, of een herstart waar je zelf om vroeg.
+
+Herstart een repeater op zonne-energie 's nachts of in de winter? Kijk eerst naar de voeding: de batterijspanning in de status, en de [grootte van het paneel en de batterij](/repeater-guide/#power).
+
+## 8. Lees de ontvangstfouten {#errors}
+
+`stats-packets`, via USB, toont `recv` en `recv_errors`. Een ontvangstfout is een pakket dat de radio begon te ontvangen en niet kon lezen: de controle aan het eind klopte niet, of de header was beschadigd. Dat gebeurt als 2 nodes tegelijk zenden, en bij signalen op de rand van wat de radio hoort.
+
+Lees de fouten als aandeel van de ontvangen pakketten. Een aandeel dat blijft groeien wijst op botsingen of op storing. Ga terug naar [de noise floor](#noise), en zie [houd het verkeer laag](/guides/settings/#traffic).
 
 **Kom je er nog niet uit?** Vraag het je [lokale groep](/community/), of bekijk de andere
 [problemen](/support/).

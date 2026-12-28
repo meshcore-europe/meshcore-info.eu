@@ -5,11 +5,11 @@ description: 'Einen MeshCore-Repeater aus der Ferne einrichten: Melde dich in de
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '98bdd854'
-  seeded: '2026-12-12'
+  source_hash: 'ae068ac6'
+  seeded: '2026-12-28'
   fields: {title: '13f71bc0', lead: '43ad7811', description: 'c956e3e9'}
-  sections: ['2566a355', 'f5da1529', '85de7254', '38a74c24']
-  blocks: ['587fe5be', '95f9c072', 'fd91f707', '57327b64', 'cf9192df', '9744e69b', '6f55efa9', 'dc8badd4', '4eb1d056', 'e78bef8f', '59049c29', '8ae43c49', '3df4616e', '74b9da73']
+  sections: ['2566a355', 'f5da1529', '5e0c1d83', '38a74c24']
+  blocks: ['587fe5be', '95f9c072', 'fd91f707', '57327b64', 'cf9192df', '9744e69b', '6f55efa9', 'dc8badd4', '4eb1d056', 'e78bef8f', 'd8ef299a', '59049c29', '8ae43c49', '3df4616e', '74b9da73']
 ---
 
 Diese Seite bezieht sich auf die MeshCore-Firmware 1.19.0. Die Menünamen können je nach App-Version etwas abweichen.
@@ -52,6 +52,8 @@ Befehlen zum Kopieren. Der Abschnitt
 
 **Stell ab und zu die Uhr.** Ohne Uhrmodul verliert ein Repeater bei jedem
 Stromausfall die Zeit. Mit `clock sync` stellst du sie nach deinem Handy.
+
+**Behalte ihn im Blick.** Der Status nach einem Login zeigt den Akku, die Laufzeit und die gesendeten und gehörten Pakete. Mit dem Nur-Lesen-Passwort, seit 1.19, liest jemand auch die Sensoren aus und ändert nichts. Frag nicht mit einem kurzen Timer ab: Jede Anfrage ist Verkehr im Mesh.
 
 **Aktualisiere ihn über Funk.** Mit `start ota` startest du ein
 Firmware-Update, sofern das Board das unterstützt. Die Schritte stehen im

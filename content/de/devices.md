@@ -7,11 +7,11 @@ eyebrow: 868 MHz · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '0adeb699'
-  seeded: '2026-12-25'
+  source_hash: '86f41d7c'
+  seeded: '2026-12-28'
   fields: {title: '4ba5121d', lead: '21a9f471', description: 'fb70b834', eyebrow: '90002d20'}
-  sections: ['0adeb699']
-  blocks: ['240bb2bc', 'e919a4b2', 'c7fc15a2', '6e023204', 'c12b3629']
+  sections: ['86f41d7c']
+  blocks: ['240bb2bc', 'e919a4b2', 'c7fc15a2', '5b218ddc', 'c12b3629']
 ---
 
 Wähle für deinen ersten Knoten einen **Companion** mit eingebautem Akku, in der 868-MHz-Version. [Erste Schritte](/get-started/) führt dich dann von der Schachtel bis zu deiner ersten Nachricht.
@@ -22,11 +22,9 @@ Wähle für deinen ersten Knoten einen **Companion** mit eingebautem Akku, in de
 
 Schließe die Antenne an, bevor du einen Knoten einschaltest. Die [Antennen-Anleitung](/guides/antenna/) erklärt, welche Antenne, welcher Stecker und welches Kabel dazu passen.
 
-Für jedes Board unten gibt es für jede gezeigte Rolle einen offiziellen MeshCore-Build.
-Jede Karte verlinkt auf die Spezifikationen des Herstellers und zeigt, wann wir sie zuletzt geprüft haben.
-Wir verlinken auf keinen Shop. Die Preisklassen beruhen auf den Listenpreisen der Hersteller, sofern
-sie welche veröffentlichen, Stand Oktober 2026: € heißt unter 25 Euro, €€ 25 bis 60,
-€€€ über 60.
+Jedes Board unten hat einen offiziellen MeshCore-Build für jede Rolle, die dabeisteht.
+Jede Karte verlinkt die Spezifikationen des Herstellers und zeigt das Datum, an dem wir sie zuletzt geprüft haben.
+Wir verlinken keinen Shop: Das hier ist ein nicht kommerzieller Leitfaden, also zahlt kein Shop dafür, hier genannt zu werden. Suche nach dem genauen Namen auf einer Karte, und prüfe, dass du die Version für 868 MHz bekommst. Die Preisklassen stammen aus den Listenpreisen der Hersteller, wo sie einen veröffentlichen, geprüft im Oktober 2026: € ist unter 25 Euro, €€ 25 bis 60, €€€ über 60.
 
 Fehlt dein Board in der Liste? Der [offizielle Flasher](https://flasher.meshcore.io)
 führt alle Boards auf, die MeshCore unterstützt.

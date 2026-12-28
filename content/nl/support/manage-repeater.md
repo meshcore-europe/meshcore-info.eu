@@ -5,11 +5,11 @@ description: 'Een MeshCore-repeater op afstand instellen: log vanuit de app in a
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '98bdd854'
-  seeded: '2026-12-12'
+  source_hash: 'ae068ac6'
+  seeded: '2026-12-28'
   fields: {title: '13f71bc0', lead: '43ad7811', description: 'c956e3e9'}
-  sections: ['2566a355', 'f5da1529', '85de7254', '38a74c24']
-  blocks: ['587fe5be', '95f9c072', 'fd91f707', '57327b64', 'cf9192df', '9744e69b', '6f55efa9', 'dc8badd4', '4eb1d056', 'e78bef8f', '59049c29', '8ae43c49', '3df4616e', '74b9da73']
+  sections: ['2566a355', 'f5da1529', '5e0c1d83', '38a74c24']
+  blocks: ['587fe5be', '95f9c072', 'fd91f707', '57327b64', 'cf9192df', '9744e69b', '6f55efa9', 'dc8badd4', '4eb1d056', 'e78bef8f', 'd8ef299a', '59049c29', '8ae43c49', '3df4616e', '74b9da73']
 ---
 
 Deze pagina gaat uit van MeshCore-firmware 1.19.0. Menunamen kunnen per appversie
@@ -53,6 +53,8 @@ commando's om te kopiëren. Het onderdeel [Houd het verkeer laag](/guides/settin
 **Zet de klok af en toe gelijk.** Zonder klokmodule raakt een repeater bij
 elke stroomuitval de tijd kwijt. Met `clock sync` zet je hem gelijk met je
 telefoon.
+
+**Houd hem in de gaten.** De status na een login toont de batterij, de uptime en de verzonden en gehoorde pakketten. Met het alleen-lezen-wachtwoord, sinds 1.19, leest iemand ook de sensoren uit en verandert niets. Vraag het niet op met een korte timer: elke aanvraag is verkeer op de mesh.
 
 **Werk hem draadloos bij.** Met `start ota` start je een firmware-update op
 boards die dat ondersteunen. In de [repeatergids](/repeater-guide/#update)

@@ -5,11 +5,11 @@ description: 'Floods und Spam in einem MeshCore-Mesh: wie du jede Art erkennst, 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '35f24ddb'
-  seeded: '2026-12-18'
+  source_hash: '7adf725f'
+  seeded: '2026-12-28'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'e6451420', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', 'ca345747', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
 ---
 
 Kommen Nachrichten spät oder gar nicht an? Füllt sich Public mit Müll? Das
@@ -66,6 +66,8 @@ keine einzelne Regel den Flood.
 | Eine Nachricht kommt 10 bis 20 Minuten später zurück, mit fast demselben Pfad | Replay: eine Kopie, die jemand erneut sendet | Ein Repeater merkt sich die letzten 160 Pakete, die er gesehen hat. In einem stark ausgelasteten Mesh kommt eine spätere Kopie deshalb wieder durch. `filter age` verwirft eine Gruppennachricht, die älter ist, als du erlaubst. |
 | Nachrichten aus Public, die jemand unter einem erfundenen Absender erneut sendet, manchmal mit einem alten Datum | Echo-Spam | `filter age 60`. `filter malformed on` verwirft auch ein Datum, das mehr als eine Woche abweicht. |
 | Alle paar Sekunden eine Nachricht auf mehreren Kanälen, jede unter einem neuen Namen, mit alltäglichen Fragen | Eine Bot-Welle | `filter rate 05 10 60`, und [sperr die Kanäle](/guides/filter/#channel), die deine Gegend nicht nutzt. Jeder Name ist neu, deshalb greifen die [Absenderregeln](#forged) nicht. |
+
+Auf einem Companion, dem Knoten, von dem aus du schreibst, stellst du nichts gegen Spam ein: Die Einstellungen in dieser Anleitung sind für Repeater. Antworte nicht auf Spam, denn jede Antwort kostet Sendezeit von allen um dich herum. Kanäle im [MeshCore Analyzer](https://meshcore-analyzer.eu/) markiert Spam und hat eine Schaltfläche, um ihn auszublenden.
 
 ## Was funktioniert hat {#worked}
 

@@ -6,11 +6,11 @@ eyebrow: 868 MHz · bis 500 mW · lizenzfrei
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'dc269d66'
-  seeded: '2026-12-25'
+  source_hash: '00c4be8b'
+  seeded: '2026-12-28'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'ec903c7d', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd3af2600', 'efd2aa3c', '1665c889', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '002619f6', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '53c838fd', '31696fe2', '29faa3e7', '12436b2b', 'b9991666', '6011f584', 'b6f31ccc', '107fb99a', 'b174bbb7', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', '900b7129', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '841c9a95', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd3af2600', 'efd2aa3c', '1665c889', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '1cf814f7', '62eb1543', '002619f6', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '19f7f037', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
 Repeater tragen das Mesh. Companions, also die Funkgeräte, mit denen du Nachrichten schreibst, geben keine Nachrichten weiter. Ohne Repeater erreichst du darum nur die Leute in direkter Reichweite. Ein Repeater am richtigen Ort erweitert das Mesh für alle in seiner Umgebung. Dieser Leitfaden bezieht sich auf die MeshCore-Firmware 1.19.0.
@@ -65,23 +65,12 @@ Höhe schlägt Leistung. LoRa auf 868 MHz kommt bei freier Sichtlinie am weitest
 Hügel, Gebäude und dichte Bäume kosten weit mehr Reichweite, als ein paar
 zusätzliche Milliwatt zurückholen.
 
-- **Geh in die Höhe.** Ein Dach, ein Mast, ein hohes Gebäude oder ein Hügel deckt
-  weit mehr ab als eine Fensterbank. Schon ein paar Meter über den Dächern ringsum helfen.
-  Beispiele findest du bei den [Standorten von DTIS](https://www.dtis.io/locaties) in
-  den Niederlanden: 30 Repeater, 10 bis 208 m hoch. In Drenthe steht ein Repeater
-  auf dem [Fernsehturm bei Hoogersmilde](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/).
-- **Halte die Antenne frei.** Montier sie über den Dachkanten, weg von Metall,
-  Regenrinnen und anderen Antennen.
-- **Prüf die Sicht.** Werkzeuge wie [HeyWhatsThat](https://www.heywhatsthat.com/)
-  zeigen, was von einem Standort aus sichtbar ist. Die MeshCore-App
-  [berechnet, was ein Repeater dort erreichen kann](#check-site).
-- **Lass Platz frei.** Ein Funkpfad braucht freien Raum rund um die direkte Linie,
-  nicht nur die Linie selbst. Bei 868 MHz sind das etwa 20 m rund um die
-  Mitte eines 5 km langen Pfads. Auf 20 km sind es etwa 40 m.
-- **Hol dir die Erlaubnis.** Lass dir Dach oder Mast vom Eigentümer genehmigen. Vereinbare,
-  wie du für die Wartung an den Repeater kommst. Schick ihm
-  [Ein Repeater auf deinem Gebäude](/guides/host-a-repeater/). Die Seite beantwortet seine
-  Fragen und enthält eine kurze Vereinbarung zum Unterschreiben.
+- **Geh nach oben.** Ein Dach, ein Mast, ein hohes Gebäude oder ein Hügel deckt viel mehr ab als eine Fensterbank. Schon ein paar Meter über den umliegenden Dächern helfen. Beispiele sind die [Standorte, die DTIS nutzt](https://www.dtis.io/locaties), in den Niederlanden: 30 Repeater, 10 bis 208 m hoch. In Drenthe steht ein Repeater auf dem [Fernsehturm von Hoogersmilde](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/).
+- **Halte die Antenne frei.** Montiere sie über Dachkanten, weg von Metall, Dachrinnen und anderen Antennen.
+- **Drinnen kostet Reichweite.** Ein Repeater auf dem Dachboden oder auf dem Balkon funktioniert, mit weniger Reichweite. Wände und das Dach nehmen Signal weg, und Metall blockiert es: Folie in der Dämmung, Solarmodule, ein Metalldach. Teste zuerst mit einem Companion an der Stelle. Erreicht er nur Repeater, die du schon erreichst? Dann bringt ein Repeater dort mehr Verkehr und keine Abdeckung.
+- **Prüfe die Sicht.** Werkzeuge wie [HeyWhatsThat](https://www.heywhatsthat.com/) zeigen, was von einem Standort aus zu sehen ist. Die MeshCore-App [berechnet, was ein Repeater dort erreichen kann](#check-site).
+- **Lass Freiraum.** Eine Funkstrecke braucht freien Raum um die direkte Linie, nicht nur die Linie selbst. Bei 868 MHz sind das ungefähr 20 m um die Mitte einer Strecke von 5 km. Über 20 km sind es ungefähr 40 m.
+- **Frag um Erlaubnis.** Hol die Zustimmung des Eigentümers für das Dach oder den Mast ein, und vereinbare, wie du für die Wartung zum Repeater kommst. Schick ihm [Ein Repeater auf deinem Gebäude](/guides/host-a-repeater/). Die Seite beantwortet seine Fragen und hat eine kurze Vereinbarung zum Unterschreiben.
 
 ### Standort in der App prüfen {#check-site}
 
@@ -117,22 +106,12 @@ MeshCore.
 
 ## Hardware {#hardware}
 
-- **Board.** Wähl ein sparsames nRF52-Board wie das
-  [Heltec T114](/devices/), RAK WisBlock oder den SenseCAP Solar Node. ESP32-Boards
-  brauchen mehr Strom (die Geräteseite markiert sie mit High). Das macht den
-  Betrieb mit Solarstrom schwierig.
-- **Antenne.** Nutze eine Antenne, die für 868 MHz gebaut ist, und montier sie senkrecht. Der
-  [Antennen-Ratgeber](/guides/antenna/) erklärt Typen, Stecker, Kabel und
-  Montage. Der Antennengewinn zählt zur gesetzlichen Leistungsgrenze. Siehe
-  [Gesetzliche Grenzen](#legal).
-- **Kabel.** Halte das Koaxialkabel kurz oder nutze verlustarmes Kabel. Bei 868 MHz
-  können ein paar Meter dünnes Kabel die Hälfte deiner Leistung kosten.
-- **Gehäuse.** Eine wetterfeste Box (IP65 oder besser) mit Kabelverschraubung,
-  einem Lüftungs- oder Ablaufloch gegen Kondenswasser und heller Farbe oder Sonnenschutz.
-  Akkus leiden unter Hitze und lassen sich unter dem Gefrierpunkt nicht laden.
-- **Blitz.** Eine Antenne auf dem Dach ist ein Ziel. Halte dich an die örtlichen
-  Regeln zur Erdung oder montier sie dort, wo ein Einschlag die Leitungen
-  im Gebäude nicht erreicht.
+- **Board.** Nimm ein sparsames nRF52-Board wie das [Heltec T114](/devices/), RAK WisBlock oder den SenseCAP Solar Node. ESP32-Boards brauchen mehr Strom (die Geräteseite markiert sie mit Hoch), und das macht den Betrieb mit Solar schwer.
+- **Antenne.** Nimm eine Antenne für 868 MHz, senkrecht montiert. Der [Antennen-Ratgeber](/guides/antenna/) behandelt Typen, Stecker, Kabel und Montage. Der Antennengewinn zählt zur gesetzlichen Leistungsgrenze, siehe [Gesetzliche Grenzen](#legal).
+- **Kabel.** Halte Koaxialkabel kurz, oder nimm dämpfungsarmes Kabel. Bei 868 MHz können ein paar Meter dünnes Kabel die Hälfte deiner Leistung kosten.
+- **Gehäuse.** Eine wetterfeste Box (IP65 oder besser) mit Kabelverschraubung, einer Entlüftung oder einem Ablaufloch gegen Kondenswasser, und einer hellen Farbe oder einem Sonnenschutz. Akkus leiden unter Hitze und lassen sich unter dem Gefrierpunkt nicht laden. Für ein gedrucktes Gehäuse fragst du deine [lokale Gruppe](/community/) nach einer Druckdatei, die zu deinem Board passt.
+- **Blitz.** Eine Antenne auf einem Dach ist ein Ziel. Halte dich an die örtlichen Regeln für die Erdung, oder montiere sie dort, wo ein Einschlag die Leitungen des Gebäudes nicht erreicht.
+- **Sensoren.** Ein Sensor wie ein BME280 (Temperatur, Luftfeuchte, Luftdruck) oder ein INA3221 (Spannung und Strom) wird über I2C angeschlossen: 4 Adern für 3.3 V, Masse, SDA und SCL. Die Pins sind je nach Board verschieden. Die Firmware sucht beim Start nach den Sensoren, mit denen sie gebaut wurde, an deren üblicher Adresse: 0x76 für einen BME280, 0x42 für einen INA3221. Nicht der Build jedes Boards enthält jeden Sensor.
 
 **Komplette Aufbauten ansehen.** Die tschechische Community listet
 [Repeater-Aufbauten](https://meshcore.cz/en:hardware:stavby) mit Teilen,
@@ -245,6 +224,8 @@ Intervall. Ein Zero-Hop-Advert erreicht nur Knoten in direkter Reichweite und ko
 eine Aussendung. Ein neuer Repeater sendet alle 2 Minuten einen, bis du eine Einstellung
 speicherst. Willst du sie behalten, stell `advert.interval` auf 60 bis 240 Minuten.
 
+**Lass die Verzögerungen in Ruhe.** `txdelay` (0.5) und `direct.txdelay` (0.3) legen die zufällige Wartezeit fest, bevor dein Repeater ein Paket weitersendet, damit 2 Repeater, die dasselbe Paket gehört haben, nicht im selben Moment senden. `rxdelay` (0, aus) ist experimentell. Ändere sie nur, wenn die [Einstellungen deines Gebiets](/guides/settings/) einen anderen Wert nennen.
+
 **Namen wählen.** Benenne ihn so, wie deine lokale Gruppe ihre Repeater benennt.
 Ohne Gruppe schreib das Land, den Ort und einen kurzen Namen hinein, etwa
 `DE-63477-MUF1`. Andere Betreiber sehen dann, wo der Repeater steht. Ein Name
@@ -313,6 +294,8 @@ Nach einem Update zeigt `ver` die Firmware-Version, die jetzt läuft.
    und antwortet mit der Adresse seiner Upload-Seite.
 3. Verbinde in WLAN-Reichweite dein Handy oder deinen Laptop mit diesem Netz, öffne
    die Adresse und lade die Datei hoch.
+
+Dieses Netz ist nur für den Upload da. Ein Repeater mit Standard-MeshCore meldet sich nicht in deinem eigenen WLAN an.
 
 ## Gesetzliche Grenzen {#legal}
 

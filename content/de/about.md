@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '12801d33'
-  seeded: '2026-12-25'
+  source_hash: '6a6448ca'
+  seeded: '2026-12-28'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
+  sections: ['665d8e7c', '59580400', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', '4f6d10f7', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 MeshCore ist freie Software für kleine LoRa-Funkgeräte. LoRa ist eine Funktechnik, die
@@ -26,31 +26,13 @@ Die Software ist Open Source. Sie wird unter der MIT-Lizenz bei
 Funk ist neu für dich? Das erwarten Leute am häufigsten von MeshCore, und das
 kann es nicht.
 
-- **Es ist kein Internet und kein Telefon.** MeshCore sendet kurze Textnachrichten,
-  ungefähr so lang wie eine SMS auf deinem Handy. Keine Sprache, keine Fotos, Videos
-  oder Websites, und du erreichst keine normale Telefonnummer.
-- **Es ist kein Notdienst.** Kein Notdienst verspricht, im Mesh mitzuhören.
-  Wir wissen, dass das Mesh funktionieren kann. Ob es im Notfall funktioniert,
-  weiß niemand.
-- **Es ist nicht sofort da und nicht überall.** Eine Nachricht springt von Funkgerät
-  zu Funkgerät und kann einige Sekunden brauchen oder gar nicht ankommen. Ob sie
-  durchkommt, hängt von den Repeatern um dich herum ab, von Höhe, Gebäuden und
-  deiner Antenne. Ein kleines Funkgerät im Haus erreicht oft niemanden. Ein Repeater
-  auf einem Dach reicht kilometerweit.
-- **Es ist kein Dienst, den jemand für dich betreibt.** Es gibt keinen Anbieter,
-  keinen Helpdesk und keine Zusage zur Abdeckung. Das Mesh gibt es dort, wo
-  Leute aus der Community Repeater aufgestellt haben.
-- **Nicht alles im Mesh ist privat.** Direktnachrichten sind verschlüsselt. Public
-  und die Hashtag-Kanäle kann aber jeder lesen, und den Namen deines Knotens und
-  deine geteilte Position sieht jeder in Reichweite.
-  [Observer](/network/) melden, was sie hören, an öffentliche Karten. Der
-  [Abschnitt zur Verschlüsselung](#encryption) erklärt, was privat bleibt.
-- **Es ist nicht unbegrenzt.** Alle in einem Gebiet teilen sich einen Funkkanal, und
-  die Regeln für das [868-MHz-Band](#band) begrenzen, wie lange jedes Funkgerät senden darf.
-  Jede Nachricht nimmt allen anderen Sendezeit weg. Bots, häufige Adverts
-  und Testnachrichten bremsen das Mesh deshalb für alle.
-- **Es ist nicht Meshtastic.** Meshtastic ist ein anderes System, das auf
-  weitgehend denselben Boards läuft. Die beiden Systeme können nicht miteinander kommunizieren.
+- **Es ist kein Internet und kein Telefon.** MeshCore sendet kurze Textnachrichten, ungefähr so lang wie eine SMS. Keine Sprache, keine Fotos, kein Video und keine Websites, und eine normale Telefonnummer erreichst du damit nicht.
+- **Es ist kein Notdienst.** Kein Notdienst verspricht, im Mesh mitzuhören. Wir wissen, dass das Mesh funktionieren kann. Ob es im Notfall funktioniert, weiß niemand.
+- **Es ist nicht sofort da, und nicht überall.** Eine Nachricht springt von Funkgerät zu Funkgerät und braucht manchmal ein paar Sekunden, oder sie kommt gar nicht an. Ob sie ankommt, hängt von den Repeatern um dich herum ab, von Höhe, Gebäuden und deiner Antenne. Ein kleines Funkgerät im Haus erreicht oft niemanden, ein Repeater auf einem Dach schafft Kilometer.
+- **Es ist kein Dienst, den jemand für dich betreibt.** Es gibt keinen Anbieter, keinen Helpdesk und kein Versprechen zur Abdeckung. Das Mesh gibt es dort, wo Leute aus der Community Repeater aufgestellt haben.
+- **Nicht alles darin ist privat.** Direktnachrichten sind verschlüsselt, aber Public und die Hashtag-Kanäle kann jeder lesen, und den Namen deines Knotens und deine geteilte Position sieht jeder in Reichweite. [Observer](/network/) melden, was sie hören, an öffentliche Karten. Im Abschnitt [Verschlüsselung](#encryption) steht, was privat bleibt.
+- **Es ist nicht unbegrenzt.** Alle in einem Gebiet teilen sich einen Funkkanal, und die Regeln für das [868 MHz-Band](#band) begrenzen, wie lange jedes Funkgerät senden darf. Jede Nachricht kostet Sendezeit von allen anderen, deshalb bremsen Bots, häufige Adverts und Testnachrichten das Mesh für alle.
+- **Es ist nicht Meshtastic.** Meshtastic ist ein anderes System, das auf fast den gleichen Boards läuft. Die beiden können nicht miteinander sprechen. Du wechselst durch Flashen: MeshCore ersetzt Meshtastic auf dem Board, und wenn du wieder Meshtastic flashst, ist es zurück. Auf einem Board läuft immer nur eines der 2.
 
 ## Das Mesh in einer Minute {#mesh}
 

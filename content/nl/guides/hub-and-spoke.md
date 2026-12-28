@@ -5,11 +5,11 @@ description: 'Hub and spoke voor MeshCore: een backbone op een eigen frequentie 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '89d3fff4'
-  seeded: '2026-12-18'
+  source_hash: '828eae25'
+  seeded: '2026-12-28'
   fields: {title: 'c412a57b', lead: '227da96a', description: '56764e4a'}
-  sections: ['90cd12ac', '0e0654af', '0b298fff', 'c12f568f', '6410a432', '785b33a6']
-  blocks: ['90cd12ac', '9bd6e6b9', 'fe4ee02d', 'b20e5d48', '028cb981', '8abf520c', '4729249e', '0e219105', '28582321', 'e09d6078', '2ab309b6', 'ecfdf417', '7a3087d0', 'd4bb6180', '4fd75330', '27616583', 'e414c4c4', 'dd8979e8', '6a2ba881', '8e5e4975', 'd36db5ec']
+  sections: ['90cd12ac', '0e0654af', '0b298fff', 'e8f3bf08', '6410a432', '785b33a6']
+  blocks: ['90cd12ac', '9bd6e6b9', 'fe4ee02d', 'b20e5d48', '028cb981', '8abf520c', '4729249e', '0e219105', '28582321', 'e09d6078', '2ab309b6', 'ecfdf417', '652b1d09', '7a3087d0', 'd4bb6180', '4fd75330', '27616583', 'e414c4c4', 'dd8979e8', '6a2ba881', '8e5e4975', 'd36db5ec']
 ---
 
 Het idee komt op zodra een lokale mesh volloopt. MeshCore kan het nu niet.
@@ -63,6 +63,8 @@ uitzendt. De andere kant floodt het opnieuw. Zonder
 [regio's](/guides/settings/#traffic) bereikt elke flood uit elke cel elke
 andere cel, en bespaart de backbone niets. Hier doen de regio's het werk, niet
 de aparte frequentie.
+
+**De standaardfirmware heeft geen bridge via internet.** Andere projecten koppelen meshes op die manier. Zo'n koppeling haalt berichten van ver weg binnen, en elke repeater eromheen besteedt er zendtijd aan. Spreek er eerst een af met je [lokale groep](/community/).
 
 **Companions wisselen niet van cel.** Een companion gebruikt de ene frequentie
 die je in de app instelt. MeshCore kan een companion niet in een cel zetten,

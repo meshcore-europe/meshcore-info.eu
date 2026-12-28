@@ -5,11 +5,11 @@ description: 'Einen MeshCore-Kontakt hinzufügen: über ein Advert, mit einem QR
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'a6680321'
-  seeded: '2026-12-12'
+  source_hash: 'fa071656'
+  seeded: '2026-12-28'
   fields: {title: '19897b38', lead: 'b431f4ef', description: '638a823a'}
-  sections: ['90c1a352', '8635be24', '8995ae97', '4bdc06a8']
-  blocks: ['587fe5be', '14b64bee', '7a1ae2af', 'b16cb6c3', '7c4ea8c6', '81626d1e', '5be82a10', '45f62a9d', '26a1a8d1', 'ba0b41c3', 'df418aff', '1f643418']
+  sections: ['90c1a352', '8635be24', '8995ae97', 'ca5756eb']
+  blocks: ['587fe5be', '14b64bee', '7a1ae2af', 'b16cb6c3', '7c4ea8c6', '81626d1e', '5be82a10', '45f62a9d', '26a1a8d1', 'ba0b41c3', '0e9671ac', '1f643418']
 ---
 
 Diese Seite bezieht sich auf die MeshCore-Firmware 1.19.0. Die Namen der Menüs
@@ -43,10 +43,8 @@ Beispiel bei einem [Treffen](/meetings/).
 
 ## Der Kontakt erscheint nicht {#missing}
 
-- **Das Advert der anderen Person hat dich nicht erreicht.** Ohne Repeater in
-  Reichweite empfängst du nur Funkgeräte in der Nähe. Siehe
-  [keine Knoten oder Kontakte](/support/no-nodes/).
-- **Deine Kontaktliste ist voll.** Die App kann den ältesten Kontakt ersetzen,
-  der kein Favorit ist. Entferne Kontakte, die du nicht mehr brauchst.
+- **Das Advert der anderen Person hat dich nicht erreicht.** Ohne Repeater in Reichweite hörst du nur Funkgeräte in der Nähe. Siehe [keine Knoten oder Kontakte](/support/no-nodes/).
+- **Deine Kontaktliste ist voll.** Ein Board fasst 350 Kontakte, manche Boards 100 bis 300. Die App kann den ältesten Kontakt ersetzen, der kein Favorit ist. Entferne Kontakte, die du nicht mehr nutzt, und markiere die Leute, die du behalten willst, als Favoriten.
+- **Deine Liste füllt sich mit Repeatern.** Schalte in den Einstellungen der App das automatische Hinzufügen für die Arten aus, die du nicht willst. Diese fügst du dann von Hand aus der Liste der gehörten Adverts hinzu.
 
 Weiter: [eine private Nachricht senden](/support/private-message/).

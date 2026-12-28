@@ -6,11 +6,11 @@ eyebrow: MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '12801d33'
-  seeded: '2026-12-25'
+  source_hash: '6a6448ca'
+  seeded: '2026-12-28'
   fields: {title: '06eda66b', lead: 'c0174569', description: '545865a8', eyebrow: '559ddc16'}
-  sections: ['665d8e7c', '9e1e2d85', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
-  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', 'b7b981e6', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
+  sections: ['665d8e7c', '59580400', '0a55792c', '8bcb0f35', 'efbcc998', 'ed7ee065', '99466d49', '179c1163', 'e6b1bf13']
+  blocks: ['b44e13e7', '55e4248c', 'c0324d05', 'b20e61c3', '4f6d10f7', '68ed3005', 'cabeb32d', 'b2ca68ba', '29800589', '62e5cecb', '0d0e2a8b', '0596f602', 'eec63bed', '183a79e4', '47910535', '1decc88c', '4c1e2720', 'da56063f', 'fad1588e', '52e0859f', '446e9527', 'aabff6fd', '10998bc8', 'ba7c6c43', 'a51c9c99', '431021a0', '83c03732', 'e908ca85', '8f79fbf9', 'd4b49252', '3323d83e', '857c37dc', '10d44ee6', 'bd238f09', '794792be', 'd0a691ed', '1a490368', '8bfa5fee', '053d85bc']
 ---
 
 MeshCore is gratis software voor kleine LoRa-radio's. LoRa is een radiotechniek die kleine hoeveelheden data over grote afstanden verstuurt, met heel weinig stroom. Een radio met MeshCore heet een *node*. Je koppelt hem aan de app op je telefoon of laptop, of je gebruikt zijn eigen scherm en toetsenbord. Zo stuur je tekst naar mensen die kilometers verderop zitten. Er zit geen zendmast, router of provider tussen.
@@ -24,31 +24,13 @@ MIT-licentie.
 Heb je nog geen ervaring met radio? Dit zijn de dingen die mensen het vaakst van MeshCore
 verwachten, maar die het niet doet.
 
-- **Het is geen internet en geen telefoon.** MeshCore verstuurt korte tekstberichten,
-  ongeveer zo lang als een sms op je telefoon. Geen spraak, foto's, video
-  of websites, en je kunt geen gewoon telefoonnummer bereiken.
-- **Het is geen hulpdienst.** Geen enkele hulpdienst belooft mee te
-  luisteren op de mesh. We weten dat de mesh kan werken. Of hij in een
-  noodsituatie werkt, weet niemand.
-- **Het werkt niet meteen, en niet overal.** Een bericht springt van radio naar
-  radio en kan een paar seconden duren, of helemaal niet aankomen. Of het
-  aankomt, hangt af van de repeaters om je heen, van hoogte, gebouwen en je
-  antenne. Een kleine radio binnenshuis bereikt vaak niemand. Een repeater op
-  een dak reikt kilometers ver.
-- **Het is geen dienst die iemand voor je draait.** Er is geen provider, geen
-  helpdesk en geen garantie op dekking. De mesh bestaat waar mensen uit de
-  community repeaters hebben geplaatst.
-- **Niet alles op de mesh is privé.** Directe berichten zijn versleuteld. Maar
-  Public en de hashtagkanalen kan iedereen lezen. De naam van je node en je
-  gedeelde positie zijn zichtbaar voor iedereen binnen bereik.
-  [Observers](/network/) geven wat ze horen door aan openbare kaarten. Het
-  [deel over versleuteling](#encryption) legt uit wat privé blijft.
-- **Het is niet onbeperkt.** Iedereen in een gebied deelt één radiokanaal, en
-  de regels voor de [868 MHz-band](#band) beperken hoe lang elke radio mag zenden.
-  Elk bericht gaat ten koste van de zendtijd van alle anderen. Bots, vaak
-  verstuurde adverts en testberichten maken de mesh dus trager voor iedereen.
-- **Het is geen Meshtastic.** Meshtastic is een ander systeem dat op
-  grotendeels dezelfde boards draait. De twee kunnen niet met elkaar communiceren.
+- **Het is geen internet en geen telefoon.** MeshCore verstuurt korte tekstberichten, ongeveer zo lang als een sms. Geen spraak, foto's, video of websites, en een gewoon telefoonnummer bereik je er niet mee.
+- **Het is geen hulpdienst.** Geen enkele hulpdienst belooft op de mesh mee te luisteren. We weten dat de mesh kan werken. Of die bij een noodgeval werkt, weet niemand.
+- **Het is niet direct, en niet overal.** Een bericht springt van radio naar radio en doet er soms een paar seconden over, of komt helemaal niet aan. Of het aankomt hangt af van de repeaters om je heen, van hoogte, gebouwen en je antenne. Een kleine radio binnenshuis bereikt vaak niemand, een repeater op een dak haalt kilometers.
+- **Het is geen dienst die iemand voor je draait.** Er is geen provider, geen helpdesk en geen belofte over dekking. De mesh bestaat waar mensen uit de community repeaters hebben neergezet.
+- **Niet alles erop is privé.** Directe berichten zijn versleuteld, maar Public en de hashtagkanalen kan iedereen lezen, en de naam van je node en je gedeelde positie ziet iedereen binnen bereik. [Observers](/network/) melden wat ze horen aan openbare kaarten. Bij [versleuteling](#encryption) lees je wat privé blijft.
+- **Het is niet onbeperkt.** Iedereen in een gebied deelt één radiokanaal, en de regels voor de [868 MHz-band](#band) beperken hoe lang elke radio mag zenden. Elk bericht kost zendtijd van alle anderen, dus bots, veel adverts en testberichten maken de mesh trager voor iedereen.
+- **Het is geen Meshtastic.** Meshtastic is een ander systeem dat op bijna dezelfde boards draait. De twee kunnen niet met elkaar praten. Je wisselt door te flashen: MeshCore vervangt Meshtastic op het board, en met opnieuw Meshtastic flashen haal je het terug. Op één board draait één van de 2 tegelijk.
 
 ## De mesh in een minuut {#mesh}
 

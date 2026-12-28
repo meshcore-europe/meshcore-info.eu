@@ -6,11 +6,11 @@ description: De MeshCore-radiopreset per gebied in Europa, de regio's daarvan, e
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'f36679de'
-  seeded: '2026-12-25'
+  source_hash: '74230746'
+  seeded: '2026-12-28'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['c2f5f2aa', '415afa89', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '6b30cb6e', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['c2f5f2aa', '9e5b0c9b', 'd85c203d', '13093e29']
+  blocks: ['d685f78e', '5e3f50d7', '6b30cb6e', '85c2203d', '5347723e', 'dca82e58', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506', 'c58f2c1f', 'b1ea2316', '3861e2bf', '58173ee6']
 ---
 
 Elk gebied hieronder gebruikt een eigen radiopreset, of wijzigt een paar standaardinstellingen van MeshCore. Alles wat er niet bij staat, blijft op de standaardwaarde, dus je wijzigt alleen wat jouw gebied heeft gewijzigd. Een repeater geeft berichten door voor iedereen. Een companion is de node waarmee je berichten stuurt: gekoppeld aan je telefoon of laptop via Bluetooth of USB, of met een eigen scherm.
@@ -30,13 +30,7 @@ Een repeater geeft er dan ongeveer 650 of 1.500 per uur door, en iedereen om
 hem heen deelt dat aantal. Een bericht dat verder reist dan nodig, verbruikt
 daar een deel van.
 
-**Stuur naar de kleinste regio waarmee je de mensen bereikt aan wie je schrijft.**
-Regio's vallen binnen elkaar: een land, een provincie, een lokale groep, elk met een
-eigen code, zoals `nl`, `nl-ov` en `nl-ov-zwo`. Een bericht voor `nl-ov-zwo` blijft
-bij de repeaters in die groep. Een repeater geeft alleen de regio's door die hij
-zelf heeft. Heeft hij `nl`, dan geeft hij `nl-ov` nog niet door. Zet elke repeater
-in elke regio die hij bedient, en alleen in die regio's. Je [lokale groep](/community/)
-weet welke dat zijn.
+**Stuur naar de kleinste regio die de mensen bereikt aan wie je schrijft.** Regio's zijn genest: een land, een provincie, een lokale groep, elk met een eigen code, zoals `nl`, `nl-ov` en `nl-ov-zwo`. Een bericht voor `nl-ov-zwo` blijft bij de repeaters in die groep. Een repeater geeft alleen de regio's door die hij zelf heeft: met `nl` geeft hij `nl-ov` nog niet door. Zet elke repeater in elke regio die hij bedient, en alleen in die. Je [lokale groep](/community/) weet welke dat zijn. Bij [Regio's en scopes](/guides/regions/) lees je wat een regio doet, waar je hem instelt en wat `region denyf` kost.
 
 **Spreek regio's af met je buren als je dicht bij een grens zit.** Een repeater
 vlak bij een ander land kan ook de regio van dat land hebben, zoals `fr` aan de
@@ -102,3 +96,11 @@ omgeving
 [houd het verkeer laag](#traffic) kosten geen bereik. Zet alle nodes in het
 gebied tegelijk over op een nieuwe preset: een node hoort alleen nodes op zijn eigen preset.
 Spreek dit af in je [lokale groep](/community/).
+
+## Grootte van de path hash {#path-hash}
+
+Een pad noemt elke repeater waar een bericht langs kwam bij de eerste bytes van zijn sleutel, de prefix. De grootte van de path hash is een instelling van de afzender: die zegt hoeveel bytes van elke prefix in het pad komen. Met 1 byte, de standaard, bestaan er 256 prefixen en delen repeaters die. Een pad laat dan niet zien welke van 2 repeaters een bericht heeft doorgegeven. Met 2 bytes bestaan er 65,536 prefixen.
+
+De groottes werken samen. Een repeater met firmware 1.14 of later geeft elke grootte door, wat hij zelf ook heeft ingesteld. Firmware 1.13 en ouder laat een bericht met 2 of 3 bytes vallen. Een langere hash verkort ook het langste pad: 64 repeaters met 1 byte, 32 met 2 en 21 met 3.
+
+Gebruik de grootte die jouw gebied gebruikt, zodat elk pad in je gebied op dezelfde manier leest. De gebieden hieronder noemen hem waar ze hem hebben veranderd. Op een repeater is het commando `set path.hash.mode 1` voor 2 bytes. Op een companion stel je het in bij de experimentele instellingen van de app, en sommige presets in de app zetten 2 bytes voor je.

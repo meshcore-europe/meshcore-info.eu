@@ -5,11 +5,11 @@ description: 'Eine private MeshCore-Nachricht (Direktnachricht) senden: Kontakt 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '84f28bf0'
-  seeded: '2026-12-12'
+  source_hash: '19f06a4a'
+  seeded: '2026-12-28'
   fields: {title: '06d6ad69', lead: '9694b25d', description: 'e8dd93f7'}
-  sections: ['4540cad4', 'd3d493b0', '8bcdfc98', 'c26b7b75']
-  blocks: ['587fe5be', 'e469a54c', '793b71d0', 'cdc84c48', '954af594', '32fca9b3', 'ddd00071', '35ba6c14', '71af397b', '0bc49614', '0dcfcae6']
+  sections: ['4540cad4', 'd3d493b0', 'bd4306c8', '2dd0c476']
+  blocks: ['587fe5be', 'e469a54c', '793b71d0', 'cdc84c48', '954af594', '32fca9b3', '581490bc', '35ba6c14', '03251437', '71af397b', '3dc83098', '0dcfcae6']
 ---
 
 Diese Seite bezieht sich auf die MeshCore-Firmware 1.19.0. Die Menünamen
@@ -31,21 +31,17 @@ Repeater unterwegs geben sie weiter, ohne sie zu lesen.
 
 ## So findet die Nachricht ihren Weg {#route}
 
-Deine erste Nachricht an einen Kontakt geht als Flood raus: Jeder Repeater,
-der sie empfängt, gibt sie weiter. Die Bestätigung bringt den Pfad mit
-zurück, den die Nachricht genommen hat. Deine nächsten Nachrichten folgen
-diesem Pfad, und nur die Repeater darauf senden.
+Deine erste Nachricht an einen Kontakt geht als Flood: Jeder Repeater, der sie hört, gibt sie weiter. Die Bestätigung bringt die Route zurück, die sie genommen hat. Deine nächsten Nachrichten folgen dieser Route, und nur die Repeater darauf senden. Dein Knoten speichert die Route beim Kontakt, 1 Route je Kontakt, und die App liest sie von dort.
 
 Wenn der Pfad abreißt, sendet die App die Nachricht erneut. Den letzten
 Versuch schickt sie standardmäßig als Flood. Ein neuer Pfad ersetzt dann den
 alten. Du kannst den Pfad zu diesem Kontakt auch selbst in der App
 zurücksetzen.
 
+Eine Kanalnachricht hat keine gespeicherte Route: Sie geht immer als Flood. Um den Pfad zu sehen, den eine genommen hat, öffne sie unter Kanäle im [MeshCore Analyzer](https://meshcore-analyzer.eu/). Dort siehst du, welche Repeater die Nachricht weitergegeben und welche Observer sie gehört haben. Ein Observer ist ein Knoten, der über MQTT weiterleitet, was er hört.
+
 ## Die Nachricht kommt nicht an {#fails}
 
-Fehlt die Bestätigung, hat die Nachricht die Gegenseite nicht erreicht, oder
-die Bestätigung ist auf dem Rückweg verloren gegangen. Die Ursachen findest
-du unter [Nachrichten kommen nicht an](/support/messages/#direct), die
-wahrscheinlichste zuerst.
+Die App markiert eine private Nachricht, wenn der Empfänger bestätigt, dass sie angekommen ist. Eine Nachricht ohne dieses Zeichen hat die andere Seite nicht erreicht, oder die Bestätigung ging auf dem Rückweg verloren. Unter [Nachrichten kommen nicht an](/support/messages/#direct) stehen die Ursachen, die wahrscheinlichste zuerst.
 
 Weiter: [Einen Repeater erreichen](/support/reach-repeater/).

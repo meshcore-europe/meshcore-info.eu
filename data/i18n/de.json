@@ -3,7 +3,7 @@
     "language": "de",
     "name": "Deutsch",
     "managed_by": "community",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "site_tagline": {
     "value": "Nachrichten ohne Netz, in ganz Europa",
@@ -149,6 +149,12 @@
     "_seeded": "2026-11-30",
     "_source": "9116c988"
   },
+  "meta_title.guides-regions": {
+    "value": "MeshCore-Regionen und Scopes: welche du einstellst",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "54df9a0f"
+  },
   "meta_title.guides-resilient": {
     "value": "Floods und Spam in einem MeshCore-Mesh stoppen",
     "_ai": true,
@@ -281,6 +287,66 @@
     "_seeded": "2026-12-12",
     "_source": "920c9aa7"
   },
+  "meta_title.support-the-basics": {
+    "value": "MeshCore-Grundlagen: häufige Fragen",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "b347b828"
+  },
+  "meta_title.support-app-and-companion": {
+    "value": "Die MeshCore-App und dein Companion: häufige Fragen",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "5b72dd5a"
+  },
+  "meta_title.support-people-and-the-network": {
+    "value": "Leute und das MeshCore-Mesh in deiner Nähe: häufige Fragen",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "bb95b1b0"
+  },
+  "meta_title.support-radio-settings": {
+    "value": "MeshCore-Funkeinstellungen: häufige Fragen",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "7038698b"
+  },
+  "meta_title.support-regions-and-scopes": {
+    "value": "MeshCore-Regionen und Scopes: häufige Fragen",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "b77b700d"
+  },
+  "meta_title.support-placing-a-repeater": {
+    "value": "Einen MeshCore-Repeater aufstellen: häufige Fragen",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "5b826994"
+  },
+  "meta_title.support-managing-a-repeater": {
+    "value": "Einen MeshCore-Repeater betreiben: häufige Fragen",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "252b06b8"
+  },
+  "meta_title.support-choosing-a-device": {
+    "value": "Ein MeshCore-Gerät wählen: häufige Fragen",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "18b5eddc"
+  },
+  "meta_title.support-flashing-and-firmware": {
+    "value": "MeshCore-Firmware flashen: häufige Fragen",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "c50112af"
+  },
+  "meta_title.support-messages-and-channels": {
+    "value": "MeshCore-Nachrichten und Kanäle: häufige Fragen",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "d40b558f"
+  },
   "site_description": {
     "value": "Der Community-Leitfaden zu MeshCore in Europa: Einstieg, Hardware, lokale Gruppen, Abdeckungskarten und Repeater. Nicht kommerziell und Open Source.",
     "_ai": true,
@@ -307,12 +373,7 @@
     "_seeded": "2026-10-26",
     "_source": "61e8d44a"
   },
-  "nav_devices": {
-    "value": "Geräte",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "4ba5121d"
-  },
+  "nav_devices": "Geräte",
   "nav_community": "Community",
   "nav_map": "Karte",
   "nav_repeater_guide": {
@@ -1127,12 +1188,7 @@
     "_seeded": "2026-10-23",
     "_source": "f7361695"
   },
-  "community_all": {
-    "value": "Alle",
-    "_ai": true,
-    "_seeded": "2026-10-28",
-    "_source": "a52ace42"
-  },
+  "community_all": "Alle",
   "community_missing_body": {
     "value": "Jeder kann eine lokale Gruppe eintragen. Eröffne ein Issue mit Name, Gebiet und Links der Gruppe. Ein Maintainer trägt sie dann in allen Sprachen auf einmal ein. Arbeitet deine Gruppe mit einer Gemeinde, einer Feuerwehr oder dem Katastrophenschutz zusammen? Schreib das mit einem öffentlichen Link ins Issue, dann ergänzen wir es in der Beschreibung deiner Gruppe.",
     "_ai": true,
@@ -3501,12 +3557,7 @@
     "_seeded": "2026-10-26",
     "_source": "133bcbfc"
   },
-  "guides_card_devices_title": {
-    "value": "Geräte",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "4ba5121d"
-  },
+  "guides_card_devices_title": "Geräte",
   "guides_card_devices_desc": {
     "value": "Vergleiche Boards nach Rolle, Preis und Stromversorgung und wähle das passende.",
     "_ai": true,
@@ -3524,6 +3575,18 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "8e18863a"
+  },
+  "guides_card_regions_title": {
+    "value": "Regionen und Scopes",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "72142362"
+  },
+  "guides_card_regions_desc": {
+    "value": "Eine Region hält eine Nachricht in dem Gebiet, für das sie gedacht ist. Welche du einstellst, wo du das machst und wie du eine andere Region erreichst.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "f7b6ca47"
   },
   "guides_card_antenna_title": {
     "value": "Antennen-Leitfaden",
@@ -4745,12 +4808,7 @@
     "_seeded": "2026-10-26",
     "_source": "a96ceeac"
   },
-  "cli_group_routing": {
-    "value": "Routing",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "bcba696f"
-  },
+  "cli_group_routing": "Routing",
   "cli_group_regions": "Regionen",
   "cli_group_access": "Zugriff",
   "cli_group_neighbours": "Nachbarn",
@@ -7111,6 +7169,18 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "fbb03002"
+  },
+  "menu_guide_regions": {
+    "value": "Regionen und Scopes",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "72142362"
+  },
+  "menu_guide_regions_sub": {
+    "value": "Welche Region du einstellst, und wo",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "ab3165cb"
   },
   "menu_guide_resilient": {
     "value": "Mach das Mesh widerstandsfähig",

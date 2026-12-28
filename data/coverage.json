@@ -5,16 +5,16 @@
       "label": "Nederlands",
       "locale": "nl",
       "strings": {
-        "human": 113,
-        "ai": 1348,
-        "missing": 15,
+        "human": 117,
+        "ai": 1359,
+        "missing": 0,
         "total": 1476
       },
       "pages": {
         "human": 0,
-        "ai": 34,
-        "stale": 21,
-        "missing": 11,
+        "ai": 66,
+        "stale": 0,
+        "missing": 0,
         "total": 66
       }
     },
@@ -23,16 +23,16 @@
       "label": "Deutsch",
       "locale": "de",
       "strings": {
-        "human": 114,
-        "ai": 1347,
-        "missing": 15,
+        "human": 118,
+        "ai": 1358,
+        "missing": 0,
         "total": 1476
       },
       "pages": {
         "human": 0,
-        "ai": 34,
-        "stale": 21,
-        "missing": 11,
+        "ai": 66,
+        "stale": 0,
+        "missing": 0,
         "total": 66
       }
     },

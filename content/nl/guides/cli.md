@@ -6,11 +6,11 @@ description: 'Alle commando''s van MeshCore firmware 1.19.0 voor repeaters, room
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'b746e6d8'
-  seeded: '2026-12-12'
+  source_hash: '2f18380e'
+  seeded: '2026-12-28'
   fields: {title: 'a13cc6cb', lead: 'ee254060', description: '5a6ce316'}
-  sections: ['b746e6d8']
-  blocks: ['0107ac0c', '66c83d82', '25f92f81', 'f28cf8b4']
+  sections: ['2f18380e']
+  blocks: ['0107ac0c', '66c83d82', '25f92f81', '943afbc7', 'f28cf8b4']
 ---
 
 Deze commando's gelden voor MeshCore firmware 1.19.0 en komen uit de broncode van de firmware.
@@ -28,6 +28,8 @@ Sinds 1.18 heeft ook een companion (de node waarmee je berichten stuurt, gekoppe
 met een eigen scherm) een opdrachtregel. Open Command Line in de instellingen van de MeshCore-app, versie 1.50 of
 nieuwer. Een contact met het recht Remote CLI kan dezelfde commando's via de mesh naar
 je companion sturen. Dat geldt ook voor de commando's voor wifi en de pincode.
+
+Een companion met een wifi-build krijgt zijn netwerk via commando's: `set wifi.ssid <name>`, `set wifi.pwd <password>` en daarna `reboot`. Met `get wifi.status` zie je of hij verbonden is, en welk adres hij in je netwerk heeft. De app verbindt met dat adres op poort 5000.
 
 De beginwaarde van een commando is die van de repeater. Een room server, sensor
 of companion kan met een andere waarde beginnen. Bij een commando dat alleen een

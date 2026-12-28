@@ -5,20 +5,18 @@ description: MeshCore zeigt keine Knoten oder Kontakte? Prüf das Funk-Preset, s
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '269e2e62'
-  seeded: '2026-12-25'
+  source_hash: 'b8ae1559'
+  seeded: '2026-12-28'
   fields: {title: 'f2065b3e', lead: 'c6cf143e', description: '9a6d88cf'}
-  sections: ['83a99ea7', 'c9471222', '2697fe93', 'e7d1fd3c', '0e4e6163', 'eb515a45']
-  blocks: ['83a99ea7', '55d07a06', '581cdc25', 'b48d4393', '7b901d1b', '2b8e3c89', '7b43ed6d', 'cdf7970e', '51486804', 'c545c4d1', 'd8fb9e38', 'ec98b4ee', '7a403f9b', '198356de', 'ed578a03']
+  sections: ['83a99ea7', '6e8d955f', '2697fe93', 'e7d1fd3c', '0e4e6163', 'c4963153']
+  blocks: ['83a99ea7', '55d07a06', '8852436b', 'b48d4393', '7b901d1b', '2b8e3c89', '7b43ed6d', 'cdf7970e', '51486804', 'c545c4d1', 'd8fb9e38', 'ec98b4ee', '7a403f9b', '60c35995', 'ed578a03']
 ---
 
 Diese Seite bezieht sich auf die MeshCore-Firmware 1.19.0.
 
 ## 1. Prüfe dein Preset {#preset}
 
-Zwei Knoten hören einander nur, wenn sie dieselbe Frequenz, Bandbreite,
-denselben Spreading Factor und dieselbe Coding Rate nutzen. Zusammen bilden sie das Funk-Preset.
-Weicht ein Wert ab, hört dein Knoten gar nichts, egal wie nah die anderen sind.
+Zwei Knoten hören einander nur, wenn sie dieselbe Frequenz, Bandbreite, denselben Spreading Factor und dieselbe Coding Rate nutzen. Zusammen sind das das Funk-Preset. Weicht die Frequenz, die Bandbreite oder der Spreading Factor ab, hört dein Knoten gar nichts, egal wie nah die anderen sind.
 
 Schau in den [Einstellungen für deine Gegend](/guides/settings/) nach, welches Preset dort gilt,
 und stell in der App dasselbe ein. Der Name des Presets reicht nicht: Prüf die
@@ -52,10 +50,7 @@ Prüf beides in den Einstellungen der App.
 
 ## Außerdem prüfen {#also}
 
-**Bei einem Kontakt liegt „zuletzt gesehen“ Tage zurück, obwohl er aktiv ist.** Einer der 2
-Knoten hat die falsche Uhrzeit. Ein Companion übernimmt die Zeit von deinem Handy. Bei einem
-Repeater oder Room Server stellt der Betreiber die Zeit ein: mit `clock sync` über einen
-Remote-Login oder mit `time` über USB.
+**Ein Kontakt zeigt "zuletzt gesehen" vor Tagen, obwohl die Person aktiv ist.** Einer der 2 Knoten hat die falsche Zeit. Ein Companion übernimmt die Zeit von deinem Telefon. Ein Repeater oder Room Server bekommt seine Zeit von seinem Besitzer: `clock sync` über einen Fern-Login, oder `time` über USB. Die Uhr läuft nur vorwärts: Die Firmware lehnt eine Zeit ab, die vor ihrer eigenen liegt. Geht die Uhr auf einem Board ohne Uhrenchip vor? Nimm den Strom weg, auch den Akku, und stelle die Zeit neu ein.
 
 **Kommst du nicht weiter?** Frag deine [lokale Gruppe](/community/) oder schau dir die anderen
 [Probleme](/support/) an.

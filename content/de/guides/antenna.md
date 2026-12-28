@@ -6,11 +6,11 @@ eyebrow: Companion und Repeater · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6adc2971'
-  seeded: '2026-12-25'
+  source_hash: '75d662c9'
+  seeded: '2026-12-28'
   fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'c335dc15', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', '3247629e', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  sections: ['908e2678', '8a51374c', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '161006da', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '2338a320', '9c175540', '73844333', '3247629e', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '07a67733', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 Höhe, eine abgestimmte Antenne und ein kurzes Kabel bringen mehr Reichweite
@@ -25,6 +25,8 @@ Dach oder Mast aus weitergibt.
 Schraub die Antenne an, bevor du das Funkgerät einschaltest. Ein LoRa-Funkgerät,
 das ohne Antenne sendet, kann seinen eigenen Chip beschädigen.
 {{< /callout >}}
+
+Du tauschst die Antenne? Schalte den Knoten zuerst aus. Ein Knoten sendet zu Zeitpunkten, die du nicht bestimmst, und ein Repeater sendet jedes Mal, wenn er eine Nachricht weitergibt.
 
 Die Antenne, die bei deinem Board dabei war, reicht aus. Schraub sie an, halte
 den Knoten aufrecht und fang an zu schreiben. Eine bessere Antenne am Companion
@@ -198,24 +200,14 @@ Durchlassbereich muss die Frequenz deines Presets enthalten.
 
 ## Montage {#mounting}
 
-- **Über der Dachkante.** Die Antenne braucht freie Sicht in jede Richtung,
-  die sie versorgt. Schon ein paar Meter über den Dächern ringsum helfen.
-  Der Abschnitt [Standort wählen](/repeater-guide/#site) im Repeater-Leitfaden
-  zeigt, wie du die Sicht prüfst.
-- **Weg von Metall.** Dachrinnen, Masten, andere Antennen und Metalldächer
-  neben der Antenne verändern ihre Richtcharakteristik und Abstimmung. Montier
-  sie oben auf dem Mast, nicht daneben.
-- **Senkrecht.** Nimm eine Wasserwaage; siehe [Warum senkrecht](#vertical).
-- **Tropfschlaufe.** Lass das Kabel unterhalb des Steckers durchhängen, bevor
-  es nach oben oder ins Haus führt. Dann tropft das Wasser ab und läuft nicht
-  in die Verbindung.
-- **Dichte jeden Stecker im Freien ab.** Wasser im Stecker erhöht die Dämpfung
-  und lässt den Stift korrodieren. Dichte ihn gegen Regen ab und prüf die
-  Abdichtung jedes Jahr.
-- **Blitz.** Eine Antenne auf dem Dach ist ein Ziel. Ein Gasentladungsableiter
-  im Kabel spricht bei einer Überspannung an und leitet sie zur Erde ab. Halte
-  dich an [Hardware](/repeater-guide/#hardware) im Repeater-Leitfaden und an die
-  örtlichen Vorschriften zur Erdung.
+- **Über der Dachkante.** Die Antenne braucht freie Sicht in jede Richtung, die sie versorgt. Schon ein paar Meter über den umliegenden Dächern helfen. [Standort wählen](/repeater-guide/#site) im Repeater-Leitfaden zeigt, wie du die Sicht prüfst.
+- **Weg von Metall.** Dachrinnen, Masten, andere Antennen und Metalldächer neben der Antenne verändern ihr Strahlungsdiagramm und ihre Abstimmung. Montiere sie oben auf dem Mast, nicht daneben.
+- **Senkrecht.** Nimm eine Wasserwaage, siehe [Warum vertikal](#vertical).
+- **Eine Halterung für Masten.** Befestige den Mast mit einer Halterung, die für Antennenmasten gemacht ist, an einem Teil des Gebäudes, der ihn tragen kann. Ein kurzer Mast zieht im Wind weniger an seiner Halterung als ein langer.
+- **Die Kabeldurchführung.** Die einfachste Durchführung ist keine: Setze das Board in eine Box an der Antenne, mit Solar. Geht doch ein Kabel ins Haus? Nimm eine Öffnung, die es schon gibt, etwa eine Dachdurchführung, und dichte sie ab.
+- **Tropfschleife.** Lass das Kabel unter dem Stecker durchhängen, bevor es nach oben oder ins Haus geht. Wasser tropft dann ab und läuft nicht in die Verbindung.
+- **Dichte jeden Stecker im Freien ab.** Wasser im Stecker erhöht die Dämpfung und lässt den Stift korrodieren. Dichte ihn gegen Regen ab und prüfe die Abdichtung jedes Jahr.
+- **Blitz.** Eine Antenne auf einem Dach ist ein Ziel. Ein Gasableiter im Kabel zündet bei einer Überspannung und leitet sie zur Erde ab. Er schützt das Funkgerät, und dafür braucht er eine echte Erdverbindung. Die Regeln für die Erdung eines Masts sind je nach Land verschieden: Eine Elektrofachkraft oder ein Blitzschutzbetrieb kennt die Regeln, die für dich gelten. Hat das Gebäude einen Blitzschutz? Lass dessen Errichter den Mast anschließen. Siehe auch [Hardware](/repeater-guide/#hardware) im Repeater-Leitfaden.
 
 ## Innerhalb der gesetzlichen Grenze {#legal}
 

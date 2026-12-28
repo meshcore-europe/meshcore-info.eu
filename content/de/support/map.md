@@ -5,11 +5,11 @@ description: Dein MeshCore-Knoten fehlt auf der Karte? Auf der MeshCore-Karte mu
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'c9c05714'
-  seeded: '2026-12-12'
+  source_hash: 'ae11b32f'
+  seeded: '2026-12-28'
   fields: {title: '82a9559b', lead: '21111f71', description: '403b2306'}
-  sections: ['84436a3b', '1b596df3', '4bcffc69', '91dcd131']
-  blocks: ['84436a3b', '0a632d4a', '87f5b97e', '583db2d1', '45866ade', '4aabb7e2', '89091c1d', '34fff39f', 'a13b20c9', 'd4541e59', 'ee0db989', '60cf70ad', '9f6efd17']
+  sections: ['84436a3b', '1b596df3', 'ceb49881', '48d1bc24']
+  blocks: ['84436a3b', '0a632d4a', '87f5b97e', '583db2d1', '45866ade', '4aabb7e2', '89091c1d', '34fff39f', 'b826b06a', 'a13b20c9', '18b0edca', '69bc4fe1', 'ee0db989', '60cf70ad', '9f6efd17']
 ---
 
 Diese Seite bezieht sich auf die MeshCore-Firmware 1.19.0. Auf der
@@ -40,11 +40,13 @@ Ein Observer ist ein Repeater, der per MQTT meldet, was er empfängt.
   wo es Observer gibt. In [MQTT auf deinem Observer](/guides/mqtt/) erfährst du,
   wie dein eigener Repeater zum Observer wird.
 
+**Gehört der Repeater dir?** Öffne seine Seite im [MeshCore Analyzer](https://meshcore-analyzer.eu/) und beanspruche ihn. Die Seite führt dich durch die Schritte, und du brauchst dort ein Konto. Wer die Person hinter einem Repeater sucht, findet dann eine.
+
 ## Jede Karte braucht einen Standort {#location}
 
-Ein Knoten ohne Standort hat auf keiner Karte einen Platz. Bei einem Companion
-legst du ihn in der App fest. Bei einem Repeater oder Room Server legst du ihn
-so fest:
+Ein Knoten ohne Standort hat auf keiner Karte einen Platz. Auf einem Companion stellst du ihn in der App ein. Ein Companion mit GPS nimmt seine eigene Position, sobald du den Empfänger einschaltest: `gps on` unter Command Line, in den Einstellungen der App. Sein Advert trägt die Position nur, wenn das Teilen in den Einstellungen der App eingeschaltet ist.
+
+Auf einem Repeater oder Room Server stellst du ihn so ein:
 
 ```
 set lat 52.0907

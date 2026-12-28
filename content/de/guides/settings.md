@@ -6,11 +6,11 @@ description: Das MeshCore-Funk-Preset für jedes Gebiet in Europa, seine Regione
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'f36679de'
-  seeded: '2026-12-25'
+  source_hash: '74230746'
+  seeded: '2026-12-28'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
-  sections: ['c2f5f2aa', '415afa89', 'd85c203d']
-  blocks: ['d685f78e', '5e3f50d7', '6b30cb6e', '85c2203d', '5347723e', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
+  sections: ['c2f5f2aa', '9e5b0c9b', 'd85c203d', '13093e29']
+  blocks: ['d685f78e', '5e3f50d7', '6b30cb6e', '85c2203d', '5347723e', 'dca82e58', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506', 'c58f2c1f', 'b1ea2316', '3861e2bf', '58173ee6']
 ---
 
 Jedes der folgenden Gebiete nutzt ein eigenes Funk-Preset oder ändert einige
@@ -39,14 +39,7 @@ einem SF7-Preset wie Niederlande. Ein Repeater leitet dann etwa 650 oder 1.500
 davon pro Stunde weiter, und alle um ihn herum teilen sich diese Zahl. Eine
 Nachricht, die weiter reist als nötig, verbraucht einen Teil davon.
 
-**Sende an die kleinste Region, die deine Empfänger erreicht.**
-Regionen sind ineinander verschachtelt: ein Land, eine Provinz, eine lokale
-Gruppe. Jede hat einen eigenen Code, etwa `nl`, `nl-ov` und `nl-ov-zwo`. Eine
-Nachricht für `nl-ov-zwo` bleibt bei den Repeatern dieser Gruppe. Ein Repeater
-gibt nur die Regionen weiter, die er selbst führt. Führt er `nl`, gibt er
-deshalb noch kein `nl-ov` weiter. Trag jeden Repeater in jede Region ein, die
-er bedient, und nur in diese. Welche das sind, weiß deine
-[lokale Gruppe](/community/).
+**Sende an die kleinste Region, die die Leute erreicht, denen du schreibst.** Regionen sind verschachtelt: ein Land, eine Provinz, eine lokale Gruppe, jede mit eigenem Code, wie `nl`, `nl-ov` und `nl-ov-zwo`. Eine Nachricht für `nl-ov-zwo` bleibt bei den Repeatern dieser Gruppe. Ein Repeater gibt nur die Regionen weiter, die er selbst hat: Mit `nl` gibt er `nl-ov` noch nicht weiter. Trage jeden Repeater in jede Region ein, die er versorgt, und nur in diese. Deine [lokale Gruppe](/community/) weiß, welche das sind. [Regionen und Scopes](/guides/regions/) erklärt, was eine Region bewirkt, wo du sie einstellst und was `region denyf` kostet.
 
 **In Grenznähe stimmst du die Regionen mit deinen Nachbarn ab.** Ein Repeater
 in der Nähe eines anderen Landes kann auch dessen Region führen, etwa `fr` auf der
@@ -111,3 +104,11 @@ Umgebung
 [Datenverkehr gering halten](#traffic) kosten keine Reichweite. Wechsle mit
 allen Knoten im Gebiet gleichzeitig auf ein neues Preset: Ein Knoten hört nur
 Knoten mit seinem eigenen Preset. Sprich das in deiner [lokalen Gruppe](/community/) ab.
+
+## Größe des Path Hash {#path-hash}
+
+Ein Pfad nennt jeden Repeater, an dem eine Nachricht vorbeikam, mit den ersten Bytes seines Schlüssels, dem Präfix. Die Größe des Path Hash ist eine Einstellung des Absenders: Sie sagt, wie viele Bytes jedes Präfixes in den Pfad kommen. Mit 1 Byte, dem Standard, gibt es 256 Präfixe, und Repeater teilen sie sich. Ein Pfad zeigt dann nicht, welcher von 2 Repeatern eine Nachricht weitergegeben hat. Mit 2 Bytes gibt es 65,536 Präfixe.
+
+Die Größen arbeiten zusammen. Ein Repeater mit Firmware 1.14 oder neuer gibt jede Größe weiter, egal was bei ihm selbst eingestellt ist. Firmware 1.13 und älter verwirft eine Nachricht mit 2 oder 3 Bytes. Ein längerer Hash verkürzt auch den längsten Pfad: 64 Repeater mit 1 Byte, 32 mit 2 und 21 mit 3.
+
+Nimm die Größe, die dein Gebiet nutzt, damit jeder Pfad in deinem Gebiet gleich zu lesen ist. Die Gebiete unten nennen sie dort, wo sie geändert wurde. Auf einem Repeater lautet der Befehl `set path.hash.mode 1` für 2 Bytes. Auf einem Companion stellst du sie in den experimentellen Einstellungen der App ein, und manche Presets in der App setzen 2 Bytes für dich.

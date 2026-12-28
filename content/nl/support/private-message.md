@@ -5,11 +5,11 @@ description: 'Stuur een privébericht (direct bericht) in MeshCore: open een con
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '84f28bf0'
-  seeded: '2026-12-12'
+  source_hash: '19f06a4a'
+  seeded: '2026-12-28'
   fields: {title: '06d6ad69', lead: '9694b25d', description: 'e8dd93f7'}
-  sections: ['4540cad4', 'd3d493b0', '8bcdfc98', 'c26b7b75']
-  blocks: ['587fe5be', 'e469a54c', '793b71d0', 'cdc84c48', '954af594', '32fca9b3', 'ddd00071', '35ba6c14', '71af397b', '0bc49614', '0dcfcae6']
+  sections: ['4540cad4', 'd3d493b0', 'bd4306c8', '2dd0c476']
+  blocks: ['587fe5be', 'e469a54c', '793b71d0', 'cdc84c48', '954af594', '32fca9b3', '581490bc', '35ba6c14', '03251437', '71af397b', '3dc83098', '0dcfcae6']
 ---
 
 Deze pagina gaat uit van MeshCore-firmware 1.19.0. Menunamen kunnen per appversie iets verschillen.
@@ -30,20 +30,16 @@ onderweg geven het door zonder het te lezen.
 
 ## Hoe het bericht de weg vindt {#route}
 
-Je eerste bericht aan een contact gaat als flood: elke repeater die het
-hoort, geeft het door. De bevestiging brengt de route terug die het bericht
-heeft afgelegd. Je volgende berichten volgen die route, en alleen de repeaters
-op die route zenden.
+Je eerste bericht aan een contact gaat als flood: elke repeater die het hoort, geeft het door. De bevestiging brengt de route terug die het nam. Je volgende berichten volgen die route, en alleen de repeaters daarop zenden. Je node bewaart de route bij het contact, 1 route per contact, en de app leest hem daar uit.
 
 Als de route wegvalt, verstuurt de app het bericht opnieuw. Standaard gaat de
 laatste poging als flood. Een nieuwe route vervangt dan de oude. Je kunt de
 route naar dat contact ook zelf resetten in de app.
 
+Een kanaalbericht heeft geen opgeslagen route: het gaat altijd als flood. Wil je het pad zien dat een bericht nam, open het dan bij Kanalen op de [MeshCore Analyzer](https://meshcore-analyzer.eu/). Daar zie je welke repeaters het bericht hebben doorgegeven en welke observers het hebben gehoord. Een observer is een node die via MQTT doorstuurt wat hij hoort.
+
 ## Het bericht komt niet aan {#fails}
 
-Een bericht zonder bevestiging heeft de ander niet bereikt, of de bevestiging
-is op de terugweg verloren gegaan. Zie
-[berichten komen niet aan](/support/messages/#direct) voor de oorzaken, de
-meest waarschijnlijke eerst.
+De app markeert een privébericht als de ontvanger bevestigt dat het is aangekomen. Een bericht zonder dat teken heeft de andere kant niet bereikt, of de bevestiging is op de terugweg verloren gegaan. Bij [berichten komen niet aan](/support/messages/#direct) staan de oorzaken, de meest waarschijnlijke eerst.
 
 Volgende stap: [een repeater bereiken](/support/reach-repeater/).

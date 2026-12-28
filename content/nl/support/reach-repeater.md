@@ -5,11 +5,11 @@ description: 'Verbinding maken met een MeshCore-repeater: log via de mesh in van
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '58a1365d'
-  seeded: '2026-12-12'
+  source_hash: '394d122b'
+  seeded: '2026-12-28'
   fields: {title: '7980bb59', lead: '2bc4333f', description: 'e5fa9e88'}
-  sections: ['d9b70762', 'ece998c4', '37a97b1a', '3f79388d']
-  blocks: ['587fe5be', 'a9e9c8cc', '4ef4fe74', 'ba15229a', '483d0679', '1b59dda7', 'bd79d551', '06261154', '141ee3ef', '9e32cba7', '0dfff463', '4d146221']
+  sections: ['d9b70762', 'ece998c4', '9b5a2e98', '132ddc0b', '3f79388d']
+  blocks: ['587fe5be', 'a9e9c8cc', '4ef4fe74', 'ba15229a', '483d0679', '1b59dda7', 'bd79d551', '06261154', '141ee3ef', 'a7f85cc4', '52d278f6', 'd47efac6', '2dd5c78f', 'df304104', '9e32cba7', '0dfff463', '4d146221']
 ---
 
 Deze pagina gaat uit van MeshCore-firmware 1.19.0. Menunamen kunnen per appversie
@@ -47,6 +47,18 @@ opnieuw vanaf een hogere plek, of controleer de route hieronder.
 **Volg de route.** Vanuit de app stuur je een trace langs de route naar een
 contact. Elke repeater onderweg voegt toe hoe goed hij de vorige hoorde. Zo zie
 je welke hop zwak is.
+
+**Lees de getallen.** De waarde per hop is de SNR in dB: hoe ver het signaal boven of onder de ruis lag. LoRa leest een signaal onder de ruis nog. De firmware rekent met -10 dB als laagste SNR op SF8 en -7.5 dB op SF7, en beoordeelt een hop 10 dB boven die grens als zeker. Een hop op 0 dB of hoger op SF8 is dus goed. Een hop bij de grens laat berichten vallen.
+
+## Van wie is hij? {#owner}
+
+Een repeater is van de persoon die hem heeft neergezet. Je vindt die op 3 manieren:
+
+- **Op de MeshCore Analyzer.** Zoek de repeater op naam op [meshcore-analyzer.eu](https://meshcore-analyzer.eu/). Op zijn pagina staat wanneer hij voor het laatst is gehoord. Een eigenaar die de repeater daar heeft geclaimd, staat op de pagina. Anders staat er dat hij niet geclaimd is.
+- **Op de repeater.** Een eigenaar kan contacttekst op de repeater opslaan, en andere nodes kunnen die tekst via de mesh opvragen.
+- **Via de lokale groep.** Vraag het de [lokale groep](/community/) van het gebied, en noem de repeater.
+
+Beheer je zelf een repeater? Met `set owner.info <text>` sla je op hoe je te bereiken bent, in hoogstens 119 tekens. Claim je repeater ook op de Analyzer.
 
 ## Hij antwoordt niet {#fails}
 

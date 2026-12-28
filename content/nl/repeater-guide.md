@@ -6,11 +6,11 @@ eyebrow: 868 MHz · tot 500 mW · licentievrij
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'dc269d66'
-  seeded: '2026-12-25'
+  source_hash: '00c4be8b'
+  seeded: '2026-12-28'
   fields: {title: '4608abcd', lead: 'bc670c65', description: '9e483ce5', eyebrow: '9fd33416'}
-  sections: ['a991144a', '53c838fd', 'ede40fa5', '29faa3e7', '53a826f0', 'b9991666', '6011f584', 'b6f31ccc', 'ec903c7d', '4476f476', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
-  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', 'a0457619', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '0d2b5202', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd3af2600', 'efd2aa3c', '1665c889', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '62eb1543', '002619f6', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
+  sections: ['a991144a', '53c838fd', '31696fe2', '29faa3e7', '12436b2b', 'b9991666', '6011f584', 'b6f31ccc', '107fb99a', 'b174bbb7', '92beca03', '17634750', 'cadf6024', 'e9cc6834', '2e6e59ca', 'cc266810']
+  blocks: ['154bfe2c', 'ed2b1adf', '432543ee', '4e140e98', '6256f960', 'd0f7543a', '9ef3580f', '945e5c87', 'f10f753e', 'd0ef4c21', '3476aef7', '1bab7bec', '900b7129', '2b9fab3b', 'b13d1947', 'c2bad16f', '636edc86', 'c2d6bcd1', '1cea1a15', '7f12b175', '98874949', '96d1ebad', 'dbd9fa1f', '841c9a95', 'ca7fb880', '9958aad3', '73642ab6', 'cca1bbdf', '64ef011d', '797cf601', '8265af24', 'b2b5e54d', 'e57141b3', 'fbe995bb', 'a116fdfc', 'dd084dc7', 'a3836de0', '410efb21', 'f5c0c0ac', 'e7f16724', 'd3af2600', 'efd2aa3c', '1665c889', '2b1d995b', '992bed82', 'e34f0968', '6555ea61', '1cf814f7', '62eb1543', '002619f6', '061fdd52', '40cff582', 'bdc66db0', 'b59f248c', '7184bd63', 'de5a24f9', '351f01e0', '48c7422f', '9d3c0836', '50af0550', 'dd7c556b', '240126df', 'bba068a3', '19f7f037', '81a475b8', 'a53e42b5', '36ff1db4', 'e4ca8602', 'e4594afd', '3b24b8e9', '58330858', '68f2966e', 'd7418228', '23536e60', 'cbc5c2d1', '2ea02ba9', '92540256', '6e21f681', 'a8c12311', '3382ae7f', 'cdeafb0f', '7cf2bc81']
 ---
 
 Repeaters dragen de mesh. Companions, de radio's waarmee je berichten stuurt, geven berichten niet door. Zonder repeaters bereik je dus alleen de mensen binnen direct bereik. Een repeater op de juiste plek breidt de mesh uit voor iedereen in de buurt. Deze gids gaat uit van MeshCore-firmware 1.19.0.
@@ -52,23 +52,12 @@ geen extra verkeer.
 
 Hoogte weegt zwaarder dan vermogen. LoRa op 868 MHz komt het verst langs een vrije zichtlijn. Heuvels, gebouwen en dichte bomen kosten veel meer bereik dan een paar extra milliwatt kunnen goedmaken.
 
-- **Ga hoog.** Een dak, een mast, een hoog gebouw of een heuvel bereikt veel meer
-  dan een vensterbank. Een paar meter boven de daken eromheen helpt al.
-  Voorbeelden vind je bij de [locaties die DTIS gebruikt](https://www.dtis.io/locaties)
-  in Nederland: 30 repeaters, op 10 tot 208 m hoogte. In Drenthe staat een repeater
-  op de [tv-toren bij Hoogersmilde](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/).
-- **Houd de antenne vrij.** Monteer hem boven dakranden, uit de buurt van
-  metaal, dakgoten en andere antennes.
-- **Bekijk het zicht.** Tools zoals [HeyWhatsThat](https://www.heywhatsthat.com/)
-  laten zien wat je vanaf een locatie kunt zien. De MeshCore-app
-  [berekent wat een repeater daar kan bereiken](#check-site).
-- **Laat ruimte vrij.** Een radiopad heeft vrije ruimte rond de directe lijn nodig,
-  niet alleen de lijn zelf. Op 868 MHz is die ruimte ongeveer 20 m rond het
-  midden van een pad van 5 km. Bij 20 km is dat ongeveer 40 m.
-- **Vraag toestemming.** Zorg dat de eigenaar van het dak of de mast akkoord gaat,
-  en spreek af hoe je de repeater voor onderhoud bereikt. Stuur de eigenaar
-  [Een repeater op je gebouw](/guides/host-a-repeater/). Die pagina beantwoordt hun vragen
-  en bevat een korte overeenkomst die ze kunnen ondertekenen.
+- **Ga hoog.** Een dak, een mast, een hoog gebouw of een heuvel dekt veel meer dan een vensterbank. Zelfs een paar meter boven de daken eromheen helpt. Voorbeelden vind je bij de [locaties die DTIS gebruikt](https://www.dtis.io/locaties) in Nederland: 30 repeaters, 10 tot 208 m hoog. In Drenthe staat een repeater op de [tv-toren van Hoogersmilde](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/).
+- **Houd de antenne vrij.** Monteer hem boven dakranden, weg van metaal, goten en andere antennes.
+- **Binnen kost bereik.** Een repeater op zolder of op een balkon werkt, met minder bereik. Muren en het dak nemen signaal weg, en metaal houdt het tegen: folie in de isolatie, zonnepanelen, een metalen dak. Test eerst met een companion op die plek. Bereikt die alleen repeaters die je al bereikt? Dan voegt een repeater daar verkeer toe en geen dekking.
+- **Controleer het zicht.** Tools zoals [HeyWhatsThat](https://www.heywhatsthat.com/) laten zien wat je vanaf een locatie kunt zien. De MeshCore-app [rekent uit wat een repeater daar kan bereiken](#check-site).
+- **Laat ruimte vrij.** Een radiopad heeft vrije ruimte nodig rond de rechte lijn, niet alleen de lijn zelf. Bij 868 MHz is die ruimte ongeveer 20 m rond het midden van een pad van 5 km. Over 20 km is het ongeveer 40 m.
+- **Vraag toestemming.** Vraag de eigenaar toestemming voor het dak of de mast, en spreek af hoe je bij de repeater komt voor onderhoud. Stuur hem [Een repeater op je gebouw](/guides/host-a-repeater/). Daar staan de antwoorden op zijn vragen en een korte afspraak om te tekenen.
 
 ### Een locatie controleren in de app {#check-site}
 
@@ -106,22 +95,12 @@ in plaats van die van MeshCore.
 
 ## Hardware {#hardware}
 
-- **Board.** Kies een zuinig nRF52-board, zoals de
-  [Heltec T114](/devices/), RAK WisBlock of de SenseCAP Solar Node. ESP32-boards
-  gebruiken meer stroom (de apparatenpagina geeft die aan met Hoog). Daardoor is
-  draaien op zonne-energie lastig.
-- **Antenne.** Gebruik een antenne die gemaakt is voor 868 MHz, en monteer die verticaal. De
-  [antennegids](/guides/antenna/) behandelt typen, connectoren, kabel en
-  montage. De versterking van de antenne telt mee voor de wettelijke vermogensgrens. Zie
-  [Wettelijke grenzen](#legal).
-- **Kabel.** Houd coaxkabel kort, of gebruik kabel met weinig verlies. Op 868 MHz
-  kan een paar meter dunne kabel de helft van je vermogen kosten.
-- **Behuizing.** Gebruik een weerbestendige kast (IP65 of beter) met een kabelwartel,
-  een ventilatie- of afvoergat tegen condens, en een lichte kleur of zonnekap.
-  Accu's hebben last van hitte en kun je onder het vriespunt niet laden.
-- **Bliksem.** Een antenne op een dak is een doelwit voor bliksem. Volg de lokale regels voor
-  aarding, of monteer de antenne waar een inslag de bedrading van het gebouw niet
-  bereikt.
+- **Board.** Kies een zuinig nRF52-board zoals de [Heltec T114](/devices/), RAK WisBlock of de SenseCAP Solar Node. ESP32-boards verbruiken meer stroom (de apparatenpagina markeert ze als Hoog), en dat maakt draaien op zonne-energie lastig.
+- **Antenne.** Gebruik een antenne voor 868 MHz, verticaal gemonteerd. De [antennegids](/guides/antenna/) behandelt types, connectoren, kabel en montage. De antennewinst telt mee voor de wettelijke vermogensgrens, zie [Wettelijke grenzen](#legal).
+- **Kabel.** Houd coaxkabel kort, of gebruik kabel met weinig verlies. Bij 868 MHz kan een paar meter dunne kabel de helft van je vermogen kosten.
+- **Behuizing.** Een weerbestendig kastje (IP65 of beter) met een kabelwartel, een ontluchting of afvoergaatje tegen condens, en een lichte kleur of zonnekap. Batterijen lijden onder hitte en kunnen onder het vriespunt niet worden geladen. Voor een geprinte behuizing vraag je je [lokale groep](/community/) om een printbestand dat bij je board past.
+- **Bliksem.** Een antenne op een dak is een doelwit. Volg de lokale regels voor aarding, of monteer hem waar een inslag de bedrading van het gebouw niet bereikt.
+- **Sensoren.** Een sensor zoals een BME280 (temperatuur, luchtvochtigheid, luchtdruk) of een INA3221 (spanning en stroom) sluit je aan via I2C: 4 draden voor 3.3 V, massa, SDA en SCL. De pinnen verschillen per board. De firmware zoekt bij het opstarten naar de sensoren waarmee hij is gebouwd, op hun gebruikelijke adres: 0x76 voor een BME280, 0x42 voor een INA3221. Niet in de build van elk board zit elke sensor.
 
 **Bekijk complete builds.** De Tsjechische community zet
 [repeater-builds](https://meshcore.cz/en:hardware:stavby) op een rij, met de onderdelen,
@@ -222,6 +201,8 @@ alleen nodes binnen direct bereik en kost één uitzending. Een nieuwe repeater 
 er elke 2 minuten een, totdat je een instelling opslaat. Wil je ze houden, stel
 `advert.interval` dan in op een waarde tussen 60 en 240 minuten.
 
+**Laat de vertragingen met rust.** `txdelay` (0.5) en `direct.txdelay` (0.3) bepalen hoe lang je repeater willekeurig wacht voordat hij een pakket doorstuurt, zodat 2 repeaters die hetzelfde pakket hoorden niet op hetzelfde moment zenden. `rxdelay` (0, uit) is experimenteel. Verander ze alleen als de [instellingen van jouw gebied](/guides/settings/) een andere waarde noemen.
+
 **Kies een naam.** Noem hem zoals je lokale groep haar repeaters noemt.
 Zonder groep zet je het land, de plaats en een korte naam erin, zoals
 `DE-63477-MUF1`. Andere beheerders zien dan waar de repeater staat. Een naam
@@ -279,6 +260,8 @@ Na een update laat `ver` zien welke firmwareversie er nu draait.
    en antwoordt met het adres van zijn uploadpagina.
 3. Verbind je telefoon of laptop binnen wifibereik met dat netwerk, open het
    adres en upload het bestand.
+
+Dat netwerk is alleen voor de upload. Een repeater met standaard-MeshCore meldt zich niet aan op je eigen wifi-netwerk.
 
 ## Wettelijke grenzen {#legal}
 

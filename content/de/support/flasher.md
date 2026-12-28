@@ -5,11 +5,11 @@ description: Der MeshCore Web-Flasher funktioniert nicht? Nimm Chrome, Edge oder
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '18c721ad'
-  seeded: '2026-12-18'
+  source_hash: '3e7e867b'
+  seeded: '2026-12-28'
   fields: {title: 'f292794c', lead: '7b3f77ba', description: '7391c9fe'}
-  sections: ['bf132b25', '07e60746', 'c372e7b8', '447b496e', 'b42fa3a6', '2dd4212b', '4607a624']
-  blocks: ['bf132b25', '102d8b39', 'fa65f413', '32e1d9dc', 'bccadf4d', '4dab4f65', '2b76aaee', '489efc8a', '6ec1d0de', '663e6e3a', 'a6c4da1c', '639c01bb', '117fbcd9', 'af3b96ea', 'e4fb2b33', '2a804d39', '9f6efd17']
+  sections: ['bf132b25', '07e60746', 'c372e7b8', '447b496e', 'b42fa3a6', '2dd4212b', '95a94eea']
+  blocks: ['bf132b25', '102d8b39', 'fa65f413', '32e1d9dc', 'bccadf4d', '4dab4f65', '2b76aaee', '489efc8a', '6ec1d0de', '663e6e3a', 'a6c4da1c', '639c01bb', '117fbcd9', 'af3b96ea', 'e4fb2b33', '2a804d39', '971a74a3', '9f6efd17']
 ---
 
 Diese Seite bezieht sich auf die MeshCore-Firmware 1.19.0 und den Flasher auf dieser Website.
@@ -57,6 +57,8 @@ Oder füg dich der Gruppe `dialout` hinzu und melde dich neu an.
 
 Drück auf [flasher.meshcore.io](https://flasher.meshcore.io) `Erase Flash`
 und flash danach erneut. Dabei löschst du auch den Schlüssel und die Kontakte des Knotens.
+
+So setzt du einen Knoten auch auf die Werkseinstellungen zurück. Auf einem Repeater oder einem Room Server macht der Befehl `erase` dasselbe über USB: Er löscht den Speicher des Knotens, mit seinen Einstellungen und seiner Identität, und das lässt sich nicht rückgängig machen. Ein Companion mit Benutzertaste hat eine [Rettungskonsole](/support/bluetooth/#rescue), in der `erase` auch funktioniert.
 
 **Kommst du nicht weiter?** Frag deine [lokale Gruppe](/community/) oder sieh dir die anderen
 [Probleme](/support/) an.

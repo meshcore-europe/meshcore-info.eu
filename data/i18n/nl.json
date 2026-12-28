@@ -3,7 +3,7 @@
     "language": "nl",
     "name": "Nederlands",
     "managed_by": "community",
-    "updated": "2026-12-25"
+    "updated": "2026-12-28"
   },
   "site_tagline": {
     "value": "Berichten zonder netwerk, door heel Europa",
@@ -149,6 +149,12 @@
     "_seeded": "2026-11-30",
     "_source": "9116c988"
   },
+  "meta_title.guides-regions": {
+    "value": "MeshCore-regio's en scopes: welke je instelt",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "54df9a0f"
+  },
   "meta_title.guides-resilient": {
     "value": "Stop floods en spam op een MeshCore-mesh",
     "_ai": true,
@@ -281,6 +287,66 @@
     "_seeded": "2026-12-12",
     "_source": "920c9aa7"
   },
+  "meta_title.support-the-basics": {
+    "value": "De basis van MeshCore: veelgestelde vragen",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "b347b828"
+  },
+  "meta_title.support-app-and-companion": {
+    "value": "De MeshCore-app en je companion: veelgestelde vragen",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "5b72dd5a"
+  },
+  "meta_title.support-people-and-the-network": {
+    "value": "Mensen en de MeshCore-mesh bij jou in de buurt: veelgestelde vragen",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "bb95b1b0"
+  },
+  "meta_title.support-radio-settings": {
+    "value": "Radio-instellingen van MeshCore: veelgestelde vragen",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "7038698b"
+  },
+  "meta_title.support-regions-and-scopes": {
+    "value": "MeshCore-regio's en scopes: veelgestelde vragen",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "b77b700d"
+  },
+  "meta_title.support-placing-a-repeater": {
+    "value": "Een MeshCore-repeater plaatsen: veelgestelde vragen",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "5b826994"
+  },
+  "meta_title.support-managing-a-repeater": {
+    "value": "Een MeshCore-repeater beheren: veelgestelde vragen",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "252b06b8"
+  },
+  "meta_title.support-choosing-a-device": {
+    "value": "Een MeshCore-apparaat kiezen: veelgestelde vragen",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "18b5eddc"
+  },
+  "meta_title.support-flashing-and-firmware": {
+    "value": "MeshCore-firmware flashen: veelgestelde vragen",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "c50112af"
+  },
+  "meta_title.support-messages-and-channels": {
+    "value": "Berichten en kanalen in MeshCore: veelgestelde vragen",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "d40b558f"
+  },
   "site_description": {
     "value": "De communitygids voor MeshCore in Europa: beginnen, hardware, lokale groepen, dekkingskaarten en repeaters. Niet-commercieel en open source.",
     "_ai": true,
@@ -307,12 +373,7 @@
     "_seeded": "2026-10-26",
     "_source": "61e8d44a"
   },
-  "nav_devices": {
-    "value": "Apparaten",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "4ba5121d"
-  },
+  "nav_devices": "Apparaten",
   "nav_community": "Community",
   "nav_map": "Kaart",
   "nav_repeater_guide": {
@@ -1127,12 +1188,7 @@
     "_seeded": "2026-10-26",
     "_source": "f7361695"
   },
-  "community_all": {
-    "value": "Alles",
-    "_ai": true,
-    "_seeded": "2026-10-28",
-    "_source": "a52ace42"
-  },
+  "community_all": "Alles",
   "community_missing_body": {
     "value": "Iedereen kan een lokale groep toevoegen. Open een issue met de naam, het gebied en de links. Een beheerder voegt de groep dan in één keer aan elke taal toe. Werkt je groep samen met een gemeente, een brandweer of de civiele bescherming? Zet dat in het issue, met een openbare link. Wij voegen dat dan toe aan de beschrijving van je groep.",
     "_ai": true,
@@ -3506,12 +3562,7 @@
     "_seeded": "2026-10-26",
     "_source": "133bcbfc"
   },
-  "guides_card_devices_title": {
-    "value": "Apparaten",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "4ba5121d"
-  },
+  "guides_card_devices_title": "Apparaten",
   "guides_card_devices_desc": {
     "value": "Vergelijk boards op rol, prijs en voeding, en kies het board dat bij je past.",
     "_ai": true,
@@ -3529,6 +3580,18 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "8e18863a"
+  },
+  "guides_card_regions_title": {
+    "value": "Regio's en scopes",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "72142362"
+  },
+  "guides_card_regions_desc": {
+    "value": "Een regio houdt een bericht in het gebied waarvoor het bedoeld is. Welke je instelt, waar je dat doet en hoe je een andere regio bereikt.",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "f7b6ca47"
   },
   "guides_card_antenna_title": {
     "value": "Antennegids",
@@ -4750,12 +4813,7 @@
     "_seeded": "2026-10-26",
     "_source": "a96ceeac"
   },
-  "cli_group_routing": {
-    "value": "Routering",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "bcba696f"
-  },
+  "cli_group_routing": "Routering",
   "cli_group_regions": "Regio's",
   "cli_group_access": "Toegang",
   "cli_group_neighbours": "Buren",
@@ -7116,6 +7174,18 @@
     "_ai": true,
     "_seeded": "2026-12-12",
     "_source": "fbb03002"
+  },
+  "menu_guide_regions": {
+    "value": "Regio's en scopes",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "72142362"
+  },
+  "menu_guide_regions_sub": {
+    "value": "Welke regio je instelt, en waar",
+    "_ai": true,
+    "_seeded": "2026-12-28",
+    "_source": "ab3165cb"
   },
   "menu_guide_resilient": {
     "value": "Maak de mesh weerbaar",

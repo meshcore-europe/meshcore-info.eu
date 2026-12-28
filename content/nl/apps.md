@@ -5,11 +5,11 @@ description: Welke MeshCore-app werkt op je telefoon of computer. De officiële 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'a54cfc5d'
-  seeded: '2026-12-12'
+  source_hash: 'f160e0a7'
+  seeded: '2026-12-28'
   fields: {title: '1fea7973', lead: 'caf881ef', description: '956e60dc'}
-  sections: ['7fba86c7', '438d14e2', '3b5736c0', '147c61e4', '8f48ab31', '74b4770b', '65152505']
-  blocks: ['d5acf5ef', '9a0773a3', 'e57ea43d', '416a92da', '0fc17130', 'c6bcf884', 'cbab7692', '860c7150', 'cde72649', '4425d23c', '29d77ff9', '5ada6fd9', '1e55896d', 'f8db1d5d', '3664b0e7', '2f2c3789', '85cd8d4c', 'b9147ee5']
+  sections: ['7fba86c7', '438d14e2', '3b5736c0', 'caf1acec', 'd9c87eb3', '147c61e4', '8f48ab31', '74b4770b', '65152505']
+  blocks: ['d5acf5ef', '9a0773a3', 'e57ea43d', '416a92da', '0fc17130', 'c6bcf884', 'cbab7692', '860c7150', 'cde72649', '4ceebc17', 'f028a4ba', '79b9eeb3', '94bea591', '98336366', '4425d23c', '29d77ff9', '5ada6fd9', '1e55896d', 'f8db1d5d', '3664b0e7', '2f2c3789', '85cd8d4c', 'b9147ee5']
 ---
 
 Deze pagina beschrijft de officiële MeshCore-app 1.52.0, gecontroleerd op
@@ -44,6 +44,19 @@ server via de radio beheert. In de versies voor Windows en macOS is dat gratis
 ontgrendeld.
 
 De officiële app is niet open source. De firmware is dat wel, onder de MIT-licentie.
+
+## Instellingen op je companion {#companion}
+
+Sommige instellingen staan op de companion en niet in de app. Sinds firmware 1.18 typ je ze in bij Command Line, in de instellingen van de app, versie 1.50 of later. Bij [CLI-commando's](/guides/cli/) staan ze allemaal.
+
+- **De piep:** `set buzzer off` of `set buzzer on`, op een board met een buzzer. Meldingen zijn een instelling van de app op je telefoon.
+- **Het scherm:** dat gaat na 15 seconden uit. Met `set ui.auto_off_delay <seconds>` verander je dat, en met `0` blijft het aan.
+- **GPS:** uit tot je `gps on` typt. `gps off` spaart de batterij.
+- **Uitzetten:** `poweroff`, op een board dat zichzelf kan uitschakelen. De node stuurt geen antwoord.
+
+## Eén app tegelijk {#connection}
+
+Een companion houdt 1 Bluetooth-verbinding tegelijk vast. Wil je een andere telefoon of computer gebruiken, verbreek dan eerst de eerste. Je sleutel, contacten en kanalen staan op de companion, dus elke app die je verbindt toont dezelfde. Een bericht wordt één keer aan de app gegeven, dus het verschijnt op maar 1 telefoon.
 
 ## Andere apps {#others}
 

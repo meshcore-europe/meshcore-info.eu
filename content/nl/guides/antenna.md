@@ -6,11 +6,11 @@ eyebrow: Companion en repeater · 868 MHz
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '6adc2971'
-  seeded: '2026-12-25'
+  source_hash: '75d662c9'
+  seeded: '2026-12-28'
   fields: {title: '3a76cb0e', lead: 'd82ec429', description: '81cd8982', eyebrow: 'd2203a35'}
-  sections: ['908e2678', 'c335dc15', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '5d409772', 'de04ca41', 'a23f19c6', '93846db4']
-  blocks: ['908e2678', '0868bca9', '081db416', '9c175540', '73844333', '3247629e', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '333b2185', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
+  sections: ['908e2678', '8a51374c', 'f1f521c0', 'c44ecd76', '851afd23', '7d62b6d0', 'd8832cfa', '5b70b9e8', '14a38e92', '161006da', 'de04ca41', 'a23f19c6', '93846db4']
+  blocks: ['908e2678', '0868bca9', '081db416', '2338a320', '9c175540', '73844333', '3247629e', '07e4fbad', '32d64d0d', 'ef66133c', '558c115b', '2fe90a88', '5d28e314', 'ab15eeb7', 'e9b3d055', 'dd757d4a', '2cbd0b58', '21c67ec0', '522e3063', 'fa46c89f', '1e6ccb3a', 'a3e53320', '6ae131c0', '98f350c6', '138d049d', 'c6a40d8d', '2fc98ff1', '5ea29ee5', 'cfbd64e1', '48833347', '56a82a5c', '4ef7e883', '711e4fee', '1f7844ed', '6b188411', '8da9aa78', '4c2d8bbc', 'a721a9d0', '69c1dc1a', '07a67733', '3f9f3471', '5af4ae3b', 'fa5095fd', '65eeb436', '15aa0eca', 'a8f5b505', '57f35115', '8e5e4975', '89764d3d']
 ---
 
 Hoogte, een afgestemde antenne en een korte kabel leveren meer bereik op
@@ -24,6 +24,8 @@ repeater. Dat is een node die berichten vanaf een dak of mast doorgeeft.
 Sluit de antenne aan voordat je de radio aanzet. Een LoRa-radio die
 zonder antenne zendt, kan zijn eigen chip beschadigen.
 {{< /callout >}}
+
+Wissel je de antenne? Zet de node eerst uit. Een node zendt op momenten die je niet kiest, en een repeater zendt elke keer dat hij een bericht doorgeeft.
 
 De antenne die bij je board zat, voldoet. Sluit hem aan, houd de node rechtop en begin met berichten sturen. Een betere antenne op een companion levert weinig op. Een repeater binnen bereik levert veel op.
 
@@ -195,24 +197,14 @@ doorlaatband moet de frequentie van je preset bevatten.
 
 ## Montage {#mounting}
 
-- **Boven de dakrand.** De antenne heeft vrij zicht nodig in elke richting
-  die hij moet bestrijken. Zelfs een paar meter boven de daken rondom helpt al.
-  [Kies een locatie](/repeater-guide/#site) in de repeatergids laat zien
-  hoe je het zicht controleert.
-- **Weg van metaal.** Dakgoten, masten, andere antennes en metalen daken
-  naast de antenne veranderen zijn stralingspatroon en afstemming. Monteer hem
-  bovenop de mast, niet ernaast.
-- **Rechtop.** Gebruik een waterpas; zie [Waarom verticaal](#vertical).
-- **Druiplus.** Laat de kabel onder de connector hangen voordat hij omhoog
-  of naar binnen gaat. Het water druppelt er dan af en loopt niet de
-  verbinding in.
-- **Dicht elke buitenconnector af.** Water in een connector verhoogt het
-  verlies en laat de pin corroderen. Dicht hem af tegen regen en controleer
-  de afdichting elk jaar.
-- **Bliksem.** Een antenne op een dak is een doelwit. Een
-  gasontladingsafleider in de kabel slaat aan bij een piekspanning en
-  leidt die af naar aarde. Volg [Hardware](/repeater-guide/#hardware) in de
-  repeatergids en de regels voor aarding die bij jou gelden.
+- **Boven de dakrand.** De antenne heeft vrij zicht nodig in elke richting die ze bedient. Zelfs een paar meter boven de daken eromheen helpt. Bij [Kies een plek](/repeater-guide/#site) in de repeatergids lees je hoe je het zicht controleert.
+- **Weg van metaal.** Goten, masten, andere antennes en metalen daken naast de antenne veranderen het stralingspatroon en de afstemming. Monteer de antenne boven op de mast, niet ernaast.
+- **Rechtop.** Gebruik een waterpas, zie [Waarom verticaal](#vertical).
+- **Een beugel voor masten.** Zet de mast vast met een beugel die voor antennemasten is gemaakt, aan een deel van het gebouw dat hem kan dragen. Een korte mast trekt in de wind minder aan zijn beugel dan een lange.
+- **De kabeldoorvoer.** De eenvoudigste doorvoer is geen doorvoer: zet het board in een kastje bij de antenne, op zonne-energie. Gaat er toch een kabel naar binnen? Gebruik een opening die er al is, zoals een dakdoorvoer, en dicht die af.
+- **Druiplus.** Laat de kabel onder de connector doorhangen voordat hij omhoog of naar binnen gaat. Water druipt er dan af en loopt de verbinding niet in.
+- **Dicht elke connector buiten af.** Water in een connector verhoogt het verlies en tast de pen aan. Dicht hem af tegen regen en controleer de afdichting elk jaar.
+- **Bliksem.** Een antenne op een dak is een doelwit. Een gasontladingsafleider in de kabel slaat door bij een overspanning en leidt die naar aarde. Hij beschermt de radio, en daarvoor heeft hij een echte aardverbinding nodig. De regels voor het aarden van een mast verschillen per land: een elektricien of een installateur van bliksembeveiliging kent de regels die voor jou gelden. Heeft het gebouw bliksembeveiliging? Laat de installateur daarvan de mast aansluiten. Zie ook [Hardware](/repeater-guide/#hardware) in de repeatergids.
 
 ## Binnen de wettelijke grens {#legal}
 

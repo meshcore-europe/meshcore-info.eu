@@ -5,11 +5,11 @@ description: Welche MeshCore-App auf deinem Handy oder Computer läuft. Die offi
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'a54cfc5d'
-  seeded: '2026-12-12'
+  source_hash: 'f160e0a7'
+  seeded: '2026-12-28'
   fields: {title: '1fea7973', lead: 'caf881ef', description: '956e60dc'}
-  sections: ['7fba86c7', '438d14e2', '3b5736c0', '147c61e4', '8f48ab31', '74b4770b', '65152505']
-  blocks: ['d5acf5ef', '9a0773a3', 'e57ea43d', '416a92da', '0fc17130', 'c6bcf884', 'cbab7692', '860c7150', 'cde72649', '4425d23c', '29d77ff9', '5ada6fd9', '1e55896d', 'f8db1d5d', '3664b0e7', '2f2c3789', '85cd8d4c', 'b9147ee5']
+  sections: ['7fba86c7', '438d14e2', '3b5736c0', 'caf1acec', 'd9c87eb3', '147c61e4', '8f48ab31', '74b4770b', '65152505']
+  blocks: ['d5acf5ef', '9a0773a3', 'e57ea43d', '416a92da', '0fc17130', 'c6bcf884', 'cbab7692', '860c7150', 'cde72649', '4ceebc17', 'f028a4ba', '79b9eeb3', '94bea591', '98336366', '4425d23c', '29d77ff9', '5ada6fd9', '1e55896d', 'f8db1d5d', '3664b0e7', '2f2c3789', '85cd8d4c', 'b9147ee5']
 ---
 
 Diese Seite bezieht sich auf die offizielle MeshCore-App 1.52.0, geprüft am
@@ -48,6 +48,19 @@ ist diese Funktion kostenlos freigeschaltet.
 
 Die offizielle App ist nicht Open Source. Die Firmware schon, unter der
 MIT-Lizenz.
+
+## Einstellungen auf deinem Companion {#companion}
+
+Manche Einstellungen liegen auf dem Companion und nicht in der App. Seit Firmware 1.18 tippst du sie unter Command Line ein, in den Einstellungen der App, Version 1.50 oder neuer. Unter [CLI-Befehle](/guides/cli/) stehen sie alle.
+
+- **Der Piepton:** `set buzzer off` oder `set buzzer on`, auf einem Board mit Summer. Benachrichtigungen sind eine Einstellung der App auf deinem Telefon.
+- **Das Display:** Es geht nach 15 Sekunden aus. `set ui.auto_off_delay <seconds>` ändert das, und mit `0` bleibt es an.
+- **GPS:** aus, bis du `gps on` tippst. `gps off` spart Akku.
+- **Ausschalten:** `poweroff`, auf einem Board, das sich selbst ausschalten kann. Der Knoten schickt keine Antwort.
+
+## Eine App zur selben Zeit {#connection}
+
+Ein Companion hält 1 Bluetooth-Verbindung zur selben Zeit. Um ein anderes Telefon oder einen anderen Computer zu nutzen, trennst du zuerst die erste Verbindung. Dein Schlüssel, deine Kontakte und Kanäle sind auf dem Companion gespeichert, also zeigt jede App, die du verbindest, dieselben. Eine Nachricht wird einmal an die App übergeben, also erscheint sie nur auf 1 Telefon.
 
 ## Weitere Apps {#others}
 
