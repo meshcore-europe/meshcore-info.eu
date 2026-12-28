@@ -9,8 +9,9 @@ This page follows MeshCore firmware 1.19.0.
 ## Which region do I set, and on my companion too? {#which-region}
 
 Set the region your area uses, on your companion and on your repeater.
-Recommended settings lists the regions per area, and your local group knows
-them too. Does nobody around you use regions? Leave it empty.
+[Recommended settings](/guides/settings/) lists the regions per area, and
+[Radio settings and regions](https://meshcore-analyzer.eu/#radio-settings) on meshcore-analyzer.eu
+shows them on a map. Your local group knows them too. Does nobody around you use regions? Leave it empty.
 
 A new companion has no region. Set 1 default region on it: it goes on every
 channel message you send, on your flood adverts and on your first message to
@@ -77,8 +78,8 @@ companion stores it, and messages you type on the device carry it.
 
 On a repeater you type commands, over USB or over a remote login:
 `region put <name>` adds a region, `region default <name>` sets the default,
-and `region save` keeps them. Recommended settings has the commands for your
-area, ready to copy.
+and `region save` keeps them. [Recommended settings](/guides/settings/) has the commands for your area,
+ready to copy.
 
 Read more: [where you set it](/guides/regions/#where).
 
@@ -116,8 +117,8 @@ Read more: [the settings of an observer](/guides/mqtt/#settings).
 No, there is no single list. Nobody hands regions out: each local group
 picks its own codes.
 
-You find the ones that matter to you in 3 places. Recommended settings lists
-the regions per area, for the areas we know. Your local group knows the
+You find the ones that matter to you in 3 places. [Recommended settings](/guides/settings/) lists the regions per area, for
+the areas we know. Your local group knows the
 regions around you. And `region` on your own repeater shows the regions it
 holds.
 

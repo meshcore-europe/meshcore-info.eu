@@ -16,76 +16,76 @@ Deze pagina volgt MeshCore-firmware 1.19.0.
 
 ## Is er iemand actief bij mij in de buurt, en is er dekking? {#around-me}
 
-Open een dekkingskaart en kijk naar je eigen omgeving. Op de kaartenpagina staan de kaarten voor Europa en per land. Ze tonen de nodes om je heen en waar de mesh komt.
+Open een dekkingskaart en zoek je eigen omgeving op. Op de kaartenpagina vind je de kaarten voor heel Europa en per land. Daarop zie je welke nodes er bij jou in de buurt staan en tot waar de mesh reikt.
 
-Geen kaart is compleet. Een node staat er alleen op als de eigenaar hem heeft gepubliceerd, of als een observer hem heeft gehoord: een node die via internet meldt wat hij hoort. Een lege plek op de kaart bewijst dus niet dat er niemand is.
+Geen enkele kaart is compleet. Een node staat er pas op als de eigenaar hem heeft gepubliceerd, of als een observer hem heeft gehoord. Een observer is een node die via internet doorgeeft wat hij hoort. Een lege plek op de kaart betekent dus niet dat daar niemand zit.
 
-Je lokale groep weet waar de repeaters staan en welke kanalen druk zijn. Heb je al een node? Stuur een bericht in een testkanaal en kijk wie er antwoordt.
+Je lokale groep weet waar de repeaters staan en in welke kanalen het druk is. Heb je al een node? Stuur dan een bericht in een testkanaal en kijk wie er reageert.
 
 Lees meer: [dekkingskaarten](/map/).
 
 ## Van wie is deze repeater, en is hij nog in de lucht? {#who-runs-repeater}
 
-Zoek de repeater op naam op meshcore-analyzer.eu. Op zijn pagina staat wanneer de repeater voor het laatst is gehoord, dus je ziet of hij in de lucht is. Heeft de eigenaar de repeater daar geclaimd, dan staat dat er ook. Anders staat er dat de repeater niet geclaimd is.
+Zoek de repeater op naam op meshcore-analyzer.eu. Op zijn pagina zie je wanneer hij voor het laatst is gehoord, en dus of hij nog in de lucht is. Heeft de eigenaar de repeater daar geclaimd, dan staat dat er ook bij. Zo niet, dan staat er dat hij niet geclaimd is.
 
-Geen eigenaar op de pagina? Vraag het de lokale groep van het gebied, en noem de repeater. Vanaf je eigen companion kun je een repeater zelf controleren: log in als gast, en een antwoord betekent dat hij in de lucht is.
+Staat er geen eigenaar bij? Vraag het dan in de lokale groep van dat gebied en noem de naam van de repeater. Met je eigen companion kun je ook zelf kijken of een repeater het doet. Log in als gast: krijg je antwoord, dan is hij in de lucht.
 
-Beheer je zelf een repeater? Zet in `set owner.info` hoe je te bereiken bent, en claim hem op de Analyzer. Dan hoeft niemand je te zoeken.
+Heb je zelf een repeater staan? Zet dan in `set owner.info` hoe mensen je kunnen bereiken en claim hem op de Analyzer. Dan hoeft niemand naar je te zoeken.
 
 Lees meer: [van wie is een repeater](/support/reach-repeater/#owner).
 
 ## Waar staat een handleiding voor beginners? {#beginners-guide}
 
-Aan de slag brengt je in 6 stappen van een nieuw board naar je eerste bericht. Je kiest een board, zet MeshCore erop en installeert de app. Daarna koppel je je node, stel je de preset en de regio van je gebied in, en zeg je hallo.
+Met Aan de slag ga je in 6 stappen van een nieuw board naar je eerste bericht. Je kiest een board, zet MeshCore erop en installeert de app. Daarna koppel je je node, stel je de preset en de regio van je gebied in, en zeg je hallo.
 
-In het laatste deel van die pagina staat wat je controleert als een stap niet lukt.
+Lukt een stap niet, dan staat in het laatste deel van die pagina wat je kunt nakijken.
 
 Lees meer: [aan de slag](/get-started/).
 
 ## Waar stel ik mijn vraag? {#where-to-ask}
 
-Vraag het je lokale groep. Die kent de radio-instellingen van je gebied, weet waar de repeaters staan en welke kanalen actief zijn. En je krijgt antwoord in je eigen taal. Op de pagina Lokale groepen staan de groepen per land, met hun chats en forums.
+Stel je vraag in je lokale groep. Daar kennen ze de radio-instellingen van je gebied, en ze weten waar de repeaters staan en welke kanalen actief zijn. Je krijgt bovendien antwoord in je eigen taal. Op de pagina Lokale groepen vind je de groepen per land, met hun chats en forums.
 
-Gaat je vraag over een grens heen, of heeft je gebied nog geen groep? Stel hem op de Discord van deze site. Kijk eerst bij Hulp: misschien staat je vraag er met het antwoord.
+Speelt je vraag over de grens, of heeft je gebied nog geen groep? Stel hem dan op de Discord van deze site. Kijk wel eerst bij Hulp, want misschien staat je vraag daar al met het antwoord erbij.
 
 Lees meer: [lokale groepen](/community/).
 
 ## Is er een bijeenkomst bij mij in de buurt? {#meeting-near-me}
 
-Op de pagina Bijeenkomsten staan de volgende bijeenkomsten van lokale groepen in heel Europa, de eerstvolgende bovenaan. Sommige zijn op locatie, sommige online en sommige in een kanaal. Iedereen kan meedoen.
+Op de pagina Bijeenkomsten staan de komende bijeenkomsten van lokale groepen in heel Europa, met de eerstvolgende bovenaan. Sommige zijn op locatie, andere online of in een kanaal. Iedereen kan meedoen.
 
-De pagina heeft een agendafeed voor Europa, voor je land of voor 1 groep. Voeg hem toe aan je eigen agenda. Elke tijd is de lokale tijd van de bijeenkomst. Niets bij jou in de buurt? Vraag je lokale groep wanneer ze weer samenkomen.
+De pagina heeft een agendafeed voor heel Europa, voor je land of voor 1 groep. Die kun je aan je eigen agenda toevoegen. Elke tijd die je ziet, is de lokale tijd van de bijeenkomst. Staat er niets bij jou in de buurt? Vraag dan in je lokale groep wanneer ze weer bij elkaar komen.
 
 Lees meer: [bijeenkomsten](/meetings/).
 
 ## Hoe groot is de mesh, en hoe zie je dat? {#how-big-is-the-mesh}
 
-De mesh houdt niets over zichzelf bij: een bericht gaat van node naar node en is weg. Wat je op kaarten en in cijfers ziet, komt van observers. Een observer is een node die ook via internet meldt wat hij hoort.
+De mesh houdt zelf niets bij. Een bericht gaat van node naar node en daarna is het weg. Wat je op kaarten en in cijfers ziet, komt van observers. Een observer is een node die ook via internet doorgeeft wat hij hoort.
 
-De pagina Het netwerk toont live cijfers van de mesh in Europa, uit die meldingen. Ze tellen wat observers hebben gehoord, dus de echte mesh is groter. Elke nieuwe observer laat er een stukje meer van zien.
+Op de pagina Het netwerk staan live cijfers van de mesh in Europa, gemaakt van wat observers doorgeven. Die cijfers tellen alleen wat observers hebben gehoord, dus de echte mesh is groter. Elke nieuwe observer laat er weer een stukje meer van zien.
 
 Lees meer: [het netwerk](/network/).
 
 ## Welke projecten bouwen op MeshCore? {#projects-on-meshcore}
 
-Community's bouwen apps, analyzers, bridges naar MQTT en Home Assistant, bibliotheken, firmware-forks en hardware-ontwerpen. Op de pagina Projecten staat een selectie, elk met een link naar de code of de site.
+Community's bouwen van alles op MeshCore: apps, analyzers, bridges naar MQTT en Home Assistant, bibliotheken, firmware-forks en hardware-ontwerpen. Op de pagina Projecten staat een selectie, elk met een link naar de code of de site.
 
-Elk project komt van zijn eigen makers, dus de documentatie en de ondersteuning staan op de pagina van het project zelf. Een firmware-fork is een aangepaste kopie van MeshCore en kan zich anders gedragen dan de officiële firmware.
+Elk project is van zijn eigen makers. De documentatie en de ondersteuning vind je dus op de pagina van het project zelf. Een firmware-fork is een aangepaste kopie van MeshCore en kan zich anders gedragen dan de officiële firmware.
 
 Lees meer: [projecten](/projects/).
 
 ## Hoe kan ik helpen? {#how-to-help}
 
-Vrijwilligers schrijven, controleren en vertalen deze site. Je kunt je lokale groep toevoegen, een apparaat of een project voorstellen, een vertaling nalezen of een handleiding verbeteren. Kleine wijzigingen gaan via een formulier op GitHub. Geen GitHub-account? Meld het op Discord, en een vrijwilliger pakt het op.
+Vrijwilligers schrijven, controleren en vertalen deze site. Je kunt je lokale groep toevoegen, een apparaat of een project voorstellen, een vertaling nalezen of een handleiding verbeteren. Kleine wijzigingen geef je door via een formulier op GitHub. Heb je geen GitHub-account, meld het dan op Discord, dan pakt een vrijwilliger het op.
 
-De mesh zelf help je met een observer, die meer van de mesh op de kaarten laat zien. Een repeater helpt alleen waar de mesh nog niet komt.
+De mesh zelf help je met een observer, want daarmee komt er meer van de mesh op de kaarten. Een repeater helpt alleen op plekken waar de mesh nog niet komt.
 
 Lees meer: [meedoen](/contribute/).
 
 ## Helpt een backbone van snelle verbindingen de mesh? {#backbone}
 
-Het idee is een paar hoge repeaters als backbone, met kleine cellen van companions eromheen. Dat kan MeshCore niet in firmware 1.19.0. Een node heeft 1 radio op 1 frequentie, en een bridge tussen 2 boards geeft alles door.
+Het idee is een backbone van een paar hoge repeaters, met kleine cellen van companions eromheen. Dat kan MeshCore niet in firmware 1.19.0. Een node heeft 1 radio op 1 frequentie, en een bridge tussen 2 boards geeft alles door.
 
-Je komt dichtbij met wat je al hebt draaien. Gebruik minder repeaters en meer companions, zet elke repeater alleen in de regio's die hij bedient, en stel hoplimieten in.
+Je komt er wel dicht bij met wat je al hebt staan. Gebruik minder repeaters en meer companions, zet elke repeater alleen in de regio's die hij bedient, en stel hoplimieten in.
 
 Lees meer: [hub and spoke](/guides/hub-and-spoke/).

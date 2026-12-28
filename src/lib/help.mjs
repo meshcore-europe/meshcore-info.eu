@@ -1,6 +1,6 @@
 // The help file per language (/help/<lang>.json): the common questions of data/help.yaml, by subject, each with
-// its answer as plain paragraphs and the page that explains more. Other MeshCore sites read it and show the
-// answers next to their own pages. The text comes from the Help page of the subject: every question is a heading
+// its answer as plain paragraphs, the page that explains more and the links the answer holds. Other MeshCore
+// sites read it and show the answers next to their own pages. The text comes from the Help page of the subject: every question is a heading
 // with the question's id, the paragraphs under it are the answer, and the last one is the "Read more" line, which
 // stays on the page. A page not translated yet gives its questions in English, and each says so in its lang.
 // The file also holds the getting started guide in steps, read from the sections of that guide.
@@ -73,6 +73,27 @@ export function plainBlocks(blocks) {
   return out.filter(Boolean);
 }
 
+// The links of an answer, for a site that shows them as buttons under it: every link in its paragraphs and
+// in its "Read more" line, once per address. `to` says where it goes without naming a host: analyzer:<hash>
+// for a page of the MeshCore Analyzer, info:<path> for a page of this site in the reader's language. The
+// label is the text of the link. A link to anywhere else stays on the page.
+const LINK = /\[([^\]]+)\]\(([^)\s]+)\)/g;
+const ANALYZER = 'https://meshcore-analyzer.eu/';
+export function linksOf(blocks, lang) {
+  const links = new Map();
+  for (const [, text, target] of blocks.join('\n').matchAll(LINK)) {
+    let to = null;
+    if (target.startsWith(`${ANALYZER}#`)) to = `analyzer:${target.slice(ANALYZER.length)}`;
+    else if (target.startsWith('/') && !target.startsWith('//')) {
+      const [page, anchor] = target.split('#');
+      to = `info:${localize(page, lang)}${anchor ? `#${anchor}` : ''}`;
+    }
+    const label = plain(text);
+    if (to && label && !links.has(to)) links.set(to, { label: label[0].toLocaleUpperCase(lang) + label.slice(1), to });
+  }
+  return [...links.values()];
+}
+
 const read = (file) => helpPage(readFileSync(ROOT + file, 'utf8'));
 const sitePath = (path) => {
   const [page, anchor] = path.split('#');
@@ -137,6 +158,7 @@ export function helpFile(lang) {
       url: urlOf(q.path, lang),
       ...(q.related ? { related: q.related } : {}),
       ...(q.tool ? { tool: q.tool } : {}),
+      links: linksOf(section.blocks, mine ? lang : 'en'),
     };
   });
   const guide = read(contentFile('en', help.start.path));

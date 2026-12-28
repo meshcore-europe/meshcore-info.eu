@@ -3,7 +3,8 @@
 # A subject is one Help page (path, by site path without a language). On that page every question is a heading
 # with the question's id ({#id}), its answer is the paragraphs under it, and the last paragraph is the "Read
 # more" line. The page is the source of the text: the file is read from it, in every language it is translated
-# into, so an answer is written once.
+# into, so an answer is written once. A link in an answer or in its "Read more" line goes into the file too, as
+# a button for the site that shows the answer: to a page of the MeshCore Analyzer or of this site.
 # Per question: path is the page that explains more, with an optional anchor, and the "Read more" line links to
 # it. top ranks the questions shown first (1 is first). tool names a working tool another site may show with the
 # answer; related lists other question ids.

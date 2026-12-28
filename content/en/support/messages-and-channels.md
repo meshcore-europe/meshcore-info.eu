@@ -28,7 +28,7 @@ of your area. If that does not help, a repeater reaches you and you do not
 reach it. Go higher or outside, and check the antenna is screwed on.
 
 To test it, send a message in the channel `#test`. Then look it up under
-Channels on meshcore-analyzer.eu. It shows how many observers heard it and
+[Channels](https://meshcore-analyzer.eu/#channels) on meshcore-analyzer.eu. It shows how many observers heard it and
 which repeaters passed it on. An observer is a node that forwards what it
 hears over MQTT. A message that is not there after 2 minutes reached no
 observer.
@@ -77,7 +77,8 @@ and finds a new route. You do not need to do that after every failure. When
 the route breaks, the app sends the message again, and by default it floods
 the last try.
 
-For a channel message, look under Channels on meshcore-analyzer.eu. Open the
+For a channel message, look under [Channels](https://meshcore-analyzer.eu/#channels) on
+meshcore-analyzer.eu. Open the
 message to see which repeaters passed it on and which observers heard it.
 
 Read more: [how a private message finds the way](/support/private-message/#route).
@@ -105,8 +106,9 @@ are the hashtag channels, such as `#nl` or `#utrecht`. Nobody creates those.
 You type the name with the `#` in the app, and everyone who types the same
 name is in the same channel.
 
-Find channels on this site lists the channels heard in your country. Channels
-on meshcore-analyzer.eu shows where people are writing now. Start with Public
+[Find channels](/guides/channels/) on this site lists the channels heard in
+your country. [Channels](https://meshcore-analyzer.eu/#channels) on meshcore-analyzer.eu shows where
+people are writing now. Start with Public
 and the channel of your country or area, and ask your local group which ones
 they use. Do your tests in `#test`. Every message costs airtime for everyone
 around you, so Public stays free for conversations.
@@ -136,7 +138,7 @@ Read more: [make a private channel](/support/private-channel/).
 No, because a channel has no member list. A channel is only a key, and nobody
 signs up anywhere. Someone who reads along without writing stays invisible.
 
-You do see who writes. Channels on meshcore-analyzer.eu shows per channel how
+You do see who writes. [Channels](https://meshcore-analyzer.eu/#channels) on meshcore-analyzer.eu shows per channel how
 many messages its observers heard. The numbers of a channel also give the
 count of different senders that wrote in it.
 
@@ -209,7 +211,7 @@ by unreadable text from made-up senders, dated more than a year ago. Or by
 messages from Public that come by again under another name. The sender keeps
 changing its name and key.
 
-Do not answer it: every reply costs airtime for everyone around you. Channels
+Do not answer it: every reply costs airtime for everyone around you. [Channels](https://meshcore-analyzer.eu/#channels)
 on meshcore-analyzer.eu marks spam and has a button to hide it.
 
 Stopping spam happens on the repeaters. If you run one, the guide to a

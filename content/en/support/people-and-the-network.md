@@ -8,9 +8,10 @@ This page follows MeshCore firmware 1.19.0.
 
 ## Is anyone active near me, and is there coverage? {#around-me}
 
-Open a coverage map and look at your own area. The maps page lists the maps
-for Europe and for each country. They show the nodes around you and where
-the mesh reaches.
+Open a [coverage map](/map/) and look at your own area. The maps page lists
+the maps for Europe and for each country. They show the nodes around you and
+where the mesh reaches. [Nodes and links](https://meshcore-analyzer.eu/#links)
+on meshcore-analyzer.eu is one of them.
 
 No map is complete. A node shows only when its owner published it, or when
 an observer heard it: a node that reports what it hears over the internet.
@@ -23,7 +24,8 @@ Read more: [coverage maps](/map/).
 
 ## Who runs this repeater, and is it still on air? {#who-runs-repeater}
 
-Search the repeater by its name on meshcore-analyzer.eu. Its page shows when
+Search the repeater by its name under [Nodes](https://meshcore-analyzer.eu/#nodes) on
+meshcore-analyzer.eu. Its page shows when
 the repeater was last heard, so you see whether it is on air. When the owner
 claimed the repeater there, the page shows that too. Otherwise it says the
 repeater is not claimed.

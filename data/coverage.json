@@ -12,8 +12,8 @@
       },
       "pages": {
         "human": 0,
-        "ai": 66,
-        "stale": 0,
+        "ai": 62,
+        "stale": 4,
         "missing": 0,
         "total": 66
       }
@@ -30,8 +30,8 @@
       },
       "pages": {
         "human": 0,
-        "ai": 66,
-        "stale": 0,
+        "ai": 62,
+        "stale": 4,
         "missing": 0,
         "total": 66
       }

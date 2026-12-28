@@ -16,103 +16,103 @@ Deze pagina volgt MeshCore-firmware 1.19.0 en de officiële MeshCore-app 1.52.0.
 
 ## Welke app installeer ik, en wat is het verschil met KiekR? {#which-app}
 
-Installeer de officiële MeshCore-app. Die draait op Android, iPhone en iPad, Windows, macOS en Linux, en in de browser. Een telefoon verbindt met je companion via Bluetooth, de webapp via een USB-kabel.
+Installeer de officiële MeshCore-app. Die is er voor Android, iPhone en iPad, Windows, macOS en Linux, en er is een versie voor in de browser. Een telefoon verbindt via Bluetooth met je companion, en de webapp doet dat via een USB-kabel.
 
-KiekR is een andere app, van een andere maker. Ook daarmee stuur je berichten, en hij brengt daarnaast dekking in kaart en kan wat hij hoort uploaden naar analyzers. Hij is in bèta. Beide apps praten met dezelfde companion, dus je kunt er een proberen en terug naar de andere.
+KiekR is een andere app, van een andere maker. Je kunt er ook berichten mee sturen. Daarnaast brengt hij dekking in kaart en kan hij wat hij hoort uploaden naar analyzers. KiekR is nog in bèta. Beide apps praten met dezelfde companion, dus je kunt er een proberen en daarna weer terug naar de andere.
 
 Lees meer: [de officiële app](/apps/#official).
 
 ## De klok staat verkeerd: hoe stel ik de tijd in? {#clock-wrong}
 
-Een companion neemt de tijd over van je telefoon als de app verbindt. Een repeater of room server krijgt hem van zijn eigenaar: `clock sync` via een login op afstand, of `time` via USB.
+Een companion neemt de tijd over van je telefoon zodra de app verbindt. Bij een repeater of room server zet de eigenaar de tijd: met `clock sync` via een login op afstand, of met `time` via USB.
 
-De klok gaat alleen vooruit. De firmware weigert een tijd die eerder is dan zijn eigen tijd, en een repeater antwoordt dan `ERR: clock cannot go backwards`.
+De klok kan alleen vooruit. De firmware weigert een tijd die vroeger is dan de tijd die hij al heeft, en een repeater antwoordt dan met `ERR: clock cannot go backwards`.
 
-Loopt de klok voor op een board zonder klokchip? Haal de stroom eraf, ook de batterij. De node start dan op een vaste datum in het verleden, en je stelt de juiste tijd opnieuw in. Tot dan kan een contact "laatst gezien" dagen geleden tonen terwijl die persoon actief is.
+Loopt de klok voor op een board zonder klokchip? Haal de stroom er dan af, ook de batterij. De node start daarna op een vaste datum in het verleden, en dan kun je de juiste tijd weer instellen. Tot die tijd kan er bij een contact staan dat het dagen geleden voor het laatst is gezien, terwijl die persoon actief is.
 
 Lees meer: [een verkeerde klok](/support/no-nodes/#also).
 
 ## Hoe bewaar ik mijn sleutel en neem ik hem mee naar een nieuw apparaat? {#move-to-new-device}
 
-Je privésleutel is je identiteit op de mesh. Exporteer in de app de privésleutel van je oude companion en bewaar hem op een veilige plek. Importeer die sleutel op het nieuwe board in de instellingen van de app. Je contacten bereiken je dan zoals eerst, want ze kennen je aan die sleutel.
+Je privésleutel is je identiteit op de mesh. Exporteer in de app de privésleutel van je oude companion en bewaar hem op een veilige plek. Op het nieuwe board importeer je die sleutel bij de instellingen van de app. Je contacten bereiken je dan net als eerst, want ze herkennen je aan die sleutel.
 
-Exporteer hem voordat je een board wist of flasht. Zonder de sleutel is een geflasht board voor iedereen een nieuwe node, en moeten je contacten je opnieuw toevoegen.
+Exporteer de sleutel voordat je een board wist of flasht. Zonder die sleutel is een geflasht board voor iedereen een nieuwe node, en moeten je contacten je opnieuw toevoegen.
 
 Lees meer: [je sleutel op een companion](/support/change-key/#companion).
 
 ## Hoe zet ik GPS aan en deel ik mijn positie? {#gps-position}
 
-Op een board met GPS staat de ontvanger uit tot je hem aanzet. Typ `gps on` in Command Line, in de instellingen van de app. Met `gps off` zet je hem weer uit, en `gps once` neemt 1 positie.
+Op een board met GPS staat de ontvanger uit totdat je hem zelf aanzet. Typ daarvoor `gps on` in Command Line, bij de instellingen van de app. Met `gps off` zet je hem weer uit, en met `gps once` bepaalt hij 1 keer je positie.
 
-GPS aanzetten deelt je positie nog niet. Een advert draagt hem alleen mee als positie delen aanstaat in de instellingen van de app. Een board zonder GPS neemt de positie die je in de app instelt.
+Met GPS aan deel je je positie nog niet. Je positie gaat alleen mee in een advert als positie delen aanstaat in de instellingen van de app. Een board zonder GPS gebruikt de positie die je in de app instelt.
 
 Lees meer: [elke kaart heeft een locatie nodig](/support/map/#location).
 
 ## Hoe voeg ik een contact toe en stuur ik iemand een bericht? {#add-a-contact}
 
-Vraag de ander om vanuit de app een flood-advert te sturen. De naam verschijnt in je contacten zodra het advert je bereikt. Stuur zelf ook een flood-advert, zodat de ander jou krijgt. Staan jij en de ander naast elkaar? Scan de QR-code van het contact, dan is de radio niet nodig.
+Vraag de ander om in de app een flood-advert te sturen. Zodra dat advert bij jou aankomt, staat de naam in je contacten. Stuur zelf ook een flood-advert, zodat de ander jou krijgt. Sta je naast elkaar? Scan dan de QR-code van het contact, dan heb je de radio er niet voor nodig.
 
-Open daarna het contact en typ je bericht. Voor een direct bericht moeten jij en de ander in elkaars contacten staan.
+Open daarna het contact en typ je bericht. Voor een direct bericht moeten jij en de ander allebei in elkaars contacten staan.
 
 Lees meer: [een contact toevoegen](/support/add-contact/).
 
 ## Bluetooth verbindt niet of valt steeds weg: wat nu? {#bluetooth-drops}
 
-Controleer eerst de firmware. Alleen de companion-firmware voor Bluetooth praat via Bluetooth met de app: een USB-companion, een repeater en een room server doen dat niet.
+Kijk eerst welke firmware erop staat. Alleen de companion-firmware voor Bluetooth praat via Bluetooth met de app. Een USB-companion, een repeater en een room server doen dat niet.
 
-Lukt het koppelen niet nadat je het board opnieuw hebt geflasht? Verwijder de node uit de Bluetooth-instellingen van je telefoon, zet Bluetooth uit en aan, en koppel opnieuw. Een board zonder scherm gebruikt de pincode `123456`. Valt de verbinding weg? Houd de telefoon dicht bij de node.
+Lukt het koppelen niet meer nadat je het board opnieuw hebt geflasht? Verwijder de node dan uit de Bluetooth-instellingen van je telefoon, zet Bluetooth uit en weer aan, en koppel opnieuw. Een board zonder scherm heeft de pincode `123456`. Valt de verbinding steeds weg, houd je telefoon dan dicht bij de node.
 
 Lees meer: [de app vindt je node niet of verliest de verbinding](/support/bluetooth/).
 
 ## Hoe zet ik de piep of de meldingen uit? {#notifications-and-beep}
 
-De piep komt van het board, de meldingen van je telefoon. Het zijn 2 aparte instellingen.
+De piep komt van het board en de meldingen komen van je telefoon. Dat zijn 2 aparte instellingen.
 
-Typ op een board met een buzzer `set buzzer off` in Command Line, in de instellingen van de app. Met `set buzzer on` komt hij terug. Een board met een scherm heeft dezelfde schakelaar in zijn eigen menu.
+Heeft je board een buzzer, typ dan `set buzzer off` in Command Line, bij de instellingen van de app. Met `set buzzer on` zet je hem weer aan. Een board met een scherm heeft dezelfde schakelaar ook in zijn eigen menu.
 
-Meldingen horen bij de app op je telefoon. Zet ze uit in de instellingen van je telefoon, bij de meldingen van de MeshCore-app.
+De meldingen horen bij de app op je telefoon. Die zet je uit in de instellingen van je telefoon, bij de meldingen van de MeshCore-app.
 
 Lees meer: [instellingen op je companion](/apps/#companion).
 
 ## Hoe gaat de batterij van mijn companion langer mee? {#companion-power}
 
-Zet uit wat je niet gebruikt: het scherm en de GPS. Het scherm gaat na 15 seconden vanzelf uit. Met `set ui.auto_off_delay <seconds>` verander je dat, en met `0` blijft het aan, wat batterij kost.
+Zet uit wat je niet gebruikt, en dat zijn het scherm en de GPS. Het scherm gaat na 15 seconden vanzelf uit. Die tijd verander je met `set ui.auto_off_delay <seconds>`. Met `0` blijft het scherm aan, en dat kost batterij.
 
-Laat GPS uit als je je positie niet nodig hebt: `gps off`. Met `gps period <value>` slaapt de ontvanger tussen 2 posities.
+Heb je je positie niet nodig, laat de GPS dan uit met `gps off`. Met `gps period <value>` slaapt de ontvanger tussen 2 posities in.
 
-Een companion heeft geen commando `powersaving`. Dat is voor een repeater.
+Het commando `powersaving` bestaat niet op een companion. Dat is er alleen voor een repeater.
 
 Lees meer: [instellingen op je companion](/apps/#companion).
 
 ## Hoe zet ik mijn apparaat uit? {#switch-off}
 
-Typ `poweroff` in Command Line, in de instellingen van de app. Daarvoor heb je firmware 1.18 of later nodig. De node stuurt geen antwoord: hij gaat uit, en de app verliest de verbinding.
+Typ `poweroff` in Command Line, bij de instellingen van de app. Daar heb je firmware 1.18 of nieuwer voor nodig. Je krijgt geen antwoord terug: de node gaat uit en de app verliest de verbinding.
 
-Het commando werkt op een board dat zichzelf kan uitschakelen. Gebruik op een ander board de aan-uitknop of trek de batterij los.
+Het commando werkt alleen op een board dat zichzelf kan uitschakelen. Op een ander board gebruik je de aan-uitknop of trek je de batterij los.
 
 Lees meer: [instellingen op je companion](/apps/#companion).
 
 ## Mijn contactenlijst loopt vol met repeaters: hoe ruim ik op? {#contacts-full}
 
-Je companion voegt elke node toe waarvan hij een advert hoort, tenzij je dat verandert. In de instellingen van de app staat welke soorten hij toevoegt: mensen, repeaters, room servers en sensoren. Zet de soorten uit die je niet wilt, en voeg die met de hand toe uit de lijst met gehoorde adverts.
+Je companion voegt elke node toe waarvan hij een advert hoort, tenzij je dat anders instelt. In de instellingen van de app kies je welke soorten hij toevoegt: mensen, repeaters, room servers en sensoren. Zet de soorten uit die je niet wilt hebben. Die kun je daarna nog met de hand toevoegen vanuit de lijst met gehoorde adverts.
 
-Verwijder daarna de contacten die je niet gebruikt. Op een board passen 350 contacten, op sommige boards 100 tot 300. Bij een volle lijst kan de app het oudste contact vervangen dat geen favoriet is. Markeer de mensen die je wilt houden als favoriet.
+Verwijder daarna de contacten die je niet gebruikt. Op een board passen 350 contacten, en op sommige boards 100 tot 300. Is de lijst vol, dan kan de app het oudste contact dat geen favoriet is vervangen. Maak dus een favoriet van de mensen die je wilt houden.
 
 Lees meer: [een contact verschijnt niet](/support/add-contact/#missing).
 
 ## Kan ik een afzender of een kanaal blokkeren of dempen? {#block-or-mute}
 
-Een kanaal dat je hebt toegevoegd stop je door het van je companion te verwijderen. Zonder de sleutel kan je companion het kanaal niet lezen, dus het blijft stil. Voeg het kanaal opnieuw toe als je het terug wilt.
+Van een kanaal dat je zelf hebt toegevoegd, kom je af door het van je companion te verwijderen. Zonder de sleutel kan je companion het kanaal niet lezen, dus dan blijft het stil. Wil je het terug, voeg het kanaal dan opnieuw toe.
 
-De companion-firmware houdt in 1.19.0 geen blokkeerlijst bij voor één afzender. Rommel in een kanaal wordt gestopt op de repeaters die het doorgeven. De eigenaar van een repeater kan een kanaal of een pad blokkeren met het pakketfilter.
+Eén afzender blokkeren kan niet, want de companion-firmware houdt in 1.19.0 geen blokkeerlijst bij. Rommel in een kanaal wordt tegengehouden op de repeaters die het doorgeven. De eigenaar van een repeater kan een kanaal of een pad blokkeren met het pakketfilter.
 
 Lees meer: [wat is de spam, en kan ik die blokkeren?](/support/messages-and-channels/#spam)
 
 ## Kan ik 1 apparaat met 2 telefoons gebruiken, of 2 apparaten? {#several-devices}
 
-Een companion houdt 1 Bluetooth-verbinding tegelijk vast. Verbreek de verbinding met de eerste telefoon, dan kan de tweede verbinden. Je sleutel, contacten en kanalen staan op de companion, dus de tweede telefoon toont dezelfde.
+Een companion heeft maar 1 Bluetooth-verbinding tegelijk. Verbreek de verbinding met de eerste telefoon, dan kan de tweede verbinden. Je sleutel, je contacten en je kanalen staan op de companion, dus op de tweede telefoon zie je dezelfde.
 
-Een bericht wordt één keer aan de app gegeven. Wat de eerste telefoon heeft opgehaald, verschijnt niet op de tweede.
+Een bericht geeft de companion maar één keer aan de app. Wat de eerste telefoon al heeft opgehaald, zie je dus niet op de tweede.
 
 2 companions zijn 2 nodes op de mesh. Elk heeft zijn eigen sleutel, contacten en kanalen, met welke app je hem ook verbindt.
 
@@ -120,7 +120,7 @@ Lees meer: [één app tegelijk](/apps/#connection).
 
 ## Kost de app iets? {#app-cost}
 
-De app is gratis, en voor berichten sturen hoef je niets te kopen. Op Android en iPhone haalt 1 aankoop in de app de wachttijd weg als je een repeater of room server via de radio beheert. In de versies voor Windows en macOS is dat gratis ontgrendeld.
+De app is gratis, en om berichten te sturen hoef je niets te kopen. Beheer je een repeater of room server via de radio, dan zit daar op Android en iPhone een wachttijd op. Die haal je weg met 1 aankoop in de app. In de versies voor Windows en macOS is dat al gratis ontgrendeld.
 
 De firmware op je board is gratis en open source.
 

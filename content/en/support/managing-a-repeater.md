@@ -83,7 +83,8 @@ Read more: [your node is not on the map](/support/map/#live).
 
 ## How do I claim my repeater on the Analyzer? {#claim-on-analyzer}
 
-Open the page of your repeater on meshcore-analyzer.eu. An unclaimed
+Search your repeater under [Nodes](https://meshcore-analyzer.eu/#nodes) on meshcore-analyzer.eu and
+open its page. An unclaimed
 repeater says so, with a link to claim it. The page takes you through the
 steps, and you need an account there.
 
@@ -207,8 +208,8 @@ board with Wi-Fi.
 
 Flash it, then set 3 things over USB: your Wi-Fi network, its password and
 the airport code nearest to you. After a reboot, `get mqtt.status` shows
-whether each broker is connected. Your repeater shows up on the observers
-page of the Analyzer within 5 minutes.
+whether each broker is connected. Your repeater shows up under [Observers](https://meshcore-analyzer.eu/#observers) on the Analyzer
+within 5 minutes.
 
 No Wi-Fi at the repeater, but a computer next to it? Then a small program on
 that computer does the reporting.
