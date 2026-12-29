@@ -6,11 +6,11 @@ eyebrow: 6 chéim · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '8241bb57'
+  source_hash: '63690798'
   seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '78cd72a2', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '7cf73f06', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Leanann na céimeanna seo dochtearraí MeshCore 1.19.0. D'fhéadfadh ainmneacha na roghchlár san aip a bheith beagán difriúil idir leaganacha.
@@ -84,7 +84,7 @@ Nach n-úsáideann do cheantar réigiúin? Fág an réimse folamh.
 3. **Tabhair am do do liosta teagmhálaithe.** Bíonn duine le feiceáil ann nuair a shroicheann a fhógra thú. De réir réamhshocraithe seolann athsheoltóirí fógra flood gach 47 uair an chloig, mar sin is gnách liosta folamh an chéad lá.
 4. **Cuir duine leis de láimh.** Ní gá fanacht le fógra: scan cód QR a nóid leis an aip. Taispeánann [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) ceann ar leathanach gach nóid atá cloiste aige.
 5. **Seol teachtaireacht phríobháideach.** Oscail teagmhálaí agus scríobh. Caithfidh tusa a bheith mar theagmhálaí ag an duine eile freisin.
-6. **Téigh isteach i do chainéal áitiúil.** Tá a fhios ag do [ghrúpa áitiúil](/community/) cé na cainéil atá gníomhach. Cuir cainéal leis trína ainm a chlóscríobh, mar shampla `#nl`.
+6. **Cuir cainéal leis.** Tapáil na 3 phonc ag barr na haipe ar dheis, roghnaigh *Add Channel* agus ansin *Join a Hashtag Channel*, agus clóscríobh an t-ainm. Úsáid `#test` le rudaí a thriail. Tá a fhios ag do [ghrúpa áitiúil](/community/) cé na cainéil atá gníomhach in aice leat, mar shampla `#nl`.
 
 Ar mhaith leat bualadh leis na daoine eile go pearsanta? Féach ar na [cruinnithe](/meetings/) in aice leat.
 

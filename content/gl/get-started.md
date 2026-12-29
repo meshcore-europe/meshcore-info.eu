@@ -6,11 +6,11 @@ eyebrow: 6 pasos · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '8241bb57'
+  source_hash: '63690798'
   seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '78cd72a2', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '7cf73f06', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Estes pasos seguen o firmware 1.19.0 de MeshCore. Os nomes dos menús da app poden cambiar un pouco dunha versión a outra.
@@ -84,7 +84,7 @@ A túa zona non usa rexións? Deixa o campo baleiro.
 3. **Dálle tempo á túa lista de contactos.** Alguén aparece alí cando o seu anuncio chega a ti. Por defecto os repetidores envían un anuncio flood cada 47 horas, así que unha lista baleira o primeiro día é normal.
 4. **Engade a alguén á man.** Non hai que agardar por un anuncio: escanea o código QR do seu nodo coa app. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) amosa un na páxina de cada nodo que escoitou.
 5. **Envía unha mensaxe privada.** Abre un contacto e escribe. A outra persoa tamén te ten que ter como contacto.
-6. **Entra na túa canle local.** O teu [grupo local](/community/) sabe que canles están activas. Engade unha canle escribindo o seu nome, como `#nl`.
+6. **Engade unha canle.** Toca os 3 puntos de arriba á dereita na app, escolle *Add Channel* e despois *Join a Hashtag Channel*, e escribe o nome. Usa `#test` para facer probas. O teu [grupo local](/community/) sabe que canles están activas preto de ti, como `#nl`.
 
 Queres coñecer os demais en persoa? Mira os [encontros](/meetings/) preto de ti.
 

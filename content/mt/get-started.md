@@ -6,11 +6,11 @@ eyebrow: 6 passi · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '8241bb57'
+  source_hash: '63690798'
   seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '78cd72a2', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '7cf73f06', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Dawn il-passi jsegwu l-firmware MeshCore 1.19.0. L-ismijiet tal-menus fl-app jistgħu jvarjaw ftit bejn verżjoni u oħra.
@@ -82,7 +82,7 @@ Iż-żona tiegħek ma tużax reġjuni? Ħalli l-kaxxa vojta.
 3. **Agħti ħin lil-lista tal-kuntatti tiegħek.** Xi ħadd jidher hemm meta l-advert tiegħu jasal għandek. Ir-repeaters jibagħtu flood advert kull 47 siegħa b'mod default, għalhekk lista vojta fl-ewwel jum hija normali.
 4. **Żid lil xi ħadd bl-idejn.** M'għandekx għalfejn tistenna advert: skennja l-kodiċi QR tan-node tiegħu bl-app. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) juri wieħed fuq il-paġna ta' kull node li sema'.
 5. **Ibgħat messaġġ privat.** Iftaħ kuntatt u ikteb. Il-persuna l-oħra jrid ikollha lilek bħala kuntatt ukoll.
-6. **Ingħaqad mal-kanal lokali tiegħek.** Il-[grupp lokali tiegħek](/community/) jaf liema kanali huma attivi. Żid kanal billi tittajpja ismu, bħal `#nl`.
+6. **Żid kanal.** Agħfas it-3 tikek fuq il-lemin tal-app, agħżel *Add Channel* u mbagħad *Join a Hashtag Channel*, u ttajpja l-isem. Uża `#test` biex tipprova. Il-[grupp lokali tiegħek](/community/) jaf liema kanali huma attivi qribek, bħal `#nl`.
 
 Trid tiltaqa' mal-oħrajn wiċċ imb wiċċ? Ara l-[laqgħat](/meetings/) fil-qrib tiegħek.
 

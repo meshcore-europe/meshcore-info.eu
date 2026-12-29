@@ -5871,12 +5871,7 @@
     "_seeded": "2026-10-26",
     "_source": "f063c292"
   },
-  "net_join_title": {
-    "value": "Voeg je eigen observer toe",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "e772f141"
-  },
+  "net_join_title": "Voeg je eigen observer toe",
   "net_join_body": {
     "value": "Elke observer laat een stukje meer van de mesh zien, voor iedereen in Europa. Kies de manier die past; de MeshCore Analyzer toont de stappen.",
     "_ai": true,
@@ -7710,12 +7705,7 @@
     "_seeded": "2026-11-04",
     "_source": "b962e77b"
   },
-  "meetings_feed_europe": {
-    "value": "Heel Europa",
-    "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "326c492d"
-  },
+  "meetings_feed_europe": "Heel Europa",
   "meetings_feed_groups": {
     "value": "Lokale groepen",
     "_ai": true,

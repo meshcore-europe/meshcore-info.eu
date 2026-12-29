@@ -6,11 +6,11 @@ eyebrow: 6 passaggi · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '8241bb57'
+  source_hash: '63690798'
   seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '78cd72a2', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '7cf73f06', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Questi passaggi seguono il firmware MeshCore 1.19.0. I nomi dei menu nell'app possono cambiare un po' da una versione all'altra.
@@ -84,7 +84,7 @@ La tua zona non usa regioni? Lascia il campo vuoto.
 3. **Dai tempo alla tua lista dei contatti.** Qualcuno vi compare quando il suo annuncio ti raggiunge. I ripetitori inviano un annuncio flood ogni 47 ore per impostazione predefinita, quindi una lista vuota il primo giorno è normale.
 4. **Aggiungi qualcuno a mano.** Non devi aspettare un annuncio: scansiona il codice QR del suo nodo con l'app. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) ne mostra uno nella pagina di ogni nodo che ha sentito.
 5. **Invia un messaggio privato.** Apri un contatto e scrivi. Anche l'altra persona deve averti come contatto.
-6. **Entra nel tuo canale locale.** Il tuo [gruppo locale](/community/) sa quali canali sono attivi. Aggiungine uno digitandone il nome, come `#nl`.
+6. **Aggiungi un canale.** Tocca i 3 puntini in alto a destra nell'app, scegli *Add Channel* e poi *Join a Hashtag Channel*, e scrivi il nome. Usa `#test` per fare prove. Il tuo [gruppo locale](/community/) sa quali canali sono attivi vicino a te, come `#nl`.
 
 Vuoi incontrare gli altri di persona? Guarda gli [incontri](/meetings/) vicino a te.
 

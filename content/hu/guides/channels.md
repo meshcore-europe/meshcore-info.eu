@@ -6,16 +6,17 @@ description: 'Az országodban hallott MeshCore csatornák a MeshCore Analyzer ad
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'fcde370a'
-  seeded: '2026-12-25'
+  source_hash: '0164fb10'
+  seeded: '2026-12-29'
   fields: {title: '9905513b', lead: '2ec9282c', description: '1d0dcd37'}
-  sections: ['fcde370a']
-  blocks: ['35d65281', '5241f446']
+  sections: ['0164fb10']
+  blocks: ['4523a46d', '5241f446', 'fde6ee7b', '4c617afb']
 ---
 
-A csatorna egy csoportos csevegés a mesh hálózaton. Ha egy csatorna neve #-tel
-kezdődik, a kulcsa ebből a névből származik. A MeshCore appban adj hozzá egy
-hashtag csatornát, és írd be a nevét a #-tel együtt. A Public csatorna már be
-van állítva.
+A csatorna egy csoportos csevegés a mesh hálózaton. Ha egy csatorna neve #-tel kezdődik, a kulcsa ebből a névből származik. A MeshCore appban koppints a jobb felső sarokban lévő 3 pontra, válaszd az *Add Channel*, majd a *Join a Hashtag Channel* menüpontot, és írd be a nevet a #-tel együtt. A Public csatorna már be van állítva.
 
 Az alábbi lista a [MeshCore Analyzer](https://meshcore-analyzer.eu/) oldalról származik. Dekódolja azokat a csatornákat, amelyeket a megfigyelői Európa-szerte hallanak. A megfigyelő olyan csomópont, amely az interneten keresztül jelenti, amit hall. Csak azok a csatornák szerepelnek, amelyeknek a kulcsát bárki ismerheti: a #csatornák és a Public. Az oldal azt mutatja, mennyire aktív egy csatorna, nem az üzeneteit.
+
+Egy csatornának nincs taglistája. Csak egy kulcs, és senki sem regisztrál sehol. A lista ezért azt mutatja, mennyit írnak egy csatornán, nem azt, hányan olvassák.
+
+A `#test` csatornán próbálkozz, ne a Public csatornán: minden üzenet mindenkinek az adásidejét viszi körülötted. Néhány tesztcsatornán bot figyel. A bot a közösség egyik tagjának csomópontja, amely magától válaszol, így a válasza azt mutatja, hogy az üzeneted megérkezett. A [helyi csoportod](/community/) tudja, mely botok futnak a környékeden.

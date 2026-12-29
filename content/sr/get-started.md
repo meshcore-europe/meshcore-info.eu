@@ -6,11 +6,11 @@ eyebrow: 6 koraka · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '8241bb57'
+  source_hash: '63690798'
   seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '78cd72a2', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '7cf73f06', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Ovi koraci prate MeshCore firmver 1.19.0. Nazivi menija u aplikaciji mogu malo da se razlikuju od verzije do verzije.
@@ -84,7 +84,7 @@ Tvoj kraj ne koristi regione? Ostavi polje prazno.
 3. **Daj vremena listi kontakata.** Neko se tamo pojavi kada njegov advert stigne do tebe. Repetitori podrazumevano šalju flood advert na svakih 47 sati, pa je prazna lista prvog dana normalna.
 4. **Dodaj nekoga ručno.** Ne moraš da čekaš advert: aplikacijom skeniraj QR kod njegovog čvora. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) ga prikazuje na stranici svakog čvora koji je čuo.
 5. **Pošalji privatnu poruku.** Otvori kontakt i piši. I druga osoba mora da ima tebe među kontaktima.
-6. **Pridruži se lokalnom kanalu.** Tvoja [lokalna grupa](/community/) zna koji su kanali aktivni. Dodaj kanal tako što ukucaš njegov naziv, na primer `#nl`.
+6. **Dodaj kanal.** Dodirni 3 tačkice gore desno u aplikaciji, izaberi *Add Channel* pa *Join a Hashtag Channel* i ukucaj naziv. Za isprobavanje koristi `#test`. Tvoja [lokalna grupa](/community/) zna koji su kanali aktivni u tvojoj blizini, na primer `#nl`.
 
 Želiš da upoznaš ostale uživo? Pogledaj [susrete](/meetings/) u svojoj blizini.
 

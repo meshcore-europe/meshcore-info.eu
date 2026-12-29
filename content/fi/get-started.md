@@ -6,11 +6,11 @@ eyebrow: 6 vaihetta · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '8241bb57'
+  source_hash: '63690798'
   seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '78cd72a2', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '7cf73f06', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Nämä vaiheet noudattavat MeshCore-laiteohjelmistoa 1.19.0. Sovelluksen valikoiden nimet voivat vaihdella hieman versioiden välillä.
@@ -84,7 +84,7 @@ Eikö seudullasi käytetä alueita? Jätä kenttä tyhjäksi.
 3. **Anna yhteystietoluettelollesi aikaa.** Joku ilmestyy sinne, kun hänen ilmoituksensa tavoittaa sinut. Toistimet lähettävät oletuksena flood-ilmoituksen 47 tunnin välein, joten tyhjä luettelo ensimmäisenä päivänä on normaalia.
 4. **Lisää joku käsin.** Sinun ei tarvitse odottaa ilmoitusta: skannaa hänen solmunsa QR-koodi sovelluksella. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) näyttää sellaisen jokaisen kuulemansa solmun sivulla.
 5. **Lähetä yksityisviesti.** Avaa yhteystieto ja kirjoita. Toisellakin ihmisellä täytyy olla sinut yhteystietona.
-6. **Liity paikalliselle kanavallesi.** [Paikallinen ryhmäsi](/community/) tietää, mitkä kanavat ovat aktiivisia. Lisää kanava kirjoittamalla sen nimi, kuten `#nl`.
+6. **Lisää kanava.** Napauta sovelluksen oikean yläkulman 3 pistettä, valitse *Add Channel* ja sitten *Join a Hashtag Channel* ja kirjoita nimi. Käytä kokeiluun kanavaa `#test`. [Paikallinen ryhmäsi](/community/) tietää, mitkä kanavat ovat lähelläsi aktiivisia, kuten `#nl`.
 
 Haluatko tavata muut kasvotusten? Katso lähelläsi olevat [tapaamiset](/meetings/).
 

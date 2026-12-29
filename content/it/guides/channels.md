@@ -6,15 +6,17 @@ description: 'I canali MeshCore ricevuti nel tuo paese, dal MeshCore Analyzer, c
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'fcde370a'
-  seeded: '2026-12-25'
+  source_hash: '0164fb10'
+  seeded: '2026-12-29'
   fields: {title: '9905513b', lead: '2ec9282c', description: '1d0dcd37'}
-  sections: ['fcde370a']
-  blocks: ['35d65281', '5241f446']
+  sections: ['0164fb10']
+  blocks: ['4523a46d', '5241f446', 'fde6ee7b', '4c617afb']
 ---
 
-Un canale è una chat di gruppo sulla mesh. Se il nome di un canale inizia con #,
-la sua chiave deriva da quel nome. Nell'app MeshCore aggiungi un canale hashtag e
-scrivi il suo nome, con il #. Il canale Public è già configurato.
+Un canale è una chat di gruppo sulla mesh. Se il nome di un canale inizia con #, la sua chiave deriva da quel nome. Nell'app MeshCore tocca i 3 puntini in alto a destra, scegli *Add Channel* e poi *Join a Hashtag Channel*, e scrivi il nome, con il #. Il canale Public è già configurato.
 
 L'elenco qui sotto viene dal [MeshCore Analyzer](https://meshcore-analyzer.eu/). Decodifica i canali che i suoi observer sentono in tutta Europa. Un observer è un nodo che riferisce via internet ciò che sente. Sono elencati solo i canali di cui chiunque può conoscere la chiave: i #canali e Public. La pagina mostra quanto è attivo un canale, non i suoi messaggi.
+
+Un canale non ha un elenco di membri. È solo una chiave, e nessuno si iscrive da nessuna parte. Quindi l'elenco mostra quanto si scrive in un canale, non quante persone lo leggono.
+
+Fai le tue prove in `#test`, non in Public: ogni messaggio costa tempo di trasmissione a tutti quelli intorno a te. In alcuni canali di prova ascolta un bot. Un bot è un nodo di qualcuno della comunità che risponde da solo, quindi la sua risposta mostra che il tuo messaggio è arrivato. Il tuo [gruppo locale](/community/) sa quali bot sono attivi nella tua zona.

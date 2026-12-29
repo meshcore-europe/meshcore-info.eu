@@ -6,11 +6,11 @@ eyebrow: 6 urrats · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '8241bb57'
+  source_hash: '63690798'
   seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '78cd72a2', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '7cf73f06', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Urrats hauek MeshCore firmware 1.19.0 bertsioari jarraitzen diote. Aplikazioko menuen izenak apur bat alda daitezke bertsio batetik bestera.
@@ -82,7 +82,7 @@ Zure inguruak ez du eskualderik erabiltzen? Utzi eremua hutsik.
 3. **Eman denbora zure kontaktu-zerrendari.** Norbait han agertzen da haren iragarkia zuregana iristen denean. Errepikagailuek 47 orduro bidaltzen dute flood iragarki bat lehenespenez, beraz lehen egunean zerrenda hutsik egotea normala da.
 4. **Gehitu norbait eskuz.** Ez duzu iragarki baten zain egon beharrik: eskaneatu haren nodoaren QR kodea aplikazioarekin. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) guneak bat erakusten du entzun duen nodo bakoitzaren orrian.
 5. **Bidali mezu pribatu bat.** Ireki kontaktu bat eta idatzi. Beste pertsonak ere kontaktu gisa eduki behar zaitu.
-6. **Sartu zure tokiko kanalean.** Zure [tokiko taldeak](/community/) badaki zein kanal dauden aktibo. Gehitu kanal bat haren izena idatziz, adibidez `#nl`.
+6. **Gehitu kanal bat.** Ukitu aplikazioan goian eskuineko 3 puntuak, aukeratu *Add Channel* eta gero *Join a Hashtag Channel*, eta idatzi izena. Probak egiteko, erabili `#test`. Zure [tokiko taldeak](/community/) badaki zein kanal dauden aktibo zure inguruan, adibidez `#nl`.
 
 Besteak aurrez aurre ezagutu nahi dituzu? Ikusi zure inguruko [topaketak](/meetings/).
 

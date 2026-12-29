@@ -5,11 +5,11 @@ description: 'Antworten auf häufige MeshCore-Fragen zu Nachrichten und Kanälen
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '23569cf5'
+  source_hash: '29043c33'
   seeded: '2026-12-29'
   fields: {title: '17713bc3', lead: '58a83197', description: 'b1bbc9ac'}
-  sections: ['587fe5be', 'dda69a94', '659cabf4', 'af4bccae', 'b3e8ddd7', '50ad708b', '5aae6bf5', 'f0154a24', '2c469796', 'fcb67317', 'e959d495', 'feecbff2', '7c08c43f', '6d9f5abc']
-  blocks: ['587fe5be', 'fba1f83f', 'cd337fe3', '467f6920', '310d8183', 'a8c912de', 'e39ab147', '601aac16', 'fa76a2a0', 'cf9a6afa', '9788c4dc', 'c1c7ecd5', '39b0fdf7', '4c36ee67', '0e5f7645', 'c2b149d5', 'e1ff5ba3', '82876ad2', '855e94d9', 'fac1a2a1', '33be28d8', 'c43b4235', '3f686b3c', '5343a199', '0624e7e2', 'ef73c569', '4eec21c4', '13a8b300', 'eda96577', 'ab2b3533', 'b5e1711b', '7d034003', 'f770a3dc', '325ea10a', 'cee7a6d9', '1229fe18', '13a8b300', '91a170f1', 'a18c6714', '80f80b1b', 'cf53ad67', '4d53e596', 'b8349437', '6b6cc73d', '288da01e', '4ccf2f6b', '94f72654', 'ec49d154', 'fd324e3c', '6f928c78', '58ddf0f5', 'b5b6be63', 'd0bf7273', '10a7fa78', '13a8b300', 'f014d774', '5cdf8d09', '3a8f8452', '579bb764', 'd293ab6b']
+  sections: ['587fe5be', 'e87e7b71', '659cabf4', 'af4bccae', 'b3e8ddd7', '50ad708b', '5aae6bf5', '0796c16a', '2c469796', 'fcb67317', 'e959d495', 'feecbff2', '7c08c43f', '6d9f5abc']
+  blocks: ['587fe5be', 'fba1f83f', 'cd337fe3', '467f6920', '310d8183', '63dd34b8', 'e39ab147', '601aac16', 'fa76a2a0', 'cf9a6afa', '9788c4dc', 'c1c7ecd5', '39b0fdf7', '4c36ee67', '0e5f7645', 'c2b149d5', 'e1ff5ba3', '82876ad2', '855e94d9', 'fac1a2a1', '33be28d8', 'c43b4235', '3f686b3c', '5343a199', '0624e7e2', 'ef73c569', '4eec21c4', '13a8b300', 'eda96577', '86071ce1', 'b5e1711b', '7d034003', 'f770a3dc', '325ea10a', 'cee7a6d9', '1229fe18', '13a8b300', '91a170f1', 'a18c6714', '80f80b1b', 'cf53ad67', '4d53e596', 'b8349437', '6b6cc73d', '288da01e', '4ccf2f6b', '94f72654', 'ec49d154', 'fd324e3c', '6f928c78', '58ddf0f5', 'b5b6be63', 'd0bf7273', '10a7fa78', '13a8b300', 'f014d774', '5cdf8d09', '3a8f8452', '579bb764', 'd293ab6b']
 ---
 
 Diese Seite folgt der MeshCore-Firmware 1.19.0. Menünamen können je nach App-Version etwas abweichen.
@@ -22,7 +22,7 @@ Hörst du nichts, prüfe zuerst das Preset: Frequenz, Bandbreite, Spreading Fact
 
 Hört dich niemand, dann stimmt dein Preset: Mit dem falschen würdest du die anderen nicht lesen. Prüfe zuerst deine Region. Ein neuer Companion hat keine, und wo Repeater eine Nachricht ohne Region verwerfen, endet deine dort. Stelle die Region deines Gebiets ein. Hilft das nicht, dann erreicht ein Repeater dich und du ihn nicht. Geh höher oder nach draußen, und prüfe, ob die Antenne festgeschraubt ist.
 
-Sende zum Testen eine Nachricht im Kanal `#test`. Suche sie dann unter [Kanäle](https://meshcore-analyzer.eu/#channels) auf meshcore-analyzer.eu. Dort siehst du, wie viele Observer sie gehört haben und welche Repeater sie weitergegeben haben. Ein Observer ist ein Knoten, der über MQTT weiterleitet, was er hört. Eine Nachricht, die nach 2 Minuten nicht dort steht, hat keinen Observer erreicht.
+Sende zum Testen eine Nachricht im Kanal `#test`. Fehlt er noch in deiner App, tipp oben rechts auf die 3 Punkte, wähle *Add Channel* und dann *Join a Hashtag Channel* und gib `#test` ein. Suche deine Nachricht dann unter [Kanäle](https://meshcore-analyzer.eu/#channels) auf meshcore-analyzer.eu. Dort siehst du, wie viele Observer sie gehört haben und welche Repeater sie weitergegeben haben. Ein Observer ist ein Knoten, der über MQTT weiterleitet, was er hört. Eine Nachricht, die nach 2 Minuten nicht dort steht, hat keinen Observer erreicht.
 
 Mehr dazu: [deine Nachricht kommt nicht raus](/support/messages/#reach) und [keine Knoten oder Kontakte zu sehen](/support/no-nodes/).
 
@@ -70,7 +70,7 @@ Mehr dazu: [Kanäle finden](/guides/channels/).
 
 ## Wie lege ich einen Kanal oder einen privaten Kanal an, und wie trete ich bei? {#make-channel}
 
-Ein Kanal ist ein Name und ein Schlüssel. Bei einem Hashtag-Kanal ergibt sich der Schlüssel aus dem Namen. Du legst ihn an, indem du den Namen tippst, und genauso trittst du bei. Jeder, der den Namen kennt oder errät, liest mit.
+Ein Kanal ist ein Name und ein Schlüssel. Bei einem Hashtag-Kanal ergibt sich der Schlüssel aus dem Namen. Anlegen und beitreten geht deshalb gleich: Tipp in der App oben rechts auf die 3 Punkte, wähle *Add Channel* und dann *Join a Hashtag Channel* und gib den Namen ein. Jeder, der den Namen kennt oder errät, liest mit.
 
 Ein privater Kanal bekommt einen zufälligen Schlüssel. Öffne die Kanäle in der App, füge einen hinzu und wähle einen privaten Kanal. Die App erzeugt den Schlüssel und zeigt einen QR-Code mit dem Namen und dem Schlüssel. Zeig diesen Code den Leuten, die du dabeihaben willst, oder schick den Schlüssel als private Nachricht über das Mesh. Poste ihn nie in einem Kanal oder einem Gruppenchat. Wer den Schlüssel hat, kann lesen, schreiben und den Schlüssel weitergeben, und du kannst ihn nicht zurücknehmen.
 

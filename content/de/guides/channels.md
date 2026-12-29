@@ -6,17 +6,14 @@ description: 'Die MeshCore-Kanäle, die in deinem Land zu hören sind, aus dem M
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'a2dd47ab'
-  seeded: '2026-12-28'
+  source_hash: '0164fb10'
+  seeded: '2026-12-29'
   fields: {title: '9905513b', lead: '2ec9282c', description: '1d0dcd37'}
-  sections: ['a2dd47ab']
-  blocks: ['35d65281', '5241f446', 'fde6ee7b', '4c617afb']
+  sections: ['0164fb10']
+  blocks: ['4523a46d', '5241f446', 'fde6ee7b', '4c617afb']
 ---
 
-Ein Kanal ist ein Gruppenchat im Mesh. Beginnt der Name eines Kanals mit #,
-leitet sich sein Schlüssel aus diesem Namen ab. Füg in der MeshCore-App einen
-Hashtag-Kanal hinzu und gib seinen Namen mit dem # ein. Der Kanal Public ist
-schon eingerichtet.
+Ein Kanal ist ein Gruppenchat im Mesh. Beginnt der Name eines Kanals mit #, leitet sich sein Schlüssel aus diesem Namen ab. Tipp in der MeshCore-App oben rechts auf die 3 Punkte, wähle *Add Channel* und dann *Join a Hashtag Channel* und gib den Namen mit dem # ein. Der Kanal Public ist schon eingerichtet.
 
 Die Liste unten kommt vom [MeshCore Analyzer](https://meshcore-analyzer.eu/). Er dekodiert die Kanäle, die seine Observer in ganz Europa hören. Ein Observer ist ein Knoten, der über das Internet meldet, was er hört. Aufgeführt sind nur Kanäle, deren Schlüssel jeder kennen kann: die #Kanäle und Public. Die Seite zeigt, wie aktiv ein Kanal ist, nicht seine Nachrichten.
 

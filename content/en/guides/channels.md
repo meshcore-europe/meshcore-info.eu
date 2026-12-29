@@ -6,8 +6,9 @@ description: "The MeshCore channels heard in your country, from the MeshCore Ana
 ---
 
 A channel is a group chat on the mesh. A channel whose name starts with #
-takes its key from that name. In the MeshCore app, add a hashtag channel and
-type its name, with the #. The Public channel is already set up.
+takes its key from that name. In the MeshCore app, tap the 3 dots at the top
+right, choose *Add Channel* and then *Join a Hashtag Channel*, and type the
+name, with the #. The Public channel is already set up.
 
 The list below comes from the [MeshCore Analyzer](https://meshcore-analyzer.eu/).
 It decodes the channels its observers hear across Europe. An observer is a node

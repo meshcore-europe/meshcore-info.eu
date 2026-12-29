@@ -27,7 +27,9 @@ repeaters drop a message without a region, yours stops there. Set the region
 of your area. If that does not help, a repeater reaches you and you do not
 reach it. Go higher or outside, and check the antenna is screwed on.
 
-To test it, send a message in the channel `#test`. Then look it up under
+To test it, send a message in the channel `#test`. If your app does not have
+it yet, tap the 3 dots at the top right, choose *Add Channel* and then *Join a
+Hashtag Channel*, and type `#test`. Then look your message up under
 [Channels](https://meshcore-analyzer.eu/#channels) on meshcore-analyzer.eu. It shows how many observers heard it and
 which repeaters passed it on. An observer is a node that forwards what it
 hears over MQTT. A message that is not there after 2 minutes reached no
@@ -118,8 +120,9 @@ Read more: [find channels](/guides/channels/).
 ## How do I make a channel or a private channel, and how do I join one? {#make-channel}
 
 A channel is a name and a key. For a hashtag channel the key follows from the
-name. You make it by typing the name, and you join it the same way. Everyone
-who knows or guesses the name reads along.
+name, so you make it and join it the same way. Tap the 3 dots at the top right
+of the app, choose *Add Channel* and then *Join a Hashtag Channel*, and type
+the name. Everyone who knows or guesses the name reads along.
 
 A private channel gets a random key. Open the channels in the app, add one
 and choose a private channel. The app makes the key and shows a QR code with

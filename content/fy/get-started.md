@@ -6,11 +6,11 @@ eyebrow: 6 stappen · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '8241bb57'
+  source_hash: '63690798'
   seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '78cd72a2', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '7cf73f06', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Dizze stappen folgje firmware MeshCore 1.19.0. De menunammen yn de app kinne per ferzje in bytsje ferskille.
@@ -84,7 +84,7 @@ Brûkt dyn omkriten gjin regio's? Lit it fjild leech.
 3. **Jou dyn kontaktelist de tiid.** Immen ferskynt dêr as syn advert dy berikt. Repeaters stjoere standert elke 47 oeren in flood-advert, dus in lege list op de earste dei is gewoan.
 4. **Foegje immen mei de hân ta.** Do hoechst net op in advert te wachtsjen: scan de QR-koade fan syn node mei de app. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) lit der ien sjen op de side fan elke node dy't er heard hat.
 5. **Stjoer in priveeberjocht.** Iepenje in kontakt en skriuw. De oar moat dy ek as kontakt hawwe.
-6. **Doch mei oan dyn lokale kanaal.** Dyn [lokale groep](/community/) wit hokker kanalen aktyf binne. Foegje ien ta troch de namme te typen, lykas `#nl`.
+6. **Foegje in kanaal ta.** Tik rjochts boppe yn de app op de 3 puntsjes, kies *Add Channel* en dan *Join a Hashtag Channel*, en typ de namme. Brûk `#test` om wat út te probearjen. Dyn [lokale groep](/community/) wit hokker kanalen by dy yn de buert aktyf binne, lykas `#nl`.
 
 Wolsto de oaren yn it echt moetsje? Sjoch de [gearkomsten](/meetings/) by dy yn de buert.
 

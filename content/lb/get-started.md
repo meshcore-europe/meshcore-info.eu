@@ -6,11 +6,11 @@ eyebrow: 6 Schrëtt · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '8241bb57'
+  source_hash: '63690798'
   seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '78cd72a2', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '7cf73f06', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Dës Schrëtt riichte sech no der MeshCore-Firmware 1.19.0. D'Nimm vun de Menüen an der App kënne vu Versioun zu Versioun e bëssen ënnerschiddlech sinn.
@@ -84,7 +84,7 @@ Deng Géigend benotzt keng Regiounen? Looss d'Feld eidel.
 3. **Gëff denger Kontaktlëscht Zäit.** Een erschéngt do, wann säin Advert bei dech kënnt. Repeater schécke standardméisseg all 47 Stonnen e Flood-Advert, also ass eng eidel Lëscht um éischten Dag normal.
 4. **Setz ee mat der Hand derbäi.** Du muss net op en Advert waarden: scann de QR-Code vu sengem Node mat der App. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) weist een op der Säit vun all Node, deen e héieren huet.
 5. **Schéck e private Message.** Maach e Kontakt op a schreif. Déi aner Persoun muss dech och als Kontakt hunn.
-6. **Komm an däi lokale Kanal.** Deng [lokal Grupp](/community/) weess, wéi eng Kanäl aktiv sinn. Setz e Kanal derbäi, andeems du säin Numm tipps, wéi `#nl`.
+6. **Setz e Kanal derbäi.** Tipp an der App uewe riets op déi 3 Punkten, wiel *Add Channel* an dann *Join a Hashtag Channel*, a gëff den Numm an. Huel `#test` fir eppes auszeprobéieren. Deng [lokal Grupp](/community/) weess, wéi eng Kanäl an denger Géigend aktiv sinn, wéi `#nl`.
 
 Wëlls du déi aner perséinlech treffen? Kuck no [Treffen](/meetings/) an denger Géigend.
 

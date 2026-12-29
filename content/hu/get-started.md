@@ -6,11 +6,11 @@ eyebrow: 6 lépés · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '8241bb57'
+  source_hash: '63690798'
   seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '78cd72a2', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '7cf73f06', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Ezek a lépések a MeshCore 1.19.0 firmware-t követik. Az alkalmazás menüinek neve verziónként kissé eltérhet.
@@ -82,7 +82,7 @@ A környéked nem használ régiókat? Hagyd üresen a mezőt.
 3. **Adj időt a kapcsolatlistádnak.** Valaki akkor jelenik meg rajta, amikor az advertje eljut hozzád. Az átjátszók alapból 47 óránként küldenek flood advertet, ezért az első napon természetes, ha üres a lista.
 4. **Vegyél fel valakit kézzel.** Nem kell advertre várnod: olvasd be az alkalmazással a csomópontja QR-kódját. A [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) minden hallott csomópont oldalán mutat egyet.
 5. **Küldj privát üzenetet.** Nyiss meg egy kapcsolatot, és írj. A másik embernél is szerepelned kell a kapcsolatok között.
-6. **Csatlakozz a helyi csatornádhoz.** A [helyi csoportod](/community/) tudja, mely csatornák aktívak. Úgy adhatsz hozzá egyet, hogy beírod a nevét, például `#nl`.
+6. **Adj hozzá egy csatornát.** Koppints az appban a jobb felső sarokban lévő 3 pontra, válaszd az *Add Channel*, majd a *Join a Hashtag Channel* menüpontot, és írd be a nevet. Próbálkozáshoz használd a `#test` csatornát. A [helyi csoportod](/community/) tudja, mely csatornák aktívak a közeledben, például `#nl`.
 
 Szeretnél személyesen találkozni a többiekkel? Nézd meg a közeledben lévő [találkozókat](/meetings/).
 

@@ -109,8 +109,10 @@ Does your area use no regions? Leave it empty.
    page of every node it has heard.
 5. **Send a private message.** Open a contact and write. You both need the
    other as a contact.
-6. **Join your local channel.** Your [local group](/community/) knows which
-   channels are active. Add one by typing its name, such as `#nl`.
+6. **Add a channel.** Tap the 3 dots at the top right of the app, choose *Add
+   Channel* and then *Join a Hashtag Channel*, and type the name. Use `#test`
+   to try things out. Your [local group](/community/) knows which channels are
+   active near you, such as `#nl`.
 
 Want to meet the others in person? See the [meetings](/meetings/) near you.
 
