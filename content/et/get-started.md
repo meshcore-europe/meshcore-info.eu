@@ -6,11 +6,11 @@ eyebrow: 6 sammu · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'eed24d33'
-  seeded: '2026-12-25'
+  source_hash: '8241bb57'
+  seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '70322ca0', 'dd3db57f', 'e58586cd', '942aa569', 'ee057d85', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', 'f4d94ceb', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', 'a3b346f1', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Need sammud järgivad MeshCore'i püsivara 1.19.0. Rakenduse menüüde nimed võivad versiooniti veidi erineda.
@@ -39,7 +39,7 @@ Sinu plaadil töötab praegu Meshtastic? MeshCore asendab selle ja need 2 ei saa
 1. Ühenda plaat arvutiga USB andmekaabli abil. Mõni kaabel ainult laeb ja siis arvuti plaati ei näe.
 2. Ava [flasher](/firmware/flasher/) brauseris Chrome, Edge või Opera.
 3. Vali oma plaat ja rolliks **Kaasseade, Bluetooth**. Vali **Kaasseade, USB**, kui kasutad seda ainult kaabliga.
-4. Uue plaadi puhul vali **Uus paigaldus** ja vajuta **Ühenda ja kirjuta**. Mõne plaadi puhul kopeerid selle asemel faili plaadile; leht näitab, kuidas.
+4. Uue plaadi puhul vali **Uus paigaldus** ja vajuta **Ühenda ja kirjuta**. Mõne plaadi puhul kopeerid selle asemel faili plaadile; flasher näitab, kuidas.
 
 Vali **Uuendus**, kui paigaldad hiljem uuema versiooni. See säilitab sinu kontaktid ja võtme, mille järgi teised sinu sõlme ära tunnevad. Uus paigaldus kustutab mõlemad.
 
@@ -49,7 +49,7 @@ Jääb poole peal seisma? Vaata [veebiflasher ei tööta](/support/flasher/).
 
 Ametlik MeshCore'i rakendus töötab süsteemides Android, iOS, Windows, macOS ja Linux. [MeshCore'i rakendused](/apps/) lingib igale versioonile ja ütleb, mis see maksab. Arvutis saad kasutada ka aadressi [app.meshcore.nz](https://app.meshcore.nz) brauseris Chrome või Edge, USB kaabliga.
 
-Meile meeldib ka [KiekR](https://kiekr.app/), telefoni sõnumirakendus, mis kaardistab ka leviala. See on beetaversioonis. Allpool olevad sammud järgivad ametlikku rakendust.
+Meile meeldib ka [KiekR](https://kiekr.app/), telefoni sõnumirakendus, mis kaardistab ka leviala. See on beetaversioonis. Järgmised sammud järgivad ametlikku rakendust.
 
 ## 4. Seo sõlm rakendusega {#pair}
 
@@ -66,7 +66,7 @@ Seejärel anna oma sõlmele nimi. Seda näevad kõik võrgus olijad, nii et jät
 
 {{< presets >}}
 
-Sinu riiki ei ole tabelis? Kasuta siis **EU/UK (Narrow)**. Sinu eelseadistust ei ole rakenduses? Sisesta tabelist 4 väärtust käsitsi.
+Sinu riiki ei ole loendis? Kasuta siis **EU/UK (Narrow)**. Sinu eelseadistust ei ole rakenduses? Sisesta selle väärtused käsitsi.
 
 **Määra piirkond, kui sinu kandis seda kasutatakse.** Piirkond on lühike kood ala kohta, kuhu sõnum on mõeldud, näiteks `nl` Hollandi jaoks. Uuel companion-sõlmel piirkonda ei ole ja mõnes kandis viskavad repiiterid piirkonnata sõnumi ära. Siis loed teisi, aga sinu sõnumid läbi ei lähe.
 
@@ -80,7 +80,7 @@ Sinu kandis piirkondi ei kasutata? Jäta väli tühjaks.
 1. **Anna endast teada.** Vajuta rakenduses kuulutuse nuppu ja vali *flood*. *Kuulutus* (advert) on lühike sõnum sinu sõlme nimega. Repiiterid edastavad flood-kuulutuse edasi, et ka kaugemal olevad inimesed saaksid sind lisada.
 2. **Kirjuta kanalis Public.** See kanal on rakenduses juba olemas ja selle kasutamiseks ei ole kontakte vaja. Igaüks, kes sinu sõnumi kätte saab, saab seda lugeda.
 3. **Anna kontaktide loendile aega.** Keegi ilmub sinna siis, kui tema kuulutus sinuni jõuab. Repiiterid saadavad vaikimisi flood-kuulutuse iga 47 tunni järel, nii et tühi loend esimesel päeval on tavaline.
-4. **Lisa keegi käsitsi.** Kuulutust ei pea ootama: skanni rakendusega tema sõlme QR-kood. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) näitab seda iga kuuldud sõlme lehel.
+4. **Lisa keegi käsitsi.** Kuulutust ei pea ootama: skanni rakendusega tema sõlme QR-kood. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) näitab seda iga kuuldud sõlme lehel.
 5. **Saada privaatsõnum.** Ava kontakt ja kirjuta. Ka teisel inimesel peab sind kontaktina olema.
 6. **Liitu oma kohaliku kanaliga.** Sinu [kohalik grupp](/community/) teab, millised kanalid on aktiivsed. Lisa kanal, sisestades selle nime, näiteks `#nl`.
 

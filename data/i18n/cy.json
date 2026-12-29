@@ -3,7 +3,7 @@
     "language": "cy",
     "name": "Cymraeg",
     "managed_by": "community",
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
   },
   "site_tagline": {
     "value": "Negeseuon oddi ar y grid ledled Ewrop",
@@ -4618,6 +4618,42 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "b5658fc8"
+  },
+  "steps_next": {
+    "value": "Wedi'i wneud, cam nesaf",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "b246974a"
+  },
+  "steps_last": {
+    "value": "Wedi gorffen",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "11a6767d"
+  },
+  "steps_done": {
+    "value": "wedi'i wneud",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "a4c3ed04"
+  },
+  "steps_all": {
+    "value": "Rwyt ti wedi gwneud pob un o'r {n} cam. Cwestiwn yn nes ymlaen? Chwilia amdano yn Help.",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "9a434d55"
+  },
+  "steps_settings": {
+    "value": "Gwiria dy osodiadau",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "ec0abf15"
+  },
+  "steps_heard": {
+    "value": "Profa a oes rhywun yn dy glywed",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "8bcd3737"
   },
   "regions_title": {
     "value": "Rhanbarthau: o Ewrop i dy dref",

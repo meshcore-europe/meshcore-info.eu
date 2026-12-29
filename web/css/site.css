@@ -106,6 +106,50 @@ main a[href^="http"]:not([href^="https://meshcore-info.eu"]):not([href^="https:/
 .lang-nudge-close:hover { color: var(--text); }
 .lang-nudged { outline: 2px solid var(--accent); outline-offset: 2px; }
 
+/* The getting started guide as steps (src/lib/rehype-steps.mjs, web/js/steps.js). Without JavaScript every step
+   is open; .is-live is set once the script runs. In print every step is open. */
+.steps { margin: 28px 0; }
+.step { margin: 0 0 12px; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--surface); scroll-margin-top: calc(var(--header-h) + 16px); }
+.step.is-open { border-color: var(--accent); }
+.prose .step h2 { display: flex; align-items: center; gap: 14px; margin: 0; padding-inline: 20px; min-height: 60px; font-size: 19px; line-height: 1.3; }
+.step-n { flex: none; display: inline-grid; place-items: center; box-sizing: border-box; width: 32px; height: 32px; border: 1.5px solid var(--border-strong); border-radius: var(--radius-pill); font-size: var(--fs-md); color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.step-dot { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.step-t { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.steps.is-live .step h2 { padding: 0; gap: 0; }
+/* The link to a step stands beside its frame, so it leaves the row to the title; a touch screen has no room for it. */
+.steps.is-live .step h2 { position: relative; }
+.steps.is-live .step h2 .anchor { position: absolute; inset-inline-end: -22px; }
+@media (hover: none), (max-width: 760px) { .steps.is-live .step h2 .anchor { display: none; } }
+.step-head { flex: 1; min-width: 0; display: flex; align-items: center; gap: 14px; min-height: 60px; padding: 10px 20px; border: 0; border-radius: var(--radius-lg); background: none; color: inherit; font: inherit; letter-spacing: inherit; text-align: start; cursor: pointer; }
+.step-head:hover .step-t { color: var(--link); }
+.step-head:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.step.is-open .step-n { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); }
+.step.is-done .step-n { border-color: var(--accent); color: transparent; position: relative; }
+.step.is-done .step-n::after { content: "\2713"; content: "\2713" / ""; position: absolute; color: var(--link); }
+.step.is-done.is-open .step-n::after { color: var(--accent-ink); }
+.step-state { flex: none; font-family: var(--label-font); font-size: var(--label-size); font-weight: var(--fw-normal); letter-spacing: var(--label-spacing); text-transform: var(--label-transform); color: var(--link); }
+.step-state[hidden] { display: none; }
+.step-body { padding: 0 20px 20px; padding-inline-start: 66px; }
+.step-body[hidden] { padding-block: 0; }
+.step-body > :first-child { margin-top: 0; }
+.step-body > :last-child { margin-bottom: 0; }
+.prose .step-body .table-wrap { max-width: 100%; }
+.step-tool, .step-done { margin: 18px 0; }
+.step .btn { min-height: 44px; text-decoration: none; }
+.step-tool .btn::after { content: "\2197"; content: "\2197" / ""; margin-inline-start: .35em; }
+.steps-all { margin: 20px 0; }
+.steps-all p { margin: 0 0 12px; font-weight: var(--fw-medium); color: var(--text); }
+@media (max-width: 640px) {
+  .prose .step h2 { padding-inline: 14px; font-size: 17px; }
+  .step-head { padding: 10px 14px; }
+  .step-body { padding: 0 14px 16px; }
+  .step .btn { width: 100%; justify-content: center; text-align: center; }
+}
+@media print {
+  .step-body[hidden] { display: block; content-visibility: visible; padding-block: 0 20px; }
+  .step-done, .step-state { display: none; }
+}
+
 /* Callouts (the callout shortcode): a note with a coloured edge per type. */
 .callout { margin: 24px 0; padding: 14px 16px; border: 1px solid var(--border); border-inline-start: 4px solid var(--text-muted); border-radius: var(--radius); background: var(--surface); }
 .callout > :last-child { margin-bottom: 0; }

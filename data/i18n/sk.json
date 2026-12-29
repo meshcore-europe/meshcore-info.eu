@@ -3,7 +3,7 @@
     "language": "sk",
     "name": "Slovenčina",
     "managed_by": "community",
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
   },
   "site_tagline": {
     "value": "Správy mimo siete po celej Európe",
@@ -4618,6 +4618,42 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "b5658fc8"
+  },
+  "steps_next": {
+    "value": "Hotovo, ďalší krok",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "b246974a"
+  },
+  "steps_last": {
+    "value": "Hotovo",
+    "_ai": true,
+    "_seeded": "2026-12-23",
+    "_source": "11a6767d"
+  },
+  "steps_done": {
+    "value": "hotovo",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "a4c3ed04"
+  },
+  "steps_all": {
+    "value": "Máš hotových všetkých {n} krokov. Otázka neskôr? Nájdi ju v Pomoci.",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "9a434d55"
+  },
+  "steps_settings": {
+    "value": "Skontroluj svoje nastavenia",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "ec0abf15"
+  },
+  "steps_heard": {
+    "value": "Otestuj, či ťa niekto počuje",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "8bcd3737"
   },
   "regions_title": {
     "value": "Regióny: od Európy po tvoje mesto",

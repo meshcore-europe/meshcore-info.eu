@@ -6,11 +6,11 @@ eyebrow: 6 passos · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'eed24d33'
-  seeded: '2026-12-25'
+  source_hash: '8241bb57'
+  seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '70322ca0', 'dd3db57f', 'e58586cd', '942aa569', 'ee057d85', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', 'f4d94ceb', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', 'a3b346f1', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Aquests passos segueixen el firmware 1.19.0 de MeshCore. Els noms dels menús de l'app poden canviar una mica d'una versió a una altra.
@@ -40,7 +40,7 @@ antena, se li pot fer malbé el xip.
 1. Connecta la placa a l'ordinador amb un cable USB de dades. Alguns cables només carreguen, i llavors l'ordinador no veu la placa.
 2. Obre el [flasher](/firmware/flasher/) a Chrome, Edge o Opera.
 3. Tria la teva placa i **Companion, Bluetooth** com a rol. Tria **Companion, USB** si només la faràs servir amb cable.
-4. Tria **Instal·lació neta** per a una placa nova i prem **Connecta i flasheja**. En algunes plaques, en lloc d'això copies un fitxer a la placa; la pàgina mostra com.
+4. Tria **Instal·lació neta** per a una placa nova i prem **Connecta i flasheja**. En algunes plaques, en lloc d'això copies un fitxer a la placa; el flasher mostra com.
 
 Tria **Actualització** quan més endavant instal·lis una versió més nova. Conserva els teus contactes i la teva clau, amb la qual els altres reconeixen el teu node. Una instal·lació nova esborra totes dues coses.
 
@@ -50,7 +50,7 @@ S'atura a mig camí? Mira [el flasher web no funciona](/support/flasher/).
 
 L'app oficial de MeshCore funciona a Android, iOS, Windows, macOS i Linux. [Apps de MeshCore](/apps/) enllaça cada versió i diu què costa. En un ordinador també pots fer servir [app.meshcore.nz](https://app.meshcore.nz) a Chrome o Edge, amb un cable USB.
 
-També ens agrada [KiekR](https://kiekr.app/), una app de missatges per al telèfon que a més cartografia la cobertura. Està en beta. Els passos de sota segueixen l'app oficial.
+També ens agrada [KiekR](https://kiekr.app/), una app de missatges per al telèfon que a més cartografia la cobertura. Està en beta. Els passos següents segueixen l'app oficial.
 
 ## 4. Vincula el node {#pair}
 
@@ -67,7 +67,7 @@ Després posa un nom al teu node. El veu tothom a la malla, així que no hi posi
 
 {{< presets >}}
 
-El teu país no és a la taula? Llavors fes servir **EU/UK (Narrow)**. El teu preset no és a l'app? Introdueix a mà els 4 valors de la taula.
+El teu país no és a la llista? Llavors fes servir **EU/UK (Narrow)**. El teu preset no és a l'app? Introdueix-ne els valors a mà.
 
 **Configura la regió si la teva zona en fa servir una.** Una regió és un codi curt per a la zona a la qual va destinat un missatge, com ara `nl` per als Països Baixos. Un companion nou no en té cap, i en algunes zones els repetidors descarten un missatge sense regió. Llavors llegeixes els altres, però els teus missatges no passen.
 
@@ -81,7 +81,7 @@ La teva zona no fa servir regions? Deixa el camp buit.
 1. **Dona't a conèixer.** Prem el botó d'anunci a l'app i tria *flood*. Un *anunci* (advert) és un missatge curt amb el nom del teu node. Els repetidors reenvien un anunci flood, perquè també et pugui afegir la gent de més lluny.
 2. **Escriu a Public.** Aquest canal ja és a l'app i no et calen contactes per fer-lo servir. Tothom qui rep el teu missatge el pot llegir.
 3. **Dona temps a la llista de contactes.** Algú hi apareix quan el seu anunci t'arriba. Per defecte els repetidors envien un anunci flood cada 47 hores, així que una llista buida el primer dia és normal.
-4. **Afegeix algú a mà.** No cal esperar un anunci: escaneja el codi QR del seu node amb l'app. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) en mostra un a la pàgina de cada node que ha sentit.
+4. **Afegeix algú a mà.** No cal esperar un anunci: escaneja el codi QR del seu node amb l'app. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) en mostra un a la pàgina de cada node que ha sentit.
 5. **Envia un missatge privat.** Obre un contacte i escriu. L'altra persona també t'ha de tenir com a contacte.
 6. **Entra al teu canal local.** El teu [grup local](/community/) sap quins canals estan actius. Afegeix un canal escrivint-ne el nom, com ara `#nl`.
 

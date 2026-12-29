@@ -6,11 +6,11 @@ eyebrow: 6 urrats · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'eed24d33'
-  seeded: '2026-12-25'
+  source_hash: '8241bb57'
+  seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '70322ca0', 'dd3db57f', 'e58586cd', '942aa569', 'ee057d85', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', 'f4d94ceb', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', 'a3b346f1', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Urrats hauek MeshCore firmware 1.19.0 bertsioari jarraitzen diote. Aplikazioko menuen izenak apur bat alda daitezke bertsio batetik bestera.
@@ -39,7 +39,7 @@ Konektatu antena irratia piztu aurretik. Antenarik gabe transmititzen duen LoRa 
 1. Konektatu plaka ordenagailura USB datu-kable batekin. Kable batzuek kargatu bakarrik egiten dute, eta orduan ordenagailuak ez du plaka ikusten.
 2. Ireki [flasherra](/firmware/flasher/) Chrome, Edge edo Opera nabigatzailean.
 3. Aukeratu zure plaka eta **Companion, Bluetooth** rol gisa. Aukeratu **Companion, USB** kablearekin bakarrik erabiliko baduzu.
-4. Aukeratu **Instalazio berria** plaka berri baterako eta sakatu **Konektatu eta flasheatu**. Plaka batzuetan, horren ordez, fitxategi bat kopiatzen duzu plakara; orriak erakusten du nola.
+4. Aukeratu **Instalazio berria** plaka berri baterako eta sakatu **Konektatu eta flasheatu**. Plaka batzuetan, horren ordez, fitxategi bat kopiatzen duzu plakara; flasherrak erakusten du nola.
 
 Aukeratu **Eguneratzea** geroago bertsio berriago bat instalatzean. Zure kontaktuak eta zure gakoa gordetzen ditu; gako horrekin ezagutzen dute besteek zure nodoa. Instalazio berri batek biak ezabatzen ditu.
 
@@ -49,7 +49,7 @@ Erdibidean gelditzen da? Ikusi [web flasherra ez dabil](/support/flasher/).
 
 MeshCore aplikazio ofiziala Android, iOS, Windows, macOS eta Linux sistemetan dabil. [MeshCore aplikazioak](/apps/) orriak bertsio bakoitzerako esteka du eta zenbat balio duen esaten du. Ordenagailu batean [app.meshcore.nz](https://app.meshcore.nz) ere erabil dezakezu Chrome edo Edge nabigatzailean, USB kable batekin.
 
-[KiekR](https://kiekr.app/) ere gustatzen zaigu, estaldura ere mapatzen duen telefonorako mezularitza-aplikazioa. Beta fasean dago. Beheko urratsek aplikazio ofizialari jarraitzen diote.
+[KiekR](https://kiekr.app/) ere gustatzen zaigu, estaldura ere mapatzen duen telefonorako mezularitza-aplikazioa. Beta fasean dago. Hurrengo urratsek aplikazio ofizialari jarraitzen diote.
 
 ## 4. Parekatu zure nodoa {#pair}
 
@@ -66,7 +66,7 @@ Ondoren, eman izen bat zure nodoari. Mesh sareko guztiek ikus dezakete, beraz ez
 
 {{< presets >}}
 
-Zure herrialdea ez dago taulan? Orduan erabili **EU/UK (Narrow)**. Zure preseta ez dago aplikazioan? Sartu eskuz taulako 4 balioak.
+Zure herrialdea ez dago zerrendan? Orduan erabili **EU/UK (Narrow)**. Zure preseta ez dago aplikazioan? Sartu haren balioak eskuz.
 
 **Ezarri eskualdea zure inguruak bat erabiltzen badu.** Eskualde bat mezu baten helburu den ingururako kode labur bat da, adibidez `nl` Herbehereetarako. Companion berri batek ez du eskualderik, eta inguru batzuetan errepikagailuek eskualderik gabeko mezua baztertzen dute. Orduan besteen mezuak irakurtzen dituzu, baina zureak ez dira pasatzen.
 
@@ -80,7 +80,7 @@ Zure inguruak ez du eskualderik erabiltzen? Utzi eremua hutsik.
 1. **Eman zure berri.** Sakatu iragarki-botoia aplikazioan eta aukeratu *flood*. *Iragarki* bat (advert) zure nodoaren izena daraman mezu labur bat da. Errepikagailuek flood iragarkia birbidaltzen dute, urrunago dagoen jendeak ere gehi zaitzan.
 2. **Idatzi Public kanalean.** Kanal hau aplikazioan dago dagoeneko, eta ez duzu kontakturik behar erabiltzeko. Zure mezua jasotzen duen edonork irakur dezake.
 3. **Eman denbora zure kontaktu-zerrendari.** Norbait han agertzen da haren iragarkia zuregana iristen denean. Errepikagailuek 47 orduro bidaltzen dute flood iragarki bat lehenespenez, beraz lehen egunean zerrenda hutsik egotea normala da.
-4. **Gehitu norbait eskuz.** Ez duzu iragarki baten zain egon beharrik: eskaneatu haren nodoaren QR kodea aplikazioarekin. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) guneak bat erakusten du entzun duen nodo bakoitzaren orrian.
+4. **Gehitu norbait eskuz.** Ez duzu iragarki baten zain egon beharrik: eskaneatu haren nodoaren QR kodea aplikazioarekin. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) guneak bat erakusten du entzun duen nodo bakoitzaren orrian.
 5. **Bidali mezu pribatu bat.** Ireki kontaktu bat eta idatzi. Beste pertsonak ere kontaktu gisa eduki behar zaitu.
 6. **Sartu zure tokiko kanalean.** Zure [tokiko taldeak](/community/) badaki zein kanal dauden aktibo. Gehitu kanal bat haren izena idatziz, adibidez `#nl`.
 

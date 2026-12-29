@@ -6,11 +6,11 @@ eyebrow: 6 pasos · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'eed24d33'
-  seeded: '2026-12-25'
+  source_hash: '8241bb57'
+  seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '70322ca0', 'dd3db57f', 'e58586cd', '942aa569', 'ee057d85', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', 'f4d94ceb', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', 'a3b346f1', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Estes pasos seguen o firmware 1.19.0 de MeshCore. Os nomes dos menús da app poden cambiar un pouco dunha versión a outra.
@@ -40,7 +40,7 @@ transmite sen antena pode danar o seu propio chip.
 1. Conecta a placa ao ordenador cun cable USB de datos. Algúns cables só cargan, e entón o ordenador non ve a placa.
 2. Abre o [flasher](/firmware/flasher/) en Chrome, Edge ou Opera.
 3. Escolle a túa placa e **Compañeiro, Bluetooth** como rol. Escolle **Compañeiro, USB** se só a vas usar con cable.
-4. Escolle **Instalación limpa** para unha placa nova e preme **Conecta e grava**. Nalgunhas placas, en lugar diso copias un ficheiro á placa; a páxina amosa como.
+4. Escolle **Instalación limpa** para unha placa nova e preme **Conecta e grava**. Nalgunhas placas, en lugar diso copias un ficheiro á placa; o flasher amosa como.
 
 Escolle **Actualización** cando máis adiante instales unha versión máis nova. Conserva os teus contactos e a túa clave, pola que os demais recoñecen o teu nodo. Unha instalación nova borra as dúas cousas.
 
@@ -50,7 +50,7 @@ Párase a medio camiño? Mira [o flasher web non funciona](/support/flasher/).
 
 A app oficial de MeshCore funciona en Android, iOS, Windows, macOS e Linux. [Apps de MeshCore](/apps/) ten ligazóns a cada versión e di canto custa. Nun ordenador tamén podes usar [app.meshcore.nz](https://app.meshcore.nz) en Chrome ou Edge, cun cable USB.
 
-Tamén nos gusta [KiekR](https://kiekr.app/), unha app de mensaxes para o teléfono que ademais cartografa a cobertura. Está en beta. Os pasos de abaixo seguen a app oficial.
+Tamén nos gusta [KiekR](https://kiekr.app/), unha app de mensaxes para o teléfono que ademais cartografa a cobertura. Está en beta. Os pasos seguintes seguen a app oficial.
 
 ## 4. Emparella o teu nodo {#pair}
 
@@ -68,7 +68,7 @@ Despois ponlle un nome ao teu nodo. Veo todo o mundo na malla, así que non poñ
 
 {{< presets >}}
 
-O teu país non está na táboa? Entón usa **EU/UK (Narrow)**. O teu preset non está na app? Introduce á man os 4 valores da táboa.
+O teu país non está na lista? Entón usa **EU/UK (Narrow)**. O teu preset non está na app? Introduce os seus valores á man.
 
 **Configura a rexión se a túa zona usa unha.** Unha rexión é un código curto para a zona á que vai dirixida unha mensaxe, como `nl` para os Países Baixos. Un companion novo non ten ningunha, e nalgunhas zonas os repetidores descartan unha mensaxe sen rexión. Entón les os demais, pero as túas mensaxes non pasan.
 
@@ -82,7 +82,7 @@ A túa zona non usa rexións? Deixa o campo baleiro.
 1. **Dáte a coñecer.** Preme o botón de anuncio na app e escolle *flood*. Un *anuncio* (advert) é unha mensaxe curta co nome do teu nodo. Os repetidores reenvían un anuncio flood, para que tamén te poida engadir a xente de máis lonxe.
 2. **Escribe en Public.** Esta canle xa está na app e non necesitas contactos para usala. Calquera que reciba a túa mensaxe pode lela.
 3. **Dálle tempo á túa lista de contactos.** Alguén aparece alí cando o seu anuncio chega a ti. Por defecto os repetidores envían un anuncio flood cada 47 horas, así que unha lista baleira o primeiro día é normal.
-4. **Engade a alguén á man.** Non hai que agardar por un anuncio: escanea o código QR do seu nodo coa app. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) amosa un na páxina de cada nodo que escoitou.
+4. **Engade a alguén á man.** Non hai que agardar por un anuncio: escanea o código QR do seu nodo coa app. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) amosa un na páxina de cada nodo que escoitou.
 5. **Envía unha mensaxe privada.** Abre un contacto e escribe. A outra persoa tamén te ten que ter como contacto.
 6. **Entra na túa canle local.** O teu [grupo local](/community/) sabe que canles están activas. Engade unha canle escribindo o seu nome, como `#nl`.
 

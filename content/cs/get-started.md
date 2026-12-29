@@ -6,11 +6,11 @@ eyebrow: 6 kroků · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'eed24d33'
-  seeded: '2026-12-25'
+  source_hash: '8241bb57'
+  seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '70322ca0', 'dd3db57f', 'e58586cd', '942aa569', 'ee057d85', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', 'f4d94ceb', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', 'a3b346f1', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Tyto kroky odpovídají firmwaru MeshCore 1.19.0. Názvy nabídek v aplikaci se mezi verzemi mohou trochu lišit.
@@ -40,7 +40,7 @@ může poškodit vlastní čip.
 1. Připoj desku k počítači datovým kabelem USB. Některé kabely jen nabíjejí a počítač pak desku nevidí.
 2. Otevři [flasher](/firmware/flasher/) v prohlížeči Chrome, Edge nebo Opera.
 3. Vyber svou desku a jako roli **Companion, Bluetooth**. Vyber **Companion, USB**, pokud ji budeš používat jen s kabelem.
-4. U nové desky vyber **Čistá instalace** a stiskni **Připojit a nahrát**. U některých desek místo toho zkopíruješ na desku soubor; stránka ukáže jak.
+4. U nové desky vyber **Čistá instalace** a stiskni **Připojit a nahrát**. U některých desek místo toho zkopíruješ na desku soubor; flasher ukáže jak.
 
 **Aktualizace** vyber, až budeš později instalovat novější verzi. Zachová tvoje kontakty a tvůj klíč, podle kterého ostatní poznají tvůj uzel. Nová instalace smaže obojí.
 
@@ -50,7 +50,7 @@ Zastaví se to v půlce? Podívej se na [webový flasher nefunguje](/support/fla
 
 Oficiální aplikace MeshCore běží na systémech Android, iOS, Windows, macOS a Linux. [Aplikace pro MeshCore](/apps/) odkazuje na každou verzi a říká, kolik stojí. Na počítači můžeš také použít [app.meshcore.nz](https://app.meshcore.nz) v Chrome nebo Edge, s kabelem USB.
 
-Máme rádi i [KiekR](https://kiekr.app/), aplikaci do telefonu na psaní zpráv, která také mapuje pokrytí. Je v betě. Kroky níže se drží oficiální aplikace.
+Máme rádi i [KiekR](https://kiekr.app/), aplikaci do telefonu na psaní zpráv, která také mapuje pokrytí. Je v betě. Další kroky se drží oficiální aplikace.
 
 ## 4. Spáruj svůj uzel {#pair}
 
@@ -68,7 +68,7 @@ Pak dej svému uzlu jméno. Vidí ho každý v meshi, takže vynech celé jméno
 
 {{< presets >}}
 
-Tvoje země v tabulce není? Pak použij **EU/UK (Narrow)**. Tvoje předvolba není v aplikaci? Zadej 4 hodnoty z tabulky ručně.
+Tvoje země v seznamu není? Pak použij **EU/UK (Narrow)**. Tvoje předvolba není v aplikaci? Zadej její hodnoty ručně.
 
 **Nastav region, pokud ho tvoje okolí používá.** Region je krátký kód oblasti, pro kterou je zpráva určena, například `nl` pro Nizozemsko. Nový companion žádný nemá a v některých oblastech repeatery zprávu bez regionu zahazují. Pak čteš ostatní, ale tvoje zprávy neprojdou.
 
@@ -82,7 +82,7 @@ Tvoje okolí regiony nepoužívá? Nech pole prázdné.
 1. **Ohlas se.** Stiskni v aplikaci tlačítko advertu a vyber *flood*. *Advert* je krátká zpráva se jménem tvého uzlu. Repeatery předávají flood advert dál, aby si tě mohli přidat i lidé, kteří jsou dál.
 2. **Napiš do kanálu Public.** Tento kanál už v aplikaci je a nepotřebuješ k němu žádné kontakty. Každý, kdo tvou zprávu přijme, si ji může přečíst.
 3. **Dej seznamu kontaktů čas.** Někdo se v něm objeví, když k tobě dorazí jeho advert. Repeatery posílají flood advert ve výchozím nastavení každých 47 hodin, takže prázdný seznam první den je normální.
-4. **Přidej někoho ručně.** Nemusíš čekat na advert: naskenuj aplikací QR kód jeho uzlu. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) ho ukazuje na stránce každého uzlu, který slyšel.
+4. **Přidej někoho ručně.** Nemusíš čekat na advert: naskenuj aplikací QR kód jeho uzlu. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) ho ukazuje na stránce každého uzlu, který slyšel.
 5. **Pošli soukromou zprávu.** Otevři kontakt a piš. Druhý člověk tě také musí mít v kontaktech.
 6. **Přidej se do místního kanálu.** Tvoje [místní skupina](/community/) ví, které kanály jsou aktivní. Kanál přidáš zadáním jeho názvu, například `#nl`.
 

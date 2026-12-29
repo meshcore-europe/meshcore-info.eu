@@ -10,7 +10,8 @@
 # answer; related lists other question ids.
 # start is the getting started guide in steps, for a site that walks a newcomer through it: path is the page,
 # and a step is the section of that page with that heading id. Its title and text are read from the section, so
-# the guide is written once. tool names a working tool another site may show at that step.
+# the guide is written once. A link in the section goes into the file with the words it belongs to. tool names a
+# working tool another site may show at that step.
 # An id is a contract with the sites that read it: it stays once it is out (tests/help.lock), so point it at the
 # nearest page instead of removing it.
 

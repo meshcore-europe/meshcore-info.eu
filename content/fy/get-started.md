@@ -6,11 +6,11 @@ eyebrow: 6 stappen · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'eed24d33'
-  seeded: '2026-12-25'
+  source_hash: '8241bb57'
+  seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '70322ca0', 'dd3db57f', 'e58586cd', '942aa569', 'ee057d85', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', 'f4d94ceb', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', 'a3b346f1', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Dizze stappen folgje firmware MeshCore 1.19.0. De menunammen yn de app kinne per ferzje in bytsje ferskille.
@@ -40,7 +40,7 @@ antenne útstjoert, kin syn eigen chip skansearje.
 1. Slút it board oan op de kompjûter mei in USB-datakabel. Guon kabels lade allinnich, en dan sjocht de kompjûter it board net.
 2. Iepenje de [flasher](/firmware/flasher/) yn Chrome, Edge of Opera.
 3. Kies dyn board, en **Companion, Bluetooth** as rol. Kies **Companion, USB** asto it allinnich mei in kabel brûkst.
-4. Kies **Nije ynstallaasje** foar in nij board en druk op **Ferbyn en flash**. By guon boards kopiearresto yn stee dêrfan in bestân nei it board; de side lit sjen hoe.
+4. Kies **Nije ynstallaasje** foar in nij board en druk op **Ferbyn en flash**. By guon boards kopiearresto yn stee dêrfan in bestân nei it board; de flasher lit sjen hoe.
 
 Kies **Bywurkje** asto letter in nijere ferzje ynstallearrest. Dy hâldt dyn kontakten en dyn kaai, dêr't oaren dyn node oan werkenne. In nije ynstallaasje wisket beide.
 
@@ -50,7 +50,7 @@ Stoppet it healwei? Sjoch [de webflasher wurket net](/support/flasher/).
 
 De offisjele MeshCore-app draait op Android, iOS, Windows, macOS en Linux. [MeshCore-apps](/apps/) ferwiist nei elke ferzje en seit wat dy kostet. Op in kompjûter kinsto ek [app.meshcore.nz](https://app.meshcore.nz) brûke yn Chrome of Edge, mei in USB-kabel.
 
-Wy binne ek wiis mei [KiekR](https://kiekr.app/), in tillefoanapp foar berjochten dy't ek dekking yn kaart bringt. Dy is yn bèta. De stappen hjirûnder folgje de offisjele app.
+Wy binne ek wiis mei [KiekR](https://kiekr.app/), in tillefoanapp foar berjochten dy't ek dekking yn kaart bringt. Dy is yn bèta. De folgjende stappen folgje de offisjele app.
 
 ## 4. Keppelje dyn node {#pair}
 
@@ -68,7 +68,7 @@ Jou dyn node dêrnei in namme. Elkenien op it mesh kin dy sjen, dus lit dyn fols
 
 {{< presets >}}
 
-Stiet dyn lân net yn de tabel? Brûk dan **EU/UK (Narrow)**. Stiet dyn preset net yn de app? Typ de 4 wearden út de tabel mei de hân yn.
+Stiet dyn lân net yn de list? Brûk dan **EU/UK (Narrow)**. Stiet dyn preset net yn de app? Typ de wearden dan mei de hân yn.
 
 **Stel de regio yn as dyn omkriten ien brûkt.** In regio is in koarte koade foar it gebiet dêr't in berjocht foar bedoeld is, lykas `nl` foar Nederlân. In nije companion hat gjinien, en yn guon gebieten smite repeaters in berjocht sûnder regio fuort. Dan lêsto oaren, mar dyn eigen berjochten komme net troch.
 
@@ -82,7 +82,7 @@ Brûkt dyn omkriten gjin regio's? Lit it fjild leech.
 1. **Meld dysels oan.** Druk op de advertknop yn de app en kies *flood*. In *advert* is in koart berjocht mei de namme fan dyn node. Repeaters jouwe in flood-advert troch, sadat minsken fierderop dy tafoegje kinne.
 2. **Skriuw yn Public.** Dit kanaal sit al yn de app, en do hast gjin kontakten nedich om it te brûken. Elkenien dy't dyn berjocht ûntfangt, kin it lêze.
 3. **Jou dyn kontaktelist de tiid.** Immen ferskynt dêr as syn advert dy berikt. Repeaters stjoere standert elke 47 oeren in flood-advert, dus in lege list op de earste dei is gewoan.
-4. **Foegje immen mei de hân ta.** Do hoechst net op in advert te wachtsjen: scan de QR-koade fan syn node mei de app. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) lit der ien sjen op de side fan elke node dy't er heard hat.
+4. **Foegje immen mei de hân ta.** Do hoechst net op in advert te wachtsjen: scan de QR-koade fan syn node mei de app. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) lit der ien sjen op de side fan elke node dy't er heard hat.
 5. **Stjoer in priveeberjocht.** Iepenje in kontakt en skriuw. De oar moat dy ek as kontakt hawwe.
 6. **Doch mei oan dyn lokale kanaal.** Dyn [lokale groep](/community/) wit hokker kanalen aktyf binne. Foegje ien ta troch de namme te typen, lykas `#nl`.
 

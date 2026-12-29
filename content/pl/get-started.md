@@ -6,11 +6,11 @@ eyebrow: 6 kroków · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'eed24d33'
-  seeded: '2026-12-25'
+  source_hash: '8241bb57'
+  seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '70322ca0', 'dd3db57f', 'e58586cd', '942aa569', 'ee057d85', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', 'f4d94ceb', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', 'a3b346f1', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Te kroki opisują firmware MeshCore 1.19.0. Nazwy menu w aplikacji mogą się nieco różnić między wersjami.
@@ -40,7 +40,7 @@ może uszkodzić własny układ.
 1. Podłącz płytkę do komputera kablem USB do transmisji danych. Niektóre kable tylko ładują i wtedy komputer nie widzi płytki.
 2. Otwórz [flasher](/firmware/flasher/) w przeglądarce Chrome, Edge lub Opera.
 3. Wybierz swoją płytkę i **Companion, Bluetooth** jako rolę. Wybierz **Companion, USB**, jeśli będziesz jej używać tylko z kablem.
-4. Wybierz **Świeża instalacja** dla nowej płytki i naciśnij **Połącz i wgraj**. W przypadku niektórych płytek zamiast tego kopiujesz plik na płytkę; strona pokazuje, jak to zrobić.
+4. Wybierz **Świeża instalacja** dla nowej płytki i naciśnij **Połącz i wgraj**. W przypadku niektórych płytek zamiast tego kopiujesz plik na płytkę; flasher pokazuje, jak to zrobić.
 
 Wybierz **Aktualizacja**, gdy później będziesz instalować nowszą wersję. Zachowuje twoje kontakty i twój klucz, po którym inni rozpoznają twój węzeł. Nowa instalacja kasuje jedno i drugie.
 
@@ -50,7 +50,7 @@ Zatrzymuje się w połowie? Zobacz [flasher w przeglądarce nie działa](/suppor
 
 Oficjalna aplikacja MeshCore działa na systemach Android, iOS, Windows, macOS i Linux. [Aplikacje MeshCore](/apps/) zawiera linki do każdej wersji i podaje, ile kosztuje. Na komputerze możesz też użyć [app.meshcore.nz](https://app.meshcore.nz) w Chrome lub Edge, z kablem USB.
 
-Lubimy też [KiekR](https://kiekr.app/), aplikację na telefon do pisania wiadomości, która również mapuje zasięg. Jest w wersji beta. Poniższe kroki opisują oficjalną aplikację.
+Lubimy też [KiekR](https://kiekr.app/), aplikację na telefon do pisania wiadomości, która również mapuje zasięg. Jest w wersji beta. Następne kroki opisują oficjalną aplikację.
 
 ## 4. Sparuj swój węzeł {#pair}
 
@@ -68,7 +68,7 @@ Następnie nadaj węzłowi nazwę. Widzi ją każdy w siatce, więc nie podawaj 
 
 {{< presets >}}
 
-Twojego kraju nie ma w tabeli? Użyj wtedy **EU/UK (Narrow)**. Twojego presetu nie ma w aplikacji? Wpisz ręcznie 4 wartości z tabeli.
+Twojego kraju nie ma na liście? Użyj wtedy **EU/UK (Narrow)**. Twojego presetu nie ma w aplikacji? Wpisz jego wartości ręcznie.
 
 **Ustaw region, jeśli twoja okolica go używa.** Region to krótki kod obszaru, dla którego przeznaczona jest wiadomość, na przykład `nl` dla Holandii. Nowy companion nie ma żadnego, a w niektórych okolicach przekaźniki odrzucają wiadomość bez regionu. Wtedy czytasz innych, ale twoje wiadomości nie przechodzą.
 
@@ -82,7 +82,7 @@ Twoja okolica nie używa regionów? Zostaw pole puste.
 1. **Ogłoś się.** Naciśnij w aplikacji przycisk ogłoszenia i wybierz *flood*. *Ogłoszenie* (advert) to krótka wiadomość z nazwą twojego węzła. Przekaźniki przekazują ogłoszenie flood dalej, żeby osoby mieszkające dalej też mogły cię dodać.
 2. **Napisz na kanale Public.** Ten kanał jest już w aplikacji i nie potrzebujesz kontaktów, żeby z niego korzystać. Każdy, kto odbierze twoją wiadomość, może ją przeczytać.
 3. **Daj liście kontaktów trochę czasu.** Ktoś pojawia się na niej, gdy dotrze do ciebie jego ogłoszenie. Przekaźniki domyślnie wysyłają ogłoszenie flood co 47 godzin, więc pusta lista pierwszego dnia jest normalna.
-4. **Dodaj kogoś ręcznie.** Nie musisz czekać na ogłoszenie: zeskanuj aplikacją kod QR jego węzła. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) pokazuje taki kod na stronie każdego węzła, który usłyszał.
+4. **Dodaj kogoś ręcznie.** Nie musisz czekać na ogłoszenie: zeskanuj aplikacją kod QR jego węzła. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) pokazuje taki kod na stronie każdego węzła, który usłyszał.
 5. **Wyślij wiadomość prywatną.** Otwórz kontakt i napisz. Druga osoba też musi mieć cię w kontaktach.
 6. **Dołącz do lokalnego kanału.** Twoja [lokalna grupa](/community/) wie, które kanały są aktywne. Dodaj kanał, wpisując jego nazwę, na przykład `#nl`.
 

@@ -41,7 +41,7 @@ transmits without an antenna can damage its own chip.
 3. Pick your board, and **Companion, Bluetooth** as its role. Pick
    **Companion, USB** if you will only use it with a cable.
 4. Choose **Fresh install** for a new board and press **Connect and flash**.
-   For some boards you copy a file onto the board instead; the page shows how.
+   For some boards you copy a file onto the board instead; the flasher shows how.
 
 Choose **Update** when you install a newer version later. It keeps your
 contacts and your key, which is how others recognise your node. A fresh install
@@ -105,7 +105,7 @@ Does your area use no regions? Leave it empty.
    empty list on the first day is normal.
 4. **Add someone by hand.** You do not have to wait for an advert: scan the
    QR code of their node with the app.
-   [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) shows one on the
+   [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) shows one on the
    page of every node it has heard.
 5. **Send a private message.** Open a contact and write. You both need the
    other as a contact.

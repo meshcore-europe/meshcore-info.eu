@@ -6,11 +6,11 @@ eyebrow: 6 žingsniai · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'eed24d33'
-  seeded: '2026-12-25'
+  source_hash: '8241bb57'
+  seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '70322ca0', 'dd3db57f', 'e58586cd', '942aa569', 'ee057d85', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', 'f4d94ceb', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', 'a3b346f1', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Šie žingsniai atitinka MeshCore programinę įrangą 1.19.0. Meniu pavadinimai programėlėje skirtingose versijose gali šiek tiek skirtis.
@@ -39,7 +39,7 @@ Prijunk anteną prieš įjungdamas radiją. LoRa radijas, siųsdamas be antenos,
 1. Prijunk plokštę prie kompiuterio USB duomenų kabeliu. Kai kurie kabeliai tik krauna, ir tada kompiuteris plokštės nemato.
 2. Atidaryk [įrašymo įrankį](/firmware/flasher/) naršyklėje Chrome, Edge arba Opera.
 3. Pasirink savo plokštę ir vaidmenį **Kompanionas, Bluetooth**. Pasirink **Kompanionas, USB**, jei ją naudosi tik su kabeliu.
-4. Naujai plokštei pasirink **Švarus diegimas** ir paspausk **Prijunk ir įrašyk**. Kai kurioms plokštėms vietoj to nukopijuoji failą į plokštę; puslapis parodo, kaip.
+4. Naujai plokštei pasirink **Švarus diegimas** ir paspausk **Prijunk ir įrašyk**. Kai kurioms plokštėms vietoj to nukopijuoji failą į plokštę; įrašymo įrankis parodo, kaip.
 
 Pasirink **Atnaujinimas**, kai vėliau diegsi naujesnę versiją. Ji išsaugo tavo kontaktus ir tavo raktą, pagal kurį kiti atpažįsta tavo mazgą. Naujas diegimas ištrina abu.
 
@@ -49,7 +49,7 @@ Sustoja pusiaukelėje? Žiūrėk [žiniatinklio įrašymo įrankis neveikia](/su
 
 Oficiali MeshCore programėlė veikia sistemose Android, iOS, Windows, macOS ir Linux. [MeshCore programėlės](/apps/) pateikia nuorodas į kiekvieną versiją ir nurodo, kiek ji kainuoja. Kompiuteryje taip pat gali naudoti [app.meshcore.nz](https://app.meshcore.nz) naršyklėje Chrome arba Edge, su USB kabeliu.
 
-Mums taip pat patinka [KiekR](https://kiekr.app/), žinučių programėlė telefonui, kuri dar ir žymi aprėptį žemėlapyje. Ji yra beta versijos. Toliau pateikti žingsniai atitinka oficialią programėlę.
+Mums taip pat patinka [KiekR](https://kiekr.app/), žinučių programėlė telefonui, kuri dar ir žymi aprėptį žemėlapyje. Ji yra beta versijos. Kiti žingsniai atitinka oficialią programėlę.
 
 ## 4. Susiek savo mazgą {#pair}
 
@@ -66,7 +66,7 @@ Tada duok savo mazgui pavadinimą. Jį mato visi tinkle, todėl nerašyk viso va
 
 {{< presets >}}
 
-Tavo šalies nėra lentelėje? Tada naudok **EU/UK (Narrow)**. Tavo profilio nėra programėlėje? Įvesk 4 reikšmes iš lentelės ranka.
+Tavo šalies nėra sąraše? Tada naudok **EU/UK (Narrow)**. Tavo profilio nėra programėlėje? Įvesk jo reikšmes ranka.
 
 **Nustatyk regioną, jei tavo apylinkė jį naudoja.** Regionas yra trumpas kodas vietovei, kuriai skirta žinutė, pavyzdžiui, `nl` Nyderlandams. Naujas kompanionas regiono neturi, o kai kur retransliatoriai atmeta žinutę be regiono. Tada skaitai kitus, bet tavo žinutės nepraeina.
 
@@ -80,7 +80,7 @@ Tavo apylinkė regionų nenaudoja? Palik lauką tuščią.
 1. **Prisistatyk.** Paspausk skelbimo mygtuką programėlėje ir pasirink *flood*. *Skelbimas* (advert) yra trumpa žinutė su tavo mazgo pavadinimu. Retransliatoriai persiunčia flood skelbimą toliau, kad tave galėtų pridėti ir toliau esantys žmonės.
 2. **Rašyk kanale Public.** Šis kanalas jau yra programėlėje ir jam naudoti kontaktų nereikia. Kiekvienas, kas gauna tavo žinutę, gali ją perskaityti.
 3. **Duok laiko kontaktų sąrašui.** Kas nors ten atsiranda, kai jo skelbimas pasiekia tave. Retransliatoriai pagal numatytuosius nustatymus siunčia flood skelbimą kas 47 valandas, todėl tuščias sąrašas pirmąją dieną yra normalu.
-4. **Pridėk ką nors ranka.** Skelbimo laukti nebūtina: nuskaityk programėle jo mazgo QR kodą. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) rodo jį kiekvieno išgirsto mazgo puslapyje.
+4. **Pridėk ką nors ranka.** Skelbimo laukti nebūtina: nuskaityk programėle jo mazgo QR kodą. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) rodo jį kiekvieno išgirsto mazgo puslapyje.
 5. **Išsiųsk asmeninę žinutę.** Atidaryk kontaktą ir rašyk. Kitas žmogus taip pat turi turėti tave tarp kontaktų.
 6. **Prisijunk prie vietinio kanalo.** Tavo [vietinė grupė](/community/) žino, kurie kanalai aktyvūs. Pridėk kanalą įvedant jo pavadinimą, pavyzdžiui, `#nl`.
 

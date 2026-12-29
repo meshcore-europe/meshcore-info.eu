@@ -73,6 +73,7 @@ const regional = REGIONAL.filter((r) => r.id !== lang).map((r) => ({ ...r, ...la
   <script is:inline src="/js/placeholders.js" defer></script>
   <script is:inline src="/js/filters.js" defer></script>
   <script is:inline src="/js/lang-nudge.js" defer></script>
+  {path === 'get-started' && <script is:inline src="/js/steps.js" defer></script>}
   {(home || live) && <script is:inline src="/js/live-strip.js" defer></script>}
   {home && <script is:inline src="/js/hero-film.js" defer></script>}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">

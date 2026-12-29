@@ -6,11 +6,11 @@ eyebrow: 6 lépés · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'eed24d33'
-  seeded: '2026-12-25'
+  source_hash: '8241bb57'
+  seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '70322ca0', 'dd3db57f', 'e58586cd', '942aa569', 'ee057d85', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', 'f4d94ceb', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', 'a3b346f1', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Ezek a lépések a MeshCore 1.19.0 firmware-t követik. Az alkalmazás menüinek neve verziónként kissé eltérhet.
@@ -39,7 +39,7 @@ Az antennát a rádió bekapcsolása előtt csatlakoztasd. Ha egy LoRa rádió a
 1. Csatlakoztasd a lapot a számítógéphez USB-adatkábellel. Egyes kábelek csak töltenek, és akkor a számítógép nem látja a lapot.
 2. Nyisd meg a [flashert](/firmware/flasher/) Chrome, Edge vagy Opera böngészőben.
 3. Válaszd ki a lapodat, szerepnek pedig ezt: **Companion, Bluetooth**. Válaszd a **Companion, USB** lehetőséget, ha csak kábellel fogod használni.
-4. Új lapnál válaszd a **Tiszta telepítés** lehetőséget, és nyomd meg a **Csatlakozás és flashelés** gombot. Egyes lapoknál ehelyett egy fájlt másolsz a lapra; az oldal megmutatja, hogyan.
+4. Új lapnál válaszd a **Tiszta telepítés** lehetőséget, és nyomd meg a **Csatlakozás és flashelés** gombot. Egyes lapoknál ehelyett egy fájlt másolsz a lapra; a flasher megmutatja, hogyan.
 
 Válaszd a **Frissítés** lehetőséget, amikor később újabb verziót telepítesz. Megtartja a kapcsolataidat és a kulcsodat, amelyről mások felismerik a csomópontodat. Az új telepítés mindkettőt törli.
 
@@ -49,7 +49,7 @@ Félúton megáll? Lásd: [a webes flasher nem működik](/support/flasher/).
 
 A hivatalos MeshCore alkalmazás Android, iOS, Windows, macOS és Linux rendszeren fut. A [MeshCore-appok](/apps/) oldal minden verzióhoz ad linket, és megmondja, mennyibe kerül. Számítógépen az [app.meshcore.nz](https://app.meshcore.nz) oldalt is használhatod Chrome vagy Edge böngészőben, USB-kábellel.
 
-Szeretjük a [KiekR](https://kiekr.app/) alkalmazást is: ez egy üzenetküldő telefonos alkalmazás, amely a lefedettséget is feltérképezi. Béta állapotban van. Az alábbi lépések a hivatalos alkalmazást követik.
+Szeretjük a [KiekR](https://kiekr.app/) alkalmazást is: ez egy üzenetküldő telefonos alkalmazás, amely a lefedettséget is feltérképezi. Béta állapotban van. A következő lépések a hivatalos alkalmazást követik.
 
 ## 4. Párosítsd a csomópontodat {#pair}
 
@@ -66,7 +66,7 @@ Ezután adj nevet a csomópontodnak. A meshen mindenki láthatja, ezért hagyd k
 
 {{< presets >}}
 
-Nincs benne az országod a táblázatban? Akkor használd ezt: **EU/UK (Narrow)**. Nincs benne az előbeállításod az alkalmazásban? Írd be kézzel a táblázat 4 értékét.
+Nincs a listán az országod? Akkor használd ezt: **EU/UK (Narrow)**. Nincs benne az előbeállításod az alkalmazásban? Írd be kézzel az értékeit.
 
 **Állítsd be a régiót, ha a környéked használ ilyet.** A régió egy rövid kód arra a területre, amelynek az üzenet szól, például `nl` Hollandiára. Egy új companionnak nincs régiója, és egyes területeken az átjátszók eldobják a régió nélküli üzenetet. Ilyenkor olvasod a többieket, de a saját üzeneteid nem jutnak át.
 
@@ -80,7 +80,7 @@ A környéked nem használ régiókat? Hagyd üresen a mezőt.
 1. **Mutatkozz be.** Nyomd meg az alkalmazásban az advert gombot, és válaszd a *flood* lehetőséget. Az *advert* egy rövid üzenet a csomópontod nevével. Az átjátszók továbbadják a flood advertet, így a távolabb lévők is fel tudnak venni.
 2. **Írj a Public csatornára.** Ez a csatorna már benne van az alkalmazásban, és nem kellenek hozzá kapcsolatok. Mindenki el tudja olvasni az üzenetedet, aki megkapja.
 3. **Adj időt a kapcsolatlistádnak.** Valaki akkor jelenik meg rajta, amikor az advertje eljut hozzád. Az átjátszók alapból 47 óránként küldenek flood advertet, ezért az első napon természetes, ha üres a lista.
-4. **Vegyél fel valakit kézzel.** Nem kell advertre várnod: olvasd be az alkalmazással a csomópontja QR-kódját. A [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) minden hallott csomópont oldalán mutat egyet.
+4. **Vegyél fel valakit kézzel.** Nem kell advertre várnod: olvasd be az alkalmazással a csomópontja QR-kódját. A [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) minden hallott csomópont oldalán mutat egyet.
 5. **Küldj privát üzenetet.** Nyiss meg egy kapcsolatot, és írj. A másik embernél is szerepelned kell a kapcsolatok között.
 6. **Csatlakozz a helyi csatornádhoz.** A [helyi csoportod](/community/) tudja, mely csatornák aktívak. Úgy adhatsz hozzá egyet, hogy beírod a nevét, például `#nl`.
 

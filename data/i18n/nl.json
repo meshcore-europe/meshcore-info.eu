@@ -1386,12 +1386,7 @@
     "_seeded": "2026-10-26",
     "_source": "4da7bd42"
   },
-  "link_website": {
-    "value": "Website",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "b5a229ac"
-  },
+  "link_website": "Website",
   "link_map": {
     "value": "Kaart",
     "_ai": true,
@@ -1688,12 +1683,7 @@
     "_source": "5cf2dd7b"
   },
   "presets_sf": "Spreading factor",
-  "presets_cr": {
-    "value": "Coding rate",
-    "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "2cd87b32"
-  },
+  "presets_cr": "Coding rate",
   "presets_source": {
     "value": "Uit de presetlijst van het MeshCore-project, gecontroleerd",
     "_ai": true,
@@ -4432,6 +4422,12 @@
     "_seeded": "2026-10-31",
     "_source": "b5658fc8"
   },
+  "steps_next": "Gedaan, volgende stap",
+  "steps_last": "Klaar",
+  "steps_done": "gedaan",
+  "steps_all": "Je hebt alle {n} stappen gedaan. Heb je later een vraag? Zoek hem op bij Hulp.",
+  "steps_settings": "Controleer je instellingen",
+  "steps_heard": "Test of iemand je hoort",
   "regions_title": {
     "value": "Regio's: van Europa tot je woonplaats",
     "_ai": true,

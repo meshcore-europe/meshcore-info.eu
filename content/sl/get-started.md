@@ -6,11 +6,11 @@ eyebrow: 6 korakov · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'eed24d33'
-  seeded: '2026-12-25'
+  source_hash: '8241bb57'
+  seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '70322ca0', 'dd3db57f', 'e58586cd', '942aa569', 'ee057d85', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', 'f4d94ceb', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', 'a3b346f1', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Ti koraki veljajo za vdelano programsko opremo MeshCore 1.19.0. Imena menijev v aplikaciji se lahko med različicami nekoliko razlikujejo.
@@ -40,7 +40,7 @@ si lahko poškoduje čip.
 1. Ploščo poveži z računalnikom s podatkovnim kablom USB. Nekateri kabli samo polnijo in takrat računalnik plošče ne vidi.
 2. Odpri [orodje za nalaganje](/firmware/flasher/) v brskalniku Chrome, Edge ali Opera.
 3. Izberi svojo ploščo in vlogo **Spremljevalna naprava, Bluetooth**. Izberi **Spremljevalna naprava, USB**, če jo nameravaš uporabljati samo s kablom.
-4. Za novo ploščo izberi **Nova namestitev** in pritisni **Poveži in naloži**. Pri nekaterih ploščah namesto tega kopiraš datoteko na ploščo; stran pokaže, kako.
+4. Za novo ploščo izberi **Nova namestitev** in pritisni **Poveži in naloži**. Pri nekaterih ploščah namesto tega kopiraš datoteko na ploščo; orodje za nalaganje pokaže, kako.
 
 Izberi **Posodobitev**, ko pozneje nameščaš novejšo različico. Ohrani tvoje stike in tvoj ključ, po katerem drugi prepoznajo tvoje vozlišče. Nova namestitev izbriše oboje.
 
@@ -50,7 +50,7 @@ Se ustavi na pol poti? Poglej [spletno orodje za nalaganje ne deluje](/support/f
 
 Uradna aplikacija MeshCore deluje v sistemih Android, iOS, Windows, macOS in Linux. [Aplikacije MeshCore](/apps/) ima povezave do vsake različice in pove, koliko stane. Na računalniku lahko uporabiš tudi [app.meshcore.nz](https://app.meshcore.nz) v brskalniku Chrome ali Edge, s kablom USB.
 
-Všeč nam je tudi [KiekR](https://kiekr.app/), aplikacija za sporočanje za telefon, ki poleg tega kartira pokritost. Je v različici beta. Koraki spodaj sledijo uradni aplikaciji.
+Všeč nam je tudi [KiekR](https://kiekr.app/), aplikacija za sporočanje za telefon, ki poleg tega kartira pokritost. Je v različici beta. Naslednji koraki sledijo uradni aplikaciji.
 
 ## 4. Poveži svoje vozlišče {#pair}
 
@@ -68,7 +68,7 @@ Nato poimenuj svoje vozlišče. Ime vidijo vsi v mreži, zato izpusti polno ime 
 
 {{< presets >}}
 
-Tvoje države ni v tabeli? Potem uporabi **EU/UK (Narrow)**. Tvoje prednastavitve ni v aplikaciji? Ročno vnesi 4 vrednosti iz tabele.
+Tvoje države ni na seznamu? Potem uporabi **EU/UK (Narrow)**. Tvoje prednastavitve ni v aplikaciji? Njene vrednosti vnesi ročno.
 
 **Nastavi regijo, če jo tvoje območje uporablja.** Regija je kratka koda za območje, ki mu je sporočilo namenjeno, na primer `nl` za Nizozemsko. Nov companion je nima, na nekaterih območjih pa repetitorji sporočilo brez regije zavržejo. Takrat bereš druge, tvoja sporočila pa ne pridejo skozi.
 
@@ -82,7 +82,7 @@ Tvoje območje ne uporablja regij? Pusti polje prazno.
 1. **Predstavi se.** V aplikaciji pritisni gumb za najavo in izberi *flood*. *Najava* (advert) je kratko sporočilo z imenom tvojega vozlišča. Repetitorji najavo flood posredujejo naprej, da te lahko dodajo tudi ljudje, ki so dlje stran.
 2. **Piši v kanal Public.** Ta kanal je že v aplikaciji in zanj ne potrebuješ stikov. Vsak, ki prejme tvoje sporočilo, ga lahko prebere.
 3. **Daj seznamu stikov čas.** Nekdo se na njem pojavi, ko njegova najava pride do tebe. Repetitorji privzeto pošljejo najavo flood vsakih 47 ur, zato je prazen seznam prvi dan običajen.
-4. **Dodaj nekoga ročno.** Na najavo ti ni treba čakati: z aplikacijo skeniraj kodo QR njegovega vozlišča. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) jo pokaže na strani vsakega vozlišča, ki ga je slišal.
+4. **Dodaj nekoga ročno.** Na najavo ti ni treba čakati: z aplikacijo skeniraj kodo QR njegovega vozlišča. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) jo pokaže na strani vsakega vozlišča, ki ga je slišal.
 5. **Pošlji zasebno sporočilo.** Odpri stik in piši. Tudi druga oseba te mora imeti med stiki.
 6. **Pridruži se lokalnemu kanalu.** Tvoja [lokalna skupina](/community/) ve, kateri kanali so dejavni. Kanal dodaš tako, da vneseš njegovo ime, na primer `#nl`.
 

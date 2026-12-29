@@ -6,11 +6,11 @@ eyebrow: 6 passi · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'eed24d33'
-  seeded: '2026-12-25'
+  source_hash: '8241bb57'
+  seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '70322ca0', 'dd3db57f', 'e58586cd', '942aa569', 'ee057d85', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', 'f4d94ceb', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', 'a3b346f1', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Dawn il-passi jsegwu l-firmware MeshCore 1.19.0. L-ismijiet tal-menus fl-app jistgħu jvarjaw ftit bejn verżjoni u oħra.
@@ -39,7 +39,7 @@ Waħħal l-antenna qabel ma tixgħel ir-radju. Radju LoRa li jittrasmetti mingħ
 1. Qabbad il-bord mal-kompjuter b'kejbil USB tad-dejta. Xi kejbils jiċċarġjaw biss, u mbagħad il-kompjuter ma jarax il-bord.
 2. Iftaħ il-[flasher](/firmware/flasher/) f'Chrome, Edge jew Opera.
 3. Agħżel il-bord tiegħek u **Companion, Bluetooth** bħala r-rwol. Agħżel **Companion, USB** jekk se tużah biss b'kejbil.
-4. Agħżel **Installazzjoni ġdida** għal bord ġdid u agħfas **Ikkonnettja u agħmel flash**. Għal xi bordijiet minflok tikkopja fajl fuq il-bord; il-paġna turik kif.
+4. Agħżel **Installazzjoni ġdida** għal bord ġdid u agħfas **Ikkonnettja u agħmel flash**. Għal xi bordijiet minflok tikkopja fajl fuq il-bord; il-flasher juri kif.
 
 Agħżel **Aġġornament** meta aktar tard tinstalla verżjoni aktar ġdida. Iżżomm il-kuntatti tiegħek u ċ-ċavetta tiegħek, li biha l-oħrajn jagħrfu n-node tiegħek. Installazzjoni ġdida tħassar it-tnejn.
 
@@ -49,7 +49,7 @@ Jieqaf f'nofs? Ara [il-web flasher ma jaħdimx](/support/flasher/).
 
 L-app uffiċjali ta' MeshCore taħdem fuq Android, iOS, Windows, macOS u Linux. [App ta' MeshCore](/apps/) fiha links għal kull verżjoni u tgħid kemm tiswa. Fuq kompjuter tista' tuża wkoll [app.meshcore.nz](https://app.meshcore.nz) f'Chrome jew Edge, b'kejbil USB.
 
-Jogħġobna wkoll [KiekR](https://kiekr.app/), app tal-messaġġi għall-mowbajl li timmappja wkoll il-kopertura. Tinsab f'beta. Il-passi t'hawn taħt isegwu l-app uffiċjali.
+Jogħġobna wkoll [KiekR](https://kiekr.app/), app tal-messaġġi għall-mowbajl li timmappja wkoll il-kopertura. Tinsab f'beta. Il-passi li jmiss isegwu l-app uffiċjali.
 
 ## 4. Qabbad in-node tiegħek {#pair}
 
@@ -66,7 +66,7 @@ Imbagħad agħti isem lin-node tiegħek. Kulħadd fuq il-mesh jista' jarah, għa
 
 {{< presets >}}
 
-Pajjiżek mhux fit-tabella? Mela uża **EU/UK (Narrow)**. Il-preset tiegħek mhux fl-app? Daħħal l-4 valuri mit-tabella bl-idejn.
+Pajjiżek mhux fil-lista? Mela uża **EU/UK (Narrow)**. Il-preset tiegħek mhux fl-app? Daħħal il-valuri tiegħu bl-idejn.
 
 **Issettja r-reġjun jekk iż-żona tiegħek tuża wieħed.** Reġjun huwa kodiċi qasir għaż-żona li għaliha huwa maħsub messaġġ, bħal `nl` għan-Netherlands. Companion ġdid m'għandu l-ebda reġjun, u f'xi żoni r-repeaters jarmu messaġġ mingħajr reġjun. Imbagħad taqra lill-oħrajn, iżda l-messaġġi tiegħek ma jgħaddux.
 
@@ -80,7 +80,7 @@ Iż-żona tiegħek ma tużax reġjuni? Ħalli l-kaxxa vojta.
 1. **Ippreżenta ruħek.** Agħfas il-buttuna tal-advert fl-app u agħżel *flood*. *Advert* huwa messaġġ qasir bl-isem tan-node tiegħek. Ir-repeaters jgħaddu flood advert 'il quddiem, biex nies aktar 'il bogħod ikunu jistgħu jżiduk ukoll.
 2. **Ikteb f'Public.** Dan il-kanal diġà jinsab fl-app u m'għandekx bżonn kuntatti biex tużah. Kull min jirċievi l-messaġġ tiegħek jista' jaqrah.
 3. **Agħti ħin lil-lista tal-kuntatti tiegħek.** Xi ħadd jidher hemm meta l-advert tiegħu jasal għandek. Ir-repeaters jibagħtu flood advert kull 47 siegħa b'mod default, għalhekk lista vojta fl-ewwel jum hija normali.
-4. **Żid lil xi ħadd bl-idejn.** M'għandekx għalfejn tistenna advert: skennja l-kodiċi QR tan-node tiegħu bl-app. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) juri wieħed fuq il-paġna ta' kull node li sema'.
+4. **Żid lil xi ħadd bl-idejn.** M'għandekx għalfejn tistenna advert: skennja l-kodiċi QR tan-node tiegħu bl-app. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) juri wieħed fuq il-paġna ta' kull node li sema'.
 5. **Ibgħat messaġġ privat.** Iftaħ kuntatt u ikteb. Il-persuna l-oħra jrid ikollha lilek bħala kuntatt ukoll.
 6. **Ingħaqad mal-kanal lokali tiegħek.** Il-[grupp lokali tiegħek](/community/) jaf liema kanali huma attivi. Żid kanal billi tittajpja ismu, bħal `#nl`.
 

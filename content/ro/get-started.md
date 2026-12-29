@@ -6,11 +6,11 @@ eyebrow: 6 pași · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'eed24d33'
-  seeded: '2026-12-25'
+  source_hash: '8241bb57'
+  seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '70322ca0', 'dd3db57f', 'e58586cd', '942aa569', 'ee057d85', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', 'f4d94ceb', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', 'a3b346f1', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Acești pași urmează firmware-ul MeshCore 1.19.0. Numele meniurilor din aplicație pot diferi puțin între versiuni.
@@ -40,7 +40,7 @@ emite fără antenă își poate distruge propriul cip.
 1. Conectează placa la computer cu un cablu USB de date. Unele cabluri doar încarcă, iar atunci computerul nu vede placa.
 2. Deschide [flasherul](/firmware/flasher/) în Chrome, Edge sau Opera.
 3. Alege placa ta și **Companion, Bluetooth** ca rol. Alege **Companion, USB** dacă o folosești doar cu cablu.
-4. Alege **Instalare nouă** pentru o placă nouă și apasă **Conectează și scrie**. La unele plăci copiezi în schimb un fișier pe placă; pagina arată cum.
+4. Alege **Instalare nouă** pentru o placă nouă și apasă **Conectează și scrie**. La unele plăci copiezi în schimb un fișier pe placă; flasherul arată cum.
 
 Alege **Actualizare** când instalezi mai târziu o versiune mai nouă. Păstrează contactele și cheia ta, după care ceilalți îți recunosc nodul. O instalare nouă le șterge pe amândouă.
 
@@ -50,7 +50,7 @@ Se oprește la jumătate? Vezi [flasherul web nu funcționează](/support/flashe
 
 Aplicația oficială MeshCore rulează pe Android, iOS, Windows, macOS și Linux. [Aplicații MeshCore](/apps/) are linkuri către fiecare versiune și spune cât costă. Pe un computer poți folosi și [app.meshcore.nz](https://app.meshcore.nz) în Chrome sau Edge, cu un cablu USB.
 
-Ne place și [KiekR](https://kiekr.app/), o aplicație de mesaje pentru telefon care cartografiază și acoperirea. Este în beta. Pașii de mai jos urmează aplicația oficială.
+Ne place și [KiekR](https://kiekr.app/), o aplicație de mesaje pentru telefon care cartografiază și acoperirea. Este în beta. Pașii următori urmează aplicația oficială.
 
 ## 4. Asociază nodul {#pair}
 
@@ -68,7 +68,7 @@ Apoi dă-i nodului tău un nume. Toată lumea de pe mesh îl poate vedea, așa c
 
 {{< presets >}}
 
-Țara ta nu este în tabel? Atunci folosește **EU/UK (Narrow)**. Presetarea ta nu este în aplicație? Tastează de mână cele 4 valori din tabel.
+Țara ta nu este în listă? Atunci folosește **EU/UK (Narrow)**. Presetarea ta nu este în aplicație? Tastează-i valorile de mână.
 
 **Setează regiunea dacă zona ta folosește una.** O regiune este un cod scurt pentru zona căreia îi este destinat un mesaj, cum ar fi `nl` pentru Țările de Jos. Un companion nou nu are niciuna, iar în unele zone repetoarele aruncă un mesaj fără regiune. Atunci îi citești pe ceilalți, dar mesajele tale nu trec.
 
@@ -82,7 +82,7 @@ Zona ta nu folosește regiuni? Lasă câmpul gol.
 1. **Anunță-te.** Apasă butonul de anunț din aplicație și alege *flood*. Un *anunț* (advert) este un mesaj scurt cu numele nodului tău. Repetoarele transmit mai departe un anunț flood, ca oamenii aflați mai departe să te poată adăuga.
 2. **Scrie pe Public.** Acest canal este deja în aplicație și nu ai nevoie de contacte ca să-l folosești. Oricine primește mesajul tău îl poate citi.
 3. **Lasă timp listei tale de contacte.** Cineva apare acolo când anunțul său ajunge la tine. Implicit, repetoarele trimit un anunț flood la fiecare 47 de ore, așa că o listă goală în prima zi este normală.
-4. **Adaugă pe cineva de mână.** Nu trebuie să aștepți un anunț: scanează cu aplicația codul QR al nodului său. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) arată unul pe pagina fiecărui nod pe care l-a auzit.
+4. **Adaugă pe cineva de mână.** Nu trebuie să aștepți un anunț: scanează cu aplicația codul QR al nodului său. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) arată unul pe pagina fiecărui nod pe care l-a auzit.
 5. **Trimite un mesaj privat.** Deschide un contact și scrie. Și cealaltă persoană trebuie să te aibă în contacte.
 6. **Intră pe canalul tău local.** [Grupul tău local](/community/) știe ce canale sunt active. Adaugă unul tastându-i numele, cum ar fi `#nl`.
 

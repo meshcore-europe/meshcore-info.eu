@@ -6,11 +6,11 @@ eyebrow: 6 krokov · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'eed24d33'
-  seeded: '2026-12-25'
+  source_hash: '8241bb57'
+  seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '70322ca0', 'dd3db57f', 'e58586cd', '942aa569', 'ee057d85', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', 'f4d94ceb', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', 'a3b346f1', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Tieto kroky vychádzajú z firmvéru MeshCore 1.19.0. Názvy ponúk v aplikácii sa môžu medzi verziami trochu líšiť.
@@ -39,7 +39,7 @@ Anténu pripoj skôr, ako rádio zapneš. Rádio LoRa, ktoré vysiela bez antén
 1. Pripoj dosku k počítaču dátovým USB káblom. Niektoré káble iba nabíjajú a počítač potom dosku nevidí.
 2. Otvor [flasher](/firmware/flasher/) v prehliadači Chrome, Edge alebo Opera.
 3. Vyber svoju dosku a ako rolu **Companion, Bluetooth**. Vyber **Companion, USB**, ak ju budeš používať iba s káblom.
-4. Pre novú dosku vyber **Čistá inštalácia** a stlač **Pripojiť a nahrať**. Pri niektorých doskách namiesto toho skopíruješ súbor na dosku; stránka ukáže ako.
+4. Pre novú dosku vyber **Čistá inštalácia** a stlač **Pripojiť a nahrať**. Pri niektorých doskách namiesto toho skopíruješ súbor na dosku; flasher ukáže ako.
 
 Vyber **Aktualizácia**, keď neskôr inštaluješ novšiu verziu. Zachová tvoje kontakty a tvoj kľúč, podľa ktorého ostatní spoznajú tvoj uzol. Nová inštalácia zmaže oboje.
 
@@ -49,7 +49,7 @@ Zastaví sa v polovici? Pozri [webový flasher nefunguje](/support/flasher/).
 
 Oficiálna aplikácia MeshCore beží na systémoch Android, iOS, Windows, macOS a Linux. [Aplikácie MeshCore](/apps/) odkazuje na každú verziu a uvádza, koľko stojí. Na počítači môžeš použiť aj [app.meshcore.nz](https://app.meshcore.nz) v prehliadači Chrome alebo Edge, s USB káblom.
 
-Páči sa nám aj [KiekR](https://kiekr.app/), aplikácia na správy pre telefón, ktorá navyše mapuje pokrytie. Je v beta verzii. Kroky nižšie sa držia oficiálnej aplikácie.
+Páči sa nám aj [KiekR](https://kiekr.app/), aplikácia na správy pre telefón, ktorá navyše mapuje pokrytie. Je v beta verzii. Ďalšie kroky sa držia oficiálnej aplikácie.
 
 ## 4. Spáruj svoj uzol {#pair}
 
@@ -66,7 +66,7 @@ Potom daj svojmu uzlu meno. Vidí ho každý v sieti, takže vynechaj celé meno
 
 {{< presets >}}
 
-Tvoja krajina nie je v tabuľke? Potom použi **EU/UK (Narrow)**. Tvoja predvoľba nie je v aplikácii? Zadaj 4 hodnoty z tabuľky ručne.
+Tvoja krajina nie je v zozname? Potom použi **EU/UK (Narrow)**. Tvoja predvoľba nie je v aplikácii? Zadaj jej hodnoty ručne.
 
 **Nastav región, ak ho tvoje okolie používa.** Región je krátky kód oblasti, pre ktorú je správa určená, napríklad `nl` pre Holandsko. Nový companion nemá žiadny a v niektorých oblastiach repeatery zahodia správu bez regiónu. Potom čítaš ostatných, ale tvoje správy neprejdú.
 
@@ -80,7 +80,7 @@ Tvoje okolie regióny nepoužíva? Nechaj pole prázdne.
 1. **Ohlás sa.** Stlač v aplikácii tlačidlo advertu a vyber *flood*. *Advert* je krátka správa s menom tvojho uzla. Repeatery pošlú flood advert ďalej, aby si ťa mohli pridať aj ľudia, ktorí sú ďalej.
 2. **Píš do kanála Public.** Tento kanál už v aplikácii je a nepotrebuješ naň žiadne kontakty. Každý, kto tvoju správu prijme, si ju môže prečítať.
 3. **Daj zoznamu kontaktov čas.** Niekto sa v ňom objaví, keď k tebe dorazí jeho advert. Repeatery posielajú flood advert predvolene každých 47 hodín, takže prázdny zoznam v prvý deň je normálny.
-4. **Pridaj niekoho ručne.** Na advert nemusíš čakať: naskenuj aplikáciou QR kód jeho uzla. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) ho ukazuje na stránke každého uzla, ktorý počul.
+4. **Pridaj niekoho ručne.** Na advert nemusíš čakať: naskenuj aplikáciou QR kód jeho uzla. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) ho ukazuje na stránke každého uzla, ktorý počul.
 5. **Pošli súkromnú správu.** Otvor kontakt a píš. Aj druhý človek ťa musí mať medzi kontaktmi.
 6. **Pridaj sa do miestneho kanála.** Tvoja [miestna skupina](/community/) vie, ktoré kanály sú aktívne. Kanál pridáš napísaním jeho názvu, napríklad `#nl`.
 

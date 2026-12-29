@@ -3,7 +3,7 @@
     "language": "sl",
     "name": "Slovenščina",
     "managed_by": "community",
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
   },
   "site_tagline": {
     "value": "Sporočila brez omrežja po vsej Evropi",
@@ -4618,6 +4618,42 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "b5658fc8"
+  },
+  "steps_next": {
+    "value": "Narejeno, naslednji korak",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "b246974a"
+  },
+  "steps_last": {
+    "value": "Končano",
+    "_ai": true,
+    "_seeded": "2026-12-23",
+    "_source": "11a6767d"
+  },
+  "steps_done": {
+    "value": "narejeno",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "a4c3ed04"
+  },
+  "steps_all": {
+    "value": "Vseh {n} korakov je narejenih. Vprašanje pozneje? Poišči ga v Pomoči.",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "9a434d55"
+  },
+  "steps_settings": {
+    "value": "Preveri svoje nastavitve",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "ec0abf15"
+  },
+  "steps_heard": {
+    "value": "Preveri, ali te kdo sliši",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "8bcd3737"
   },
   "regions_title": {
     "value": "Regije: od Evrope do tvojega kraja",

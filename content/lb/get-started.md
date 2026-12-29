@@ -6,11 +6,11 @@ eyebrow: 6 Schrëtt · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'eed24d33'
-  seeded: '2026-12-25'
+  source_hash: '8241bb57'
+  seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '70322ca0', 'dd3db57f', 'e58586cd', '942aa569', 'ee057d85', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', 'f4d94ceb', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', 'a3b346f1', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Dës Schrëtt riichte sech no der MeshCore-Firmware 1.19.0. D'Nimm vun de Menüen an der App kënne vu Versioun zu Versioun e bëssen ënnerschiddlech sinn.
@@ -40,7 +40,7 @@ sent, kann säin eegenen Chip beschiedegen.
 1. Schléiss d'Board mat engem USB-Datekabel un de Computer un. E puer Kabele luede just, an da gesäit de Computer d'Board net.
 2. Maach de [Flasher](/firmware/flasher/) a Chrome, Edge oder Opera op.
 3. Wiel däi Board an **Companion, Bluetooth** als Roll. Wiel **Companion, USB**, wann s du et nëmme mam Kabel benotz.
-4. Wiel **Nei Installatioun** fir en neit Board an dréck op **Verbannen a flashen**. Bei e puer Boards kopéiers du amplaz e Fichier op d'Board; d'Säit weist, wéi dat geet.
+4. Wiel **Nei Installatioun** fir en neit Board an dréck op **Verbannen a flashen**. Bei e puer Boards kopéiers du amplaz e Fichier op d'Board; de Flasher weist, wéi dat geet.
 
 Wiel **Update**, wann s du méi spéit eng méi nei Versioun installéiers. Dat behält deng Kontakter an däi Schlëssel, un deem déi aner däin Node erkennen. Eng nei Installatioun läscht béides.
 
@@ -50,7 +50,7 @@ Bleift et ënnerwee hänken? Kuck [de Web-Flasher funktionéiert net](/support/f
 
 Déi offiziell MeshCore-App leeft op Android, iOS, Windows, macOS a Linux. [MeshCore-Appen](/apps/) verlinkt op all Versioun a seet, wat se kascht. Op engem Computer kanns du och [app.meshcore.nz](https://app.meshcore.nz) a Chrome oder Edge benotzen, mat engem USB-Kabel.
 
-Mir hunn och [KiekR](https://kiekr.app/) gär, eng Messaging-App fir den Telefon, déi och d'Ofdeckung kartéiert. Si ass an der Beta. D'Schrëtt hei drënner riichte sech no der offizieller App.
+Mir hunn och [KiekR](https://kiekr.app/) gär, eng Messaging-App fir den Telefon, déi och d'Ofdeckung kartéiert. Si ass an der Beta. Déi nächst Schrëtt riichte sech no der offizieller App.
 
 ## 4. Verbann däin Node {#pair}
 
@@ -68,7 +68,7 @@ Gëff dengem Node duerno en Numm. Jiddereen am Mesh gesäit en, also schreif net
 
 {{< presets >}}
 
-Däi Land steet net an der Tabell? Da benotz **EU/UK (Narrow)**. Däi Preset ass net an der App? Gëff déi 4 Wäerter aus der Tabell mat der Hand an.
+Däi Land steet net op der Lëscht? Da benotz **EU/UK (Narrow)**. Däi Preset ass net an der App? Gëff seng Wäerter mat der Hand an.
 
 **Stell d'Regioun an, wann deng Géigend eng benotzt.** Eng Regioun ass e kuerze Code fir d'Géigend, fir déi e Message geduecht ass, wéi `nl` fir Holland. En neie Companion huet keng, an a verschiddene Géigende verwerfen d'Repeater e Message ouni Regioun. Da lies du déi aner, mä deng Messagë kommen net duerch.
 
@@ -82,7 +82,7 @@ Deng Géigend benotzt keng Regiounen? Looss d'Feld eidel.
 1. **Mell dech.** Dréck op den Advert-Knäppchen an der App a wiel *flood*. En *Advert* ass e kuerze Message mam Numm vun dengem Node. Repeater ginn e Flood-Advert weider, sou datt och Leit méi wäit ewech dech derbäisetze kënnen.
 2. **Schreif op Public.** Dëse Kanal ass schonn an der App, an du brauchs keng Kontakter dofir. Jiddereen, deen däi Message kritt, kann e liesen.
 3. **Gëff denger Kontaktlëscht Zäit.** Een erschéngt do, wann säin Advert bei dech kënnt. Repeater schécke standardméisseg all 47 Stonnen e Flood-Advert, also ass eng eidel Lëscht um éischten Dag normal.
-4. **Setz ee mat der Hand derbäi.** Du muss net op en Advert waarden: scann de QR-Code vu sengem Node mat der App. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) weist een op der Säit vun all Node, deen e héieren huet.
+4. **Setz ee mat der Hand derbäi.** Du muss net op en Advert waarden: scann de QR-Code vu sengem Node mat der App. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) weist een op der Säit vun all Node, deen e héieren huet.
 5. **Schéck e private Message.** Maach e Kontakt op a schreif. Déi aner Persoun muss dech och als Kontakt hunn.
 6. **Komm an däi lokale Kanal.** Deng [lokal Grupp](/community/) weess, wéi eng Kanäl aktiv sinn. Setz e Kanal derbäi, andeems du säin Numm tipps, wéi `#nl`.
 

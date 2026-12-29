@@ -3,7 +3,7 @@
     "language": "sv",
     "name": "Svenska",
     "managed_by": "community",
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
   },
   "site_tagline": {
     "value": "Meddelanden utan nät över hela Europa",
@@ -4618,6 +4618,42 @@
     "_ai": true,
     "_seeded": "2026-10-31",
     "_source": "b5658fc8"
+  },
+  "steps_next": {
+    "value": "Klart, nästa steg",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "b246974a"
+  },
+  "steps_last": {
+    "value": "Klar",
+    "_ai": true,
+    "_seeded": "2026-12-23",
+    "_source": "11a6767d"
+  },
+  "steps_done": {
+    "value": "klart",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "a4c3ed04"
+  },
+  "steps_all": {
+    "value": "Du har gjort alla {n} steg. En fråga senare? Slå upp den i Hjälp.",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "9a434d55"
+  },
+  "steps_settings": {
+    "value": "Kontrollera dina inställningar",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "ec0abf15"
+  },
+  "steps_heard": {
+    "value": "Testa om någon hör dig",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "8bcd3737"
   },
   "regions_title": {
     "value": "Regioner: från Europa till din ort",

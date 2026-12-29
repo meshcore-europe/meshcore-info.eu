@@ -3,7 +3,8 @@
 // sites read it and show the answers next to their own pages. The text comes from the Help page of the subject: every question is a heading
 // with the question's id, the paragraphs under it are the answer, and the last one is the "Read more" line, which
 // stays on the page. A page not translated yet gives its questions in English, and each says so in its lang.
-// The file also holds the getting started guide in steps, read from the sections of that guide.
+// The file also holds the getting started guide in steps, read from the sections of that guide, each with the
+// links its text holds.
 import { readFileSync } from 'node:fs';
 import { parse as parseYaml } from 'yaml';
 import { BASE_URL, ROOT, contentFile, loadData } from './site.mjs';
@@ -77,9 +78,12 @@ export function plainBlocks(blocks) {
 // in its "Read more" line, once per address. `to` says where it goes without naming a host: analyzer:<hash>
 // for a page of the MeshCore Analyzer, info:<path> for a page of this site in the reader's language. The
 // label is the text of the link. A link to anywhere else stays on the page.
+// A step of the guide names its pages in running text ("Open the flasher"), so its links are for the words
+// themselves: `inText` keeps each label as the text has it, in the order of the text, and gives a link to
+// another site with its full https address.
 const LINK = /\[([^\]]+)\]\(([^)\s]+)\)/g;
 const ANALYZER = 'https://meshcore-analyzer.eu/';
-export function linksOf(blocks, lang) {
+export function linksOf(blocks, lang, { inText = false } = {}) {
   const links = new Map();
   for (const [, text, target] of blocks.join('\n').matchAll(LINK)) {
     let to = null;
@@ -87,9 +91,9 @@ export function linksOf(blocks, lang) {
     else if (target.startsWith('/') && !target.startsWith('//')) {
       const [page, anchor] = target.split('#');
       to = `info:${localize(page, lang)}${anchor ? `#${anchor}` : ''}`;
-    }
+    } else if (inText && target.startsWith('https://')) to = target;
     const label = plain(text);
-    if (to && label && !links.has(to)) links.set(to, { label: label[0].toLocaleUpperCase(lang) + label.slice(1), to });
+    if (to && label && !links.has(to)) links.set(to, { label: inText ? label : label[0].toLocaleUpperCase(lang) + label.slice(1), to });
   }
   return [...links.values()];
 }
@@ -174,6 +178,7 @@ export function helpFile(lang) {
       text: plainBlocks(section.blocks),
       lang: mine ? lang : 'en',
       url: urlOf(`${help.start.path}#${s.id}`, lang),
+      links: linksOf(section.blocks, mine ? lang : 'en', { inText: true }),
       ...(s.tool ? { tool: s.tool } : {}),
     };
   });

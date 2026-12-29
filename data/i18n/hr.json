@@ -3,7 +3,7 @@
     "language": "hr",
     "name": "Hrvatski",
     "managed_by": "community",
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
   },
   "site_tagline": {
     "value": "Poruke bez mobilne mreže diljem Europe",
@@ -4618,6 +4618,42 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "b5658fc8"
+  },
+  "steps_next": {
+    "value": "Gotovo, sljedeći korak",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "b246974a"
+  },
+  "steps_last": {
+    "value": "Gotovo",
+    "_ai": true,
+    "_seeded": "2026-12-23",
+    "_source": "11a6767d"
+  },
+  "steps_done": {
+    "value": "gotovo",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "a4c3ed04"
+  },
+  "steps_all": {
+    "value": "Svih {n} koraka je gotovo. Pitanje kasnije? Potraži ga u Pomoći.",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "9a434d55"
+  },
+  "steps_settings": {
+    "value": "Provjeri svoje postavke",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "ec0abf15"
+  },
+  "steps_heard": {
+    "value": "Provjeri čuje li te itko",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "8bcd3737"
   },
   "regions_title": {
     "value": "Regije: od Europe do tvog grada",

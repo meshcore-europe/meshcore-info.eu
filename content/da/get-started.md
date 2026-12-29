@@ -6,11 +6,11 @@ eyebrow: 6 trin · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'eed24d33'
-  seeded: '2026-12-25'
+  source_hash: '8241bb57'
+  seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '70322ca0', 'dd3db57f', 'e58586cd', '942aa569', 'ee057d85', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', 'f4d94ceb', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', 'a3b346f1', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Disse trin følger firmware MeshCore 1.19.0. Menunavnene i appen kan variere lidt mellem versioner.
@@ -40,7 +40,7 @@ antenne, kan ødelægge sin egen chip.
 1. Slut boardet til computeren med et USB-datakabel. Nogle kabler lader kun, og så ser computeren ikke boardet.
 2. Åbn [flasheren](/firmware/flasher/) i Chrome, Edge eller Opera.
 3. Vælg dit board, og **Companion, Bluetooth** som rolle. Vælg **Companion, USB**, hvis du kun vil bruge det med kabel.
-4. Vælg **Ny installation** til et nyt board, og tryk på **Forbind og flash**. Til nogle boards kopierer du i stedet en fil over på boardet; siden viser hvordan.
+4. Vælg **Ny installation** til et nyt board, og tryk på **Forbind og flash**. Til nogle boards kopierer du i stedet en fil over på boardet; flasheren viser hvordan.
 
 Vælg **Opdatering**, når du senere installerer en nyere version. Den beholder dine kontakter og din nøgle, som er det, andre genkender din node på. En ny installation sletter begge dele.
 
@@ -50,7 +50,7 @@ Stopper den halvvejs? Se [webflasheren virker ikke](/support/flasher/).
 
 Den officielle MeshCore-app kører på Android, iOS, Windows, macOS og Linux. [MeshCore-apps](/apps/) linker til hver version og siger, hvad den koster. På en computer kan du også bruge [app.meshcore.nz](https://app.meshcore.nz) i Chrome eller Edge, med et USB-kabel.
 
-Vi kan også godt lide [KiekR](https://kiekr.app/), en telefonapp til beskeder, som også kortlægger dækning. Den er i beta. Trinene nedenfor følger den officielle app.
+Vi kan også godt lide [KiekR](https://kiekr.app/), en telefonapp til beskeder, som også kortlægger dækning. Den er i beta. De næste trin følger den officielle app.
 
 ## 4. Par din node {#pair}
 
@@ -68,7 +68,7 @@ Giv derefter din node et navn. Alle på meshen kan se det, så udelad dit fulde 
 
 {{< presets >}}
 
-Står dit land ikke i tabellen? Brug så **EU/UK (Narrow)**. Findes din forudindstilling ikke i appen? Skriv de 4 værdier fra tabellen ind i hånden.
+Står dit land ikke på listen? Brug så **EU/UK (Narrow)**. Findes din forudindstilling ikke i appen? Skriv dens værdier ind i hånden.
 
 **Indstil regionen, hvis dit område bruger en.** En region er en kort kode for det område, en besked er beregnet til, som `nl` for Holland. En ny companion har ingen, og i nogle områder kasserer repeatere en besked uden region. Så læser du andre, men dine egne beskeder kommer ikke igennem.
 
@@ -82,7 +82,7 @@ Bruger dit område ikke regioner? Lad feltet stå tomt.
 1. **Annoncer dig selv.** Tryk på advert-knappen i appen, og vælg *flood*. En *advert* er en kort besked med din nodes navn. Repeatere sender en flood-advert videre, så folk længere væk kan tilføje dig.
 2. **Skriv i Public.** Denne kanal er allerede i appen, og du behøver ingen kontakter for at bruge den. Alle, der modtager din besked, kan læse den.
 3. **Giv din kontaktliste tid.** Nogen dukker op der, når deres advert når dig. Repeatere sender som standard en flood-advert hver 47. time, så en tom liste den første dag er normalt.
-4. **Tilføj nogen i hånden.** Du behøver ikke vente på en advert: scan QR-koden for deres node med appen. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) viser en på siden for hver node, den har hørt.
+4. **Tilføj nogen i hånden.** Du behøver ikke vente på en advert: scan QR-koden for deres node med appen. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) viser en på siden for hver node, den har hørt.
 5. **Send en privat besked.** Åbn en kontakt, og skriv. Den anden person skal også have dig som kontakt.
 6. **Gå med i din lokale kanal.** Din [lokale gruppe](/community/) ved, hvilke kanaler der er aktive. Tilføj en ved at skrive dens navn, som `#nl`.
 

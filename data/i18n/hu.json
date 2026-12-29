@@ -3,7 +3,7 @@
     "language": "hu",
     "name": "Magyar",
     "managed_by": "community",
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
   },
   "site_tagline": {
     "value": "Hálózatfüggetlen üzenetküldés Európa-szerte",
@@ -4618,6 +4618,42 @@
     "_ai": true,
     "_seeded": "2026-10-31",
     "_source": "b5658fc8"
+  },
+  "steps_next": {
+    "value": "Kész, következő lépés",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "b246974a"
+  },
+  "steps_last": {
+    "value": "Kész",
+    "_ai": true,
+    "_seeded": "2026-12-23",
+    "_source": "11a6767d"
+  },
+  "steps_done": {
+    "value": "kész",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "a4c3ed04"
+  },
+  "steps_all": {
+    "value": "Mind a(z) {n} lépést megcsináltad. Később kérdésed van? Keresd meg a Súgóban.",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "9a434d55"
+  },
+  "steps_settings": {
+    "value": "Ellenőrizd a beállításaidat",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "ec0abf15"
+  },
+  "steps_heard": {
+    "value": "Teszteld, hall-e valaki",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "8bcd3737"
   },
   "regions_title": {
     "value": "Régiók: Európától a városodig",

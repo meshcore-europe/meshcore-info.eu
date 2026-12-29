@@ -89,9 +89,9 @@ if (planned) {
   hero = HEROES[slug] || null;
 }
 // A page with 4 or more sections opens with a list of them. The anchor plugin adds a "#" to each heading's
-// text, which the list leaves out.
+// text, which the list leaves out. The getting started guide needs none: its steps are the list.
 const sections = Content && ported ? headings.filter((h) => h.depth === 2 && h.slug).map((h) => ({ ...h, text: h.text.replace(/\s*#$/, '') })) : [];
-const toc = sections.length >= 4 ? sections : null;
+const toc = sections.length >= 4 && slug !== 'get-started' ? sections : null;
 ---
 {!planned && slug === '' ? (
 <Base lang={lang} title={title} description={d.description} path="" langs={langs} enSource={langs.includes('en')} home>

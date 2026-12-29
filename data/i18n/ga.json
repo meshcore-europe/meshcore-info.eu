@@ -3,7 +3,7 @@
     "language": "ga",
     "name": "Gaeilge",
     "managed_by": "community",
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
   },
   "site_tagline": {
     "value": "Teachtaireachtaí lasmuigh den eangach ar fud na hEorpa",
@@ -4618,6 +4618,42 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "b5658fc8"
+  },
+  "steps_next": {
+    "value": "Déanta, an chéad chéim eile",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "b246974a"
+  },
+  "steps_last": {
+    "value": "Déanta",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "11a6767d"
+  },
+  "steps_done": {
+    "value": "déanta",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "a4c3ed04"
+  },
+  "steps_all": {
+    "value": "Tá na {n} céim ar fad déanta agat. Ceist níos déanaí? Cuardaigh í sa Chabhair.",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "9a434d55"
+  },
+  "steps_settings": {
+    "value": "Seiceáil do shocruithe",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "ec0abf15"
+  },
+  "steps_heard": {
+    "value": "Tástáil an gcloiseann aon duine thú",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "8bcd3737"
   },
   "regions_title": {
     "value": "Réigiúin: ón Eoraip go dtí do bhaile",

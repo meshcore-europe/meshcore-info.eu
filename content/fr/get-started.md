@@ -6,11 +6,11 @@ eyebrow: 6 étapes · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'eed24d33'
-  seeded: '2026-12-25'
+  source_hash: '8241bb57'
+  seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '70322ca0', 'dd3db57f', 'e58586cd', '942aa569', 'ee057d85', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', 'f4d94ceb', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', 'a3b346f1', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Ces étapes suivent le micrologiciel MeshCore 1.19.0. Les noms des menus dans l'app peuvent varier un peu d'une version à l'autre.
@@ -40,7 +40,7 @@ antenne peut endommager sa propre puce.
 1. Relie la carte à ton ordinateur avec un câble USB de données. Certains câbles ne font que charger, et l'ordinateur ne voit alors pas la carte.
 2. Ouvre le [flasher](/firmware/flasher/) dans Chrome, Edge ou Opera.
 3. Choisis ta carte, et **Compagnon, Bluetooth** comme rôle. Choisis **Compagnon, USB** si tu ne l'utilises qu'avec un câble.
-4. Choisis **Installation neuve** pour une carte neuve et clique sur **Connecter et flasher**. Pour certaines cartes, tu copies plutôt un fichier sur la carte ; la page montre comment.
+4. Choisis **Installation neuve** pour une carte neuve et clique sur **Connecter et flasher**. Pour certaines cartes, tu copies plutôt un fichier sur la carte ; le flasher montre comment.
 
 Choisis **Mise à jour** quand tu installes une version plus récente par la suite. Cela garde tes contacts et ta clé, grâce à laquelle les autres reconnaissent ton nœud. Une nouvelle installation efface les deux.
 
@@ -50,7 +50,7 @@ Choisis **Mise à jour** quand tu installes une version plus récente par la sui
 
 L'app officielle MeshCore tourne sur Android, iOS, Windows, macOS et Linux. [Les apps MeshCore](/apps/) mène à chaque version et dit ce qu'elle coûte. Sur un ordinateur, tu peux aussi utiliser [app.meshcore.nz](https://app.meshcore.nz) dans Chrome ou Edge, avec un câble USB.
 
-Nous aimons aussi [KiekR](https://kiekr.app/), une app pour téléphone qui envoie des messages et cartographie aussi la couverture. Elle est en bêta. Les étapes ci-dessous suivent l'app officielle.
+Nous aimons aussi [KiekR](https://kiekr.app/), une app pour téléphone qui envoie des messages et cartographie aussi la couverture. Elle est en bêta. Les étapes suivantes suivent l'app officielle.
 
 ## 4. Appaire ton nœud {#pair}
 
@@ -68,7 +68,7 @@ Donne ensuite un nom à ton nœud. Tout le monde sur le maillage peut le voir, d
 
 {{< presets >}}
 
-Ton pays n'est pas dans le tableau ? Prends alors **EU/UK (Narrow)**. Ton préréglage n'est pas dans l'app ? Tape à la main les 4 valeurs du tableau.
+Ton pays n'est pas dans la liste ? Prends alors **EU/UK (Narrow)**. Ton préréglage n'est pas dans l'app ? Tape ses valeurs à la main.
 
 **Règle la région si ta zone en utilise une.** Une région est un code court pour la zone à laquelle un message est destiné, comme `nl` pour les Pays-Bas. Un companion neuf n'en a pas, et dans certaines zones les répéteurs écartent un message sans région. Tu lis alors les autres, alors que tes propres messages ne passent pas.
 
@@ -82,7 +82,7 @@ Ta zone n'utilise pas de régions ? Laisse le champ vide.
 1. **Annonce-toi.** Appuie sur le bouton d'annonce dans l'app et choisis *diffusion* (flood). Une *annonce* (advert) est un court message avec le nom de ton nœud. Les répéteurs relaient une annonce en diffusion, pour que des gens plus loin puissent t'ajouter.
 2. **Écris dans Public.** Ce canal est déjà dans l'app, et tu n'as besoin d'aucun contact pour l'utiliser. Tous ceux qui reçoivent ton message peuvent le lire.
 3. **Laisse du temps à ta liste de contacts.** Quelqu'un y apparaît dès que son annonce t'atteint. Par défaut, les répéteurs envoient une annonce en diffusion toutes les 47 heures, donc une liste vide le premier jour est normale.
-4. **Ajoute quelqu'un à la main.** Tu n'as pas à attendre une annonce : scanne le code QR de son nœud avec l'app. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) en affiche un sur la page de chaque nœud qu'il a entendu.
+4. **Ajoute quelqu'un à la main.** Tu n'as pas à attendre une annonce : scanne le code QR de son nœud avec l'app. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) en affiche un sur la page de chaque nœud qu'il a entendu.
 5. **Envoie un message privé.** Ouvre un contact et écris. L'autre personne doit aussi t'avoir comme contact.
 6. **Rejoins ton canal local.** Ton [groupe local](/community/) sait quels canaux sont actifs. Ajoutes-en un en tapant son nom, comme `#nl`.
 

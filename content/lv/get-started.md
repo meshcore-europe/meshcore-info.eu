@@ -6,11 +6,11 @@ eyebrow: 6 soļi · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'eed24d33'
-  seeded: '2026-12-25'
+  source_hash: '8241bb57'
+  seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '70322ca0', 'dd3db57f', 'e58586cd', '942aa569', 'ee057d85', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', 'f4d94ceb', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', 'a3b346f1', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Šie soļi atbilst MeshCore programmaparatūrai 1.19.0. Izvēļņu nosaukumi lietotnē dažādās versijās var nedaudz atšķirties.
@@ -40,7 +40,7 @@ var sabojāt pats savu mikroshēmu.
 1. Pievieno plati datoram ar USB datu kabeli. Daži kabeļi tikai lādē, un tad dators plati neredz.
 2. Atver [flasher](/firmware/flasher/) pārlūkā Chrome, Edge vai Opera.
 3. Izvēlies savu plati un lomu **Pavadonis, Bluetooth**. Izvēlies **Pavadonis, USB**, ja to lietosi tikai ar kabeli.
-4. Jaunai platei izvēlies **Jauna instalēšana** un nospied **Pievienot un ierakstīt**. Dažām platēm tā vietā iekopē failu platē; lapā parādīts, kā.
+4. Jaunai platei izvēlies **Jauna instalēšana** un nospied **Pievienot un ierakstīt**. Dažām platēm tā vietā iekopē failu platē; flasher parāda, kā.
 
 Izvēlies **Atjaunināšana**, kad vēlāk instalē jaunāku versiju. Tā saglabā tavus kontaktus un tavu atslēgu, pēc kuras citi atpazīst tavu mezglu. Jauna instalēšana izdzēš abus.
 
@@ -50,7 +50,7 @@ Apstājas pusceļā? Skati [tīmekļa flasher nedarbojas](/support/flasher/).
 
 Oficiālā MeshCore lietotne darbojas sistēmās Android, iOS, Windows, macOS un Linux. [MeshCore lietotnes](/apps/) ir saites uz katru versiju un norādīts, cik tā maksā. Datorā vari lietot arī [app.meshcore.nz](https://app.meshcore.nz) pārlūkā Chrome vai Edge, ar USB kabeli.
 
-Mums patīk arī [KiekR](https://kiekr.app/), ziņapmaiņas lietotne tālrunim, kas arī kartē pārklājumu. Tā ir beta versijā. Tālākie soļi atbilst oficiālajai lietotnei.
+Mums patīk arī [KiekR](https://kiekr.app/), ziņapmaiņas lietotne tālrunim, kas arī kartē pārklājumu. Tā ir beta versijā. Nākamie soļi atbilst oficiālajai lietotnei.
 
 ## 4. Savieno savu mezglu {#pair}
 
@@ -68,7 +68,7 @@ Pēc tam dod savam mezglam nosaukumu. To redz visi tīklā, tāpēc neraksti pil
 
 {{< presets >}}
 
-Tavas valsts nav tabulā? Tad lieto **EU/UK (Narrow)**. Tava priekšiestatījuma nav lietotnē? Ievadi 4 vērtības no tabulas ar roku.
+Tavas valsts nav sarakstā? Tad lieto **EU/UK (Narrow)**. Tava priekšiestatījuma nav lietotnē? Ievadi tā vērtības ar roku.
 
 **Iestati reģionu, ja tavā apkārtnē tādu lieto.** Reģions ir īss kods apvidum, kam ziņa domāta, piemēram, `nl` Nīderlandei. Jaunam companion reģiona nav, un dažviet retranslatori atmet ziņu bez reģiona. Tad tu lasi citus, bet tavas ziņas netiek cauri.
 
@@ -82,7 +82,7 @@ Tavā apkārtnē reģionus nelieto? Atstāj lauku tukšu.
 1. **Piesakies.** Nospied lietotnē advert pogu un izvēlies *flood*. *Advert* ir īsa ziņa ar tava mezgla nosaukumu. Retranslatori pārsūta flood advert tālāk, lai tevi varētu pievienot arī cilvēki, kas atrodas tālāk.
 2. **Raksti kanālā Public.** Šis kanāls jau ir lietotnē, un tā lietošanai kontakti nav vajadzīgi. Ikviens, kas saņem tavu ziņu, var to izlasīt.
 3. **Dod laiku savam kontaktu sarakstam.** Kāds tur parādās, kad viņa advert sasniedz tevi. Retranslatori pēc noklusējuma sūta flood advert ik pēc 47 stundām, tāpēc tukšs saraksts pirmajā dienā ir normāli.
-4. **Pievieno kādu ar roku.** Advert nav jāgaida: noskenē ar lietotni viņa mezgla QR kodu. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) to rāda katra dzirdētā mezgla lapā.
+4. **Pievieno kādu ar roku.** Advert nav jāgaida: noskenē ar lietotni viņa mezgla QR kodu. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) to rāda katra dzirdētā mezgla lapā.
 5. **Nosūti privātu ziņu.** Atver kontaktu un raksti. Arī otram cilvēkam tev jābūt kontaktos.
 6. **Pievienojies vietējam kanālam.** Tava [vietējā grupa](/community/) zina, kuri kanāli ir aktīvi. Pievieno kanālu, ierakstot tā nosaukumu, piemēram, `#nl`.
 

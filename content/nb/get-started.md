@@ -6,11 +6,11 @@ eyebrow: 6 trinn · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'eed24d33'
-  seeded: '2026-12-25'
+  source_hash: '8241bb57'
+  seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '70322ca0', 'dd3db57f', 'e58586cd', '942aa569', 'ee057d85', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', 'f4d94ceb', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', 'a3b346f1', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '19938180', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '081d0843', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Disse stegene følger firmware MeshCore 1.19.0. Menynavnene i appen kan variere litt mellom versjoner.
@@ -40,7 +40,7 @@ antenne, kan skade sin egen brikke.
 1. Koble kortet til datamaskinen med en USB-datakabel. Noen kabler lader bare, og da ser ikke datamaskinen kortet.
 2. Åpne [flasheren](/firmware/flasher/) i Chrome, Edge eller Opera.
 3. Velg kortet ditt, og **Companion, Bluetooth** som rolle. Velg **Companion, USB** hvis du bare skal bruke det med kabel.
-4. Velg **Ny installasjon** for et nytt kort, og trykk **Koble til og flash**. For noen kort kopierer du i stedet en fil over på kortet; siden viser hvordan.
+4. Velg **Ny installasjon** for et nytt kort, og trykk **Koble til og flash**. For noen kort kopierer du i stedet en fil over på kortet; flasheren viser hvordan.
 
 Velg **Oppdater** når du senere installerer en nyere versjon. Den beholder kontaktene dine og nøkkelen din, som er det andre kjenner igjen noden din på. En ny installasjon sletter begge deler.
 
@@ -50,7 +50,7 @@ Stopper den halvveis? Se [nettflasheren virker ikke](/support/flasher/).
 
 Den offisielle MeshCore-appen kjører på Android, iOS, Windows, macOS og Linux. [MeshCore-apper](/apps/) lenker til hver versjon og sier hva den koster. På en datamaskin kan du også bruke [app.meshcore.nz](https://app.meshcore.nz) i Chrome eller Edge, med en USB-kabel.
 
-Vi liker også [KiekR](https://kiekr.app/), en telefonapp for meldinger som også kartlegger dekning. Den er i beta. Stegene nedenfor følger den offisielle appen.
+Vi liker også [KiekR](https://kiekr.app/), en telefonapp for meldinger som også kartlegger dekning. Den er i beta. De neste stegene følger den offisielle appen.
 
 ## 4. Par noden din {#pair}
 
@@ -68,7 +68,7 @@ Gi deretter noden din et navn. Alle på meshen kan se det, så utelat fullt navn
 
 {{< presets >}}
 
-Står ikke landet ditt i tabellen? Bruk da **EU/UK (Narrow)**. Finnes ikke forhåndsinnstillingen din i appen? Skriv inn de 4 verdiene fra tabellen for hånd.
+Står ikke landet ditt på listen? Bruk da **EU/UK (Narrow)**. Finnes ikke forhåndsinnstillingen din i appen? Skriv inn verdiene for hånd.
 
 **Still inn regionen hvis området ditt bruker en.** En region er en kort kode for området en melding er ment for, som `nl` for Nederland. En ny companion har ingen, og i noen områder forkaster repeatere en melding uten region. Da leser du andre, men dine egne meldinger kommer ikke gjennom.
 
@@ -82,7 +82,7 @@ Bruker ikke området ditt regioner? La feltet stå tomt.
 1. **Annonser deg selv.** Trykk på advert-knappen i appen, og velg *flood*. En *advert* er en kort melding med navnet på noden din. Repeatere sender en flood-advert videre, slik at folk lenger unna kan legge deg til.
 2. **Skriv i Public.** Denne kanalen er allerede i appen, og du trenger ingen kontakter for å bruke den. Alle som mottar meldingen din, kan lese den.
 3. **Gi kontaktlisten tid.** Noen dukker opp der når adverten deres når deg. Repeatere sender som standard en flood-advert hver 47. time, så en tom liste den første dagen er normalt.
-4. **Legg til noen for hånd.** Du trenger ikke vente på en advert: skann QR-koden til noden deres med appen. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/) viser en på siden til hver node den har hørt.
+4. **Legg til noen for hånd.** Du trenger ikke vente på en advert: skann QR-koden til noden deres med appen. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) viser en på siden til hver node den har hørt.
 5. **Send en privat melding.** Åpne en kontakt, og skriv. Den andre personen må også ha deg som kontakt.
 6. **Bli med i den lokale kanalen din.** Den [lokale gruppen](/community/) din vet hvilke kanaler som er aktive. Legg til en ved å skrive navnet, som `#nl`.
 

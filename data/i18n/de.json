@@ -1386,12 +1386,7 @@
     "_seeded": "2026-10-26",
     "_source": "4da7bd42"
   },
-  "link_website": {
-    "value": "Website",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "b5a229ac"
-  },
+  "link_website": "Website",
   "link_map": {
     "value": "Karte",
     "_ai": true,
@@ -1688,12 +1683,7 @@
     "_source": "5cf2dd7b"
   },
   "presets_sf": "Spreading Factor",
-  "presets_cr": {
-    "value": "Coding Rate",
-    "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "2cd87b32"
-  },
+  "presets_cr": "Coding Rate",
   "presets_source": {
     "value": "Aus der Preset-Liste des MeshCore-Projekts, geprüft",
     "_ai": true,
@@ -4427,6 +4417,12 @@
     "_seeded": "2026-10-31",
     "_source": "b5658fc8"
   },
+  "steps_next": "Erledigt, nächster Schritt",
+  "steps_last": "Fertig",
+  "steps_done": "erledigt",
+  "steps_all": "Du hast alle {n} Schritte erledigt. Später eine Frage? Such sie in der Hilfe.",
+  "steps_settings": "Prüf deine Einstellungen",
+  "steps_heard": "Teste, ob dich jemand hört",
   "regions_title": {
     "value": "Regionen: von Europa bis zu deiner Stadt",
     "_ai": true,
