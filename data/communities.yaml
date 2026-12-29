@@ -1650,10 +1650,10 @@
   - type: forum
     url: "https://forum.meshcore-basel.ch/"
   - type: telegram
-    url: "https://t.me/+WSVJo0By2qsxMTZk"
+    url: "https://t.me/MeshCoreDeutschschweizBasel"
   channels:
   - "#basel"
   languages: [de, it, fr, en]
   desc_key: community.ch-meshcore-basel.desc
   added: 2026-12-28
-  last_checked: 2026-12-28
+  last_checked: 2026-12-29
