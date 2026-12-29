@@ -6,11 +6,11 @@ eyebrow: 6 Schritte · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'eed24d33'
-  seeded: '2026-12-25'
+  source_hash: '4092ef0d'
+  seeded: '2026-12-29'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '70322ca0', 'dd3db57f', 'e58586cd', '942aa569', 'ee057d85', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', 'f4d94ceb', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', 'a3b346f1', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['3d3ab557', '3e861e21', '70322ca0', '2d9e6ca1', 'e58586cd', 'bc9e042e', 'ee057d85', '69b10ed3']
+  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'cd92c142', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '02606fa5', '4640f4ab', 'f25b16fa', 'fc9798ef']
 ---
 
 Diese Schritte folgen der MeshCore-Firmware 1.19.0. Menünamen in der App können sich je nach Version etwas unterscheiden.
@@ -50,7 +50,7 @@ Bricht es mittendrin ab? Sieh bei [der Web-Flasher funktioniert nicht](/support/
 
 Die offizielle MeshCore-App läuft auf Android, iOS, Windows, macOS und Linux. [MeshCore-Apps](/apps/) verlinkt jede Version und sagt, was sie kostet. Auf einem Computer kannst du auch [app.meshcore.nz](https://app.meshcore.nz) in Chrome oder Edge nutzen, über ein USB-Kabel.
 
-Wir mögen auch [KiekR](https://kiekr.app/), eine Handy-App zum Schreiben, die außerdem die Abdeckung kartiert. Sie ist in der Beta. Die Schritte unten folgen der offiziellen App.
+Wir mögen auch [KiekR](https://kiekr.app/), eine Handy-App zum Schreiben, die außerdem die Abdeckung kartiert. Sie ist in der Beta. Die nächsten Schritte folgen der offiziellen App.
 
 ## 4. Knoten koppeln {#pair}
 
@@ -68,7 +68,7 @@ Gib deinem Knoten dann einen Namen. Jeder im Mesh kann ihn sehen, also lass dein
 
 {{< presets >}}
 
-Steht dein Land nicht in der Tabelle? Dann nimm **EU/UK (Narrow)**. Steht dein Preset nicht in der App? Tippe die 4 Werte aus der Tabelle von Hand ein.
+Steht dein Land nicht dabei? Dann nimm **EU/UK (Narrow)**. Steht dein Preset nicht in der App? Tippe seine Werte von Hand ein.
 
 **Stelle die Region ein, wenn deine Gegend eine nutzt.** Eine Region ist ein kurzer Code für das Gebiet, für das eine Nachricht gedacht ist, etwa `nl` für die Niederlande. Ein neuer Companion hat keine, und in manchen Gegenden verwerfen Repeater eine Nachricht ohne Region. Du liest dann die anderen, während deine eigenen Nachrichten nicht durchkommen.
 

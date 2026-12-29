@@ -8,7 +8,7 @@ This page follows MeshCore firmware 1.19.0.
 
 ## Where do I type commands, and is there a list? {#where-to-type-commands}
 
-Over USB, in the [serial console](/firmware/console/) on this site: plug the repeater into your computer and open the page in Chrome, Edge or Opera. Over the radio, in the MeshCore app: log in to the repeater as admin and open its command line.
+Over USB, in the [serial console](/firmware/console/) on meshcore-info.eu: plug the repeater into your computer and open the page in Chrome, Edge or Opera. Over the radio, in the MeshCore app: log in to the repeater as admin and open its command line.
 
 [CLI commands](/guides/cli/) lists every command, with what it does and the value it starts with. A few work over USB only, such as `set freq` and the factory reset `erase`.
 
@@ -52,7 +52,7 @@ Read more: [set it up](/repeater-guide/#config).
 
 ## How do I change my key, or pick the prefix of my repeater? {#change-my-key}
 
-A path names each repeater by the first bytes of its key, the prefix. Two repeaters near each other with the same prefix cannot be told apart in a path. [Generate a key](/guides/keygen/) on this site, with a prefix that no repeater near you uses.
+A path names each repeater by the first bytes of its key, the prefix. Two repeaters near each other with the same prefix cannot be told apart in a path. [Generate a key](/guides/keygen/) on meshcore-info.eu, with a prefix that no repeater near you uses.
 
 Over USB, `get prv.key` shows the current key: store it somewhere safe.
 `set prv.key <key>` and a `reboot` set the new one. A new key is a new node

@@ -5,18 +5,18 @@ description: 'Veelgestelde vragen over het beheren van een MeshCore-repeater: wa
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '61f061ba'
-  seeded: '2026-12-28'
+  source_hash: '243bfa53'
+  seeded: '2026-12-29'
   fields: {title: '5216b235', lead: 'eef8c7b2', description: 'f9105f38'}
-  sections: ['83a99ea7', 'f30f9178', '1e55157a', 'ef320088', '519c0724', 'f058e48e', 'b937040f', '0f6f74c2', 'cb7f1b16', 'e3f793d2', 'de32afc3', '4643e1ae', '1c524240', '62da0aaf', '8a26bb4f', '863880f5', '424e184c', 'fe039e95', '0a38993b', 'ef9344da', 'a88bbf7f', '2e43b964', 'a8a4507c']
-  blocks: ['83a99ea7', '7f2072a0', '594a22a6', '2e642116', 'db403dbc', '0fb2bbe4', 'b4e63464', 'afc61a93', 'e0e2474f', '78476392', 'c31ee839', 'ef8c2734', 'c7db4cff', '3b566e4c', '4f3adb5c', 'd9d1dc15', 'c7db4cff', 'ea985432', 'c8c65819', 'f09d9613', '5fba193d', 'b503d522', 'fe5cb69e', 'f39ac176', 'd74f8535', 'c936e4a3', 'f5f65d8d', '675f3e35', 'ed3750cc', '0b1e6ebc', '2166dde1', 'f881cbd9', '24739393', '1739d512', '9c4977eb', '0124e10c', '90d2c720', '35b46cab', '74e3b542', '937d8b8f', '72fb2aea', '3024fb40', '67a5d4c9', 'e040b625', 'c297dd57', '0ca53b28', 'a617d504', '3990595f', '626945f2', 'c13668db', 'e341f347', '46efb152', '8f77ceb8', 'b3c3d9a5', 'ffbfe52c', '038bd3b0', 'bc640d54', '4c7618f4', 'e2f860c7', 'a1b93db2', 'c91edf97', 'f1d78a2e', '49abb343', '3e83f3c4', '5c634807', 'fb88c338', 'e48adc02', 'a493155e', '35c57261', '00223886', '725d0504', '1a586c41', '53d9e6ef', 'd0d2f9e6', 'aec8a29a', '19ab54e6', 'e4f9efd6', '05464910', 'cf57b279', '1071049a', '5c7245b1', 'c24d2b7c', '9f8c8a16', '1e9c4b92', '8639411d', 'f6974445', 'b79f16c6', '01a793b5', 'd0f5c302', '80c49cab', '1d993f5a', '9877077b', '2ff98506', 'a637b141', '8566eda4', 'c91edf97']
+  sections: ['83a99ea7', '67fe798c', '1e55157a', 'ef320088', '519c0724', 'c26badde', 'b937040f', '0f6f74c2', 'cb7f1b16', 'e3f793d2', 'de32afc3', '4643e1ae', '1c524240', '62da0aaf', '8a26bb4f', '863880f5', '424e184c', 'fe039e95', '0a38993b', 'ef9344da', 'a88bbf7f', '2e43b964', 'a8a4507c']
+  blocks: ['83a99ea7', '7f2072a0', '4a65a203', '2e642116', 'db403dbc', '0fb2bbe4', 'b4e63464', 'afc61a93', 'e0e2474f', '78476392', 'c31ee839', 'ef8c2734', 'c7db4cff', '3b566e4c', '4f3adb5c', 'd9d1dc15', 'c7db4cff', 'ea985432', 'd3687919', 'f09d9613', '5fba193d', 'b503d522', 'fe5cb69e', 'f39ac176', 'd74f8535', 'c936e4a3', 'f5f65d8d', '675f3e35', 'ed3750cc', '0b1e6ebc', '2166dde1', 'f881cbd9', '24739393', '1739d512', '9c4977eb', '0124e10c', '90d2c720', '35b46cab', '74e3b542', '937d8b8f', '72fb2aea', '3024fb40', '67a5d4c9', 'e040b625', 'c297dd57', '0ca53b28', 'a617d504', '3990595f', '626945f2', 'c13668db', 'e341f347', '46efb152', '8f77ceb8', 'b3c3d9a5', 'ffbfe52c', '038bd3b0', 'bc640d54', '4c7618f4', 'e2f860c7', 'a1b93db2', 'c91edf97', 'f1d78a2e', '49abb343', '3e83f3c4', '5c634807', 'fb88c338', 'e48adc02', 'a493155e', '35c57261', '00223886', '725d0504', '1a586c41', '53d9e6ef', 'd0d2f9e6', 'aec8a29a', '19ab54e6', 'e4f9efd6', '05464910', 'cf57b279', '1071049a', '5c7245b1', 'c24d2b7c', '9f8c8a16', '1e9c4b92', '8639411d', 'f6974445', 'b79f16c6', '01a793b5', 'd0f5c302', '80c49cab', '1d993f5a', '9877077b', '2ff98506', 'a637b141', '8566eda4', 'c91edf97']
 ---
 
 Deze pagina volgt MeshCore-firmware 1.19.0.
 
 ## Waar typ ik commando's, en is er een lijst? {#where-to-type-commands}
 
-Via USB typ je ze in de [seriële console](/firmware/console/) op deze site. Sluit de repeater aan op je computer en open de pagina in Chrome, Edge of Opera. Via de radio doe je het in de MeshCore-app: log als admin in op de repeater en open de command line.
+Via USB typ je ze in de [seriële console](/firmware/console/) op meshcore-info.eu. Sluit de repeater aan op je computer en open de pagina in Chrome, Edge of Opera. Via de radio doe je het in de MeshCore-app: log als admin in op de repeater en open de command line.
 
 De lijst staat bij [CLI-commando's](/guides/cli/). Bij elk commando staat wat het doet en met welke waarde het begint. Een paar commando's werken alleen via USB, zoals `set freq` en de fabrieksreset `erase`.
 
@@ -48,7 +48,7 @@ Lees meer: [stel hem in](/repeater-guide/#config).
 
 ## Hoe wijzig ik mijn sleutel, of kies ik de prefix van mijn repeater? {#change-my-key}
 
-In een pad staat elke repeater met de eerste bytes van zijn sleutel, de prefix. Staan er twee repeaters met dezelfde prefix dicht bij elkaar, dan kun je ze in een pad niet uit elkaar houden. Maak daarom [een sleutel](/guides/keygen/) op deze site, met een prefix die geen repeater bij jou in de buurt gebruikt.
+In een pad staat elke repeater met de eerste bytes van zijn sleutel, de prefix. Staan er twee repeaters met dezelfde prefix dicht bij elkaar, dan kun je ze in een pad niet uit elkaar houden. Maak daarom [een sleutel](/guides/keygen/) op meshcore-info.eu, met een prefix die geen repeater bij jou in de buurt gebruikt.
 
 Via USB laat `get prv.key` je huidige sleutel zien. Bewaar die op een veilige plek. De nieuwe stel je in met `set prv.key <key>` en een `reboot`. Met een nieuwe sleutel ben je voor iedereen een nieuwe node, dus stuur daarna een advert.
 

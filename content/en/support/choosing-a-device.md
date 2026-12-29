@@ -22,8 +22,8 @@ Read more: [devices](/devices/).
 
 ## Where do I buy it? {#where-to-buy}
 
-This site links to no shop. It is a non-commercial guide by volunteers,
-without ads or affiliate links, so no shop pays to be named here.
+meshcore-info.eu links to no shop. It is a non-commercial guide by volunteers,
+without ads or affiliate links, so no shop pays to be named on it.
 
 Every card on the devices page links to the maker's own specifications.
 Search for the exact name on that card, and check that you get the 868 MHz
@@ -77,7 +77,7 @@ Bluetooth, a companion over USB, and a repeater. A companion build pairs
 with the app, and the app is where you read and type.
 
 Firmware that lets a T-Deck work on its own, with its keyboard and screen,
-comes from other projects. This site follows the firmware from
+comes from other projects. meshcore-info.eu follows the firmware from
 meshcore-dev/MeshCore, so its flasher, commands and release notes are for
 those 3 builds. Some boards ship with firmware of their own that works
 without a phone; the notes on the devices page say so.
@@ -100,7 +100,7 @@ Read more: [get started](/get-started/).
 Yes, on a board with a 433 MHz radio. A board is built for one band, so an
 868 MHz board cannot switch to 433 MHz. The app has presets for both bands.
 
-Every area on this site has a preset in the 868 MHz band. Portugal has one
+Every area on meshcore-info.eu has a preset in the 868 MHz band. Portugal has one
 on 433.375 MHz next to it. Before you buy
 a 433 MHz board, ask your local group whether anyone near you uses that
 band: without a repeater on it you only reach radios in direct range.

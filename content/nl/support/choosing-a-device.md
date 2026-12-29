@@ -5,11 +5,11 @@ description: 'Antwoorden op veelgestelde MeshCore-vragen over apparaten: welk bo
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7489e0a8'
-  seeded: '2026-12-28'
+  source_hash: 'f885951e'
+  seeded: '2026-12-29'
   fields: {title: '10a8f8d6', lead: '2383aee6', description: 'd65b98b7'}
-  sections: ['83a99ea7', 'a3a430d0', '1c20e2b7', 'd7a26285', '0466ba89', '2ecede45', '32d2ad60', '923fae94', '13d6558e', '03f3b0f5']
-  blocks: ['83a99ea7', 'df713b21', '1920e86f', '6248b441', 'cef77653', '345f4b62', 'de512ac7', '4cc8bf89', '12386d2a', '345f4b62', '70b92692', 'ae8c9c3f', '648c7f27', '782084f6', '0064ccfa', '03cdb1d0', '846c5ab3', '1aacf1d8', 'b5ecf1e0', '218d97f6', 'df2eae84', '08086b47', 'f2d5e44b', '6f6804de', 'e8e3d5c3', 'fcb2b726', 'f2d5e44b', '7682d1b7', 'e438d2f2', '5e07bcd9', '2bddafaa', '1e2b00a9', '2c7aded5', 'b36c7bcd', '4400de51', '2ba50a07', 'e2e5dcb4', '07bfbf8d', '1eec81ae', 'd6a90170']
+  sections: ['83a99ea7', 'a3a430d0', '006cfef6', 'd7a26285', '0466ba89', '2ecede45', '95eb307a', '923fae94', '89733cfb', '03f3b0f5']
+  blocks: ['83a99ea7', 'df713b21', '1920e86f', '6248b441', 'cef77653', '345f4b62', 'de512ac7', 'aa2d2290', '12386d2a', '345f4b62', '70b92692', 'ae8c9c3f', '648c7f27', '782084f6', '0064ccfa', '03cdb1d0', '846c5ab3', '1aacf1d8', 'b5ecf1e0', '218d97f6', 'df2eae84', '08086b47', 'f2d5e44b', '6f6804de', 'e8e3d5c3', '15dc767f', 'f2d5e44b', '7682d1b7', 'e438d2f2', '5e07bcd9', '2bddafaa', '1e2b00a9', '2c7aded5', '478b9cd4', '4400de51', '2ba50a07', 'e2e5dcb4', '07bfbf8d', '1eec81ae', 'd6a90170']
 ---
 
 Deze pagina volgt MeshCore-firmware 1.19.0.
@@ -26,7 +26,7 @@ Lees meer: [apparaten](/devices/).
 
 ## Waar koop ik het? {#where-to-buy}
 
-Op deze site staan geen links naar winkels. Het is een niet-commerciële gids van vrijwilligers, zonder advertenties en zonder affiliate-links. Geen enkele winkel betaalt dus om hier te staan.
+Op meshcore-info.eu staan geen links naar winkels. Het is een niet-commerciële gids van vrijwilligers, zonder advertenties en zonder affiliate-links. Geen enkele winkel betaalt dus om erop te staan.
 
 Elke kaart op de apparatenpagina linkt naar de specificaties van de maker zelf. Zoek op de exacte naam die op de kaart staat en let erop dat je de versie voor 868 MHz krijgt. Je lokale groep weet bij welke winkels de leden hebben besteld.
 
@@ -62,7 +62,7 @@ Lees meer: [op welke boards de firmware draait](/firmware/#boards).
 
 In de MeshCore-release zitten 3 builds voor de T-Deck: een companion via Bluetooth, een companion via USB en een repeater. Een companion-build koppel je aan de app, en in de app lees en typ je.
 
-Firmware waarmee een T-Deck op zichzelf werkt, met zijn eigen toetsenbord en scherm, komt van andere projecten. Deze site volgt de firmware van meshcore-dev/MeshCore. De flasher, de commando's en de release notes gaan dus over die 3 builds. Sommige boards hebben bij levering al eigen firmware die zonder telefoon werkt. Dat staat dan in de notities op de apparatenpagina.
+Firmware waarmee een T-Deck op zichzelf werkt, met zijn eigen toetsenbord en scherm, komt van andere projecten. meshcore-info.eu volgt de firmware van meshcore-dev/MeshCore. De flasher, de commando's en de release notes gaan dus over die 3 builds. Sommige boards hebben bij levering al eigen firmware die zonder telefoon werkt. Dat staat dan in de notities op de apparatenpagina.
 
 Lees meer: [op welke boards de firmware draait](/firmware/#boards).
 
@@ -78,7 +78,7 @@ Lees meer: [aan de slag](/get-started/).
 
 Ja, als je een board hebt met een radio voor 433 MHz. Een board is voor één band gemaakt, dus een board voor 868 MHz kun je niet op 433 MHz zetten. De app heeft presets voor beide banden.
 
-Elk gebied op deze site heeft een preset in de 868 MHz-band. Portugal heeft er daarnaast een op 433.375 MHz. Vraag voordat je een board voor 433 MHz koopt eerst aan je lokale groep of iemand bij jou in de buurt die band gebruikt. Staat er geen repeater op die band, dan bereik je alleen radio's binnen direct bereik.
+Elk gebied op meshcore-info.eu heeft een preset in de 868 MHz-band. Portugal heeft er daarnaast een op 433.375 MHz. Vraag voordat je een board voor 433 MHz koopt eerst aan je lokale groep of iemand bij jou in de buurt die band gebruikt. Staat er geen repeater op die band, dan bereik je alleen radio's binnen direct bereik.
 
 Lees meer: [aanbevolen instellingen](/guides/settings/).
 

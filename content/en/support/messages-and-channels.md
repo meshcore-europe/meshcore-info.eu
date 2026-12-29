@@ -92,7 +92,7 @@ set nothing for this: the repeaters decide how far they pass a message on.
 A repeater has 3 settings for it. `flood.max` covers everything that floods
 and is 64 by default. `flood.max.advert` covers adverts and is 8 by default.
 `flood.max.unscoped` covers messages without a region and is 64 by default
-too. For every area this site advises `set flood.max.advert 3` and `set flood.max.unscoped 1`. Adverts
+too. For every area meshcore-info.eu advises `set flood.max.advert 3` and `set flood.max.unscoped 1`. Adverts
 then stay within 3 hops, and a message without a region passes through 1
 repeater. A message with a region is not limited by these 2: it stops at the
 edge of its region.
@@ -106,7 +106,7 @@ are the hashtag channels, such as `#nl` or `#utrecht`. Nobody creates those.
 You type the name with the `#` in the app, and everyone who types the same
 name is in the same channel.
 
-[Find channels](/guides/channels/) on this site lists the channels heard in
+[Find channels](/guides/channels/) on meshcore-info.eu lists the channels heard in
 your country. [Channels](https://meshcore-analyzer.eu/#channels) on meshcore-analyzer.eu shows where
 people are writing now. Start with Public
 and the channel of your country or area, and ask your local group which ones

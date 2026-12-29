@@ -8,7 +8,7 @@ This page follows MeshCore firmware 1.19.0 and the flasher on this site.
 
 ## How do I flash, and is there a guide? {#how-to-flash}
 
-Flashing is putting the firmware on the board. Connect the board to your computer with a USB data cable and open the [flasher](/firmware/flasher/) on this site in Chrome, Edge or Opera. Pick your board and its role, choose Fresh install for a new board and press Connect and flash. For some boards you copy a file onto the board instead, and the page shows how.
+Flashing is putting the firmware on the board. Connect the board to your computer with a USB data cable and open the [flasher](/firmware/flasher/) on meshcore-info.eu in Chrome, Edge or Opera. Pick your board and its role, choose Fresh install for a new board and press Connect and flash. For some boards you copy a file onto the board instead, and the page shows how.
 
 [Get started](/get-started/) walks you through it as step 2 of 6, from the box to your first message.
 
@@ -47,7 +47,7 @@ Boards with an nRF52 chip, such as RAK and the Seeed T1000-E, take new
 firmware in DFU mode. On flasher.meshcore.io, press Enter DFU mode first, and
 then flash.
 
-In DFU mode the board shows up on your computer as a drive. You can also copy the UF2 file from the [flasher](/firmware/flasher/) on this site onto that drive.
+In DFU mode the board shows up on your computer as a drive. You can also copy the UF2 file from the [flasher](/firmware/flasher/) on meshcore-info.eu onto that drive.
 
 Read more: [put an nRF52 board in DFU mode](/support/flasher/#dfu).
 
@@ -94,7 +94,7 @@ Read more: [update it over the air](/repeater-guide/#update).
 
 ## Can I flash without a computer, from my phone? {#flash-from-phone}
 
-The [flasher](/firmware/flasher/) on this site needs a computer with Chrome, Edge or Opera. The first install of a board goes over a USB cable from there.
+The [flasher](/firmware/flasher/) on meshcore-info.eu needs a computer with Chrome, Edge or Opera. The first install of a board goes over a USB cable from there.
 
 An update is different. A repeater on an nRF52 board takes its update over
 Bluetooth from the nRF Device Firmware Update app on your phone, after
@@ -145,7 +145,7 @@ Read more: [the kinds of node](/about/#roles).
 
 Stock MeshCore is the firmware the MeshCore developers build in the open, at
 meshcore-dev/MeshCore. The flasher, the commands and the release notes on
-this site are for that firmware.
+meshcore-info.eu are for that firmware.
 
 Other projects build on it. The Dutch-MeshCore firmware adds a packet filter
 for repeaters and an observer build that reports over MQTT. ZephCore is a
@@ -154,15 +154,15 @@ is a separate project with its own website.
 
 The Dutch-MeshCore firmware is based on MeshCore 1.19.0, so its nodes talk
 to nodes with stock MeshCore: it differs in what the node itself can do.
-Where a guide on this site needs it, the guide says so at the top.
+Where a guide on meshcore-info.eu needs it, the guide says so at the top.
 
 Read more: [where the firmware comes from](/firmware/#source).
 
 ## When is the next version, and what changed? {#next-version}
 
-The [changelog](/firmware/changelog/) on this site lists every MeshCore release, newest first. Each one says in plain words what it changes for a companion, a repeater or a room server, and whether your node needs it.
+The [changelog](/firmware/changelog/) on meshcore-info.eu lists every MeshCore release, newest first. Each one says in plain words what it changes for a companion, a repeater or a room server, and whether your node needs it.
 
-This site does not know when the next release comes. A new release shows in
+meshcore-info.eu does not know when the next release comes. A new release shows in
 the changelog and in the flasher once the MeshCore developers publish it.
 
 Read more: [the changelog](/firmware/changelog/).

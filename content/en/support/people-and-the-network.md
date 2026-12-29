@@ -51,7 +51,7 @@ Read more: [get started](/get-started/).
 
 Ask your local group. They know the radio settings your area uses, where the repeaters are and which channels are active. And they answer in your own language. The [Local groups](/community/) page lists the groups per country, with their chats and forums.
 
-Does your question cross a border, or has your area no group yet? Ask on the Discord of this site. Look on [Help](/support/) first: your question may be there with its answer.
+Does your question cross a border, or has your area no group yet? Ask on the Discord of meshcore-info.eu. Look on [Help](/support/) first: your question may be there with its answer.
 
 Read more: [local groups](/community/).
 
@@ -87,7 +87,7 @@ Read more: [projects](/projects/).
 
 ## How can I help? {#how-to-help}
 
-Volunteers write, check and translate this site. You can add your local
+Volunteers write, check and translate meshcore-info.eu. You can add your local
 group, suggest a device or a project, review a translation or improve a
 guide. Small changes go through a form on GitHub. No GitHub account? Tell us
 on Discord, and a volunteer takes it from there.

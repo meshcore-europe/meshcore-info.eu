@@ -5,11 +5,11 @@ description: 'Veelgestelde vragen over de MeshCore-mesh om je heen: dekking en m
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ca58eb12'
-  seeded: '2026-12-28'
+  source_hash: 'e2cd270d'
+  seeded: '2026-12-29'
   fields: {title: '9345e0f9', lead: '8467e656', description: '73ce1e16'}
-  sections: ['83a99ea7', '02b13651', '6f1b74c9', '6ac5611f', '8a5c0a05', 'c2a5d9b3', 'ab42c239', '47ebec06', 'e82f1c2e', 'efeee8e6']
-  blocks: ['83a99ea7', 'b2c9b4f9', '8777c9a8', '1c71a768', 'f7652cf5', 'a93b9822', 'c18e6c36', 'ec43ea66', '93510fbd', 'c1544a34', '83f2b84e', '8d9285ee', '7bb69d9e', 'ce469e93', '2bddafaa', '5f62b588', '85e92957', '72791f3c', 'd66319c3', '1b3a97e8', '9335d1dd', '2b10b6b1', 'f52525ce', '008732d7', 'a223a860', '2b27584a', '8de7a3c9', 'd5eb1b15', '45c6b872', 'b2213e08', '312386e6', '82e5b59a', '7043c807', '01f11977', '8d3ebc92', 'd4ff8105', '725c54df', 'e4479cf8', 'c3dfa08a']
+  sections: ['83a99ea7', '02b13651', '6f1b74c9', '6ac5611f', '33c18810', 'c2a5d9b3', 'ab42c239', '47ebec06', '077bd593', 'efeee8e6']
+  blocks: ['83a99ea7', 'b2c9b4f9', '8777c9a8', '1c71a768', 'f7652cf5', 'a93b9822', 'c18e6c36', 'ec43ea66', '93510fbd', 'c1544a34', '83f2b84e', '8d9285ee', '7bb69d9e', 'ce469e93', '2bddafaa', '5f62b588', '85e92957', 'cc8701b8', 'd66319c3', '1b3a97e8', '9335d1dd', '2b10b6b1', 'f52525ce', '008732d7', 'a223a860', '2b27584a', '8de7a3c9', 'd5eb1b15', '45c6b872', 'b2213e08', '312386e6', '82e5b59a', '6745e3b8', '01f11977', '8d3ebc92', 'd4ff8105', '725c54df', 'e4479cf8', 'c3dfa08a']
 ---
 
 Deze pagina volgt MeshCore-firmware 1.19.0.
@@ -46,7 +46,7 @@ Lees meer: [aan de slag](/get-started/).
 
 Stel je vraag in je lokale groep. Daar kennen ze de radio-instellingen van je gebied, en ze weten waar de repeaters staan en welke kanalen actief zijn. Je krijgt bovendien antwoord in je eigen taal. Op de pagina [Lokale groepen](/community/) vind je de groepen per land, met hun chats en forums.
 
-Speelt je vraag over de grens, of heeft je gebied nog geen groep? Stel hem dan op de Discord van deze site. Kijk wel eerst bij [Hulp](/support/), want misschien staat je vraag daar al met het antwoord erbij.
+Speelt je vraag over de grens, of heeft je gebied nog geen groep? Stel hem dan op de Discord van meshcore-info.eu. Kijk wel eerst bij [Hulp](/support/), want misschien staat je vraag daar al met het antwoord erbij.
 
 Lees meer: [lokale groepen](/community/).
 
@@ -76,7 +76,7 @@ Lees meer: [projecten](/projects/).
 
 ## Hoe kan ik helpen? {#how-to-help}
 
-Vrijwilligers schrijven, controleren en vertalen deze site. Je kunt je lokale groep toevoegen, een apparaat of een project voorstellen, een vertaling nalezen of een handleiding verbeteren. Kleine wijzigingen geef je door via een formulier op GitHub. Heb je geen GitHub-account, meld het dan op Discord, dan pakt een vrijwilliger het op.
+Vrijwilligers schrijven, controleren en vertalen meshcore-info.eu. Je kunt je lokale groep toevoegen, een apparaat of een project voorstellen, een vertaling nalezen of een handleiding verbeteren. Kleine wijzigingen geef je door via een formulier op GitHub. Heb je geen GitHub-account, meld het dan op Discord, dan pakt een vrijwilliger het op.
 
 De mesh zelf help je met een observer, want daarmee komt er meer van de mesh op de kaarten. Een repeater helpt alleen op plekken waar de mesh nog niet komt.
 

@@ -432,12 +432,7 @@
     "_seeded": "2026-10-26",
     "_source": "98a8dd2c"
   },
-  "copy": {
-    "value": "Kopieren",
-    "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "e21f935f"
-  },
+  "copy": "Kopieren",
   "copied": "Kopiert",
   "short_link": {
     "value": "Kurzlink",

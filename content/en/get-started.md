@@ -58,7 +58,7 @@ computer you can also use [app.meshcore.nz](https://app.meshcore.nz) in Chrome
 or Edge, over a USB cable.
 
 We also like [KiekR](https://kiekr.app/), a phone app for messaging that maps
-coverage too. It is in beta. The steps below follow the official app.
+coverage too. It is in beta. The next steps follow the official app.
 
 ## 4. Pair your node {#pair}
 
@@ -79,8 +79,8 @@ settings, pick the preset your area uses:
 
 {{< presets >}}
 
-Is your country not in the table? Then use **EU/UK (Narrow)**. Is your preset
-not in the app? Type the 4 values from the table by hand.
+Is your country not listed? Then use **EU/UK (Narrow)**. Is your preset not in
+the app? Type its values by hand.
 
 **Set the region if your area uses one.** A region is a short code for the area
 a message is meant for, such as `nl` for the Netherlands. A new companion has

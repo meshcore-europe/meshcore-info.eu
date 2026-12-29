@@ -5,11 +5,11 @@ description: 'Antwoorden op veelgestelde MeshCore-vragen over berichten en kanal
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '55ed8703'
-  seeded: '2026-12-28'
+  source_hash: '23569cf5'
+  seeded: '2026-12-29'
   fields: {title: '17713bc3', lead: '58a83197', description: 'b1bbc9ac'}
-  sections: ['587fe5be', 'dda69a94', '659cabf4', 'af4bccae', 'b3e8ddd7', 'ef6b3f5c', '1a68155a', 'f0154a24', '2c469796', 'fcb67317', 'e959d495', 'feecbff2', '7c08c43f', '6d9f5abc']
-  blocks: ['587fe5be', 'fba1f83f', 'cd337fe3', '467f6920', '310d8183', 'a8c912de', 'e39ab147', '601aac16', 'fa76a2a0', 'cf9a6afa', '9788c4dc', 'c1c7ecd5', '39b0fdf7', '4c36ee67', '0e5f7645', 'c2b149d5', 'e1ff5ba3', '82876ad2', '855e94d9', 'fac1a2a1', '33be28d8', 'c43b4235', '95873c25', '5343a199', '0624e7e2', 'ef73c569', '75afef2d', '13a8b300', 'eda96577', 'ab2b3533', 'b5e1711b', '7d034003', 'f770a3dc', '325ea10a', 'cee7a6d9', '1229fe18', '13a8b300', '91a170f1', 'a18c6714', '80f80b1b', 'cf53ad67', '4d53e596', 'b8349437', '6b6cc73d', '288da01e', '4ccf2f6b', '94f72654', 'ec49d154', 'fd324e3c', '6f928c78', '58ddf0f5', 'b5b6be63', 'd0bf7273', '10a7fa78', '13a8b300', 'f014d774', '5cdf8d09', '3a8f8452', '579bb764', 'd293ab6b']
+  sections: ['587fe5be', 'dda69a94', '659cabf4', 'af4bccae', 'b3e8ddd7', '50ad708b', '5aae6bf5', 'f0154a24', '2c469796', 'fcb67317', 'e959d495', 'feecbff2', '7c08c43f', '6d9f5abc']
+  blocks: ['587fe5be', 'fba1f83f', 'cd337fe3', '467f6920', '310d8183', 'a8c912de', 'e39ab147', '601aac16', 'fa76a2a0', 'cf9a6afa', '9788c4dc', 'c1c7ecd5', '39b0fdf7', '4c36ee67', '0e5f7645', 'c2b149d5', 'e1ff5ba3', '82876ad2', '855e94d9', 'fac1a2a1', '33be28d8', 'c43b4235', '3f686b3c', '5343a199', '0624e7e2', 'ef73c569', '4eec21c4', '13a8b300', 'eda96577', 'ab2b3533', 'b5e1711b', '7d034003', 'f770a3dc', '325ea10a', 'cee7a6d9', '1229fe18', '13a8b300', '91a170f1', 'a18c6714', '80f80b1b', 'cf53ad67', '4d53e596', 'b8349437', '6b6cc73d', '288da01e', '4ccf2f6b', '94f72654', 'ec49d154', 'fd324e3c', '6f928c78', '58ddf0f5', 'b5b6be63', 'd0bf7273', '10a7fa78', '13a8b300', 'f014d774', '5cdf8d09', '3a8f8452', '579bb764', 'd293ab6b']
 ---
 
 Deze pagina volgt MeshCore-firmware 1.19.0. Menunamen kunnen per versie van de app een beetje verschillen.
@@ -56,7 +56,7 @@ Lees meer: [hoe een privébericht de weg vindt](/support/private-message/#route)
 
 Een hop is 1 stap van de ene repeater naar de volgende. Een bericht kan langs hoogstens 64 repeaters, of langs 32 als de preset path hashes van 2 bytes gebruikt. Op een companion stel je hier niets voor in. De repeaters bepalen hoe ver ze een bericht doorgeven.
 
-Een repeater heeft daar 3 instellingen voor. `flood.max` geldt voor alles wat als flood gaat en staat standaard op 64. `flood.max.advert` geldt voor adverts en staat standaard op 8. `flood.max.unscoped` geldt voor berichten zonder regio en staat standaard ook op 64. Deze site raadt voor elk gebied `set flood.max.advert 3` en `set flood.max.unscoped 1` aan. Adverts blijven dan binnen 3 hops, en een bericht zonder regio komt niet verder dan 1 repeater. Een bericht met een regio heeft geen last van deze 2 instellingen, want dat stopt aan de rand van zijn regio.
+Een repeater heeft daar 3 instellingen voor. `flood.max` geldt voor alles wat als flood gaat en staat standaard op 64. `flood.max.advert` geldt voor adverts en staat standaard op 8. `flood.max.unscoped` geldt voor berichten zonder regio en staat standaard ook op 64. meshcore-info.eu raadt voor elk gebied `set flood.max.advert 3` en `set flood.max.unscoped 1` aan. Adverts blijven dan binnen 3 hops, en een bericht zonder regio komt niet verder dan 1 repeater. Een bericht met een regio heeft geen last van deze 2 instellingen, want dat stopt aan de rand van zijn regio.
 
 Lees meer: [houd het verkeer laag](/guides/settings/#traffic).
 
@@ -64,7 +64,7 @@ Lees meer: [houd het verkeer laag](/guides/settings/#traffic).
 
 Public staat al in de app, en iedereen met MeshCore heeft het. Daarnaast heb je de hashtagkanalen, zoals `#nl` of `#utrecht`. Die maakt niemand aan. Je typt de naam met de `#` in de app, en iedereen die dezelfde naam typt, zit in hetzelfde kanaal.
 
-Bij [Kanalen vinden](/guides/channels/) op deze site staan de kanalen die in jouw land zijn gehoord. Bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu zie je waar op dit moment geschreven wordt. Begin met Public en het kanaal van je land of je gebied, en vraag in je lokale groep welke kanalen ze daar gebruiken. Testen doe je in `#test`. Elk bericht kost zendtijd van iedereen om je heen, en zo blijft Public vrij voor gesprekken.
+Bij [Kanalen vinden](/guides/channels/) op meshcore-info.eu staan de kanalen die in jouw land zijn gehoord. Bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu zie je waar op dit moment geschreven wordt. Begin met Public en het kanaal van je land of je gebied, en vraag in je lokale groep welke kanalen ze daar gebruiken. Testen doe je in `#test`. Elk bericht kost zendtijd van iedereen om je heen, en zo blijft Public vrij voor gesprekken.
 
 Lees meer: [kanalen vinden](/guides/channels/).
 

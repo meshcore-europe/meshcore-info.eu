@@ -5,11 +5,11 @@ description: 'Antworten auf häufige MeshCore-Fragen zu Geräten: welches Board 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '7489e0a8'
-  seeded: '2026-12-28'
+  source_hash: 'f885951e'
+  seeded: '2026-12-29'
   fields: {title: '10a8f8d6', lead: '2383aee6', description: 'd65b98b7'}
-  sections: ['83a99ea7', 'a3a430d0', '1c20e2b7', 'd7a26285', '0466ba89', '2ecede45', '32d2ad60', '923fae94', '13d6558e', '03f3b0f5']
-  blocks: ['83a99ea7', 'df713b21', '1920e86f', '6248b441', 'cef77653', '345f4b62', 'de512ac7', '4cc8bf89', '12386d2a', '345f4b62', '70b92692', 'ae8c9c3f', '648c7f27', '782084f6', '0064ccfa', '03cdb1d0', '846c5ab3', '1aacf1d8', 'b5ecf1e0', '218d97f6', 'df2eae84', '08086b47', 'f2d5e44b', '6f6804de', 'e8e3d5c3', 'fcb2b726', 'f2d5e44b', '7682d1b7', 'e438d2f2', '5e07bcd9', '2bddafaa', '1e2b00a9', '2c7aded5', 'b36c7bcd', '4400de51', '2ba50a07', 'e2e5dcb4', '07bfbf8d', '1eec81ae', 'd6a90170']
+  sections: ['83a99ea7', 'a3a430d0', '006cfef6', 'd7a26285', '0466ba89', '2ecede45', '95eb307a', '923fae94', '89733cfb', '03f3b0f5']
+  blocks: ['83a99ea7', 'df713b21', '1920e86f', '6248b441', 'cef77653', '345f4b62', 'de512ac7', 'aa2d2290', '12386d2a', '345f4b62', '70b92692', 'ae8c9c3f', '648c7f27', '782084f6', '0064ccfa', '03cdb1d0', '846c5ab3', '1aacf1d8', 'b5ecf1e0', '218d97f6', 'df2eae84', '08086b47', 'f2d5e44b', '6f6804de', 'e8e3d5c3', '15dc767f', 'f2d5e44b', '7682d1b7', 'e438d2f2', '5e07bcd9', '2bddafaa', '1e2b00a9', '2c7aded5', '478b9cd4', '4400de51', '2ba50a07', 'e2e5dcb4', '07bfbf8d', '1eec81ae', 'd6a90170']
 ---
 
 Diese Seite folgt der MeshCore-Firmware 1.19.0.
@@ -26,7 +26,7 @@ Mehr dazu: [Geräte](/devices/).
 
 ## Wo kaufe ich es? {#where-to-buy}
 
-Diese Website verlinkt keinen Shop. Sie ist ein nicht kommerzieller Leitfaden von Freiwilligen, ohne Werbung und ohne Affiliate-Links, also zahlt kein Shop dafür, hier genannt zu werden.
+meshcore-info.eu verlinkt keinen Shop. Es ist ein nicht kommerzieller Leitfaden von Freiwilligen, ohne Werbung und ohne Affiliate-Links, also zahlt kein Shop dafür, dort genannt zu werden.
 
 Jede Karte auf der Geräteseite verlinkt die Spezifikationen des Herstellers selbst. Suche nach dem genauen Namen auf dieser Karte, und prüfe, dass du die Version für 868 MHz bekommst. Deine lokale Gruppe weiß, bei welchen Shops ihre Mitglieder bestellt haben.
 
@@ -62,7 +62,7 @@ Mehr dazu: [auf welchen Boards die Firmware läuft](/firmware/#boards).
 
 Die MeshCore-Version hat 3 Builds für das T-Deck: einen Companion über Bluetooth, einen Companion über USB und einen Repeater. Ein Companion-Build wird mit der App gekoppelt, und in der App liest und tippst du.
 
-Firmware, mit der ein T-Deck allein arbeitet, mit seiner Tastatur und seinem Display, kommt von anderen Projekten. Diese Website folgt der Firmware von meshcore-dev/MeshCore, also sind der Flasher, die Befehle und die Versionshinweise für diese 3 Builds. Manche Boards werden mit eigener Firmware geliefert, die ohne Telefon funktioniert. Das steht dann in den Hinweisen auf der Geräteseite.
+Firmware, mit der ein T-Deck allein arbeitet, mit seiner Tastatur und seinem Display, kommt von anderen Projekten. meshcore-info.eu folgt der Firmware von meshcore-dev/MeshCore, also sind der Flasher, die Befehle und die Versionshinweise für diese 3 Builds. Manche Boards werden mit eigener Firmware geliefert, die ohne Telefon funktioniert. Das steht dann in den Hinweisen auf der Geräteseite.
 
 Mehr dazu: [auf welchen Boards die Firmware läuft](/firmware/#boards).
 
@@ -78,7 +78,7 @@ Mehr dazu: [Erste Schritte](/get-started/).
 
 Ja, auf einem Board mit einem Funkchip für 433 MHz. Ein Board ist für ein Band gebaut, ein Board für 868 MHz kann also nicht auf 433 MHz wechseln. Die App hat Presets für beide Bänder.
 
-Jedes Gebiet auf dieser Website hat ein Preset im 868 MHz-Band. Portugal hat daneben eines auf 433.375 MHz. Frag deine lokale Gruppe, bevor du ein Board für 433 MHz kaufst, ob jemand in deiner Nähe dieses Band nutzt: Ohne Repeater darauf erreichst du nur Funkgeräte in direkter Reichweite.
+Jedes Gebiet auf meshcore-info.eu hat ein Preset im 868 MHz-Band. Portugal hat daneben eines auf 433.375 MHz. Frag deine lokale Gruppe, bevor du ein Board für 433 MHz kaufst, ob jemand in deiner Nähe dieses Band nutzt: Ohne Repeater darauf erreichst du nur Funkgeräte in direkter Reichweite.
 
 Mehr dazu: [empfohlene Einstellungen](/guides/settings/).
 
