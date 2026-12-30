@@ -3,6 +3,8 @@
 // sites read it and show the answers next to their own pages. The text comes from the Help page of the subject: every question is a heading
 // with the question's id, the paragraphs under it are the answer, and the last one is the "Read more" line, which
 // stays on the page. A page not translated yet gives its questions in English, and each says so in its lang.
+// An answer with commands or bold words also comes as `blocks` (help-blocks.mjs), one per paragraph of `a`, so
+// another site can show a command as code; its links are plain words there, as `links` holds them.
 // The file also holds the getting started guide in steps, read from the sections of that guide: `blocks` is the
 // section as the page shows it (help-blocks.mjs), `text` and `links` the same words as plain paragraphs. `intro`
 // is what the guide says above its first step, and `after` the sections under the last one.
@@ -144,6 +146,13 @@ function english(help) {
   return pages;
 }
 
+// The paragraphs of an answer as blocks, or null when plain text says it all.
+const MARKED = /`[^`]+`|\*[^*]+\*/;
+export function answerBlocks(blocks, where) {
+  if (!blocks.some((b) => MARKED.test(b))) return null;
+  return blocksOf(blocks, { address: () => null, where });
+}
+
 export function helpFile(lang) {
   const help = loadData('help');
   const en = english(help);
@@ -160,11 +169,14 @@ export function helpFile(lang) {
     // A translated page that lacks the question, or its "Read more" line, is behind the English one.
     const mine = translated && translated.blocks.length >= 2 ? translated : null;
     const section = mine || en.get(q.subject).sections.get(q.id);
+    const answer = section.blocks.slice(0, -1);
+    const blocks = answerBlocks(answer, q.id);
     return {
       id: q.id,
       subject: q.subject,
       q: section.q,
-      a: section.blocks.slice(0, -1).map(plain),
+      a: answer.map(plain),
+      ...(blocks ? { blocks } : {}),
       lang: mine ? lang : 'en',
       url: urlOf(q.path, lang),
       ...(q.related ? { related: q.related } : {}),
