@@ -3,7 +3,7 @@
     "language": "ar",
     "name": "العربية",
     "managed_by": "community",
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
   },
   "site_tagline": {
     "value": "مراسلة خارج الشبكات العامة في أنحاء أوروبا",
@@ -6226,6 +6226,12 @@
     "_ai": true,
     "_seeded": "2026-12-21",
     "_source": "b5a229ac"
+  },
+  "project_guide": {
+    "value": "دليل: الانتقال إلى MeshCore Analyzer",
+    "_ai": true,
+    "_seeded": "2026-12-30",
+    "_source": "632264d2"
   },
   "home_town_title": {
     "value": "تتبّع رسالة واحدة فوق أسطح المباني.",

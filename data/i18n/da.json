@@ -3,7 +3,7 @@
     "language": "da",
     "name": "Dansk",
     "managed_by": "community",
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
   },
   "site_tagline": {
     "value": "Beskeder uden net i hele Europa",
@@ -6226,6 +6226,12 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "b5a229ac"
+  },
+  "project_guide": {
+    "value": "Guide: skift til MeshCore Analyzer",
+    "_ai": true,
+    "_seeded": "2026-12-30",
+    "_source": "632264d2"
   },
   "home_town_title": {
     "value": "Følg én besked hen over tagene.",

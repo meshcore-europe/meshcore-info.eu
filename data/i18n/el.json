@@ -3,7 +3,7 @@
     "language": "el",
     "name": "Ελληνικά",
     "managed_by": "community",
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
   },
   "site_tagline": {
     "value": "Μηνύματα χωρίς δίκτυο σε όλη την Ευρώπη",
@@ -6226,6 +6226,12 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "b5a229ac"
+  },
+  "project_guide": {
+    "value": "Οδηγός: μετάβαση στο MeshCore Analyzer",
+    "_ai": true,
+    "_seeded": "2026-12-30",
+    "_source": "632264d2"
   },
   "home_town_title": {
     "value": "Ακολούθησε ένα μήνυμα πάνω από τις στέγες.",

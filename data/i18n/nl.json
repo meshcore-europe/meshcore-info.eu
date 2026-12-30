@@ -3,7 +3,7 @@
     "language": "nl",
     "name": "Nederlands",
     "managed_by": "community",
-    "updated": "2026-12-28"
+    "updated": "2026-12-30"
   },
   "site_tagline": {
     "value": "Berichten zonder netwerk, door heel Europa",
@@ -5919,6 +5919,12 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "b5a229ac"
+  },
+  "project_guide": {
+    "value": "Gids: overstappen naar de MeshCore Analyzer",
+    "_ai": true,
+    "_seeded": "2026-12-30",
+    "_source": "632264d2"
   },
   "home_town_title": {
     "value": "Volg één bericht over de daken.",

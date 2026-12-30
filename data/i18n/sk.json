@@ -3,7 +3,7 @@
     "language": "sk",
     "name": "Slovenčina",
     "managed_by": "community",
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
   },
   "site_tagline": {
     "value": "Správy mimo siete po celej Európe",
@@ -6226,6 +6226,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "b5a229ac"
+  },
+  "project_guide": {
+    "value": "Sprievodca: prechod na MeshCore Analyzer",
+    "_ai": true,
+    "_seeded": "2026-12-30",
+    "_source": "632264d2"
   },
   "home_town_title": {
     "value": "Sleduj jednu správu ponad strechy.",
