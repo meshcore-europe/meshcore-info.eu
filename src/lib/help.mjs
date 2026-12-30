@@ -3,12 +3,14 @@
 // sites read it and show the answers next to their own pages. The text comes from the Help page of the subject: every question is a heading
 // with the question's id, the paragraphs under it are the answer, and the last one is the "Read more" line, which
 // stays on the page. A page not translated yet gives its questions in English, and each says so in its lang.
-// The file also holds the getting started guide in steps, read from the sections of that guide, each with the
-// links its text holds.
+// The file also holds the getting started guide in steps, read from the sections of that guide: `blocks` is the
+// section as the page shows it (help-blocks.mjs), `text` and `links` the same words as plain paragraphs. `intro`
+// is what the guide says above its first step, and `after` the sections under the last one.
 import { readFileSync } from 'node:fs';
 import { parse as parseYaml } from 'yaml';
 import { BASE_URL, ROOT, contentFile, loadData } from './site.mjs';
 import { localize } from './shell.mjs';
+import { blocksOf } from './help-blocks.mjs';
 
 const FRONT_MATTER = /^---[ \t]*\r?\n([\s\S]*?)^---[ \t]*(?:\r?\n|$)/m;
 const HEADING = /^## (?:\d+\. )?(.+?)[ \t]*\{#([a-z0-9-]+)\}[ \t]*$/;
@@ -33,21 +35,22 @@ export function plain(block) {
 export function helpPage(text) {
   const front = FRONT_MATTER.exec(text);
   const sections = new Map();
-  let current = null;
+  const intro = { lines: [] };
+  let current = intro;
   for (const line of text.slice(front ? front[0].length : 0).split(/\r?\n/)) {
     const h = HEADING.exec(line);
     if (h) {
       current = { q: plain(h[1]), lines: [] };
       sections.set(h[2], current);
-    } else if (current) {
+    } else {
       current.lines.push(line);
     }
   }
-  for (const s of sections.values()) {
+  for (const s of [intro, ...sections.values()]) {
     s.blocks = s.lines.join('\n').split(/\n[ \t]*\n/).map((b) => b.trim()).filter(Boolean);
     delete s.lines;
   }
-  return { title: front ? parseYaml(front[1]).title : null, sections };
+  return { title: front ? parseYaml(front[1]).title : null, intro: intro.blocks, sections };
 }
 
 // The text of a section of a guide as plain paragraphs: a list gives one paragraph per item, with its number
@@ -83,15 +86,19 @@ export function plainBlocks(blocks) {
 // another site with its full https address.
 const LINK = /\[([^\]]+)\]\(([^)\s]+)\)/g;
 const ANALYZER = 'https://meshcore-analyzer.eu/';
+function addressOf(target, lang) {
+  if (target.startsWith(`${ANALYZER}#`)) return `analyzer:${target.slice(ANALYZER.length)}`;
+  if (target.startsWith('/') && !target.startsWith('//')) {
+    const [page, anchor] = target.split('#');
+    return `info:${localize(page, lang)}${anchor ? `#${anchor}` : ''}`;
+  }
+  return target.startsWith('https://') ? target : null;
+}
 export function linksOf(blocks, lang, { inText = false } = {}) {
   const links = new Map();
   for (const [, text, target] of blocks.join('\n').matchAll(LINK)) {
-    let to = null;
-    if (target.startsWith(`${ANALYZER}#`)) to = `analyzer:${target.slice(ANALYZER.length)}`;
-    else if (target.startsWith('/') && !target.startsWith('//')) {
-      const [page, anchor] = target.split('#');
-      to = `info:${localize(page, lang)}${anchor ? `#${anchor}` : ''}`;
-    } else if (inText && target.startsWith('https://')) to = target;
+    let to = addressOf(target, lang);
+    if (!inText && to === target) to = null;
     const label = plain(text);
     if (to && label && !links.has(to)) links.set(to, { label: inText ? label : label[0].toLocaleUpperCase(lang) + label.slice(1), to });
   }
@@ -168,6 +175,11 @@ export function helpFile(lang) {
   const guide = read(contentFile('en', help.start.path));
   const ownFile = lang === 'en' ? null : contentFile(lang, help.start.path);
   const ownGuide = ownFile ? read(ownFile) : null;
+  // A part of the guide as blocks, in the language it is written in.
+  const asBlocks = (blocks, own, where) => {
+    const l = own ? lang : 'en';
+    return blocksOf(blocks, { lang: l, address: (target) => addressOf(target, l), where: `${help.start.path} (${l}), ${where}` });
+  };
   const steps = help.start.steps.map((s) => {
     if (!guide.sections.has(s.id)) throw new Error(`help: the getting started guide has no heading {#${s.id}}`);
     const mine = ownGuide?.sections.get(s.id);
@@ -176,12 +188,21 @@ export function helpFile(lang) {
       id: s.id,
       title: section.q,
       text: plainBlocks(section.blocks),
+      blocks: asBlocks(section.blocks, mine, s.id),
       lang: mine ? lang : 'en',
       url: urlOf(`${help.start.path}#${s.id}`, lang),
       links: linksOf(section.blocks, mine ? lang : 'en', { inText: true }),
       ...(s.tool ? { tool: s.tool } : {}),
     };
   });
+  const ids = [...guide.sections.keys()];
+  const last = ids.indexOf(help.start.steps.at(-1).id);
+  const after = ids.slice(last + 1).map((id) => {
+    const mine = ownGuide?.sections.get(id);
+    const section = mine || guide.sections.get(id);
+    return { id, title: section.q, blocks: asBlocks(section.blocks, mine, id), lang: mine ? lang : 'en' };
+  });
+  const intro = { blocks: asBlocks((ownGuide || guide).intro, ownGuide, 'its opening'), lang: ownGuide ? lang : 'en' };
   const top = help.questions.filter((q) => q.top).sort((a, b) => a.top - b.top).map((q) => q.id);
-  return { v: 1, lang, subjects, top, start: { url: urlOf(help.start.path, lang), steps }, questions };
+  return { v: 1, lang, subjects, top, start: { url: urlOf(help.start.path, lang), intro, steps, after }, questions };
 }

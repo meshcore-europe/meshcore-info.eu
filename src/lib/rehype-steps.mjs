@@ -4,7 +4,7 @@
 // "Done" button. Without JavaScript every step is open and the page reads from top to bottom; web/js/steps.js
 // opens one step at a time and keeps the ticks.
 // The tools run on the MeshCore Analyzer, on its live data. from=info in the address brings the visitor back to
-// the step here (#done-<step>). Runs after rehypeHeadingAnchors, which adds the "#" link to the heading.
+// the step here (#done-<step>), and lang says in which language they read this page. Runs after rehypeHeadingAnchors, which adds the "#" link to the heading.
 import { contentFile, loadData, t } from './site.mjs';
 
 const PAGE = /(?:^|[\\/])content[\\/]([a-z]{2})[\\/]get-started\.md$/;
@@ -22,7 +22,7 @@ const isEl = (node, name) => node.type === 'element' && node.tagName === name;
 
 function toolButton(lang, tool) {
   return el('p', { className: ['step-tool'] }, [
-    el('a', { className: ['btn', 'btn-primary'], href: `https://meshcore-analyzer.eu/#help?tool=${tool.page}&from=info` }, [text(t(lang, tool.label))]),
+    el('a', { className: ['btn', 'btn-primary'], href: `https://meshcore-analyzer.eu/#help?tool=${tool.page}&from=info&lang=${lang}` }, [text(t(lang, tool.label))]),
   ]);
 }
 

@@ -12,6 +12,7 @@ import { readFileSync } from 'node:fs';
 import { parse as parseYaml } from 'yaml';
 import { ROOT, contentFile, t, loadData } from './site.mjs';
 import { SHORT_ORIGIN } from './short-links.mjs';
+import { presetRows, presetsChecked } from './help-blocks.mjs';
 import { gainDiagram } from './gain-diagram.mjs';
 import { forgedPath, dcGate, copies } from './resilient-diagrams.mjs';
 
@@ -95,8 +96,8 @@ export function coverageTable(lang) {
 export function presetsTable(lang) {
   const T = (k) => esc(t(lang, `presets_${k}`));
   // The presets an area uses; the others (other: true) are on Recommended settings only.
-  const rows = loadData('presets').filter((p) => !p.other).map((p) => `<tr><th scope="row">${esc(p.name)}</th><td class="num">${esc(p.frequency)}</td><td class="num">${esc(p.bandwidth)}</td><td class="num">${p.spreading_factor}</td><td class="num">${p.coding_rate}</td></tr>`).join('');
-  const checked = loadData('presets').map((p) => p.last_checked).sort().at(-1);
+  const rows = presetRows().map(([name, ...values]) => `<tr><th scope="row">${esc(name)}</th>${values.map((v) => `<td class="num">${esc(v)}</td>`).join('')}</tr>`).join('');
+  const checked = presetsChecked();
   return `<div class="table-wrap" tabindex="0" role="region" aria-label="${T('caption')}"><table class="presets"><caption>${T('caption')}</caption>` +
     `<thead><tr><th scope="col">${T('name')}</th><th scope="col">${T('frequency')}</th><th scope="col">${T('bandwidth')}</th><th scope="col">${T('sf')}</th><th scope="col">${T('cr')}</th></tr></thead>` +
     `<tbody>${rows}</tbody></table></div><p class="meta">${T('source')} <time datetime="${checked}">${checked}</time>.</p>`;
