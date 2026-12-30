@@ -6,91 +6,86 @@ eyebrow: 6 koraka · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '63690798'
-  seeded: '2026-12-29'
+  source_hash: '19ed8c4b'
+  seeded: '2026-12-30'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '78cd72a2', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '7cf73f06', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['eadb6927', '829dd900', '73a89ebb', '3698e49e', 'd85f8b39', '6efe7cd2', '626da1bd', '9dfff64d']
+  blocks: ['d26a4ebe', '84202c3f', 'f1d7855f', 'd68ded87', '36611a44', '53e81044', 'ca3511a4', '9b05aa4b', '1168f00e', '26d52ee1', 'c1f4fe16', 'c40e5874', 'de50125c', 'e2df71d7', 'a58c668a', 'abd42710', '62ee9683', '5549f4c0', '64499853', '4345c646', '5cdc20cf', '105ef257', '53ddaf3c', '4e6e21c7', '590f6182', '1a854187', '028862f2', '3447194c', 'f25b16fa', 'ccaf25ad']
 ---
 
-Ovi koraci prate firmware MeshCore 1.19.0. Nazivi izbornika u aplikaciji mogu se malo razlikovati među verzijama.
+Ovi su koraci pisani za MeshCore firmware 1.19.0. U tvojoj verziji aplikacije izbornici se mogu zvati malo drukčije.
 
 Ove se riječi vraćaju u svakom koraku:
 
-- **Pločica** je mali LoRa radio koji kupiš. LoRa prenosi kratke poruke daleko uz malo energije.
-- **Firmware** je softver na pločici. **Flashati** znači instalirati ga na nju.
-- **Čvor** je pločica na kojoj radi MeshCore. Tvoj postaje **companion**: čvor s kojeg pišeš.
+- **Pločica** je mali LoRa uređaj koji kupiš. LoRa je radijska tehnika koja šalje kratke poruke na veliku udaljenost i troši malo energije.
+- **Firmware** je softver koji radi na pločici. Kad ga staviš na nju, to se zove **flashati**.
+- **Čvor** je pločica sa sustavom MeshCore. Čvor s kojeg šalješ svoje poruke zove se **companion**.
 - **Repetitor** je čvor koji prosljeđuje poruke drugih.
 
 ## 1. Odaberi pločicu {#device}
 
-Na [stranici uređaja](/devices/) odaberi pločicu uz koju piše companion. Upariš je s mobitelom ili prijenosnikom preko veze Bluetooth ili USB. Neke pločice imaju vlastiti zaslon i tipkovnicu i rade bez mobitela.
+Na [stranici uređaja](/devices/) uz svaku pločicu piše čemu služi. Odaberi onu uz koju piše companion. Upariš je s mobitelom ili prijenosnikom preko veze Bluetooth ili USB. Ima i pločica s vlastitim zaslonom i tipkovnicom, a za njih ti ne treba mobitel.
 
-Uzmi verziju za 868 MHz. Antena iz kutije je dovoljna.
+Uzmi verziju za 868 MHz. S antenom iz kutije možeš slobodno početi.
 
-Na tvojoj pločici sada radi Meshtastic? MeshCore ga zamjenjuje, a ta 2 ne mogu razgovarati jedan s drugim.
+Na pločici ti je sada Meshtastic? Onda ga zamijeni sustavom MeshCore. Nakon toga više ne možeš razgovarati s Meshtastic čvorovima.
 
 {{< callout type="warning" >}}
-Spoji antenu prije nego što uključiš radio. LoRa radio koji odašilje bez antene
-može oštetiti vlastiti čip.
+Uvijek najprije spoji antenu, a tek onda uključi pločicu. Kad LoRa radio odašilje bez antene, čip se može pokvariti.
 {{< /callout >}}
 
 ## 2. Instaliraj MeshCore na nju {#flash}
 
-1. Spoji pločicu na računalo podatkovnim USB kabelom. Neki kabeli samo pune i tada računalo ne vidi pločicu.
+1. Spoji pločicu na računalo USB kabelom. Ako računalo ne vidi pločicu, probaj drugi kabel. Neki kabeli mogu samo puniti.
 2. Otvori [flasher](/firmware/flasher/) u pregledniku Chrome, Edge ili Opera.
-3. Odaberi svoju pločicu i **Companion, Bluetooth** kao ulogu. Odaberi **Companion, USB** ako ćeš je koristiti samo s kabelom.
-4. Za novu pločicu odaberi **Nova instalacija** i pritisni **Poveži i flashaj**. Kod nekih pločica umjesto toga kopiraš datoteku na pločicu; flasher pokazuje kako.
+3. Odaberi svoju pločicu, a zatim ulogu **Companion, Bluetooth**. Ako ćeš je koristiti samo s kabelom, odaberi **Companion, USB**.
+4. Za novu pločicu odaberi **Nova instalacija** i pritisni **Poveži i flashaj**. Kod nekih pločica ti kopiraš datoteku na pločicu. Flasher ti tada pokaže kako se to radi.
 
-Odaberi **Ažuriranje** kad kasnije instaliraš noviju verziju. Zadržava tvoje kontakte i tvoj ključ, po kojem drugi prepoznaju tvoj čvor. Nova instalacija briše oboje.
+Ako poslije želiš noviju verziju, odaberi **Ažuriranje**. Tako ti ostaju kontakti, a i ključ po kojem drugi prepoznaju tvoj čvor. S novom instalacijom gubiš oboje.
 
-Stane na pola? Pogledaj [web flasher ne radi](/support/flasher/).
+Ako ne uspije, pogledaj [web flasher ne radi](/support/flasher/).
 
 ## 3. Instaliraj aplikaciju {#app}
 
-Službena aplikacija MeshCore radi na sustavima Android, iOS, Windows, macOS i Linux. [MeshCore aplikacije](/apps/) ima poveznice na svaku verziju i kaže koliko košta. Na računalu možeš koristiti i [app.meshcore.nz](https://app.meshcore.nz) u pregledniku Chrome ili Edge, s USB kabelom.
+Službena aplikacija MeshCore postoji za Android, iOS, Windows, macOS i Linux. Na stranici [MeshCore aplikacije](/apps/) su sve verzije i njihove cijene. Na računalu ne moraš ništa instalirati: otvori [app.meshcore.nz](https://app.meshcore.nz) u pregledniku Chrome ili Edge i spoji čvor USB kabelom.
 
-Sviđa nam se i [KiekR](https://kiekr.app/), aplikacija za poruke za mobitel koja također kartira pokrivenost. U beta je fazi. Sljedeći koraci prate službenu aplikaciju.
+Sviđa nam se i [KiekR](https://kiekr.app/). U toj aplikaciji šalješ poruke i na karti vidiš gdje imaš pokrivenost. KiekR je još u beta fazi i samo za mobitel. Sljedeći koraci govore o službenoj aplikaciji.
 
 ## 4. Upari svoj čvor {#pair}
 
-Uključi čvor, otvori aplikaciju i poveži se s njim preko Bluetooth veze. Kad
-aplikacija zatraži PIN:
+Uključi čvor, otvori aplikaciju i poveži se preko Bluetooth veze. Ako aplikacija zatraži PIN, naći ćeš ga na zaslonu čvora. Ako čvor nema zaslon, PIN je `123456`.
 
-- čvor **sa** zaslonom prikazuje PIN, pa upiši taj broj;
-- čvor **bez** zaslona koristi `123456`.
+Zatim daj čvoru ime. Svi na mreži vide to ime, pa je bolje da ne koristiš puno ime ni adresu.
 
-Zatim daj ime svom čvoru. Vide ga svi na mreži, pa izostavi puno ime i adresu, osim ako ih želiš podijeliti.
+## 5. Postavi svoj preset i regiju {#preset}
 
-## 5. Postavi preset i regiju svog područja {#preset}
-
-**Preset je obavezan.** Postavlja frekvenciju i još 3 radijske vrijednosti. S vrijednostima drukčijima od čvorova oko tebe ne čuješ ništa. U radijskim postavkama aplikacije odaberi preset koji koristi tvoje područje:
+Tvoj radio mora imati iste vrijednosti kao čvorovi oko tebe, inače ne čuješ ništa. Tome služe **preseti**: 1 odabir postavi sve vrijednosti kako treba. U radijskim postavkama aplikacije odaberi preset koji se koristi u tvojoj blizini.
 
 {{< presets >}}
 
-Tvoje zemlje nema na popisu? Tada koristi **EU/UK (Narrow)**. Tvog preseta nema u aplikaciji? Ručno upiši njegove vrijednosti.
+Ako tvoje zemlje nema na popisu, odaberi **EU/UK (Narrow)**. Ako tvog preseta nema u aplikaciji, vrijednosti možeš upisati i ručno.
 
-**Postavi regiju ako je tvoje područje koristi.** Regija je kratka oznaka područja kojem je poruka namijenjena, primjerice `nl` za Nizozemsku. Novi companion nema nijednu, a u nekim područjima repetitori odbacuju poruku bez regije. Tada čitaš druge, ali tvoje poruke ne prolaze.
+U nekim područjima treba ti i **regija**. To je kratka oznaka područja do kojeg tvoja poruka treba stići, primjerice `nl` za Nizozemsku. Novi companion je još nema. Tada možeš čitati što drugi pišu, ali repetitori koji gledaju regiju ne prosljeđuju tvoje poruke.
 
-1. Potraži svoje područje u [preporučenim postavkama](/guides/settings/) ili pitaj svoju [lokalnu grupu](/community/) koju oznaku koristiti.
-2. Upiši je kao zadanu regiju, u eksperimentalnim postavkama aplikacije.
+1. Potraži svoje područje u [preporučenim postavkama](/guides/settings/) ili pitaj svoju [lokalnu grupu](/community/) koja ti oznaka treba.
+2. Upiši tu oznaku u aplikaciji kao zadanu regiju. Polje je u eksperimentalnim postavkama.
 
-Tvoje područje ne koristi regije? Ostavi polje prazno.
+Ako se u tvojoj blizini ne koriste regije, ostavi polje prazno.
 
 ## 6. Javi se {#hello}
 
-1. **Predstavi se.** Pritisni gumb za advert u aplikaciji i odaberi *flood*. *Advert* je kratka poruka s imenom tvog čvora. Repetitori prosljeđuju flood advert kako bi te mogli dodati i ljudi koji su dalje.
-2. **Piši na kanalu Public.** Taj je kanal već u aplikaciji i za njega ne trebaš kontakte. Svatko tko primi tvoju poruku može je pročitati.
-3. **Daj vremena popisu kontakata.** Netko se ondje pojavi kad njegov advert stigne do tebe. Repetitori prema zadanim postavkama šalju flood advert svakih 47 sati, pa je prazan popis prvog dana normalan.
-4. **Dodaj nekoga ručno.** Ne moraš čekati advert: aplikacijom skeniraj QR kod njegova čvora. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) prikazuje ga na stranici svakog čvora koji je čuo.
-5. **Pošalji privatnu poruku.** Otvori kontakt i piši. I druga osoba mora imati tebe među kontaktima.
-6. **Dodaj kanal.** Dodirni 3 točkice gore desno u aplikaciji, odaberi *Add Channel* pa *Join a Hashtag Channel* i upiši naziv. Za isprobavanje koristi `#test`. Tvoja [lokalna grupa](/community/) zna koji su kanali aktivni u tvojoj blizini, primjerice `#nl`.
+1. **Javi da si tu.** Pritisni gumb za advert u aplikaciji i odaberi *flood*. *Advert* je kratka poruka s imenom tvog čvora. Repetitori ga prosljeđuju, kako bi te mogli dodati i ljudi koji su dalje.
+2. **Napiši nešto na kanalu Public.** Taj je kanal već u tvojoj aplikaciji. Za njega ne trebaš kontakte, a svatko tko primi tvoju poruku može je pročitati.
+3. **Daj popisu kontakata malo vremena.** Nekoga vidiš tek kad primiš advert s njegova čvora. Repetitori ga prema zadanim postavkama šalju svakih 47 sati, pa prvog dana popis još može biti prazan.
+4. **Dodaj nekoga ručno.** Može i bez adverta: aplikacijom skeniraj QR kod čvora. Na [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) ga nađeš na stranici svakog čvora koji se ondje čuo.
+5. **Pošalji privatnu poruku.** Otvori kontakt i upiši poruku. I druga osoba mora imati tebe među kontaktima.
+6. **Dodaj kanal.** Dodirni 3 točkice gore desno, odaberi *Add Channel* pa *Join a Hashtag Channel* i upiši naziv. Za test koristi `#test`. Tvoja [lokalna grupa](/community/) zna koji kanali postoje u tvojoj blizini, primjerice `#nl`.
 
-Želiš upoznati ostale uživo? Pogledaj [susrete](/meetings/) u svojoj blizini.
+Želiš upoznati ostale i uživo? Pogledaj ima li [susret](/meetings/) u tvojoj blizini.
 
 ## Kad nešto ne radi {#troubleshooting}
 
-- **Aplikacija ne nalazi tvoj čvor ili uparivanje ne uspijeva.** Na pločici je možda USB verzija. Pogledaj [Bluetooth i uparivanje](/support/bluetooth/).
-- **Popis kontakata prazan je i nakon 2 dana.** Pogledaj [nema čvorova ni kontakata](/support/no-nodes/).
-- **Čitaš druge, a nitko ne odgovara.** Najprije provjeri svoju regiju. Pogledaj [poruke ne stižu](/support/messages/#reach).
-- **Nešto drugo.** [Pomoć](/support/) ima stranicu za svaki problem, a tvoja [lokalna grupa](/community/) poznaje mrežu oko tebe.
+- **Aplikacija ne nalazi tvoj čvor ili uparivanje ne uspijeva.** Možda je na pločici USB verzija. Čitaj dalje na stranici [Bluetooth i uparivanje](/support/bluetooth/).
+- **Popis kontakata prazan je i nakon 2 dana.** Čitaj dalje na stranici [nema čvorova ni kontakata](/support/no-nodes/).
+- **Čitaš druge, ali nitko ne odgovara.** Najprije provjeri je li ti regija točna. Čitaj dalje na stranici [poruke ne stižu](/support/messages/#reach).
+- **Nešto drugo.** U odjeljku [Pomoć](/support/) ima stranica za svaki problem, a tvoja [lokalna grupa](/community/) poznaje mrežu oko tebe.

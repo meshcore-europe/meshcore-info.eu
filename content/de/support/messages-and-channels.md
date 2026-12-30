@@ -22,7 +22,7 @@ Hörst du nichts, prüfe zuerst das Preset: Frequenz, Bandbreite, Spreading Fact
 
 Hört dich niemand, dann stimmt dein Preset: Mit dem falschen würdest du die anderen nicht lesen. Prüfe zuerst deine Region. Ein neuer Companion hat keine, und wo Repeater eine Nachricht ohne Region verwerfen, endet deine dort. Stelle die Region deines Gebiets ein. Hilft das nicht, dann erreicht ein Repeater dich und du ihn nicht. Geh höher oder nach draußen, und prüfe, ob die Antenne festgeschraubt ist.
 
-Sende zum Testen eine Nachricht im Kanal `#test`. Fehlt er noch in deiner App, tipp oben rechts auf die 3 Punkte, wähle *Add Channel* und dann *Join a Hashtag Channel* und gib `#test` ein. Suche deine Nachricht dann unter [Kanäle](https://meshcore-analyzer.eu/#channels) auf meshcore-analyzer.eu. Dort siehst du, wie viele Observer sie gehört haben und welche Repeater sie weitergegeben haben. Ein Observer ist ein Knoten, der über MQTT weiterleitet, was er hört. Eine Nachricht, die nach 2 Minuten nicht dort steht, hat keinen Observer erreicht.
+Sende zum Testen eine Nachricht im Kanal `#test`. Fehlt er noch in deiner App, tipp oben rechts auf die 3 Punkte, wähle *Kanal hinzufügen* und dann *Einem Hashtag-Kanal beitreten* und gib `#test` ein. Suche deine Nachricht dann unter [Kanäle](https://meshcore-analyzer.eu/#channels) auf meshcore-analyzer.eu. Dort siehst du, wie viele Observer sie gehört haben und welche Repeater sie weitergegeben haben. Ein Observer ist ein Knoten, der über MQTT weiterleitet, was er hört. Eine Nachricht, die nach 2 Minuten nicht dort steht, hat keinen Observer erreicht.
 
 Mehr dazu: [deine Nachricht kommt nicht raus](/support/messages/#reach) und [keine Knoten oder Kontakte zu sehen](/support/no-nodes/).
 
@@ -70,7 +70,7 @@ Mehr dazu: [Kanäle finden](/guides/channels/).
 
 ## Wie lege ich einen Kanal oder einen privaten Kanal an, und wie trete ich bei? {#make-channel}
 
-Ein Kanal ist ein Name und ein Schlüssel. Bei einem Hashtag-Kanal ergibt sich der Schlüssel aus dem Namen. Anlegen und beitreten geht deshalb gleich: Tipp in der App oben rechts auf die 3 Punkte, wähle *Add Channel* und dann *Join a Hashtag Channel* und gib den Namen ein. Jeder, der den Namen kennt oder errät, liest mit.
+Ein Kanal ist ein Name und ein Schlüssel. Bei einem Hashtag-Kanal ergibt sich der Schlüssel aus dem Namen. Anlegen und beitreten geht deshalb gleich: Tipp in der App oben rechts auf die 3 Punkte, wähle *Kanal hinzufügen* und dann *Einem Hashtag-Kanal beitreten* und gib den Namen ein. Jeder, der den Namen kennt oder errät, liest mit.
 
 Ein privater Kanal bekommt einen zufälligen Schlüssel. Öffne die Kanäle in der App, füge einen hinzu und wähle einen privaten Kanal. Die App erzeugt den Schlüssel und zeigt einen QR-Code mit dem Namen und dem Schlüssel. Zeig diesen Code den Leuten, die du dabeihaben willst, oder schick den Schlüssel als private Nachricht über das Mesh. Poste ihn nie in einem Kanal oder einem Gruppenchat. Wer den Schlüssel hat, kann lesen, schreiben und den Schlüssel weitergeben, und du kannst ihn nicht zurücknehmen.
 

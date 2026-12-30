@@ -5,124 +5,130 @@ description: "Put MeshCore on your radio from your browser, pair the app, set th
 eyebrow: "6 steps · MeshCore 1.19.0"
 ---
 
-These steps follow MeshCore firmware 1.19.0. Menu names in the app can differ a
-little between versions.
+These steps are written for MeshCore firmware 1.19.0. In your version of the
+app, the menus may have slightly different names.
 
 These words come back in every step:
 
-- A **board** is the small LoRa radio you buy. LoRa carries short messages over
-  a long distance with little power.
-- **Firmware** is the software on the board. **Flashing** is putting it there.
-- A **node** is a board that runs MeshCore. Yours becomes a **companion**: the
-  node you message from.
+- A **board** is the small LoRa device you buy. LoRa is a radio technique that
+  sends short messages over a long distance and uses little power.
+- **Firmware** is the software that runs on the board. Putting it there is
+  called **flashing**.
+- A **node** is a board with MeshCore on it. The node you send your own messages
+  with is called a **companion**.
 - A **repeater** is a node that passes on messages from others.
 
 ## 1. Choose a board {#device}
 
-Pick a board on the [devices page](/devices/) that lists companion. You pair it
-with your phone or laptop over Bluetooth or USB. Some boards have their own
-screen and keyboard, and work without a phone.
+The [devices page](/devices/) says for each board what it is suited for. Pick
+one that lists companion. You pair it with your phone or laptop over Bluetooth
+or USB. There are also boards with their own screen and keyboard, and with those
+you need no phone.
 
-Get the 868 MHz version. The antenna in the box does the job.
+Get the version for 868 MHz. The antenna in the box is fine to start with.
 
-Does your board run Meshtastic now? MeshCore replaces it, and the 2 cannot talk
-to each other.
+Is Meshtastic on your board now? Then you replace it with MeshCore. After that
+you can no longer talk to Meshtastic nodes.
 
 {{< callout type="warning" >}}
-Attach the antenna before you switch the radio on. A LoRa radio that
-transmits without an antenna can damage its own chip.
+Always attach the antenna first, and only then switch the board on. When a LoRa
+radio transmits without an antenna, its chip can break.
 {{< /callout >}}
 
 ## 2. Put MeshCore on it {#flash}
 
-1. Connect the board to your computer with a USB data cable. Some cables only
-   charge, and then the computer does not see the board.
+1. Connect the board to your computer with a USB cable. If your computer does
+   not see the board, try another cable. Some cables can only charge.
 2. Open the [flasher](/firmware/flasher/) in Chrome, Edge or Opera.
-3. Pick your board, and **Companion, Bluetooth** as its role. Pick
-   **Companion, USB** if you will only use it with a cable.
-4. Choose **Fresh install** for a new board and press **Connect and flash**.
-   For some boards you copy a file onto the board instead; the flasher shows how.
+3. Pick your board and then the role **Companion, Bluetooth**. If you will only
+   use it with a cable, pick **Companion, USB**.
+4. For a new board, choose **Fresh install** and press **Connect and flash**.
+   For some boards you copy a file onto the board yourself. The flasher then
+   shows you how.
 
-Choose **Update** when you install a newer version later. It keeps your
-contacts and your key, which is how others recognise your node. A fresh install
-wipes both.
+If you want a newer version later, choose **Update**. You then keep your
+contacts, and also the key by which others recognise your node. With a fresh
+install you lose both.
 
-Does it stop halfway? See
+If it does not work, see
 [the web flasher does not work](/support/flasher/).
 
 ## 3. Install the app {#app}
 
 The official MeshCore app runs on Android, iOS, Windows, macOS and Linux.
-[MeshCore apps](/apps/) links to every version and says what it costs. On a
-computer you can also use [app.meshcore.nz](https://app.meshcore.nz) in Chrome
-or Edge, over a USB cable.
+[MeshCore apps](/apps/) lists every version and what it costs. On a computer you
+do not have to install anything: open
+[app.meshcore.nz](https://app.meshcore.nz) in Chrome or Edge and connect your
+node with a USB cable.
 
-We also like [KiekR](https://kiekr.app/), a phone app for messaging that maps
-coverage too. It is in beta. The next steps follow the official app.
+We also like [KiekR](https://kiekr.app/). With that app you send messages and
+see on a map where you have coverage. KiekR is still in beta and only for your
+phone. The next steps are about the official app.
 
 ## 4. Pair your node {#pair}
 
-Switch your node on, open the app and connect to it over Bluetooth. When
-asked for a PIN:
+Switch your node on, open the app and connect over Bluetooth. If the app asks
+for a PIN, you find it on the screen of your node. If your node has no screen,
+the PIN is `123456`.
 
-- a node **with** a screen shows a PIN; type that one;
-- a node **without** a screen uses `123456`.
+Then give your node a name. Everyone on the mesh sees that name, so it is better
+not to use your full name or your address.
 
-Then give your node a name. Everyone on the mesh can see it, so leave out your
-full name and address unless you want to share them.
+## 5. Set your preset and region {#preset}
 
-## 5. Set your area's preset and region {#preset}
-
-**The preset is a must.** It sets the frequency and 3 other radio values. With
-other values than the nodes around you, you hear nothing. In the app's radio
-settings, pick the preset your area uses:
+Your radio has to use the same values as the nodes around you, or you hear
+nothing. That is what **presets** are for: 1 choice sets all the values right.
+In the app's radio settings, pick the preset that people near you use.
 
 {{< presets >}}
 
-Is your country not listed? Then use **EU/UK (Narrow)**. Is your preset not in
-the app? Type its values by hand.
+If your country is not listed, pick **EU/UK (Narrow)**. If your preset is
+missing in the app, you can also type the values yourself.
 
-**Set the region if your area uses one.** A region is a short code for the area
-a message is meant for, such as `nl` for the Netherlands. A new companion has
-none, and in some areas repeaters drop a message without one. You then read
-the others, while your own messages do not get through.
+In some areas you need a **region** too. That is a short code for the area your
+message should go to, such as `nl` for the Netherlands. A new companion has
+none yet. You can then read what others write, but repeaters that look at the
+region do not pass your messages on.
 
 1. Look up your area in the [recommended settings](/guides/settings/), or ask
-   your [local group](/community/) which code to use.
-2. Enter it as the default region, in the app's experimental settings.
+   your [local group](/community/) which code you need.
+2. Enter that code in the app as the default region. The field is in the
+   experimental settings.
 
-Does your area use no regions? Leave it empty.
+If people near you use no regions, leave the field empty.
 
 ## 6. Say hello {#hello}
 
-1. **Announce yourself.** Press the advert button in the app and choose
-   *flood*. An *advert* is a short message with the name of your node.
-   Repeaters pass a flood advert on, so people further away can add you.
-2. **Write in Public.** This channel is already in the app, and you need no
-   contacts for it. Everyone who receives your message can read it.
-3. **Give your contact list time.** Someone appears there once their advert
-   reaches you. Repeaters send a flood advert every 47 hours by default, so an
-   empty list on the first day is normal.
-4. **Add someone by hand.** You do not have to wait for an advert: scan the
-   QR code of their node with the app.
-   [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) shows one on the
-   page of every node it has heard.
-5. **Send a private message.** Open a contact and write. You both need the
-   other as a contact.
-6. **Add a channel.** Tap the 3 dots at the top right of the app, choose *Add
-   Channel* and then *Join a Hashtag Channel*, and type the name. Use `#test`
-   to try things out. Your [local group](/community/) knows which channels are
-   active near you, such as `#nl`.
+1. **Let others know you are there.** Press the advert button in the app and
+   choose *flood*. An *advert* is a short message with the name of your node.
+   Repeaters pass it on, so people further away can add you too.
+2. **Write something in Public.** That channel is already in your app. You need
+   no contacts for it, and everyone who receives your message can read it.
+3. **Give your contact list some time.** You only see someone once you have
+   received an advert from their node. Repeaters send one every 47 hours by
+   default, so your list can still be empty on the first day.
+4. **Add someone yourself.** That works without an advert too: scan the QR code
+   of their node with the app. On
+   [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) you find it on
+   the page of every node heard there.
+5. **Send a private message.** Open a contact and type your message. You both
+   need to have each other as a contact.
+6. **Add a channel.** Tap the 3 dots at the top right, choose *Add Channel* and
+   then *Join a Hashtag Channel*, and type the name. For a test, use `#test`.
+   Your [local group](/community/) knows which channels there are near you, such
+   as `#nl`.
 
-Want to meet the others in person? See the [meetings](/meetings/) near you.
+Would you like to meet the others in person? See if there is a
+[meeting](/meetings/) near you.
 
 ## When something does not work {#troubleshooting}
 
-- **The app does not find your node, or pairing fails.** The board may run the
-  USB version. Check [Bluetooth and pairing](/support/bluetooth/).
-- **Your contact list stays empty after 2 days.** Check
+- **The app does not find your node, or pairing fails.** You may have put the
+  USB version on your board. Read on at
+  [Bluetooth and pairing](/support/bluetooth/).
+- **Your contact list is still empty after 2 days.** Read on at
   [no nodes or contacts](/support/no-nodes/).
-- **You read others, and nobody answers.** Your region is the first thing to
-  check. See [messages do not arrive](/support/messages/#reach).
-- **Something else.** [Help](/support/) has a page per problem, and your
+- **You read others, but nobody answers.** First check that your region is
+  right. Read on at [messages do not arrive](/support/messages/#reach).
+- **Something else.** [Help](/support/) has a page for each problem, and your
   [local group](/community/) knows the mesh around you.

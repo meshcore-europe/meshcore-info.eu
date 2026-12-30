@@ -6,91 +6,86 @@ eyebrow: 6 stappen · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '63690798'
-  seeded: '2026-12-29'
+  source_hash: '19ed8c4b'
+  seeded: '2026-12-30'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '78cd72a2', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '7cf73f06', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['eadb6927', '829dd900', '73a89ebb', '3698e49e', 'd85f8b39', '6efe7cd2', '626da1bd', '9dfff64d']
+  blocks: ['d26a4ebe', '84202c3f', 'f1d7855f', 'd68ded87', '36611a44', '53e81044', 'ca3511a4', '9b05aa4b', '1168f00e', '26d52ee1', 'c1f4fe16', 'c40e5874', 'de50125c', 'e2df71d7', 'a58c668a', 'abd42710', '62ee9683', '5549f4c0', '64499853', '4345c646', '5cdc20cf', '105ef257', '53ddaf3c', '4e6e21c7', '590f6182', '1a854187', '028862f2', '3447194c', 'f25b16fa', 'ccaf25ad']
 ---
 
-Deze stappen gaan uit van MeshCore-firmware 1.19.0. Menunamen in de app kunnen per versie iets verschillen.
+Deze stappen zijn geschreven voor MeshCore-firmware 1.19.0. In jouw versie van de app kunnen de menu's net iets anders heten.
 
 Deze woorden kom je bij elke stap tegen:
 
-- Een **board** is de kleine LoRa-radio die je koopt. LoRa brengt korte berichten ver, met weinig stroom.
-- **Firmware** is de software op het board. **Flashen** is die software erop zetten.
-- Een **node** is een board waarop MeshCore draait. Die van jou wordt een **companion**: de node waarmee je berichten stuurt.
+- Een **board** is het kleine LoRa-apparaat dat je koopt. LoRa is een radiotechniek die korte berichten over grote afstand verstuurt en weinig stroom gebruikt.
+- **Firmware** is de software die op het board draait. Die erop zetten heet **flashen**.
+- Een **node** is een board met MeshCore erop. De node waarmee je zelf berichten stuurt, heet een **companion**.
 - Een **repeater** is een node die berichten van anderen doorgeeft.
 
 ## 1. Kies een board {#device}
 
-Kies op de [apparatenpagina](/devices/) een board waar companion bij staat. Je koppelt het via Bluetooth of USB aan je telefoon of laptop. Sommige boards hebben een eigen scherm en toetsenbord, en werken zonder telefoon.
+Op de [apparatenpagina](/devices/) staat per board waar het geschikt voor is. Kies er een waar companion bij staat. Je koppelt het via Bluetooth of USB aan je telefoon of laptop. Er zijn ook boards met een eigen scherm en toetsenbord, en daar heb je geen telefoon bij nodig.
 
-Neem de 868 MHz-versie. De antenne die erbij zit, is goed genoeg.
+Neem de versie voor 868 MHz. Met de antenne die erbij zit kun je gewoon beginnen.
 
-Draait je board nu Meshtastic? MeshCore komt daarvoor in de plaats, en de 2 kunnen niet met elkaar praten.
+Staat er nu Meshtastic op je board? Dan vervang je dat door MeshCore. Met Meshtastic-nodes kun je daarna niet meer praten.
 
 {{< callout type="warning" >}}
-Sluit de antenne aan voordat je de radio aanzet. Een LoRa-radio die zonder
-antenne zendt, kan zijn eigen chip beschadigen.
+Sluit altijd eerst de antenne aan en zet het board dan pas aan. Als een LoRa-radio zonder antenne zendt, kan de chip stukgaan.
 {{< /callout >}}
 
 ## 2. Zet MeshCore erop {#flash}
 
-1. Sluit het board met een USB-datakabel aan op je computer. Met sommige kabels kun je alleen opladen, en dan ziet de computer het board niet.
+1. Sluit het board met een USB-kabel aan op je computer. Ziet je computer het board niet, probeer dan een andere kabel. Met sommige kabels kun je alleen opladen.
 2. Open de [flasher](/firmware/flasher/) in Chrome, Edge of Opera.
-3. Kies je board, en als rol **Companion, Bluetooth**. Gebruik je hem alleen met een kabel, kies dan **Companion, USB**.
-4. Kies bij een nieuw board **Nieuwe installatie** en klik op **Verbind en flash**. Bij sommige boards kopieer je een bestand naar het board. De flasher legt uit hoe.
+3. Kies je board en daarna de rol **Companion, Bluetooth**. Gebruik je het straks alleen met een kabel, kies dan **Companion, USB**.
+4. Kies bij een nieuw board voor **Nieuwe installatie** en klik op **Verbind en flash**. Bij sommige boards kopieer je zelf een bestand naar het board. De flasher laat dan zien hoe dat gaat.
 
-Zet je er later een nieuwere versie op? Kies dan **Update**. Daarmee houd je je contacten en je sleutel, waaraan anderen je node herkennen. Een nieuwe installatie wist die allebei.
+Wil je later een nieuwere versie, kies dan **Update**. Je houdt dan je contacten, en ook de sleutel waaraan anderen je node herkennen. Bij een nieuwe installatie ben je die allebei kwijt.
 
-Stopt het halverwege? Kijk bij [de webflasher werkt niet](/support/flasher/).
+Lukt het niet, kijk dan bij [de webflasher werkt niet](/support/flasher/).
 
 ## 3. Installeer de app {#app}
 
-De officiële MeshCore-app is er voor Android, iOS, Windows, macOS en Linux. Op [MeshCore-apps](/apps/) vind je elke versie en wat die kost. Op een computer kun je ook [app.meshcore.nz](https://app.meshcore.nz) gebruiken, in Chrome of Edge en met een USB-kabel.
+De officiële MeshCore-app is er voor Android, iOS, Windows, macOS en Linux. Bij [MeshCore-apps](/apps/) staan alle versies, en wat ze kosten. Op een computer hoef je niets te installeren: open [app.meshcore.nz](https://app.meshcore.nz) in Chrome of Edge en sluit je node aan met een USB-kabel.
 
-Wij zijn ook fan van [KiekR](https://kiekr.app/), een app voor je telefoon waarmee je berichten stuurt en ook dekking in kaart brengt. KiekR is nog in bèta. De volgende stappen volgen de officiële app.
+Wij zijn ook fan van [KiekR](https://kiekr.app/). Met die app stuur je berichten en zie je op een kaart waar je bereik hebt. KiekR is nog in bèta en alleen voor je telefoon. De stappen hierna gaan uit van de officiële app.
 
 ## 4. Koppel je node {#pair}
 
-Zet je node aan, open de app en maak via Bluetooth verbinding. Vraagt de app
-om een pincode:
+Zet je node aan, open de app en maak verbinding via Bluetooth. Vraagt de app om een pincode, dan staat die op het scherm van je node. Heeft je node geen scherm, dan is het `123456`.
 
-- een node **met** scherm toont een pincode; typ die in;
-- een node **zonder** scherm gebruikt `123456`.
+Geef je node daarna een naam. Iedereen op de mesh ziet die naam, dus gebruik liever niet je volledige naam of je adres.
 
-Geef je node daarna een naam. Iedereen op de mesh kan die zien. Laat je volledige naam en adres dus weg, tenzij je ze wilt delen.
+## 5. Stel je preset en regio in {#preset}
 
-## 5. Stel de preset en regio van je omgeving in {#preset}
-
-**De preset is verplicht.** Die bepaalt de frequentie en 3 andere radiowaarden. Heb je andere waarden dan de nodes om je heen, dan hoor je niets. Kies in de radio-instellingen van de app de preset die je omgeving gebruikt:
+Je radio moet op dezelfde waarden staan als de nodes om je heen, anders hoor je niets. Daar zijn **presets** voor: 1 keuze zet alle waarden goed. Kies in de radio-instellingen van de app de preset die ze bij jou in de buurt gebruiken.
 
 {{< presets >}}
 
-Staat je land er niet bij? Kies dan **EU/UK (Narrow)**. Staat je preset niet in de app? Typ de waarden dan zelf in.
+Staat je land er niet bij, kies dan **EU/UK (Narrow)**. Mist je preset in de app, dan kun je de waarden ook zelf invullen.
 
-**Stel de regio in als je omgeving er een gebruikt.** Een regio is een korte code voor het gebied waarvoor een bericht bedoeld is, zoals `nl` voor Nederland. Een nieuwe companion heeft er geen, en in sommige gebieden geven repeaters een bericht zonder regio niet door. Je leest dan wel wat anderen schrijven, maar jouw berichten komen niet aan.
+In sommige gebieden heb je ook een **regio** nodig. Dat is een korte code voor het gebied waar je bericht naartoe moet, zoals `nl` voor Nederland. Op een nieuwe companion staat er nog geen. Je kunt dan wel lezen wat anderen schrijven, maar repeaters die op de regio letten geven jouw berichten niet door.
 
-1. Zoek je omgeving op bij de [aanbevolen instellingen](/guides/settings/), of vraag je [lokale groep](/community/) welke code je nodig hebt.
-2. Vul die in als standaardregio, bij de experimentele instellingen van de app.
+1. Zoek je gebied op bij de [aanbevolen instellingen](/guides/settings/), of vraag je [lokale groep](/community/) welke code je nodig hebt.
+2. Vul die code in de app in als standaardregio. Dat veld staat bij de experimentele instellingen.
 
-Gebruikt je omgeving geen regio's? Laat het veld dan leeg.
+Gebruiken ze bij jou geen regio's, laat het veld dan leeg.
 
 ## 6. Zeg hallo {#hello}
 
-1. **Laat weten dat je er bent.** Druk in de app op de advertknop en kies *flood*. Een *advert* is een kort bericht met de naam van je node. Repeaters geven een flood-advert door, zodat ook mensen verder weg je kunnen toevoegen.
-2. **Schrijf in Public.** Dit kanaal staat al in de app, en je hebt er geen contacten voor nodig. Iedereen die je bericht ontvangt, kan het lezen.
-3. **Geef je contactenlijst de tijd.** Iemand verschijnt erin zodra je een advert van diegene ontvangt. Repeaters sturen standaard elke 47 uur een flood-advert. Een lege lijst op de eerste dag is dus normaal.
-4. **Voeg iemand met de hand toe.** Je hoeft niet op een advert te wachten: scan de QR-code van de node met de app. Op [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) staat er een op de pagina van elke node die daar gehoord is.
-5. **Stuur een privébericht.** Open een contact en schrijf. De ander moet jou ook als contact hebben.
-6. **Voeg een kanaal toe.** Tik rechtsboven in de app op de 3 puntjes, kies *Add Channel* en daarna *Join a Hashtag Channel*, en typ de naam. Wil je iets uitproberen, gebruik dan `#test`. Je [lokale groep](/community/) weet welke kanalen bij jou in de buurt actief zijn, zoals `#nl`.
+1. **Laat weten dat je er bent.** Druk in de app op de advertknop en kies *flood*. Een *advert* is een kort bericht met de naam van je node. Repeaters geven het door, zodat ook mensen verder weg je kunnen toevoegen.
+2. **Schrijf iets in Public.** Dat kanaal staat al in je app. Je hebt er geen contacten voor nodig, en iedereen die je bericht ontvangt kan het lezen.
+3. **Wacht even op je contactenlijst.** Je ziet iemand pas als je een advert van die node hebt ontvangen. Repeaters sturen er standaard elke 47 uur een, dus de eerste dag kan je lijst nog leeg zijn.
+4. **Voeg zelf iemand toe.** Dat kan ook zonder advert: scan met de app de QR-code van de node. Op [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) staat die op de pagina van elke node die daar gehoord is.
+5. **Stuur een privébericht.** Open een contact en typ je bericht. De ander moet jou ook als contact hebben.
+6. **Voeg een kanaal toe.** Tik rechtsboven op de 3 puntjes, kies *Kanaal toevoegen* en dan *Deelnemen aan een hashtag-kanaal*, en typ de naam. Voor een test gebruik je `#test`. Je [lokale groep](/community/) weet welke kanalen er bij jou in de buurt zijn, zoals `#nl`.
 
-Wil je de anderen in het echt ontmoeten? Bekijk de [bijeenkomsten](/meetings/) bij jou in de buurt.
+Wil je de anderen ook eens in het echt ontmoeten? Kijk dan of er een [bijeenkomst](/meetings/) bij jou in de buurt is.
 
 ## Als iets niet werkt {#troubleshooting}
 
-- **De app vindt je node niet, of koppelen lukt niet.** Misschien staat de USB-versie op je board. Kijk bij [Bluetooth en koppelen](/support/bluetooth/).
-- **Je contactenlijst is na 2 dagen nog leeg.** Kijk bij [geen nodes of contacten](/support/no-nodes/).
-- **Je leest anderen, maar niemand antwoordt.** Controleer eerst je regio. Kijk bij [berichten komen niet aan](/support/messages/#reach).
-- **Iets anders.** Bij [Hulp](/support/) staat een pagina per probleem, en je [lokale groep](/community/) kent de mesh bij jou in de buurt.
+- **De app vindt je node niet, of koppelen lukt niet.** Misschien heb je de USB-versie op je board gezet. Lees verder bij [Bluetooth en koppelen](/support/bluetooth/).
+- **Je contactenlijst is na 2 dagen nog leeg.** Lees verder bij [geen nodes of contacten](/support/no-nodes/).
+- **Je leest anderen, maar niemand antwoordt.** Kijk eerst of je regio klopt. Lees verder bij [berichten komen niet aan](/support/messages/#reach).
+- **Iets anders.** Bij [Hulp](/support/) vind je per probleem een pagina, en je [lokale groep](/community/) kent de mesh bij jou in de buurt.

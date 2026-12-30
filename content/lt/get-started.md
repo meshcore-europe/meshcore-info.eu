@@ -6,89 +6,86 @@ eyebrow: 6 žingsniai · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '63690798'
-  seeded: '2026-12-29'
+  source_hash: '19ed8c4b'
+  seeded: '2026-12-30'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '78cd72a2', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '7cf73f06', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['eadb6927', '829dd900', '73a89ebb', '3698e49e', 'd85f8b39', '6efe7cd2', '626da1bd', '9dfff64d']
+  blocks: ['d26a4ebe', '84202c3f', 'f1d7855f', 'd68ded87', '36611a44', '53e81044', 'ca3511a4', '9b05aa4b', '1168f00e', '26d52ee1', 'c1f4fe16', 'c40e5874', 'de50125c', 'e2df71d7', 'a58c668a', 'abd42710', '62ee9683', '5549f4c0', '64499853', '4345c646', '5cdc20cf', '105ef257', '53ddaf3c', '4e6e21c7', '590f6182', '1a854187', '028862f2', '3447194c', 'f25b16fa', 'ccaf25ad']
 ---
 
-Šie žingsniai atitinka MeshCore programinę įrangą 1.19.0. Meniu pavadinimai programėlėje skirtingose versijose gali šiek tiek skirtis.
+Šie žingsniai parašyti MeshCore programinei įrangai 1.19.0. Tavo programėlės versijoje meniu gali vadintis truputį kitaip.
 
 Šie žodžiai kartojasi kiekviename žingsnyje:
 
-- **Plokštė** yra mažas LoRa radijas, kurį nusiperki. LoRa perduoda trumpas žinutes toli, naudodama mažai energijos.
-- **Programinė įranga** yra plokštės programa. **Įrašyti** (flash) reiškia ją ten įdiegti.
-- **Mazgas** yra plokštė, kurioje veikia MeshCore. Tavasis tampa **kompanionu**: mazgu, iš kurio rašai.
+- **Plokštė** yra mažas LoRa įrenginys, kurį nusiperki. LoRa yra radijo technika, kuri siunčia trumpas žinutes dideliu atstumu ir naudoja mažai energijos.
+- **Programinė įranga** yra programa, kuri veikia plokštėje. Ją ten įdiegti vadinama **įrašyti** (flash).
+- **Mazgas** yra plokštė su MeshCore. Mazgas, iš kurio siunti savo žinutes, vadinamas **kompanionu**.
 - **Retransliatorius** yra mazgas, kuris persiunčia kitų žinutes.
 
 ## 1. Pasirink plokštę {#device}
 
-[Įrenginių puslapyje](/devices/) pasirink plokštę, prie kurios parašyta kompanionas. Ją susieji su telefonu ar nešiojamuoju kompiuteriu per Bluetooth arba USB. Kai kurios plokštės turi savo ekraną ir klaviatūrą ir veikia be telefono.
+[Įrenginių puslapyje](/devices/) prie kiekvienos plokštės parašyta, kam ji tinka. Pasirink tokią, prie kurios parašyta kompanionas. Ją susieji su telefonu ar nešiojamuoju kompiuteriu per Bluetooth arba USB. Yra ir plokščių su savo ekranu ir klaviatūra, joms telefono nereikia.
 
-Imk 868 MHz versiją. Dėžutėje esančios antenos pakanka.
+Imk versiją, skirtą 868 MHz. Su dėžutėje esančia antena gali drąsiai pradėti.
 
-Tavo plokštėje dabar veikia Meshtastic? MeshCore jį pakeičia, o šie 2 negali susikalbėti tarpusavyje.
+Tavo plokštėje dabar yra Meshtastic? Tada pakeisk jį į MeshCore. Po to su Meshtastic mazgais susirašinėti nebegalėsi.
 
 {{< callout type="warning" >}}
-Prijunk anteną prieš įjungdamas radiją. LoRa radijas, siųsdamas be antenos, gali sugadinti savo lustą.
+Visada pirmiau prijunk anteną ir tik tada įjunk plokštę. Kai LoRa radijas siunčia be antenos, lustas gali sugesti.
 {{< /callout >}}
 
 ## 2. Įdiek joje MeshCore {#flash}
 
-1. Prijunk plokštę prie kompiuterio USB duomenų kabeliu. Kai kurie kabeliai tik krauna, ir tada kompiuteris plokštės nemato.
+1. Prijunk plokštę prie kompiuterio USB kabeliu. Jei kompiuteris plokštės nemato, pabandyk kitą kabelį. Kai kurie kabeliai gali tik krauti.
 2. Atidaryk [įrašymo įrankį](/firmware/flasher/) naršyklėje Chrome, Edge arba Opera.
-3. Pasirink savo plokštę ir vaidmenį **Kompanionas, Bluetooth**. Pasirink **Kompanionas, USB**, jei ją naudosi tik su kabeliu.
-4. Naujai plokštei pasirink **Švarus diegimas** ir paspausk **Prijunk ir įrašyk**. Kai kurioms plokštėms vietoj to nukopijuoji failą į plokštę; įrašymo įrankis parodo, kaip.
+3. Pasirink savo plokštę, o tada vaidmenį **Kompanionas, Bluetooth**. Jei ją naudosi tik su kabeliu, pasirink **Kompanionas, USB**.
+4. Naujai plokštei pasirink **Švarus diegimas** ir paspausk **Prijunk ir įrašyk**. Kai kurioms plokštėms failą į plokštę nukopijuoji ranka. Tada įrašymo įrankis parodo, kaip tai padaryti.
 
-Pasirink **Atnaujinimas**, kai vėliau diegsi naujesnę versiją. Ji išsaugo tavo kontaktus ir tavo raktą, pagal kurį kiti atpažįsta tavo mazgą. Naujas diegimas ištrina abu.
+Jei vėliau norėsi naujesnės versijos, pasirink **Atnaujinimas**. Tada išliks tavo kontaktai ir raktas, pagal kurį kiti atpažįsta tavo mazgą. Švariai diegiant dingsta abu.
 
-Sustoja pusiaukelėje? Žiūrėk [žiniatinklio įrašymo įrankis neveikia](/support/flasher/).
+Jei nepavyksta, žiūrėk [žiniatinklio įrašymo įrankis neveikia](/support/flasher/).
 
 ## 3. Įdiek programėlę {#app}
 
-Oficiali MeshCore programėlė veikia sistemose Android, iOS, Windows, macOS ir Linux. [MeshCore programėlės](/apps/) pateikia nuorodas į kiekvieną versiją ir nurodo, kiek ji kainuoja. Kompiuteryje taip pat gali naudoti [app.meshcore.nz](https://app.meshcore.nz) naršyklėje Chrome arba Edge, su USB kabeliu.
+Oficiali MeshCore programėlė yra skirta Android, iOS, Windows, macOS ir Linux. Puslapyje [MeshCore programėlės](/apps/) yra visos versijos ir jų kainos. Kompiuteryje nieko diegti nereikia: atidaryk [app.meshcore.nz](https://app.meshcore.nz) naršyklėje Chrome arba Edge ir prijunk mazgą USB kabeliu.
 
-Mums taip pat patinka [KiekR](https://kiekr.app/), žinučių programėlė telefonui, kuri dar ir žymi aprėptį žemėlapyje. Ji yra beta versijos. Kiti žingsniai atitinka oficialią programėlę.
+Mums taip pat patinka [KiekR](https://kiekr.app/). Šia programėle siunti žinutes ir žemėlapyje matai, kur turi ryšį. KiekR dar yra beta versijos ir skirta tik telefonui. Kituose žingsniuose naudojame oficialią programėlę.
 
 ## 4. Susiek savo mazgą {#pair}
 
-Įjunk mazgą, atidaryk programėlę ir prisijunk prie jo per Bluetooth. Kai paprašys PIN kodo:
+Įjunk mazgą, atidaryk programėlę ir prisijunk per Bluetooth. Jei programėlė prašo PIN kodo, jį rasi mazgo ekrane. Jei mazgas ekrano neturi, kodas yra `123456`.
 
-- mazgas **su** ekranu parodo PIN kodą, tad įvesk jį;
-- mazgas **be** ekrano naudoja `123456`.
+Tada duok mazgui pavadinimą. Jį mato visi tinkle, todėl geriau nenaudok viso savo vardo ar adreso.
 
-Tada duok savo mazgui pavadinimą. Jį mato visi tinkle, todėl nerašyk viso vardo ir adreso, nebent nori jais dalytis.
+## 5. Nustatyk savo profilį ir regioną {#preset}
 
-## 5. Nustatyk savo apylinkės profilį ir regioną {#preset}
-
-**Profilis yra būtinas.** Jis nustato dažnį ir dar 3 radijo reikšmes. Su kitokiomis reikšmėmis nei aplinkinių mazgų nieko negirdi. Programėlės radijo nustatymuose pasirink profilį, kurį naudoja tavo apylinkė:
+Tavo radijo reikšmės turi būti tokios pačios kaip aplinkinių mazgų, kitaip nieko negirdi. Tam ir yra **profiliai**: 1 pasirinkimas teisingai nustato visas reikšmes. Programėlės radijo nustatymuose pasirink profilį, kurį naudoja netoli tavęs.
 
 {{< presets >}}
 
-Tavo šalies nėra sąraše? Tada naudok **EU/UK (Narrow)**. Tavo profilio nėra programėlėje? Įvesk jo reikšmes ranka.
+Jei tavo šalies nėra sąraše, pasirink **EU/UK (Narrow)**. Jei tavo profilio programėlėje trūksta, reikšmes gali įvesti ir ranka.
 
-**Nustatyk regioną, jei tavo apylinkė jį naudoja.** Regionas yra trumpas kodas vietovei, kuriai skirta žinutė, pavyzdžiui, `nl` Nyderlandams. Naujas kompanionas regiono neturi, o kai kur retransliatoriai atmeta žinutę be regiono. Tada skaitai kitus, bet tavo žinutės nepraeina.
+Kai kuriose vietovėse reikia ir **regiono**. Tai trumpas kodas vietovei, kurią turi pasiekti tavo žinutė, pavyzdžiui, `nl` Nyderlandams. Naujas kompanionas regiono dar neturi. Tada gali skaityti, ką rašo kiti, bet retransliatoriai, kurie žiūri į regioną, tavo žinučių nepersiunčia.
 
-1. Susirask savo apylinkę [rekomenduojamuose nustatymuose](/guides/settings/) arba paklausk savo [vietinės grupės](/community/), kurį kodą naudoti.
-2. Įvesk jį kaip numatytąjį regioną programėlės eksperimentiniuose nustatymuose.
+1. Susirask savo apylinkę [rekomenduojamuose nustatymuose](/guides/settings/) arba paklausk savo [vietinės grupės](/community/), kurio kodo tau reikia.
+2. Įvesk tą kodą programėlėje kaip numatytąjį regioną. Laukas yra eksperimentiniuose nustatymuose.
 
-Tavo apylinkė regionų nenaudoja? Palik lauką tuščią.
+Jei netoli tavęs regionų nenaudoja, palik lauką tuščią.
 
 ## 6. Pasisveikink {#hello}
 
-1. **Prisistatyk.** Paspausk skelbimo mygtuką programėlėje ir pasirink *flood*. *Skelbimas* (advert) yra trumpa žinutė su tavo mazgo pavadinimu. Retransliatoriai persiunčia flood skelbimą toliau, kad tave galėtų pridėti ir toliau esantys žmonės.
-2. **Rašyk kanale Public.** Šis kanalas jau yra programėlėje ir jam naudoti kontaktų nereikia. Kiekvienas, kas gauna tavo žinutę, gali ją perskaityti.
-3. **Duok laiko kontaktų sąrašui.** Kas nors ten atsiranda, kai jo skelbimas pasiekia tave. Retransliatoriai pagal numatytuosius nustatymus siunčia flood skelbimą kas 47 valandas, todėl tuščias sąrašas pirmąją dieną yra normalu.
-4. **Pridėk ką nors ranka.** Skelbimo laukti nebūtina: nuskaityk programėle jo mazgo QR kodą. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) rodo jį kiekvieno išgirsto mazgo puslapyje.
-5. **Išsiųsk asmeninę žinutę.** Atidaryk kontaktą ir rašyk. Kitas žmogus taip pat turi turėti tave tarp kontaktų.
-6. **Pridėk kanalą.** Programėlėje viršuje dešinėje bakstelėk 3 taškus, pasirink *Add Channel*, tada *Join a Hashtag Channel* ir įvesk pavadinimą. Bandymams naudok `#test`. Tavo [vietinė grupė](/community/) žino, kurie kanalai netoli tavęs aktyvūs, pavyzdžiui, `#nl`.
+1. **Parodyk, kad čia esi.** Paspausk skelbimo mygtuką programėlėje ir pasirink *flood*. *Skelbimas* (advert) yra trumpa žinutė su tavo mazgo pavadinimu. Retransliatoriai jį persiunčia toliau, kad tave galėtų pridėti ir toliau esantys žmonės.
+2. **Parašyk ką nors kanale Public.** Šis kanalas jau yra tavo programėlėje. Kontaktų jam nereikia, ir kiekvienas, kas gauna tavo žinutę, gali ją perskaityti.
+3. **Duok kontaktų sąrašui šiek tiek laiko.** Žmogų pamatai tik tada, kai gauni skelbimą iš jo mazgo. Retransliatoriai pagal numatytuosius nustatymus jį siunčia kas 47 valandas, todėl pirmąją dieną sąrašas dar gali būti tuščias.
+4. **Pridėk ką nors ranka.** Galima ir be skelbimo: nuskaityk programėle mazgo QR kodą. Svetainėje [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) jį rasi kiekvieno ten išgirsto mazgo puslapyje.
+5. **Išsiųsk asmeninę žinutę.** Atidaryk kontaktą ir parašyk žinutę. Kitas žmogus taip pat turi turėti tave tarp kontaktų.
+6. **Pridėk kanalą.** Viršuje dešinėje bakstelėk 3 taškus, pasirink *Add Channel*, tada *Join a Hashtag Channel* ir įvesk pavadinimą. Bandymui naudok `#test`. Tavo [vietinė grupė](/community/) žino, kokie kanalai yra netoli tavęs, pavyzdžiui, `#nl`.
 
-Nori susitikti su kitais gyvai? Žiūrėk [susitikimus](/meetings/) netoli savęs.
+Nori su kitais susitikti ir gyvai? Pažiūrėk, ar netoli tavęs yra [susitikimas](/meetings/).
 
 ## Kai kas nors neveikia {#troubleshooting}
 
-- **Programėlė neranda tavo mazgo arba nepavyksta susieti.** Plokštėje gali būti USB versija. Žiūrėk [Bluetooth ir susiejimas](/support/bluetooth/).
-- **Kontaktų sąrašas tuščias ir po 2 dienų.** Žiūrėk [nėra mazgų ar kontaktų](/support/no-nodes/).
-- **Skaitai kitus, bet niekas neatsako.** Pirmiausia patikrink savo regioną. Žiūrėk [žinutės nepasiekia gavėjo](/support/messages/#reach).
-- **Kas nors kita.** [Pagalba](/support/) turi puslapį kiekvienai problemai, o tavo [vietinė grupė](/community/) pažįsta tinklą aplink tave.
+- **Programėlė neranda tavo mazgo arba nepavyksta susieti.** Galbūt plokštėje įrašyta USB versija. Skaityk toliau puslapyje [Bluetooth ir susiejimas](/support/bluetooth/).
+- **Kontaktų sąrašas tuščias ir po 2 dienų.** Skaityk toliau puslapyje [nėra mazgų ar kontaktų](/support/no-nodes/).
+- **Skaitai kitus, bet niekas neatsako.** Pirmiausia patikrink, ar tavo regionas teisingas. Skaityk toliau puslapyje [žinutės nepasiekia gavėjo](/support/messages/#reach).
+- **Kas nors kita.** Skiltyje [Pagalba](/support/) yra puslapis kiekvienai problemai, o tavo [vietinė grupė](/community/) pažįsta tinklą aplink tave.

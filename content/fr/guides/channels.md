@@ -13,7 +13,7 @@ translation:
   blocks: ['4523a46d', '5241f446', 'fde6ee7b', '4c617afb']
 ---
 
-Un canal est une discussion de groupe sur le maillage. Quand le nom d'un canal commence par #, sa clé vient de ce nom. Dans l'application MeshCore, touche les 3 points en haut à droite, choisis *Add Channel* puis *Join a Hashtag Channel*, et tape le nom, avec le #. Le canal Public est déjà configuré.
+Un canal est une discussion de groupe sur le maillage. Quand le nom d'un canal commence par #, sa clé vient de ce nom. Dans l'application MeshCore, touche les 3 points en haut à droite, choisis *Ajouter un canal* puis *Rejoindre un canal Hashtag*, et tape le nom, avec le #. Le canal Public est déjà configuré.
 
 La liste ci-dessous vient du [MeshCore Analyzer](https://meshcore-analyzer.eu/). Il décode les canaux que ses observateurs entendent à travers l'Europe. Un observateur est un nœud qui signale par internet ce qu'il entend. Seuls les canaux dont tout le monde peut connaître la clé sont listés : les #canaux et Public. La page montre l'activité d'un canal, pas ses messages.
 

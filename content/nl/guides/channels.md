@@ -13,7 +13,7 @@ translation:
   blocks: ['4523a46d', '5241f446', 'fde6ee7b', '4c617afb']
 ---
 
-Een kanaal is een groepschat op de mesh. Begint de naam van een kanaal met #, dan haalt het kanaal zijn sleutel uit die naam. Tik in de MeshCore-app rechtsboven op de 3 puntjes, kies *Add Channel* en daarna *Join a Hashtag Channel*, en typ de naam, met de #. Het kanaal Public staat al klaar.
+Een kanaal is een groepschat op de mesh. Begint de naam van een kanaal met #, dan haalt het kanaal zijn sleutel uit die naam. Tik in de MeshCore-app rechtsboven op de 3 puntjes, kies *Kanaal toevoegen* en daarna *Deelnemen aan een hashtag-kanaal*, en typ de naam, met de #. Het kanaal Public staat al klaar.
 
 De lijst hieronder komt van de [MeshCore Analyzer](https://meshcore-analyzer.eu/). Die decodeert de kanalen die zijn observers in heel Europa horen. Een observer is een node die via internet doorgeeft wat hij hoort. Alleen kanalen waarvan iedereen de sleutel kan kennen staan erin: de #kanalen en Public. De pagina toont hoe actief een kanaal is, niet de berichten.
 

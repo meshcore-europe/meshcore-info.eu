@@ -6,91 +6,86 @@ eyebrow: 6 korakov · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '63690798'
-  seeded: '2026-12-29'
+  source_hash: '19ed8c4b'
+  seeded: '2026-12-30'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '78cd72a2', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '7cf73f06', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['eadb6927', '829dd900', '73a89ebb', '3698e49e', 'd85f8b39', '6efe7cd2', '626da1bd', '9dfff64d']
+  blocks: ['d26a4ebe', '84202c3f', 'f1d7855f', 'd68ded87', '36611a44', '53e81044', 'ca3511a4', '9b05aa4b', '1168f00e', '26d52ee1', 'c1f4fe16', 'c40e5874', 'de50125c', 'e2df71d7', 'a58c668a', 'abd42710', '62ee9683', '5549f4c0', '64499853', '4345c646', '5cdc20cf', '105ef257', '53ddaf3c', '4e6e21c7', '590f6182', '1a854187', '028862f2', '3447194c', 'f25b16fa', 'ccaf25ad']
 ---
 
-Ti koraki veljajo za vdelano programsko opremo MeshCore 1.19.0. Imena menijev v aplikaciji se lahko med različicami nekoliko razlikujejo.
+Ti koraki so napisani za vdelano programsko opremo MeshCore 1.19.0. V tvoji različici aplikacije se meniji lahko imenujejo malo drugače.
 
 Te besede se ponavljajo v vsakem koraku:
 
-- **Plošča** je majhen radio LoRa, ki ga kupiš. LoRa prenaša kratka sporočila daleč z malo energije.
-- **Vdelana programska oprema** je programska oprema na plošči. **Nalaganje** (flash) pomeni, da jo tja namestiš.
-- **Vozlišče** je plošča, na kateri teče MeshCore. Tvoje postane **companion**: vozlišče, s katerega pišeš.
+- **Plošča** je majhna naprava LoRa, ki jo kupiš. LoRa je radijska tehnika, ki pošilja kratka sporočila na veliko razdaljo in porabi malo energije.
+- **Vdelana programska oprema** je programska oprema, ki teče na plošči. Ko jo namestiš tja, se to imenuje **nalaganje** (flash).
+- **Vozlišče** je plošča z MeshCore. Vozlišče, s katerega pošiljaš svoja sporočila, se imenuje **companion**.
 - **Repetitor** je vozlišče, ki posreduje sporočila drugih.
 
 ## 1. Izberi ploščo {#device}
 
-Na [strani z napravami](/devices/) izberi ploščo, pri kateri je naveden companion. S telefonom ali prenosnikom jo seznaniš prek povezave Bluetooth ali USB. Nekatere plošče imajo svoj zaslon in tipkovnico ter delujejo brez telefona.
+Na [strani z napravami](/devices/) pri vsaki plošči piše, za kaj je primerna. Izberi tako, pri kateri je naveden companion. S telefonom ali prenosnikom jo seznaniš prek povezave Bluetooth ali USB. Obstajajo tudi plošče s svojim zaslonom in tipkovnico, zanje pa telefona ne potrebuješ.
 
-Vzemi različico za 868 MHz. Antena iz škatle zadostuje.
+Vzemi različico za 868 MHz. Z anteno iz škatle lahko brez skrbi začneš.
 
-Na tvoji plošči zdaj teče Meshtastic? MeshCore ga nadomesti, ta 2 pa se med seboj ne moreta pogovarjati.
+Imaš na plošči zdaj Meshtastic? Potem ga zamenjaj z MeshCore. Po tem se z vozlišči Meshtastic ne moreš več pogovarjati.
 
 {{< callout type="warning" >}}
-Anteno priklopi, preden vklopiš radio. Radio LoRa, ki oddaja brez antene,
-si lahko poškoduje čip.
+Vedno najprej priklopi anteno in šele nato vklopi ploščo. Ko radio LoRa oddaja brez antene, se čip lahko pokvari.
 {{< /callout >}}
 
 ## 2. Namesti MeshCore nanjo {#flash}
 
-1. Ploščo poveži z računalnikom s podatkovnim kablom USB. Nekateri kabli samo polnijo in takrat računalnik plošče ne vidi.
+1. Ploščo poveži z računalnikom s kablom USB. Če računalnik plošče ne vidi, poskusi z drugim kablom. Nekateri kabli lahko samo polnijo.
 2. Odpri [orodje za nalaganje](/firmware/flasher/) v brskalniku Chrome, Edge ali Opera.
-3. Izberi svojo ploščo in vlogo **Spremljevalna naprava, Bluetooth**. Izberi **Spremljevalna naprava, USB**, če jo nameravaš uporabljati samo s kablom.
-4. Za novo ploščo izberi **Nova namestitev** in pritisni **Poveži in naloži**. Pri nekaterih ploščah namesto tega kopiraš datoteko na ploščo; orodje za nalaganje pokaže, kako.
+3. Izberi svojo ploščo in nato vlogo **Spremljevalna naprava, Bluetooth**. Če jo nameravaš uporabljati samo s kablom, izberi **Spremljevalna naprava, USB**.
+4. Pri novi plošči izberi **Nova namestitev** in pritisni **Poveži in naloži**. Pri nekaterih ploščah datoteko na ploščo kopiraš ti. Orodje za nalaganje ti takrat pokaže, kako.
 
-Izberi **Posodobitev**, ko pozneje nameščaš novejšo različico. Ohrani tvoje stike in tvoj ključ, po katerem drugi prepoznajo tvoje vozlišče. Nova namestitev izbriše oboje.
+Če pozneje želiš novejšo različico, izberi **Posodobitev**. Tako obdržiš stike in tudi ključ, po katerem drugi prepoznajo tvoje vozlišče. Z novo namestitvijo izgubiš oboje.
 
-Se ustavi na pol poti? Poglej [spletno orodje za nalaganje ne deluje](/support/flasher/).
+Če ne gre, poglej [spletno orodje za nalaganje ne deluje](/support/flasher/).
 
 ## 3. Namesti aplikacijo {#app}
 
-Uradna aplikacija MeshCore deluje v sistemih Android, iOS, Windows, macOS in Linux. [Aplikacije MeshCore](/apps/) ima povezave do vsake različice in pove, koliko stane. Na računalniku lahko uporabiš tudi [app.meshcore.nz](https://app.meshcore.nz) v brskalniku Chrome ali Edge, s kablom USB.
+Uradna aplikacija MeshCore je na voljo za Android, iOS, Windows, macOS in Linux. Na strani [Aplikacije MeshCore](/apps/) so vse različice in njihove cene. Na računalniku ti ni treba nameščati ničesar: odpri [app.meshcore.nz](https://app.meshcore.nz) v brskalniku Chrome ali Edge in priklopi vozlišče s kablom USB.
 
-Všeč nam je tudi [KiekR](https://kiekr.app/), aplikacija za sporočanje za telefon, ki poleg tega kartira pokritost. Je v različici beta. Naslednji koraki sledijo uradni aplikaciji.
+Všeč nam je tudi [KiekR](https://kiekr.app/). S to aplikacijo pošiljaš sporočila in na zemljevidu vidiš, kje imaš pokritost. KiekR je še v različici beta in samo za telefon. Naslednji koraki govorijo o uradni aplikaciji.
 
 ## 4. Poveži svoje vozlišče {#pair}
 
-Vklopi vozlišče, odpri aplikacijo in se z njim poveži prek Bluetootha. Ko aplikacija
-zahteva PIN:
+Vklopi vozlišče, odpri aplikacijo in se poveži prek Bluetootha. Če aplikacija zahteva PIN, ga najdeš na zaslonu vozlišča. Če vozlišče nima zaslona, je PIN `123456`.
 
-- vozlišče **z** zaslonom prikaže PIN, ti pa ga vtipkaj;
-- vozlišče **brez** zaslona uporablja `123456`.
+Nato vozlišču daj ime. Vsi v omrežju vidijo to ime, zato raje ne uporabi polnega imena ali naslova.
 
-Nato poimenuj svoje vozlišče. Ime vidijo vsi v mreži, zato izpusti polno ime in naslov, razen če ju želiš deliti.
+## 5. Nastavi svojo prednastavitev in regijo {#preset}
 
-## 5. Nastavi prednastavitev in regijo svojega območja {#preset}
-
-**Prednastavitev je obvezna.** Nastavi frekvenco in še 3 radijske vrednosti. Z drugačnimi vrednostmi, kot jih imajo vozlišča okoli tebe, ne slišiš ničesar. V radijskih nastavitvah aplikacije izberi prednastavitev, ki jo uporablja tvoje območje:
+Tvoj radio mora imeti enake vrednosti kot vozlišča okoli tebe, sicer ne slišiš ničesar. Temu so namenjene **prednastavitve**: 1 izbira pravilno nastavi vse vrednosti. V radijskih nastavitvah aplikacije izberi prednastavitev, ki se uporablja v tvoji bližini.
 
 {{< presets >}}
 
-Tvoje države ni na seznamu? Potem uporabi **EU/UK (Narrow)**. Tvoje prednastavitve ni v aplikaciji? Njene vrednosti vnesi ročno.
+Če tvoje države ni na seznamu, izberi **EU/UK (Narrow)**. Če tvoje prednastavitve v aplikaciji ni, lahko vrednosti vneseš tudi ročno.
 
-**Nastavi regijo, če jo tvoje območje uporablja.** Regija je kratka koda za območje, ki mu je sporočilo namenjeno, na primer `nl` za Nizozemsko. Nov companion je nima, na nekaterih območjih pa repetitorji sporočilo brez regije zavržejo. Takrat bereš druge, tvoja sporočila pa ne pridejo skozi.
+Na nekaterih območjih potrebuješ tudi **regijo**. To je kratka koda za območje, kamor mora priti tvoje sporočilo, na primer `nl` za Nizozemsko. Nov companion je še nima. Takrat lahko bereš, kaj pišejo drugi, repetitorji, ki gledajo regijo, pa tvojih sporočil ne posredujejo.
 
-1. Poišči svoje območje v [priporočenih nastavitvah](/guides/settings/) ali vprašaj svojo [lokalno skupino](/community/), katero kodo uporabiti.
-2. Vnesi jo kot privzeto regijo v eksperimentalnih nastavitvah aplikacije.
+1. Poišči svoje območje v [priporočenih nastavitvah](/guides/settings/) ali vprašaj svojo [lokalno skupino](/community/), katero kodo potrebuješ.
+2. Vnesi to kodo v aplikacijo kot privzeto regijo. Polje je v eksperimentalnih nastavitvah.
 
-Tvoje območje ne uporablja regij? Pusti polje prazno.
+Če se v tvoji bližini regije ne uporabljajo, pusti polje prazno.
 
 ## 6. Pozdravi {#hello}
 
-1. **Predstavi se.** V aplikaciji pritisni gumb za najavo in izberi *flood*. *Najava* (advert) je kratko sporočilo z imenom tvojega vozlišča. Repetitorji najavo flood posredujejo naprej, da te lahko dodajo tudi ljudje, ki so dlje stran.
-2. **Piši v kanal Public.** Ta kanal je že v aplikaciji in zanj ne potrebuješ stikov. Vsak, ki prejme tvoje sporočilo, ga lahko prebere.
-3. **Daj seznamu stikov čas.** Nekdo se na njem pojavi, ko njegova najava pride do tebe. Repetitorji privzeto pošljejo najavo flood vsakih 47 ur, zato je prazen seznam prvi dan običajen.
-4. **Dodaj nekoga ročno.** Na najavo ti ni treba čakati: z aplikacijo skeniraj kodo QR njegovega vozlišča. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) jo pokaže na strani vsakega vozlišča, ki ga je slišal.
-5. **Pošlji zasebno sporočilo.** Odpri stik in piši. Tudi druga oseba te mora imeti med stiki.
-6. **Dodaj kanal.** Tapni 3 pike zgoraj desno v aplikaciji, izberi *Add Channel* in nato *Join a Hashtag Channel* ter vnesi ime. Za preizkušanje uporabi `#test`. Tvoja [lokalna skupina](/community/) ve, kateri kanali so dejavni v tvoji bližini, na primer `#nl`.
+1. **Povej, da si tu.** V aplikaciji pritisni gumb za najavo in izberi *flood*. *Najava* (advert) je kratko sporočilo z imenom tvojega vozlišča. Repetitorji jo posredujejo naprej, da te lahko dodajo tudi ljudje, ki so dlje stran.
+2. **Napiši kaj v kanal Public.** Ta kanal je že v tvoji aplikaciji. Zanj ne potrebuješ stikov in vsak, ki prejme tvoje sporočilo, ga lahko prebere.
+3. **Daj seznamu stikov malo časa.** Nekoga vidiš šele, ko prejmeš najavo z njegovega vozlišča. Repetitorji jo privzeto pošljejo vsakih 47 ur, zato je prvi dan seznam lahko še prazen.
+4. **Dodaj nekoga ročno.** Gre tudi brez najave: z aplikacijo skeniraj kodo QR vozlišča. Na [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) jo najdeš na strani vsakega vozlišča, ki se je tam slišalo.
+5. **Pošlji zasebno sporočilo.** Odpri stik in vtipkaj sporočilo. Tudi druga oseba te mora imeti med stiki.
+6. **Dodaj kanal.** Tapni 3 pike zgoraj desno, izberi *Add Channel* in nato *Join a Hashtag Channel* ter vnesi ime. Za preizkus uporabi `#test`. Tvoja [lokalna skupina](/community/) ve, kateri kanali so v tvoji bližini, na primer `#nl`.
 
-Želiš druge spoznati v živo? Poglej [srečanja](/meetings/) v svoji bližini.
+Želiš druge spoznati tudi v živo? Poglej, ali je v tvoji bližini kakšno [srečanje](/meetings/).
 
 ## Ko kaj ne deluje {#troubleshooting}
 
-- **Aplikacija ne najde tvojega vozlišča ali seznanjanje ne uspe.** Na plošči je morda različica za USB. Poglej [Bluetooth in seznanjanje](/support/bluetooth/).
-- **Seznam stikov je prazen tudi po 2 dneh.** Poglej [ni vozlišč ali stikov](/support/no-nodes/).
-- **Bereš druge, a nihče ne odgovori.** Najprej preveri svojo regijo. Poglej [sporočila ne prispejo](/support/messages/#reach).
-- **Kaj drugega.** [Pomoč](/support/) ima stran za vsako težavo, tvoja [lokalna skupina](/community/) pa pozna omrežje okoli tebe.
+- **Aplikacija ne najde tvojega vozlišča ali seznanjanje ne uspe.** Morda je na plošči različica za USB. Beri naprej na strani [Bluetooth in seznanjanje](/support/bluetooth/).
+- **Seznam stikov je prazen tudi po 2 dneh.** Beri naprej na strani [ni vozlišč ali stikov](/support/no-nodes/).
+- **Bereš druge, a nihče ne odgovori.** Najprej preveri, ali je tvoja regija prava. Beri naprej na strani [sporočila ne prispejo](/support/messages/#reach).
+- **Kaj drugega.** V razdelku [Pomoč](/support/) je stran za vsako težavo, tvoja [lokalna skupina](/community/) pa pozna omrežje okoli tebe.

@@ -6,91 +6,86 @@ eyebrow: 6 trinn · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '63690798'
-  seeded: '2026-12-29'
+  source_hash: '19ed8c4b'
+  seeded: '2026-12-30'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '78cd72a2', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '7cf73f06', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['eadb6927', '829dd900', '73a89ebb', '3698e49e', 'd85f8b39', '6efe7cd2', '626da1bd', '9dfff64d']
+  blocks: ['d26a4ebe', '84202c3f', 'f1d7855f', 'd68ded87', '36611a44', '53e81044', 'ca3511a4', '9b05aa4b', '1168f00e', '26d52ee1', 'c1f4fe16', 'c40e5874', 'de50125c', 'e2df71d7', 'a58c668a', 'abd42710', '62ee9683', '5549f4c0', '64499853', '4345c646', '5cdc20cf', '105ef257', '53ddaf3c', '4e6e21c7', '590f6182', '1a854187', '028862f2', '3447194c', 'f25b16fa', 'ccaf25ad']
 ---
 
-Disse stegene følger firmware MeshCore 1.19.0. Menynavnene i appen kan variere litt mellom versjoner.
+Stegene er skrevet for MeshCore-firmware 1.19.0. I din versjon av appen kan menyene hete noe litt annet.
 
 Disse ordene går igjen i hvert steg:
 
-- Et **kort** er den lille LoRa-radioen du kjøper. LoRa bærer korte meldinger langt med lite strøm.
-- **Firmware** er programvaren på kortet. Å **flashe** er å installere den der.
-- En **node** er et kort som kjører MeshCore. Din blir en **companion**: noden du skriver fra.
+- Et **kort** er den lille LoRa-enheten du kjøper. LoRa er en radioteknikk som sender korte meldinger over lang avstand og bruker lite strøm.
+- **Firmware** er programvaren som kjører på kortet. Å legge den inn kalles å **flashe**.
+- En **node** er et kort med MeshCore på. Noden du selv sender meldinger med, kalles en **companion**.
 - En **repeater** er en node som sender andres meldinger videre.
 
 ## 1. Velg et kort {#device}
 
-Velg et kort på [enhetssiden](/devices/) der det står companion. Du parer det med telefonen eller den bærbare via Bluetooth eller USB. Noen kort har egen skjerm og eget tastatur og virker uten telefon.
+På [enhetssiden](/devices/) står det for hvert kort hva det passer til. Velg et der det står companion. Du parer det med telefonen eller den bærbare via Bluetooth eller USB. Det finnes også kort med egen skjerm og eget tastatur, og til dem trenger du ingen telefon.
 
-Ta 868 MHz-versjonen. Antennen i esken holder.
+Ta versjonen for 868 MHz. Med antennen som følger med, kan du bare begynne.
 
-Kjører kortet ditt Meshtastic nå? MeshCore erstatter det, og de 2 kan ikke snakke sammen.
+Er det Meshtastic på kortet ditt nå? Da bytter du det ut med MeshCore. Etterpå kan du ikke lenger snakke med Meshtastic-noder.
 
 {{< callout type="warning" >}}
-Fest antennen før du slår på radioen. En LoRa-radio som sender uten
-antenne, kan skade sin egen brikke.
+Fest alltid antennen først, og slå på kortet først etterpå. Når en LoRa-radio sender uten antenne, kan brikken bli ødelagt.
 {{< /callout >}}
 
 ## 2. Installer MeshCore på det {#flash}
 
-1. Koble kortet til datamaskinen med en USB-datakabel. Noen kabler lader bare, og da ser ikke datamaskinen kortet.
+1. Koble kortet til datamaskinen med en USB-kabel. Hvis datamaskinen ikke ser kortet, prøv en annen kabel. Noen kabler kan bare lade.
 2. Åpne [flasheren](/firmware/flasher/) i Chrome, Edge eller Opera.
-3. Velg kortet ditt, og **Companion, Bluetooth** som rolle. Velg **Companion, USB** hvis du bare skal bruke det med kabel.
-4. Velg **Ny installasjon** for et nytt kort, og trykk **Koble til og flash**. For noen kort kopierer du i stedet en fil over på kortet; flasheren viser hvordan.
+3. Velg kortet ditt og så rollen **Companion, Bluetooth**. Skal du bare bruke det med kabel, velg **Companion, USB**.
+4. For et nytt kort velger du **Ny installasjon** og trykker **Koble til og flash**. For noen kort kopierer du selv en fil over på kortet. Da viser flasheren hvordan du gjør det.
 
-Velg **Oppdater** når du senere installerer en nyere versjon. Den beholder kontaktene dine og nøkkelen din, som er det andre kjenner igjen noden din på. En ny installasjon sletter begge deler.
+Vil du ha en nyere versjon senere, velg **Oppdater**. Da beholder du kontaktene dine og også nøkkelen andre kjenner igjen noden din på. Med en ny installasjon mister du begge deler.
 
-Stopper den halvveis? Se [nettflasheren virker ikke](/support/flasher/).
+Virker det ikke, se [nettflasheren virker ikke](/support/flasher/).
 
 ## 3. Installer appen {#app}
 
-Den offisielle MeshCore-appen kjører på Android, iOS, Windows, macOS og Linux. [MeshCore-apper](/apps/) lenker til hver versjon og sier hva den koster. På en datamaskin kan du også bruke [app.meshcore.nz](https://app.meshcore.nz) i Chrome eller Edge, med en USB-kabel.
+Den offisielle MeshCore-appen finnes for Android, iOS, Windows, macOS og Linux. På [MeshCore-apper](/apps/) står alle versjonene og hva de koster. På en datamaskin trenger du ikke installere noe: åpne [app.meshcore.nz](https://app.meshcore.nz) i Chrome eller Edge, og koble til noden med en USB-kabel.
 
-Vi liker også [KiekR](https://kiekr.app/), en telefonapp for meldinger som også kartlegger dekning. Den er i beta. De neste stegene følger den offisielle appen.
+Vi liker også [KiekR](https://kiekr.app/). Med den appen sender du meldinger og ser på et kart hvor du har dekning. KiekR er fortsatt i beta og bare for telefonen. De neste stegene handler om den offisielle appen.
 
 ## 4. Par noden din {#pair}
 
-Slå på noden, åpne appen og koble til noden over Bluetooth. Når appen
-ber om en PIN-kode:
+Slå på noden, åpne appen og koble til via Bluetooth. Hvis appen ber om en PIN-kode, står den på skjermen til noden. Har noden ingen skjerm, er den `123456`.
 
-- en node **med** skjerm viser en PIN-kode, og den skriver du inn;
-- en node **uten** skjerm bruker `123456`.
+Gi så noden et navn. Alle på meshen ser navnet, så bruk helst ikke det fulle navnet ditt eller adressen din.
 
-Gi deretter noden din et navn. Alle på meshen kan se det, så utelat fullt navn og adresse hvis du ikke vil dele dem.
+## 5. Still inn forhåndsinnstillingen og regionen din {#preset}
 
-## 5. Still inn forhåndsinnstillingen og regionen for området ditt {#preset}
-
-**Forhåndsinnstillingen er påkrevd.** Den stiller inn frekvensen og 3 andre radioverdier. Med andre verdier enn nodene rundt deg hører du ingenting. Velg forhåndsinnstillingen området ditt bruker, i radioinnstillingene i appen:
+Radioen din må ha de samme verdiene som nodene rundt deg, ellers hører du ingenting. Det er det **forhåndsinnstillinger** er til for: med 1 valg blir alle verdiene riktige. Velg i radioinnstillingene i appen den forhåndsinnstillingen de bruker i nærheten av deg.
 
 {{< presets >}}
 
-Står ikke landet ditt på listen? Bruk da **EU/UK (Narrow)**. Finnes ikke forhåndsinnstillingen din i appen? Skriv inn verdiene for hånd.
+Står ikke landet ditt på listen, velg **EU/UK (Narrow)**. Mangler forhåndsinnstillingen din i appen, kan du også skrive inn verdiene selv.
 
-**Still inn regionen hvis området ditt bruker en.** En region er en kort kode for området en melding er ment for, som `nl` for Nederland. En ny companion har ingen, og i noen områder forkaster repeatere en melding uten region. Da leser du andre, men dine egne meldinger kommer ikke gjennom.
+I noen områder trenger du også en **region**. Det er en kort kode for området meldingen din skal til, som `nl` for Nederland. En ny companion har ingen ennå. Da kan du lese det andre skriver, men repeatere som ser på regionen, sender ikke meldingene dine videre.
 
-1. Finn området ditt i [anbefalte innstillinger](/guides/settings/), eller spør den [lokale gruppen](/community/) din hvilken kode du skal bruke.
-2. Skriv den inn som standardregion, i de eksperimentelle innstillingene i appen.
+1. Finn området ditt i [anbefalte innstillinger](/guides/settings/), eller spør den [lokale gruppen](/community/) din hvilken kode du trenger.
+2. Skriv inn koden i appen som standardregion. Feltet er i de eksperimentelle innstillingene.
 
-Bruker ikke området ditt regioner? La feltet stå tomt.
+Bruker de ikke regioner i nærheten av deg, la feltet stå tomt.
 
 ## 6. Si hei {#hello}
 
-1. **Annonser deg selv.** Trykk på advert-knappen i appen, og velg *flood*. En *advert* er en kort melding med navnet på noden din. Repeatere sender en flood-advert videre, slik at folk lenger unna kan legge deg til.
-2. **Skriv i Public.** Denne kanalen er allerede i appen, og du trenger ingen kontakter for å bruke den. Alle som mottar meldingen din, kan lese den.
-3. **Gi kontaktlisten tid.** Noen dukker opp der når adverten deres når deg. Repeatere sender som standard en flood-advert hver 47. time, så en tom liste den første dagen er normalt.
-4. **Legg til noen for hånd.** Du trenger ikke vente på en advert: skann QR-koden til noden deres med appen. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) viser en på siden til hver node den har hørt.
-5. **Send en privat melding.** Åpne en kontakt, og skriv. Den andre personen må også ha deg som kontakt.
-6. **Legg til en kanal.** Trykk på de 3 prikkene øverst til høyre i appen, velg *Add Channel* og så *Join a Hashtag Channel*, og skriv navnet. Bruk `#test` til å prøve deg fram. Den [lokale gruppen](/community/) din vet hvilke kanaler som er aktive i nærheten av deg, som `#nl`.
+1. **Vis at du er der.** Trykk på advert-knappen i appen, og velg *flood*. En *advert* er en kort melding med navnet på noden din. Repeatere sender den videre, slik at folk lenger unna også kan legge deg til.
+2. **Skriv noe i Public.** Den kanalen er allerede i appen din. Du trenger ingen kontakter til den, og alle som mottar meldingen din, kan lese den.
+3. **Gi kontaktlisten litt tid.** Du ser noen først når du har mottatt en advert fra noden deres. Repeatere sender som standard en hver 47. time, så den første dagen kan listen fortsatt være tom.
+4. **Legg til noen selv.** Det går også uten advert: skann QR-koden til noden med appen. På [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) står den på siden til hver node som er hørt der.
+5. **Send en privat melding.** Åpne en kontakt, og skriv meldingen din. Den andre personen må også ha deg som kontakt.
+6. **Legg til en kanal.** Trykk på de 3 prikkene øverst til høyre, velg *Add Channel* og så *Join a Hashtag Channel*, og skriv navnet. Til en test bruker du `#test`. Den [lokale gruppen](/community/) din vet hvilke kanaler som finnes i nærheten av deg, som `#nl`.
 
-Vil du møte de andre ansikt til ansikt? Se [treffene](/meetings/) i nærheten av deg.
+Vil du også møte de andre i virkeligheten? Se om det er et [treff](/meetings/) i nærheten av deg.
 
 ## Når noe ikke fungerer {#troubleshooting}
 
-- **Appen finner ikke noden din, eller paringen mislykkes.** Kortet kan ha USB-versjonen. Se [Bluetooth og paring](/support/bluetooth/).
-- **Kontaktlisten er fortsatt tom etter 2 dager.** Se [ingen noder eller kontakter](/support/no-nodes/).
-- **Du leser andre, og ingen svarer.** Regionen din er det første du bør sjekke. Se [meldinger kommer ikke fram](/support/messages/#reach).
-- **Noe annet.** [Hjelp](/support/) har en side for hvert problem, og den [lokale gruppen](/community/) din kjenner meshen rundt deg.
+- **Appen finner ikke noden din, eller paringen mislykkes.** Kanskje du har lagt USB-versjonen på kortet. Les videre i [Bluetooth og paring](/support/bluetooth/).
+- **Kontaktlisten er fortsatt tom etter 2 dager.** Les videre i [ingen noder eller kontakter](/support/no-nodes/).
+- **Du leser andre, men ingen svarer.** Sjekk først at regionen din stemmer. Les videre i [meldinger kommer ikke fram](/support/messages/#reach).
+- **Noe annet.** Under [Hjelp](/support/) er det en side for hvert problem, og den [lokale gruppen](/community/) din kjenner meshen rundt deg.

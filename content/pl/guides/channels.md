@@ -13,7 +13,7 @@ translation:
   blocks: ['4523a46d', '5241f446', 'fde6ee7b', '4c617afb']
 ---
 
-Kanał to czat grupowy w siatce. Kanał o nazwie zaczynającej się od # bierze klucz z tej nazwy. W aplikacji MeshCore stuknij 3 kropki w prawym górnym rogu, wybierz *Add Channel*, potem *Join a Hashtag Channel* i wpisz nazwę razem ze znakiem #. Kanał Public jest już skonfigurowany.
+Kanał to czat grupowy w siatce. Kanał o nazwie zaczynającej się od # bierze klucz z tej nazwy. W aplikacji MeshCore stuknij 3 kropki w prawym górnym rogu, wybierz *Dodaj kanał*, potem *Dołącz do kanału hashtagowego* i wpisz nazwę razem ze znakiem #. Kanał Public jest już skonfigurowany.
 
 Poniższa lista pochodzi z [MeshCore Analyzer](https://meshcore-analyzer.eu/). Dekoduje on kanały, które jego obserwatorzy słyszą w całej Europie. Obserwator to węzeł, który zgłasza przez internet to, co słyszy. Na liście są tylko kanały, których klucz może znać każdy: #kanały i Public. Strona pokazuje, jak aktywny jest kanał, a nie jego wiadomości.
 

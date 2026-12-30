@@ -13,7 +13,7 @@ translation:
   blocks: ['4523a46d', '5241f446', 'fde6ee7b', '4c617afb']
 ---
 
-Kanál je skupinový chat v mesh síti. Kanál, jehož název začíná znakem #, odvozuje svůj klíč z tohoto názvu. V aplikaci MeshCore klepni na 3 tečky vpravo nahoře, vyber *Add Channel* a pak *Join a Hashtag Channel* a napiš název i s #. Kanál Public už máš nastavený.
+Kanál je skupinový chat v mesh síti. Kanál, jehož název začíná znakem #, odvozuje svůj klíč z tohoto názvu. V aplikaci MeshCore klepni na 3 tečky vpravo nahoře, vyber *Přidat kanál* a pak *Připojit se k hashtag kanálu* a napiš název i s #. Kanál Public už máš nastavený.
 
 Seznam níže pochází z [MeshCore Analyzer](https://meshcore-analyzer.eu/). Ten dekóduje kanály, které jeho observery slyší po celé Evropě. Observer je uzel, který přes internet hlásí, co slyší. V seznamu jsou jen kanály, jejichž klíč může znát kdokoli: #kanály a Public. Stránka ukazuje, jak je kanál aktivní, ne jeho zprávy.
 

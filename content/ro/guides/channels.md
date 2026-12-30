@@ -13,7 +13,7 @@ translation:
   blocks: ['4523a46d', '5241f446', 'fde6ee7b', '4c617afb']
 ---
 
-Un canal este un chat de grup pe mesh. Un canal al cărui nume începe cu # își ia cheia din acest nume. În aplicația MeshCore, atingi cele 3 puncte din dreapta sus, alegi *Add Channel* și apoi *Join a Hashtag Channel* și scrii numele, cu tot cu #. Canalul Public este deja configurat.
+Un canal este un chat de grup pe mesh. Un canal al cărui nume începe cu # își ia cheia din acest nume. În aplicația MeshCore, atingi cele 3 puncte din dreapta sus, alegi *Adaugă canal* și apoi *Alătura-te unui canal hashtag* și scrii numele, cu tot cu #. Canalul Public este deja configurat.
 
 Lista de mai jos vine de la [MeshCore Analyzer](https://meshcore-analyzer.eu/). Acesta decodează canalele pe care observatorii lui le aud în toată Europa. Un observator este un nod care raportează prin internet ce aude. Sunt listate doar canalele a căror cheie o poate ști oricine: #canalele și Public. Pagina arată cât de activ este un canal, nu mesajele lui.
 

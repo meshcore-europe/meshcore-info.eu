@@ -13,7 +13,7 @@ translation:
   blocks: ['4523a46d', '5241f446', 'fde6ee7b', '4c617afb']
 ---
 
-En kanal är en gruppchatt i meshen. En kanal vars namn börjar med # får sin nyckel från namnet. I MeshCore-appen trycker du på de 3 prickarna uppe till höger, väljer *Add Channel* och sedan *Join a Hashtag Channel* och skriver namnet med #. Kanalen Public finns redan inlagd.
+En kanal är en gruppchatt i meshen. En kanal vars namn börjar med # får sin nyckel från namnet. I MeshCore-appen trycker du på de 3 prickarna uppe till höger, väljer *Lägg till kanal* och sedan *Gå med i en hashtagkanal* och skriver namnet med #. Kanalen Public finns redan inlagd.
 
 Listan nedan kommer från [MeshCore Analyzer](https://meshcore-analyzer.eu/). Den avkodar kanalerna som dess observers hör över hela Europa. En observer är en nod som rapporterar vad den hör över internet. Bara kanaler vars nyckel vem som helst kan känna till finns med: #kanaler och Public. Sidan visar hur aktiv en kanal är, inte dess meddelanden.
 

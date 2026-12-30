@@ -6,91 +6,86 @@ eyebrow: 6 soļi · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '63690798'
-  seeded: '2026-12-29'
+  source_hash: '19ed8c4b'
+  seeded: '2026-12-30'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '78cd72a2', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '7cf73f06', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['eadb6927', '829dd900', '73a89ebb', '3698e49e', 'd85f8b39', '6efe7cd2', '626da1bd', '9dfff64d']
+  blocks: ['d26a4ebe', '84202c3f', 'f1d7855f', 'd68ded87', '36611a44', '53e81044', 'ca3511a4', '9b05aa4b', '1168f00e', '26d52ee1', 'c1f4fe16', 'c40e5874', 'de50125c', 'e2df71d7', 'a58c668a', 'abd42710', '62ee9683', '5549f4c0', '64499853', '4345c646', '5cdc20cf', '105ef257', '53ddaf3c', '4e6e21c7', '590f6182', '1a854187', '028862f2', '3447194c', 'f25b16fa', 'ccaf25ad']
 ---
 
-Šie soļi atbilst MeshCore programmaparatūrai 1.19.0. Izvēļņu nosaukumi lietotnē dažādās versijās var nedaudz atšķirties.
+Šie soļi ir rakstīti MeshCore programmaparatūrai 1.19.0. Tavā lietotnes versijā izvēlnes var saukties mazliet citādi.
 
 Šie vārdi atkārtojas katrā solī:
 
-- **Plate** ir mazais LoRa radio, ko nopērc. LoRa pārraida īsas ziņas tālu ar mazu enerģijas patēriņu.
-- **Programmaparatūra** ir programmatūra platē. **Ierakstīt** (flash) nozīmē to tur instalēt.
-- **Mezgls** ir plate, kurā darbojas MeshCore. Tavējais kļūst par **companion**: mezglu, no kura raksti.
+- **Plate** ir maza LoRa ierīce, ko nopērc. LoRa ir radio tehnika, kas sūta īsas ziņas lielā attālumā un patērē maz enerģijas.
+- **Programmaparatūra** ir programmatūra, kas darbojas platē. To tur instalēt sauc par **ierakstīt** (flash).
+- **Mezgls** ir plate ar MeshCore. Mezglu, no kura sūti savas ziņas, sauc par **companion**.
 - **Retranslators** ir mezgls, kas pārsūta citu ziņas.
 
 ## 1. Izvēlies plati {#device}
 
-Izvēlies [ierīču lapā](/devices/) plati, pie kuras rakstīts companion. To savieno pārī ar tālruni vai klēpjdatoru, izmantojot Bluetooth vai USB. Dažām platēm ir savs ekrāns un tastatūra, un tās darbojas bez tālruņa.
+[Ierīču lapā](/devices/) pie katras plates rakstīts, kam tā der. Izvēlies tādu, pie kuras rakstīts companion. To savieno pārī ar tālruni vai klēpjdatoru, izmantojot Bluetooth vai USB. Ir arī plates ar savu ekrānu un tastatūru, un tām tālrunis nav vajadzīgs.
 
-Ņem 868 MHz versiju. Ar komplektā esošo antenu pietiek.
+Ņem versiju, kas paredzēta 868 MHz. Ar komplektā esošo antenu vari droši sākt.
 
-Tavā platē tagad darbojas Meshtastic? MeshCore to aizstāj, un šie 2 nevar sazināties savā starpā.
+Vai tavā platē tagad ir Meshtastic? Tad nomaini to pret MeshCore. Pēc tam ar Meshtastic mezgliem vairs nevarēsi sazināties.
 
 {{< callout type="warning" >}}
-Pievieno antenu, pirms ieslēdz radio. LoRa radio, kas raida bez antenas,
-var sabojāt pats savu mikroshēmu.
+Vienmēr vispirms pievieno antenu un tikai tad ieslēdz plati. Kad LoRa radio raida bez antenas, mikroshēma var sabojāties.
 {{< /callout >}}
 
 ## 2. Instalē tajā MeshCore {#flash}
 
-1. Pievieno plati datoram ar USB datu kabeli. Daži kabeļi tikai lādē, un tad dators plati neredz.
+1. Pievieno plati datoram ar USB kabeli. Ja dators plati neredz, pamēģini citu kabeli. Daži kabeļi var tikai lādēt.
 2. Atver [flasher](/firmware/flasher/) pārlūkā Chrome, Edge vai Opera.
-3. Izvēlies savu plati un lomu **Pavadonis, Bluetooth**. Izvēlies **Pavadonis, USB**, ja to lietosi tikai ar kabeli.
-4. Jaunai platei izvēlies **Jauna instalēšana** un nospied **Pievienot un ierakstīt**. Dažām platēm tā vietā iekopē failu platē; flasher parāda, kā.
+3. Izvēlies savu plati un pēc tam lomu **Pavadonis, Bluetooth**. Ja to lietosi tikai ar kabeli, izvēlies **Pavadonis, USB**.
+4. Jaunai platei izvēlies **Jauna instalēšana** un nospied **Pievienot un ierakstīt**. Dažām platēm failu platē iekopē tu. Tad flasher parāda, kā to izdarīt.
 
-Izvēlies **Atjaunināšana**, kad vēlāk instalē jaunāku versiju. Tā saglabā tavus kontaktus un tavu atslēgu, pēc kuras citi atpazīst tavu mezglu. Jauna instalēšana izdzēš abus.
+Ja vēlāk gribi jaunāku versiju, izvēlies **Atjaunināšana**. Tad tev paliek kontakti un arī atslēga, pēc kuras citi atpazīst tavu mezglu. Ar jaunu instalēšanu pazūd abi.
 
-Apstājas pusceļā? Skati [tīmekļa flasher nedarbojas](/support/flasher/).
+Ja neizdodas, skati [tīmekļa flasher nedarbojas](/support/flasher/).
 
 ## 3. Instalē lietotni {#app}
 
-Oficiālā MeshCore lietotne darbojas sistēmās Android, iOS, Windows, macOS un Linux. [MeshCore lietotnes](/apps/) ir saites uz katru versiju un norādīts, cik tā maksā. Datorā vari lietot arī [app.meshcore.nz](https://app.meshcore.nz) pārlūkā Chrome vai Edge, ar USB kabeli.
+Oficiālā MeshCore lietotne ir pieejama Android, iOS, Windows, macOS un Linux. Lapā [MeshCore lietotnes](/apps/) ir visas versijas un to cenas. Datorā nekas nav jāinstalē: atver [app.meshcore.nz](https://app.meshcore.nz) pārlūkā Chrome vai Edge un pievieno mezglu ar USB kabeli.
 
-Mums patīk arī [KiekR](https://kiekr.app/), ziņapmaiņas lietotne tālrunim, kas arī kartē pārklājumu. Tā ir beta versijā. Nākamie soļi atbilst oficiālajai lietotnei.
+Mums patīk arī [KiekR](https://kiekr.app/). Ar šo lietotni tu sūti ziņas un kartē redzi, kur tev ir pārklājums. KiekR vēl ir beta versijā un tikai tālrunim. Nākamie soļi ir par oficiālo lietotni.
 
 ## 4. Savieno savu mezglu {#pair}
 
-Ieslēdz mezglu, atver lietotni un savienojies ar mezglu pa Bluetooth. Kad
-lietotne prasa PIN:
+Ieslēdz mezglu, atver lietotni un savienojies pa Bluetooth. Ja lietotne prasa PIN, tu to atradīsi mezgla ekrānā. Ja mezglam nav ekrāna, PIN ir `123456`.
 
-- mezgls **ar** ekrānu parāda PIN, ievadi to;
-- mezgls **bez** ekrāna izmanto `123456`.
+Pēc tam dod mezglam nosaukumu. To redz visi tīklā, tāpēc labāk neizmanto savu pilno vārdu vai adresi.
 
-Pēc tam dod savam mezglam nosaukumu. To redz visi tīklā, tāpēc neraksti pilnu vārdu un adresi, ja nevēlies tos kopīgot.
+## 5. Iestati savu priekšiestatījumu un reģionu {#preset}
 
-## 5. Iestati savas apkārtnes priekšiestatījumu un reģionu {#preset}
-
-**Priekšiestatījums ir obligāts.** Tas iestata frekvenci un vēl 3 radio vērtības. Ar vērtībām, kas atšķiras no apkārtējo mezglu vērtībām, tu neko nedzirdi. Lietotnes radio iestatījumos izvēlies priekšiestatījumu, ko lieto tavā apkārtnē:
+Tavam radio jābūt ar tādām pašām vērtībām kā mezgliem tev apkārt, citādi tu neko nedzirdi. Tam ir domāti **priekšiestatījumi**: 1 izvēle pareizi iestata visas vērtības. Lietotnes radio iestatījumos izvēlies priekšiestatījumu, ko lieto tavā tuvumā.
 
 {{< presets >}}
 
-Tavas valsts nav sarakstā? Tad lieto **EU/UK (Narrow)**. Tava priekšiestatījuma nav lietotnē? Ievadi tā vērtības ar roku.
+Ja tavas valsts nav sarakstā, izvēlies **EU/UK (Narrow)**. Ja tava priekšiestatījuma lietotnē trūkst, vērtības vari ievadīt arī ar roku.
 
-**Iestati reģionu, ja tavā apkārtnē tādu lieto.** Reģions ir īss kods apvidum, kam ziņa domāta, piemēram, `nl` Nīderlandei. Jaunam companion reģiona nav, un dažviet retranslatori atmet ziņu bez reģiona. Tad tu lasi citus, bet tavas ziņas netiek cauri.
+Dažos apvidos tev vajag arī **reģionu**. Tas ir īss kods apvidum, kurā jānonāk tavai ziņai, piemēram, `nl` Nīderlandei. Jaunam companion reģiona vēl nav. Tad vari lasīt, ko raksta citi, bet retranslatori, kas skatās uz reģionu, tavas ziņas nepārsūta.
 
-1. Atrodi savu apkārtni [ieteicamajos iestatījumos](/guides/settings/) vai pajautā savai [vietējai grupai](/community/), kuru kodu lietot.
-2. Ievadi to kā noklusējuma reģionu lietotnes eksperimentālajos iestatījumos.
+1. Atrodi savu apkārtni [ieteicamajos iestatījumos](/guides/settings/) vai pajautā savai [vietējai grupai](/community/), kurš kods tev vajadzīgs.
+2. Ievadi šo kodu lietotnē kā noklusējuma reģionu. Lauks ir eksperimentālajos iestatījumos.
 
-Tavā apkārtnē reģionus nelieto? Atstāj lauku tukšu.
+Ja tavā tuvumā reģionus nelieto, atstāj lauku tukšu.
 
 ## 6. Sasveicinies {#hello}
 
-1. **Piesakies.** Nospied lietotnē advert pogu un izvēlies *flood*. *Advert* ir īsa ziņa ar tava mezgla nosaukumu. Retranslatori pārsūta flood advert tālāk, lai tevi varētu pievienot arī cilvēki, kas atrodas tālāk.
-2. **Raksti kanālā Public.** Šis kanāls jau ir lietotnē, un tā lietošanai kontakti nav vajadzīgi. Ikviens, kas saņem tavu ziņu, var to izlasīt.
-3. **Dod laiku savam kontaktu sarakstam.** Kāds tur parādās, kad viņa advert sasniedz tevi. Retranslatori pēc noklusējuma sūta flood advert ik pēc 47 stundām, tāpēc tukšs saraksts pirmajā dienā ir normāli.
-4. **Pievieno kādu ar roku.** Advert nav jāgaida: noskenē ar lietotni viņa mezgla QR kodu. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) to rāda katra dzirdētā mezgla lapā.
-5. **Nosūti privātu ziņu.** Atver kontaktu un raksti. Arī otram cilvēkam tev jābūt kontaktos.
-6. **Pievieno kanālu.** Lietotnē augšā pa labi pieskaries 3 punktiem, izvēlies *Add Channel*, tad *Join a Hashtag Channel* un ieraksti nosaukumu. Izmēģināšanai izmanto `#test`. Tava [vietējā grupa](/community/) zina, kuri kanāli tavā tuvumā ir aktīvi, piemēram, `#nl`.
+1. **Dod ziņu, ka esi šeit.** Nospied lietotnē advert pogu un izvēlies *flood*. *Advert* ir īsa ziņa ar tava mezgla nosaukumu. Retranslatori to pārsūta tālāk, lai tevi varētu pievienot arī cilvēki, kas atrodas tālāk.
+2. **Uzraksti kaut ko kanālā Public.** Šis kanāls jau ir tavā lietotnē. Kontakti tam nav vajadzīgi, un ikviens, kas saņem tavu ziņu, var to izlasīt.
+3. **Dod kontaktu sarakstam mazliet laika.** Tu kādu redzi tikai tad, kad pie tevis atnācis advert no viņa mezgla. Retranslatori pēc noklusējuma to sūta ik pēc 47 stundām, tāpēc pirmajā dienā saraksts vēl var būt tukšs.
+4. **Pievieno kādu ar roku.** To var arī bez advert: noskenē ar lietotni mezgla QR kodu. Vietnē [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) tas ir katra tur dzirdētā mezgla lapā.
+5. **Nosūti privātu ziņu.** Atver kontaktu un uzraksti ziņu. Arī otram cilvēkam tev jābūt kontaktos.
+6. **Pievieno kanālu.** Augšā pa labi pieskaries 3 punktiem, izvēlies *Add Channel*, tad *Join a Hashtag Channel* un ieraksti nosaukumu. Izmēģinājumam izmanto `#test`. Tava [vietējā grupa](/community/) zina, kādi kanāli ir tavā tuvumā, piemēram, `#nl`.
 
-Gribi satikt pārējos klātienē? Skati [tikšanās](/meetings/) savā tuvumā.
+Gribi satikt pārējos arī klātienē? Paskaties, vai tavā tuvumā ir kāda [tikšanās](/meetings/).
 
 ## Ja kaut kas nedarbojas {#troubleshooting}
 
-- **Lietotne neatrod tavu mezglu, vai savienošana pārī neizdodas.** Platē, iespējams, ir USB versija. Skati [Bluetooth un savienošana pārī](/support/bluetooth/).
-- **Kontaktu saraksts ir tukšs arī pēc 2 dienām.** Skati [nav mezglu vai kontaktu](/support/no-nodes/).
-- **Tu lasi citus, bet neviens neatbild.** Vispirms pārbaudi savu reģionu. Skati [ziņas nepienāk](/support/messages/#reach).
-- **Kas cits.** [Palīdzība](/support/) ir lapa katrai problēmai, un tava [vietējā grupa](/community/) pazīst tīklu tev apkārt.
+- **Lietotne neatrod tavu mezglu, vai savienošana pārī neizdodas.** Varbūt platē ir USB versija. Lasi tālāk lapā [Bluetooth un savienošana pārī](/support/bluetooth/).
+- **Kontaktu saraksts ir tukšs arī pēc 2 dienām.** Lasi tālāk lapā [nav mezglu vai kontaktu](/support/no-nodes/).
+- **Tu lasi citus, bet neviens neatbild.** Vispirms pārbaudi, vai tavs reģions ir pareizs. Lasi tālāk lapā [ziņas nepienāk](/support/messages/#reach).
+- **Kas cits.** Sadaļā [Palīdzība](/support/) ir lapa katrai problēmai, un tava [vietējā grupa](/community/) pazīst tīklu tev apkārt.

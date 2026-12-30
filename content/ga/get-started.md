@@ -6,91 +6,86 @@ eyebrow: 6 chéim · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '63690798'
-  seeded: '2026-12-29'
+  source_hash: '19ed8c4b'
+  seeded: '2026-12-30'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '78cd72a2', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '7cf73f06', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['eadb6927', '829dd900', '73a89ebb', '3698e49e', 'd85f8b39', '6efe7cd2', '626da1bd', '9dfff64d']
+  blocks: ['d26a4ebe', '84202c3f', 'f1d7855f', 'd68ded87', '36611a44', '53e81044', 'ca3511a4', '9b05aa4b', '1168f00e', '26d52ee1', 'c1f4fe16', 'c40e5874', 'de50125c', 'e2df71d7', 'a58c668a', 'abd42710', '62ee9683', '5549f4c0', '64499853', '4345c646', '5cdc20cf', '105ef257', '53ddaf3c', '4e6e21c7', '590f6182', '1a854187', '028862f2', '3447194c', 'f25b16fa', 'ccaf25ad']
 ---
 
-Leanann na céimeanna seo dochtearraí MeshCore 1.19.0. D'fhéadfadh ainmneacha na roghchlár san aip a bheith beagán difriúil idir leaganacha.
+Scríobhadh na céimeanna seo do dhochtearraí MeshCore 1.19.0. I do leagan féin den aip, d'fhéadfadh ainmneacha beagán difriúil a bheith ar na roghchláir.
 
 Tagann na focail seo ar ais i ngach céim:
 
-- Is é an **bord** an raidió beag LoRa a cheannaíonn tú. Iompraíonn LoRa teachtaireachtaí gearra i bhfad ar bheagán cumhachta.
-- Is iad na **dochtearraí** na bogearraí ar an mbord. Ciallaíonn **flaiseáil** iad a shuiteáil air.
-- Is éard is **nód** ann bord a bhfuil MeshCore ag rith air. Déantar **compánach** de do cheannsa: an nód a scríobhann tú uaidh.
+- Is é an **bord** an gléas beag LoRa a cheannaíonn tú. Is teicníc raidió é LoRa a sheolann teachtaireachtaí gearra i bhfad agus a úsáideann beagán cumhachta.
+- Is iad na **dochtearraí** na bogearraí a ritheann ar an mbord. Tugtar **flaiseáil** ar iad a shuiteáil air.
+- Is éard is **nód** ann bord a bhfuil MeshCore air. Tugtar **compánach** ar an nód a seolann tú do theachtaireachtaí féin uaidh.
 - Is éard is **athsheoltóir** ann nód a chuireann teachtaireachtaí daoine eile ar aghaidh.
 
 ## 1. Roghnaigh bord {#device}
 
-Roghnaigh bord ón [leathanach gléasanna](/devices/) a bhfuil compánach luaite leis. Péireálann tú é le d'fhón nó le do ríomhaire glúine thar Bluetooth nó USB. Tá scáileán agus méarchlár dá gcuid féin ag roinnt bord agus oibríonn siad gan fón.
+Deir an [leathanach gléasanna](/devices/) cad dó a bhfuil gach bord oiriúnach. Roghnaigh ceann a bhfuil compánach luaite leis. Péireálann tú é le d'fhón nó le do ríomhaire glúine thar Bluetooth nó USB. Tá boird ann freisin a bhfuil a scáileán agus a méarchlár féin acu, agus ní theastaíonn fón uait leo sin.
 
-Faigh an leagan 868 MHz. Is leor an t-aeróg sa bhosca.
+Faigh an leagan do 868 MHz. Leis an aeróg sa bhosca is féidir leat tosú gan stró.
 
-An bhfuil Meshtastic ag rith ar do bhord faoi láthair? Glacann MeshCore a áit, agus ní féidir leis an 2 cheann labhairt lena chéile.
+An bhfuil Meshtastic ar do bhord faoi láthair? Cuir MeshCore ina áit mar sin. Ina dhiaidh sin ní féidir leat labhairt le nóid Meshtastic a thuilleadh.
 
 {{< callout type="warning" >}}
-Ceangail an aeróg sula gcuireann tú an raidió ar siúl. Má tharchuireann raidió LoRa gan aeróg,
-féadfaidh sé damáiste a dhéanamh dá shlis féin.
+Ceangail an aeróg ar dtús i gcónaí, agus ná cuir an bord ar siúl ach ina dhiaidh sin. Nuair a tharchuireann raidió LoRa gan aeróg, d'fhéadfadh an slis briseadh.
 {{< /callout >}}
 
 ## 2. Suiteáil MeshCore air {#flash}
 
-1. Ceangail an bord le do ríomhaire le cábla sonraí USB. Ní dhéanann roinnt cáblaí ach luchtú, agus ansin ní fheiceann do ríomhaire an bord.
+1. Ceangail an bord le do ríomhaire le cábla USB. Mura bhfeiceann do ríomhaire an bord, bain triail as cábla eile. Ní féidir le roinnt cáblaí ach luchtú.
 2. Oscail an [flaiseálaí](/firmware/flasher/) in Chrome, Edge nó Opera.
-3. Roghnaigh do bhord agus **Compánach, Bluetooth** mar ról. Roghnaigh **Compánach, USB** mura n-úsáidfidh tú é ach le cábla.
-4. Roghnaigh **Suiteáil úr** do bhord nua agus brúigh **Ceangail agus flaiseáil**. I gcás roinnt bord, cóipeálann tú comhad chuig an mbord ina ionad sin; taispeánann an flaiseálaí conas.
+3. Roghnaigh do bhord agus ansin an ról **Compánach, Bluetooth**. Mura n-úsáidfidh tú é ach le cábla, roghnaigh **Compánach, USB**.
+4. I gcás bord nua, roghnaigh **Suiteáil úr** agus brúigh **Ceangail agus flaiseáil**. I gcás roinnt bord, cóipeálann tú féin comhad chuig an mbord. Taispeánann an flaiseálaí duit ansin conas é a dhéanamh.
 
-Roghnaigh **Nuashonrú** nuair a shuiteálann tú leagan níos nuaí níos déanaí. Coinníonn sé do theagmhálaithe agus d'eochair, a n-aithníonn daoine eile do nód aisti. Scriosann suiteáil nua an dá rud.
+Más mian leat leagan níos nuaí níos déanaí, roghnaigh **Nuashonrú**. Coinníonn tú do theagmhálaithe ansin, agus an eochair a n-aithníonn daoine eile do nód aisti freisin. Le suiteáil úr cailleann tú an dá rud.
 
-An stopann sé leath bealaigh? Féach [ní oibríonn an flaiseálaí gréasáin](/support/flasher/).
+Mura n-oibríonn sé, féach [ní oibríonn an flaiseálaí gréasáin](/support/flasher/).
 
 ## 3. Suiteáil an aip {#app}
 
-Ritheann aip oifigiúil MeshCore ar Android, iOS, Windows, macOS agus Linux. Tá nasc chuig gach leagan ar [Aipeanna MeshCore](/apps/), agus deir sé cé mhéad a chosnaíonn sé. Ar ríomhaire is féidir leat [app.meshcore.nz](https://app.meshcore.nz) a úsáid freisin in Chrome nó Edge, le cábla USB.
+Tá aip oifigiúil MeshCore ann do Android, iOS, Windows, macOS agus Linux. Ar [Aipeanna MeshCore](/apps/) tá gach leagan agus a phraghas. Ar ríomhaire ní gá duit aon rud a shuiteáil: oscail [app.meshcore.nz](https://app.meshcore.nz) in Chrome nó Edge agus ceangail do nód le cábla USB.
 
-Is maith linn [KiekR](https://kiekr.app/) freisin, aip teachtaireachtaí don fhón a dhéanann mapáil ar an gclúdach chomh maith. Tá sé i mbéite. Leanann na chéad chéimeanna eile an aip oifigiúil.
+Is maith linn [KiekR](https://kiekr.app/) freisin. Leis an aip sin seolann tú teachtaireachtaí agus feiceann tú ar léarscáil cá bhfuil clúdach agat. Tá KiekR fós i mbéite agus níl sé ann ach don fhón. Baineann na chéad chéimeanna eile leis an aip oifigiúil.
 
 ## 4. Péireáil do nód {#pair}
 
-Cuir do nód ar siúl, oscail an aip agus ceangail leis trí Bluetooth. Nuair a iarrtar
-PIN ort:
+Cuir do nód ar siúl, oscail an aip agus ceangail trí Bluetooth. Má iarrann an aip PIN, tá sé ar scáileán do nóid. Mura bhfuil scáileán ag do nód, is é `123456` an PIN.
 
-- taispeánann nód **le** scáileán PIN; clóscríobh an ceann sin;
-- úsáideann nód **gan** scáileán `123456`.
+Tabhair ainm do do nód ansin. Feiceann gach duine ar an líonra an t-ainm sin, mar sin is fearr gan d'ainm iomlán ná do sheoladh a úsáid.
 
-Ansin tabhair ainm ar do nód. Feiceann gach duine ar an mogalra é, mar sin fág d'ainm iomlán agus do sheoladh as mura mian leat iad a roinnt.
+## 5. Socraigh do réamhshocrú agus do réigiún {#preset}
 
-## 5. Socraigh réamhshocrú agus réigiún do cheantair {#preset}
-
-**Tá an réamhshocrú riachtanach.** Socraíonn sé an mhinicíocht agus 3 luach raidió eile. Le luachanna atá difriúil ó na nóid thart ort, ní chloiseann tú tada. I socruithe raidió na haipe, roghnaigh an réamhshocrú a úsáidtear i do cheantar:
+Caithfidh na luachanna céanna a bheith ag do raidió agus atá ag na nóid thart ort, nó ní chloiseann tú tada. Sin an fáth a bhfuil **réamhshocruithe** ann: socraíonn 1 rogha gach luach i gceart. I socruithe raidió na haipe, roghnaigh an réamhshocrú a úsáidtear in aice leat.
 
 {{< presets >}}
 
-Nach bhfuil do thír ar an liosta? Úsáid **EU/UK (Narrow)** mar sin. Nach bhfuil do réamhshocrú san aip? Cuir isteach a luachanna de láimh.
+Mura bhfuil do thír ar an liosta, roghnaigh **EU/UK (Narrow)**. Má tá do réamhshocrú ar iarraidh san aip, is féidir leat na luachanna a chur isteach de láimh freisin.
 
-**Socraigh an réigiún má úsáideann do cheantar ceann.** Is cód gearr é réigiún don cheantar a bhfuil teachtaireacht dírithe air, mar shampla `nl` don Ísiltír. Níl réigiún ar bith ag compánach nua, agus i gceantair áirithe caitheann athsheoltóirí teachtaireacht gan réigiún i leataobh. Ansin léann tú daoine eile, ach ní théann do theachtaireachtaí féin tríd.
+I gceantair áirithe teastaíonn **réigiún** uait freisin. Is cód gearr é don cheantar inar cheart do do theachtaireacht dul, mar shampla `nl` don Ísiltír. Níl réigiún ar bith ag compánach nua go fóill. Is féidir leat a léamh ansin cad a scríobhann daoine eile, ach ní chuireann athsheoltóirí a fhéachann ar an réigiún do theachtaireachtaí ar aghaidh.
 
-1. Cuardaigh do cheantar sna [socruithe molta](/guides/settings/), nó fiafraigh de do [ghrúpa áitiúil](/community/) cén cód ba cheart a úsáid.
-2. Cuir isteach é mar réigiún réamhshocraithe, i socruithe turgnamhacha na haipe.
+1. Cuardaigh do cheantar sna [socruithe molta](/guides/settings/), nó fiafraigh de do [ghrúpa áitiúil](/community/) cén cód atá uait.
+2. Cuir isteach an cód sin san aip mar réigiún réamhshocraithe. Tá an réimse sna socruithe turgnamhacha.
 
-Nach n-úsáideann do cheantar réigiúin? Fág an réimse folamh.
+Mura n-úsáidtear réigiúin in aice leat, fág an réimse folamh.
 
 ## 6. Abair heileo {#hello}
 
-1. **Cuir tú féin in aithne.** Brúigh an cnaipe fógra san aip agus roghnaigh *flood*. Is teachtaireacht ghearr é *fógra* (advert) le hainm do nóid. Cuireann athsheoltóirí fógra flood ar aghaidh, ionas gur féidir le daoine níos faide i gcéin thú a chur leis freisin.
-2. **Scríobh in Public.** Tá an cainéal seo san aip cheana féin agus ní theastaíonn teagmhálaithe uait chun é a úsáid. Is féidir le duine ar bith a fhaigheann do theachtaireacht í a léamh.
-3. **Tabhair am do do liosta teagmhálaithe.** Bíonn duine le feiceáil ann nuair a shroicheann a fhógra thú. De réir réamhshocraithe seolann athsheoltóirí fógra flood gach 47 uair an chloig, mar sin is gnách liosta folamh an chéad lá.
-4. **Cuir duine leis de láimh.** Ní gá fanacht le fógra: scan cód QR a nóid leis an aip. Taispeánann [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) ceann ar leathanach gach nóid atá cloiste aige.
-5. **Seol teachtaireacht phríobháideach.** Oscail teagmhálaí agus scríobh. Caithfidh tusa a bheith mar theagmhálaí ag an duine eile freisin.
-6. **Cuir cainéal leis.** Tapáil na 3 phonc ag barr na haipe ar dheis, roghnaigh *Add Channel* agus ansin *Join a Hashtag Channel*, agus clóscríobh an t-ainm. Úsáid `#test` le rudaí a thriail. Tá a fhios ag do [ghrúpa áitiúil](/community/) cé na cainéil atá gníomhach in aice leat, mar shampla `#nl`.
+1. **Cuir in iúl go bhfuil tú ann.** Brúigh an cnaipe fógra san aip agus roghnaigh *flood*. Is teachtaireacht ghearr é *fógra* (advert) le hainm do nóid. Cuireann athsheoltóirí ar aghaidh é, ionas gur féidir le daoine níos faide i gcéin thú a chur leis freisin.
+2. **Scríobh rud éigin in Public.** Tá an cainéal sin i d'aip cheana féin. Ní theastaíonn teagmhálaithe uait dó, agus is féidir le duine ar bith a fhaigheann do theachtaireacht í a léamh.
+3. **Tabhair beagán ama do do liosta teagmhálaithe.** Ní fheiceann tú duine go dtí go bhfaigheann tú fógra óna nód. De réir réamhshocraithe seolann athsheoltóirí ceann gach 47 uair an chloig, mar sin d'fhéadfadh do liosta a bheith folamh fós an chéad lá.
+4. **Cuir féin duine leis.** Is féidir é sin a dhéanamh gan fógra freisin: scan cód QR an nóid leis an aip. Ar [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) tá sé ar leathanach gach nóid a chualathas ansin.
+5. **Seol teachtaireacht phríobháideach.** Oscail teagmhálaí agus clóscríobh do theachtaireacht. Caithfidh tusa a bheith mar theagmhálaí ag an duine eile freisin.
+6. **Cuir cainéal leis.** Tapáil na 3 phonc ag an mbarr ar dheis, roghnaigh *Add Channel* agus ansin *Join a Hashtag Channel*, agus clóscríobh an t-ainm. Le haghaidh tástála, úsáid `#test`. Tá a fhios ag do [ghrúpa áitiúil](/community/) cé na cainéil atá in aice leat, mar shampla `#nl`.
 
-Ar mhaith leat bualadh leis na daoine eile go pearsanta? Féach ar na [cruinnithe](/meetings/) in aice leat.
+Ar mhaith leat bualadh leis na daoine eile go pearsanta freisin? Féach an bhfuil [cruinniú](/meetings/) in aice leat.
 
 ## Nuair nach n-oibríonn rud éigin {#troubleshooting}
 
-- **Ní aimsíonn an aip do nód, nó teipeann ar an bpéireáil.** B'fhéidir gurb é an leagan USB atá ar an mbord. Féach [Bluetooth agus péireáil](/support/bluetooth/).
-- **Tá do liosta teagmhálaithe fós folamh tar éis 2 lá.** Féach [gan nóid ná teagmhálaithe](/support/no-nodes/).
-- **Léann tú daoine eile, ach ní fhreagraíonn aon duine.** Seiceáil do réigiún ar dtús. Féach [ní shroicheann teachtaireachtaí a gceann scríbe](/support/messages/#reach).
-- **Rud éigin eile.** Tá leathanach ag [Cabhair](/support/) do gach fadhb, agus tá aithne ag do [ghrúpa áitiúil](/community/) ar an líonra thart ort.
+- **Ní aimsíonn an aip do nód, nó teipeann ar an bpéireáil.** B'fhéidir gur chuir tú an leagan USB ar do bhord. Léigh tuilleadh ag [Bluetooth agus péireáil](/support/bluetooth/).
+- **Tá do liosta teagmhálaithe fós folamh tar éis 2 lá.** Léigh tuilleadh ag [gan nóid ná teagmhálaithe](/support/no-nodes/).
+- **Léann tú daoine eile, ach ní fhreagraíonn aon duine.** Seiceáil ar dtús an bhfuil do réigiún ceart. Léigh tuilleadh ag [ní shroicheann teachtaireachtaí a gceann scríbe](/support/messages/#reach).
+- **Rud éigin eile.** Tá leathanach do gach fadhb in [Cabhair](/support/), agus tá aithne ag do [ghrúpa áitiúil](/community/) ar an líonra thart ort.

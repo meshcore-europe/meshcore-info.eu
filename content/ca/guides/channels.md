@@ -13,7 +13,7 @@ translation:
   blocks: ['4523a46d', '5241f446', 'fde6ee7b', '4c617afb']
 ---
 
-Un canal és un xat de grup a la xarxa mesh. Si el nom d'un canal comença per #, el canal pren la clau d'aquest nom. A l'app de MeshCore, toca els 3 punts de dalt a la dreta, tria *Add Channel* i després *Join a Hashtag Channel*, i escriu el nom, amb el #. El canal Public ja està configurat.
+Un canal és un xat de grup a la xarxa mesh. Si el nom d'un canal comença per #, el canal pren la clau d'aquest nom. A l'app de MeshCore, toca els 3 punts de dalt a la dreta, tria *Afegeix un canal* i després *Uneix-te a un canal d'etiquetes*, i escriu el nom, amb el #. El canal Public ja està configurat.
 
 La llista de sota ve del [MeshCore Analyzer](https://meshcore-analyzer.eu/). Descodifica els canals que els seus observadors senten arreu d'Europa. Un observador és un node que informa per internet del que sent. Només hi surten canals dels quals tothom pot saber la clau: #canals i Public. La pàgina mostra com d'actiu és un canal, no els seus missatges.
 

@@ -13,7 +13,7 @@ translation:
   blocks: ['4523a46d', '5241f446', 'fde6ee7b', '4c617afb']
 ---
 
-A csatorna egy csoportos csevegés a mesh hálózaton. Ha egy csatorna neve #-tel kezdődik, a kulcsa ebből a névből származik. A MeshCore appban koppints a jobb felső sarokban lévő 3 pontra, válaszd az *Add Channel*, majd a *Join a Hashtag Channel* menüpontot, és írd be a nevet a #-tel együtt. A Public csatorna már be van állítva.
+A csatorna egy csoportos csevegés a mesh hálózaton. Ha egy csatorna neve #-tel kezdődik, a kulcsa ebből a névből származik. A MeshCore appban koppints a jobb felső sarokban lévő 3 pontra, válaszd a *Csatorna hozzáadása*, majd a *Csatlakozás #hashtag csatornához* menüpontot, és írd be a nevet a #-tel együtt. A Public csatorna már be van állítva.
 
 Az alábbi lista a [MeshCore Analyzer](https://meshcore-analyzer.eu/) oldalról származik. Dekódolja azokat a csatornákat, amelyeket a megfigyelői Európa-szerte hallanak. A megfigyelő olyan csomópont, amely az interneten keresztül jelenti, amit hall. Csak azok a csatornák szerepelnek, amelyeknek a kulcsát bárki ismerheti: a #csatornák és a Public. Az oldal azt mutatja, mennyire aktív egy csatorna, nem az üzeneteit.
 

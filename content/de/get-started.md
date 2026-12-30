@@ -6,91 +6,86 @@ eyebrow: 6 Schritte · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '63690798'
-  seeded: '2026-12-29'
+  source_hash: '19ed8c4b'
+  seeded: '2026-12-30'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '78cd72a2', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '7cf73f06', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['eadb6927', '829dd900', '73a89ebb', '3698e49e', 'd85f8b39', '6efe7cd2', '626da1bd', '9dfff64d']
+  blocks: ['d26a4ebe', '84202c3f', 'f1d7855f', 'd68ded87', '36611a44', '53e81044', 'ca3511a4', '9b05aa4b', '1168f00e', '26d52ee1', 'c1f4fe16', 'c40e5874', 'de50125c', 'e2df71d7', 'a58c668a', 'abd42710', '62ee9683', '5549f4c0', '64499853', '4345c646', '5cdc20cf', '105ef257', '53ddaf3c', '4e6e21c7', '590f6182', '1a854187', '028862f2', '3447194c', 'f25b16fa', 'ccaf25ad']
 ---
 
-Diese Schritte folgen der MeshCore-Firmware 1.19.0. Menünamen in der App können sich je nach Version etwas unterscheiden.
+Diese Schritte sind für die MeshCore-Firmware 1.19.0 geschrieben. In deiner Version der App können die Menüs etwas anders heißen.
 
 Diese Wörter kommen in jedem Schritt vor:
 
-- Ein **Board** ist das kleine LoRa-Funkgerät, das du kaufst. LoRa trägt kurze Nachrichten weit, mit wenig Strom.
-- **Firmware** ist die Software auf dem Board. **Flashen** heißt, sie darauf zu installieren.
-- Ein **Knoten** ist ein Board, auf dem MeshCore läuft. Deiner wird ein **Companion**: der Knoten, von dem du Nachrichten schreibst.
+- Ein **Board** ist das kleine LoRa-Gerät, das du kaufst. LoRa ist eine Funktechnik, die kurze Nachrichten über große Entfernungen sendet und wenig Strom braucht.
+- **Firmware** ist die Software, die auf dem Board läuft. Sie aufzuspielen heißt **flashen**.
+- Ein **Knoten** ist ein Board mit MeshCore. Der Knoten, mit dem du selbst Nachrichten schreibst, heißt **Companion**.
 - Ein **Repeater** ist ein Knoten, der Nachrichten von anderen weitergibt.
 
 ## 1. Wähle ein Board {#device}
 
-Wähle auf der [Geräteseite](/devices/) ein Board, bei dem Companion steht. Du koppelst es über Bluetooth oder USB mit deinem Handy oder Laptop. Manche Boards haben ein eigenes Display und eine Tastatur und funktionieren ohne Handy.
+Auf der [Geräteseite](/devices/) steht bei jedem Board, wofür es sich eignet. Nimm eins, bei dem Companion steht. Du koppelst es über Bluetooth oder USB mit deinem Handy oder Laptop. Es gibt auch Boards mit eigenem Display und eigener Tastatur, und dafür brauchst du kein Handy.
 
-Nimm die 868-MHz-Version. Die mitgelieferte Antenne reicht aus.
+Nimm die Version für 868 MHz. Mit der Antenne, die dabei ist, kannst du einfach loslegen.
 
-Läuft auf deinem Board jetzt Meshtastic? MeshCore ersetzt es, und die 2 können nicht miteinander sprechen.
+Ist auf deinem Board gerade Meshtastic? Dann ersetzt du es durch MeshCore. Mit Meshtastic-Knoten kannst du danach nicht mehr schreiben.
 
 {{< callout type="warning" >}}
-Schraub die Antenne an, bevor du das Funkgerät einschaltest. Ein LoRa-Funkgerät,
-das ohne Antenne sendet, kann seinen eigenen Chip beschädigen.
+Schließ immer zuerst die Antenne an und schalte das Board erst dann ein. Wenn ein LoRa-Funkgerät ohne Antenne sendet, kann der Chip kaputtgehen.
 {{< /callout >}}
 
 ## 2. Installiere MeshCore darauf {#flash}
 
-1. Verbinde das Board mit einem USB-Datenkabel mit deinem Computer. Manche Kabel laden nur, und dann sieht der Computer das Board nicht.
+1. Verbinde das Board mit einem USB-Kabel mit deinem Computer. Sieht dein Computer das Board nicht, probier ein anderes Kabel. Manche Kabel können nur laden.
 2. Öffne den [Flasher](/firmware/flasher/) in Chrome, Edge oder Opera.
-3. Wähle dein Board und als Rolle **Companion, Bluetooth**. Wähle **Companion, USB**, wenn du es nur mit einem Kabel nutzt.
-4. Wähle für ein neues Board **Neuinstallation** und klicke auf **Verbinden und flashen**. Bei manchen Boards kopierst du stattdessen eine Datei auf das Board; der Flasher zeigt, wie.
+3. Wähle dein Board und danach die Rolle **Companion, Bluetooth**. Nutzt du es später nur mit Kabel, nimm **Companion, USB**.
+4. Wähle bei einem neuen Board **Neuinstallation** und klicke auf **Verbinden und flashen**. Bei manchen Boards kopierst du selbst eine Datei auf das Board. Der Flasher zeigt dir dann, wie das geht.
 
-Wähle **Update**, wenn du später eine neuere Version installierst. Das behält deine Kontakte und deinen Schlüssel, an dem andere deinen Knoten erkennen. Eine Neuinstallation löscht beides.
+Willst du später eine neuere Version, wähle **Update**. Du behältst dann deine Kontakte und auch den Schlüssel, an dem andere deinen Knoten erkennen. Bei einer Neuinstallation ist beides weg.
 
-Bricht es mittendrin ab? Sieh bei [der Web-Flasher funktioniert nicht](/support/flasher/) nach.
+Klappt es nicht, dann hilft [der Web-Flasher funktioniert nicht](/support/flasher/) weiter.
 
 ## 3. App installieren {#app}
 
-Die offizielle MeshCore-App läuft auf Android, iOS, Windows, macOS und Linux. [MeshCore-Apps](/apps/) verlinkt jede Version und sagt, was sie kostet. Auf einem Computer kannst du auch [app.meshcore.nz](https://app.meshcore.nz) in Chrome oder Edge nutzen, über ein USB-Kabel.
+Die offizielle MeshCore-App gibt es für Android, iOS, Windows, macOS und Linux. Unter [MeshCore-Apps](/apps/) stehen alle Versionen und was sie kosten. Auf einem Computer musst du nichts installieren: Öffne [app.meshcore.nz](https://app.meshcore.nz) in Chrome oder Edge und schließ deinen Knoten mit einem USB-Kabel an.
 
-Wir mögen auch [KiekR](https://kiekr.app/), eine Handy-App zum Schreiben, die außerdem die Abdeckung kartiert. Sie ist in der Beta. Die nächsten Schritte folgen der offiziellen App.
+Wir sind auch Fans von [KiekR](https://kiekr.app/). Mit dieser App schreibst du Nachrichten und siehst auf einer Karte, wo du Empfang hast. KiekR ist noch in der Beta und nur für dein Handy. Bei den nächsten Schritten geht es um die offizielle App.
 
 ## 4. Knoten koppeln {#pair}
 
-Schalte deinen Knoten ein, öffne die App und verbinde dich per Bluetooth mit
-ihm. Wenn die App nach einer PIN fragt:
+Schalte deinen Knoten ein, öffne die App und verbinde dich über Bluetooth. Fragt die App nach einer PIN, steht sie auf dem Display deines Knotens. Hat dein Knoten kein Display, ist es `123456`.
 
-- Ein Knoten **mit** Display zeigt eine PIN an. Gib diese ein.
-- Ein Knoten **ohne** Display nutzt `123456`.
+Gib deinem Knoten danach einen Namen. Alle im Mesh sehen diesen Namen, also nimm lieber nicht deinen vollen Namen oder deine Adresse.
 
-Gib deinem Knoten dann einen Namen. Jeder im Mesh kann ihn sehen, also lass deinen vollen Namen und deine Adresse weg, außer du willst sie teilen.
+## 5. Stell dein Preset und deine Region ein {#preset}
 
-## 5. Stelle das Preset und die Region deiner Gegend ein {#preset}
-
-**Das Preset ist Pflicht.** Es legt die Frequenz und 3 weitere Funkwerte fest. Mit anderen Werten als die Knoten um dich herum hörst du nichts. Wähle in den Funkeinstellungen der App das Preset, das deine Gegend nutzt:
+Dein Funkgerät muss dieselben Werte haben wie die Knoten um dich herum, sonst hörst du nichts. Dafür gibt es **Presets**: 1 Auswahl stellt alle Werte richtig ein. Wähle in den Funkeinstellungen der App das Preset, das die Leute in deiner Nähe nutzen.
 
 {{< presets >}}
 
-Steht dein Land nicht dabei? Dann nimm **EU/UK (Narrow)**. Steht dein Preset nicht in der App? Tippe seine Werte von Hand ein.
+Steht dein Land nicht dabei, nimm **EU/UK (Narrow)**. Fehlt dein Preset in der App, kannst du die Werte auch selbst eintragen.
 
-**Stelle die Region ein, wenn deine Gegend eine nutzt.** Eine Region ist ein kurzer Code für das Gebiet, für das eine Nachricht gedacht ist, etwa `nl` für die Niederlande. Ein neuer Companion hat keine, und in manchen Gegenden verwerfen Repeater eine Nachricht ohne Region. Du liest dann die anderen, während deine eigenen Nachrichten nicht durchkommen.
+In manchen Gegenden brauchst du auch eine **Region**. Das ist ein kurzer Code für das Gebiet, in das deine Nachricht soll, etwa `nl` für die Niederlande. Auf einem neuen Companion ist noch keine eingestellt. Du kannst dann zwar lesen, was andere schreiben, aber Repeater, die auf die Region achten, geben deine Nachrichten nicht weiter.
 
-1. Suche deine Gegend in den [empfohlenen Einstellungen](/guides/settings/), oder frag deine [lokale Gruppe](/community/), welchen Code du brauchst.
-2. Trag ihn als Standardregion ein, in den experimentellen Einstellungen der App.
+1. Such deine Gegend in den [empfohlenen Einstellungen](/guides/settings/) oder frag deine [lokale Gruppe](/community/), welchen Code du brauchst.
+2. Trag diesen Code in der App als Standardregion ein. Das Feld findest du in den experimentellen Einstellungen.
 
-Nutzt deine Gegend keine Regionen? Lass das Feld leer.
+Nutzt bei dir niemand Regionen, lass das Feld leer.
 
 ## 6. Sag Hallo {#hello}
 
-1. **Melde dich an.** Drücke in der App auf die Advert-Taste und wähle *Flood*. Ein *Advert* ist eine kurze Nachricht mit dem Namen deines Knotens. Repeater geben einen Flood-Advert weiter, damit dich auch Leute weiter weg hinzufügen können.
-2. **Schreib in Public.** Dieser Kanal ist schon in der App, und du brauchst dafür keine Kontakte. Jeder, der deine Nachricht empfängt, kann sie lesen.
-3. **Gib deiner Kontaktliste Zeit.** Jemand erscheint dort, sobald sein Advert dich erreicht. Repeater senden standardmäßig alle 47 Stunden einen Flood-Advert, eine leere Liste am ersten Tag ist also normal.
-4. **Füge jemanden von Hand hinzu.** Du musst nicht auf einen Advert warten: Scanne den QR-Code des Knotens mit der App. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) zeigt einen auf der Seite jedes Knotens, den es gehört hat.
-5. **Sende eine private Nachricht.** Öffne einen Kontakt und schreib. Die andere Person muss dich auch als Kontakt haben.
-6. **Füg einen Kanal hinzu.** Tipp in der App oben rechts auf die 3 Punkte, wähle *Add Channel* und dann *Join a Hashtag Channel* und gib den Namen ein. Zum Ausprobieren nimmst du `#test`. Deine [lokale Gruppe](/community/) weiß, welche Kanäle in deiner Nähe aktiv sind, etwa `#nl`.
+1. **Zeig, dass du da bist.** Drücke in der App auf die Advert-Taste und wähle *Flood*. Ein *Advert* ist eine kurze Nachricht mit dem Namen deines Knotens. Repeater geben ihn weiter, damit dich auch Leute weiter weg hinzufügen können.
+2. **Schreib etwas in Public.** Diesen Kanal gibt es in deiner App schon. Du brauchst dafür keine Kontakte, und alle, die deine Nachricht empfangen, können sie lesen.
+3. **Gib deiner Kontaktliste etwas Zeit.** Du siehst jemanden erst, wenn du einen Advert von diesem Knoten empfangen hast. Repeater senden standardmäßig alle 47 Stunden einen, am ersten Tag kann deine Liste also noch leer sein.
+4. **Füg selbst jemanden hinzu.** Das geht auch ohne Advert: Scann mit der App den QR-Code des Knotens. Auf [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) findest du ihn auf der Seite jedes Knotens, der dort gehört wurde.
+5. **Schick eine private Nachricht.** Öffne einen Kontakt und tipp deine Nachricht. Die andere Person muss dich auch als Kontakt haben.
+6. **Füg einen Kanal hinzu.** Tipp oben rechts auf die 3 Punkte, wähle *Kanal hinzufügen* und dann *Einem Hashtag-Kanal beitreten* und gib den Namen ein. Für einen Test nimmst du `#test`. Deine [lokale Gruppe](/community/) weiß, welche Kanäle es in deiner Nähe gibt, etwa `#nl`.
 
-Willst du die anderen persönlich treffen? Sieh dir die [Treffen](/meetings/) in deiner Nähe an.
+Willst du die anderen auch mal persönlich treffen? Dann schau, ob es ein [Treffen](/meetings/) in deiner Nähe gibt.
 
 ## Wenn etwas nicht klappt {#troubleshooting}
 
-- **Die App findet deinen Knoten nicht, oder das Koppeln klappt nicht.** Vielleicht läuft auf dem Board die USB-Version. Sieh bei [Bluetooth und Kopplung](/support/bluetooth/) nach.
-- **Deine Kontaktliste ist nach 2 Tagen noch leer.** Sieh bei [keine Knoten oder Kontakte](/support/no-nodes/) nach.
-- **Du liest andere, und niemand antwortet.** Prüfe zuerst deine Region. Sieh bei [Nachrichten kommen nicht an](/support/messages/#reach) nach.
-- **Etwas anderes.** [Hilfe](/support/) hat eine Seite pro Problem, und deine [lokale Gruppe](/community/) kennt das Mesh um dich herum.
+- **Die App findet deinen Knoten nicht, oder das Koppeln klappt nicht.** Vielleicht hast du die USB-Version auf dein Board gespielt. Lies weiter bei [Bluetooth und Kopplung](/support/bluetooth/).
+- **Deine Kontaktliste ist nach 2 Tagen noch leer.** Lies weiter bei [keine Knoten oder Kontakte](/support/no-nodes/).
+- **Du liest andere, aber niemand antwortet.** Prüf zuerst, ob deine Region stimmt. Lies weiter bei [Nachrichten kommen nicht an](/support/messages/#reach).
+- **Etwas anderes.** In der [Hilfe](/support/) gibt es zu jedem Problem eine Seite, und deine [lokale Gruppe](/community/) kennt das Mesh in deiner Nähe.

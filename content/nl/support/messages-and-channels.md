@@ -22,7 +22,7 @@ Hoor je niets, kijk dan eerst naar je preset: de frequentie, de bandbreedte, de 
 
 Hoort niemand jou, dan zit je preset goed, want anders zou je de anderen ook niet kunnen lezen. Kijk dan eerst naar je regio. Een nieuwe companion heeft er nog geen, en in een gebied waar repeaters berichten zonder regio niet doorgeven, komt jouw bericht daar niet verder. Stel de regio van je gebied in. Helpt dat niet, dan hoor jij de repeater wel, maar hij jou niet. Zoek een hogere plek of ga naar buiten, en kijk of je antenne goed vastgedraaid zit.
 
-Testen doe je met een bericht in het kanaal `#test`. Staat dat nog niet in je app, tik dan rechtsboven op de 3 puntjes, kies *Add Channel* en daarna *Join a Hashtag Channel*, en typ `#test`. Zoek je bericht daarna op bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu. Daar zie je hoeveel observers je bericht hebben gehoord en welke repeaters het hebben doorgegeven. Een observer is een node die via MQTT doorstuurt wat hij hoort. Staat je bericht er na 2 minuten nog niet, dan heeft geen enkele observer het gehoord.
+Testen doe je met een bericht in het kanaal `#test`. Staat dat nog niet in je app, tik dan rechtsboven op de 3 puntjes, kies *Kanaal toevoegen* en daarna *Deelnemen aan een hashtag-kanaal*, en typ `#test`. Zoek je bericht daarna op bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu. Daar zie je hoeveel observers je bericht hebben gehoord en welke repeaters het hebben doorgegeven. Een observer is een node die via MQTT doorstuurt wat hij hoort. Staat je bericht er na 2 minuten nog niet, dan heeft geen enkele observer het gehoord.
 
 Lees meer: [je bericht komt niet weg](/support/messages/#reach) en [er verschijnen geen nodes of contacten](/support/no-nodes/).
 
@@ -70,7 +70,7 @@ Lees meer: [kanalen vinden](/guides/channels/).
 
 ## Hoe maak ik een kanaal of een privékanaal, en hoe doe ik mee? {#make-channel}
 
-Een kanaal bestaat uit een naam en een sleutel. Bij een hashtagkanaal volgt de sleutel uit de naam. Zo'n kanaal maken en eraan meedoen gaat dus op dezelfde manier: tik rechtsboven in de app op de 3 puntjes, kies *Add Channel* en daarna *Join a Hashtag Channel*, en typ de naam. Iedereen die de naam kent of raadt, kan meelezen.
+Een kanaal bestaat uit een naam en een sleutel. Bij een hashtagkanaal volgt de sleutel uit de naam. Zo'n kanaal maken en eraan meedoen gaat dus op dezelfde manier: tik rechtsboven in de app op de 3 puntjes, kies *Kanaal toevoegen* en daarna *Deelnemen aan een hashtag-kanaal*, en typ de naam. Iedereen die de naam kent of raadt, kan meelezen.
 
 Een privékanaal krijgt een willekeurige sleutel. Open de kanalen in de app, voeg er een toe en kies voor een privékanaal. De app maakt de sleutel en laat een QR-code zien met de naam en de sleutel erin. Laat die code zien aan de mensen die je erbij wilt hebben, of stuur de sleutel als privébericht via de mesh. Zet hem nooit in een kanaal of een groepschat. Wie de sleutel heeft, kan lezen, schrijven en de sleutel weer doorgeven, en terughalen kun je hem niet.
 

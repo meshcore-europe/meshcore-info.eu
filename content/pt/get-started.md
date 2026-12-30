@@ -6,91 +6,86 @@ eyebrow: 6 passos · MeshCore 1.19.0
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '63690798'
-  seeded: '2026-12-29'
+  source_hash: '19ed8c4b'
+  seeded: '2026-12-30'
   fields: {title: '61e8d44a', lead: 'e7718f68', description: '5fb23651', eyebrow: '5e491269'}
-  sections: ['3d3ab557', '3e861e21', '16cebe08', '2d9e6ca1', 'e58586cd', 'bc9e042e', '78cd72a2', '69b10ed3']
-  blocks: ['98595c21', '84202c3f', 'b3fff104', 'd68ded87', '9b5bf5ec', '2c8f36ea', '2d546178', '081db416', '1168f00e', 'd61cfc12', 'bbfea73e', '47def86b', 'de50125c', '8d974a9d', '62295909', 'abd42710', 'c08a865a', '7d1eb0b9', '15090f80', 'de69e109', 'f3ce3be8', '5cdc20cf', '94bf80f4', 'b88076ed', 'a474cc55', '22ecfaf8', '1a854187', '7cf73f06', '4640f4ab', 'f25b16fa', 'fc9798ef']
+  sections: ['eadb6927', '829dd900', '73a89ebb', '3698e49e', 'd85f8b39', '6efe7cd2', '626da1bd', '9dfff64d']
+  blocks: ['d26a4ebe', '84202c3f', 'f1d7855f', 'd68ded87', '36611a44', '53e81044', 'ca3511a4', '9b05aa4b', '1168f00e', '26d52ee1', 'c1f4fe16', 'c40e5874', 'de50125c', 'e2df71d7', 'a58c668a', 'abd42710', '62ee9683', '5549f4c0', '64499853', '4345c646', '5cdc20cf', '105ef257', '53ddaf3c', '4e6e21c7', '590f6182', '1a854187', '028862f2', '3447194c', 'f25b16fa', 'ccaf25ad']
 ---
 
-Estes passos seguem o firmware MeshCore 1.19.0. Os nomes dos menus na app podem variar um pouco entre versões.
+Estes passos estão escritos para o firmware MeshCore 1.19.0. Na tua versão da app, os menus podem ter nomes um pouco diferentes.
 
 Estas palavras aparecem em todos os passos:
 
-- Uma **placa** é o pequeno rádio LoRa que compras. O LoRa leva mensagens curtas a longa distância com pouca energia.
-- O **firmware** é o software da placa. **Flashar** é instalá-lo lá.
-- Um **nó** é uma placa que corre o MeshCore. O teu passa a ser um **companion**: o nó a partir do qual escreves.
+- Uma **placa** é o pequeno aparelho LoRa que compras. O LoRa é uma técnica de rádio que envia mensagens curtas a longa distância e gasta pouca energia.
+- O **firmware** é o software que corre na placa. Instalá-lo lá chama-se **flashar**.
+- Um **nó** é uma placa com o MeshCore. O nó com que envias as tuas próprias mensagens chama-se **companion**.
 - Um **repetidor** é um nó que reencaminha mensagens de outros.
 
 ## 1. Escolhe uma placa {#device}
 
-Escolhe na [página de dispositivos](/devices/) uma placa que indique companion. Emparelha-la com o telemóvel ou o portátil por Bluetooth ou USB. Algumas placas têm ecrã e teclado próprios, e funcionam sem telemóvel.
+A [página de dispositivos](/devices/) diz para que serve cada placa. Escolhe uma que indique companion. Emparelha-la com o telemóvel ou o portátil por Bluetooth ou USB. Também há placas com ecrã e teclado próprios, e com essas não precisas de telemóvel.
 
-Compra a versão de 868 MHz. A antena que vem na caixa serve.
+Compra a versão para 868 MHz. Com a antena que vem na caixa podes começar à vontade.
 
-A tua placa corre Meshtastic agora? O MeshCore substitui-o, e os 2 não conseguem falar um com o outro.
+A tua placa tem o Meshtastic agora? Então troca-lo pelo MeshCore. Depois disso já não consegues falar com nós Meshtastic.
 
 {{< callout type="warning" >}}
-Monta a antena antes de ligares o rádio. Um rádio LoRa que transmite sem
-antena pode danificar o próprio chip.
+Monta sempre primeiro a antena e só depois liga a placa. Quando um rádio LoRa transmite sem antena, o chip pode avariar.
 {{< /callout >}}
 
 ## 2. Instala-lhe o MeshCore {#flash}
 
-1. Liga a placa ao computador com um cabo USB de dados. Alguns cabos só carregam, e então o computador não vê a placa.
+1. Liga a placa ao computador com um cabo USB. Se o computador não vir a placa, experimenta outro cabo. Alguns cabos só servem para carregar.
 2. Abre o [flasher](/firmware/flasher/) no Chrome, Edge ou Opera.
-3. Escolhe a tua placa, e **Companion, Bluetooth** como função. Escolhe **Companion, USB** se só a fores usar com um cabo.
-4. Escolhe **Instalação limpa** para uma placa nova e carrega em **Ligar e instalar**. Em algumas placas copias antes um ficheiro para a placa; o flasher mostra como.
+3. Escolhe a tua placa e depois a função **Companion, Bluetooth**. Se só a fores usar com um cabo, escolhe **Companion, USB**.
+4. Numa placa nova, escolhe **Instalação limpa** e carrega em **Ligar e instalar**. Em algumas placas és tu que copias um ficheiro para a placa. O flasher mostra-te então como se faz.
 
-Escolhe **Atualizar** quando mais tarde instalares uma versão mais recente. Mantém os teus contactos e a tua chave, que é como os outros reconhecem o teu nó. Uma instalação nova apaga os dois.
+Se mais tarde quiseres uma versão mais recente, escolhe **Atualizar**. Assim ficas com os teus contactos e também com a chave pela qual os outros reconhecem o teu nó. Com uma instalação limpa perdes os dois.
 
-Pára a meio? Vê [o flasher web não funciona](/support/flasher/).
+Se não resultar, vê [o flasher web não funciona](/support/flasher/).
 
 ## 3. Instala a aplicação {#app}
 
-A app oficial do MeshCore corre em Android, iOS, Windows, macOS e Linux. [Apps MeshCore](/apps/) tem ligações para todas as versões e diz quanto custam. Num computador também podes usar [app.meshcore.nz](https://app.meshcore.nz) no Chrome ou Edge, com um cabo USB.
+A app oficial do MeshCore existe para Android, iOS, Windows, macOS e Linux. Em [Apps MeshCore](/apps/) estão todas as versões e quanto custam. Num computador não precisas de instalar nada: abre [app.meshcore.nz](https://app.meshcore.nz) no Chrome ou Edge e liga o teu nó com um cabo USB.
 
-Também gostamos do [KiekR](https://kiekr.app/), uma app de mensagens para telemóvel que também mapeia a cobertura. Está em beta. Os passos seguintes seguem a app oficial.
+Também gostamos do [KiekR](https://kiekr.app/). Com essa app envias mensagens e vês num mapa onde tens cobertura. O KiekR ainda está em beta e é só para o telemóvel. Os passos seguintes são sobre a app oficial.
 
 ## 4. Emparelha o teu nó {#pair}
 
-Liga o nó, abre a aplicação e liga-te a ele por Bluetooth. Quando te pedirem
-um PIN:
+Liga o teu nó, abre a app e estabelece a ligação por Bluetooth. Se a app pedir um PIN, encontra-lo no ecrã do teu nó. Se o teu nó não tiver ecrã, é `123456`.
 
-- num nó **com** ecrã, aparece um PIN; escreve esse;
-- num nó **sem** ecrã, o PIN é `123456`.
+Depois dá um nome ao teu nó. Toda a gente na malha vê esse nome, por isso é melhor não usares o teu nome completo nem a tua morada.
 
-Depois dá um nome ao teu nó. Toda a gente na mesh o pode ver, por isso deixa de fora o teu nome completo e a tua morada, a não ser que os queiras partilhar.
+## 5. Define a tua predefinição e a tua região {#preset}
 
-## 5. Define a predefinição e a região da tua zona {#preset}
-
-**A predefinição é obrigatória.** Define a frequência e outros 3 valores de rádio. Com valores diferentes dos nós à tua volta, não ouves nada. Nas definições de rádio da app, escolhe a predefinição que a tua zona usa:
+O teu rádio tem de usar os mesmos valores que os nós à tua volta, senão não ouves nada. É para isso que servem as **predefinições**: com 1 escolha ficam certos todos os valores. Nas definições de rádio da app, escolhe a predefinição que se usa perto de ti.
 
 {{< presets >}}
 
-O teu país não está na lista? Então usa **EU/UK (Narrow)**. A tua predefinição não está na app? Escreve os valores dela à mão.
+Se o teu país não estiver na lista, escolhe **EU/UK (Narrow)**. Se a tua predefinição faltar na app, também podes escrever os valores.
 
-**Define a região se a tua zona usar uma.** Uma região é um código curto para a zona a que uma mensagem se destina, como `nl` para os Países Baixos. Um companion novo não tem nenhuma, e em algumas zonas os repetidores descartam uma mensagem sem região. Nesse caso lês os outros, mas as tuas mensagens não passam.
+Em algumas zonas também precisas de uma **região**. É um código curto para a zona aonde a tua mensagem deve chegar, como `nl` para os Países Baixos. Um companion novo ainda não tem nenhuma. Nesse caso consegues ler o que os outros escrevem, mas os repetidores que olham para a região não reencaminham as tuas mensagens.
 
-1. Procura a tua zona nas [definições recomendadas](/guides/settings/), ou pergunta ao teu [grupo local](/community/) que código usar.
-2. Introduz o código como região por omissão, nas definições experimentais da app.
+1. Procura a tua zona nas [definições recomendadas](/guides/settings/), ou pergunta ao teu [grupo local](/community/) de que código precisas.
+2. Escreve esse código na app como região por omissão. O campo está nas definições experimentais.
 
-A tua zona não usa regiões? Deixa o campo vazio.
+Se perto de ti não se usam regiões, deixa o campo vazio.
 
 ## 6. Diz olá {#hello}
 
-1. **Anuncia-te.** Carrega no botão de anúncio na app e escolhe *flood*. Um *anúncio* (advert) é uma mensagem curta com o nome do teu nó. Os repetidores reencaminham um anúncio flood, para que pessoas mais longe te possam adicionar.
-2. **Escreve em Public.** Este canal já está na app, e não precisas de contactos para o usar. Toda a gente que recebe a tua mensagem a pode ler.
-3. **Dá tempo à tua lista de contactos.** Alguém aparece lá quando o seu anúncio chega até ti. Os repetidores enviam um anúncio flood a cada 47 horas por omissão, por isso uma lista vazia no primeiro dia é normal.
-4. **Adiciona alguém à mão.** Não tens de esperar por um anúncio: lê o código QR do nó dessa pessoa com a app. O [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) mostra um na página de cada nó que ouviu.
-5. **Envia uma mensagem privada.** Abre um contacto e escreve. A outra pessoa também tem de te ter como contacto.
-6. **Adiciona um canal.** Toca nos 3 pontos no canto superior direito da app, escolhe *Add Channel* e depois *Join a Hashtag Channel*, e escreve o nome. Usa `#test` para experimentar. O teu [grupo local](/community/) sabe que canais estão ativos perto de ti, como `#nl`.
+1. **Mostra que estás aí.** Carrega no botão de anúncio na app e escolhe *flood*. Um *anúncio* (advert) é uma mensagem curta com o nome do teu nó. Os repetidores reencaminham-no, para que pessoas mais longe também te possam adicionar.
+2. **Escreve algo em Public.** Esse canal já está na tua app. Não precisas de contactos, e toda a gente que recebe a tua mensagem pode lê-la.
+3. **Dá algum tempo à tua lista de contactos.** Só vês alguém depois de receberes um anúncio do nó dessa pessoa. Os repetidores enviam um a cada 47 horas por omissão, por isso no primeiro dia a tua lista ainda pode estar vazia.
+4. **Adiciona tu alguém.** Também dá sem anúncio: lê com a app o código QR do nó. Em [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) encontra-lo na página de cada nó que foi ouvido lá.
+5. **Envia uma mensagem privada.** Abre um contacto e escreve a tua mensagem. A outra pessoa também tem de te ter como contacto.
+6. **Adiciona um canal.** Toca nos 3 pontos no canto superior direito, escolhe *Adicionar Canal* e depois *Juntar-se a um Canal Hashtag*, e escreve o nome. Para um teste, usa `#test`. O teu [grupo local](/community/) sabe que canais há perto de ti, como `#nl`.
 
-Queres conhecer os outros pessoalmente? Vê os [encontros](/meetings/) perto de ti.
+Gostavas de conhecer os outros ao vivo? Vê se há um [encontro](/meetings/) perto de ti.
 
 ## Quando algo não funciona {#troubleshooting}
 
-- **A app não encontra o teu nó, ou o emparelhamento falha.** A placa pode ter a versão USB. Vê [Bluetooth e emparelhamento](/support/bluetooth/).
-- **A tua lista de contactos continua vazia ao fim de 2 dias.** Vê [sem nós nem contactos](/support/no-nodes/).
-- **Lês os outros, e ninguém responde.** A tua região é a primeira coisa a verificar. Vê [as mensagens não chegam](/support/messages/#reach).
-- **Outra coisa.** [Ajuda](/support/) tem uma página por problema, e o teu [grupo local](/community/) conhece a mesh à tua volta.
+- **A app não encontra o teu nó, ou o emparelhamento falha.** Talvez tenhas posto a versão USB na tua placa. Continua a ler em [Bluetooth e emparelhamento](/support/bluetooth/).
+- **A tua lista de contactos ainda está vazia ao fim de 2 dias.** Continua a ler em [sem nós nem contactos](/support/no-nodes/).
+- **Lês os outros, mas ninguém responde.** Vê primeiro se a tua região está certa. Continua a ler em [as mensagens não chegam](/support/messages/#reach).
+- **Outra coisa.** Em [Ajuda](/support/) há uma página para cada problema, e o teu [grupo local](/community/) conhece a malha à tua volta.
