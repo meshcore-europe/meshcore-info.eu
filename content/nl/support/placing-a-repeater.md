@@ -5,11 +5,11 @@ description: 'Veelgestelde vragen over het plaatsen van een MeshCore-repeater: i
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '64003807'
-  seeded: '2026-12-28'
+  source_hash: '7960fc4f'
+  seeded: '2026-12-30'
   fields: {title: '6ce5c0a9', lead: 'dabffe91', description: 'f7753529'}
-  sections: ['83a99ea7', 'c1196755', '7d917582', 'b1612dbf', '95903c5f', '07a8e569', 'd4cf9664', 'c3179336', '4f689c91', '3318ff4d', 'c30b600f', '46c59723', 'e13fce47']
-  blocks: ['83a99ea7', 'baed9485', '2d7ca0cd', '869df86f', '456c9f7b', 'd5fa69d4', '1146e66b', 'cc1fa03b', 'bf78bfa0', '7ff26d64', 'd5fa69d4', 'fa33ec43', 'f9c5eeb3', '0ccfb4c1', '030679f3', '08a004e1', 'ec891a5c', 'a4d66c1a', 'b9b484f7', '5020ebfa', '43a5bb24', '5ad10e5c', 'c6c21fb0', '1e3e7859', '135171e2', '72cee0d6', '2494abed', 'b96d0c47', '5faa7f7b', '1b5abffb', '0d9f0ad1', 'a25d312a', '8266dafc', 'ae9eb363', '40945e30', '3cf2c22d', 'dd7dcf2c', '6c548025', 'e26bcc43', 'cc98813c', '70ae3713', 'd92283c4', '42ac6bee', '1a28b511', 'd3c3749c', '70ae3713', '0e7b74f6', '68ee171c', 'bbb03692', 'df8edc77', '6ad1a84c', '8352036b', '3809eb46', '9e291514']
+  sections: ['83a99ea7', 'c1196755', '7d917582', 'b1612dbf', '95903c5f', '07a8e569', 'd4cf9664', 'c3179336', 'b256e51f', '3318ff4d', 'c30b600f', '46c59723', 'e13fce47']
+  blocks: ['83a99ea7', 'baed9485', '2d7ca0cd', '869df86f', '456c9f7b', 'd5fa69d4', '1146e66b', 'cc1fa03b', 'bf78bfa0', '7ff26d64', 'd5fa69d4', 'fa33ec43', 'f9c5eeb3', '0ccfb4c1', '030679f3', '08a004e1', 'ec891a5c', 'a4d66c1a', 'b9b484f7', '5020ebfa', '43a5bb24', '5ad10e5c', 'c6c21fb0', '1e3e7859', '135171e2', '72cee0d6', '2494abed', 'b96d0c47', '5faa7f7b', '1b5abffb', '0d9f0ad1', 'a25d312a', '8266dafc', 'ae9eb363', '40945e30', '7f340de1', 'dd7dcf2c', '6c548025', 'e26bcc43', 'cc98813c', '70ae3713', 'd92283c4', '42ac6bee', '1a28b511', 'd3c3749c', '70ae3713', '0e7b74f6', '68ee171c', 'bbb03692', 'df8edc77', '6ad1a84c', '8352036b', '3809eb46', '9e291514']
 ---
 
 Deze pagina volgt MeshCore-firmware 1.19.0.
@@ -82,7 +82,7 @@ Reken met de donkerste maand. Als het dan lukt, lukt het de rest van het jaar oo
 
 Stel dat je repeater 1 Wh per dag gebruikt. Dan heb je een batterij van 7 Wh nodig. In Amsterdam haalt 1 W aan paneel op een gemiddelde dag in december 1.08 Wh als het onder 60° staat, en maar 0.37 Wh als het plat ligt. Zet het dus schuin, en neem het iets groter voor dagen met wolken of sneeuw. Dit is een voorbeeld, dus reken met wat je zelf hebt gemeten.
 
-Je maakt het jezelf makkelijker met een nRF52-board en `powersaving on`. Woon je in het hoge noorden, dan red je de winter niet met alleen een zonnepaneel.
+Je maakt het jezelf makkelijker met een nRF52-board en `powersaving on`. Woon je in het hoge noorden, dan red je de winter niet met alleen een zonnepaneel. Zet het paneel op het zuiden en zoek op hoeveel volt je board aankan, want te veel kan het stukmaken. Let ook op vorst. De meeste batterijen kun je niet opladen als het vriest, dus kijk in de datasheet wat de jouwe aankan.
 
 Lees meer: [voeding en zonnepaneel uitrekenen](/repeater-guide/#power).
 

@@ -5,11 +5,11 @@ description: 'Veelgestelde vragen over het beheren van een MeshCore-repeater: wa
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '243bfa53'
-  seeded: '2026-12-29'
+  source_hash: '4de5381b'
+  seeded: '2026-12-30'
   fields: {title: '5216b235', lead: 'eef8c7b2', description: 'f9105f38'}
-  sections: ['83a99ea7', '67fe798c', '1e55157a', 'ef320088', '519c0724', 'c26badde', 'b937040f', '0f6f74c2', 'cb7f1b16', 'e3f793d2', 'de32afc3', '4643e1ae', '1c524240', '62da0aaf', '8a26bb4f', '863880f5', '424e184c', 'fe039e95', '0a38993b', 'ef9344da', 'a88bbf7f', '2e43b964', 'a8a4507c']
-  blocks: ['83a99ea7', '7f2072a0', '4a65a203', '2e642116', 'db403dbc', '0fb2bbe4', 'b4e63464', 'afc61a93', 'e0e2474f', '78476392', 'c31ee839', 'ef8c2734', 'c7db4cff', '3b566e4c', '4f3adb5c', 'd9d1dc15', 'c7db4cff', 'ea985432', 'd3687919', 'f09d9613', '5fba193d', 'b503d522', 'fe5cb69e', 'f39ac176', 'd74f8535', 'c936e4a3', 'f5f65d8d', '675f3e35', 'ed3750cc', '0b1e6ebc', '2166dde1', 'f881cbd9', '24739393', '1739d512', '9c4977eb', '0124e10c', '90d2c720', '35b46cab', '74e3b542', '937d8b8f', '72fb2aea', '3024fb40', '67a5d4c9', 'e040b625', 'c297dd57', '0ca53b28', 'a617d504', '3990595f', '626945f2', 'c13668db', 'e341f347', '46efb152', '8f77ceb8', 'b3c3d9a5', 'ffbfe52c', '038bd3b0', 'bc640d54', '4c7618f4', 'e2f860c7', 'a1b93db2', 'c91edf97', 'f1d78a2e', '49abb343', '3e83f3c4', '5c634807', 'fb88c338', 'e48adc02', 'a493155e', '35c57261', '00223886', '725d0504', '1a586c41', '53d9e6ef', 'd0d2f9e6', 'aec8a29a', '19ab54e6', 'e4f9efd6', '05464910', 'cf57b279', '1071049a', '5c7245b1', 'c24d2b7c', '9f8c8a16', '1e9c4b92', '8639411d', 'f6974445', 'b79f16c6', '01a793b5', 'd0f5c302', '80c49cab', '1d993f5a', '9877077b', '2ff98506', 'a637b141', '8566eda4', 'c91edf97']
+  sections: ['83a99ea7', '67fe798c', '9da2f338', 'ef320088', '519c0724', '55bb3ce2', '410a5f30', '0f6f74c2', 'cb7f1b16', '14580ba1', 'de32afc3', '4643e1ae', '1c524240', 'e470cd74', '8a26bb4f', '863880f5', '424e184c', 'fe039e95', '0a38993b', 'ef9344da', 'fbccf79b', 'fe5d9e2f', 'a8a4507c']
+  blocks: ['83a99ea7', '7f2072a0', '4a65a203', '2e642116', 'db403dbc', '0fb2bbe4', 'b4e63464', '3f84c479', 'e0e2474f', '78476392', 'c31ee839', 'ef8c2734', 'c7db4cff', '3b566e4c', '4f3adb5c', 'd9d1dc15', 'c7db4cff', 'ea985432', 'd3687919', '4d644b4a', '5fba193d', 'b503d522', 'fe5cb69e', '9f36c132', 'd74f8535', 'c936e4a3', 'f5f65d8d', '675f3e35', 'ed3750cc', '0b1e6ebc', '2166dde1', 'f881cbd9', '24739393', '1739d512', '9c4977eb', '44d70ef2', '90d2c720', '35b46cab', '74e3b542', '937d8b8f', '72fb2aea', '3024fb40', '67a5d4c9', 'e040b625', 'c297dd57', '0ca53b28', 'a617d504', '3990595f', '626945f2', 'c13668db', 'e341f347', '46efb152', '8f77ceb8', 'b3c3d9a5', '1ec6d775', '038bd3b0', 'bc640d54', '4c7618f4', 'e2f860c7', 'a1b93db2', 'c91edf97', 'f1d78a2e', '49abb343', '3e83f3c4', '5c634807', 'fb88c338', 'e48adc02', 'a493155e', '35c57261', '00223886', '725d0504', '1a586c41', '53d9e6ef', 'd0d2f9e6', 'aec8a29a', '19ab54e6', 'e4f9efd6', '05464910', 'cf57b279', '1071049a', '5c7245b1', 'c24d2b7c', '9f8c8a16', '1e9c4b92', '8639411d', '46c0f81a', '557cf53d', '01a793b5', 'd0f5c302', '80c49cab', '1d993f5a', '66c628bd', '9877077b', '2ff98506', 'a637b141', '8566eda4', 'c91edf97']
 ---
 
 Deze pagina volgt MeshCore-firmware 1.19.0.
@@ -26,7 +26,7 @@ Lees meer: [CLI-commando's](/guides/cli/).
 
 Het wachtwoord is `password`, en dat weet dus iedereen. Verander het met `password <new password>` voordat je repeater de lucht in gaat, anders kan een ander hem instellen.
 
-Inloggen doe je in de app. Zoek je repeater op in je contacten, open hem en vul het admin-wachtwoord in. Daarna kun je alles via de radio instellen. Op Android en iPhone moet je tussendoor steeds even wachten. Dat haal je weg met een aankoop in de app.
+Inloggen doe je in de app. Zoek je repeater op in je contacten, open hem en vul het admin-wachtwoord in. Daarna kun je alles via de radio instellen. Op Android en iPhone moet je tussendoor steeds even wachten. Dat haal je weg met een aankoop in de app. Krijg je helemaal geen antwoord, kijk dan eerst of het wachtwoord klopt. Op een verkeerd wachtwoord zegt een repeater niets terug, dus het lijkt alsof hij buiten bereik is.
 
 Lees meer: [log in als admin](/support/manage-repeater/#login).
 
@@ -50,7 +50,7 @@ Lees meer: [stel hem in](/repeater-guide/#config).
 
 In het pad van een bericht staat elke repeater met het begin van zijn sleutel, de prefix. Hebben twee repeaters bij jou in de buurt dezelfde, dan zie je niet welke van de twee het was. Daarom wil je een prefix die nog niemand om je heen heeft. Je maakt [een sleutel](/guides/keygen/) met zo'n prefix op meshcore-info.eu.
 
-Sluit de repeater aan met een USB-kabel. Vraag eerst je oude sleutel op met `get prv.key` en bewaar hem op een veilige plek. Zet dan de nieuwe erop met `set prv.key <key>` en typ `reboot`. Voor anderen is het nu een nieuwe node, dus stuur meteen een advert.
+Sluit de repeater aan met een USB-kabel. Vraag eerst je oude sleutel op met `get prv.key` en bewaar hem op een veilige plek. Zet dan de nieuwe erop met `set prv.key <key>` en typ `reboot`. Voor anderen is het nu een nieuwe node, dus stuur meteen een advert. Deel de privésleutel met niemand, want wie hem heeft, kan zich voordoen als jouw repeater.
 
 Lees meer: [je sleutel wijzigen](/support/change-key/).
 
@@ -58,7 +58,7 @@ Lees meer: [je sleutel wijzigen](/support/change-key/).
 
 Elke kaart werkt anders. Op de MeshCore-kaart zet je hem er zelf op. Open in de app het menu van je repeater, kies Share en daarna Upload to Internet Map. Je haalt hem er ook zo weer af, met dezelfde companion.
 
-Op andere kaarten gaat het vanzelf, zoals bij [Nodes en verbindingen](https://meshcore-analyzer.eu/#links) op de MeshCore Analyzer. Daar verschijnt hij zodra een observer zijn advert hoort. Wil je daar niet op wachten, typ dan `advert`. Anders kan het 47 uur duren. Zolang observers hem horen, blijft hij staan.
+Op andere kaarten gaat het vanzelf, zoals bij [Nodes en verbindingen](https://meshcore-analyzer.eu/#links) op de MeshCore Analyzer. Daar verschijnt hij zodra een observer zijn advert hoort. Wil je daar niet op wachten, typ dan `advert`. Anders kan het 47 uur duren. Zolang observers hem horen, blijft hij staan. Staat hij er na een paar dagen nog niet op, dan is er bij jou in de buurt waarschijnlijk geen observer die hem hoort.
 
 Zie je hem nergens, kijk dan of je de positie hebt ingevuld. Dat doe je met `set lat` en `set lon`, en zonder positie kan geen kaart er iets mee.
 
@@ -82,7 +82,7 @@ Lees meer: [voordat je weggaat](/guides/repeater-checklist/#leave).
 
 ## Hoe ping of trace ik een repeater? {#ping-or-trace}
 
-Log in op de repeater, dan weet je het al. Krijg je antwoord, dan hoorde hij jou en jij hem. Krijg je niets, dan is 1 van de 2 kanten niet gelukt.
+Log in op de repeater, dan weet je het al. Krijg je antwoord, dan hoorde hij jou en jij hem. Krijg je niets, dan is 1 van de 2 kanten niet gelukt, of je wachtwoord klopt niet. Op een verkeerd wachtwoord antwoordt een repeater namelijk niet. Probeer het nog eens vanaf een hogere plek. Je kunt in de app ook het pad naar de repeater resetten, dan zoekt je node een nieuwe route.
 
 Wil je weten waar het misgaat, stuur dan een trace vanuit de app. Die gaat langs de hele route naar een contact, en elke repeater schrijft erbij hoe goed hij de vorige hoorde. Zo vind je de zwakke plek. Laat het niet de hele dag vanzelf lopen, want een login en een trace zijn allebei verkeer op de mesh.
 
@@ -120,7 +120,7 @@ Ja, je logt in via de mesh, dus je kunt erbij zolang er een route is. Of er ande
 
 Voor een update moet je er wel naartoe. Met `start ota` zet je hem klaar, en daarna heb je Bluetooth nodig bij een nRF52-board, of het wifi-netwerk dat een ESP32-board zelf maakt. Allebei komen ze niet ver.
 
-Kijk uit met de preset. Verander je die op afstand, dan hoort de repeater je companion daarna niet meer, tot je die ook hebt omgezet.
+Verander de preset liever met een USB-kabel. Doe je het via de radio, dan hoort de repeater je companion na zijn herstart niet meer, tot je die ook hebt omgezet. Maak je een typefout in de waarden, dan kom je er alleen nog met een kabel in.
 
 Lees meer: [een repeater beheren](/support/manage-repeater/).
 
@@ -182,9 +182,9 @@ Lees meer: [maak de mesh weerbaar](/guides/resilient/).
 
 ## Hoe zet ik een room server op? {#set-up-a-room-server}
 
-Een room server is een prikbord voor je buurt. Hij bewaart wat mensen schrijven, en wie inlogt krijgt wat hij heeft gemist, tot de laatste 32 berichten. Je hebt er een eigen board voor nodig. Zet de room server-firmware erop, en stel met een USB-kabel de preset, de naam en de wachtwoorden in.
+Een room server is een prikbord voor je buurt. Hij bewaart wat mensen schrijven, en wie inlogt krijgt wat hij heeft gemist, tot de laatste 32 berichten. Je hebt er een eigen board voor nodig. Zet de room server-firmware erop, en stel met een USB-kabel de preset, de naam en de wachtwoorden in. Verander allebei de wachtwoorden. Dat van de admin is `password`, en het wachtwoord om mee te doen is meestal `hello`. Iedereen die dat weet, kan lezen en schrijven.
 
-Hang hem op een plek waar een repeater hem hoort en typ één keer `advert`, dan kunnen anderen hem vinden. Zorg dat hij altijd stroom heeft. De berichten staan alleen in het geheugen, dus na een herstart is het prikbord leeg.
+Hang hem op een plek waar een repeater hem hoort en typ één keer `advert`, dan kunnen anderen hem vinden. Zorg dat hij altijd stroom heeft. De berichten staan alleen in het geheugen, dus na een herstart is het prikbord leeg. Een room server geeft standaard geen berichten door, dus een repeater vervang je er niet mee.
 
 Lees meer: [een room server opzetten](/guides/room-server/).
 
@@ -193,6 +193,8 @@ Lees meer: [een room server opzetten](/guides/room-server/).
 Dan moet je het van tevoren geregeld hebben, want een repeater aan het stopcontact is meteen weg. Geef hem een batterij waar hij minstens 5 tot 7 dagen op draait zonder zon, en zet `powersaving on` aan.
 
 Is hij toch uit geweest, dan staat zijn klok verkeerd, tenzij er een klokmodule in zit. Log in met je telefoon en typ `clock sync`. Stuur zolang de stroom weg is alleen wat nodig is. Elke repeater die je bericht hoort, zendt het opnieuw uit, en dat gaat van zijn batterij af.
+
+Bereid jezelf ook voor. Laad een powerbank op voor je telefoon en je companion, en voeg de mensen die je wilt bereiken nu al toe als contact. Spreek met ze af in welk kanaal je zit en hoe laat. De kaarten en de Analyzer werken niet zonder internet, dus daar kun je dan niets opzoeken. MeshCore is geen hulpdienst: bel bij gevaar 112.
 
 Lees meer: [als de stroom dagenlang uitvalt](/guides/power-cut/).
 

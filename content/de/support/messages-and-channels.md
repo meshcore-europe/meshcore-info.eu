@@ -5,22 +5,22 @@ description: 'Antworten auf häufige MeshCore-Fragen zu Nachrichten und Kanälen
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '29043c33'
-  seeded: '2026-12-29'
+  source_hash: '8855f39f'
+  seeded: '2026-12-30'
   fields: {title: '17713bc3', lead: '58a83197', description: 'b1bbc9ac'}
-  sections: ['587fe5be', 'e87e7b71', '659cabf4', 'af4bccae', 'b3e8ddd7', '50ad708b', '5aae6bf5', '0796c16a', '2c469796', 'fcb67317', 'e959d495', 'feecbff2', '7c08c43f', '6d9f5abc']
-  blocks: ['587fe5be', 'fba1f83f', 'cd337fe3', '467f6920', '310d8183', '63dd34b8', 'e39ab147', '601aac16', 'fa76a2a0', 'cf9a6afa', '9788c4dc', 'c1c7ecd5', '39b0fdf7', '4c36ee67', '0e5f7645', 'c2b149d5', 'e1ff5ba3', '82876ad2', '855e94d9', 'fac1a2a1', '33be28d8', 'c43b4235', '3f686b3c', '5343a199', '0624e7e2', 'ef73c569', '4eec21c4', '13a8b300', 'eda96577', '86071ce1', 'b5e1711b', '7d034003', 'f770a3dc', '325ea10a', 'cee7a6d9', '1229fe18', '13a8b300', '91a170f1', 'a18c6714', '80f80b1b', 'cf53ad67', '4d53e596', 'b8349437', '6b6cc73d', '288da01e', '4ccf2f6b', '94f72654', 'ec49d154', 'fd324e3c', '6f928c78', '58ddf0f5', 'b5b6be63', 'd0bf7273', '10a7fa78', '13a8b300', 'f014d774', '5cdf8d09', '3a8f8452', '579bb764', 'd293ab6b']
+  sections: ['587fe5be', 'c706bf95', '572987f4', 'af4bccae', 'b3e8ddd7', '50ad708b', '5aae6bf5', '0796c16a', '2c469796', 'fcb67317', 'e959d495', 'feecbff2', '7c08c43f', '6d9f5abc']
+  blocks: ['587fe5be', 'fba1f83f', '6383dc70', '467f6920', 'ba19b1e4', '63dd34b8', 'e39ab147', '601aac16', 'fa76a2a0', '5196ff0e', '9788c4dc', 'c1c7ecd5', '39b0fdf7', '4c36ee67', '0e5f7645', 'c2b149d5', 'e1ff5ba3', '82876ad2', '855e94d9', 'fac1a2a1', '33be28d8', 'c43b4235', '3f686b3c', '5343a199', '0624e7e2', 'ef73c569', '4eec21c4', '13a8b300', 'eda96577', '86071ce1', 'b5e1711b', '7d034003', 'f770a3dc', '325ea10a', 'cee7a6d9', '1229fe18', '13a8b300', '91a170f1', 'a18c6714', '80f80b1b', 'cf53ad67', '4d53e596', 'b8349437', '6b6cc73d', '288da01e', '4ccf2f6b', '94f72654', 'ec49d154', 'fd324e3c', '6f928c78', '58ddf0f5', 'b5b6be63', 'd0bf7273', '10a7fa78', '13a8b300', 'f014d774', '5cdf8d09', '3a8f8452', '579bb764', 'd293ab6b']
 ---
 
 Diese Seite folgt der MeshCore-Firmware 1.19.0. Menünamen können je nach App-Version etwas abweichen.
 
 ## Hört mich jemand, und warum höre ich nichts? {#hear-me}
 
-Öffne zuerst das RX-Log in der App. Es listet jedes Paket, das dein Knoten empfängt, solange die App verbunden ist. Bleibt das Log leer: Dein Knoten hört das Mesh nicht. Füllt sich das Log und niemand antwortet dir: Das Mesh hört dich nicht. Das sind 2 verschiedene Probleme.
+Öffne zuerst das RX-Log in der App. Es listet jedes Paket, das dein Knoten empfängt, solange die App verbunden ist. Bleibt das Log leer: Dein Knoten hört das Mesh nicht. Füllt sich das Log und niemand antwortet dir: Das Mesh hört dich wahrscheinlich nicht. Das sind 2 verschiedene Probleme.
 
 Hörst du nichts, prüfe zuerst das Preset: Frequenz, Bandbreite, Spreading Factor und Coding Rate. Weicht einer der ersten 3 Werte von den Knoten um dich herum ab, hörst du nichts, egal wie nah sie sind. Sende dann ein Flood-Advert und gib ihm Zeit. Ein Repeater sendet sein eigenes Advert standardmäßig nur alle 47 Stunden, eine leere Liste am ersten Tag ist also normal. Bist du drinnen, geh nach draußen oder an ein hohes Fenster.
 
-Hört dich niemand, dann stimmt dein Preset: Mit dem falschen würdest du die anderen nicht lesen. Prüfe zuerst deine Region. Ein neuer Companion hat keine, und wo Repeater eine Nachricht ohne Region verwerfen, endet deine dort. Stelle die Region deines Gebiets ein. Hilft das nicht, dann erreicht ein Repeater dich und du ihn nicht. Geh höher oder nach draußen, und prüfe, ob die Antenne festgeschraubt ist.
+Hört dich niemand, dann stimmt dein Preset: Mit dem falschen würdest du die anderen nicht lesen. Prüfe zuerst deine Region. Ein neuer Companion hat keine, und wo Repeater eine Nachricht ohne Region verwerfen, endet deine dort. Stelle die Region deines Gebiets ein. Hilft das nicht, dann erreicht ein Repeater dich und du ihn nicht. Geh höher oder nach draußen, und prüfe, ob die Antenne festgeschraubt und wirklich für 868 MHz ist. Manche werden als 868 MHz verkauft und sind für 915 MHz gebaut. Noch eine Einstellung kann dich aufhalten: Mit einem Path Hash von 2 oder 3 Bytes verwerfen Repeater mit Firmware 1.13 oder älter deine Nachricht. Stell ihn in den experimentellen Einstellungen der App auf 1 Byte, dann liegt es daran nicht.
 
 Sende zum Testen eine Nachricht im Kanal `#test`. Fehlt er noch in deiner App, tipp oben rechts auf die 3 Punkte, wähle *Kanal hinzufügen* und dann *Einem Hashtag-Kanal beitreten* und gib `#test` ein. Suche deine Nachricht dann unter [Kanäle](https://meshcore-analyzer.eu/#channels) auf meshcore-analyzer.eu. Dort siehst du, wie viele Observer sie gehört haben und welche Repeater sie weitergegeben haben. Ein Observer ist ein Knoten, der über MQTT weiterleitet, was er hört. Eine Nachricht, die nach 2 Minuten nicht dort steht, hat keinen Observer erreicht.
 
@@ -30,7 +30,7 @@ Mehr dazu: [deine Nachricht kommt nicht raus](/support/messages/#reach) und [kei
 
 Die App markiert eine private Nachricht, wenn der Empfänger bestätigt, dass sie angekommen ist. Ohne dieses Zeichen ist die Nachricht nicht angekommen, oder die Bestätigung ging auf dem Rückweg verloren. Eine Kanalnachricht bekommt nie eine Bestätigung. Dort kann die App nur zählen, wie oft dein Knoten gehört hat, dass ein Repeater deine Nachricht weitergab.
 
-Kommt eine private Nachricht nicht an, prüfe 3 Dinge. Du und die andere Person müssen einander als Kontakt haben, denn ein Knoten verwirft eine Nachricht von jemandem, den er nicht kennt. Sende also ein Flood-Advert, und die andere Person auch. Funktionieren alte Kontakte und ein neuer nicht, schau auf die Region: Eine erste Nachricht geht als Flood, und ein Repeater gibt sie nur weiter, wenn er die Region hat, die die Nachricht trägt. Hat es vorher funktioniert und jetzt nicht mehr, ist ein Repeater auf der Route weggefallen. Setze den Pfad zu diesem Kontakt zurück.
+Kommt eine private Nachricht nicht an, prüfe 3 Dinge. Du und die andere Person müssen einander als Kontakt haben, denn ein Knoten verwirft eine Nachricht von jemandem, den er nicht kennt. Sende also ein Flood-Advert, und die andere Person auch. Funktionieren alte Kontakte und ein neuer nicht, schau auf die Region: Eine erste Nachricht geht als Flood, und ein Repeater gibt sie nur weiter, wenn er die Region hat, die die Nachricht trägt. Hat es vorher funktioniert und jetzt nicht mehr, ist ein Repeater auf der Route weggefallen. Setze den Pfad zu diesem Kontakt zurück. Kann die andere Person deine Nachricht lesen, und das Zeichen bleibt aus? Dann geht nur die Bestätigung verloren. Bei einer ersten Nachricht kommt sie in der Region der anderen Person zurück, stell also auf beiden Seiten dieselbe Region ein.
 
 Mehr dazu: [eine Direktnachricht kommt nicht an](/support/messages/#direct).
 

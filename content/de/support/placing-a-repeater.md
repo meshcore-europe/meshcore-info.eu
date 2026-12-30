@@ -5,11 +5,11 @@ description: 'Häufige Fragen zum Aufstellen eines MeshCore-Repeaters: Ist dein 
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '64003807'
-  seeded: '2026-12-28'
+  source_hash: '7960fc4f'
+  seeded: '2026-12-30'
   fields: {title: '6ce5c0a9', lead: 'dabffe91', description: 'f7753529'}
-  sections: ['83a99ea7', 'c1196755', '7d917582', 'b1612dbf', '95903c5f', '07a8e569', 'd4cf9664', 'c3179336', '4f689c91', '3318ff4d', 'c30b600f', '46c59723', 'e13fce47']
-  blocks: ['83a99ea7', 'baed9485', '2d7ca0cd', '869df86f', '456c9f7b', 'd5fa69d4', '1146e66b', 'cc1fa03b', 'bf78bfa0', '7ff26d64', 'd5fa69d4', 'fa33ec43', 'f9c5eeb3', '0ccfb4c1', '030679f3', '08a004e1', 'ec891a5c', 'a4d66c1a', 'b9b484f7', '5020ebfa', '43a5bb24', '5ad10e5c', 'c6c21fb0', '1e3e7859', '135171e2', '72cee0d6', '2494abed', 'b96d0c47', '5faa7f7b', '1b5abffb', '0d9f0ad1', 'a25d312a', '8266dafc', 'ae9eb363', '40945e30', '3cf2c22d', 'dd7dcf2c', '6c548025', 'e26bcc43', 'cc98813c', '70ae3713', 'd92283c4', '42ac6bee', '1a28b511', 'd3c3749c', '70ae3713', '0e7b74f6', '68ee171c', 'bbb03692', 'df8edc77', '6ad1a84c', '8352036b', '3809eb46', '9e291514']
+  sections: ['83a99ea7', 'c1196755', '7d917582', 'b1612dbf', '95903c5f', '07a8e569', 'd4cf9664', 'c3179336', 'b256e51f', '3318ff4d', 'c30b600f', '46c59723', 'e13fce47']
+  blocks: ['83a99ea7', 'baed9485', '2d7ca0cd', '869df86f', '456c9f7b', 'd5fa69d4', '1146e66b', 'cc1fa03b', 'bf78bfa0', '7ff26d64', 'd5fa69d4', 'fa33ec43', 'f9c5eeb3', '0ccfb4c1', '030679f3', '08a004e1', 'ec891a5c', 'a4d66c1a', 'b9b484f7', '5020ebfa', '43a5bb24', '5ad10e5c', 'c6c21fb0', '1e3e7859', '135171e2', '72cee0d6', '2494abed', 'b96d0c47', '5faa7f7b', '1b5abffb', '0d9f0ad1', 'a25d312a', '8266dafc', 'ae9eb363', '40945e30', '7f340de1', 'dd7dcf2c', '6c548025', 'e26bcc43', 'cc98813c', '70ae3713', 'd92283c4', '42ac6bee', '1a28b511', 'd3c3749c', '70ae3713', '0e7b74f6', '68ee171c', 'bbb03692', 'df8edc77', '6ad1a84c', '8352036b', '3809eb46', '9e291514']
 ---
 
 Diese Seite folgt der MeshCore-Firmware 1.19.0.
@@ -82,7 +82,7 @@ Lege beides für den dunkelsten Monat aus. Miss zuerst, was dein Repeater an ein
 
 Ein Beispiel mit angenommenen Zahlen: Bei 1 Wh am Tag brauchst du einen Akku mit 7 Wh. In Amsterdam liefert 1 W Modul 1.08 Wh an einem durchschnittlichen Dezembertag, wenn es um 60° geneigt ist, und 0.37 Wh, wenn es flach liegt. Nimm ein Modul mit Reserve für Wolken und Schnee.
 
-Nimm ein nRF52-Board und schalte `powersaving on` ein. Im hohen Norden trägt die Sonne einen Repeater nicht durch den Winter.
+Nimm ein nRF52-Board und schalte `powersaving on` ein. Im hohen Norden trägt die Sonne einen Repeater nicht durch den Winter. Richte das Modul nach Süden aus und prüfe, wie viel Volt der Solareingang deines Boards verträgt: Zu viel kann ihn zerstören. Auch Frost zählt: Die meisten Akkus lassen sich unter dem Gefrierpunkt nicht laden, schau also im Datenblatt nach, was deiner verträgt.
 
 Mehr dazu: [Stromversorgung und Solar auslegen](/repeater-guide/#power).
 

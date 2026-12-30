@@ -5,11 +5,11 @@ description: 'Antworten auf häufige MeshCore-Fragen zur Firmware: wie du flashs
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ee26beb7'
-  seeded: '2026-12-29'
+  source_hash: 'f7d3ebea'
+  seeded: '2026-12-30'
   fields: {title: 'a38c999e', lead: '5f040e4e', description: '87e8a250'}
-  sections: ['bf132b25', '44dedbb4', 'f7402943', '46d2f3f2', '90533cfa', 'dd5affc0', '4f75ccb7', 'c78b8c95', '17ca5c30', 'c5748d7b', '8e56a6b6', '4cae540b', '9be1cdf6', '581193fb']
-  blocks: ['bf132b25', 'f7de719c', '2d4e955c', '977c106a', 'c89d3ec3', '1012efc0', '7311b27e', 'ee76df20', 'e284fb28', '9aef0a2b', '5835a483', '6c48c4da', 'a29245d5', '81292238', 'b994db7a', 'b84034a5', 'dadc38c3', 'bb19a188', '658ebbc6', '89ecc8e6', 'c1136e86', 'f3dadd46', '0f72f8da', '2ca60e60', 'c1136e86', '678bb7ba', 'd787feed', 'cdc8cc4e', '16e4542d', '897e07db', '756725ab', 'a65c7061', '16e4542d', 'b30f9ed2', '0b9480bd', '6ab5f5f6', 'db403dbc', '9e9b264e', '0bf893f1', '7d799906', '131387d5', '41ae0bb4', 'd43534f5', 'f5c73859', '6e7045c8', 'd9bff652', 'a456bbdc', 'fc8a2f01', '49967199', '75cbcf48', 'd804157e', '95ec6c75', '00e44c6e', '8302b759']
+  sections: ['bf132b25', '44dedbb4', 'f7402943', '16d04888', '90533cfa', 'dd5affc0', '4f75ccb7', '61f43be7', '17ca5c30', 'c5748d7b', '8e56a6b6', '4cae540b', '9be1cdf6', '581193fb']
+  blocks: ['bf132b25', 'f7de719c', '2d4e955c', '977c106a', 'c89d3ec3', '1012efc0', '7311b27e', 'ee76df20', 'e284fb28', '9aef0a2b', '5835a483', '6591950f', 'a29245d5', '81292238', 'b994db7a', 'b84034a5', 'dadc38c3', 'bb19a188', '658ebbc6', '89ecc8e6', 'c1136e86', 'f3dadd46', '0f72f8da', '2ca60e60', 'c1136e86', '678bb7ba', 'd787feed', 'cdc8cc4e', '99078a1d', '16e4542d', '897e07db', '756725ab', 'a65c7061', '16e4542d', 'b30f9ed2', '0b9480bd', '6ab5f5f6', 'db403dbc', '9e9b264e', '0bf893f1', '7d799906', '131387d5', '41ae0bb4', 'd43534f5', 'f5c73859', '6e7045c8', 'd9bff652', 'a456bbdc', 'fc8a2f01', '49967199', '75cbcf48', 'd804157e', '95ec6c75', '00e44c6e', '8302b759']
 ---
 
 Diese Seite folgt der MeshCore-Firmware 1.19.0 und dem Flasher auf dieser Website.
@@ -34,7 +34,7 @@ Mehr dazu: [der Flasher](/firmware/flasher/).
 
 Öffne den Flasher in Chrome, Edge oder Opera, an einem Computer: Er spricht über die serielle Schnittstelle des Browsers mit dem Board. Probiere dann ein anderes USB-Kabel, denn manche Kabel laden nur, und schließe direkt am Computer an, ohne Hub.
 
-Fragt der Browser nach einem Port, zieh das Board ab und schau, welcher Eintrag verschwindet: Das ist dein Board. Ein Board mit nRF52-Chip bekommt neue Firmware im DFU-Modus. Hat das Flashen geklappt und das Board startet nicht, lösche den Flash und flashe neu.
+Fragt der Browser nach einem Port, zieh das Board ab und schau, welcher Eintrag verschwindet: Das ist dein Board. Ein Board mit nRF52-Chip bekommt neue Firmware im DFU-Modus. Hat das Flashen geklappt und das Board startet nicht, lösche den Flash und flashe neu. Unter Linux siehst du vielleicht `Failed to open serial port`. Dein Benutzer hat dann keinen Zugriff auf den Port: Füge ihn der Gruppe `dialout` hinzu und melde dich neu an.
 
 Mehr dazu: [der Web-Flasher funktioniert nicht](/support/flasher/).
 
@@ -67,6 +67,8 @@ Mehr dazu: [geflasht, aber das Board startet nicht](/support/flasher/#erase).
 Melde dich aus der MeshCore-App mit dem Admin-Passwort am Repeater an, öffne seine Kommandozeile und tippe `start ota`. Ein nRF52-Board erscheint dann über Bluetooth, und du lädst die ZIP der neuen Firmware mit der App nRF Device Firmware Update auf deinem Telefon hoch. Ein ESP32-Board öffnet ein WLAN mit dem Namen `MeshCore-OTA`, mit einer Upload-Seite für die `.bin`-Datei.
 
 Du musst in der Nähe des Repeaters sein: in Reichweite von Bluetooth oder WLAN. Jedes andere Board antwortet `Error`, und du aktualisierst es über USB. `start ota` ist ein Befehl für Repeater, Room Server und Sensoren. Einen Companion aktualisierst du mit dem Flasher.
+
+Spiele auf ein nRF52-Board den OTAFIX-Bootloader auf, bevor es nach oben kommt. Scheitert ein Update mit dem Standard-Bootloader, bekommst du das Board nur über USB wieder hin. Mit OTAFIX versuchst du es über Bluetooth noch einmal. `get bootloader.ver` zeigt, welchen dein Board hat, und nach dem Update zeigt `ver`, ob die neue Version läuft.
 
 Mehr dazu: [drahtlos aktualisieren](/repeater-guide/#update).
 

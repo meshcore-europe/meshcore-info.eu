@@ -37,7 +37,9 @@ a hub.
 When the browser asks for a port, unplug the board and see which entry
 disappears: that one is your board. A board with an nRF52 chip takes new
 firmware in DFU mode. When it flashed and the board does not start, erase the
-flash and flash again.
+flash and flash again. On Linux you may see `Failed to open serial port`. Your
+user then has no access to the port: add it to the `dialout` group and log in
+again.
 
 Read more: [the web flasher does not work](/support/flasher/).
 
@@ -89,6 +91,11 @@ You have to be near the repeater: within Bluetooth or Wi-Fi range. Any other
 board replies `Error`, and you update it over USB. `start ota` is a command
 for repeaters, room servers and sensors. A companion you update with the
 flasher.
+
+Put the OTAFIX bootloader on an nRF52 board before it goes up. When an update
+fails on the standard bootloader, you can only repair the board over USB. With
+OTAFIX you try again over Bluetooth. `get bootloader.ver` shows which one your
+board has, and after the update `ver` shows whether the new version runs.
 
 Read more: [update it over the air](/repeater-guide/#update).
 

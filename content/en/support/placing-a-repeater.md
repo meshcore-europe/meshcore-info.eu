@@ -114,7 +114,10 @@ is tilted at 60°, and 0.37 Wh when it lies flat. Take a panel with room to
 spare for clouds and snow.
 
 Take an nRF52 board and switch on `powersaving on`. In the far north the sun
-does not carry a repeater through winter.
+does not carry a repeater through winter. Face the panel south and check how
+many volts the solar input of your board takes: too many can break it. Frost
+counts too: most batteries cannot be charged below freezing, so look up in the
+datasheet what yours takes.
 
 Read more: [power and solar sizing](/repeater-guide/#power).
 

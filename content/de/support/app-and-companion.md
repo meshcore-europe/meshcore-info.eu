@@ -5,11 +5,11 @@ description: 'Häufige Fragen zur MeshCore-App und zu deinem Companion: welche A
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2a76ccd2'
-  seeded: '2026-12-28'
+  source_hash: 'd4444e2e'
+  seeded: '2026-12-30'
   fields: {title: 'e16b55fe', lead: '375b6d1b', description: '6f6ad5a2'}
-  sections: ['a3491512', 'e9d0ac41', '39b60a98', '33c3276e', 'fdf0ce04', '8f0da633', '714711ea', 'a96240d0', '80393e6a', 'e4c4a992', 'b0f1df1f', '46e9d268', 'b6f8498b', 'da57b3d5']
-  blocks: ['a3491512', '68cf8eae', '467e1346', 'f8918c93', 'c3fa70d5', 'cf29c198', '17b5f959', '0a3ddbae', '29ee265f', '0131d26a', '4047dbda', 'ec97e444', '80a63452', 'f35f3227', '79373962', 'ce35a826', '9836db2b', '97606252', '5bf733b5', 'c4b515c0', '65a7daa2', '93017d1c', 'c85c82e9', 'de13c999', '45af141a', 'caa6bdca', 'b10f50c9', 'c9df922c', 'f13bc194', '4eb6dd12', '88dae6f3', '5803ada1', '36eb3392', '4d58f275', 'fe3ff45e', '88dae6f3', '833805a1', '9d7a256b', '83d8f7f9', '88dae6f3', 'e76c90b0', 'e28515a8', '13d25cf7', '5fad4842', '69462f75', '97e6f8d5', '7c7d93fb', 'd4950e2d', '3f211f24', '1a8d4397', 'b553f159', '09b48db7', 'b74fab9a', 'b7ee1905', 'a61e89f9', 'e10777c2', 'd5daebf9']
+  sections: ['a3491512', 'e9d0ac41', '8798b780', '8ec1f6b0', 'fdf0ce04', 'de31978b', 'eba17bb3', 'a96240d0', '80393e6a', 'e4c4a992', 'b0f1df1f', '46e9d268', 'b6f8498b', 'da57b3d5']
+  blocks: ['a3491512', '68cf8eae', '467e1346', 'f8918c93', 'c3fa70d5', 'cf29c198', 'f966d534', '0a3ddbae', '29ee265f', '0131d26a', '4047dbda', 'ec97e444', '7cf1247d', 'f35f3227', '79373962', 'ce35a826', '9836db2b', '97606252', '5bf733b5', 'c4b515c0', 'f1465572', '93017d1c', 'c85c82e9', 'de13c999', 'f14493ca', 'caa6bdca', 'b10f50c9', 'c9df922c', 'f13bc194', '4eb6dd12', '88dae6f3', '5803ada1', '36eb3392', '4d58f275', 'fe3ff45e', '88dae6f3', '833805a1', '9d7a256b', '83d8f7f9', '88dae6f3', 'e76c90b0', 'e28515a8', '13d25cf7', '5fad4842', '69462f75', '97e6f8d5', '7c7d93fb', 'd4950e2d', '3f211f24', '1a8d4397', 'b553f159', '09b48db7', 'b74fab9a', 'b7ee1905', 'a61e89f9', 'e10777c2', 'd5daebf9']
 ---
 
 Diese Seite folgt der MeshCore-Firmware 1.19.0 und der offiziellen MeshCore-App 1.52.0. Menünamen können je nach App-Version etwas abweichen.
@@ -24,7 +24,7 @@ Mehr dazu: [die offizielle App](/apps/#official).
 
 ## Die Uhr geht falsch: Wie stelle ich die Zeit ein? {#clock-wrong}
 
-Ein Companion übernimmt die Zeit von deinem Telefon, wenn die App sich verbindet. Ein Repeater oder Room Server bekommt sie von seinem Besitzer: `clock sync` über einen Fern-Login, oder `time` über USB.
+Ein Companion übernimmt die Zeit von deinem Telefon, wenn die App sich verbindet. Ein Repeater oder Room Server bekommt sie von seinem Besitzer: `clock sync` über einen Fern-Login, oder `time` über USB. Ein Repeater ohne Uhrenmodul verliert bei jedem Stromausfall die Zeit, und auch im Betrieb geht seine Uhr mit der Zeit falsch. Mach es also ab und zu wieder.
 
 Die Uhr läuft nur vorwärts. Die Firmware lehnt eine Zeit ab, die vor ihrer eigenen liegt, und ein Repeater antwortet dann `ERR: clock cannot go backwards`.
 
@@ -36,7 +36,7 @@ Mehr dazu: [eine falsche Uhr](/support/no-nodes/#also).
 
 Dein privater Schlüssel ist deine Identität im Mesh. Exportiere in der App den privaten Schlüssel von deinem alten Companion und bewahre ihn an einem sicheren Ort auf. Importiere diesen Schlüssel auf dem neuen Board in den Einstellungen der App. Deine Kontakte erreichen dich dann wie zuvor, denn sie kennen dich an diesem Schlüssel.
 
-Exportiere ihn, bevor du ein Board löschst oder flashst. Ohne den Schlüssel ist ein geflashtes Board für alle ein neuer Knoten, und deine Kontakte müssen dich neu hinzufügen.
+Exportiere ihn, bevor du ein Board löschst oder flashst. Ohne den Schlüssel ist ein geflashtes Board für alle ein neuer Knoten, und deine Kontakte müssen dich neu hinzufügen. Gib den Schlüssel nicht weiter und zeig ihn auf keinem Screenshot: Wer ihn hat, kann als du senden.
 
 Mehr dazu: [dein Schlüssel auf einem Companion](/support/change-key/#companion).
 
@@ -52,7 +52,7 @@ Mehr dazu: [jede Karte braucht einen Standort](/support/map/#location).
 
 Bitte die andere Person, aus der App ein Flood-Advert zu senden. Der Name erscheint in deinen Kontakten, sobald das Advert dich erreicht. Sende selbst auch ein Flood-Advert, damit die andere Person dich bekommt. Steht die andere Person neben dir? Scanne den QR-Code des Kontakts, dann wird der Funk nicht gebraucht.
 
-Öffne danach den Kontakt und tippe deine Nachricht. Für eine Direktnachricht müssen du und die andere Person einander in den Kontakten haben.
+Öffne danach den Kontakt und tippe deine Nachricht. Für eine Direktnachricht müssen du und die andere Person einander in den Kontakten haben. Erscheint der Name nicht, obwohl von beiden Seiten ein Advert kam? Prüfe in den Einstellungen der App, ob sie Personen von selbst hinzufügt, oder füge die Person von Hand aus der Liste der gehörten Adverts hinzu.
 
 Mehr dazu: [einen Kontakt hinzufügen](/support/add-contact/).
 
@@ -60,7 +60,7 @@ Mehr dazu: [einen Kontakt hinzufügen](/support/add-contact/).
 
 Prüfe zuerst die Firmware. Nur die Companion-Firmware für Bluetooth spricht über Bluetooth mit der App: Ein USB-Companion, ein Repeater und ein Room Server tun das nicht.
 
-Schlägt die Kopplung fehl, nachdem du das Board neu geflasht hast? Entferne den Knoten aus den Bluetooth-Einstellungen deines Telefons, schalte Bluetooth aus und ein, und kopple neu. Ein Board ohne Display nutzt die PIN `123456`. Bricht die Verbindung ab? Halte das Telefon nah am Knoten.
+Schlägt die Kopplung fehl, nachdem du das Board neu geflasht hast? Entferne den Knoten aus den Bluetooth-Einstellungen deines Telefons, schalte Bluetooth aus und ein, und kopple neu. Die PIN steht auf dem Display des Boards. Ein Board ohne Display nutzt `123456`. Bricht die Verbindung ab? Halte das Telefon nah am Knoten. Bei einem Heltec V3 heißt das höchstens ein paar Meter, denn seine Bluetooth-Antenne ist klein.
 
 Mehr dazu: [die App findet deinen Knoten nicht oder verliert ihn](/support/bluetooth/).
 

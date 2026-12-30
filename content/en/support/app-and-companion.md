@@ -23,7 +23,9 @@ Read more: [the official app](/apps/#official).
 
 A companion takes the time from your phone when the app connects. A repeater
 or room server gets it from its owner: `clock sync` over a remote login, or
-`time` over USB.
+`time` over USB. A repeater without a clock module loses the time at every
+power cut, and its clock also drifts while it runs. So do it again now and
+then.
 
 The clock only moves forward. The firmware refuses a time earlier than its
 own, and a repeater then answers `ERR: clock cannot go backwards`.
@@ -43,7 +45,8 @@ import that key in the app's settings. Your contacts then reach you as
 before, because they know you by that key.
 
 Export it before you erase or flash a board. Without the key, a flashed board
-is a new node to everyone, and your contacts have to add you again.
+is a new node to everyone, and your contacts have to add you again. Do not
+share the key and keep it out of screenshots: whoever has it can send as you.
 
 Read more: [your key on a companion](/support/change-key/#companion).
 
@@ -67,7 +70,9 @@ too, so they get you. Standing next to each other? Scan the QR code of their
 contact, and the radio is not needed.
 
 Then open the contact and type your message. A direct message needs both of
-you in each other's contacts.
+you in each other's contacts. Does the name not show up although you both sent
+an advert? Check in the settings of the app that it adds people on its own, or
+add the person by hand from the list of adverts heard.
 
 Read more: [add a contact](/support/add-contact/).
 
@@ -76,10 +81,11 @@ Read more: [add a contact](/support/add-contact/).
 Check the firmware first. Only the companion firmware for Bluetooth talks to
 the app over Bluetooth: a USB companion, a repeater and a room server do not.
 
-Does pairing fail after you flashed the board again? Remove the node from
-your phone's Bluetooth settings, switch Bluetooth off and on, and pair again.
-A board without a screen uses the PIN `123456`. Does the connection drop?
-Keep the phone close to the node.
+Does pairing fail after you flashed the board again? Remove the node from your
+phone's Bluetooth settings, switch Bluetooth off and on, and pair again. The
+PIN is on the screen of the board. A board without a screen uses `123456`.
+Does the connection drop? Keep the phone close to the node. On a Heltec V3
+that means a few metres at most, because its Bluetooth antenna is small.
 
 Read more: [the app does not find or keep your node](/support/bluetooth/).
 

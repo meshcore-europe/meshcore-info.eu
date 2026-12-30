@@ -5,11 +5,11 @@ description: 'Veelgestelde vragen over de MeshCore-app en je companion: welke ap
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '2a76ccd2'
-  seeded: '2026-12-28'
+  source_hash: 'd4444e2e'
+  seeded: '2026-12-30'
   fields: {title: 'e16b55fe', lead: '375b6d1b', description: '6f6ad5a2'}
-  sections: ['a3491512', 'e9d0ac41', '39b60a98', '33c3276e', 'fdf0ce04', '8f0da633', '714711ea', 'a96240d0', '80393e6a', 'e4c4a992', 'b0f1df1f', '46e9d268', 'b6f8498b', 'da57b3d5']
-  blocks: ['a3491512', '68cf8eae', '467e1346', 'f8918c93', 'c3fa70d5', 'cf29c198', '17b5f959', '0a3ddbae', '29ee265f', '0131d26a', '4047dbda', 'ec97e444', '80a63452', 'f35f3227', '79373962', 'ce35a826', '9836db2b', '97606252', '5bf733b5', 'c4b515c0', '65a7daa2', '93017d1c', 'c85c82e9', 'de13c999', '45af141a', 'caa6bdca', 'b10f50c9', 'c9df922c', 'f13bc194', '4eb6dd12', '88dae6f3', '5803ada1', '36eb3392', '4d58f275', 'fe3ff45e', '88dae6f3', '833805a1', '9d7a256b', '83d8f7f9', '88dae6f3', 'e76c90b0', 'e28515a8', '13d25cf7', '5fad4842', '69462f75', '97e6f8d5', '7c7d93fb', 'd4950e2d', '3f211f24', '1a8d4397', 'b553f159', '09b48db7', 'b74fab9a', 'b7ee1905', 'a61e89f9', 'e10777c2', 'd5daebf9']
+  sections: ['a3491512', 'e9d0ac41', '8798b780', '8ec1f6b0', 'fdf0ce04', 'de31978b', 'eba17bb3', 'a96240d0', '80393e6a', 'e4c4a992', 'b0f1df1f', '46e9d268', 'b6f8498b', 'da57b3d5']
+  blocks: ['a3491512', '68cf8eae', '467e1346', 'f8918c93', 'c3fa70d5', 'cf29c198', 'f966d534', '0a3ddbae', '29ee265f', '0131d26a', '4047dbda', 'ec97e444', '7cf1247d', 'f35f3227', '79373962', 'ce35a826', '9836db2b', '97606252', '5bf733b5', 'c4b515c0', 'f1465572', '93017d1c', 'c85c82e9', 'de13c999', 'f14493ca', 'caa6bdca', 'b10f50c9', 'c9df922c', 'f13bc194', '4eb6dd12', '88dae6f3', '5803ada1', '36eb3392', '4d58f275', 'fe3ff45e', '88dae6f3', '833805a1', '9d7a256b', '83d8f7f9', '88dae6f3', 'e76c90b0', 'e28515a8', '13d25cf7', '5fad4842', '69462f75', '97e6f8d5', '7c7d93fb', 'd4950e2d', '3f211f24', '1a8d4397', 'b553f159', '09b48db7', 'b74fab9a', 'b7ee1905', 'a61e89f9', 'e10777c2', 'd5daebf9']
 ---
 
 Deze pagina volgt MeshCore-firmware 1.19.0 en de officiële MeshCore-app 1.52.0. Menunamen kunnen per versie van de app een beetje verschillen.
@@ -24,7 +24,7 @@ Lees meer: [de officiële app](/apps/#official).
 
 ## De klok staat verkeerd: hoe stel ik de tijd in? {#clock-wrong}
 
-Bij een companion hoef je niets te doen: die neemt de tijd van je telefoon over zodra je verbinding maakt met de app. Bij een repeater of room server zet de eigenaar de klok goed. Log in via de app en typ `clock sync`, of gebruik `time` als je er met een USB-kabel aan zit.
+Bij een companion hoef je niets te doen: die neemt de tijd van je telefoon over zodra je verbinding maakt met de app. Bij een repeater of room server zet de eigenaar de klok goed. Log in via de app en typ `clock sync`, of gebruik `time` als je er met een USB-kabel aan zit. Heeft een repeater geen klokmodule, dan is hij de tijd kwijt zodra de stroom uitvalt. Ook als hij aan blijft, gaat zijn klok langzaam verkeerd lopen. Doe het dus af en toe opnieuw.
 
 Krijg je `ERR: clock cannot go backwards`, dan loopt de klok voor. Terugzetten mag niet van de firmware, die kan alleen vooruit.
 
@@ -36,7 +36,7 @@ Lees meer: [een verkeerde klok](/support/no-nodes/#also).
 
 Je privésleutel bepaalt wie je bent op de mesh, dus als je die meeneemt, blijf je dezelfde node. Exporteer hem in de app van je oude companion en bewaar hem op een veilige plek. Importeer hem daarna op je nieuwe board, bij de instellingen van de app. Voor je contacten verandert er niets, want zij herkennen je aan die sleutel.
 
-Doe dit voordat je een board wist of opnieuw flasht. Ben je de sleutel kwijt, dan ben je voor iedereen een nieuwe node en moeten je contacten je opnieuw toevoegen.
+Doe dit voordat je een board wist of opnieuw flasht. Ben je de sleutel kwijt, dan ben je voor iedereen een nieuwe node en moeten je contacten je opnieuw toevoegen. Geef de sleutel aan niemand en zet hem niet op een screenshot. Wie hem heeft, kan berichten sturen als jou.
 
 Lees meer: [je sleutel op een companion](/support/change-key/#companion).
 
@@ -52,7 +52,7 @@ Lees meer: [elke kaart heeft een locatie nodig](/support/map/#location).
 
 Je kunt iemand pas een privébericht sturen als die persoon in je contacten staat, en jij in die van de ander. Sta je naast elkaar, dan is dat zo geregeld: scan elkaars QR-code. Woont de ander verder weg, vraag dan om in de app een flood-advert te sturen. Zodra dat bij jou binnenkomt, staat de naam in je lijst. Stuur er zelf ook een, zodat de ander jou krijgt.
 
-Daarna open je het contact en typ je je bericht. Komt het niet aan, kijk dan eerst of de ander jou ook als contact heeft.
+Daarna open je het contact en typ je je bericht. Zie je de naam niet, terwijl er van twee kanten een advert is gestuurd? Kijk dan bij de instellingen van de app of hij mensen vanzelf toevoegt. Staat dat uit, dan voeg je de ander met de hand toe uit de lijst met gehoorde adverts.
 
 Lees meer: [een contact toevoegen](/support/add-contact/).
 
@@ -60,7 +60,7 @@ Lees meer: [een contact toevoegen](/support/add-contact/).
 
 Kijk eerst of de goede firmware erop staat. Alleen een companion met de Bluetooth-versie maakt verbinding met de app. Een companion met de USB-versie, een repeater en een room server doen dat niet.
 
-Heb je het board net opnieuw geflasht, dan kent je telefoon het nog van daarvoor. Verwijder de node bij de Bluetooth-instellingen van je telefoon, zet Bluetooth even uit en weer aan, en koppel opnieuw. Heeft je board geen scherm, dan is de pincode `123456`. Valt de verbinding steeds weg, leg je telefoon dan dichter bij de node.
+Heb je het board net opnieuw geflasht, dan kent je telefoon het nog van daarvoor. Verwijder de node bij de Bluetooth-instellingen van je telefoon, zet Bluetooth even uit en weer aan, en koppel opnieuw. De pincode staat op het scherm van je board. Heeft het geen scherm, dan is het `123456`. Valt de verbinding steeds weg, leg je telefoon dan dichter bij de node. Bij een Heltec V3 moet dat binnen een paar meter zijn, want die heeft een kleine Bluetooth-antenne.
 
 Lees meer: [de app vindt je node niet of verliest de verbinding](/support/bluetooth/).
 

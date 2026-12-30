@@ -18,7 +18,9 @@ an observer heard it: a node that reports what it hears over the internet.
 So an empty spot on the map does not prove that nobody is there.
 
 Your local group knows where the repeaters are and which channels are busy.
-Got a node already? Send a message on a test channel and see who answers.
+Got a node already? Discover nearby nodes in the MeshCore app asks the
+repeaters in direct range to reply, so you see at once which ones you reach.
+Then send a message on a test channel and see who answers.
 
 Read more: [coverage maps](/map/).
 
@@ -30,9 +32,10 @@ the repeater was last heard, so you see whether it is on air. When the owner
 claimed the repeater there, the page shows that too. Otherwise it says the
 repeater is not claimed.
 
-No owner on the page? Ask the local group for the area, and name the
-repeater. From your own companion you can check a repeater yourself: log in
-as a guest, and an answer means it is on air.
+No owner on the page? Ask the local group for the area, and name the repeater.
+From your own companion you can check a repeater yourself: log in as a guest,
+and an answer means it is on air. No answer proves nothing: a repeater with a
+guest password stays silent when you leave the password out.
 
 Run a repeater yourself? Put how to reach you in `set owner.info`, and claim
 it on the Analyzer. Then nobody has to search for you.

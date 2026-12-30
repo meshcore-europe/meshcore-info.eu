@@ -59,7 +59,11 @@ Read more: [faster preset or less traffic?](/guides/settings/#faster)
 On your companion, pick the new preset in the radio settings of the app. Is
 it not in the list? Type the 4 values by hand.
 
-On a repeater, type `set radio <freq>,<bw>,<sf>,<cr>` with the values of the new preset, then `reboot`. The values are on [Recommended settings](/guides/settings/). You can send both commands over the mesh as an admin.
+On a repeater, type `set radio <freq>,<bw>,<sf>,<cr>` with the values of the
+new preset, then `reboot`. The values are on [Recommended
+settings](/guides/settings/). You can send both commands over the mesh as an
+admin. Check them twice when you do it over the mesh: with a typing mistake
+you only get back in with a cable.
 
 Switch the repeater first and your companion after it. Once the repeater
 runs the new preset, a companion on the old one no longer reaches it.

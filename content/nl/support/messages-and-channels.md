@@ -5,22 +5,22 @@ description: 'Antwoorden op veelgestelde MeshCore-vragen over berichten en kanal
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '29043c33'
-  seeded: '2026-12-29'
+  source_hash: '8855f39f'
+  seeded: '2026-12-30'
   fields: {title: '17713bc3', lead: '58a83197', description: 'b1bbc9ac'}
-  sections: ['587fe5be', 'e87e7b71', '659cabf4', 'af4bccae', 'b3e8ddd7', '50ad708b', '5aae6bf5', '0796c16a', '2c469796', 'fcb67317', 'e959d495', 'feecbff2', '7c08c43f', '6d9f5abc']
-  blocks: ['587fe5be', 'fba1f83f', 'cd337fe3', '467f6920', '310d8183', '63dd34b8', 'e39ab147', '601aac16', 'fa76a2a0', 'cf9a6afa', '9788c4dc', 'c1c7ecd5', '39b0fdf7', '4c36ee67', '0e5f7645', 'c2b149d5', 'e1ff5ba3', '82876ad2', '855e94d9', 'fac1a2a1', '33be28d8', 'c43b4235', '3f686b3c', '5343a199', '0624e7e2', 'ef73c569', '4eec21c4', '13a8b300', 'eda96577', '86071ce1', 'b5e1711b', '7d034003', 'f770a3dc', '325ea10a', 'cee7a6d9', '1229fe18', '13a8b300', '91a170f1', 'a18c6714', '80f80b1b', 'cf53ad67', '4d53e596', 'b8349437', '6b6cc73d', '288da01e', '4ccf2f6b', '94f72654', 'ec49d154', 'fd324e3c', '6f928c78', '58ddf0f5', 'b5b6be63', 'd0bf7273', '10a7fa78', '13a8b300', 'f014d774', '5cdf8d09', '3a8f8452', '579bb764', 'd293ab6b']
+  sections: ['587fe5be', 'c706bf95', '572987f4', 'af4bccae', 'b3e8ddd7', '50ad708b', '5aae6bf5', '0796c16a', '2c469796', 'fcb67317', 'e959d495', 'feecbff2', '7c08c43f', '6d9f5abc']
+  blocks: ['587fe5be', 'fba1f83f', '6383dc70', '467f6920', 'ba19b1e4', '63dd34b8', 'e39ab147', '601aac16', 'fa76a2a0', '5196ff0e', '9788c4dc', 'c1c7ecd5', '39b0fdf7', '4c36ee67', '0e5f7645', 'c2b149d5', 'e1ff5ba3', '82876ad2', '855e94d9', 'fac1a2a1', '33be28d8', 'c43b4235', '3f686b3c', '5343a199', '0624e7e2', 'ef73c569', '4eec21c4', '13a8b300', 'eda96577', '86071ce1', 'b5e1711b', '7d034003', 'f770a3dc', '325ea10a', 'cee7a6d9', '1229fe18', '13a8b300', '91a170f1', 'a18c6714', '80f80b1b', 'cf53ad67', '4d53e596', 'b8349437', '6b6cc73d', '288da01e', '4ccf2f6b', '94f72654', 'ec49d154', 'fd324e3c', '6f928c78', '58ddf0f5', 'b5b6be63', 'd0bf7273', '10a7fa78', '13a8b300', 'f014d774', '5cdf8d09', '3a8f8452', '579bb764', 'd293ab6b']
 ---
 
 Deze pagina volgt MeshCore-firmware 1.19.0. Menunamen kunnen per versie van de app een beetje verschillen.
 
 ## Hoort iemand mij, en waarom hoor ik niets? {#hear-me}
 
-Kijk eerst in de RX-log van de app. Daar zie je alles wat je node ontvangt zolang de app verbonden is. Blijft de log leeg, dan hoor jij de anderen niet. Zie je er wel van alles langskomen maar krijg je nooit antwoord, dan horen de anderen jou niet. Het zijn 2 verschillende problemen, dus zoek eerst uit welk van de twee je hebt.
+Kijk eerst in de RX-log van de app. Daar zie je alles wat je node ontvangt zolang de app verbonden is. Blijft de log leeg, dan hoor jij de anderen niet. Zie je er wel van alles langskomen maar krijg je nooit antwoord, dan horen de anderen jou waarschijnlijk niet. Het zijn 2 verschillende problemen, dus zoek eerst uit welk van de twee je hebt.
 
 Hoor je niets, dan ligt het vaak aan je preset. Daar zitten de frequentie, de bandbreedte, de spreading factor en de coding rate in. De eerste 3 moeten hetzelfde zijn als bij de nodes om je heen, anders hoor je zelfs een node naast je niet. Klopt alles, stuur dan een flood-advert en geef het wat tijd. Een repeater stuurt zelf maar eens in de 47 uur een advert, dus de eerste dag kan je lijst leeg blijven. Zit je binnen, probeer het dan eens buiten of bij een hoog raam.
 
-Hoor je de anderen wel maar horen zij jou niet, dan klopt je preset al. Kijk dan naar je regio. Op een nieuwe companion staat er nog geen, en in sommige gebieden geven repeaters een bericht zonder regio niet door. Vul dus de regio van je gebied in. Helpt dat niet, dan komt je signaal waarschijnlijk niet tot aan de repeater. Zoek een hogere plek, ga naar buiten en kijk of je antenne goed vastgedraaid zit.
+Hoor je de anderen wel maar horen zij jou niet, dan klopt je preset al. Kijk dan naar je regio. Op een nieuwe companion staat er nog geen, en in sommige gebieden geven repeaters een bericht zonder regio niet door. Vul dus de regio van je gebied in. Helpt dat niet, dan komt je signaal waarschijnlijk niet tot aan de repeater. Zoek een hogere plek, ga naar buiten en kijk of je antenne goed vastgedraaid zit en echt voor 868 MHz is. Er worden er verkocht als 868 MHz die voor 915 MHz zijn gemaakt. Er is nog een instelling die je kan tegenhouden: met een path hash van 2 of 3 bytes gooien repeaters met firmware 1.13 of ouder je bericht weg. Zet hem bij de experimentele instellingen van de app op 1 byte, dan weet je zeker dat het daar niet aan ligt.
 
 Of het werkt, test je met een bericht in het kanaal `#test`. Heb je dat nog niet, tik dan rechtsboven op de 3 puntjes, kies *Kanaal toevoegen* en daarna *Deelnemen aan een hashtag-kanaal*, en typ `#test`. Stuur een bericht en zoek het op bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu. Je ziet daar welke repeaters het hebben doorgegeven en hoeveel observers het hebben gehoord. Een observer is een node die via MQTT alles wat hij hoort doorstuurt naar internet. Staat je bericht er na 2 minuten nog niet, dan heeft geen observer het gehoord.
 
@@ -30,7 +30,7 @@ Lees meer: [je bericht komt niet weg](/support/messages/#reach) en [er verschijn
 
 Zodra je bericht aankomt, stuurt de node van de ander een bevestiging terug. Dan zet de app er een teken bij. Zie je dat niet, dan is je bericht niet aangekomen, of de bevestiging is onderweg kwijtgeraakt. Bij een kanaalbericht krijg je nooit zo'n bevestiging. Daar zie je alleen hoe vaak jouw node een repeater je bericht hoorde doorgeven.
 
-Er zijn 3 dingen die je kunt nakijken. Gaat het om een nieuw contact, dan moet de ander jou ook als contact hebben, want van een onbekende neemt een node niets aan. Stuur een flood-advert en vraag de ander dat ook te doen. Lukt het daarna nog niet, terwijl het met je oude contacten wel werkt, kijk dan naar je regio. Je eerste bericht gaat als flood, en dat geeft een repeater alleen door als hij de regio van dat bericht heeft. Ging het eerst goed en nu niet meer, dan is er onderweg een repeater uitgevallen. Reset het pad naar dat contact, dan zoekt je node een nieuwe route.
+Er zijn 3 dingen die je kunt nakijken. Gaat het om een nieuw contact, dan moet de ander jou ook als contact hebben, want van een onbekende neemt een node niets aan. Stuur een flood-advert en vraag de ander dat ook te doen. Lukt het daarna nog niet, terwijl het met je oude contacten wel werkt, kijk dan naar je regio. Je eerste bericht gaat als flood, en dat geeft een repeater alleen door als hij de regio van dat bericht heeft. Ging het eerst goed en nu niet meer, dan is er onderweg een repeater uitgevallen. Reset het pad naar dat contact, dan zoekt je node een nieuwe route. Kan de ander je bericht gewoon lezen, maar krijg jij geen teken? Dan raakt alleen de bevestiging kwijt. Bij een eerste bericht komt die terug in de regio van de ander, dus stel allebei dezelfde regio in.
 
 Lees meer: [een direct bericht komt niet aan](/support/messages/#direct).
 

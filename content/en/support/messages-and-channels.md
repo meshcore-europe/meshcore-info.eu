@@ -11,8 +11,8 @@ between app versions.
 
 Open the RX log in the app first. It lists every packet your node receives
 while the app is connected. The log stays empty: your node does not hear the
-mesh. The log fills and nobody answers you: the mesh does not hear you. Those
-are 2 different problems.
+mesh. The log fills and nobody answers you: the mesh probably does not hear
+you. Those are 2 different problems.
 
 When you hear nothing, check the preset first: the frequency, bandwidth,
 spreading factor and coding rate. If one of the first 3 differs from the
@@ -25,7 +25,11 @@ When nobody hears you, your preset is right: with the wrong one you would not
 read the others. Check your region first. A new companion has none, and where
 repeaters drop a message without a region, yours stops there. Set the region
 of your area. If that does not help, a repeater reaches you and you do not
-reach it. Go higher or outside, and check the antenna is screwed on.
+reach it. Go higher or outside, and check the antenna is screwed on and made
+for 868 MHz: some are sold as 868 MHz and made for 915 MHz. One more setting
+can stop you: with a path hash of 2 or 3 bytes, repeaters on firmware 1.13 or
+older drop your message. Set it to 1 byte in the experimental settings of the
+app to rule that out.
 
 To test it, send a message in the channel `#test`. If your app does not have
 it yet, tap the 3 dots at the top right, choose *Add Channel* and then *Join a
@@ -48,9 +52,12 @@ only count how often your node heard a repeater pass your message on.
 When a private message does not arrive, check 3 things. Both of you need the
 other as a contact, because a node drops a message from someone it does not
 know. So both send a flood advert. When old contacts work and a new one does
-not, look at the region: a first message floods, and a repeater only passes
-it on when it holds the region the message carries. When it worked before and
+not, look at the region: a first message floods, and a repeater only passes it
+on when it holds the region the message carries. When it worked before and
 stopped, a repeater on the route went away. Reset the path to that contact.
+Can the other person read your message while the mark stays away? Then only
+the confirmation gets lost. On a first message it comes back in the region of
+the other person, so set the same region on both sides.
 
 Read more: [a direct message does not arrive](/support/messages/#direct).
 

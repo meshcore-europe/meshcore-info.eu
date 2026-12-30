@@ -5,11 +5,11 @@ description: 'Antwoorden op veelgestelde MeshCore-vragen over firmware: hoe je f
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'ee26beb7'
-  seeded: '2026-12-29'
+  source_hash: 'f7d3ebea'
+  seeded: '2026-12-30'
   fields: {title: 'a38c999e', lead: '5f040e4e', description: '87e8a250'}
-  sections: ['bf132b25', '44dedbb4', 'f7402943', '46d2f3f2', '90533cfa', 'dd5affc0', '4f75ccb7', 'c78b8c95', '17ca5c30', 'c5748d7b', '8e56a6b6', '4cae540b', '9be1cdf6', '581193fb']
-  blocks: ['bf132b25', 'f7de719c', '2d4e955c', '977c106a', 'c89d3ec3', '1012efc0', '7311b27e', 'ee76df20', 'e284fb28', '9aef0a2b', '5835a483', '6c48c4da', 'a29245d5', '81292238', 'b994db7a', 'b84034a5', 'dadc38c3', 'bb19a188', '658ebbc6', '89ecc8e6', 'c1136e86', 'f3dadd46', '0f72f8da', '2ca60e60', 'c1136e86', '678bb7ba', 'd787feed', 'cdc8cc4e', '16e4542d', '897e07db', '756725ab', 'a65c7061', '16e4542d', 'b30f9ed2', '0b9480bd', '6ab5f5f6', 'db403dbc', '9e9b264e', '0bf893f1', '7d799906', '131387d5', '41ae0bb4', 'd43534f5', 'f5c73859', '6e7045c8', 'd9bff652', 'a456bbdc', 'fc8a2f01', '49967199', '75cbcf48', 'd804157e', '95ec6c75', '00e44c6e', '8302b759']
+  sections: ['bf132b25', '44dedbb4', 'f7402943', '16d04888', '90533cfa', 'dd5affc0', '4f75ccb7', '61f43be7', '17ca5c30', 'c5748d7b', '8e56a6b6', '4cae540b', '9be1cdf6', '581193fb']
+  blocks: ['bf132b25', 'f7de719c', '2d4e955c', '977c106a', 'c89d3ec3', '1012efc0', '7311b27e', 'ee76df20', 'e284fb28', '9aef0a2b', '5835a483', '6591950f', 'a29245d5', '81292238', 'b994db7a', 'b84034a5', 'dadc38c3', 'bb19a188', '658ebbc6', '89ecc8e6', 'c1136e86', 'f3dadd46', '0f72f8da', '2ca60e60', 'c1136e86', '678bb7ba', 'd787feed', 'cdc8cc4e', '99078a1d', '16e4542d', '897e07db', '756725ab', 'a65c7061', '16e4542d', 'b30f9ed2', '0b9480bd', '6ab5f5f6', 'db403dbc', '9e9b264e', '0bf893f1', '7d799906', '131387d5', '41ae0bb4', 'd43534f5', 'f5c73859', '6e7045c8', 'd9bff652', 'a456bbdc', 'fc8a2f01', '49967199', '75cbcf48', 'd804157e', '95ec6c75', '00e44c6e', '8302b759']
 ---
 
 Deze pagina volgt MeshCore-firmware 1.19.0 en de flasher op deze site.
@@ -34,7 +34,7 @@ Lees meer: [de flasher](/firmware/flasher/).
 
 Vaak ligt het aan de kabel, want met sommige USB-kabels kun je alleen opladen. Probeer dus eerst een andere, en steek hem rechtstreeks in je computer en niet in een hub. Kijk ook of je de flasher op een computer hebt geopend, in Chrome, Edge of Opera. Via die browsers kan de flasher bij de poort van je board.
 
-Vraagt de browser welke poort je wilt en weet je het niet? Trek het board er dan even uit. De regel die verdwijnt, is jouw board. Heeft je board een nRF52-chip, zet het dan eerst in DFU-modus, anders neemt het geen nieuwe firmware aan. Is het flashen gelukt maar start het board niet, wis het dan en flash opnieuw.
+Vraagt de browser welke poort je wilt en weet je het niet? Trek het board er dan even uit. De regel die verdwijnt, is jouw board. Heeft je board een nRF52-chip, zet het dan eerst in DFU-modus, anders neemt het geen nieuwe firmware aan. Is het flashen gelukt maar start het board niet, wis het dan en flash opnieuw. Gebruik je Linux en zie je `Failed to open serial port`, dan mag je gebruiker niet bij de poort. Voeg hem toe aan de groep `dialout` en log opnieuw in.
 
 Lees meer: [de webflasher werkt niet](/support/flasher/).
 
@@ -67,6 +67,8 @@ Lees meer: [het flashen is gelukt, maar het board start niet](/support/flasher/#
 Je hoeft de repeater niet van het dak te halen, maar je moet wel in de buurt staan. Log in de MeshCore-app met het admin-wachtwoord in op de repeater, open de command line en typ `start ota`. Heeft hij een nRF52-board, dan vind je hem daarna via Bluetooth. Je stuurt de ZIP met de nieuwe firmware erheen met de app nRF Device Firmware Update. Een ESP32-board maakt een wifi-netwerk dat `MeshCore-OTA` heet. Verbind daarmee en upload op de pagina die je dan krijgt het `.bin`-bestand.
 
 Krijg je `Error` terug, dan kan dit board het niet en heb je een USB-kabel nodig. Ook een room server en een sensor werk je bij met `start ota`. Voor een companion gebruik je de flasher.
+
+Hang je een nRF52-board op, zet er dan eerst de OTAFIX-bootloader op. Mislukt een update met de standaard-bootloader, dan krijg je het board alleen met een USB-kabel weer goed. Met OTAFIX probeer je het gewoon nog eens via Bluetooth. Met `get bootloader.ver` zie je welke erop staat. Na de update kijk je met `ver` of de nieuwe versie draait.
 
 Lees meer: [draadloos updaten](/repeater-guide/#update).
 

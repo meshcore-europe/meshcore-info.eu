@@ -23,7 +23,8 @@ on air.
 To log in, find the repeater in your contacts in the app, open it and enter
 the admin password. You then change its settings over the radio. On Android
 and iPhone the app makes you wait between requests, unless you bought the
-unlock.
+unlock. No answer at all? Check the password first. A repeater does not answer
+a wrong one, so it looks as if it is out of range.
 
 Read more: [log in as admin](/support/manage-repeater/#login).
 
@@ -55,8 +56,9 @@ Read more: [set it up](/repeater-guide/#config).
 A path names each repeater by the first bytes of its key, the prefix. Two repeaters near each other with the same prefix cannot be told apart in a path. [Generate a key](/guides/keygen/) on meshcore-info.eu, with a prefix that no repeater near you uses.
 
 Over USB, `get prv.key` shows the current key: store it somewhere safe.
-`set prv.key <key>` and a `reboot` set the new one. A new key is a new node
-to everyone, so send an advert afterwards.
+`set prv.key <key>` and a `reboot` set the new one. A new key is a new node to
+everyone, so send an advert afterwards. Never share the private key: whoever
+has it can send as your repeater.
 
 Read more: [change your key](/support/change-key/).
 
@@ -66,7 +68,11 @@ That depends on the map. The MeshCore map only shows nodes their owner
 added: in the app, open the repeater's menu, choose Share and then Upload to
 Internet Map. You remove it with the same companion.
 
-A live map such as [Nodes and links](https://meshcore-analyzer.eu/#links) on the MeshCore Analyzer shows a repeater once an observer heard its advert. Send `advert` once, or wait up to 47 hours for the next one. It keeps showing the repeater as long as observers hear it.
+A live map such as [Nodes and links](https://meshcore-analyzer.eu/#links) on
+the MeshCore Analyzer shows a repeater once an observer heard its advert. Send
+`advert` once, or wait up to 47 hours for the next one. It keeps showing the
+repeater as long as observers hear it. It does not show up after a few days?
+Then there is probably no observer near you that hears it.
 
 Every map needs a position: `set lat` and `set lon`.
 
@@ -96,8 +102,11 @@ Read more: [before you leave](/guides/repeater-checklist/#leave).
 
 ## How do I ping or trace a repeater? {#ping-or-trace}
 
-A login is the ping: an answer means the repeater heard you, and you heard
-it back. No answer means 1 of the 2 did not get through.
+A login is the ping: an answer means the repeater heard you, and you heard it
+back. No answer means 1 of the 2 did not get through, or your password is
+wrong: a repeater does not answer a wrong password. Try again from a higher
+spot, or reset the path to the repeater in the app so your node looks for a
+new route.
 
 A trace shows where. The app sends it along the route to a contact, and
 every repeater on the way adds how well it heard the one before. You then
@@ -156,8 +165,10 @@ Updating starts remotely and ends nearby. `start ota` puts the repeater in
 update mode. An nRF52 board then shows up over Bluetooth, and an ESP32 board
 opens its own Wi-Fi network, so you have to be within range of that.
 
-Do not change the preset over the radio. The repeater then no longer hears
-your companion.
+Change the preset over USB when you can. Over the radio, the repeater no
+longer hears your companion once it has restarted, until you switch your
+companion too. With a typing mistake in the values you only get back in with a
+cable.
 
 Read more: [manage a repeater](/support/manage-repeater/).
 
@@ -250,11 +261,14 @@ Read more: [make the mesh resilient](/guides/resilient/).
 
 A room server is a message board: it keeps the posts, and sends you the last
 32 you missed when you log in. Flash the room server firmware on a board of
-its own, and set its preset, name and passwords over USB.
+its own, and set its preset, name and passwords over USB. Change both
+passwords: the admin password starts as `password`, and the password to join
+is `hello` in most builds. Everyone who knows that one can read and post.
 
-Put it where a repeater of the mesh hears it, and type `advert` once. It
-keeps posts in memory only, so a restart clears them: give it a steady power
-supply.
+Put it where a repeater of the mesh hears it, and type `advert` once. It keeps
+posts in memory only, so a restart clears them: give it a steady power supply.
+A room server does not pass messages on by default, so it does not replace a
+repeater.
 
 Read more: [set up a room server](/guides/room-server/).
 
@@ -267,6 +281,12 @@ stops. Give it a battery for at least 5 to 7 days without sun, and switch on
 A repeater without a clock module loses the time at every power cut. Set it
 again with `clock sync` from your phone. While the power is out, send less:
 every repeater that hears your message sends it again.
+
+Prepare yourself too. Charge a power bank for your phone and your companion,
+add the people you want to reach as contacts now, and agree on a channel and a
+time with them. The maps and the Analyzer need the internet, so you cannot
+look anything up there. MeshCore is not an emergency service: in danger, call
+112.
 
 Read more: [when the power is out for days](/guides/power-cut/).
 

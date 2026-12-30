@@ -5,11 +5,11 @@ description: 'Veelgestelde vragen over de radio-instellingen van MeshCore: welke
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '63cf06d1'
-  seeded: '2026-12-28'
+  source_hash: '0771db1a'
+  seeded: '2026-12-30'
   fields: {title: 'a8c7904c', lead: '212114a9', description: '5ba1cf95'}
-  sections: ['83a99ea7', 'ce96bc7c', 'edfaf17a', 'a23f8a3e', 'dec70fa1', 'c2079ac2', '1c391449', 'ec7581ed', '5652fd71', 'fafdda53', 'de9ad7b3', 'f535baef', 'b13bfdc4', '4590fbab']
-  blocks: ['83a99ea7', '4b024d86', '32b08b2c', '9a073628', '4400de51', '1d195d55', 'a5f2f1f5', '9720052e', 'ad89f583', 'b2b79153', 'ac49f718', 'e9b86680', '0177170c', '63a1bd9b', '42ca2b7c', '60188d58', '0177170c', '05ec54cc', 'a468d204', '296c2916', '54a50d4a', '0177170c', 'b97235ab', 'a9c7bb30', '03f3806c', '673da7f9', '6f292151', '678c1fee', '80a52534', '9928c657', '59120be7', 'aa1db617', '86a9e13c', '276afd18', 'd1853a2a', '5475b40c', '60463856', '663fe124', '045ef9c4', '68922a48', '46016ae9', '9cd26bd2', 'e89ae7d1', '82ac9fbc', 'c4f35fc1', 'e79a956f', '89c3b650', 'aea4caa1', '6a11ea46', 'cecbdbf2', '35b46cab', '89c7ad55', '6c9c6138', '085c136e', '5d6d88e8', 'd08eb87b', 'ed67eb96', '54e54282', '11299755', 'd08eb87b']
+  sections: ['83a99ea7', 'ce96bc7c', 'edfaf17a', 'a23f8a3e', 'dec70fa1', '015ec40c', '1c391449', 'ec7581ed', '5652fd71', 'fafdda53', 'de9ad7b3', 'f535baef', 'b13bfdc4', '4590fbab']
+  blocks: ['83a99ea7', '4b024d86', '32b08b2c', '9a073628', '4400de51', '1d195d55', 'a5f2f1f5', '9720052e', 'ad89f583', 'b2b79153', 'ac49f718', 'e9b86680', '0177170c', '63a1bd9b', '42ca2b7c', '60188d58', '0177170c', '05ec54cc', 'a468d204', '65aaec27', '54a50d4a', '0177170c', 'b97235ab', 'a9c7bb30', '03f3806c', '673da7f9', '6f292151', '678c1fee', '80a52534', '9928c657', '59120be7', 'aa1db617', '86a9e13c', '276afd18', 'd1853a2a', '5475b40c', '60463856', '663fe124', '045ef9c4', '68922a48', '46016ae9', '9cd26bd2', 'e89ae7d1', '82ac9fbc', 'c4f35fc1', 'e79a956f', '89c3b650', 'aea4caa1', '6a11ea46', 'cecbdbf2', '35b46cab', '89c7ad55', '6c9c6138', '085c136e', '5d6d88e8', 'd08eb87b', 'ed67eb96', '54e54282', '11299755', 'd08eb87b']
 ---
 
 Deze pagina volgt MeshCore-firmware 1.19.0.
@@ -50,7 +50,7 @@ Lees meer: [snellere preset of minder verkeer?](/guides/settings/#faster)
 
 Begin met de repeater en doe daarna pas je companion. Andersom kun je niet meer bij je repeater, want dan staan ze op verschillende waarden.
 
-Log als admin in op de repeater, via de mesh of met een USB-kabel. Typ `set radio <freq>,<bw>,<sf>,<cr>` met de waarden van de nieuwe preset, en daarna `reboot`. Je vindt die waarden bij [Aanbevolen instellingen](/guides/settings/).
+Log als admin in op de repeater, via de mesh of met een USB-kabel. Typ `set radio <freq>,<bw>,<sf>,<cr>` met de waarden van de nieuwe preset, en daarna `reboot`. Je vindt die waarden bij [Aanbevolen instellingen](/guides/settings/). Kijk ze twee keer na als je het via de mesh doet. Met een typefout kom je er alleen nog met een kabel in.
 
 Op je companion kies je de nieuwe preset bij de radio-instellingen van de app. Staat hij er niet tussen, dan vul je de 4 waarden zelf in.
 

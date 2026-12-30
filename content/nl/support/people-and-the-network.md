@@ -5,11 +5,11 @@ description: 'Veelgestelde vragen over de MeshCore-mesh om je heen: dekking en m
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e2cd270d'
-  seeded: '2026-12-29'
+  source_hash: '0f3e9724'
+  seeded: '2026-12-30'
   fields: {title: '9345e0f9', lead: '8467e656', description: '73ce1e16'}
-  sections: ['83a99ea7', '02b13651', '6f1b74c9', '6ac5611f', '33c18810', 'c2a5d9b3', 'ab42c239', '47ebec06', '077bd593', 'efeee8e6']
-  blocks: ['83a99ea7', 'b2c9b4f9', '8777c9a8', '1c71a768', 'f7652cf5', 'a93b9822', 'c18e6c36', 'ec43ea66', '93510fbd', 'c1544a34', '83f2b84e', '8d9285ee', '7bb69d9e', 'ce469e93', '2bddafaa', '5f62b588', '85e92957', 'cc8701b8', 'd66319c3', '1b3a97e8', '9335d1dd', '2b10b6b1', 'f52525ce', '008732d7', 'a223a860', '2b27584a', '8de7a3c9', 'd5eb1b15', '45c6b872', 'b2213e08', '312386e6', '82e5b59a', '6745e3b8', '01f11977', '8d3ebc92', 'd4ff8105', '725c54df', 'e4479cf8', 'c3dfa08a']
+  sections: ['83a99ea7', '70118670', '6510a7af', '6ac5611f', '33c18810', 'c2a5d9b3', 'ab42c239', '47ebec06', '077bd593', 'efeee8e6']
+  blocks: ['83a99ea7', 'b2c9b4f9', '8777c9a8', '1c71a768', 'd58b35a2', 'a93b9822', 'c18e6c36', 'ec43ea66', '3b8af7ad', 'c1544a34', '83f2b84e', '8d9285ee', '7bb69d9e', 'ce469e93', '2bddafaa', '5f62b588', '85e92957', 'cc8701b8', 'd66319c3', '1b3a97e8', '9335d1dd', '2b10b6b1', 'f52525ce', '008732d7', 'a223a860', '2b27584a', '8de7a3c9', 'd5eb1b15', '45c6b872', 'b2213e08', '312386e6', '82e5b59a', '6745e3b8', '01f11977', '8d3ebc92', 'd4ff8105', '725c54df', 'e4479cf8', 'c3dfa08a']
 ---
 
 Deze pagina volgt MeshCore-firmware 1.19.0.
@@ -20,7 +20,7 @@ Dat zie je op een [dekkingskaart](/map/). Zoek je eigen buurt op, dan zie je wel
 
 Is het bij jou leeg op de kaart, dan kan er best iemand zitten. Een node komt er pas op als de eigenaar hem erop zet, of als een observer hem hoort. Een observer is een node die alles wat hij hoort doorstuurt naar internet, en die staat niet overal.
 
-Vraag het daarom ook in je lokale groep. Die weet waar de repeaters staan en waar veel wordt geschreven. Heb je al een node, stuur dan een bericht in een testkanaal en kijk of je antwoord krijgt.
+Vraag het daarom ook in je lokale groep. Die weet waar de repeaters staan en waar veel wordt geschreven. Heb je al een node, open dan Discover nearby nodes in de MeshCore-app. Die vraagt de repeaters die je direct kunt bereiken om te antwoorden, dus je ziet meteen welke dat zijn. Stuur daarna een bericht in een testkanaal en kijk of je antwoord krijgt.
 
 Lees meer: [dekkingskaarten](/map/).
 
@@ -28,7 +28,7 @@ Lees meer: [dekkingskaarten](/map/).
 
 Zoek de repeater op naam op bij [Nodes](https://meshcore-analyzer.eu/#nodes) op meshcore-analyzer.eu. Op zijn pagina staat wanneer hij voor het laatst is gehoord, dus je ziet meteen of hij het nog doet. Je ziet er ook of de eigenaar hem heeft geclaimd.
 
-Staat er geen eigenaar bij, vraag het dan in de lokale groep van dat gebied en zet de naam van de repeater erbij. Woon je dichtbij, dan kun je zelf testen of hij aanstaat. Log met je companion in als gast. Krijg je antwoord, dan doet hij het.
+Staat er geen eigenaar bij, vraag het dan in de lokale groep van dat gebied en zet de naam van de repeater erbij. Woon je dichtbij, dan kun je zelf testen of hij aanstaat. Log met je companion in als gast. Krijg je antwoord, dan doet hij het. Blijft het stil, dan weet je nog niets. Heeft de repeater een gastwachtwoord en vul je dat niet in, dan antwoordt hij ook niet.
 
 Heb je er zelf een, maak het anderen dan makkelijk. Zet met `set owner.info` op je repeater hoe je te bereiken bent, en claim hem op de Analyzer. Dan hoeft niemand te zoeken.
 

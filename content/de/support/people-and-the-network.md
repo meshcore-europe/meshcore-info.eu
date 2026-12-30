@@ -5,11 +5,11 @@ description: 'Häufige Fragen zum MeshCore-Mesh um dich herum: Abdeckung und Leu
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'e2cd270d'
-  seeded: '2026-12-29'
+  source_hash: '0f3e9724'
+  seeded: '2026-12-30'
   fields: {title: '9345e0f9', lead: '8467e656', description: '73ce1e16'}
-  sections: ['83a99ea7', '02b13651', '6f1b74c9', '6ac5611f', '33c18810', 'c2a5d9b3', 'ab42c239', '47ebec06', '077bd593', 'efeee8e6']
-  blocks: ['83a99ea7', 'b2c9b4f9', '8777c9a8', '1c71a768', 'f7652cf5', 'a93b9822', 'c18e6c36', 'ec43ea66', '93510fbd', 'c1544a34', '83f2b84e', '8d9285ee', '7bb69d9e', 'ce469e93', '2bddafaa', '5f62b588', '85e92957', 'cc8701b8', 'd66319c3', '1b3a97e8', '9335d1dd', '2b10b6b1', 'f52525ce', '008732d7', 'a223a860', '2b27584a', '8de7a3c9', 'd5eb1b15', '45c6b872', 'b2213e08', '312386e6', '82e5b59a', '6745e3b8', '01f11977', '8d3ebc92', 'd4ff8105', '725c54df', 'e4479cf8', 'c3dfa08a']
+  sections: ['83a99ea7', '70118670', '6510a7af', '6ac5611f', '33c18810', 'c2a5d9b3', 'ab42c239', '47ebec06', '077bd593', 'efeee8e6']
+  blocks: ['83a99ea7', 'b2c9b4f9', '8777c9a8', '1c71a768', 'd58b35a2', 'a93b9822', 'c18e6c36', 'ec43ea66', '3b8af7ad', 'c1544a34', '83f2b84e', '8d9285ee', '7bb69d9e', 'ce469e93', '2bddafaa', '5f62b588', '85e92957', 'cc8701b8', 'd66319c3', '1b3a97e8', '9335d1dd', '2b10b6b1', 'f52525ce', '008732d7', 'a223a860', '2b27584a', '8de7a3c9', 'd5eb1b15', '45c6b872', 'b2213e08', '312386e6', '82e5b59a', '6745e3b8', '01f11977', '8d3ebc92', 'd4ff8105', '725c54df', 'e4479cf8', 'c3dfa08a']
 ---
 
 Diese Seite folgt der MeshCore-Firmware 1.19.0.
@@ -20,7 +20,7 @@ Diese Seite folgt der MeshCore-Firmware 1.19.0.
 
 Keine Karte ist vollständig. Ein Knoten erscheint nur, wenn sein Besitzer ihn veröffentlicht hat, oder wenn ein Observer ihn gehört hat: ein Knoten, der über das Internet meldet, was er hört. Eine leere Stelle auf der Karte beweist also nicht, dass dort niemand ist.
 
-Deine lokale Gruppe weiß, wo die Repeater stehen und in welchen Kanälen viel los ist. Hast du schon einen Knoten? Sende eine Nachricht in einem Testkanal und schau, wer antwortet.
+Deine lokale Gruppe weiß, wo die Repeater stehen und in welchen Kanälen viel los ist. Hast du schon einen Knoten? Discover nearby nodes in der MeshCore-App bittet die Repeater in direkter Reichweite um eine Antwort, du siehst also sofort, welche du erreichst. Sende danach eine Nachricht in einem Testkanal und schau, wer antwortet.
 
 Mehr dazu: [Abdeckungskarten](/map/).
 
@@ -28,7 +28,7 @@ Mehr dazu: [Abdeckungskarten](/map/).
 
 Suche den Repeater mit seinem Namen unter [Nodes](https://meshcore-analyzer.eu/#nodes) auf meshcore-analyzer.eu. Seine Seite zeigt, wann der Repeater zuletzt gehört wurde, du siehst also, ob er auf Sendung ist. Hat der Besitzer den Repeater dort beansprucht, zeigt die Seite das auch. Sonst steht dort, dass niemand den Repeater beansprucht hat.
 
-Kein Besitzer auf der Seite? Frag die lokale Gruppe des Gebiets, und nenne den Repeater. Von deinem eigenen Companion aus kannst du einen Repeater selbst prüfen: Melde dich als Gast an, und eine Antwort heißt, er ist auf Sendung.
+Kein Besitzer auf der Seite? Frag die lokale Gruppe des Gebiets, und nenne den Repeater. Von deinem eigenen Companion aus kannst du einen Repeater selbst prüfen: Melde dich als Gast an, und eine Antwort heißt, er ist auf Sendung. Keine Antwort beweist nichts: Ein Repeater mit Gastpasswort schweigt, wenn du das Passwort weglässt.
 
 Betreibst du selbst einen Repeater? Trage in `set owner.info` ein, wie man dich erreicht, und beanspruche ihn im Analyzer. Dann muss dich niemand suchen.
 

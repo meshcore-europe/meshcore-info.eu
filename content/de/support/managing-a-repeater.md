@@ -5,11 +5,11 @@ description: 'Häufige Fragen zum Verwalten eines MeshCore-Repeaters: wo du Befe
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '243bfa53'
-  seeded: '2026-12-29'
+  source_hash: '4de5381b'
+  seeded: '2026-12-30'
   fields: {title: '5216b235', lead: 'eef8c7b2', description: 'f9105f38'}
-  sections: ['83a99ea7', '67fe798c', '1e55157a', 'ef320088', '519c0724', 'c26badde', 'b937040f', '0f6f74c2', 'cb7f1b16', 'e3f793d2', 'de32afc3', '4643e1ae', '1c524240', '62da0aaf', '8a26bb4f', '863880f5', '424e184c', 'fe039e95', '0a38993b', 'ef9344da', 'a88bbf7f', '2e43b964', 'a8a4507c']
-  blocks: ['83a99ea7', '7f2072a0', '4a65a203', '2e642116', 'db403dbc', '0fb2bbe4', 'b4e63464', 'afc61a93', 'e0e2474f', '78476392', 'c31ee839', 'ef8c2734', 'c7db4cff', '3b566e4c', '4f3adb5c', 'd9d1dc15', 'c7db4cff', 'ea985432', 'd3687919', 'f09d9613', '5fba193d', 'b503d522', 'fe5cb69e', 'f39ac176', 'd74f8535', 'c936e4a3', 'f5f65d8d', '675f3e35', 'ed3750cc', '0b1e6ebc', '2166dde1', 'f881cbd9', '24739393', '1739d512', '9c4977eb', '0124e10c', '90d2c720', '35b46cab', '74e3b542', '937d8b8f', '72fb2aea', '3024fb40', '67a5d4c9', 'e040b625', 'c297dd57', '0ca53b28', 'a617d504', '3990595f', '626945f2', 'c13668db', 'e341f347', '46efb152', '8f77ceb8', 'b3c3d9a5', 'ffbfe52c', '038bd3b0', 'bc640d54', '4c7618f4', 'e2f860c7', 'a1b93db2', 'c91edf97', 'f1d78a2e', '49abb343', '3e83f3c4', '5c634807', 'fb88c338', 'e48adc02', 'a493155e', '35c57261', '00223886', '725d0504', '1a586c41', '53d9e6ef', 'd0d2f9e6', 'aec8a29a', '19ab54e6', 'e4f9efd6', '05464910', 'cf57b279', '1071049a', '5c7245b1', 'c24d2b7c', '9f8c8a16', '1e9c4b92', '8639411d', 'f6974445', 'b79f16c6', '01a793b5', 'd0f5c302', '80c49cab', '1d993f5a', '9877077b', '2ff98506', 'a637b141', '8566eda4', 'c91edf97']
+  sections: ['83a99ea7', '67fe798c', '9da2f338', 'ef320088', '519c0724', '55bb3ce2', '410a5f30', '0f6f74c2', 'cb7f1b16', '14580ba1', 'de32afc3', '4643e1ae', '1c524240', 'e470cd74', '8a26bb4f', '863880f5', '424e184c', 'fe039e95', '0a38993b', 'ef9344da', 'fbccf79b', 'fe5d9e2f', 'a8a4507c']
+  blocks: ['83a99ea7', '7f2072a0', '4a65a203', '2e642116', 'db403dbc', '0fb2bbe4', 'b4e63464', '3f84c479', 'e0e2474f', '78476392', 'c31ee839', 'ef8c2734', 'c7db4cff', '3b566e4c', '4f3adb5c', 'd9d1dc15', 'c7db4cff', 'ea985432', 'd3687919', '4d644b4a', '5fba193d', 'b503d522', 'fe5cb69e', '9f36c132', 'd74f8535', 'c936e4a3', 'f5f65d8d', '675f3e35', 'ed3750cc', '0b1e6ebc', '2166dde1', 'f881cbd9', '24739393', '1739d512', '9c4977eb', '44d70ef2', '90d2c720', '35b46cab', '74e3b542', '937d8b8f', '72fb2aea', '3024fb40', '67a5d4c9', 'e040b625', 'c297dd57', '0ca53b28', 'a617d504', '3990595f', '626945f2', 'c13668db', 'e341f347', '46efb152', '8f77ceb8', 'b3c3d9a5', '1ec6d775', '038bd3b0', 'bc640d54', '4c7618f4', 'e2f860c7', 'a1b93db2', 'c91edf97', 'f1d78a2e', '49abb343', '3e83f3c4', '5c634807', 'fb88c338', 'e48adc02', 'a493155e', '35c57261', '00223886', '725d0504', '1a586c41', '53d9e6ef', 'd0d2f9e6', 'aec8a29a', '19ab54e6', 'e4f9efd6', '05464910', 'cf57b279', '1071049a', '5c7245b1', 'c24d2b7c', '9f8c8a16', '1e9c4b92', '8639411d', '46c0f81a', '557cf53d', '01a793b5', 'd0f5c302', '80c49cab', '1d993f5a', '66c628bd', '9877077b', '2ff98506', 'a637b141', '8566eda4', 'c91edf97']
 ---
 
 Diese Seite folgt der MeshCore-Firmware 1.19.0.
@@ -26,7 +26,7 @@ Mehr dazu: [CLI-Befehle](/guides/cli/).
 
 Das Standard-Admin-Passwort ist `password`. Wer sich damit anmeldet, ist Admin, ändere es also mit `password <new password>`, bevor der Repeater auf Sendung geht.
 
-Zum Anmelden suchst du den Repeater in deinen Kontakten in der App, öffnest ihn und gibst das Admin-Passwort ein. Danach änderst du seine Einstellungen über Funk. Auf Android und iPhone lässt dich die App zwischen Anfragen warten, außer du hast die Freischaltung gekauft.
+Zum Anmelden suchst du den Repeater in deinen Kontakten in der App, öffnest ihn und gibst das Admin-Passwort ein. Danach änderst du seine Einstellungen über Funk. Auf Android und iPhone lässt dich die App zwischen Anfragen warten, außer du hast die Freischaltung gekauft. Gar keine Antwort? Prüfe zuerst das Passwort. Auf ein falsches antwortet ein Repeater nicht, es sieht also aus, als wäre er außer Reichweite.
 
 Mehr dazu: [als Admin anmelden](/support/manage-repeater/#login).
 
@@ -50,7 +50,7 @@ Mehr dazu: [einrichten](/repeater-guide/#config).
 
 Ein Pfad nennt jeden Repeater mit den ersten Bytes seines Schlüssels, dem Präfix. Zwei Repeater nah beieinander mit demselben Präfix lassen sich in einem Pfad nicht unterscheiden. Erzeuge auf meshcore-info.eu [einen Schlüssel](/guides/keygen/), mit einem Präfix, das kein Repeater in deiner Nähe nutzt.
 
-Über USB zeigt `get prv.key` den aktuellen Schlüssel: Bewahre ihn an einem sicheren Ort auf. `set prv.key <key>` und ein `reboot` setzen den neuen. Ein neuer Schlüssel ist für alle ein neuer Knoten, sende danach also ein Advert.
+Über USB zeigt `get prv.key` den aktuellen Schlüssel: Bewahre ihn an einem sicheren Ort auf. `set prv.key <key>` und ein `reboot` setzen den neuen. Ein neuer Schlüssel ist für alle ein neuer Knoten, sende danach also ein Advert. Gib den privaten Schlüssel nie weiter: Wer ihn hat, kann als dein Repeater senden.
 
 Mehr dazu: [Schlüssel ändern](/support/change-key/).
 
@@ -58,7 +58,7 @@ Mehr dazu: [Schlüssel ändern](/support/change-key/).
 
 Das hängt von der Karte ab. Die MeshCore-Karte zeigt nur Knoten, die der Besitzer hinzugefügt hat: Öffne in der App das Menü des Repeaters, wähle Share und dann Upload to Internet Map. Du entfernst ihn mit demselben Companion.
 
-Eine Live-Karte wie [Nodes und Verbindungen](https://meshcore-analyzer.eu/#links) im MeshCore Analyzer zeigt einen Repeater, sobald ein Observer sein Advert gehört hat. Sende einmal `advert`, oder warte bis zu 47 Stunden auf das nächste. Die Karte zeigt den Repeater so lange, wie Observer ihn hören.
+Eine Live-Karte wie [Nodes und Verbindungen](https://meshcore-analyzer.eu/#links) im MeshCore Analyzer zeigt einen Repeater, sobald ein Observer sein Advert gehört hat. Sende einmal `advert`, oder warte bis zu 47 Stunden auf das nächste. Die Karte zeigt den Repeater so lange, wie Observer ihn hören. Erscheint er nach ein paar Tagen nicht? Dann gibt es in deiner Nähe wahrscheinlich keinen Observer, der ihn hört.
 
 Jede Karte braucht eine Position: `set lat` und `set lon`.
 
@@ -82,7 +82,7 @@ Mehr dazu: [bevor du gehst](/guides/repeater-checklist/#leave).
 
 ## Wie pinge oder trace ich einen Repeater? {#ping-or-trace}
 
-Ein Login ist der Ping: Eine Antwort heißt, der Repeater hat dich gehört, und du hast ihn zurück gehört. Keine Antwort heißt, 1 der 2 Richtungen kam nicht durch.
+Ein Login ist der Ping: Eine Antwort heißt, der Repeater hat dich gehört, und du hast ihn zurück gehört. Keine Antwort heißt, 1 der 2 Richtungen kam nicht durch, oder dein Passwort ist falsch: Auf ein falsches Passwort antwortet ein Repeater nicht. Versuch es noch einmal von einer höheren Stelle, oder setze in der App den Pfad zum Repeater zurück, damit dein Knoten eine neue Route sucht.
 
 Ein Trace zeigt, wo. Die App schickt ihn entlang der Route zu einem Kontakt, und jeder Repeater auf dem Weg ergänzt, wie gut er den davor gehört hat. Du siehst dann, welcher Hop schwach ist. Jeder davon ist Verkehr im Mesh, mach es also, wenn es nötig ist, und nicht per Timer.
 
@@ -120,7 +120,7 @@ Ja. Du meldest dich über das Mesh an, es geht also von überall, wo das Mesh hi
 
 Ein Update beginnt aus der Ferne und endet in der Nähe. `start ota` versetzt den Repeater in den Update-Modus. Ein nRF52-Board erscheint dann über Bluetooth, und ein ESP32-Board öffnet sein eigenes WLAN, du musst also in dessen Reichweite sein.
 
-Ändere das Preset nicht über Funk. Der Repeater hört deinen Companion dann nicht mehr.
+Ändere das Preset am besten über USB. Über Funk hört der Repeater deinen Companion nach dem Neustart nicht mehr, bis du auch den umstellst. Mit einem Tippfehler in den Werten kommst du nur noch mit einem Kabel hinein.
 
 Mehr dazu: [einen Repeater verwalten](/support/manage-repeater/).
 
@@ -182,9 +182,9 @@ Mehr dazu: [mach das Mesh widerstandsfähig](/guides/resilient/).
 
 ## Wie richte ich einen Room Server ein? {#set-up-a-room-server}
 
-Ein Room Server ist ein Schwarzes Brett: Er bewahrt die Beiträge auf, und schickt dir beim Anmelden die letzten 32, die du verpasst hast. Flashe die Room-Server-Firmware auf ein eigenes Board, und stelle Preset, Name und Passwörter über USB ein.
+Ein Room Server ist ein Schwarzes Brett: Er bewahrt die Beiträge auf, und schickt dir beim Anmelden die letzten 32, die du verpasst hast. Flashe die Room-Server-Firmware auf ein eigenes Board, und stelle Preset, Name und Passwörter über USB ein. Ändere beide Passwörter: Das Admin-Passwort ist am Anfang `password`, und das Passwort zum Mitmachen ist in den meisten Builds `hello`. Wer das kennt, kann lesen und schreiben.
 
-Stell ihn dorthin, wo ein Repeater des Mesh ihn hört, und tippe einmal `advert`. Er hält Beiträge nur im Arbeitsspeicher, ein Neustart löscht sie also: Gib ihm eine stabile Stromversorgung.
+Stell ihn dorthin, wo ein Repeater des Mesh ihn hört, und tippe einmal `advert`. Er hält Beiträge nur im Arbeitsspeicher, ein Neustart löscht sie also: Gib ihm eine stabile Stromversorgung. Ein Room Server gibt standardmäßig keine Nachrichten weiter, er ersetzt also keinen Repeater.
 
 Mehr dazu: [einen Room Server einrichten](/guides/room-server/).
 
@@ -193,6 +193,8 @@ Mehr dazu: [einen Room Server einrichten](/guides/room-server/).
 Bereite dich vor, bevor es passiert. Ein Repeater am Stromnetz stoppt, wenn der Strom stoppt. Gib ihm einen Akku für mindestens 5 bis 7 Tage ohne Sonne, und schalte `powersaving on` ein.
 
 Ein Repeater ohne Uhrenmodul verliert bei jedem Stromausfall die Zeit. Stelle sie mit `clock sync` von deinem Telefon aus neu ein. Sende weniger, solange der Strom weg ist: Jeder Repeater, der deine Nachricht hört, sendet sie noch einmal.
+
+Bereite auch dich selbst vor. Lade eine Powerbank für dein Telefon und deinen Companion, und füge die Leute, die du erreichen willst, jetzt schon als Kontakt hinzu. Mach mit ihnen einen Kanal und eine Uhrzeit aus. Die Karten und der Analyzer brauchen das Internet, dort kannst du dann nichts nachschlagen. MeshCore ist kein Notrufdienst: Ruf bei Gefahr die 112.
 
 Mehr dazu: [wenn der Strom tagelang ausfällt](/guides/power-cut/).
 
