@@ -1,5 +1,6 @@
 ---
 // One project from data/projects.yaml, as project-card.html. data-category drives web/js/filters.js.
+// guide is the address of a guide with a page per language (/<lang>/, English at the address itself).
 // With pick, the card is in the short set at the top: its own id, and what it is for as its label.
 import { t } from '../lib/site.mjs';
 const { lang, p, pick = false } = Astro.props;
@@ -9,5 +10,5 @@ const { lang, p, pick = false } = Astro.props;
   <ul class="tags"><li class="badge">{t(lang, pick ? `project_pick_${p.featured}` : `project_cat_${p.category}`)}</li></ul>
   {p.desc_key && <p>{t(lang, p.desc_key)}</p>}
   {(p.licence || p.maintainer) && <p class="meta">{p.licence && <Fragment>{t(lang, 'project_licence')}: <span class="mono">{p.licence}</span></Fragment>}{p.licence && p.maintainer && ' · '}{p.maintainer}</p>}
-  <p class="card-links">{p.repo && <a href={p.repo}>{t(lang, 'project_repo')}</a>}{p.url && <a href={p.url}>{t(lang, 'project_site')}</a>}</p>
+  <p class="card-links">{p.repo && <a href={p.repo}>{t(lang, 'project_repo')}</a>}{p.url && <a href={p.url}>{t(lang, 'project_site')}</a>}{p.guide && <a href={lang === 'en' ? p.guide : `${p.guide}${lang}/`}>{t(lang, 'project_guide')}</a>}</p>
 </li>

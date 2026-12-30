@@ -1056,6 +1056,7 @@
   "net_way_board_title": "With an always-on board",
   "net_way_board_desc": "Flash observer firmware on a LoRa board. It reports by itself over Wi-Fi, day and night.",
   "project_site": "Website",
+  "project_guide": "Guide: move to the MeshCore Analyzer",
   "home_town_title": "Follow one message across the rooftops.",
   "home_town_lead": "Your phone or laptop sends a message to your companion, the radio you carry, over Bluetooth or USB. The companion sends it by radio to a repeater on a roof. From there it hops from roof to roof.",
   "home_town_tag_phone": "Phone or laptop",

@@ -139,6 +139,8 @@
   licence: GPL-3.0
   maintainer: Kpa-clawbot
   desc_key: project.corescope.desc
+  # Who moves from a CoreScope to the MeshCore Analyzer: one page per language, English at the address itself.
+  guide: "https://corescope.meshcore-analyzer.eu/"
   status: active
   last_checked: 2026-10-02
 
