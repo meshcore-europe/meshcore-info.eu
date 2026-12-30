@@ -16,118 +16,118 @@ Deze pagina volgt MeshCore-firmware 1.19.0. Menunamen kunnen per versie van de a
 
 ## Hoort iemand mij, en waarom hoor ik niets? {#hear-me}
 
-Kijk eerst in de RX-log van de app. Daarin zie je elk pakket dat je node ontvangt zolang de app verbonden is. Blijft de log leeg, dan hoort je node de mesh niet. Komen er wel pakketten binnen maar krijg je nergens antwoord op, dan hoort de mesh jou niet. Dat zijn 2 verschillende problemen.
+Kijk eerst in de RX-log van de app. Daar zie je alles wat je node ontvangt zolang de app verbonden is. Blijft de log leeg, dan hoor jij de anderen niet. Zie je er wel van alles langskomen maar krijg je nooit antwoord, dan horen de anderen jou niet. Het zijn 2 verschillende problemen, dus zoek eerst uit welk van de twee je hebt.
 
-Hoor je niets, kijk dan eerst naar je preset: de frequentie, de bandbreedte, de spreading factor en de coding rate. Staat een van de eerste 3 anders dan bij de nodes om je heen, dan hoor je niets, ook al staan ze vlak naast je. Klopt de preset, stuur dan een flood-advert en heb wat geduld. Een repeater stuurt zijn eigen advert standaard maar eens in de 47 uur, dus het is normaal dat je lijst de eerste dag leeg blijft. Zit je binnen, probeer het dan buiten of bij een hoog raam.
+Hoor je niets, dan ligt het vaak aan je preset. Daar zitten de frequentie, de bandbreedte, de spreading factor en de coding rate in. De eerste 3 moeten hetzelfde zijn als bij de nodes om je heen, anders hoor je zelfs een node naast je niet. Klopt alles, stuur dan een flood-advert en geef het wat tijd. Een repeater stuurt zelf maar eens in de 47 uur een advert, dus de eerste dag kan je lijst leeg blijven. Zit je binnen, probeer het dan eens buiten of bij een hoog raam.
 
-Hoort niemand jou, dan zit je preset goed, want anders zou je de anderen ook niet kunnen lezen. Kijk dan eerst naar je regio. Een nieuwe companion heeft er nog geen, en in een gebied waar repeaters berichten zonder regio niet doorgeven, komt jouw bericht daar niet verder. Stel de regio van je gebied in. Helpt dat niet, dan hoor jij de repeater wel, maar hij jou niet. Zoek een hogere plek of ga naar buiten, en kijk of je antenne goed vastgedraaid zit.
+Hoor je de anderen wel maar horen zij jou niet, dan klopt je preset al. Kijk dan naar je regio. Op een nieuwe companion staat er nog geen, en in sommige gebieden geven repeaters een bericht zonder regio niet door. Vul dus de regio van je gebied in. Helpt dat niet, dan komt je signaal waarschijnlijk niet tot aan de repeater. Zoek een hogere plek, ga naar buiten en kijk of je antenne goed vastgedraaid zit.
 
-Testen doe je met een bericht in het kanaal `#test`. Staat dat nog niet in je app, tik dan rechtsboven op de 3 puntjes, kies *Kanaal toevoegen* en daarna *Deelnemen aan een hashtag-kanaal*, en typ `#test`. Zoek je bericht daarna op bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu. Daar zie je hoeveel observers je bericht hebben gehoord en welke repeaters het hebben doorgegeven. Een observer is een node die via MQTT doorstuurt wat hij hoort. Staat je bericht er na 2 minuten nog niet, dan heeft geen enkele observer het gehoord.
+Of het werkt, test je met een bericht in het kanaal `#test`. Heb je dat nog niet, tik dan rechtsboven op de 3 puntjes, kies *Kanaal toevoegen* en daarna *Deelnemen aan een hashtag-kanaal*, en typ `#test`. Stuur een bericht en zoek het op bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu. Je ziet daar welke repeaters het hebben doorgegeven en hoeveel observers het hebben gehoord. Een observer is een node die via MQTT alles wat hij hoort doorstuurt naar internet. Staat je bericht er na 2 minuten nog niet, dan heeft geen observer het gehoord.
 
 Lees meer: [je bericht komt niet weg](/support/messages/#reach) en [er verschijnen geen nodes of contacten](/support/no-nodes/).
 
 ## Mijn privébericht komt niet aan: wat betekent het teken in de app? {#delivery-mark}
 
-De app zet een teken bij een privébericht zodra de ontvanger bevestigt dat het is aangekomen. Staat dat teken er niet, dan is het bericht niet aangekomen, of de bevestiging is op de terugweg kwijtgeraakt. Bij een kanaalbericht komt er nooit een bevestiging. Daar kan de app alleen tellen hoe vaak je node hoorde dat een repeater je bericht doorgaf.
+Zodra je bericht aankomt, stuurt de node van de ander een bevestiging terug. Dan zet de app er een teken bij. Zie je dat niet, dan is je bericht niet aangekomen, of de bevestiging is onderweg kwijtgeraakt. Bij een kanaalbericht krijg je nooit zo'n bevestiging. Daar zie je alleen hoe vaak jouw node een repeater je bericht hoorde doorgeven.
 
-Komt een privébericht niet aan, kijk dan naar 3 dingen. Jij en de ander moeten elkaar als contact hebben, want een node negeert een bericht van iemand die hij niet kent. Stuur dus allebei een flood-advert. Werkt het met oude contacten wel en met een nieuw contact niet, kijk dan naar de regio. Een eerste bericht gaat als flood, en een repeater geeft het alleen door als hij de regio heeft die het bericht meekrijgt. Werkte het eerst wel en nu niet meer, dan is er een repeater op de route uitgevallen. Reset dan het pad naar dat contact.
+Er zijn 3 dingen die je kunt nakijken. Gaat het om een nieuw contact, dan moet de ander jou ook als contact hebben, want van een onbekende neemt een node niets aan. Stuur een flood-advert en vraag de ander dat ook te doen. Lukt het daarna nog niet, terwijl het met je oude contacten wel werkt, kijk dan naar je regio. Je eerste bericht gaat als flood, en dat geeft een repeater alleen door als hij de regio van dat bericht heeft. Ging het eerst goed en nu niet meer, dan is er onderweg een repeater uitgevallen. Reset het pad naar dat contact, dan zoekt je node een nieuwe route.
 
 Lees meer: [een direct bericht komt niet aan](/support/messages/#direct).
 
 ## Een kanaalbericht komt niet aan: wat nu? {#channel-fails}
 
-Kijk eerst of jij en de ander hetzelfde kanaal gebruiken. Een kanaal bestaat uit een naam en een sleutel. Bij een hashtagkanaal zoals `#nl` volgt de sleutel uit de naam, dus let op de spelling, ook op de `#`. Bij een privékanaal moeten beide kanten dezelfde sleutel hebben.
+Meestal zit de ander net in een ander kanaal. Let bij een hashtagkanaal zoals `#nl` op de spelling, ook op de `#`. De sleutel komt uit de naam, dus bij een kleine typefout zit je al ergens anders. Bij een privékanaal moet je precies dezelfde sleutel hebben.
 
-Kijk daarna naar de regio. Een kanaalbericht gaat altijd als flood. Heeft het een regio meegekregen, dan geeft een repeater die die regio niet heeft het niet door. Zonder regio gaat het wel door, tenzij de repeater zulke berichten blokkeert. Je lokale groep weet welke regio's de repeaters bij jou in de buurt hebben.
+Klopt het kanaal, kijk dan naar je regio. Een kanaalbericht gaat van repeater naar repeater, en een repeater die jouw regio niet heeft, geeft het niet door. Zonder regio komt het er wel langs, tenzij de repeater zulke berichten tegenhoudt. Vraag in je lokale groep welke regio de repeaters bij jou in de buurt gebruiken.
 
 Lees meer: [een kanaalbericht komt niet aan](/support/messages/#channel).
 
 ## Hoe zie ik het pad van een bericht, en hoe reset ik het? {#message-path}
 
-Een privébericht zoekt zelf zijn route. Je eerste bericht aan een contact gaat als flood, dus elke repeater die het hoort geeft het door. Met de bevestiging komt de route terug, en je volgende berichten gaan over die route. Je node bewaart hem bij het contact, 1 route per contact, en de app leest hem daar uit.
+Je node zoekt zelf de weg naar een contact. Je eerste bericht gaat als flood, dus alle repeaters die het horen geven het door. Met de bevestiging krijgt je node de route terug. Hij bewaart er 1 per contact en gebruikt die voor je volgende berichten. In de app zie je die route bij het contact staan.
 
-De route reset je in de app, bij het contact. Het volgende bericht gaat dan weer als flood en vindt een nieuwe route. Dat hoeft niet na elke keer dat het misgaat. Valt de route weg, dan stuurt de app het bericht opnieuw, en standaard gaat de laatste poging als flood.
+Komt er niets meer aan, dan kun je de route bij het contact resetten. Je volgende bericht gaat dan weer als flood en vindt een nieuwe weg. Doe dat niet na elk bericht dat mislukt, want de app probeert het zelf al een paar keer. De laatste poging gaat standaard ook als flood.
 
-Voor een kanaalbericht kijk je bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu. Open het bericht, dan zie je welke repeaters het hebben doorgegeven en welke observers het hebben gehoord.
+Wil je weten hoe een kanaalbericht is gegaan, zoek het dan op bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu. Als je het opent, zie je welke repeaters het hebben doorgegeven en welke observers het hebben gehoord.
 
 Lees meer: [hoe een privébericht de weg vindt](/support/private-message/#route).
 
 ## Hoeveel hops legt een bericht af, en wat is een verstandig maximum? {#hops}
 
-Een hop is 1 stap van de ene repeater naar de volgende. Een bericht kan langs hoogstens 64 repeaters, of langs 32 als de preset path hashes van 2 bytes gebruikt. Op een companion stel je hier niets voor in. De repeaters bepalen hoe ver ze een bericht doorgeven.
+Elke keer dat een repeater je bericht doorgeeft, is dat 1 hop. Meer dan 64 kunnen het er niet zijn, en 32 als je preset path hashes van 2 bytes gebruikt. Op je companion hoef je hier niets voor in te stellen, want de repeaters bepalen hoe ver je bericht gaat.
 
-Een repeater heeft daar 3 instellingen voor. `flood.max` geldt voor alles wat als flood gaat en staat standaard op 64. `flood.max.advert` geldt voor adverts en staat standaard op 8. `flood.max.unscoped` geldt voor berichten zonder regio en staat standaard ook op 64. meshcore-info.eu raadt voor elk gebied `set flood.max.advert 3` en `set flood.max.unscoped 1` aan. Adverts blijven dan binnen 3 hops, en een bericht zonder regio komt niet verder dan 1 repeater. Een bericht met een regio heeft geen last van deze 2 instellingen, want dat stopt aan de rand van zijn regio.
+Heb je zelf een repeater, dan zijn er 3 instellingen. Met `flood.max` stel je de grens in voor alles wat als flood gaat, en die staat standaard op 64. Voor adverts is er `flood.max.advert`, standaard 8. Voor berichten zonder regio is er `flood.max.unscoped`, en die staat ook op 64. Dat is ruim. Op meshcore-info.eu raden we daarom overal `set flood.max.advert 3` en `set flood.max.unscoped 1` aan. Adverts komen dan niet verder dan 3 hops, en een bericht zonder regio komt langs 1 repeater. Wie een regio gebruikt, merkt van deze 2 instellingen niets, want dat bericht stopt vanzelf aan de rand van de regio.
 
 Lees meer: [houd het verkeer laag](/guides/settings/#traffic).
 
 ## Welke kanalen bestaan er, en welke volg ik? {#which-channels}
 
-Public staat al in de app, en iedereen met MeshCore heeft het. Daarnaast heb je de hashtagkanalen, zoals `#nl` of `#utrecht`. Die maakt niemand aan. Je typt de naam met de `#` in de app, en iedereen die dezelfde naam typt, zit in hetzelfde kanaal.
+Begin met Public, want dat staat al in je app en iedereen heeft het. Daarnaast zijn er hashtagkanalen, zoals `#nl` voor je land of `#utrecht` voor je stad. Die hoeft niemand aan te maken. Je typt de naam met de `#` ervoor, en iedereen die hetzelfde typt zit bij je in het kanaal.
 
-Bij [Kanalen vinden](/guides/channels/) op meshcore-info.eu staan de kanalen die in jouw land zijn gehoord. Bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu zie je waar op dit moment geschreven wordt. Begin met Public en het kanaal van je land of je gebied, en vraag in je lokale groep welke kanalen ze daar gebruiken. Testen doe je in `#test`. Elk bericht kost zendtijd van iedereen om je heen, en zo blijft Public vrij voor gesprekken.
+Wil je weten waar mensen zitten, dan heb je [Kanalen vinden](/guides/channels/) op meshcore-info.eu. Daar zoek je op welke kanalen er in jouw land zijn gehoord. Bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu zie je waar nu geschreven wordt. Of vraag het in je lokale groep. Wil je alleen iets uitproberen, doe dat dan in `#test`. Elk bericht houdt de repeaters om je heen even bezig, en zo blijft Public voor gesprekken.
 
 Lees meer: [kanalen vinden](/guides/channels/).
 
 ## Hoe maak ik een kanaal of een privékanaal, en hoe doe ik mee? {#make-channel}
 
-Een kanaal bestaat uit een naam en een sleutel. Bij een hashtagkanaal volgt de sleutel uit de naam. Zo'n kanaal maken en eraan meedoen gaat dus op dezelfde manier: tik rechtsboven in de app op de 3 puntjes, kies *Kanaal toevoegen* en daarna *Deelnemen aan een hashtag-kanaal*, en typ de naam. Iedereen die de naam kent of raadt, kan meelezen.
+Een hashtagkanaal hoef je niet te maken, je doet gewoon mee. Tik in de app rechtsboven op de 3 puntjes, kies *Kanaal toevoegen* en daarna *Deelnemen aan een hashtag-kanaal*, en typ de naam. Iedereen die dezelfde naam typt, zit in hetzelfde kanaal. Bedenk wel dat iedereen die de naam kent of raadt, kan meelezen.
 
-Een privékanaal krijgt een willekeurige sleutel. Open de kanalen in de app, voeg er een toe en kies voor een privékanaal. De app maakt de sleutel en laat een QR-code zien met de naam en de sleutel erin. Laat die code zien aan de mensen die je erbij wilt hebben, of stuur de sleutel als privébericht via de mesh. Zet hem nooit in een kanaal of een groepschat. Wie de sleutel heeft, kan lezen, schrijven en de sleutel weer doorgeven, en terughalen kun je hem niet.
+Wil je dat niet, maak dan een privékanaal. Voeg in de app een kanaal toe en kies voor privé. De app maakt een willekeurige sleutel en laat een QR-code zien waar alles in staat. Laat die scannen door de mensen die erbij mogen, of stuur ze de sleutel in een privébericht. Zet hem nooit in een kanaal of een groepschat. Wie hem heeft, kan alles lezen, meeschrijven en hem weer doorgeven, en dat draai je niet meer terug.
 
-Wil je meedoen met een kanaal dat iemand met je heeft gedeeld, scan dan de QR-code of typ de naam en de sleutel over. Je krijgt de berichten vanaf dat moment. Wat er eerder is geschreven, krijg je niet.
+Heb je zelf een QR-code gekregen, dan scan je die in de app. Je kunt de naam en de sleutel ook overtypen. Je ziet daarna alleen nieuwe berichten, en niet wat er eerder is geschreven.
 
 Lees meer: [een privékanaal maken](/support/private-channel/).
 
 ## Kan ik zien hoeveel mensen er in een kanaal zitten? {#channel-members}
 
-Nee, want een kanaal heeft geen ledenlijst. Een kanaal is alleen een sleutel, en niemand meldt zich ergens aan. Wie alleen meeleest en zelf niets schrijft, zie je niet.
+Nee, want niemand hoeft zich aan te melden. Wie de sleutel heeft, kan meelezen, en dat houdt niemand bij. Iemand die alleen leest, zie je dus nooit.
 
-Wie er schrijft, zie je wel. Bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu staat per kanaal hoeveel berichten de observers hebben gehoord. Bij de cijfers van een kanaal staat ook hoeveel verschillende afzenders erin hebben geschreven.
+Wie er schrijft, zie je wel. Zoek het kanaal op bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu. Daar staat hoeveel berichten de observers hebben gehoord, en bij de cijfers van het kanaal hoeveel mensen er iets in hebben geschreven.
 
 Lees meer: [kanalen vinden](/guides/channels/).
 
 ## Is het versleuteld, en wie kan er meelezen? {#encrypted}
 
-Een privébericht is end-to-end versleuteld. Alleen het contact aan wie je schrijft kan het lezen. De repeaters onderweg geven het door zonder het te lezen.
+Een privébericht kan alleen de ander lezen. Het is end-to-end versleuteld, dus ook de repeaters die het doorgeven zien niet wat erin staat.
 
-Een kanaalbericht kan iedereen lezen die de sleutel van het kanaal heeft. Bij Public en de hashtagkanalen is dat iedereen, want die sleutel kan iedereen kennen. Observers vangen die berichten op, en sites zoals meshcore-analyzer.eu laten ze zien, bij [Kanalen](https://meshcore-analyzer.eu/#channels). Schrijf daar dus niets wat niet iedereen mag lezen. Een privékanaal kunnen alleen de mensen met de sleutel lezen. Een naam bewijst daar niets, want wie de sleutel heeft, kan onder elke naam schrijven.
+Een kanaal is anders, want daar leest iedereen mee die de sleutel heeft. Bij Public en de hashtagkanalen kan iedereen die sleutel hebben. Observers horen die berichten ook, en dan staan ze bijvoorbeeld bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu. Schrijf daar dus alleen wat iedereen mag weten. In een privékanaal lezen alleen de mensen mee die de sleutel hebben. Let daar wel op met namen, want wie de sleutel heeft, kan onder elke naam schrijven.
 
-Anderen kunnen altijd zien dat er een bericht is verstuurd, wanneer dat was en via welke repeaters het ging. Je advert is niet versleuteld. Daar staan je naam en je publieke sleutel in, en ook je positie als je die deelt.
+Dat je een bericht stuurt, is altijd te zien, net als wanneer en via welke repeaters. Ook je advert kan iedereen lezen. Daarin staan je naam en je publieke sleutel, en je positie als je die deelt.
 
 Lees meer: [versleuteling en privacy](/about/#encryption).
 
 ## Wat is een room server, en hoe kom ik erin? {#room-server-join}
 
-Een room server is een prikbord voor je omgeving. Een kanaalbericht komt alleen aan bij de mensen die op dat moment binnen bereik zijn. Een room server bewaart de berichten. Log je in, dan stuurt hij je wat je hebt gemist, tot hoogstens de laatste 32 berichten.
+Een kanaalbericht mis je als je net geen bereik hebt, en daar is een room server handig voor. Het is een prikbord voor de buurt: hij bewaart wat mensen schrijven, en als je inlogt krijg je alsnog wat je hebt gemist. Dat zijn hoogstens de laatste 32 berichten.
 
-Je komt erin via de app. De room server staat in je contactenlijst zodra zijn advert bij je is aangekomen. Open hem en log in met het wachtwoord, dan doe je mee. Dat wachtwoord krijg je van de eigenaar of van je lokale groep.
+Heeft je node zijn advert gehoord, dan staat hij in je contacten. Open hem en log in met het wachtwoord. Dat krijg je van de eigenaar of van je lokale groep.
 
-Een room server bewaart zijn berichten alleen in het geheugen. Na een herstart of een stroomstoring zijn ze weg.
+Reken er niet op als archief. De berichten staan alleen in het geheugen, dus na een herstart of een stroomstoring zijn ze weg.
 
 Lees meer: [inloggen op een room server](/guides/room-server/#login).
 
 ## Hoe sturen we als groep berichten zonder repeater? {#group-without-repeater}
 
-Companions horen elkaar ook zonder repeater, zolang ze binnen direct bereik van elkaar zijn. Zet iedereen op dezelfde preset. Gebruik voor de hele groep een privékanaal met een gedeelde sleutel, of een hashtagkanaal. Voor privéberichten moeten beide kanten elkaar als contact hebben.
+Zolang iedereen dicht genoeg bij elkaar is, horen de radio's elkaar ook zonder repeater. Zet iedereen op dezelfde preset en spreek een kanaal af. Dat kan een hashtagkanaal zijn, of een privékanaal waarvan je de sleutel deelt. Wil je elkaar ook privé kunnen schrijven, voeg elkaar dan toe als contact.
 
-Wil je verder komen, neem dan een eigen repeater mee. Zet hem zo hoog mogelijk, op een tentstok, een mast of een heuvel, en geef hem stroom met een powerbank. Stel alles thuis al in, loop dan uit elkaar en kijk tot waar de berichten nog aankomen.
+Ga je verder uit elkaar, neem dan zelf een repeater mee. Zet hem zo hoog als je kunt, op een heuvel, een mast of een tentstok, met een powerbank eraan. Stel alles thuis in en probeer het uit. Loop van elkaar weg en kijk tot waar je berichten nog aankomen, dan sta je daar niet voor verrassingen.
 
 Lees meer: [als groep berichten sturen zonder repeater](/guides/without-a-repeater/).
 
 ## Wat doen de bots, en welke testkanalen zijn er? {#bots}
 
-Een bot is een node van iemand uit de community die vanzelf antwoord geeft. Stuur een bericht in een testkanaal waar een bot meeluistert. Krijg je antwoord, dan weet je dat je bericht is aangekomen.
+Een bot antwoordt vanzelf als je iets in een testkanaal schrijft. Zo weet je meteen dat je bericht is aangekomen, ook als er niemand wakker is. Het zijn nodes van mensen uit de community.
 
-Testen doe je in `#test`. Op 28 december 2026 was dat het drukste kanaal bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu, gemeten over 24 uur, nog vóór Public. Ook `#bot` hoorde daar bij de drukste kanalen. Je lokale groep weet welke bots er bij jou in de buurt draaien en wat ze antwoorden. Test niet in Public, want elk bericht kost zendtijd van iedereen om je heen.
+Testen doe je in `#test`. Dat was op 28 december 2026 het drukste kanaal bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu, gemeten over 24 uur en drukker dan Public. Ook in `#bot` werd toen veel geschreven. Welke bots er bij jou in de buurt meeluisteren, weten ze in je lokale groep. Test liever niet in Public, want elk bericht houdt de repeaters om je heen even bezig.
 
 Lees meer: [kanalen vinden](/guides/channels/).
 
 ## Wat is de spam, en kan ik die blokkeren? {#spam}
 
-Spam is rommel die iemand expres verstuurt om de mesh te verstoppen. Je herkent het aan onleesbare tekst van verzonnen afzenders, met een datum van meer dan een jaar geleden. Of het zijn berichten uit Public die onder een andere naam opnieuw langskomen. De afzender wisselt steeds van naam en sleutel.
+Iemand stuurt expres rommel om de mesh te verstoppen. Je ziet onleesbare tekst van afzenders die niet bestaan, met een datum van meer dan een jaar geleden. Of je ziet berichten uit Public nog een keer langskomen, onder een andere naam. Een afzender blokkeren helpt niet, want naam en sleutel zijn steeds anders.
 
-Reageer er niet op, want elk antwoord kost zendtijd van iedereen om je heen. Bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu wordt spam gemarkeerd, en er zit een knop om het te verbergen.
+Reageer er niet op, want je antwoord maakt het alleen maar drukker. Bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu staat erbij wat spam is, en met een knop verberg je het.
 
-Spam tegenhouden gebeurt op de repeaters. Beheer je er zelf een, dan lees je in de handleiding voor een weerbare mesh welke instelling tegen welke soort helpt.
+Tegenhouden kan alleen op de repeaters. Heb je er zelf een, kijk dan in de handleiding voor een weerbare mesh. Daar staat per soort spam welke instelling helpt.
 
 Lees meer: [floods met opzet](/guides/resilient/#purpose).

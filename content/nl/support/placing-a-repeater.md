@@ -16,106 +16,106 @@ Deze pagina volgt MeshCore-firmware 1.19.0.
 
 ## Is mijn plek geschikt, en heeft een repeater daar zin? {#suitable-spot}
 
-Hoogte is belangrijker dan vermogen. Een repeater heeft vrij zicht nodig, en een dak, een mast of een heuvel dekt veel meer dan een vensterbank. Met Antenna Coverage in de MeshCore-app zie je op een kaart wat een antenne op jouw plek kan bereiken.
+Hoe hoger, hoe beter. Een repeater moet vrij om zich heen kunnen kijken, dus vanaf een dak, een mast of een heuvel bereik je veel meer dan vanaf de vensterbank. Harder zenden maakt dat niet goed. Met Antenna Coverage in de MeshCore-app zie je op een kaart hoe ver je antenne op die plek komt.
 
-Vraag je daarna af of de plek wel een repeater nodig heeft. Komt de mesh er al, dan zorgt 1 repeater erbij voor meer verkeer en niet voor meer dekking. Een tweede repeater naast de eerste laat geen bericht extra door, want ze zenden allebei elk bericht opnieuw uit.
+Kijk dan of er wel een nodig is. Komt de mesh er al, dan zorgt 1 repeater erbij vooral voor meer verkeer. Twee repeaters naast elkaar zenden allebei elk bericht uit, en er komt niets verder door.
 
-Test het met een companion op die plek. Discover nearby nodes in de app laat zien welke repeaters je horen. Een repeater heeft zin op een plek waar een [dekkingskaart](/map/) er geen laat zien, of alleen repeaters die je companion niet kan bereiken.
+Je kunt het vooraf testen met een companion. Neem hem mee naar die plek en open Discover nearby nodes in de app, dan zie je welke repeaters je hoort. Hoor je er geen, of laat de [dekkingskaart](/map/) er geen zien, dan heeft een repeater daar zin.
 
 Lees meer: [kies een plek](/repeater-guide/#site).
 
 ## Werkt een repeater binnen, op zolder of op het balkon? {#repeater-indoors}
 
-Het werkt, maar met minder bereik. Muren en het dak halen signaal weg, en metaal houdt het tegen: folie in de isolatie, zonnepanelen, een metalen dak. Vanaf een balkon kijk je maar één kant op.
+Dat werkt, maar je komt minder ver. Muren en het dak houden een deel van het signaal tegen, en metaal nog meer. Denk aan zonnepanelen, een metalen dak of isolatie met folie. Op een balkon kijk je maar één kant op.
 
-Test het voordat je hem ophangt. Zet een companion op de plek en kijk welke repeaters hem horen. Zijn dat alleen de repeaters die je vanaf je bureau ook al bereikt? Dan zorgt een repeater daar voor meer verkeer en niet voor meer dekking, en heb je genoeg aan een companion bij het zolderraam.
+Probeer het daarom eerst met een companion op die plek. Hoor je er alleen repeaters die je achter je bureau ook al hoort, dan voegt een repeater er niets toe. Een companion bij het zolderraam is dan genoeg.
 
-Bereik je vanaf die plek repeaters die elkaar niet horen, dan helpt een repeater wel. Buiten en boven de dakrand helpt hij nog meer.
+Hoor je er repeaters die elkaar niet kunnen horen, dan verbind je die met een repeater op die plek. Kun je hem buiten hangen, boven de dakrand, dan werkt het nog beter.
 
 Lees meer: [kies een plek](/repeater-guide/#site).
 
 ## Welke antenne neem ik? {#which-antenna}
 
-Voor een repeater die een stad bedient, neem je een glasfiber collineaire antenne voor 868 MHz. Die staat rechtop op een mast en heeft rondom winst in de richting van de horizon.
+Voor een repeater neem je een glasfiber collineaire antenne voor 868 MHz. Die zet je rechtop op een mast, en hij zendt rondom, richting de horizon.
 
-Hoeveel winst je kiest, hangt af van je omgeving. Ongeveer 3 dBi past bij heuvels, dalen en een dichtbebouwde stad, want met de hoge bundel bereik je ook nodes boven en onder je. 5 tot 6 dBi past bij buitenwijken en lage daken, en 8 tot 10 dBi bij vlak, open land. Boven 7 dBi komt een board van 22 dBm over de wettelijke grens, dus dan moet je het zendvermogen verlagen.
+Hoeveel winst je nodig hebt, hangt af van wat er om je heen ligt. Meer winst betekent verder weg, maar ook een plattere bundel. Woon je tussen heuvels of hoge gebouwen, neem dan ongeveer 3 dBi, want dan bereik je ook wat boven en onder je ligt. In een buitenwijk met lage daken past 5 tot 6 dBi, en in vlak, open land 8 tot 10 dBi. Let op de wet: met een board van 22 dBm ga je boven 7 dBi over de grens, dus dan moet je zachter zenden.
 
-Op een companion is de antenne die bij het board zat goed genoeg.
+Bij een companion hoef je niets te kopen. De antenne die erbij zat is goed genoeg.
 
 Lees meer: [antennetypes voor een repeater](/guides/antenna/#types).
 
 ## Hoe lang mag de kabel zijn, en welke connector heb ik nodig? {#cable-and-connector}
 
-Zo kort mogelijk. Een kabel kost signaal in beide richtingen, en 3 dB is al de helft van je vermogen. Met 3 meter dunne RG174 ben je dat kwijt. Over 5 meter verliest LMR-400 0.6 dB en RG58 2.2 dB.
+Houd hem zo kort mogelijk, want in elke meter kabel verlies je signaal, bij het zenden en bij het ontvangen. Bij 3 dB ben je de helft kwijt, en dat heb je al met 3 meter dunne RG174. Een dikkere kabel scheelt veel. Over 5 meter verlies je met RG58 2.2 dB en met LMR-400 maar 0.6 dB.
 
-Monteer het board dus vlak bij de antenne, met een korte pigtail, of leg er dikke kabel naartoe. Bestel de antenne met de connector die op je board zit. SMA en RP-SMA lijken op elkaar, maar passen niet op elkaar. Een glasfiber antenne heeft een N-connector, dus voor een repeater heb je 1 adapter of pigtail van N naar SMA nodig.
+Zet het board dus vlak bij de antenne, met een kort kabeltje ertussen. Kan dat niet, neem dan dikke kabel. Kijk voor je bestelt welke connector er op je board zit. SMA en RP-SMA lijken op elkaar, maar ze passen niet. Een glasfiber antenne heeft een N-connector, dus daar heb je 1 verloopstukje van N naar SMA bij nodig.
 
 Lees meer: [kabelverlies](/guides/antenna/#cable).
 
 ## Heb ik een SAW- of cavityfilter nodig, en welk? {#filter-needed}
 
-Alleen als je node naast een sterke zender staat en daardoor minder hoort dan zou moeten, bijvoorbeeld bij een gsm-mast op hetzelfde dak. Een filter tussen de radio en de antenne laat jouw band door en houdt de rest tegen. Het kost ook signaal, dus op een rustige plek ben je beter af zonder.
+Meestal niet. Je hebt er alleen iets aan als je node slecht hoort doordat er een sterke zender vlakbij staat, bijvoorbeeld een gsm-mast op hetzelfde dak. Een filter laat alleen jouw band door. Er gaat ook wat signaal in verloren, dus op een rustige plek hoor je er minder mee.
 
-Een SAW-filter is klein en past bij een node met weinig vermogen. Een goed filter kan 500 mW aan. Een cavityfilter verliest minder en kan meerdere watt aan. Kijk in de datasheet naar 2 dingen: het ingangsvermogen moet hoger zijn dan je zendvermogen, en de frequentie van je preset moet in de doorlaatband vallen.
+Er zijn er 2 die passen. Een SAW-filter is klein en goed voor een node die niet zo hard zendt, en een goede kan 500 mW aan. Een cavityfilter is groter, verliest minder en kan meerdere watt aan. Kijk in de datasheet of het filter jouw zendvermogen aankan, en of de frequentie van je preset erin past.
 
 Lees meer: [filters](/guides/antenna/#filters).
 
 ## Hoe meet ik mijn antenne, en welke meter heb ik nodig? {#measure-antenna}
 
-Dat doe je met een NanoVNA, een analyzer op zakformaat die laat zien op welke frequentie een antenne is afgestemd. De NanoVNA-H meet tot 1.5 GHz, en daar valt 868 MHz binnen.
+Met een NanoVNA. Dat is een klein meetapparaat dat laat zien op welke frequentie je antenne het best werkt. Neem de NanoVNA-H, die meet tot 1.5 GHz, dus 868 MHz zit daarbij.
 
-Kalibreer hem voor 800 tot 950 MHz met de stukjes uit de set. Sluit de antenne aan met de adapter die er straks ook tussen zit, en houd hem rechtop en van je lichaam af. Lees dan de SWR-curve af. De dip hoort op de frequentie van je preset te liggen, en dat is 869.618 MHz voor EU/UK (Narrow). Ligt de dip daar ver vandaan, dan is de antenne voor een andere band gemaakt.
+Stel hem in op 800 tot 950 MHz en kalibreer hem met de stukjes die erbij zitten. Sluit dan je antenne aan, met hetzelfde verloopstukje dat je straks ook gebruikt. Houd hem rechtop en een eind van je af, want je lichaam verandert de meting. Op het scherm zie je een lijn met een dip, de SWR-curve. Die dip hoort op de frequentie van je preset te zitten, en bij EU/UK (Narrow) is dat 869.618 MHz. Zit hij er ver naast, dan is je antenne voor een andere band gemaakt.
 
 Lees meer: [een antenne controleren met een NanoVNA](/guides/antenna/#nanovna).
 
 ## Gaat mijn apparaat kapot als ik de antenne wissel terwijl het aanstaat? {#swap-antenna}
 
-Dat kan gebeuren. Een LoRa-radio die zendt zonder antenne, kan zijn eigen chip beschadigen. Een repeater zendt elke keer dat hij een bericht doorgeeft, dus een veilig moment is er niet.
+Dat kan, dus zet hem altijd eerst uit. Als een LoRa-radio zendt zonder antenne, kan de chip stukgaan. Een repeater zendt telkens als hij een bericht doorgeeft, en je weet nooit wanneer dat is.
 
-Zet de node uit, wissel de antenne en zet hem dan weer aan. Bij een nieuw board geldt hetzelfde: sluit eerst de antenne aan en dan pas de voeding.
+Haal de stroom eraf, wissel de antenne en zet hem dan weer aan. Doe het bij een nieuw board ook zo: eerst de antenne erop, dan pas de stroom.
 
 Lees meer: [de antenne op je companion](/guides/antenna/#companion).
 
 ## Hoe groot moeten het paneel en de batterij zijn, en haalt hij de winter? {#solar-and-battery}
 
-Reken allebei uit voor de donkerste maand. Meet eerst met een USB-vermogensmeter wat je repeater op een dag verbruikt. Voor de batterij reken je met 5 tot 7 dagen zonder zon. Zoek daarna in PVGIS, het gratis hulpmiddel van de EU, op hoeveel zon je in de winter hebt. Kies het paneel zo dat het in die maand per dag aanvult wat de repeater op een dag verbruikt.
+Reken met de donkerste maand. Als het dan lukt, lukt het de rest van het jaar ook. Meet eerst met een USB-vermogensmeter hoeveel je repeater op een dag gebruikt. Neem een batterij waar hij 5 tot 7 dagen zonder zon op kan draaien. Het paneel moet op een winterdag weer aanvullen wat hij op een dag gebruikt. Hoeveel zon je dan hebt, zoek je op in PVGIS, een gratis hulpmiddel van de EU.
 
-Een voorbeeld met aangenomen getallen. Verbruikt je repeater 1 Wh per dag, dan heb je een batterij van 7 Wh nodig. In Amsterdam levert 1 W aan paneel op een gemiddelde decemberdag 1.08 Wh als het onder 60° staat, en 0.37 Wh als het plat ligt. Neem een paneel met wat extra, voor dagen met wolken en sneeuw.
+Stel dat je repeater 1 Wh per dag gebruikt. Dan heb je een batterij van 7 Wh nodig. In Amsterdam haalt 1 W aan paneel op een gemiddelde dag in december 1.08 Wh als het onder 60° staat, en maar 0.37 Wh als het plat ligt. Zet het dus schuin, en neem het iets groter voor dagen met wolken of sneeuw. Dit is een voorbeeld, dus reken met wat je zelf hebt gemeten.
 
-Neem een nRF52-board en zet `powersaving on` aan. In het hoge noorden komt een repeater op alleen zon de winter niet door.
+Je maakt het jezelf makkelijker met een nRF52-board en `powersaving on`. Woon je in het hoge noorden, dan red je de winter niet met alleen een zonnepaneel.
 
 Lees meer: [voeding en zonnepaneel uitrekenen](/repeater-guide/#power).
 
 ## Hoe zet ik de mast en de antenne vast, en krijg ik de kabel naar binnen? {#mast-and-cable-entry}
 
-Zet de antenne bovenop de mast, rechtop, boven de dakrand en uit de buurt van metaal. Gebruik een beugel die voor antennemasten is gemaakt, en zet hem vast aan een deel van het gebouw dat hem kan dragen. Een korte mast trekt bij wind minder hard aan zijn beugel dan een lange.
+De antenne komt bovenop de mast, rechtop, boven de dakrand en niet vlak bij metaal. Gebruik een beugel voor antennemasten en zet hem vast aan een stevig deel van het gebouw. Houd de mast kort, want aan een lange trekt de wind veel harder.
 
-De makkelijkste kabeldoorvoer is er geen: zet het board in een kastje bij de antenne, op zonne-energie. Moet er toch een kabel naar binnen, gebruik dan een opening die er al is, zoals een dakdoorvoer. Laat de kabel onder de doorvoer in een lus hangen, zodat het water er buiten afdruipt. Dicht elke connector die buiten zit goed af.
+Het makkelijkst is als er geen kabel naar binnen hoeft. Zet het board dan in een kastje bij de antenne, met een zonnepaneel. Moet er toch een kabel door, gebruik dan een gat dat er al is, zoals een dakdoorvoer. Laat de kabel buiten eerst een lus naar beneden maken, dan druipt het water daar af en loopt het niet naar binnen. Dicht de connectoren buiten goed af.
 
 Lees meer: [montage](/guides/antenna/#mounting).
 
 ## Moet ik iets doen aan bliksem en aarding? {#lightning-and-earthing}
 
-Ja. Een antenne op een dak is een doelwit voor bliksem, dus denk hierover na voordat je er een monteert. De regels voor het aarden van een mast zijn per land anders. Een elektricien of een installateur van bliksembeveiliging weet welke regels voor jou gelden.
+Ja, en liefst voordat hij op het dak staat, want een antenne op een dak kan door de bliksem worden geraakt. Hoe je een mast aardt, is per land anders geregeld. Vraag het dus aan een elektricien of een installateur van bliksembeveiliging.
 
-Een gasontladingsafleider in de kabel voert een overspanning af naar de aarde. Daarmee bescherm je de radio, maar hij heeft er wel een echte aardverbinding voor nodig. Heeft je gebouw bliksembeveiliging, laat de installateur daarvan dan de mast aansluiten.
+De radio bescherm je met een gasontladingsafleider in de kabel. Die voert een spanningspiek af naar de aarde, dus hij werkt alleen als er een echte aardverbinding aan zit. Heeft je gebouw al bliksembeveiliging, laat de installateur daarvan dan de mast aansluiten.
 
-Bij een node op zonne-energie, zonder kabel het gebouw in, heeft een overspanning geen weg naar binnen.
+Hangt je node buiten aan een zonnepaneel, zonder kabel naar binnen, dan kan zo'n piek het gebouw niet in.
 
 Lees meer: [montage](/guides/antenna/#mounting).
 
 ## Hoe krijg ik toestemming voor een hoge plek, en is er een voorbeeldbrief? {#permission-for-a-spot}
 
-Vraag het aan de eigenaar van het gebouw, en neem iets mee om te laten lezen. De pagina [Een repeater op je gebouw](/guides/host-a-repeater/) is voor de eigenaar geschreven. Daar staat in wat er komt te hangen, wat het van het gebouw vraagt, hoe sterk het radiosignaal is en wat er mis kan gaan.
+Vraag het aan de eigenaar van het gebouw en neem iets mee op papier. Daar hebben we de pagina [Een repeater op je gebouw](/guides/host-a-repeater/) voor gemaakt. De eigenaar leest er wat er komt te hangen, wat dat van het gebouw vraagt, hoe sterk het radiosignaal is en wat er mis kan gaan.
 
-Op dezelfde pagina staat een voorbeeldafspraak tussen de 2 partijen, jij en de eigenaar. Daarin regel je wie erbij mag, wie schade betaalt en hoe de repeater er weer af gaat. Kopieer hem, vul hem in en onderteken 2 exemplaren. Het is een voorbeeld en geen juridisch advies.
+Er staat ook een voorbeeldafspraak bij voor de 2 partijen, dus voor jou en de eigenaar. Daarin leg je vast wie erbij mag, wie schade betaalt en hoe de repeater er weer af gaat. Kopieer hem, vul hem in en onderteken 2 exemplaren. Het is een voorbeeld, dus geen juridisch advies.
 
 Lees meer: [de afspraak](/guides/host-a-repeater/#agreement).
 
 ## Mag dit zonder vergunning, met dit vermogen en deze antenne? {#licence-needed}
 
-Ja, binnen bepaalde grenzen. De Europese presets zitten in de band van 869.40 tot 869.65 MHz. In de EU, het VK, Zwitserland en Noorwegen mag je die band zonder vergunning gebruiken. De grenzen zijn 500 mW uitgestraald vermogen (e.r.p.) en een duty cycle van 10%, en de radio moet een CE-markering hebben. Dat staat in ERC Recommendation 70-03, gecontroleerd op 2 oktober 2026.
+Ja, zolang je binnen de grenzen blijft. De Europese presets zitten tussen 869.40 en 869.65 MHz, en die band is in de EU, het VK, Zwitserland en Noorwegen vrij te gebruiken. Je mag er 500 mW uitzenden (e.r.p.), met een duty cycle van 10%, en op je radio moet een CE-markering zitten. Zo staat het in ERC Recommendation 70-03, gecontroleerd op 2 oktober 2026.
 
-Bij de vermogensgrens gaat het om wat er uit de antenne komt. Het zendvermogen plus de antennewinst, min het kabelverlies en min 2.15, moet op of onder 27 dBm blijven. Een board van 22 dBm met een antenne van 5 dBi blijft daarbinnen. Een board met een extra versterker kan eroverheen gaan.
+Die grens telt bij de antenne, dus reken het even uit. Neem het zendvermogen, tel de winst van je antenne erbij op, en trek het verlies in de kabel en 2.15 eraf. Kom je uit op 27 dBm of lager, dan zit je goed. Met een board van 22 dBm en een antenne van 5 dBi blijf je eronder. Met een extra versterker op je board kun je eroverheen gaan.
 
 Lees meer: [wettelijke grenzen](/repeater-guide/#legal).

@@ -16,78 +16,78 @@ Deze pagina volgt MeshCore-firmware 1.19.0.
 
 ## Welk apparaat koop ik als companion of als repeater? {#which-device}
 
-Neem als eerste node een companion met een ingebouwde batterij, in de versie voor 868 MHz. Een companion is de node die je bij je hebt en waarmee je berichten stuurt, via de app op je telefoon of laptop. De antenne die erbij zit is goed genoeg.
+Begin met een companion, want dat is de node waarmee je zelf berichten stuurt. Neem er een met een ingebouwde batterij, dan kun je hem in je zak meenemen. Let erop dat je de versie voor 868 MHz koopt. Een andere antenne heb je niet nodig: die erbij zit is goed genoeg.
 
-Voor een repeater, een node die berichten doorgeeft, neem je een zuinig board met de processor nRF52840. Een repeater staat dag en nacht aan en draait meestal op zonne-energie. ESP32-boards gebruiken meer stroom, en dan wordt draaien op zonne-energie lastig.
+Een repeater staat dag en nacht aan om berichten door te geven, en vaak hangt hij aan een zonnepaneel. Daarom telt daar vooral hoe weinig stroom het board gebruikt. Neem er een met de processor nRF52840. Een ESP32-board gebruikt meer, en dan wordt het lastig met zonne-energie.
 
-Op de apparatenpagina vind je per rol de boards waar een officiële MeshCore-build voor is.
+Op de apparatenpagina staat per rol voor welke boards er een officiële MeshCore-versie is.
 
 Lees meer: [apparaten](/devices/).
 
 ## Waar koop ik het? {#where-to-buy}
 
-Op meshcore-info.eu staan geen links naar winkels. Het is een niet-commerciële gids van vrijwilligers, zonder advertenties en zonder affiliate-links. Geen enkele winkel betaalt dus om erop te staan.
+Winkels zul je op meshcore-info.eu niet vinden. Vrijwilligers maken de site zonder er iets aan te verdienen, dus er staan geen advertenties en geen affiliate-links op. Geen winkel betaalt om genoemd te worden.
 
-Elke kaart op de apparatenpagina linkt naar de specificaties van de maker zelf. Zoek op de exacte naam die op de kaart staat en let erop dat je de versie voor 868 MHz krijgt. Je lokale groep weet bij welke winkels de leden hebben besteld.
+Zoek je board op de apparatenpagina, neem de naam precies over en zoek daarop bij een winkel. Let op dat je de versie voor 868 MHz bestelt. Twijfel je, dan staan bij elk apparaat de specificaties van de maker. Vraag ook in je lokale groep waar de anderen hun board hebben gekocht.
 
 Lees meer: [apparaten](/devices/).
 
 ## Welke behuizing gebruik ik, en hoe houd ik die droog? {#enclosure}
 
-Een repeater die buiten hangt, heeft een weerbestendig kastje nodig, IP65 of beter, met een kabelwartel voor de antennekabel. Zorg voor een ontluchting of een afvoergaatje tegen condens. Kies een lichte kleur of een zonnekap, want batterijen kunnen slecht tegen hitte.
+Hangt je repeater buiten, dan moet het kastje tegen regen kunnen. Neem er een met IP65 of beter, en gebruik een kabelwartel waar de antennekabel naar binnen gaat. Vocht komt er ook van binnenuit, want de lucht in het kastje condenseert. Een ontluchting of een gaatje onderin helpt daartegen. Batterijen kunnen slecht tegen warmte, dus kies een lichte kleur of zet er een zonnekap op.
 
-Wil je een behuizing printen, vraag je lokale groep dan om een printbestand dat bij je board past. De Tsjechische community houdt een lijst bij van complete repeaters met hun onderdelen, en de repeatergids linkt daarnaar.
+Wil je zelf iets printen, vraag dan in je lokale groep of iemand een printbestand heeft voor jouw board. Wil je liever iets nabouwen dat al werkt? De Tsjechische community houdt een lijst bij van complete repeaters met alle onderdelen. De link staat in de repeatergids.
 
 Lees meer: [hardware voor een repeater](/repeater-guide/#hardware).
 
 ## Hoe ver komt het? {#how-far}
 
-Eén LoRa-radio komt in een stad een paar kilometer ver, en vanaf een heuvel of een dak veel verder. Het hangt af van de hoogte, de gebouwen eromheen en je antenne. Met een kleine radio binnenshuis kan het zijn dat je niemand bereikt, terwijl een repeater op een dak kilometers haalt.
+In de stad kom je met één LoRa-radio een paar kilometer ver, en vanaf een dak of een heuvel een stuk verder. Dat verschil zit vooral in de hoogte, de gebouwen om je heen en je antenne. Ligt je radio binnen, dan bereik je misschien niemand, terwijl een repeater op een dak kilometers haalt.
 
-Wat er in de praktijk gebeurt, zie je aan de observers van de MeshCore Analyzer, en bij [Nodes en verbindingen](https://meshcore-analyzer.eu/#links) op meshcore-analyzer.eu staat het op een kaart. Op 25 december 2026 was meer dan de helft van de verbindingen tussen 2 nodes korter dan 20 km, en 9 op de 10 waren korter dan 100 km. Via repeaters bereik je je stad en je regio, en soms het buurland.
+Bij [Nodes en verbindingen](https://meshcore-analyzer.eu/#links) op meshcore-analyzer.eu zie je op een kaart welke afstanden echt worden gehaald. Op 25 december 2026 was meer dan de helft van de verbindingen tussen 2 nodes korter dan 20 km. Korter dan 100 km waren er 9 op de 10. Jouw bericht komt verder dan dat, want repeaters geven het door. Reken op je stad en je regio, en soms op het buurland.
 
 Lees meer: [hoe ver een bericht komt](/about/#reach).
 
 ## Wordt mijn board ondersteund, ook oude hardware van Helium of Meshtastic? {#board-supported}
 
-In de flasher staat elk board uit de nieuwste MeshCore-release, en op de apparatenpagina staan de boards die wij zelf hebben gecontroleerd. MeshCore draait op kleine LoRa-boards met een microcontroller, zoals die van Heltec, LILYGO, RAK, Seeed en Elecrow.
+Open de flasher en zoek op de naam van je board. Staat hij in de lijst, dan werkt MeshCore erop, want daar staan alle boards uit de nieuwste release. Je vindt er bijvoorbeeld boards van Heltec, LILYGO, RAK, Seeed en Elecrow. Op de apparatenpagina staan de boards die we zelf hebben nagekeken.
 
-Meshtastic draait op bijna dezelfde boards, dus zoek in de flasher op de naam van jouw board. Flash je MeshCore, dan is Meshtastic van het board af.
+Een board waar nu Meshtastic op staat, werkt bijna altijd ook met MeshCore. Zet je MeshCore erop, dan is Meshtastic er wel af.
 
-Een Helium-hotspot is een ander soort apparaat: een kleine computer met een ontvanger die naar veel kanalen tegelijk luistert. Daar zit geen build voor in de MeshCore-release. Een Helium-tracker of -sensor die gebouwd is op een board uit de lijst van de flasher, flash je net als dat board.
+Met een Helium-hotspot lukt het niet. Dat is een kleine computer met een ontvanger die naar veel kanalen tegelijk luistert, en daar is geen MeshCore voor. Een tracker of sensor van Helium kan wel, als er een board in zit dat in de lijst van de flasher staat. Die flash je dan net als dat board.
 
 Lees meer: [op welke boards de firmware draait](/firmware/#boards).
 
 ## Welke firmware gaat er op een T-Deck of een apparaat zonder telefoon? {#device-without-phone}
 
-In de MeshCore-release zitten 3 builds voor de T-Deck: een companion via Bluetooth, een companion via USB en een repeater. Een companion-build koppel je aan de app, en in de app lees en typ je.
+Met de firmware van MeshCore zelf heb je bij een T-Deck nog een telefoon of computer nodig. Er zijn 3 versies: een companion via Bluetooth, een companion via USB en een repeater. Bij de eerste twee lees en typ je in de app.
 
-Firmware waarmee een T-Deck op zichzelf werkt, met zijn eigen toetsenbord en scherm, komt van andere projecten. meshcore-info.eu volgt de firmware van meshcore-dev/MeshCore. De flasher, de commando's en de release notes gaan dus over die 3 builds. Sommige boards hebben bij levering al eigen firmware die zonder telefoon werkt. Dat staat dan in de notities op de apparatenpagina.
+Wil je de T-Deck gebruiken met zijn eigen scherm en toetsenbord, dan heb je firmware van een ander project nodig. Die vind je niet in de flasher op meshcore-info.eu, want daar staan alleen die 3 versies van meshcore-dev/MeshCore. Er zijn ook boards waar al firmware op staat die zonder telefoon werkt. Op de apparatenpagina staat dat er dan bij.
 
 Lees meer: [op welke boards de firmware draait](/firmware/#boards).
 
 ## Wat heb ik nodig om te beginnen, en heb ik een eigen repeater nodig? {#what-do-i-need}
 
-Je hebt 1 board nodig, een USB-datakabel, een computer met Chrome, Edge of Opera om MeshCore op het board te zetten, en de app op je telefoon of laptop. Met [Aan de slag](/get-started/) ga je in 6 stappen van de doos naar je eerste bericht.
+Je hebt 1 board nodig, een USB-kabel waar ook data door kan, een computer en een telefoon of laptop voor de app. Op die computer gebruik je Chrome, Edge of Opera, want daarmee zet je MeshCore op het board. In [Aan de slag](/get-started/) staat het in 6 stappen, van de doos tot je eerste bericht.
 
-Een eigen repeater heb je niet nodig. Op plekken waar de mesh al komt, zorgt een extra repeater voor meer verkeer en niet voor meer dekking. Zet er dus alleen een neer waar nog geen dekking is. Dat is zo als de dekkingskaarten geen repeater bij jou in de buurt laten zien, of als je lokale groep zegt dat het gebied er een kan gebruiken.
+Een eigen repeater heb je niet nodig om mee te doen. Komt de mesh al bij jou, dan zorgt een extra repeater alleen voor meer verkeer. Kijk dus eerst op de dekkingskaarten of er een in de buurt staat, of vraag het in je lokale groep. Is er bij jou nog geen dekking, dan help je de hele buurt met een repeater.
 
 Lees meer: [aan de slag](/get-started/).
 
 ## Werkt MeshCore op 433 MHz? {#frequency-band}
 
-Ja, als je een board hebt met een radio voor 433 MHz. Een board is voor één band gemaakt, dus een board voor 868 MHz kun je niet op 433 MHz zetten. De app heeft presets voor beide banden.
+MeshCore werkt op 433 MHz als je board een radio voor die band heeft. Een board is voor één band gemaakt, dus een board voor 868 MHz zet je niet om naar 433 MHz. De app heeft wel presets voor allebei.
 
-Elk gebied op meshcore-info.eu heeft een preset in de 868 MHz-band. Portugal heeft er daarnaast een op 433.375 MHz. Vraag voordat je een board voor 433 MHz koopt eerst aan je lokale groep of iemand bij jou in de buurt die band gebruikt. Staat er geen repeater op die band, dan bereik je alleen radio's binnen direct bereik.
+Kijk wel eerst of er bij jou iemand op zit. Elk gebied op meshcore-info.eu heeft een preset rond 868 MHz. Alleen Portugal heeft er ook een op 433.375 MHz. Vraag het dus in je lokale groep voordat je een board voor 433 MHz koopt. Is er geen repeater op die band, dan hoor je alleen de radio's die vlak bij je zijn.
 
 Lees meer: [aanbevolen instellingen](/guides/settings/).
 
 ## Wat is het verschil met Meshtastic, en kan ik overstappen of beide draaien? {#meshtastic}
 
-Meshtastic is een ander systeem dat op bijna dezelfde boards draait. De 2 kunnen niet met elkaar praten. Bij MeshCore geven alleen repeaters berichten door, en een companion doet dat niet.
+Het zijn 2 systemen die op bijna dezelfde boards draaien, maar ze kunnen niet met elkaar praten. Het grootste verschil is wie berichten doorgeeft. Bij MeshCore doen alleen repeaters dat, en je eigen companion niet.
 
-Overstappen doe je door te flashen. MeshCore komt dan in de plaats van Meshtastic, en als je Meshtastic opnieuw flasht, heb je dat weer terug. Je instellingen en berichten gaan niet mee van het ene naar het andere.
+Overstappen is een kwestie van flashen. Je zet MeshCore op je board en Meshtastic is er dan af. Bevalt het niet, dan flash je Meshtastic er weer op. Je instellingen en berichten neem je niet mee.
 
-Op één board draait maar één van de 2 tegelijk, dus voor allebei heb je 2 boards nodig. Gebruiken ze op een plek dezelfde frequentie, dan delen ze daar de zendtijd.
+Tegelijk op één board kan niet. Wil je ze allebei blijven gebruiken, dan heb je 2 boards nodig. Zitten de 2 bij jou op dezelfde frequentie, dan delen ze wel de zendtijd.
 
 Lees meer: [wat MeshCore niet is](/about/#not).

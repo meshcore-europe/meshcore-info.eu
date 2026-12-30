@@ -16,106 +16,106 @@ Deze pagina volgt MeshCore-firmware 1.19.0 en de flasher op deze site.
 
 ## Hoe flash ik, en is er een handleiding? {#how-to-flash}
 
-Flashen is de firmware op het board zetten. Sluit het board met een USB-datakabel aan op je computer en open de [flasher](/firmware/flasher/) op meshcore-info.eu in Chrome, Edge of Opera. Kies je board en de rol, kies bij een nieuw board Nieuwe installatie en druk op Verbind en flash. Bij sommige boards kopieer je in plaats daarvan een bestand naar het board. De pagina laat dan zien hoe dat gaat.
+Flashen is MeshCore op je board zetten, en dat doe je vanuit je browser. Sluit het board met een USB-kabel aan op je computer en open de [flasher](/firmware/flasher/) op meshcore-info.eu in Chrome, Edge of Opera. Kies je board en wat het moet worden, bijvoorbeeld een companion. Bij een nieuw board kies je voor Nieuwe installatie en druk je op Verbind en flash. Bij sommige boards kopieer je zelf een bestand naar het board. De flasher laat dan zien hoe dat gaat.
 
-[Aan de slag](/get-started/) neemt je hier stap voor stap doorheen. Flashen is daar stap 2 van 6, op weg van de doos naar je eerste bericht.
+Is het je eerste board, volg dan liever [Aan de slag](/get-started/). Flashen is daar stap 2 van 6, en daarna ga je meteen verder met de app en je eerste bericht.
 
 Lees meer: [zet MeshCore erop](/get-started/#flash).
 
 ## Welk firmwarebestand neem ik voor mijn apparaat? {#which-firmware-file}
 
-In de flasher kies je 2 dingen: je board en de rol. Een companion is de node waarmee je berichten stuurt, via Bluetooth of USB. Een repeater geeft berichten door, en een room server bewaart berichten voor een groep. De pagina haalt daarna zelf het juiste bestand uit de nieuwste MeshCore-release.
+Meestal hoef je geen bestand te kiezen, want dat doet de flasher voor je. Jij kiest 2 dingen: welk board je hebt en wat het moet worden. Neem companion als je er zelf berichten mee wilt sturen, via Bluetooth of USB. Neem repeater als het berichten van anderen moet doorgeven. Een room server bewaart berichten voor een groep.
 
-Alleen bij een draadloze update kies je zelf een bestand. Voor een nRF52-board is dat de ZIP van de firmware. Voor een ESP32-board is het de `.bin` zonder "merged" in de naam.
+Alleen als je draadloos bijwerkt, kies je het bestand zelf. Voor een nRF52-board neem je de ZIP. Voor een ESP32-board neem je de `.bin` waar geen "merged" in de naam staat.
 
 Lees meer: [de flasher](/firmware/flasher/).
 
 ## De webflasher ziet mijn board niet of stopt halverwege: wat nu? {#flasher-fails}
 
-Open de flasher op een computer, in Chrome, Edge of Opera. Hij praat met het board via de seriële poort van de browser. Probeer daarna een andere USB-kabel, want sommige kabels kunnen alleen laden. Sluit het board ook rechtstreeks op de computer aan, zonder hub ertussen.
+Vaak ligt het aan de kabel, want met sommige USB-kabels kun je alleen opladen. Probeer dus eerst een andere, en steek hem rechtstreeks in je computer en niet in een hub. Kijk ook of je de flasher op een computer hebt geopend, in Chrome, Edge of Opera. Via die browsers kan de flasher bij de poort van je board.
 
-Vraagt de browser welke poort je wilt, trek het board dan even los en kijk welke regel verdwijnt. Dat is je board. Een board met een nRF52-chip moet in DFU-modus staan om nieuwe firmware te krijgen. Is het flashen gelukt maar start het board niet, wis dan de flash en flash opnieuw.
+Vraagt de browser welke poort je wilt en weet je het niet? Trek het board er dan even uit. De regel die verdwijnt, is jouw board. Heeft je board een nRF52-chip, zet het dan eerst in DFU-modus, anders neemt het geen nieuwe firmware aan. Is het flashen gelukt maar start het board niet, wis het dan en flash opnieuw.
 
 Lees meer: [de webflasher werkt niet](/support/flasher/).
 
 ## Hoe kom ik in DFU-modus of bootloadermodus? {#dfu-mode}
 
-Boards met een nRF52-chip, zoals RAK en de Seeed T1000-E, krijgen nieuwe firmware in DFU-modus. Druk op flasher.meshcore.io eerst op Enter DFU mode en flash daarna.
+Boards met een nRF52-chip, zoals die van RAK en de Seeed T1000-E, nemen alleen nieuwe firmware aan in DFU-modus. Je zet ze zo: open flasher.meshcore.io, druk op Enter DFU mode en flash daarna.
 
-In DFU-modus ziet je computer het board als een schijf. Je kunt het UF2-bestand uit de [flasher](/firmware/flasher/) op meshcore-info.eu ook zelf naar die schijf kopiëren.
+Je kunt het bestand er ook zelf op zetten. Staat het board in DFU-modus, dan ziet je computer het als een schijf, net als een USB-stick. Haal het UF2-bestand uit de [flasher](/firmware/flasher/) op meshcore-info.eu en kopieer het naar die schijf.
 
 Lees meer: [zet een nRF52-board in DFU-modus](/support/flasher/#dfu).
 
 ## Blijven mijn instellingen en sleutel bewaard bij een flash, en wis ik eerst? {#flash-keeps-settings}
 
-Installeer je een nieuwere versie, kies dan Update in de flasher. Je contacten blijven dan bewaard, en ook je sleutel, waaraan anderen je node herkennen. Bij een nieuwe installatie ben je allebei kwijt.
+Als je een nieuwere versie installeert, blijft alles staan, zolang je in de flasher Update kiest. Je houdt je contacten en je sleutel, waaraan anderen je node herkennen. Kies je Nieuwe installatie, dan ben je die allebei kwijt.
 
-Wissen doe je alleen als er iets mis is: het flashen is gelukt maar het board start niet, of je wilt het board leeg hebben. Met wissen verdwijnen ook de sleutel en de contacten van de node. Kan de app nog verbinden, exporteer dan eerst je instellingen en importeer ze na het wissen weer.
+Je hoeft dus niet eerst te wissen. Dat doe je alleen als het board na het flashen niet meer start, of als je het echt leeg wilt hebben. Kan de app nog verbinding maken, exporteer dan eerst je instellingen. Na het wissen importeer je ze weer, want anders zijn je sleutel en je contacten weg.
 
 Lees meer: [het flashen is gelukt, maar het board start niet](/support/flasher/#erase).
 
 ## Hoe zet ik mijn apparaat terug naar de fabrieksinstellingen? {#factory-reset}
 
-Wis de flash op flasher.meshcore.io en flash de firmware opnieuw. Je hebt dan een lege node met een nieuwe sleutel, dus je contacten moeten je opnieuw toevoegen.
+Bij een companion wis je het board op flasher.meshcore.io en flash je daarna de firmware opnieuw. Je begint dan met een lege node en een nieuwe sleutel. Voor anderen ben je dus een nieuwe node, en ze moeten je opnieuw toevoegen.
 
-Op een repeater of een room server doet het commando `erase` hetzelfde via USB. Het wist de opslag van de node, met de instellingen en de identiteit, en dat kun je niet terugdraaien. Een companion met een gebruikersknop heeft een reddingsconsole. Houd de knop ingedrukt binnen de eerste 8 seconden nadat het board start, en typ dan `erase` in de console op flasher.meshcore.io.
+Bij een repeater of room server sluit je een USB-kabel aan en typ je `erase`. Alles op de node is dan weg, ook de sleutel, en dat krijg je niet terug. Heeft je companion een knop, dan kan het daar ook mee. Houd de knop ingedrukt binnen de eerste 8 seconden nadat het board start, en typ dan `erase` in de console op flasher.meshcore.io.
 
 Lees meer: [het flashen is gelukt, maar het board start niet](/support/flasher/#erase).
 
 ## Hoe update ik een repeater draadloos? {#ota-update}
 
-Log in de MeshCore-app in op de repeater met het admin-wachtwoord, open de command line en typ `start ota`. Een nRF52-board is daarna via Bluetooth te vinden, en je uploadt de ZIP van de nieuwe firmware met de app nRF Device Firmware Update op je telefoon. Een ESP32-board zet een wifi-netwerk op met de naam `MeshCore-OTA`, met daarop een pagina waar je het `.bin`-bestand uploadt.
+Je hoeft de repeater niet van het dak te halen, maar je moet wel in de buurt staan. Log in de MeshCore-app met het admin-wachtwoord in op de repeater, open de command line en typ `start ota`. Heeft hij een nRF52-board, dan vind je hem daarna via Bluetooth. Je stuurt de ZIP met de nieuwe firmware erheen met de app nRF Device Firmware Update. Een ESP32-board maakt een wifi-netwerk dat `MeshCore-OTA` heet. Verbind daarmee en upload op de pagina die je dan krijgt het `.bin`-bestand.
 
-Je moet wel in de buurt van de repeater zijn, binnen bereik van Bluetooth of wifi. Elk ander board antwoordt met `Error`, en dat board update je via USB. `start ota` is een commando voor repeaters, room servers en sensoren. Een companion update je met de flasher.
+Krijg je `Error` terug, dan kan dit board het niet en heb je een USB-kabel nodig. Ook een room server en een sensor werk je bij met `start ota`. Voor een companion gebruik je de flasher.
 
 Lees meer: [draadloos updaten](/repeater-guide/#update).
 
 ## Kan ik flashen zonder computer, vanaf mijn telefoon? {#flash-from-phone}
 
-Voor de [flasher](/firmware/flasher/) op meshcore-info.eu heb je een computer nodig met Chrome, Edge of Opera. De eerste installatie van een board doe je daar, via een USB-kabel.
+De eerste keer lukt dat niet. Dan heb je een computer nodig met Chrome, Edge of Opera, en een USB-kabel naar je board. De [flasher](/firmware/flasher/) op meshcore-info.eu doet de rest.
 
-Een update kan wel vanaf je telefoon. Een repeater op een nRF52-board krijgt zijn update via Bluetooth, met de app nRF Device Firmware Update op je telefoon, nadat je `start ota` hebt gegeven. Een repeater op een ESP32-board update je vanuit de browser van je telefoon, via het wifi-netwerk van de repeater zelf.
+Een repeater die al draait, kun je wel met je telefoon bijwerken. Je logt in en typt `start ota`. Bij een nRF52-board stuur je de nieuwe firmware via Bluetooth, met de app nRF Device Firmware Update. Bij een ESP32-board verbind je met het wifi-netwerk van de repeater en doe je het in de browser van je telefoon.
 
 Lees meer: [draadloos updaten](/repeater-guide/#update).
 
 ## Hoe stel ik wifi in op een companion met wifi-firmware? {#companion-wifi}
 
-Bij een companion met een wifi-build stel je het netwerk in met commando's. Typ `set wifi.ssid <name>` en `set wifi.pwd <password>` en herstart de node. Daarna zie je met `get wifi.status` of hij verbonden is en welk adres hij in je netwerk heeft. De app verbindt met dat adres op poort 5000.
+Je geeft je companion de naam en het wachtwoord van je wifi met twee commando's: `set wifi.ssid <name>` en `set wifi.pwd <password>`. Herstart hem daarna. Met `get wifi.status` zie je of hij verbonden is en welk adres hij heeft gekregen. Dat adres vul je in de app in, met poort 5000.
 
-De commando's typ je in Command Line, bij de instellingen van de MeshCore-app, vanaf versie 1.50. Een companion heeft een command line sinds firmware 1.18.
+De commando's typ je in Command Line, bij de instellingen van de MeshCore-app. Zie je dat niet staan, werk dan bij: de app moet versie 1.50 of nieuwer zijn, en de firmware 1.18 of nieuwer. Er moet ook een versie van de firmware met wifi op je companion staan.
 
 Lees meer: [CLI-commando's](/guides/cli/).
 
 ## Kan een repeater of een observer wifi gebruiken? {#repeater-wifi}
 
-Een repeater met standaard-MeshCore meldt zich niet aan op je wifi-netwerk. Op een ESP32-board zet `start ota` wel een eigen wifi-netwerk op, maar dat is alleen om nieuwe firmware te uploaden. MQTT zit niet in standaard-MeshCore.
+Een gewone repeater gebruikt geen wifi, want hij doet alles via de radio. Alleen als je `start ota` typt, maakt een repeater met een ESP32-board zelf een wifi-netwerk. Dat is bedoeld om nieuwe firmware te uploaden. MQTT zit niet in standaard-MeshCore.
 
-Een observer is een node die ook via MQTT doorstuurt wat hij hoort, over wifi. Daar is firmware voor nodig die dat toevoegt, zoals de observer-firmware van DMC, op een ESP32-board met wifi. nRF52-boards zoals de RAK4631 hebben geen wifi.
+Een observer gebruikt wel wifi, want hij stuurt alles wat hij hoort via MQTT door naar internet. Daar heb je andere firmware voor nodig, zoals die van DMC, en een ESP32-board met wifi. Met een nRF52-board zoals de RAK4631 lukt het niet, want daar zit geen wifi op.
 
 Lees meer: [MQTT op je observer](/guides/mqtt/) en [draadloos updaten](/repeater-guide/#update).
 
 ## Kan één apparaat tegelijk companion en repeater zijn? {#companion-and-repeater}
 
-Nee. Wat voor node een board is, kies je op het moment dat je MeshCore erop zet, en een companion geeft geen berichten door voor anderen. Wil je allebei, dan heb je 2 boards nodig.
+Nee, je kiest bij het flashen wat het board wordt. Een companion geeft geen berichten van anderen door, dus wil je ze allebei, dan heb je 2 boards nodig.
 
-Er is één uitzondering, en dat is Repeat Mode. Staat die aan, dan geeft een companion ook berichten door. Repeat Mode bestaat sinds firmware 1.13 en werkt op maar 3 frequenties, waarvan alleen 869.495 MHz in Europa past. Geen enkele Europese preset gebruikt die frequentie. Het is dus iets voor een groep op zichzelf, los van de mesh.
+Je komt misschien Repeat Mode tegen, sinds firmware 1.13. Daarmee geeft een companion wel berichten door, maar alleen op 3 frequenties. Daarvan mag je in Europa alleen 869.495 MHz gebruiken, en geen enkele Europese preset zit daarop. Je hebt er dus alleen iets aan met een eigen groep, los van de mesh.
 
 Lees meer: [de soorten nodes](/about/#roles).
 
 ## Welke firmwares bestaan er, en wat is het verschil? {#firmware-kinds}
 
-Standaard-MeshCore is de firmware die de ontwikkelaars van MeshCore openbaar bouwen, op meshcore-dev/MeshCore. De flasher, de commando's en de release notes op meshcore-info.eu gaan over die firmware.
+Meestal heb je standaard-MeshCore nodig. Dat is de firmware van de makers van MeshCore zelf, die openbaar staat op meshcore-dev/MeshCore. Alles op meshcore-info.eu gaat daarover: de flasher, de commando's en de release notes.
 
-Andere projecten bouwen daarop verder. De Dutch-MeshCore-firmware voegt een pakketfilter voor repeaters toe en een observer-build die via MQTT doorstuurt wat hij hoort. ZephCore is een port van MeshCore naar het besturingssysteem Zephyr. MeshOS, van meshcore.co.uk, is een apart project met een eigen website.
+Andere projecten voegen er iets aan toe. De firmware van Dutch-MeshCore heeft een pakketfilter voor repeaters, en een versie voor observers die via MQTT doorstuurt wat hij hoort. ZephCore is MeshCore op een ander besturingssysteem, Zephyr. MeshOS, van meshcore.co.uk, is een apart project met een eigen website.
 
-De Dutch-MeshCore-firmware is gebaseerd op MeshCore 1.19.0. Nodes met die firmware praten dus met nodes met standaard-MeshCore, en het verschil zit in wat de node zelf kan. Heb je voor een handleiding op meshcore-info.eu die firmware nodig, dan staat dat bovenaan.
+Je kunt ze op dezelfde mesh gebruiken. De firmware van Dutch-MeshCore is gebaseerd op MeshCore 1.19.0, dus die nodes praten gewoon met de rest. Heb je hem voor een handleiding op meshcore-info.eu nodig, dan staat dat er bovenaan bij.
 
 Lees meer: [waar de firmware vandaan komt](/firmware/#source).
 
 ## Wanneer komt de volgende versie, en wat is er veranderd? {#next-version}
 
-In de [changelog](/firmware/changelog/) op meshcore-info.eu staat elke MeshCore-release, met de nieuwste bovenaan. Bij elke release lees je in gewone woorden wat er verandert voor een companion, een repeater of een room server, en of jouw node hem nodig heeft.
+Dat weten we zelf ook niet van tevoren. Zodra de makers van MeshCore een nieuwe versie uitbrengen, staat hij in de [changelog](/firmware/changelog/) op meshcore-info.eu en in de flasher.
 
-Wanneer de volgende release komt, is bij meshcore-info.eu niet bekend. Een nieuwe release staat in de changelog en in de flasher zodra de ontwikkelaars van MeshCore hem publiceren.
+In de changelog lees je per versie wat er verandert, met de nieuwste bovenaan. Er staat bij of je node hem nodig heeft, want wat voor een repeater belangrijk is, maakt voor je companion soms niets uit.
 
 Lees meer: [de changelog](/firmware/changelog/).

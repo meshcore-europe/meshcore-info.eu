@@ -16,84 +16,84 @@ Deze pagina volgt MeshCore-firmware 1.19.0.
 
 ## Welke regio stel ik in, en ook op mijn companion? {#which-region}
 
-Stel de regio in die ze in jouw gebied gebruiken, op je companion en ook op je repeater. Welke dat is, staat per gebied bij [Aanbevolen instellingen](/guides/settings/), en bij [Radio-instellingen en regio's](https://meshcore-analyzer.eu/#radio-settings) op meshcore-analyzer.eu zie je de regio's op een kaart. Je lokale groep weet het ook. Gebruikt niemand bij jou in de buurt regio's? Laat het veld dan leeg.
+Vul de regio in die ze in jouw gebied gebruiken, op je companion en ook op je repeater. Zoek hem op bij [Aanbevolen instellingen](/guides/settings/), of kijk op de kaart bij [Radio-instellingen en regio's](https://meshcore-analyzer.eu/#radio-settings) op meshcore-analyzer.eu. In je lokale groep weten ze het ook. Gebruikt niemand bij jou regio's, laat het veld dan leeg.
 
-Een nieuwe companion heeft nog geen regio. Stel er 1 standaardregio op in. Die gaat dan mee met elk kanaalbericht dat je stuurt, met je flood-adverts en met je eerste bericht aan een contact. Op een repeater zet je elke regio die hij bedient, en verder geen.
+Op een nieuwe companion staat nog niets. Vul er 1 in als standaardregio. Die gaat dan mee met alles wat je in een kanaal schrijft, met je flood-adverts en met je eerste bericht aan iemand. Op een repeater zet je alle regio's waar hij voor is, en verder geen.
 
-Zonder regio kan je companion nog steeds alles lezen. Maar in een gebied waar repeaters berichten zonder regio niet doorgeven, hoort niemand jou.
+Vergeet je het, dan merk je dat niet meteen. Je kunt alles nog lezen, maar in een gebied waar repeaters berichten zonder regio tegenhouden, komt jouw bericht bij niemand aan.
 
 Lees meer: [welke regio je instelt](/guides/regions/#which).
 
 ## Waar zijn regio's voor, en wat betekenen scope, home en default? {#what-are-regions}
 
-Een regio is een korte code voor een gebied, zoals `nl` of `nl-nh`. Een bericht met een regio stopt aan de rand van die regio, want een repeater geeft het alleen door als hij die regio zelf ook heeft. Zo blijft er op andere plekken zendtijd vrij.
+Zonder regio kan een bericht heel ver doorgaan, ook naar plekken waar niemand er iets aan heeft. Met een regio blijft het in de buurt. Dat is een korte code voor een gebied, zoals `nl` of `nl-nh`. Een repeater geeft je bericht alleen door als hij die regio ook heeft, dus aan de rand stopt het. Zo is er ergens anders weer ruimte.
 
-Regio en scope zijn 2 woorden voor hetzelfde. De regio is het gebied, en de scope van een bericht is de regio die het bericht heeft meegekregen.
+Je komt ook het woord scope tegen. Het zijn 2 woorden voor hetzelfde: de scope van een bericht is de regio die het heeft meegekregen.
 
-Een repeater heeft er 2. De standaardregio komt op de floodpakketten die hij zelf verstuurt, zoals zijn adverts. De thuisregio zegt waar de repeater staat. In de standaardfirmware 1.19.0 verandert die niets aan wat de repeater doorgeeft. Een companion heeft alleen een standaardregio.
+Op een repeater stel je er 2 in. De standaardregio, of default, gaat mee met wat hij zelf verstuurt, zoals zijn adverts. De thuisregio, of home, zegt alleen waar hij staat. Voor wat hij doorgeeft maakt die in de standaardfirmware 1.19.0 niets uit. Op een companion heb je alleen de standaardregio.
 
 Lees meer: [waar regio's voor zijn](/guides/regions/#what).
 
 ## Wat doet region denyf *, en moet ik het instellen? {#region-denyf}
 
-De ster in `region denyf *` staat voor berichten zonder regio. Na dat commando en `region save` geeft je repeater geen floodberichten zonder regio meer door. Berichten met een regio die hij heeft, gaan nog wel door, net als berichten op een geleerde route.
+Met `region denyf *` geeft je repeater geen berichten zonder regio meer door. De ster staat voor alles waar geen regio bij zit. Sla het op met `region save`. Berichten met een regio die hij heeft gaan nog gewoon door, en berichten over een bekende route ook.
 
-Stel het in als je lokale groep erom vraagt, en voeg eerst je regio's toe. Zonder regio's geeft je repeater daarna geen enkele flood meer door.
+Doe het alleen als je lokale groep dat zo heeft afgesproken. Zet eerst je regio's op de repeater, want anders geeft hij daarna geen enkele flood meer door.
 
-Het heeft wel een prijs. Iemand met een nieuwe companion heeft nog geen regio, en de berichten van die persoon geeft je repeater dan niet meer door. `set flood.max.unscoped 1` is milder: een bericht zonder regio komt dan nog langs 1 repeater en niet verder.
+Bedenk ook wie je ermee raakt. Iemand met een nieuwe companion heeft nog geen regio ingevuld, en komt dan niet meer langs jouw repeater. Wil je minder streng zijn, neem dan `set flood.max.unscoped 1`. Een bericht zonder regio komt dan nog langs 1 repeater, en daarna stopt het.
 
 Lees meer: [berichten zonder regio](/guides/regions/#denyf).
 
 ## Krijg ik nog berichten van buiten mijn regio, en waarom zie ik berichten uit het buitenland? {#outside-my-region}
 
-Ja. Je regio bepaalt hoe ver je eigen berichten komen. Wat je ontvangt, wordt er niet door gefilterd: je companion laat elk bericht zien dat bij hem aankomt, in elk kanaal dat je hebt.
+Ja, want je regio gaat alleen over wat je zelf verstuurt. Er wordt niets weggelaten uit wat je ontvangt. Alles wat bij je companion aankomt, zie je, in elk kanaal dat je hebt.
 
-Een bericht uit het buitenland komt bij je aan als de repeaters tussen jou en de afzender het doorgeven. Dat doen ze als het bericht een regio heeft die zij ook hebben, zoals `eu`. En ze doen het als het bericht geen regio heeft en zij zulke berichten doorlaten.
+Een bericht uit het buitenland zie je als alle repeaters onderweg het hebben doorgegeven. Misschien had het een regio die zij ook hebben, zoals `eu`. Of het had geen regio, en houden die repeaters zulke berichten niet tegen.
 
 Lees meer: [wat je nog wel ontvangt](/guides/regions/#receive).
 
 ## Waar stel ik de regio in: in de app, op een T-Deck, op de repeater? {#where-to-set-region}
 
-In de app open je de experimentele instellingen en vul je daar de standaardregio in.
+In de app ga je naar de experimentele instellingen, en daar vul je de standaardregio in.
 
-Een T-Deck met de companion-firmware van MeshCore heeft in zijn eigen menu geen instelling voor de regio. Verbind de app één keer en stel de standaardregio daar in. De companion onthoudt hem, en berichten die je op het apparaat zelf typt krijgen hem mee.
+Op een T-Deck met de companion-firmware van MeshCore vind je het niet in het menu. Verbind hem één keer met de app en vul het daar in. Hij onthoudt het, ook voor berichten die je daarna op het apparaat zelf typt.
 
-Op een repeater doe je het met commando's, via USB of via een login op afstand. `region put <name>` voegt een regio toe, `region default <name>` stelt de standaardregio in, en `region save` slaat ze op. Bij [Aanbevolen instellingen](/guides/settings/) staan de commando's voor jouw gebied, klaar om te kopiëren.
+Op een repeater gebruik je commando's. Je typt ze via een USB-kabel of nadat je hebt ingelogd in de app. Met `region put <name>` voeg je een regio toe, met `region default <name>` kies je de standaardregio, en met `region save` sla je alles op. Bij [Aanbevolen instellingen](/guides/settings/) staan de commando's voor jouw gebied al klaar, dus je hoeft ze alleen te kopiëren.
 
 Lees meer: [waar je hem instelt](/guides/regions/#where).
 
 ## Hoe bereik ik iemand in een andere regio of een ander land? {#other-region}
 
-Bij een contact met wie je al berichten uitwisselt, verandert er niets. Je berichten volgen de route die al geleerd is, en op zo'n route kijkt een repeater niet naar de regio.
+Heb je al contact, dan hoef je niets te doen. Je berichten gaan over een route die je node al kent, en daar kijkt geen repeater naar de regio.
 
-Een eerste bericht aan een nieuw contact gaat als flood en krijgt je standaardregio mee. Elke repeater tussen jou en de ander moet die regio hebben. Spreek dus een regio af waar jij en de ander allebei in vallen: de landcode binnen 1 land, of `eu` over de grens, als de repeaters onderweg die hebben. De ander stelt dezelfde regio in, want de bevestiging komt terug in de regio van de ander.
+Bij iemand nieuw ligt dat anders. Je eerste bericht gaat als flood, met jouw standaardregio erbij, en elke repeater onderweg moet die hebben. Spreek dus een regio af waar je allebei in zit. Binnen 1 land is dat de landcode, en over de grens `eu`, als de repeaters onderweg die hebben. De ander vult dezelfde in, want de bevestiging terug krijgt de regio van de ander mee.
 
-De radio houdt eerder op dan de regio's. Je bereikt je stad en je regio, en soms het buurland.
+Verwacht er niet te veel van, want de radio is eerder op dan de regio's. Je stad en je regio haal je, en soms het buurland.
 
 Lees meer: [iemand in een andere regio bereiken](/guides/regions/#reach).
 
 ## Welke IATA-code is van mij, en moet ik die instellen? {#iata-code}
 
-Een IATA-code is de code van 3 letters van een luchthaven, zoals `AMS`. Alleen een observer heeft er een nodig, dus een repeater die aan de kaarten doorgeeft wat hij hoort. Aan de code zien de kaarten in welk gebied de observer staat. Neem de luchthaven die het dichtst bij je node ligt.
+Heb je alleen een companion, dan hoef je hier niets mee. Je hebt zo'n code alleen nodig voor een observer: een repeater die ook aan de kaarten doorgeeft wat hij hoort. Het is de code van 3 letters van een luchthaven, zoals `AMS`. Aan die code zien de kaarten in welk gebied je observer staat. Neem de luchthaven die het dichtst bij je is.
 
-De code is geen regio en verandert niets aan welke berichten je node doorgeeft. Heb je alleen een companion, dan stel je er nooit een in.
+Haal hem niet door elkaar met een regio. Voor welke berichten je node doorgeeft, maakt de code niets uit.
 
 Lees meer: [de instellingen van een observer](/guides/mqtt/#settings).
 
 ## Is er een lijst van alle regio's? {#list-of-regions}
 
-Nee, er bestaat niet één lijst. Niemand deelt regio's uit, en elke lokale groep kiest zijn eigen codes.
+Nee, want niemand deelt ze uit. Elke lokale groep kiest zijn eigen codes, dus één lijst voor alles bestaat niet.
 
-De regio's die er voor jou toe doen, vind je op 3 plekken. Bij [Aanbevolen instellingen](/guides/settings/) staan de regio's per gebied, voor de gebieden die we kennen. Je lokale groep kent de regio's bij jou in de buurt. En met `region` op je eigen repeater zie je welke regio's hij heeft.
+Welke jij nodig hebt, vind je op 3 plekken. Kijk eerst bij [Aanbevolen instellingen](/guides/settings/). Daar staan de regio's per gebied, voor zover wij ze kennen. Staat jouw gebied er niet bij, vraag het dan in je lokale groep. En heb je zelf een repeater, dan zie je met `region` welke erop staan.
 
 Lees meer: [vind de regio's om je heen](/guides/regions/#list).
 
 ## Kan ik een eigen regio maken, voor mijn dorp of voor een kanaal? {#own-region}
 
-Ja. Een regio is alleen een naam, en een repeater leidt de sleutel af uit die naam. Je hoeft niets te registreren: met `region put my-village` en `region save` heb je hem gemaakt.
+Ja, je kunt er zo een maken, want een regio is niet meer dan een naam. Je hoeft hem nergens aan te vragen. Typ `region put my-village` op je repeater en daarna `region save`, en hij is er.
 
-Een regio werkt alleen op de repeaters die hem hebben. Zet je hem op 1 repeater, dan komt een bericht met die regio daar niet verder. Spreek een nieuwe regio dus af met je lokale groep en zet hem op elke repeater in het gebied. Een repeater kan hoogstens 32 regio's hebben.
+Je hebt er alleen pas iets aan als de repeaters om je heen hem ook hebben. Zet je hem op 1 repeater, dan stopt je bericht daar. Spreek het dus af met je lokale groep. Er passen hoogstens 32 regio's op een repeater.
 
-Een kanaal heeft in firmware 1.19.0 geen eigen regio op de companion. Wat je daar stuurt, krijgt je standaardregio mee.
+Voor een kanaal kun je op je companion geen eigen regio kiezen, tenminste niet in firmware 1.19.0. Wat je in een kanaal schrijft, krijgt altijd je standaardregio mee.
 
 Lees meer: [maak je eigen regio](/guides/regions/#own).

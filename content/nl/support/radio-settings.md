@@ -16,118 +16,118 @@ Deze pagina volgt MeshCore-firmware 1.19.0.
 
 ## Welke radio-instellingen gelden hier, of waar ik naartoe reis? {#which-settings}
 
-Elk gebied kiest zijn eigen radiopreset: een frequentie, een bandbreedte, een spreading factor en een coding rate. Bij [Aanbevolen instellingen](/guides/settings/) vind je de preset per land en per gebied, met de regio erbij als het gebied er een gebruikt. Bij [Radio-instellingen en regio's](https://meshcore-analyzer.eu/#radio-settings) op meshcore-analyzer.eu zie je op een kaart wat de repeaters rond een plek gebruiken. Staat je land er niet tussen, gebruik dan EU/UK (Narrow).
+Dat verschilt per gebied, want elk gebied kiest zijn eigen preset. Zoek de jouwe op bij [Aanbevolen instellingen](/guides/settings/). Heeft je gebied ook een regio, dan staat die erbij. Wil je zien wat de repeaters bij jou in de buurt echt gebruiken, kijk dan op de kaart bij [Radio-instellingen en regio's](https://meshcore-analyzer.eu/#radio-settings) op meshcore-analyzer.eu. Vind je je land nergens, kies dan EU/UK (Narrow).
 
-Ben je op reis, stel dan de preset in van het gebied waar je bent. Je node hoort alleen nodes met dezelfde frequentie, bandbreedte en spreading factor. Zet thuis je eigen preset weer terug.
+Ga je op reis, neem dan de preset van het gebied waar je naartoe gaat. Je hoort daar alleen nodes met dezelfde frequentie, bandbreedte en spreading factor. Vergeet niet om hem thuis weer terug te zetten.
 
 Lees meer: [aanbevolen instellingen](/guides/settings/).
 
 ## Wat stel ik in na het flashen, en is er een checklist? {#after-flashing}
 
-Op een companion stel je 2 dingen in: de preset van je gebied, en de regio als het gebied er een gebruikt. Waar je dat doet, zie je in stap 5 van [Aan de slag](/get-started/).
+Op een companion zijn het maar 2 dingen: de preset van je gebied, en de regio als ze die bij jou gebruiken. In stap 5 van [Aan de slag](/get-started/) zie je waar je dat doet.
 
-Bij een repeater komt er meer kijken: een nieuw admin-wachtwoord, een naam, de preset, de duty cycle op 10% en zijn positie. In de checklist voor je repeater staat elke controle, met het commando waarmee je hem nakijkt. Loop hem door terwijl de repeater nog op je bureau ligt, want op een dak kom je er lastig bij.
+Met een repeater ben je langer bezig, dus doe het terwijl hij nog op je bureau ligt. Op een dak kun je er lastig bij. Geef hem een nieuw admin-wachtwoord en een naam, zet de preset en zijn positie goed en stel de duty cycle in op 10%. Er is een checklist voor je repeater, met bij elke stap het commando waarmee je kijkt of het klopt.
 
 Lees meer: [de checklist voor je repeater](/guides/repeater-checklist/).
 
 ## Waarom stappen gebieden over op SF7, en wat kost dat aan bereik? {#why-a-faster-preset}
 
-Op een drukke mesh botsen pakketten op elkaar en raken berichten kwijt. Met een lagere spreading factor (SF) is elk pakket sneller verstuurd. Een kort kanaalbericht duurt ongeveer 0.5 seconden op EU/UK (Narrow), dat SF8 gebruikt. Op de Nederlandse preset, die SF7 gebruikt, is dat 0.23 seconden. In dezelfde zendtijd passen dus meer berichten.
+Als het druk is, zenden nodes door elkaar heen en gaan er berichten verloren. Een pakket dat korter in de lucht is, heeft daar minder last van, en dat krijg je met een lagere spreading factor (SF). Neem een kort kanaalbericht. Met SF8, van EU/UK (Narrow), duurt dat ongeveer 0.5 seconden. Met SF7, van de Nederlandse preset, 0.23 seconden. Er passen dus meer berichten in dezelfde tijd.
 
-Daar lever je bereik voor in. De Nederlandse SF-test van maart 2026 schat dat SF7 3 dB minder hoort dan SF8. Toch kwamen in die test op SF7 meer traces aan: 59.6% tegen 33.5% op SF8, tussen dezelfde paren nodes.
+Je komt er wel iets minder ver mee. Volgens de Nederlandse SF-test van maart 2026 hoort SF7 3 dB minder dan SF8. Toch kwam er in die test meer aan. Tussen dezelfde nodes haalde 59.6% van de traces het op SF7, en 33.5% op SF8.
 
 Lees meer: [snellere preset of minder verkeer?](/guides/settings/#faster)
 
 ## Moet ik overstappen op SF7, ook met mijn companion? {#must-i-switch-preset}
 
-Je doet wat je gebied doet. Een node hoort alleen nodes met dezelfde spreading factor, dus een companion op SF8 hoort niets in een gebied dat op SF7 zit. Dat geldt voor elke node, of het nu een companion, een repeater of een room server is.
+Doe wat ze in jouw gebied doen, ook met je companion. Nodes horen elkaar alleen met dezelfde spreading factor. Zit iedereen om je heen op SF7 en jij nog op SF8, dan hoor je dus niets. Voor een repeater of room server is dat net zo.
 
-Een gebied stapt over op een datum die de lokale groep afspreekt, met alle nodes tegelijk. Tot die datum blijf je op de oude preset. Nederland gebruikt SF7, en Hamburg sinds 6 december 2026 ook. Stapt jouw gebied niet over, dan hoef je niets te veranderen.
+Je hoeft het niet zelf te bedenken. De lokale groep spreekt een datum af en dan gaat iedereen tegelijk over. Tot die dag laat je alles staan. Nederland zit al op SF7, en Hamburg sinds 6 december 2026 ook. Gaat jouw gebied niet over, dan verander je niets.
 
 Lees meer: [snellere preset of minder verkeer?](/guides/settings/#faster)
 
 ## Hoe zet ik mijn repeater en mijn companion op een andere preset? {#how-to-switch-preset}
 
-Op je companion kies je de nieuwe preset in de radio-instellingen van de app. Staat hij niet in de lijst, typ de 4 waarden dan zelf in.
+Begin met de repeater en doe daarna pas je companion. Andersom kun je niet meer bij je repeater, want dan staan ze op verschillende waarden.
 
-Op een repeater typ je `set radio <freq>,<bw>,<sf>,<cr>` met de waarden van de nieuwe preset, en daarna `reboot`. De waarden vind je bij [Aanbevolen instellingen](/guides/settings/). Beide commando's kun je als admin ook via de mesh sturen.
+Log als admin in op de repeater, via de mesh of met een USB-kabel. Typ `set radio <freq>,<bw>,<sf>,<cr>` met de waarden van de nieuwe preset, en daarna `reboot`. Je vindt die waarden bij [Aanbevolen instellingen](/guides/settings/).
 
-Zet eerst de repeater om en daarna pas je companion. Zit de repeater eenmaal op de nieuwe preset, dan kun je hem met een companion op de oude preset niet meer bereiken.
+Op je companion kies je de nieuwe preset bij de radio-instellingen van de app. Staat hij er niet tussen, dan vul je de 4 waarden zelf in.
 
 Lees meer: [snellere preset of minder verkeer?](/guides/settings/#faster)
 
 ## Moet de coding rate gelijk zijn, en is het CR5 of CR8? {#coding-rate}
 
-Stel de coding rate in die bij de preset van je gebied hoort. EU/UK (Narrow) gebruikt 8 en de Nederlandse preset 5.
+Neem de coding rate die bij de preset van je gebied hoort. Bij EU/UK (Narrow) is dat 8, en bij de Nederlandse preset 5.
 
-De coding rate is de enige waarde van de preset die mag verschillen. In de header van elk pakket staat met welke coding rate het is verstuurd, dus een node op CR5 ontvangt ook een pakket met CR8. De frequentie, de bandbreedte en de spreading factor moeten wel gelijk zijn.
+Staat hij bij jou anders dan bij een ander, dan hoor je elkaar nog steeds. In elk pakket staat namelijk met welke coding rate het is verstuurd, dus een node op CR5 kan een pakket met CR8 gewoon lezen. Bij de frequentie, de bandbreedte en de spreading factor werkt dat niet: die moeten gelijk zijn.
 
-Met een hogere coding rate krijgt elk pakket meer foutcorrectie mee, en daardoor duurt het versturen langer. CR8 kost dus meer zendtijd dan CR5.
+Hoger is niet vanzelf beter. Er gaat dan meer foutcorrectie mee, en daardoor is elk pakket langer in de lucht. CR8 kost daardoor meer zendtijd dan CR5.
 
 Lees meer: [de preset komt overeen met je gebied](/support/repeater-hears-nothing/#preset).
 
 ## Path hash van 1, 2 of 3 bytes: welke stel ik in, en werken ze samen? {#path-hash-size}
 
-De grootte van de path hash bepaalt hoeveel bytes van de prefix van elke repeater in het pad van je bericht komen. Met 1 byte zijn er 256 prefixen, en die moeten repeaters met elkaar delen. Met 2 bytes zijn er 65,536.
+In het pad van een bericht staat langs welke repeaters het is gegaan. Van elke repeater staat er een stukje van zijn sleutel in, en met deze instelling kies je hoe lang dat stukje is. Bij 1 byte zijn er maar 256 mogelijkheden, dus dan hebben repeaters vaak hetzelfde stukje. Bij 2 bytes zijn het er 65,536.
 
-Ze werken door elkaar: een repeater met firmware 1.14 of nieuwer geeft elke grootte door. Firmware 1.13 en ouder gooit een bericht met 2 of 3 bytes weg.
+Neem wat ze in jouw gebied gebruiken. Dat staat bij [Aanbevolen instellingen](/guides/settings/), en sommige presets in de app zetten het zelf al op 2 bytes. Een langer stukje betekent wel dat er minder in het pad past: hoogstens 64 repeaters met 1 byte, 32 met 2 en 21 met 3.
 
-Stel in wat je gebied gebruikt. Bij [Aanbevolen instellingen](/guides/settings/) staat het per gebied, en sommige presets in de app zetten het voor je op 2 bytes. Een bericht kan langs hoogstens 64 repeaters met 1 byte, 32 met 2 en 21 met 3.
+Je kunt ze door elkaar gebruiken, zolang de repeaters firmware 1.14 of nieuwer hebben. Met 1.13 of ouder gooit een repeater berichten met 2 of 3 bytes weg.
 
 Lees meer: [grootte van de path hash](/guides/settings/#path-hash).
 
 ## Hoeveel zendvermogen mag ik instellen, en hoeveel is verstandig? {#transmit-power}
 
-De grens is 500 mW uitgestraald vermogen (e.r.p.), oftewel 27 dBm, in de band van de Europese presets. Dat staat in ERC Recommendation 70-03, gecontroleerd op 2 oktober 2026. Het gaat om wat er uit de antenne komt: het zendvermogen plus de antennewinst, min het verlies in de kabel.
+Je mag 500 mW uitzenden (e.r.p.), en dat is 27 dBm. Het telt bij de antenne: het vermogen van je radio, plus de winst van je antenne, min wat er in de kabel verloren gaat. De grens geldt voor de band van de Europese presets en komt uit ERC Recommendation 70-03, gecontroleerd op 2 oktober 2026.
 
-Met `set tx` stel je het uitgangsvermogen van de radiochip in, in dBm. De SX1262-chip gaat tot 22 dBm. Een board met een extra versterker zendt veel harder dan het getal dat je instelt. Kijk dan eerst in de tabel van de maker en begin laag.
+Hoeveel je radio geeft, stel je in met `set tx`, in dBm. De SX1262-chip gaat tot 22 dBm. Let op als er een extra versterker op je board zit, want dan komt er veel meer uit dan je instelt. Zoek dat op in de tabel van de maker en begin laag.
 
-Van meer vermogen gaat je node niet beter horen. Een hogere plek en een goede antenne helpen in beide richtingen.
+Harder zenden helpt maar één kant op: anderen horen jou, maar jij hoort hen niet beter. Hang je antenne liever hoger, of neem een betere. Daar heb je in allebei de richtingen iets aan.
 
 Lees meer: [vermogen en je antenne](/repeater-guide/#erp).
 
 ## Duty cycle en zendtijd: wat betekenen ze, en waar zie ik ze? {#duty-cycle}
 
-Zendtijd is de tijd dat je node aan het zenden is. De duty cycle is het deel van de tijd dat hij mag zenden. In de band van de Europese presets is dat 10%, dus hoogstens 360 seconden per uur, per apparaat. Dat staat in ERC Recommendation 70-03, gecontroleerd op 2 oktober 2026.
+Je deelt de band met iedereen om je heen, dus er is een grens aan hoe lang je mag zenden. Die heet de duty cycle. In de band van de Europese presets is dat 10%, dus hoogstens 360 seconden per uur voor elk apparaat. Zo staat het in ERC Recommendation 70-03, gecontroleerd op 2 oktober 2026. De tijd dat je echt aan het zenden bent, heet zendtijd.
 
-De begrenzer van MeshCore staat standaard op 50%, dus stel op elke repeater `set dutycycle 10` in. Met `stats-radio`, via USB, zie je hoeveel tijd de node aan zenden en ontvangen heeft besteed.
+MeshCore bewaakt dat voor je, maar staat standaard op 50%. Typ daarom op elke repeater `set dutycycle 10`. Wil je weten hoeveel hij zendt en ontvangt, sluit hem dan aan met een USB-kabel en typ `stats-radio`.
 
 Lees meer: [duty cycle](/repeater-guide/#duty-cycle).
 
 ## Noise floor, rxgain en AGC: wat is normaal, en wat stel ik in? {#noise-floor}
 
-De noise floor is de radioruis die je node hoort als niemand zendt. `stats-radio` geeft hem in dBm, en hoe lager, hoe stiller. Bij -110 of lager heb je een stille plek. Boven -100 mist je repeater de zwakke nodes die een repeater op een stille plek wel hoort.
+De noise floor is het geruis dat je node hoort als niemand zendt. Hoe meer geruis, hoe minder je hoort. Typ `stats-radio` om hem te zien. Het is een negatief getal in dBm, en lager is beter. Zit je op -110 of lager, dan is het een stille plek. Zit je boven -100, dan mist je repeater de zwakke nodes.
 
-`get radio.rxgain` hoort `on` te geven. Bij een repeater die zonder wissen naar 1.14.1 of nieuwer is geüpdatet, kan het uit staan. Zet het dan aan met `set radio.rxgain on`.
+Kijk dan eerst of de ontvangst op volle sterkte staat. Typ `get radio.rxgain`, en als daar geen `on` uit komt, `set radio.rxgain on`. Dat kan uit staan als je een oudere repeater hebt bijgewerkt naar 1.14.1 of nieuwer zonder hem te wissen.
 
-Staat je repeater naast een sterke zender, dan laat `set agc.reset.interval 4` de versterkingsregeling elke 4 seconden opnieuw beginnen. Standaard staat dit op 0, en dat is uit. Een filter tussen de radio en de antenne is de stap daarna.
+Staat er een sterke zender vlakbij, probeer dan `set agc.reset.interval 4`. De radio stelt zijn gevoeligheid dan elke 4 seconden opnieuw in. Standaard is dit 0, en dan staat het uit. Helpt het niet genoeg, zet dan een filter tussen de radio en de antenne.
 
 Lees meer: [lees de noise floor uit](/support/repeater-hears-nothing/#noise).
 
 ## Welke signaalwaarden, RSSI en SNR, zijn goed? {#signal-values}
 
-Kijk eerst naar de SNR. Die zegt hoe ver het signaal boven of onder de ruis zit, in dB. LoRa kan een signaal dat onder de ruis zit nog lezen. De firmware rekent met -10 dB als laagste SNR op SF8, en met -7.5 dB op SF7.
+Kijk vooral naar de SNR, want die zegt of een bericht te lezen is. Het is het verschil tussen het signaal en het geruis, in dB. Onder de 0 is niet meteen slecht, want LoRa haalt ook een signaal onder het geruis er nog uit. De firmware houdt -10 dB aan als ondergrens op SF8, en -7.5 dB op SF7.
 
-Een verbinding precies op die grens telt voor de firmware als 0, en een verbinding die er 10 dB boven zit als zeker. Op SF8 is een SNR van 0 dB of hoger dus goed, en op SF7 een van 2.5 dB of hoger. Zit je tussen de grens en die waarde in, dan komt een bericht een deel van de tijd aan.
+Zit je 10 dB boven die grens, dan zit je goed. Op SF8 is dat een SNR van 0 dB of hoger, en op SF7 een van 2.5 dB of hoger. Zit je ertussenin, dan komt je bericht de ene keer aan en de andere keer niet.
 
-RSSI is de sterkte van het signaal in dBm. Leg hem naast je noise floor. Een signaal van -105 dBm zit 10 dB boven een noise floor van -115, en 5 dB onder een noise floor van -100.
+De RSSI zegt hoe sterk een signaal is, in dBm. Aan dat getal alleen heb je niet veel, dus leg het naast je noise floor. Is het signaal -105 dBm en je noise floor -115, dan zit het er 10 dB boven. Is je noise floor -100, dan zit hetzelfde signaal er 5 dB onder.
 
 Lees meer: [controleer of hij antwoordt](/support/reach-repeater/#ping).
 
 ## Adverts: wat zijn het, hoe vaak, en waarom stuurt mijn repeater er geen? {#adverts}
 
-Een advert is het korte pakket waarmee een node zijn naam en sleutel bekendmaakt. Een flood-advert gaat via de repeaters verder. Een zero-hop-advert komt alleen bij de nodes binnen direct bereik.
+Met een advert laat een node weten dat hij er is. Het is een kort pakket met zijn naam en zijn sleutel, zodat anderen hem aan hun contacten kunnen toevoegen. Een flood-advert wordt door repeaters doorgegeven. Een zero-hop-advert horen alleen de nodes die vlak bij je zijn.
 
-Een repeater stuurt standaard elke 47 uur een flood-advert. Een nieuwe repeater stuurt daarnaast elke 2 minuten een zero-hop-advert, totdat je een instelling opslaat. Stuurt die van jou er geen, dan staat `flood.advert.interval` op 0, of er zijn nog geen 47 uur om. Met `advert` stuur je er meteen een.
+Zie je niets van je repeater, dan is het waarschijnlijk nog geen tijd. Hij stuurt standaard elke 47 uur een flood-advert. Een nieuwe repeater stuurt ook elke 2 minuten een zero-hop-advert, tot je een instelling opslaat. Blijft het na die 47 uur stil, kijk dan of `flood.advert.interval` op 0 staat. Wil je er nu een sturen, typ dan `advert`.
 
-Een repeater geeft ook zonder adverts berichten door. Adverts zorgen er alleen voor dat hij in de contactenlijsten van anderen komt, dus stuur er niet meer dan nodig.
+Berichten doorgeven doet hij ook zonder adverts. Ze zijn er alleen om gevonden te worden, dus stuur er niet meer dan nodig.
 
 Lees meer: [een repeater instellen](/repeater-guide/#config).
 
 ## Wat stel ik in voor rxdelay en txdelay? {#delays}
 
-Laat ze op de standaardwaarde staan, tenzij de instellingen van je gebied iets anders noemen. `txdelay` is de willekeurige wachttijd voordat een repeater een floodpakket doorgeeft, en die staat standaard op 0.5. Met een hogere waarde botsen repeaters minder vaak, maar wordt de mesh trager. `direct.txdelay` doet hetzelfde voor directe berichten en staat op 0.3.
+Laat ze gewoon staan, tenzij ze in jouw gebied iets anders gebruiken. Ze zorgen dat repeaters niet allemaal tegelijk zenden. Met `txdelay` wacht een repeater even voordat hij een flood doorgeeft, steeds een andere tijd. Dat staat standaard op 0.5. Zet je het hoger, dan botsen er minder berichten, maar het duurt ook langer voor ze aankomen. Voor directe berichten is er `direct.txdelay`, en dat staat op 0.3.
 
-`rxdelay` houdt pakketten die zwak binnenkwamen even vast, zodat een repeater die het pakket goed hoorde voorgaat. Het staat standaard op 0, en dat is uit. De firmware noemt het experimenteel.
+Met `rxdelay` laat een repeater die een pakket maar zwak hoorde, een ander voorgaan die het beter hoorde. Standaard is dit 0, en dan staat het uit. Volgens de firmware is het nog een experiment.
 
 Lees meer: [een repeater instellen](/repeater-guide/#config).

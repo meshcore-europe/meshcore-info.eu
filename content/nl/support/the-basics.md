@@ -16,64 +16,64 @@ Deze pagina volgt MeshCore-firmware 1.19.0.
 
 ## Wat is MeshCore? {#what-is-meshcore}
 
-Met MeshCore stuur je tekstberichten via radio, van node naar node. Daar heb je geen internet en geen abonnement voor nodig. Het is gratis software voor kleine LoRa-radio's, en zo'n radio met MeshCore erop heet een node. LoRa is een radiotechniek die kleine beetjes data over grote afstanden stuurt en daar heel weinig stroom voor gebruikt.
+Met MeshCore stuur je tekstberichten zonder internet en zonder abonnement. Je bericht gaat via de radio van node naar node, net zo lang tot het bij de ander is. Je hebt er een kleine LoRa-radio voor nodig. Dat is een radio die korte berichten ver weg stuurt en weinig stroom gebruikt. Zet je MeshCore erop, dan heet hij een node. De software is gratis.
 
-Eén radio komt in een stad een paar kilometer ver, en vanaf een heuvel of een dak veel verder. Om nog verder te komen geven de radio's elkaars berichten door, en dat is de mesh. Die mesh is van niemand. Elke node is van iemand uit de community, en de mesh reikt zo ver als hun repeaters reiken.
+Eén radio komt in de stad een paar kilometer ver, en vanaf een dak of een heuvel een stuk verder. Daarna nemen andere radio's het over en geven ze je bericht door. Al die radio's samen heten de mesh. Er zit geen bedrijf achter: elke node is van iemand uit de community. Waar hun repeaters staan, daar kun je berichten sturen.
 
 Lees meer: [wat is MeshCore?](/about/)
 
 ## Wat is een repeater? {#what-is-a-repeater}
 
-Een repeater is een radio op een hoge plek die berichten doorgeeft voor iedereen in de buurt. Hoort hij een bericht, dan zendt hij het opnieuw uit, en zo kan een bericht een hele regio door. Een repeater heeft geen eigen app. De eigenaar stelt hem in via USB, of logt in met een wachtwoord en beheert hem via de radio.
+Je eigen radio komt niet zo ver, en daarom staan er repeaters. Een repeater is een radio op een hoge plek die elk bericht dat hij hoort opnieuw uitzendt. Van repeater naar repeater kan je bericht zo een hele regio door. Er zit geen app bij een repeater. De eigenaar stelt hem in met een USB-kabel, of logt met een wachtwoord in via de radio.
 
-Een eigen repeater heb je alleen nodig op plekken waar de mesh nog niet komt.
+Zelf heb je er pas een nodig als je op een plek woont waar de mesh nog niet komt.
 
 Lees meer: [de soorten nodes](/about/#roles) en de [repeatergids](/repeater-guide/).
 
 ## Wat is een companion? {#what-is-a-companion}
 
-Een companion is je eigen radio: de node waarmee je zelf berichten stuurt. Je koppelt hem via Bluetooth of USB aan de MeshCore-app op je telefoon of laptop, en sommige hebben zelf een scherm en een toetsenbord. Lezen en typen doe je in de app.
+Een companion is de radio die je zelf gebruikt, en daar begin je mee. Je koppelt hem via Bluetooth of USB aan de MeshCore-app op je telefoon of laptop. In die app lees en typ je je berichten. Er zijn ook companions met een eigen scherm en toetsenbord.
 
-Je companion bewaart je contacten, je kanalen en de berichten die binnenkwamen toen de app niet verbonden was. Berichten van anderen geeft hij niet door. Je eerste node is een companion.
+Je kunt de app gerust een tijdje dicht laten. Je companion bewaart je contacten en je kanalen, en ook de berichten die ondertussen binnenkomen. Berichten van anderen doorgeven doet hij niet, want dat is het werk van een repeater.
 
 Lees meer: [de soorten nodes](/about/#roles) en [aan de slag](/get-started/).
 
 ## Wat is een observer? {#what-is-an-observer}
 
-Een observer is een node die ook via MQTT doorstuurt wat hij hoort, over wifi. De [dekkingskaarten](/map/) en de MeshCore Analyzer zijn opgebouwd uit wat observers doorsturen. Bij [Observers](https://meshcore-analyzer.eu/#observers) op meshcore-analyzer.eu staan ze in een lijst, en elke observer erbij laat daar een stukje meer van de mesh zien.
+Wat er op de mesh gebeurt, zie je alleen als iemand meeluistert en het doorgeeft aan internet. Dat doet een observer: een node die alles wat hij hoort ook over wifi doorstuurt, met een techniek die MQTT heet. De [dekkingskaarten](/map/) en de MeshCore Analyzer zijn daarvan gemaakt. Je vindt alle observers bij [Observers](https://meshcore-analyzer.eu/#observers) op meshcore-analyzer.eu. Komt er een bij, dan zie je daar weer een stukje meer van de mesh.
 
-In de standaardfirmware van MeshCore zit geen MQTT, dus op een observer draait firmware die dat toevoegt. Een repeater die ook observer is, blijft intussen berichten doorgeven. Het doorsturen gaat maar één kant op, en er komt niets terug op de mesh.
+Voor een observer heb je andere firmware nodig, want in de standaardfirmware van MeshCore zit geen MQTT. Is je observer ook een repeater, dan blijft hij gewoon berichten doorgeven. Hij stuurt alleen naar internet toe. Van internet komt er niets terug op de mesh.
 
 Lees meer: [MQTT op je observer](/guides/mqtt/).
 
 ## Wat is een kanaal? {#what-is-a-channel}
 
-Een kanaal is een groepschat op de mesh. Het bestaat uit een naam en een sleutel. Public staat al in de app. Bij een hashtagkanaal zoals `#nl` volgt de sleutel uit de naam, dus wie dezelfde naam intypt, zit in hetzelfde kanaal.
+Een kanaal is een groepschat op de mesh. Je doet mee als je de naam en de sleutel van het kanaal hebt. Public staat al in de app, dus daar kun je meteen lezen en schrijven. Bij een hashtagkanaal zoals `#nl` typ je alleen de naam. De sleutel volgt daaruit, dus iedereen met dezelfde naam zit bij elkaar.
 
-Een privékanaal krijgt een willekeurige sleutel, en alleen de mensen aan wie jij die geeft kunnen meelezen. Een kanaalbericht komt aan bij wie op dat moment binnen bereik is. Niemand bevestigt de ontvangst, en een node die buiten bereik is, mist het bericht.
+Wil je onder elkaar blijven, maak dan een privékanaal. Dat krijgt een willekeurige sleutel, en alleen wie die van je krijgt kan meelezen. Een kanaalbericht komt aan bij iedereen die op dat moment bereik heeft. Je krijgt daar geen bevestiging van, en wie net geen bereik heeft, mist het.
 
 Lees meer: [kanalen vinden](/guides/channels/).
 
 ## Wat is een radiopreset? {#what-is-a-preset}
 
-Een radiopreset is een set van 4 waarden: de frequentie, de bandbreedte, de spreading factor en de coding rate. Twee nodes horen elkaar alleen als de frequentie, de bandbreedte en de spreading factor gelijk zijn. Staat een van die anders, dan hoort je node niets, ook al staan de anderen vlak naast je.
+Je radio hoort andere nodes alleen als hij op dezelfde waarden staat. Het zijn er 4: de frequentie, de bandbreedte, de spreading factor en de coding rate. Een preset zet ze in één keer goed. Staat een van de eerste drie verkeerd, dan hoor je niets, ook niet van een node die naast je ligt.
 
-Elk gebied kiest zijn eigen preset. Zoek dus op welke ze in jouw gebied gebruiken en stel die in de app in. Alleen de naam van de preset is niet genoeg, dus controleer de 4 waarden.
+Elk gebied kiest zijn eigen preset. Zoek dus op welke ze bij jou in de buurt gebruiken en kies die in de app. Kijk daarna nog even of alle 4 waarden kloppen, want aan de naam alleen zie je dat niet.
 
 Lees meer: [aanbevolen instellingen](/guides/settings/).
 
 ## Wat is een flood? {#what-is-a-flood}
 
-Een flood is een bericht dat elke repeater één keer doorgeeft. Je eerste bericht aan een contact gaat als flood, en elk kanaalbericht ook. Onderweg zet elke repeater zijn eigen korte ID erbij, en met het antwoord komt die lijst bij je terug. Je volgende berichten aan dat contact gaan dan over die route, en alleen de repeaters op die route zenden nog.
+Als je iemand voor het eerst een bericht stuurt, weet je node nog niet via welke repeaters dat moet. Daarom geeft elke repeater die het hoort het één keer door. Dat heet een flood. Onderweg zet elke repeater zijn eigen korte ID erbij, en met het antwoord krijgt jouw node die lijst terug. Je volgende berichten gaan over die route, en dan zenden alleen de repeaters op die route nog. Kanaalberichten gaan altijd als flood.
 
-Elke flood kost zendtijd op elke repeater die hem hoort. Daarom kun je een bericht een regio meegeven, zodat het binnen dat gebied blijft. En daarom beperken repeaters hoe ver ze een flood doorgeven.
+Een flood houdt elke repeater die hem hoort even bezig. Geef je bericht daarom een regio mee, dan blijft het binnen dat gebied. Repeaters doen zelf ook iets: ze stellen een grens aan hoe ver ze een flood doorgeven.
 
 Lees meer: [hoe een bericht zijn weg vindt](/about/#routing).
 
 ## Ik heb een kastje met een antenne gevonden: wat is het? {#found-a-box}
 
-Dat is waarschijnlijk een MeshCore-repeater: een radio die korte tekstberichten doorgeeft voor mensen in de buurt, zonder internet. Een vrijwilliger heeft hem daar neergezet. Meer dan berichten doorgeven doet het kastje niet. Het filmt niet, het neemt niets op en het werkt zonder wifi.
+Je hebt waarschijnlijk een repeater van MeshCore gevonden. Een vrijwilliger heeft hem daar opgehangen om korte tekstberichten door te geven voor mensen in de buurt, zonder internet. Het kastje filmt niet, neemt niets op en gebruikt geen wifi.
 
-Doet het kastje geen kwaad, laat het dan staan. Is het beschadigd, gevallen of staat het in de weg, meld dat dan. Maak het niet open en neem het niet mee. Op het label staat wie ervoor zorgt. Zit er geen label op, vraag het dan in de lokale groep van je gebied.
+Zit het niemand in de weg, laat het dan gewoon hangen. Is het gevallen of beschadigd, of hangt het op een plek waar dat niet kan, meld het dan. Op het label staat bij wie. Is er geen label, vraag het dan in de lokale groep van je gebied. Maak het kastje niet open en neem het niet mee.
 
 Lees meer: [een kastje met een antenne gevonden?](/found-a-repeater/)

@@ -16,190 +16,190 @@ Deze pagina volgt MeshCore-firmware 1.19.0.
 
 ## Waar typ ik commando's, en is er een lijst? {#where-to-type-commands}
 
-Via USB typ je ze in de [seriële console](/firmware/console/) op meshcore-info.eu. Sluit de repeater aan op je computer en open de pagina in Chrome, Edge of Opera. Via de radio doe je het in de MeshCore-app: log als admin in op de repeater en open de command line.
+Kun je bij de repeater, sluit hem dan met een USB-kabel aan op je computer. Open de [seriële console](/firmware/console/) op meshcore-info.eu in Chrome, Edge of Opera, en typ ze daar. Hangt hij al op het dak, dan doe je het in de MeshCore-app. Log als admin in op de repeater en open de command line.
 
-De lijst staat bij [CLI-commando's](/guides/cli/). Bij elk commando staat wat het doet en met welke waarde het begint. Een paar commando's werken alleen via USB, zoals `set freq` en de fabrieksreset `erase`.
+Alle commando's staan bij [CLI-commando's](/guides/cli/), met wat ze doen en wat de standaardwaarde is. Een paar werken alleen met de kabel, zoals `set freq` en `erase`, waarmee je alles wist.
 
 Lees meer: [CLI-commando's](/guides/cli/).
 
 ## Wat is het standaard admin-wachtwoord, en hoe log ik in? {#default-admin-password}
 
-Het standaard admin-wachtwoord is `password`. Iedereen die daarmee inlogt, is admin. Verander het dus met `password <new password>` voordat je repeater de lucht in gaat.
+Het wachtwoord is `password`, en dat weet dus iedereen. Verander het met `password <new password>` voordat je repeater de lucht in gaat, anders kan een ander hem instellen.
 
-Inloggen doe je in de app. Zoek de repeater op in je contacten, open hem en vul het admin-wachtwoord in. Daarna kun je de instellingen via de radio veranderen. Op Android en iPhone moet je in de app tussen aanvragen even wachten, tenzij je de ontgrendeling hebt gekocht.
+Inloggen doe je in de app. Zoek je repeater op in je contacten, open hem en vul het admin-wachtwoord in. Daarna kun je alles via de radio instellen. Op Android en iPhone moet je tussendoor steeds even wachten. Dat haal je weg met een aankoop in de app.
 
 Lees meer: [log in als admin](/support/manage-repeater/#login).
 
 ## Stel ik een gastwachtwoord in of niet? {#guest-password}
 
-Stel er een in. In het begin is het gastwachtwoord leeg, en dan kan iedereen als gast inloggen en de status en de buren van je repeater opvragen. Elke aanvraag is weer verkeer op de mesh.
+Ja, stel er een in. Een nieuwe repeater heeft er geen, en dan kan iedereen als gast inloggen om de status en de buren op te vragen. Elke keer is dat weer verkeer op de mesh.
 
-Je stelt het in met `set guest.password <password>`, en je geeft het aan de mensen die het nodig hebben. Sinds 1.19 is er ook een alleen-lezen-wachtwoord. Daarmee kan iemand ook de sensoren uitlezen, maar niets veranderen. De 3 wachtwoorden moeten van elkaar verschillen.
+Typ `set guest.password <password>` en geef het aan wie het nodig heeft. Wil je iemand ook de sensoren laten uitlezen, dan is er sinds 1.19 een alleen-lezen-wachtwoord. Daarmee kan die persoon nog steeds niets veranderen. Zorg dat de 3 wachtwoorden verschillend zijn.
 
 Lees meer: [stel hem in](/repeater-guide/#config).
 
 ## Hoe noem ik mijn repeater? {#name-my-repeater}
 
-Geef hem een naam zoals je lokale groep dat bij zijn repeaters doet. Is er geen groep, zet dan het land, de plaats en een korte naam erin, zoals `DE-63477-MUF1`. Andere beheerders zien dan meteen waar hij staat.
+Kies een naam waaraan anderen zien waar hij staat. Misschien heeft je lokale groep daar een afspraak over, dus vraag het daar eerst. Is er geen afspraak, zet dan het land, de plaats en een korte naam achter elkaar, zoals `DE-63477-MUF1`.
 
-Je stelt de naam in met `set name <name>`. Een naam mag hoogstens 31 bytes lang zijn. In een advert dat ook een positie meedraagt, passen er 23.
+Je stelt hem in met `set name <name>`. Houd het kort: er passen 31 bytes in, en maar 23 als je positie in de advert meegaat.
 
 Lees meer: [stel hem in](/repeater-guide/#config).
 
 ## Hoe wijzig ik mijn sleutel, of kies ik de prefix van mijn repeater? {#change-my-key}
 
-In een pad staat elke repeater met de eerste bytes van zijn sleutel, de prefix. Staan er twee repeaters met dezelfde prefix dicht bij elkaar, dan kun je ze in een pad niet uit elkaar houden. Maak daarom [een sleutel](/guides/keygen/) op meshcore-info.eu, met een prefix die geen repeater bij jou in de buurt gebruikt.
+In het pad van een bericht staat elke repeater met het begin van zijn sleutel, de prefix. Hebben twee repeaters bij jou in de buurt dezelfde, dan zie je niet welke van de twee het was. Daarom wil je een prefix die nog niemand om je heen heeft. Je maakt [een sleutel](/guides/keygen/) met zo'n prefix op meshcore-info.eu.
 
-Via USB laat `get prv.key` je huidige sleutel zien. Bewaar die op een veilige plek. De nieuwe stel je in met `set prv.key <key>` en een `reboot`. Met een nieuwe sleutel ben je voor iedereen een nieuwe node, dus stuur daarna een advert.
+Sluit de repeater aan met een USB-kabel. Vraag eerst je oude sleutel op met `get prv.key` en bewaar hem op een veilige plek. Zet dan de nieuwe erop met `set prv.key <key>` en typ `reboot`. Voor anderen is het nu een nieuwe node, dus stuur meteen een advert.
 
 Lees meer: [je sleutel wijzigen](/support/change-key/).
 
 ## Hoe komt mijn repeater op de kaart, en hoe haal ik hem eraf? {#repeater-on-the-map}
 
-Dat hangt van de kaart af. Op de MeshCore-kaart staan alleen nodes die de eigenaar er zelf op heeft gezet. Open in de app het menu van de repeater, kies Share en daarna Upload to Internet Map. Met dezelfde companion haal je hem er ook weer af.
+Elke kaart werkt anders. Op de MeshCore-kaart zet je hem er zelf op. Open in de app het menu van je repeater, kies Share en daarna Upload to Internet Map. Je haalt hem er ook zo weer af, met dezelfde companion.
 
-Op een live kaart zoals [Nodes en verbindingen](https://meshcore-analyzer.eu/#links) op de MeshCore Analyzer verschijnt een repeater zodra een observer zijn advert heeft gehoord. Stuur één keer `advert`, of wacht hoogstens 47 uur op het volgende. Zolang observers hem horen, blijft hij op de kaart staan.
+Op andere kaarten gaat het vanzelf, zoals bij [Nodes en verbindingen](https://meshcore-analyzer.eu/#links) op de MeshCore Analyzer. Daar verschijnt hij zodra een observer zijn advert hoort. Wil je daar niet op wachten, typ dan `advert`. Anders kan het 47 uur duren. Zolang observers hem horen, blijft hij staan.
 
-Voor elke kaart heeft je repeater een positie nodig. Die stel je in met `set lat` en `set lon`.
+Zie je hem nergens, kijk dan of je de positie hebt ingevuld. Dat doe je met `set lat` en `set lon`, en zonder positie kan geen kaart er iets mee.
 
 Lees meer: [je node staat niet op de kaart](/support/map/#live).
 
 ## Hoe claim ik mijn repeater op de Analyzer? {#claim-on-analyzer}
 
-Zoek je repeater op bij [Nodes](https://meshcore-analyzer.eu/#nodes) op meshcore-analyzer.eu en open zijn pagina. Is hij nog niet geclaimd, dan staat dat erbij, met een link om hem te claimen. De pagina neemt je stap voor stap mee. Je hebt er wel een account voor nodig.
+Zoek hem op bij [Nodes](https://meshcore-analyzer.eu/#nodes) op meshcore-analyzer.eu en open zijn pagina. Is hij nog niet geclaimd, dan staat daar een link om hem te claimen. Daarna neemt de pagina je stap voor stap mee. Je hebt er een account voor nodig.
 
-Is hij eenmaal van jou, dan staat op de pagina dat de repeater een eigenaar heeft. Wie de persoon achter de repeater zoekt, vindt er dan ook een.
+Als het gelukt is, ziet iedereen dat er iemand achter de repeater zit. Dat is handig als er iets mee is en mensen de eigenaar zoeken.
 
 Lees meer: [de MeshCore Analyzer en andere live kaarten](/support/map/#live).
 
 ## Hoe controleer ik of mijn repeater werkt, gehoord wordt en berichten doorgeeft? {#does-my-repeater-work}
 
-Log vanaf een afstand met je companion op hem in. Krijg je antwoord, dan hoorde hij jou en jij hem. Vraag daarna de status op. Daar zie je de batterij, hoe lang hij al draait en hoeveel pakketten hij heeft verzonden en gehoord.
+Loop er een eind vandaan en log met je companion in. Krijg je antwoord, dan hoort hij jou en hoor jij hem. Vraag dan de status op. Daar staat hoe vol de batterij is, hoelang hij al aanstaat en hoeveel pakketten hij heeft gehoord en verzonden.
 
-Met `neighbors` zie je welke repeaters hij rechtstreeks heeft gehoord. Wil je zien dat hij berichten doorgeeft, stuur dan een bericht in een kanaal en zoek het op bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu. In het pad zie je welke repeaters het hebben doorgegeven.
+Met `neighbors` zie je welke repeaters hij zelf hoort. Of hij ook berichten doorgeeft, zie je pas als je er een stuurt. Schrijf iets in een kanaal en zoek het op bij [Kanalen](https://meshcore-analyzer.eu/#channels) op meshcore-analyzer.eu. Staat jouw repeater in het pad, dan doet hij zijn werk.
 
 Lees meer: [voordat je weggaat](/guides/repeater-checklist/#leave).
 
 ## Hoe ping of trace ik een repeater? {#ping-or-trace}
 
-Een login is je ping. Krijg je antwoord, dan hoorde de repeater jou en hoorde jij hem terug. Krijg je geen antwoord, dan is 1 van de 2 niet aangekomen.
+Log in op de repeater, dan weet je het al. Krijg je antwoord, dan hoorde hij jou en jij hem. Krijg je niets, dan is 1 van de 2 kanten niet gelukt.
 
-Met een trace zie je waar het misgaat. De app stuurt hem langs de route naar een contact, en elke repeater onderweg zet erbij hoe goed hij de vorige hoorde. Zo zie je welke hop zwak is. Een login en een trace zijn allebei verkeer op de mesh, dus doe ze als het nodig is en niet met een timer.
+Wil je weten waar het misgaat, stuur dan een trace vanuit de app. Die gaat langs de hele route naar een contact, en elke repeater schrijft erbij hoe goed hij de vorige hoorde. Zo vind je de zwakke plek. Laat het niet de hele dag vanzelf lopen, want een login en een trace zijn allebei verkeer op de mesh.
 
 Lees meer: [controleer of hij antwoordt](/support/reach-repeater/#ping).
 
 ## Waarom is mijn burenlijst leeg, en wat laat die zien? {#neighbour-list-empty}
 
-`neighbors` laat zien welke repeaters je repeater rechtstreeks heeft gehoord. Dat haalt hij uit hun laatste adverts. In de lijst staan alleen repeaters, dus een companion vind je er nooit in.
+Waarschijnlijk is het gewoon nog te vroeg. Met `neighbors` zie je welke repeaters je repeater zelf heeft gehoord, en dat weet hij pas als er een advert van ze binnenkomt. Companions staan er nooit in.
 
-Is de lijst leeg, dan heeft hij nog geen advert van een repeater gehoord. Een repeater stuurt standaard elke 47 uur een flood-advert, dus bij een nieuwe repeater kan de lijst 2 dagen leeg blijven. Is hij daarna nog steeds leeg, controleer dan de preset, de ontvangstversterking en de antenne.
+Een repeater stuurt maar elke 47 uur een flood-advert, dus geef het bij een nieuwe repeater 2 dagen. Is de lijst dan nog leeg, dan hoort hij te weinig. Kijk de preset na, en daarna de ontvangstversterking en de antenne.
 
 Lees meer: [controleer wat hij hoort](/support/repeater-hears-nothing/#check).
 
 ## Mijn repeater meldt veel pakketfouten: is dat erg? {#packet-errors}
 
-Een ontvangstfout is een pakket dat de radio wel begon te ontvangen, maar niet kon lezen. De controle aan het eind klopte niet, of de header was beschadigd. Dat gebeurt als 2 nodes tegelijk zenden, en ook bij signalen die de radio nog maar net hoort.
+Een paar fouten horen erbij. Je radio begon dan een pakket te ontvangen, maar er kwam te weinig van over om het te lezen. Dat gebeurt als 2 nodes tegelijk zenden, of als een node zo ver weg is dat je hem nog maar net hoort.
 
-Bekijk het getal naast het aantal ontvangen pakketten. Via USB laat `stats-packets` ze allebei zien, als `recv` en `recv_errors`. Op een drukke mesh botsen pakketten, dus daar loopt de teller op. Blijft het aandeel fouten groeien, dan wijst dat op botsingen of op storing. Lees dan de noise floor uit.
+Of het te veel is, zie je pas naast het aantal pakketten dat wel goed ging. Sluit de repeater aan met een USB-kabel en typ `stats-packets`. Bij `recv` staat wat er goed binnenkwam en bij `recv_errors` wat er fout ging. Op een drukke mesh loopt dat tweede getal vanzelf op. Wordt het aandeel fouten steeds groter, dan is er veel tegelijk in de lucht of zit er een stoorzender in de buurt. Kijk dan naar je noise floor.
 
 Lees meer: [lees de ontvangstfouten](/support/repeater-hears-nothing/#errors).
 
 ## Mijn repeater hangt of herstart: wat nu? {#repeater-restarts}
 
-Zoek eerst uit welke van de twee het is. Log in en vraag de status op. Is de uptime kort, dan is hij herstart. Met `get pwrmgt.bootreason` zie je waarom hij de laatste keer is gereset, bijvoorbeeld door de watchdog, door de resetpin of door een herstart waar je zelf om vroeg.
+Log in en vraag de status op, dan weet je welke van de twee het is. Staat hij nog maar kort aan, dan is hij opnieuw gestart. Typ `get pwrmgt.bootreason` om te zien waarom. Misschien deed je het zelf, kwam het door de resetpin of greep de watchdog in. Dat is een beveiliging die een vastgelopen board herstart.
 
-Herstart een repeater op zonne-energie 's nachts of in de winter, kijk dan eerst naar de voeding. De batterijspanning staat in de status. Controleer ook hoe groot het paneel en de batterij zijn.
+Gebeurt het 's nachts of in de winter, en hangt hij aan een zonnepaneel? Kijk dan eerst naar de batterij. In de status zie je de spanning. Kijk ook of je paneel en je batterij wel groot genoeg zijn.
 
-Antwoordt hij wel, maar hoort hij niets? Dan is hij doof, en dat is iets anders dan hangen. Controleer de preset, de ontvangstversterking en de noise floor.
+Geeft hij wel antwoord maar komt er verder niets binnen, dan hangt hij niet maar hoort hij niets. Kijk dan naar de preset, de ontvangstversterking en de noise floor.
 
 Lees meer: [hij hangt of herstart](/support/repeater-hears-nothing/#restarts).
 
 ## Kan ik mijn repeater op afstand beheren en updaten, ook via andere repeaters? {#manage-remotely}
 
-Ja. Je logt in via de mesh, dus het werkt overal waar de mesh komt, ook als er andere repeaters tussen zitten. De commando's zijn dezelfde als via USB.
+Ja, je logt in via de mesh, dus je kunt erbij zolang er een route is. Of er andere repeaters tussen zitten maakt niet uit. Je typt dezelfde commando's als met een USB-kabel.
 
-Een update begin je op afstand, maar afmaken doe je dichtbij. Met `start ota` zet je de repeater in de updatemodus. Een nRF52-board is dan via Bluetooth te vinden, en een ESP32-board opent een eigen wifi-netwerk. Je moet dus binnen bereik daarvan zijn.
+Voor een update moet je er wel naartoe. Met `start ota` zet je hem klaar, en daarna heb je Bluetooth nodig bij een nRF52-board, of het wifi-netwerk dat een ESP32-board zelf maakt. Allebei komen ze niet ver.
 
-Verander de preset niet via de radio, want daarna hoort de repeater je companion niet meer.
+Kijk uit met de preset. Verander je die op afstand, dan hoort de repeater je companion daarna niet meer, tot je die ook hebt omgezet.
 
 Lees meer: [een repeater beheren](/support/manage-repeater/).
 
 ## Hoe houd ik mijn repeater in de gaten, met Home Assistant of telemetrie? {#watch-my-repeater}
 
-De telemetrie is de status die je na een login krijgt: de batterij, de uptime en de verzonden en gehoorde pakketten. Met het alleen-lezen-wachtwoord kan iemand ook de sensoren uitlezen, maar niets veranderen.
+Log af en toe in en vraag de status op. Je ziet dan de batterij, hoelang hij al aanstaat en wat hij heeft gehoord en verzonden. Wil je dat iemand anders ook kan kijken, geef die dan het alleen-lezen-wachtwoord. Daarmee zijn ook de sensoren te lezen, maar er is niets te veranderen.
 
-De Home Assistant-integratie verbindt een companion met Home Assistant, via USB, Bluetooth of TCP. De stappen staan op de pagina van de integratie. Vraag metingen niet op met een korte timer, want elke aanvraag is verkeer op de mesh.
+Heb je Home Assistant, dan is daar een integratie voor. Die maakt verbinding met een companion, via USB, Bluetooth of TCP. Op de pagina van de integratie lees je hoe. Laat hem niet elke paar minuten meten, want elke keer is er weer verkeer op de mesh.
 
-Is je repeater ook een observer, dan staat op zijn pagina bij [Observers](https://meshcore-analyzer.eu/#observers) op de MeshCore Analyzer een grafiek van zijn noise floor per uur.
+Is je repeater ook een observer, dan staat hij bij [Observers](https://meshcore-analyzer.eu/#observers) op de MeshCore Analyzer. Op zijn pagina zie je een grafiek van zijn noise floor per uur.
 
 Lees meer: [apps voor één taak](/apps/#tasks).
 
 ## Hoe sluit ik een sensor aan, zoals een BME280 of een INA3221? {#connect-a-sensor}
 
-Dat gaat via I2C. Er lopen 4 draden naar het board, voor 3.3 V, massa, SDA en SCL. Welke pinnen dat zijn, verschilt per board. Kijk dus in de pinout van jouw board.
+Je hebt 4 draadjes nodig: voor 3.3 V, massa, SDA en SCL. Dat heet I2C. Waar ze op je board moeten, zoek je op in de pinout, want dat is per board anders.
 
-Bij het opstarten zoekt de firmware naar de sensoren waarmee hij is gebouwd, op hun gebruikelijke adres. Dat is 0x76 voor een BME280 en 0x42 voor een INA3221. Niet elke sensor zit in de build van elk board. Vindt hij een sensor, dan zie je die terug in de metingen van de repeater. Met `sensor list` zie je welke instellingen het board heeft.
+Zet het board daarna weer aan, dan zoekt de firmware zelf naar de sensor. Dat doet hij op het gewone adres: 0x76 voor een BME280 en 0x42 voor een INA3221. Gelukt? Dan staan de waarden bij de metingen van je repeater. Zie je niets, dan kan het zijn dat jouw board die sensor niet kent, want niet elke versie van de firmware heeft ze allemaal. Met `sensor list` zie je welke instellingen je board heeft.
 
 Lees meer: [hardware voor een repeater](/repeater-guide/#hardware).
 
 ## Hoe zet ik een observer op: welke firmware, en hoe verbind ik MQTT? {#set-up-an-observer}
 
-Een observer is een repeater die via MQTT ook doorstuurt wat hij hoort. Standaard-MeshCore heeft geen MQTT. De handleiding gebruikt daarom de observer-firmware van DMC, op een ESP32-board met wifi.
+Een observer is een repeater die alles wat hij hoort ook doorstuurt naar internet, via MQTT. Dat kan standaard-MeshCore niet, dus in de handleiding gebruiken we de observer-firmware van DMC. Je hebt er een ESP32-board met wifi voor nodig.
 
-Flash die firmware en stel daarna via USB 3 dingen in: je wifi-netwerk, het wachtwoord daarvan en de code van de luchthaven die het dichtst bij je ligt. Na een herstart zie je met `get mqtt.status` of elke broker verbonden is. Binnen 5 minuten staat je repeater bij [Observers](https://meshcore-analyzer.eu/#observers) op de Analyzer.
+Zet die firmware erop en sluit het board aan met een USB-kabel. Je vult 3 dingen in: de naam van je wifi, het wachtwoord en de code van de luchthaven bij jou in de buurt. Herstart hem en typ `get mqtt.status`, dan zie je of hij verbonden is. Binnen 5 minuten staat hij bij [Observers](https://meshcore-analyzer.eu/#observers) op de Analyzer.
 
-Heb je bij de repeater geen wifi, maar staat er wel een computer naast? Dan kan een klein programma op die computer het doorsturen doen.
+Heb je geen wifi op die plek, maar staat er wel een computer naast? Dan kan een klein programma daarop het doorsturen overnemen.
 
 Lees meer: [MQTT op je observer](/guides/mqtt/).
 
 ## Hoe werken bridges, en mag een bridge via internet lopen? {#bridges}
 
-Een bridge verbindt 2 boards met elkaar. Wat 1 repeater zendt, gaat dan ook via de andere de lucht in. Standaard-MeshCore heeft 2 soorten: via een seriële kabel, en via ESP-NOW tussen ESP32-boards. Met `get bridge.type` zie je welke soort in een build zit.
+Met een bridge knoop je 2 boards aan elkaar. Wat er bij 1 uitgaat, zendt de ander ook uit. In standaard-MeshCore zitten 2 manieren: met een seriële kabel, of draadloos met ESP-NOW tussen ESP32-boards. Welke er in jouw firmware zit, zie je met `get bridge.type`.
 
-Een bridge via internet zit niet in de standaardfirmware. Er zijn andere projecten die meshes op die manier koppelen. Met zo'n koppeling komen er berichten van ver weg binnen, en elke repeater om je heen is er zendtijd aan kwijt. Spreek het dus eerst af met je lokale groep. Met regio's blijft dat verkeer waar het hoort.
+Via internet kan het ook, maar dan heb je een ander project nodig. Overleg dat eerst met je lokale groep. Er komen dan berichten van ver weg binnen, en elke repeater bij jou in de buurt is daar tijd aan kwijt. Gebruik in elk geval regio's, dan blijft dat verkeer waar het hoort.
 
-Een observer is geen bridge. Hij stuurt maar in 1 richting door, en er komt niets terug op de mesh.
+Een observer is iets anders. Die stuurt maar in 1 richting, naar internet toe, en er komt niets van terug op de mesh.
 
 Lees meer: [waarom MeshCore vandaag geen backbone kan](/guides/hub-and-spoke/#why-not).
 
 ## Hoe werkt het kanaal- of spamfilter op een repeater? {#repeater-filter}
 
-Met het pakketfilter geeft een repeater bepaald verkeer niet meer door. Denk aan een druk kanaal, een afzender die floodt of berichten die al te ver hebben gereisd. Het filter kijkt alleen naar floods, en nooit naar directe berichten op een bekende route.
+Met een pakketfilter kies je wat je repeater niet meer doorgeeft. Dat kan een druk kanaal zijn, een afzender die de boel volstuurt, of berichten die al te ver hebben gereisd. Het filter kijkt alleen naar floods. Een bericht over een bekende route laat het altijd door.
 
-Het filter hoort bij de repeater-firmware van DMC. Standaard-MeshCore heeft geen pakketfilter, maar daar heb je wel `region denyf *` en `set flood.max.unscoped`.
+Je hebt er de repeater-firmware van DMC voor nodig, want in standaard-MeshCore zit geen filter. Daar kun je wel berichten zonder regio tegenhouden, met `region denyf *` en `set flood.max.unscoped`.
 
-Probeer het eerst in dry-run. Dan telt het filter alleen wat het zou tegenhouden.
+Zet het filter eerst op dry-run. Het telt dan alleen wat het zou tegenhouden, en zo zie je of je niet te veel weggooit.
 
 Lees meer: [het pakketfilter](/guides/filter/).
 
 ## Wat houdt de mesh werkend als die overspoeld wordt? {#resilient-mesh}
 
-Bij een flood is er meer verkeer dan de mesh aankan, per ongeluk of met opzet verstuurd. Tegen elke soort helpen 3 instellingen op je repeater. Zet de duty cycle op 10%. Geef de repeater alleen de regio's die hij bedient. En beperk het aantal hops met de `flood.max`-instellingen.
+Soms komt er meer verkeer langs dan de mesh aankan, per ongeluk of omdat iemand dat expres doet. Met 3 instellingen op je repeater kom je al een heel eind. Zet de duty cycle op 10%, geef hem alleen de regio's waar hij voor is, en beperk het aantal hops met de `flood.max`-instellingen.
 
-Zoek daarna uit wat voor flood je ziet. In de handleiding staat een tabel met per soort flood de instelling die hem stopt. Vertel het aan je lokale groep, zodat de repeaters om je heen hetzelfde doen.
+Is het dan nog te druk, kijk dan wat er precies langskomt. In de handleiding staat een tabel met per soort de instelling die helpt. Vertel het ook in je lokale groep, zodat de repeaters om je heen hetzelfde doen.
 
 Lees meer: [maak de mesh weerbaar](/guides/resilient/).
 
 ## Hoe zet ik een room server op? {#set-up-a-room-server}
 
-Een room server is een prikbord. Hij bewaart de berichten, en als je inlogt stuurt hij je de laatste 32 die je hebt gemist. Flash de room server-firmware op een eigen board en stel via USB de preset, de naam en de wachtwoorden in.
+Een room server is een prikbord voor je buurt. Hij bewaart wat mensen schrijven, en wie inlogt krijgt wat hij heeft gemist, tot de laatste 32 berichten. Je hebt er een eigen board voor nodig. Zet de room server-firmware erop, en stel met een USB-kabel de preset, de naam en de wachtwoorden in.
 
-Zet hem op een plek waar een repeater van de mesh hem hoort, en typ één keer `advert`. De berichten staan alleen in het geheugen, dus na een herstart zijn ze weg. Geef hem daarom een stabiele voeding.
+Hang hem op een plek waar een repeater hem hoort en typ één keer `advert`, dan kunnen anderen hem vinden. Zorg dat hij altijd stroom heeft. De berichten staan alleen in het geheugen, dus na een herstart is het prikbord leeg.
 
 Lees meer: [een room server opzetten](/guides/room-server/).
 
 ## Wat doe ik met mijn repeater als de stroom dagenlang uitvalt? {#power-out-for-days}
 
-Bereid je voor voordat het zover is. Een repeater op netstroom valt uit zodra de stroom uitvalt. Geef hem een batterij waarmee hij minstens 5 tot 7 dagen zonder zon doorkomt, en zet `powersaving on` aan.
+Dan moet je het van tevoren geregeld hebben, want een repeater aan het stopcontact is meteen weg. Geef hem een batterij waar hij minstens 5 tot 7 dagen op draait zonder zon, en zet `powersaving on` aan.
 
-Een repeater zonder klokmodule is bij elke stroomuitval de tijd kwijt. Zet de klok weer goed met `clock sync` vanaf je telefoon. Stuur minder berichten zolang de stroom uit is, want elke repeater die je bericht hoort, zendt het opnieuw uit.
+Is hij toch uit geweest, dan staat zijn klok verkeerd, tenzij er een klokmodule in zit. Log in met je telefoon en typ `clock sync`. Stuur zolang de stroom weg is alleen wat nodig is. Elke repeater die je bericht hoort, zendt het opnieuw uit, en dat gaat van zijn batterij af.
 
 Lees meer: [als de stroom dagenlang uitvalt](/guides/power-cut/).
 
 ## Hoe werkt wardriving of mapping, en welke app heb ik nodig? {#wardriving}
 
-Je loopt of rijdt rond met een companion en een app die op elke plek vastlegt wat hij hoort. Van al die punten wordt een dekkingskaart gemaakt.
+Je gaat lopen, fietsen of rijden met een companion op zak, en een app houdt bij wat je waar hoort. Van al die punten maak je een dekkingskaart.
 
-KiekR brengt de dekking in kaart terwijl je berichten stuurt, en MeshCore Wardrive doet dat op Android. Mesh-Hunter logt elk pakket met je positie erbij, zodat je kunt uitzoeken waar verkeer vandaan komt.
+Met KiekR gaat dat vanzelf terwijl je berichten stuurt. Op Android kun je ook MeshCore Wardrive gebruiken. Wil je uitzoeken waar bepaald verkeer vandaan komt, neem dan Mesh-Hunter, want die bewaart elk pakket met de plek waar je het hoorde.
 
 Lees meer: [apps voor één taak](/apps/#tasks).
