@@ -5,11 +5,11 @@ description: 'Tuilte agus turscar ar mhogalra MeshCore: conas gach cineál a ait
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '35f24ddb'
+  source_hash: '24d9791e'
   seeded: '2026-12-18'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'e6451420', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', '036abbc7', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', 'ca345747', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '2d049f37', '9f055f50', 'ae90facc']
 ---
 
 An dtagann teachtaireachtaí go déanach, nó nach dtagann siad in aon chor? An líontar Public le dramhaíl? Sin tuile: níos mó tráchta ná mar is féidir leis an mogalra a iompar, a sheoltar trí thimpiste nó d'aon turas. Aimsigh a bhfeiceann tú sna táblaí thíos. Luann gach ró an socrú a stopann é. Cuir an socrú sin ar siúl ar d'athsheoltóir, an nód a chuireann teachtaireachtaí ar aghaidh. Ansin cuir do [ghrúpa áitiúil](/community/) ar an eolas, ionas go ndéanfaidh na hathsheoltóirí thart ort an rud céanna. Gach athsheoltóir a chaitheann tuile amach, fágann sé am craolta ag gach duine eile.
@@ -46,6 +46,8 @@ Turscar atá i roinnt tuilte: dramhaíl a sheoltar d'aon turas chun an mogalra a
 | Tagann teachtaireacht ar ais 10 go 20 nóiméad níos déanaí, agus an chonair beagnach mar an gcéanna | Athsheinm: cóip a sheoltar arís | Cuimhníonn athsheoltóir ar na 160 paicéad deireanacha a chonaic sé. Ar mhogalra gnóthach, téann cóip níos déanaí tríd arís mar sin. Caitheann `filter age` amach teachtaireacht ghrúpa atá níos sine ná mar a cheadaíonn tú. |
 | Teachtaireachtaí ó Public a sheoltar arís faoi sheoltóir cumtha, dáta sean orthu uaireanta | Turscar macalla | `filter age 60`. Caitheann `filter malformed on` amach freisin dáta atá mícheart faoi níos mó ná seachtain. |
 | Teachtaireacht gach cúpla soicind ar roinnt cainéal, ainm nua ar gach ceann, ag cur gnáthcheisteanna | Tonn bota | `filter rate 05 10 60`, agus [cuir bac ar na cainéil](/guides/filter/#channel) nach n-úsáideann do cheantar. Is ainm nua gach ainm, mar sin ní aimsíonn na [rialacha seoltóra](#forged) é. |
+
+Ar chompánach, an nód a seolann tú teachtaireachtaí uaidh, ní shocraíonn tú aon rud in aghaidh turscair: is do na hathsheoltóirí na socruithe sa treoir seo. Ná freagair turscar, mar ídíonn gach freagra am craolta gach duine timpeall ort. Marcálann an leathanach Cainéil ar an [MeshCore Analyzer](https://meshcore-analyzer.eu/) turscar agus tá cnaipe ann chun é a cheilt.
 
 ## Cad a d'oibrigh {#worked}
 
@@ -108,7 +110,7 @@ Ar d'athsheoltóir féin, taispeánann `filter stats` a chaith an scagaire paic�
 Nuair a thagann tuile ar ais arís is arís:
 
 1. **Lean na conairí.** Léigh conair ón deireadh: is iad na haitheantais dheireanacha na hathsheoltóirí a ndeachaigh an tuile tríothu. Tá an ceann fíor is túisce gar don fhoinse; d'fhéadfadh na haitheantais roimhe a bheith [bréagach](#forged).
-2. **Caolaigh an ceantar.** Nuair a chloiseann roinnt breathnóirí an paicéad céanna, aimsíonn siad an ceantar ina bhfuil an seoltóir. Oibríonn an [DMC Triangulator](https://triangulator.dutchmeshcore.nl/) amach é ó na hathsheoltóirí a chuala é.
+2. **Caolaigh an ceantar.** Nuair a chloiseann roinnt breathnóirí an paicéad céanna, aimsíonn siad an ceantar ina bhfuil an seoltóir. Oibríonn an [Localizer](https://meshcore-analyzer.eu/#localizer) amach é ó na hathsheoltóirí a chuala é.
 3. **Siúil an ciliméadar deireanach.** Ní chloiseann na hathsheoltóirí an fhoinse ach ag imeall a raoin, mar sin caithfidh daoine an chuid dheireanach a shiúl. Péireálann [Mesh-Hunter](https://mesh-hunter.eu/) le do chompánach agus logálann sé gach paicéad a chloiseann sé le do shuíomh GPS. Aimsíonn roinnt daoine atá ag siúl ag an am céanna í níos túisce.
 4. **Cuir do [ghrúpa áitiúil](/community/) ar an eolas.** Feiceann siad níos mó den mhogalra, socraíonn siad cad a tharlóidh ina dhiaidh sin, agus déanann siad teagmháil le duine ar bith a chruthaíonn tuile d'aon turas.
 

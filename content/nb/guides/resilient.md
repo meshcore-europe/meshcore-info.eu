@@ -5,11 +5,11 @@ description: 'Flood og spam på et MeshCore-mesh: slik kjenner du igjen hver typ
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '35f24ddb'
+  source_hash: '24d9791e'
   seeded: '2026-12-18'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'e6451420', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', '036abbc7', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', 'ca345747', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '2d049f37', '9f055f50', 'ae90facc']
 ---
 
 Kommer meldinger sent eller ikke i det hele tatt? Fylles Public med søppel? Da
@@ -63,6 +63,8 @@ stopper flooden.
 | En melding kommer tilbake 10 til 20 minutter senere, med nesten samme sti | Replay: en kopi som sendes på nytt | En repeater husker de siste 160 pakkene den har sett, så på et travelt mesh slipper en senere kopi gjennom igjen. `filter age` forkaster en gruppemelding som er eldre enn du tillater. |
 | Meldinger fra Public sendt på nytt under en oppdiktet avsender, noen ganger med en gammel dato | Ekkospam | `filter age 60`. `filter malformed on` forkaster også en dato som avviker med mer enn en uke. |
 | En melding med få sekunders mellomrom i flere kanaler, hver fra et nytt navn, som stiller vanlige spørsmål | En botbølge | `filter rate 05 10 60`, og [blokker kanalene](/guides/filter/#channel) som området ditt ikke bruker. Hvert navn er nytt, så [avsenderreglene](#forged) fanger den ikke opp. |
+
+På en companion, noden du skriver fra, stiller du ikke inn noe mot spam: innstillingene i denne guiden er for repeatere. Ikke svar på spam, for hvert svar koster sendetid for alle rundt deg. Siden Kanaler på [MeshCore Analyzer](https://meshcore-analyzer.eu/) merker spam og har en knapp for å skjule det.
 
 ## Dette har virket {#worked}
 
@@ -179,7 +181,7 @@ Når en flood stadig kommer tilbake:
    kan være [oppdiktet](#forged).
 2. **Snevre inn området.** Flere observere som hører samme pakke,
    plasserer avsenderen i et område.
-   [DMC Triangulator](https://triangulator.dutchmeshcore.nl/) regner det ut
+   [Localizer](https://meshcore-analyzer.eu/#localizer) regner det ut
    fra repeaterne som hørte pakken.
 3. **Gå den siste kilometeren.** Repeaterne hører kilden bare i ytterkanten
    av rekkevidden sin. Den siste biten krever derfor folk til fots.

@@ -5,11 +5,11 @@ description: 'Flood și spam într-o rețea mesh MeshCore: cum recunoști fiecar
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '35f24ddb'
+  source_hash: '24d9791e'
   seeded: '2026-12-18'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'e6451420', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', '036abbc7', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', 'ca345747', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '2d049f37', '9f055f50', 'ae90facc']
 ---
 
 Mesajele ajung târziu sau deloc? Public se umple de mesaje inutile? Acesta
@@ -65,6 +65,8 @@ regulă singură nu oprește floodul.
 | Un mesaj revine după 10 până la 20 de minute, cu aproape aceeași rută | Replay: o copie trimisă din nou | Un repetor ține minte ultimele 160 de pachete văzute, așa că într-un mesh aglomerat o copie ulterioară trece din nou. `filter age` elimină un mesaj de grup mai vechi decât permiți tu. |
 | Mesaje de pe Public trimise din nou sub un expeditor inventat, uneori cu o dată veche | Spam ecou | `filter age 60`. `filter malformed on` elimină și mesajele cu data decalată cu mai mult de o săptămână. |
 | Un mesaj la câteva secunde pe mai multe canale, de fiecare dată de la un nume nou, cu întrebări obișnuite | Un val de boți | `filter rate 05 10 60` și [blochează canalele](/guides/filter/#channel) pe care zona ta nu le folosește. Fiecare nume e nou, așa că [regulile pentru expeditori](#forged) nu îl prind. |
+
+Pe un companion, nodul de pe care scrii, nu setezi nimic împotriva spamului: setările din acest ghid sunt pentru repetoare. Nu răspunde la spam, pentru că fiecare răspuns consumă timp de emisie al tuturor celor din jurul tău. Pagina Canale din [MeshCore Analyzer](https://meshcore-analyzer.eu/) marchează spamul și are un buton pentru a-l ascunde.
 
 ## Ce a funcționat {#worked}
 
@@ -181,8 +183,7 @@ Când un flood tot revine:
    repetoarele prin care a trecut floodul. Primul ID real e aproape de
    sursă. ID-urile dinaintea lui pot fi [inventate](#forged).
 2. **Restrânge zona.** Mai mulți observeri care aud același pachet plasează
-   expeditorul într-o zonă. [DMC
-   Triangulator](https://triangulator.dutchmeshcore.nl/) calculează zona pe
+   expeditorul într-o zonă. [Localizer](https://meshcore-analyzer.eu/#localizer) calculează zona pe
    baza repetoarelor care l-au auzit.
 3. **Parcurge pe jos ultimul kilometru.** Repetoarele aud sursa doar la
    marginea razei lor, așa că ultima parte o fac oameni pe jos.

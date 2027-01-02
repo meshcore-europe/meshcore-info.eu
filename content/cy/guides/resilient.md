@@ -5,11 +5,11 @@ description: 'Llifogydd a sbam ar rwyll MeshCore: sut i adnabod pob math, pa oso
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '35f24ddb'
+  source_hash: '24d9791e'
   seeded: '2026-12-18'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'e6451420', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', '036abbc7', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', 'ca345747', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '2d049f37', '9f055f50', 'ae90facc']
 ---
 
 Ydy negeseuon yn cyrraedd yn hwyr, neu ddim o gwbl? Ydy Public yn llenwi â
@@ -65,6 +65,8 @@ atal y llif.
 | Mae neges yn dod yn ôl 10 i 20 munud yn ddiweddarach, gyda bron yr un llwybr | Ailchwarae: copi wedi'i anfon eto | Mae ailadroddydd yn cofio'r 160 pecyn olaf a welodd, felly ar rwyll brysur mae copi diweddarach yn mynd drwodd eto. Mae `filter age` yn gollwng neges grŵp sy'n hŷn na'r hyn rwyt ti'n ei ganiatáu. |
 | Negeseuon o Public wedi'u hanfon eto dan anfonwr ffug, weithiau gyda hen ddyddiad | Sbam adlais | `filter age 60`. Mae `filter malformed on` hefyd yn gollwng dyddiad sydd fwy nag wythnos o'i le. |
 | Neges bob ychydig eiliadau ar sawl sianel, pob un gan enw newydd, yn gofyn cwestiynau cyffredin | Ton o fotiau | `filter rate 05 10 60`, a [rhwystra'r sianeli](/guides/filter/#channel) nad yw dy ardal yn eu defnyddio. Mae pob enw yn newydd, felly dydy'r [rheolau anfonwr](#forged) ddim yn ei dal. |
+
+Ar gydymaith, y nod rwyt ti'n anfon negeseuon ohono, does dim i'w osod yn erbyn sbam: ar gyfer ailadroddyddion mae'r gosodiadau yn y canllaw hwn. Paid ag ateb sbam, achos mae pob ateb yn defnyddio amser darlledu pawb o'th gwmpas. Mae tudalen Sianeli'r [MeshCore Analyzer](https://meshcore-analyzer.eu/) yn marcio sbam ac mae ganddi fotwm i'w guddio.
 
 ## Beth sydd wedi gweithio {#worked}
 
@@ -179,7 +181,7 @@ Pan fydd llif yn dal i ddod yn ôl:
    y pasiodd y llif drwyddyn nhw. Mae'r un go iawn cynharaf ger y ffynhonnell; gall
    yr IDs cyn hwnnw fod yn [ffug](#forged).
 2. **Culha'r ardal.** Mae sawl arsylwr sy'n clywed yr un pecyn yn lleoli'r anfonwr
-   mewn ardal. Mae'r [DMC Triangulator](https://triangulator.dutchmeshcore.nl/)
+   mewn ardal. Mae'r [Localizer](https://meshcore-analyzer.eu/#localizer)
    yn cyfrifo hyn o'r ailadroddwyr a'i clywodd.
 3. **Cerdda'r cilometr olaf.** Dim ond ar ymyl eu cyrhaeddiad y mae'r ailadroddwyr
    yn clywed y ffynhonnell, felly rhaid i bobl gerdded y darn olaf.

@@ -5,11 +5,11 @@ description: 'Uholdeak eta spama MeshCore mesh sare batean: mota bakoitza nola e
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '35f24ddb'
+  source_hash: '24d9791e'
   seeded: '2026-12-18'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'e6451420', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', '036abbc7', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', 'ca345747', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '2d049f37', '9f055f50', 'ae90facc']
 ---
 
 Mezuak berandu iristen dira edo ez dira iristen? Public kanala zaborrez betetzen da? Hori uholdea da: mesh sareak eraman dezakeena baino trafiko gehiago, nahi gabe edo nahita bidalia. Bilatu beheko tauletan ikusten duzuna. Lerro bakoitzak aipatzen du hori geldiarazten duen ezarpena. Piztu ezarpen hori zure errepikagailuan, mezuak birbidaltzen dituen nodoan. Gero, esan zure [tokiko taldeari](/community/), inguruko errepikagailuek gauza bera egin dezaten. Uholdea baztertzen duen errepikagailu bakoitzak aire-denbora uzten die gainerako guztiei.
@@ -52,6 +52,8 @@ Uholde batzuk spama dira: mesh sarea buxatzeko nahita bidalitako zaborra. Igorle
 | Mezu bat 10 edo 20 minutu geroago itzultzen da, ia bide berarekin | Errepikapena: berriro bidalitako kopia bat | Errepikagailu batek ikusi dituen azken 160 paketeak gogoratzen ditu; beraz, mesh sare lanpetu batean geroko kopia bat berriro pasatzen da. `filter age` aukerak zuk onartzen duzuna baino zaharragoa den talde-mezua baztertzen du. |
 | Public kanaleko mezuak, asmatutako igorle baten izenean berriro bidaliak, batzuetan data zaharrarekin | Oihartzun-spama | `filter age 60`. `filter malformed on` aukerak astebete baino gehiagoko aldea duen data ere baztertzen du. |
 | Mezu bat segundo gutxi batzuetan behin hainbat kanaletan, bakoitza izen berri batetik, galdera arruntak eginez | Bot-olatu bat | `filter rate 05 10 60`, eta [blokeatu zure inguruak erabiltzen ez dituen kanalak](/guides/filter/#channel). Izen guztiak berriak direnez, [igorle-arauek](#forged) ez dute harrapatzen. |
+
+Companion gailuan, hau da, mezuak bidaltzeko erabiltzen duzun nodoan, ez duzu ezer ezartzen spamaren aurka: gida honetako ezarpenak errepikagailuentzat dira. Ez erantzun spamari, erantzun bakoitzak inguruko guztien aireko denbora gastatzen baitu. [MeshCore Analyzer](https://meshcore-analyzer.eu/) guneko Kanalak orriak spama markatzen du, eta hura ezkutatzeko botoi bat dauka.
 
 ## Zerk funtzionatu duen {#worked}
 
@@ -120,7 +122,7 @@ Zure errepikagailuan, `filter stats` aginduak erakusten du pakete-iragazkiak zer
 Uholdea behin eta berriz itzultzen denean:
 
 1. **Jarraitu bideei.** Irakurri bidea amaieratik: azken IDak uholdeak igarotako errepikagailuak dira. Benetako lehenengoa iturritik gertu dago; aurreko IDak [asmatuak](#forged) izan daitezke.
-2. **Mugatu eremua.** Pakete bera entzuten duten hainbat behatzailek igorlea eremu batean kokatzen dute. [DMC Triangulator](https://triangulator.dutchmeshcore.nl/) tresnak paketea entzun duten errepikagailuetatik kalkulatzen du eremua.
+2. **Mugatu eremua.** Pakete bera entzuten duten hainbat behatzailek igorlea eremu batean kokatzen dute. [Localizer](https://meshcore-analyzer.eu/#localizer) tresnak paketea entzun duten errepikagailuetatik kalkulatzen du eremua.
 3. **Egin azken kilometroa oinez.** Errepikagailuek iturria beren irismenaren ertzean bakarrik entzuten dute, eta beraz azken zatia jendeak oinez egin behar du. [Mesh-Hunter](https://mesh-hunter.eu/) zure companion gailuarekin parekatzen da, eta entzuten duen pakete bakoitza zure GPS kokapenarekin erregistratzen du. Hainbat lagun aldi berean ibiltzen badira, lehenago aurkitzen dute iturria.
 4. **Esan zure [tokiko taldeari](/community/).** Taldeak mesh sarearen zati handiagoa ikusten du, hurrengo urratsa erabakitzen du eta nahita uholdatzen duenarekin harremanetan jartzen da.
 

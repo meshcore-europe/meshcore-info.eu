@@ -5,11 +5,11 @@ description: 'Għargħar u spam fuq mesh ta'' MeshCore: kif tagħraf kull tip, l
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '35f24ddb'
+  source_hash: '24d9791e'
   seeded: '2026-12-18'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'e6451420', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', '036abbc7', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', 'ca345747', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '2d049f37', '9f055f50', 'ae90facc']
 ---
 
 Il-messaġġi jaslu tard jew ma jaslux? Public jimtela biż-żibel? Dak huwa għargħar:
@@ -63,6 +63,8 @@ l-għargħar.
 | Messaġġ jerġa' jasal 10 sa 20 minuta wara, bi path kważi l-istess | Replay: kopja mibgħuta mill-ġdid | Repeater jiftakar l-aħħar 160 pakkett li ra. Għalhekk, fuq mesh mimli, kopja li tasal aktar tard tgħaddi mill-ġdid. `filter age` jarmi messaġġ tal-grupp eqdem milli tħalli int. |
 | Messaġġi minn Public mibgħuta mill-ġdid taħt mittent inventat, xi drabi b'data qadima | Spam tal-eku | `filter age 60`. `filter malformed on` jarmi wkoll data li hi żbaljata b'aktar minn ġimgħa. |
 | Messaġġ kull ftit sekondi fuq diversi kanali, kull wieħed b'isem ġdid, b'mistoqsijiet ordinarji | Mewġa ta' bots | `filter rate 05 10 60`, u [imblokka l-kanali](/guides/filter/#channel) li ż-żona tiegħek ma tużax. Kull isem hu ġdid, għalhekk ir-[regoli tal-mittent](#forged) ma jaqbduhx. |
+
+Fuq companion, in-node li minnu tibgħat il-messaġġi, ma tissettja xejn kontra l-ispam: is-settings f'din il-gwida huma għar-repeaters. Tirrispondix għall-ispam, għax kull risposta tuża l-airtime ta' kulħadd madwarek. Il-paġna Kanali fuq il-[MeshCore Analyzer](https://meshcore-analyzer.eu/) timmarka l-ispam u għandha buttuna biex taħbih.
 
 ## X'ħadem {#worked}
 
@@ -167,7 +169,7 @@ Meta għargħar jibqa' jerġa' lura:
    għadda l-għargħar. L-ewwel wieħed reali jinsab qrib is-sors. L-IDs ta' qablu jistgħu
    jkunu [ivvintati](#forged).
 2. **Dejjaq iż-żona.** Diversi observers li jisimgħu l-istess pakkett juru f'liema żona
-   jinsab il-mittent. Id-[DMC Triangulator](https://triangulator.dutchmeshcore.nl/) jikkalkulaha
+   jinsab il-mittent. Il-[Localizer](https://meshcore-analyzer.eu/#localizer) jikkalkulaha
    mir-repeaters li semgħuh.
 3. **Imxi l-aħħar kilometru.** Ir-repeaters jisimgħu s-sors biss fit-tarf tal-firxa
    tagħhom, għalhekk għall-aħħar parti n-nies iridu jimxu. [Mesh-Hunter](https://mesh-hunter.eu/)

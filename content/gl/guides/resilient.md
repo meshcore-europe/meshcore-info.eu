@@ -5,11 +5,11 @@ description: 'Inundacións e spam nunha rede MeshCore: como recoñecer cada tipo
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '35f24ddb'
+  source_hash: '24d9791e'
   seeded: '2026-12-18'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'e6451420', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', '036abbc7', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', 'ca345747', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '2d049f37', '9f055f50', 'ae90facc']
 ---
 
 As mensaxes chegan tarde ou non chegan? Public énchese de lixo? Iso é unha
@@ -64,6 +64,8 @@ detén a inundación.
 | Unha mensaxe volve 10 a 20 minutos despois, cunha ruta case igual | Reenvío: unha copia enviada de novo | Un repetidor lembra os últimos 160 paquetes que viu, así que nunha malla con moito tráfico unha copia posterior volve pasar. `filter age` descarta unha mensaxe de grupo máis antiga do que permites. |
 | Mensaxes de Public enviadas de novo cun remitente inventado, ás veces cunha data vella | Spam de eco | `filter age 60`. `filter malformed on` tamén descarta unha data que se desvía máis dunha semana. |
 | Unha mensaxe cada poucos segundos en varias canles, cada unha cun nome novo, con preguntas corriqueiras | Unha onda de bots | `filter rate 05 10 60`, e [bloquea as canles](/guides/filter/#channel) que a túa zona non usa. Cada nome é novo, así que as [regras de remitente](#forged) non a detectan. |
+
+Nun companion, o nodo desde o que escribes, non configuras nada contra o spam: os axustes desta guía son para repetidores. Non respondas ao spam, porque cada resposta gasta tempo de emisión de todos os que te rodean. A páxina Canles do [MeshCore Analyzer](https://meshcore-analyzer.eu/) marca o spam e ten un botón para agochalo.
 
 ## O que funcionou {#worked}
 
@@ -180,7 +182,7 @@ Cando unha inundación volve unha e outra vez:
    orixe; os ID anteriores poden ser [inventados](#forged).
 2. **Acouta a zona.** Varios observadores que escoitan o mesmo paquete sitúan
    o remitente nunha zona. O
-   [DMC Triangulator](https://triangulator.dutchmeshcore.nl/) calcúlaa a
+   [Localizer](https://meshcore-analyzer.eu/#localizer) calcúlaa a
    partir dos repetidores que o escoitaron.
 3. **Percorre a pé o último quilómetro.** Os repetidores só escoitan a orixe
    no límite do seu alcance, así que a última parte require xente a pé.

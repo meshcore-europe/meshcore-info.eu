@@ -5,11 +5,11 @@ description: 'Flood e spam su una mesh MeshCore: come riconoscere ogni tipo, qua
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '35f24ddb'
+  source_hash: '24d9791e'
   seeded: '2026-12-18'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'e6451420', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', '036abbc7', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', 'ca345747', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '2d049f37', '9f055f50', 'ae90facc']
 ---
 
 I messaggi arrivano in ritardo o non arrivano affatto? Public si riempie di
@@ -65,6 +65,8 @@ ferma il flood.
 | Un messaggio ritorna da 10 a 20 minuti dopo, con quasi lo stesso percorso | Replay: una copia inviata di nuovo | Un ripetitore ricorda gli ultimi 160 pacchetti che ha visto. Così, su una mesh trafficata, una copia arrivata dopo passa di nuovo. `filter age` scarta un messaggio di gruppo più vecchio di quanto consenti. |
 | Messaggi di Public inviati di nuovo con un mittente inventato, a volte con una data vecchia | Spam a eco | `filter age 60`. `filter malformed on` scarta anche una data sbagliata di più di una settimana. |
 | Un messaggio ogni pochi secondi su più canali, ognuno con un nome nuovo, con domande comuni | Un'ondata di bot | `filter rate 05 10 60`, e [blocca i canali](/guides/filter/#channel) che la tua zona non usa. Ogni nome è nuovo, quindi le [regole sui mittenti](#forged) non la fermano. |
+
+Su un companion, il nodo da cui scrivi, non imposti nulla contro lo spam: le impostazioni di questa guida sono per i ripetitori. Non rispondere allo spam, perché ogni risposta consuma tempo in aria a tutti quelli intorno a te. La pagina Canali del [MeshCore Analyzer](https://meshcore-analyzer.eu/) segnala lo spam e ha un pulsante per nasconderlo.
 
 ## Cosa ha funzionato {#worked}
 
@@ -183,7 +185,7 @@ Quando un flood continua a tornare:
    all'origine; gli ID che lo precedono possono essere [inventati](#forged).
 2. **Restringi la zona.** Più observer che sentono lo stesso pacchetto
    collocano il mittente in una zona. Il
-   [DMC Triangulator](https://triangulator.dutchmeshcore.nl/) la calcola a
+   [Localizer](https://meshcore-analyzer.eu/#localizer) la calcola a
    partire dai ripetitori che l'hanno sentito.
 3. **Percorri a piedi l'ultimo chilometro.** I ripetitori sentono l'origine
    solo al limite della loro portata, quindi per l'ultimo tratto servono

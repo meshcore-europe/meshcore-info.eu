@@ -5,11 +5,11 @@ description: 'Poplave i spam na MeshCore mreži: kako da prepoznaš svaku vrstu,
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '35f24ddb'
+  source_hash: '24d9791e'
   seeded: '2026-12-18'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'e6451420', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', '036abbc7', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', 'ca345747', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '2d049f37', '9f055f50', 'ae90facc']
 ---
 
 Stižu li poruke kasno ili uopšte ne stižu? Puni li se Public smećem? To je
@@ -64,6 +64,8 @@ poplavu.
 | Poruka se vraća 10 do 20 minuta kasnije, sa skoro istom putanjom | Replay: kopija poslata ponovo | Repetitor pamti poslednjih 160 paketa koje je video. Zato na zauzetom meshu kasnija kopija ponovo prolazi. `filter age` odbacuje grupnu poruku stariju nego što ti dozvoliš. |
 | Poruke sa Public ponovo poslate u ime izmišljenog pošiljaoca, ponekad sa starim datumom | Eho spam | `filter age 60`. `filter malformed on` odbacuje i poruke čiji datum odstupa više od nedelju dana. |
 | Poruka na nekoliko kanala svakih nekoliko sekundi, svaka sa novim imenom, sa običnim pitanjima | Talas botova | `filter rate 05 10 60`, i [blokiraj kanale](/guides/filter/#channel) koje tvoja oblast ne koristi. Svako ime je novo, pa ga [pravila za pošiljaoce](#forged) promašuju. |
+
+Na companionu, čvoru sa kog šalješ poruke, ne podešavaš ništa protiv spama: podešavanja u ovom vodiču su za repetitore. Ne odgovaraj na spam, jer svaki odgovor troši vreme emitovanja svima oko tebe. Stranica Kanali na [MeshCore Analyzer](https://meshcore-analyzer.eu/) označava spam i ima dugme kojim ga sakrivaš.
 
 ## Šta je pomoglo {#worked}
 
@@ -176,7 +178,7 @@ Kad se poplava stalno vraća:
    koje je poplava prošla. Najraniji stvarni je blizu izvora; ID-jevi pre njega
    mogu biti [izmišljeni](#forged).
 2. **Suzi područje.** Više observera koji čuju isti paket određuje područje u kome
-   je pošiljalac. [DMC Triangulator](https://triangulator.dutchmeshcore.nl/) to izračunava
+   je pošiljalac. [Localizer](https://meshcore-analyzer.eu/#localizer) to izračunava
    na osnovu repetitora koji su ga čuli.
 3. **Pređi poslednji kilometar peške.** Repetitori čuju izvor samo na ivici svog
    dometa, pa za poslednji deo ljudi moraju peške.

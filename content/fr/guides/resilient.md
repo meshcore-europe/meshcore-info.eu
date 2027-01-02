@@ -5,11 +5,11 @@ description: 'Diffusions massives et spam sur un maillage MeshCore : comment rec
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '35f24ddb'
+  source_hash: '24d9791e'
   seeded: '2026-12-18'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'e6451420', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', '036abbc7', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', 'ca345747', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '2d049f37', '9f055f50', 'ae90facc']
 ---
 
 Tes messages arrivent en retard, ou pas du tout ? Public se remplit de
@@ -66,6 +66,8 @@ aucune règle seule ne l'arrête.
 | Un message revient 10 à 20 minutes plus tard, avec presque le même chemin | Un rejeu : une copie renvoyée | Un répéteur retient les 160 derniers paquets qu'il a vus, donc sur un maillage chargé, une copie tardive repasse. `filter age` écarte un message de groupe plus ancien que ce que tu autorises. |
 | Des messages de Public réémis sous un expéditeur inventé, parfois avec une date ancienne | Du spam en écho | `filter age 60`. `filter malformed on` écarte aussi une date décalée de plus d'une semaine. |
 | Un message à quelques secondes d'intervalle sur plusieurs canaux, chaque fois sous un nouveau nom, qui pose des questions banales | Une vague de bots | `filter rate 05 10 60`, et [bloque les canaux](/guides/filter/#channel) que ta zone n'utilise pas. Chaque nom est nouveau, donc les [règles par expéditeur](#forged) ne l'attrapent pas. |
+
+Sur un companion, le nœud depuis lequel tu écris, tu ne règles rien contre le spam : les réglages de ce guide sont pour les répéteurs. Ne réponds pas au spam, car chaque réponse prend du temps d'antenne à tout le monde autour de toi. La page Canaux du [MeshCore Analyzer](https://meshcore-analyzer.eu/) signale le spam et a un bouton pour le masquer.
 
 ## Ce qui a marché {#worked}
 
@@ -182,7 +184,7 @@ Quand une diffusion massive revient sans cesse :
    être [inventés](#forged).
 2. **Resserre la zone.** Plusieurs observateurs qui entendent le même
    paquet situent l'expéditeur dans une zone. Le
-   [DMC Triangulator](https://triangulator.dutchmeshcore.nl/) la calcule à
+   [Localizer](https://meshcore-analyzer.eu/#localizer) la calcule à
    partir des répéteurs qui l'ont entendu.
 3. **Parcours le dernier kilomètre à pied.** Les répéteurs n'entendent la
    source qu'en limite de portée, donc la dernière partie se fait à pied.

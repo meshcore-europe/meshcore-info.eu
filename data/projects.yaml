@@ -304,14 +304,12 @@
   last_checked: 2026-10-23
 
 - id: dmc-triangulator
-  name: DMC Triangulator
+  name: Localizer
   category: tool
-  repo: "https://github.com/Dutch-MeshCore/meshcore-triangulator"
-  url: "https://triangulator.dutchmeshcore.nl/"
-  maintainer: Dutch-MeshCore
+  url: "https://meshcore-analyzer.eu/#localizer"
   desc_key: project.dmc-triangulator.desc
   status: active
-  last_checked: 2026-10-23
+  last_checked: 2027-01-02
 
 - id: kiekr
   name: KiekR

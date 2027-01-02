@@ -175,7 +175,7 @@ When a flood keeps coming back:
    the IDs before it can be [made up](#forged).
 2. **Narrow down the area.** Several observers that hear the same packet
    place the sender in an area. The
-   [DMC Triangulator](https://triangulator.dutchmeshcore.nl/) works it out
+   [Localizer](https://meshcore-analyzer.eu/#localizer) works it out
    from the repeaters that heard it.
 3. **Walk the last kilometre.** The repeaters hear the source only at the
    edge of their range, so the last part takes people on foot.

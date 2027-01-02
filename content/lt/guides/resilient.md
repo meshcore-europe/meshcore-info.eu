@@ -5,11 +5,11 @@ description: 'Užtvindymai ir šlamštas MeshCore tinkle: kaip atpažinti kiekvi
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '35f24ddb'
+  source_hash: '24d9791e'
   seeded: '2026-12-18'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'e6451420', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', '036abbc7', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', 'ca345747', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '2d049f37', '9f055f50', 'ae90facc']
 ---
 
 Žinutės ateina pavėluotai arba visai neateina? Public kanalas pilnas šlamšto? Tai
@@ -64,6 +64,8 @@ viena pati užtvindymo nesustabdo.
 | Žinutė sugrįžta po 10–20 minučių beveik tuo pačiu maršrutu | Pakartojimas: kopija, išsiųsta dar kartą | Retransliatorius įsimena 160 paskutinių paketų, kuriuos matė, todėl judriame mesh tinkle vėlesnė kopija vėl praeina. `filter age` atmeta grupės žinutę, senesnę, nei tu leidi. |
 | Žinutės iš Public kanalo, išsiųstos dar kartą išgalvoto siuntėjo vardu, kartais su sena data | Aido šlamštas | `filter age 60`. `filter malformed on` taip pat atmeta datą, kuri skiriasi daugiau nei savaite. |
 | Žinutė kas kelias sekundes keliuose kanaluose, kiekviena nauju vardu, su įprastais klausimais | Botų banga | `filter rate 05 10 60` ir [užblokuok kanalus](/guides/filter/#channel), kurių tavo apylinkėse nenaudoja. Kiekvienas vardas naujas, todėl [siuntėjo taisyklės](#forged) jos nesugauna. |
+
+Companion įrenginyje, tai yra mazge, iš kurio rašai, prieš šlamštą nieko nenustatai: šio vadovo nustatymai skirti retransliatoriams. Neatsakinėk į šlamštą, nes kiekvienas atsakymas eikvoja visų aplinkinių eterio laiką. [MeshCore Analyzer](https://meshcore-analyzer.eu/) puslapis „Kanalai“ pažymi šlamštą ir turi mygtuką jam paslėpti.
 
 ## Kas pasiteisino {#worked}
 
@@ -175,7 +177,7 @@ Kai užtvindymas vis grįžta:
    esantys ID gali būti [išgalvoti](#forged).
 2. **Susiaurink vietovę.** Keli stebėtojai, kurie girdi tą patį paketą, nustato siuntėjo
    vietovę.
-   [DMC Triangulator](https://triangulator.dutchmeshcore.nl/) ją apskaičiuoja pagal
+   [Localizer](https://meshcore-analyzer.eu/#localizer) ją apskaičiuoja pagal
    retransliatorius, kurie paketą girdėjo.
 3. **Paskutinį kilometrą eik pėsčiomis.** Retransliatoriai šaltinį girdi tik savo
    veikimo zonos pakraštyje, todėl paskutinę dalį žmonės eina pėsčiomis.

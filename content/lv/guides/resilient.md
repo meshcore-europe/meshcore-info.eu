@@ -5,11 +5,11 @@ description: 'Pārpludinājumi un spams MeshCore tīklā: kā atpazīt katru vei
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '35f24ddb'
+  source_hash: '24d9791e'
   seeded: '2026-12-18'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'e6451420', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', '036abbc7', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', 'ca345747', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '2d049f37', '9f055f50', 'ae90facc']
 ---
 
 Vai ziņas pienāk vēlu vai nepienāk vispār? Vai Public pildās ar atkritumiem? Tas ir
@@ -64,6 +64,8 @@ pārpludinājumu neaptur.
 | Ziņa atgriežas pēc 10 līdz 20 minūtēm, ar gandrīz tādu pašu ceļu | Atkārtojums: vēlreiz nosūtīta kopija | Retranslators atceras pēdējās 160 paketes, ko redzējis, tāpēc noslogotā mesh tīklā vēlāka kopija atkal iet cauri. `filter age` atmet grupas ziņu, kas ir vecāka, nekā tu atļauj. |
 | Ziņas no Public, ko kāds nosūta vēlreiz izdomāta sūtītāja vārdā, dažreiz ar vecu datumu | Atbalss spams | `filter age 60`. `filter malformed on` atmet arī ziņas, kuru datums atšķiras vairāk nekā par nedēļu. |
 | Ziņa ik pēc dažām sekundēm vairākos kanālos, katru reizi no cita jauna vārda, ar parastiem jautājumiem | Botu vilnis | `filter rate 05 10 60` un [bloķē kanālus](/guides/filter/#channel), ko tavā apkārtnē neizmanto. Katrs vārds ir jauns, tāpēc [sūtītāja noteikumi](#forged) to nenoķer. |
+
+Companion ierīcē, mezglā, no kura tu raksti, pret spamu nekas nav jāiestata: šīs pamācības iestatījumi ir retranslatoriem. Neatbildi uz spamu, jo katra atbilde tērē ētera laiku visiem tev apkārt. [MeshCore Analyzer](https://meshcore-analyzer.eu/) lapa “Kanāli” atzīmē spamu, un tajā ir poga, ar ko to paslēpt.
 
 ## Kas ir palīdzējis {#worked}
 
@@ -172,7 +174,7 @@ Kad pārpludinājums atgriežas atkal un atkal:
    pārpludinājums gājis. Agrākais īstais ID ir avota tuvumā. ID pirms tā var būt
    [izdomāti](#forged).
 2. **Sašaurini apgabalu.** Vairāki novērotāji, kas dzird vienu paketi, parāda apgabalu,
-   kurā atrodas sūtītājs. [DMC Triangulator](https://triangulator.dutchmeshcore.nl/) to
+   kurā atrodas sūtītājs. [Localizer](https://meshcore-analyzer.eu/#localizer) to
    aprēķina pēc retranslatoriem, kas paketi dzirdējuši.
 3. **Noej pēdējo kilometru.** Retranslatori dzird avotu tikai sava darbības rādiusa malā,
    tāpēc pēdējo posmu cilvēki iet kājām.

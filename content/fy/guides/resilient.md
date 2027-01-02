@@ -5,11 +5,11 @@ description: 'Floods en spam op in MeshCore-mesh: hoe''tsto elke soart werkenst,
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '35f24ddb'
+  source_hash: '24d9791e'
   seeded: '2026-12-18'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'e6451420', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', '036abbc7', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', 'ca345747', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '2d049f37', '9f055f50', 'ae90facc']
 ---
 
 Komme berjochten let of hielendal net oan? Rint Public fol mei rommel? Dat is
@@ -64,6 +64,8 @@ inkele regel de flood tsjin.
 | In berjocht komt 10 oant 20 minuten letter werom, mei hast itselde paad | Replay: in kopy dy't op 'e nij stjoerd is | In repeater ûnthâldt de lêste 160 pakketten dy't er seach, dus op in drok mesh komt in lettere kopy wer troch. `filter age` smyt in groepsberjocht wei dat âlder is as do tastiest. |
 | Berjochten fan Public op 'e nij stjoerd ûnder in betochte stjoerder, soms mei in âlde datum | Echospam | `filter age 60`. `filter malformed on` smyt ek in datum wei dy't mear as in wike ôfwykt. |
 | Om de pear sekonden in berjocht op ferskate kanalen, elk fan in nije namme, dy't gewoane fragen stelt | In botgolf | `filter rate 05 10 60`, en [blokkearje de kanalen](/guides/filter/#channel) dy't dyn omkriten net brûkt. Elke namme is nij, dus de [stjoerderregels](#forged) fange it net. |
+
+Op in companion, de node dêr'tsto fan ôf berjochten stjoerst, stelst neat yn tsjin spam: de ynstellings yn dizze hantlieding binne foar repeaters. Antwurdzje net op spam, want elk antwurd kostet stjoertiid fan elkenien om dy hinne. De side Kanalen op de [MeshCore Analyzer](https://meshcore-analyzer.eu/) markearret spam en hat in knop om it te ferbergjen.
 
 ## Wat wurke hat {#worked}
 
@@ -181,7 +183,7 @@ As in flood hieltyd werom komt:
    De ID's dêrfoar kinne [betocht](#forged) wêze.
 2. **Meitsje it gebiet lytser.** Ferskate observers dy't itselde pakket hearre,
    pleatse de stjoerder yn in gebiet. De
-   [DMC Triangulator](https://triangulator.dutchmeshcore.nl/) rekkenet it út
+   [Localizer](https://meshcore-analyzer.eu/#localizer) rekkenet it út
    op basis fan de repeaters dy't it hearden.
 3. **Rin de lêste kilometer.** De repeaters hearre de boarne allinnich oan de
    râne fan harren berik. Dêrom dogge minsken it lêste stik te foet.

@@ -5,11 +5,11 @@ description: 'Üleujutused ja spämm MeshCore võrgus: kuidas iga liiki ära tun
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '35f24ddb'
+  source_hash: '24d9791e'
   seeded: '2026-12-18'
   fields: {title: '33ec7ac8', lead: '780da19b', description: '1826e5e8'}
-  sections: ['68ca5d36', 'c4df52b3', 'c16ed332', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', 'f342b64b', 'f348e208']
-  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '70fb4e9a', '9f055f50', 'ae90facc']
+  sections: ['68ca5d36', 'c4df52b3', 'e6451420', 'f4cc9cad', '85eed9f2', 'e9193e3e', 'a3cc1a5d', '3e3554f1', '036abbc7', 'f348e208']
+  blocks: ['68ca5d36', 'c9cfbe6c', 'bcb31992', 'de7f60e4', '1fa88772', '3f7df4cf', '25f34d1d', 'c3c3ea52', 'ade4303a', 'ca345747', '2bcea703', '871a7661', '2690aacf', 'a4aec3a1', 'd6da27c6', 'e8405458', 'f9150ee6', '0a314e18', '4b03ccd5', 'ff5fffa6', '695adde7', 'eba5a5b5', '836e0bac', '3497c5e8', '71c78fa1', 'a56b38b3', '6a315252', '7c84dc56', '682e08e6', '258d7a27', '67ef8637', '53af1400', '0dbebf97', 'ac0dca3c', '2d049f37', '9f055f50', 'ae90facc']
 ---
 
 Kas sõnumid jõuavad kohale hilja või ei jõua üldse? Kas Public täitub
@@ -64,6 +64,8 @@ ummistamiseks. Saatja vahetab nimesid, võtmeid ja teekondi, nii et ükski
 | Sõnum tuleb tagasi 10 kuni 20 minutit hiljem, peaaegu sama teekonnaga | Kordus: uuesti saadetud koopia | Repiiter mäletab viimast 160 paketti, mida ta on näinud. Seega pääseb hõivatud võrgus hilisem koopia uuesti läbi. `filter age` viskab ära grupisõnumi, mis on vanem, kui sa lubad. |
 | Kanali Public sõnumid, mis saadetakse uuesti väljamõeldud saatja nimel, vahel vana kuupäevaga | Kajaspämm | `filter age 60`. `filter malformed on` viskab ära ka sõnumi, mille kuupäev on üle nädala vale. |
 | Sõnum iga paari sekundi järel mitmel kanalil, igaüks uue nimega, tavaliste küsimustega | Botilaine | `filter rate 05 10 60` ja [blokeeri kanalid](/guides/filter/#channel), mida su piirkonnas ei kasutata. Iga nimi on uus, seega [saatjareeglid](#forged) seda ei taba. |
+
+Companion'is ehk sõlmes, millest sa sõnumeid saadad, ei seadista sa spämmi vastu midagi: selle juhendi seaded on kordajatele. Ära vasta spämmile, sest iga vastus kulutab kõigi sinu ümber olevate eetriaega. [MeshCore Analyzer](https://meshcore-analyzer.eu/) leht Kanalid märgib spämmi ja seal on nupp selle peitmiseks.
 
 ## Mis on toiminud {#worked}
 
@@ -175,7 +177,7 @@ Kui üleujutus aina tagasi tuleb:
    ID-d võivad olla [väljamõeldud](#forged).
 2. **Kitsenda piirkonda.** Kui mitu vaatlejat kuuleb sama paketti, paigutavad
    nad saatja mingisse piirkonda.
-   [DMC Triangulator](https://triangulator.dutchmeshcore.nl/) arvutab selle
+   [Localizer](https://meshcore-analyzer.eu/#localizer) arvutab selle
    välja kordajate põhjal, mis paketti kuulsid.
 3. **Käi viimane kilomeeter jalgsi.** Kordajad kuulevad allikat ainult oma ulatuse
    servas, nii et viimase osa läbivad inimesed jalgsi.
